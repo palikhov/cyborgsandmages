@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Схема бала в Доме корабелов</title>
+  <desc id="desc">Схематичный план Дома корабелов: зал галеонов, бальный зал, обеденное крыло, личные комнаты, террасы садов и большая лестница к Доковой улице.</desc>
+  <rect width="1200" height="760" fill="#f3e7c5"/>
+  <g fill="#fffaf0" stroke="#3b3126" stroke-width="6">
+    <rect x="90" y="120" width="330" height="250" rx="10"/>
+    <rect x="420" y="120" width="360" height="250" rx="10"/>
+    <rect x="780" y="120" width="330" height="250" rx="10"/>
+    <rect x="470" y="370" width="260" height="140" rx="10"/>
+    <path d="M230 370 L420 370 L420 510 L320 510 L320 630 L230 630 Z"/>
+    <path d="M780 370 L970 370 L970 630 L880 630 L880 510 L780 510 Z"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="34" text-anchor="middle" fill="#2c241c">
+    <text x="255" y="230">Зал галеонов</text>
+    <text x="600" y="230">Бальный зал</text>
+    <text x="945" y="215">Обеденное</text><text x="945" y="260">крыло</text>
+    <text x="600" y="430">Личные</text><text x="600" y="475">комнаты</text>
+    <text x="325" y="455">Террасы</text><text x="325" y="500">садов</text>
+    <text x="875" y="455">Террасы</text><text x="875" y="500">садов</text>
+  </g>
+  <g stroke="#3b3126" stroke-width="7" fill="none">
+    <path d="M600 120 V55"/>
+    <path d="M555 85 L600 40 L645 85"/>
+  </g>
+  <text x="600" y="710" font-family="Georgia, 'Times New Roman', serif" font-size="32" text-anchor="middle" fill="#2c241c">Большая лестница к Доковой улице</text>
+</svg>

@@ -3293,13 +3293,6 @@
 
 - `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
 
-## <https://acoup.blog/2019/05/04/new-acquisitions-that-dothraki-charge>
-
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-ii-total-warg.mdx`
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-vii-hanging-by-a-thread.mdx`
-- `src/content/posts/translations/acoup-siege-of-gondor-part-iv-cavalry-arrives.mdx`
-- `src/content/posts/translations/acoup-why-archers-didnt-volley-fire.mdx`
-
 ## <https://acoup.blog/2019/08/16/miscellanea-sparta-glossary>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
@@ -3340,13 +3333,6 @@
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
 - `src/content/posts/translations/acoup-universal-warrior-part-iii.mdx`
-
-## <https://acoup.blog/2019/10/06/new-acquisitions-how-fast-do-armies-move>
-
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-i-helms-gate.mdx`
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-iv-men-of-rohan.mdx`
-- `src/content/posts/translations/acoup-logistics-part-iii-on-the-move.mdx`
-- `src/content/posts/translations/acoup-siege-of-gondor-part-i-logistics.mdx`
 
 ## <https://acoup.blog/2019/10/11/collections-the-preposterous-tactics-of-the-loot-train-battle-game-of-thrones-s7e4>
 
@@ -4417,15 +4403,6 @@
 ## <https://dumpstatadventures.com/blog/2019/1/5/deep-dive-limited-wish>
 
 - `src/content/posts/translations/dumpstat-deep-dive-the-shield-guardian.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-barbarian-class>
-
-- `src/content/posts/translations/deep-dive-the-named-spells-ii.mdx`
-- `src/content/posts/translations/deep-dive-the-quaggoth.mdx`
-- `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
-- `src/content/posts/translations/deep-dive-the-warforged.mdx`
-- `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
 
 ## <https://dumpstatadventures.com/blog/deep-dive-druid-class>
 
@@ -7126,6 +7103,7 @@
 
 - `src/content/posts/translations/alexandrian-ask-1-dejected-in-dragon-heist.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
 
 ## <https://thealexandrian.net/wordpress/41287/roleplaying-games/dragon-heist-remix-part-5c-the-nimblewright-investigation>
 
@@ -7271,14 +7249,6 @@
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
 - `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-2-node-based-campaigns.mdx`
 
-## <https://thealexandrian.net/wordpress/42944/roleplaying-games/running-the-campaign-dragon-heist-a-party-at-shipswrights-house>
-
-- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-- `src/content/posts/translations/alexandrian-game-structure-party-planning.mdx`
-- `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
-- `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-2-node-based-campaigns.mdx`
-- `src/content/posts/translations/alexandrian-your-hidden-toolbox.mdx`
-
 ## <https://thealexandrian.net/wordpress/42965/roleplaying-games/left-hand-of-mythos-a-trail-of-cthulhu-scenario>
 
 - `src/content/posts/translations/alexandrian-prop-provenance.mdx`
@@ -7286,6 +7256,10 @@
 ## <https://thealexandrian.net/wordpress/43049/roleplaying-games/feng-shui-2-system-cheat-sheet>
 
 - `src/content/posts/translations/alexandrian-gm-dont-list-20-always-say-yes.mdx`
+
+## <https://thealexandrian.net/wordpress/43064/roleplaying-games/running-the-campaign-dragon-heist-running-the-shipwrights-ball>
+
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
 
 ## <https://thealexandrian.net/wordpress/43096/roleplaying-games/feng-shui-filling-the-shot>
 
