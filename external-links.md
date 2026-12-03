@@ -53,13 +53,6 @@
 - `src/content/posts/translations/alexandrian-gm-dont-list-1-morphing-reality.mdx`
 - `src/content/posts/translations/alexandrian-rules-vs-rulings.mdx`
 
-## <http://arsludi.lamemage.com/index.php/78/grand-experiments-west-marches>
-
-- `src/content/posts/translations/alexandrian-game-structures-part-9-archaic-game-structures.mdx`
-- `src/content/posts/translations/alexandrian-hexcrawl-5e-1.mdx`
-- `src/content/posts/translations/alexandrian-hexcrawl.mdx`
-- `src/content/posts/translations/pleasures-of-osr-emergent-story-and-open-worlds.mdx`
-
 ## <http://arsludi.lamemage.com/index.php/94/west-marches-running-your-own>
 
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
@@ -4431,21 +4424,13 @@
 - `src/content/posts/translations/deep-dive-the-quaggoth.mdx`
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
 - `src/content/posts/translations/deep-dive-the-warforged.mdx`
+- `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
 - `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
 
 ## <https://dumpstatadventures.com/blog/deep-dive-druid-class>
 
 - `src/content/posts/translations/dumpstat-deep-dive-ranger-class.mdx`
 - `src/content/posts/translations/dumpstat-deep-dive-rogue-class.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-fireball-spell>
-
-- `src/content/posts/translations/deep-dive-red-wizards-of-thay.mdx`
-- `src/content/posts/translations/deep-dive-the-quaggoth.mdx`
-- `src/content/posts/translations/deep-dive-the-red-dragon-pt-1.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-2.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring.mdx`
 
 ## <https://dumpstatadventures.com/blog/deep-dive-history-of-bigby>
 
@@ -4498,15 +4483,6 @@
 ## <https://dumpstatadventures.com/blog/deep-dive-the-hell-hound>
 
 - `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-the-kobold>
-
-- `src/content/posts/translations/deep-dive-the-named-spells-ii.mdx`
-- `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-2.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring.mdx`
-- `src/content/posts/translations/dumpstat-tactics-outside-the-box.mdx`
 
 ## <https://dumpstatadventures.com/blog/deep-dive-the-kraken>
 
@@ -5142,6 +5118,10 @@
 ## <https://maziriansgarden.blogspot.com/2020/08/the-carriages-of-zyan.html>
 
 - `src/content/posts/translations/mazirians-garden-rules-for-citycrawling.mdx`
+
+## <https://media.wizards.com/2014/downloads/dnd/TuckersKobolds.pdf>
+
+- `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
 
 ## <https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1315>
 
@@ -6177,6 +6157,7 @@
 
 ## <https://thealexandrian.net/wordpress/15244/roleplaying-games/thought-of-the-day-blue-doors-of-ptolus>
 
+- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-laying-groundwork.mdx`
 
 ## <https://thealexandrian.net/wordpress/15339/roleplaying-games/deus-ex-tactical-hacking-part-2-tools-for-tactical-hacking>
@@ -6633,9 +6614,17 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-firewalling-player-knowledge.mdx`
 
+## <https://thealexandrian.net/wordpress/37960/roleplaying-games/art-of-rulings-part-2-intention-and-method>
+
+- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
+
 ## <https://thealexandrian.net/wordpress/37985/roleplaying-games/thought-of-the-day-abstract-distance-systems-in-rpgs>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
+
+## <https://thealexandrian.net/wordpress/38039/roleplaying-games/art-of-rulings-part-5-skill-and-difficulty>
+
+- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 
 ## <https://thealexandrian.net/wordpress/38047/roleplaying-games/lost-laboratories-of-arn>
 
@@ -6643,6 +6632,7 @@
 
 ## <https://thealexandrian.net/wordpress/38140/roleplaying-games/art-of-rulings-part-6-fictional-cleromancy>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-3-mcguffin-keep-away.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-4-heists.mdx`
 
@@ -6681,25 +6671,18 @@
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-role-of-campaign-journal.mdx`
 
-## <https://thealexandrian.net/wordpress/38466/roleplaying-games/art-of-rulings-part-9-narrating-outcome>
-
-- `src/content/posts/translations/alexandrian-ask-9-advanced-rulings-5e.mdx`
-- `src/content/posts/translations/alexandrian-gm-dont-list-9-fudging.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-listening-to-cleromancy.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-player-facing-mechanics.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-show-the-help.mdx`
-- `src/content/posts/translations/alexandrian-rulings-in-practice-gathering-information.mdx`
-
 ## <https://thealexandrian.net/wordpress/38507/roleplaying-games/kitchen-sink-brust>
 
 - `src/content/posts/translations/alexandrian-ptolus-fantasy-materials.mdx`
 
 ## <https://thealexandrian.net/wordpress/38570/roleplaying-games/art-of-rulings-10-fortune-positioning>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 - `src/content/posts/translations/alexandrian-ask-22-why-pbta.mdx`
 - `src/content/posts/translations/alexandrian-failure-for-the-beginning-gm.mdx`
 - `src/content/posts/translations/alexandrian-gming-on-a-time-limit.mdx`
 - `src/content/posts/translations/alexandrian-rulings-in-practice-gathering-information.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 
 ## <https://thealexandrian.net/wordpress/38589/roleplaying-games/review-ten-candles>
 
@@ -6757,6 +6740,7 @@
 - `src/content/posts/translations/alexandrian-gm-dont-list-10-idea-rolls.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-developing-taint.mdx`
 - `src/content/posts/translations/alexandrian-rulings-in-practice-gathering-information.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 - `src/content/posts/translations/alexandrian-standoffs-surprise.mdx`
 
 ## <https://thealexandrian.net/wordpress/39311/roleplaying-games/in-the-shadow-of-the-spire-session-6a-blood-in-the-depths>
@@ -6938,6 +6922,7 @@
 ## <https://thealexandrian.net/wordpress/40309/roleplaying-games/rulings-in-practice-perception-type-tests>
 
 - `src/content/posts/translations/alexandrian-ask-20-transferable-techniques.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-5-rpg-montage.mdx`
 
 ## <https://thealexandrian.net/wordpress/40336/roleplaying-games/blood-terror>
@@ -7209,6 +7194,7 @@
 
 ## <https://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 - `src/content/posts/translations/alexandrian-disarming-magical-traps.mdx`
 
 ## <https://thealexandrian.net/wordpress/4263/roleplaying-games/random-gm-tips-the-art-of-description>
@@ -7252,6 +7238,7 @@
 ## <https://thealexandrian.net/wordpress/42841/roleplaying-games/dragon-heist-remix-addendum-first-impressions>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-creating-the-characters.mdx`
 
 ## <https://thealexandrian.net/wordpress/42848/roleplaying-games/over-the-edge-3rd-edition-system-cheat-sheet>
 
@@ -7354,14 +7341,6 @@
 
 - `src/content/posts/translations/alexandrian-ask10.mdx`
 
-## <https://thealexandrian.net/wordpress/43360/roleplaying-games/rulings-in-practice-social-skills>
-
-- `src/content/posts/translations/alexandrian-advanced-npc-roleplaying-templates.mdx`
-- `src/content/posts/translations/alexandrian-gm-dont-list-11-description-on-demand.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-ex-post-facto-roleplaying.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-pc-vs-pc-social-checks.mdx`
-- `src/content/posts/translations/alexandrian-random-dd-tip-reactions-relationships.mdx`
-
 ## <https://thealexandrian.net/wordpress/43368/roleplaying-games/design-notes-scenario-hooks-for-over-the-edge>
 
 - `src/content/posts/translations/alexandrian-bringing-the-pcs-together.mdx`
@@ -7458,15 +7437,9 @@
 
 - `src/content/posts/translations/alexandrian-untested-5e-hydroid-monsters.mdx`
 
-## <https://thealexandrian.net/wordpress/44020/roleplaying-games/laboratory-of-the-beast>
+## <https://thealexandrian.net/wordpress/44024/roleplaying-games/laboratory-of-the-beast-part-2-maps>
 
-- `src/content/posts/translations/alexandrian-advanced-d20-taint.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-back-back-to-the-dungeon.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-laying-groundwork.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-magic-item-wish-lists.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-make-it-cost-them.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-player-initiated-vectors.mdx`
-- `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-2-node-based-campaigns.mdx`
+- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
 
 ## <https://thealexandrian.net/wordpress/44117/roleplaying-games/scenario-structure-challenge-5-the-rpg-montage>
 
@@ -7632,6 +7605,7 @@
 ## <https://thealexandrian.net/wordpress/44917/roleplaying-games/rulings-in-practice-sanity-checks>
 
 - `src/content/posts/translations/alexandrian-ask-20-transferable-techniques.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 - `src/content/posts/translations/alexandrian-running-horror.mdx`
 
 ## <https://thealexandrian.net/wordpress/44925/roleplaying-games/44925>
@@ -7675,13 +7649,9 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
-## <https://thealexandrian.net/wordpress/45149/roleplaying-games/running-the-campaign-dragon-heist-creating-the-characters>
+## <https://thealexandrian.net/wordpress/45155/roleplaying-games/dragon-heist-creating-the-characters-part-2-pashar>
 
-- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-- `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
-- `src/content/posts/translations/alexandrian-how-to-prep-a-module.mdx`
-- `src/content/posts/translations/alexandrian-icewind-dale-characters.mdx`
-- `src/content/posts/translations/alexandrian-session-0-modules.mdx`
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-creating-the-characters.mdx`
 
 ## <https://thealexandrian.net/wordpress/45283/roleplaying-games/the-secret-life-of-nodes-part-5-naturalistic-node-design>
 
@@ -8808,6 +8778,7 @@
 ## <https://thealexandrian.net/wordpress/991/roleplaying-games/tales-from-the-table-unexpected-successes>
 
 - `src/content/posts/translations/alexandrian-dont-prep-plots.mdx`
+- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-laying-groundwork.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-prepping-situations-is-cool.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-session-9-miscellanea.mdx`
@@ -8896,6 +8867,10 @@
 ## <https://thealexandrian.net?p=2593>
 
 - `src/content/posts/translations/alexandrian-ptolus-best-laid-plans.mdx`
+
+## <https://thealexandrian.net?p=2781>
+
+- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 
 ## <https://thealexandrian.net?p=36473>
 
@@ -11113,6 +11088,10 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dndbeyond.com/posts/177-spell-spotlight-fireball>
+
+- `src/content/posts/translations/dump-stat-deep-dive-fireball-spell.mdx`
+
 ## <https://www.dndbeyond.com/sources/basic-rules/equipment>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
@@ -11347,6 +11326,7 @@
 ## <https://www.drivethrurpg.com/product/231540/Infinity-Infinity-RPG-Core-Book?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 
 ## <https://www.drivethrurpg.com/product/23306/Ptolus-Adventure-Maps-Pythoness-House?affiliate_id=81207>
 
@@ -11406,6 +11386,7 @@
 ## <https://www.drivethrurpg.com/product/28409/MiniAdventure-1-The-Complex-of-Zombies?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-gm-dont-list-13-boxed-text-pitfalls.mdx`
+- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-from-table-to-page.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-reinventing-zombies.mdx`
 
@@ -11597,6 +11578,10 @@
 ## <https://www.foothealthfacts.org/conditions/bone-healing>
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
+
+## <https://www.gamedeveloper.com/design/the-history-of-the-fireball-spell>
+
+- `src/content/posts/translations/dump-stat-deep-dive-fireball-spell.mdx`
 
 ## <https://www.gauntlet-rpg.com/we-hunt-the-keepers>
 
@@ -11797,6 +11782,10 @@
 ## <https://www.metmuseum.org/art/collection/search/548575?searchField=All&sortBy=Relevance&where=Egypt&ft=weaving&offset=40&rpp=20&pos=45>
 
 - `src/content/posts/translations/acoup-clothing-3-spin-me-right-round.mdx`
+
+## <https://www.montecookgames.com/announcing-ptolus-for-5e-and-the-cypher-system>
+
+- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
 
 ## <https://www.montecookgames.com/store/product/invisible-sun-preorder>
 

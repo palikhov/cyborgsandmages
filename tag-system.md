@@ -71,6 +71,7 @@
 - `Bayli Anderson`
 - `Bearded-Devil`
 - `Ben L.`
+- `Ben Robbins`
 - `Billiam Bannock`
 - `Bradford C. Walker`
 - `Brandes Stoddard`
@@ -206,6 +207,7 @@
 | `Bayli Anderson` | `Bayli Anderson` |
 | `Bearded-Devil` | `Bearded-Devil` |
 | `Ben L.` | `Ben L.` |
+| `Ben Robbins` | `Ben Robbins` |
 | `Billiam Bannock` | `Billiam Bannock` |
 | `Bradford C. Walker` | `Bradford C. Walker` |
 | `Brandes Stoddard` | `Brandes Stoddard` |

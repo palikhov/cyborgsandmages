@@ -1,0 +1,305 @@
+Deep Dive - The Kobold — Dump Stat Adventures (https://dumpstatadventures.com/blog/deep-dive-the-kobold)
+【turn321816092view0】 [wordlim: 200] Crawled: last month; Content type: text/html; Source: open({"ref_id":"https://dumpstatadventures.com/blog/deep-dive-the-kobold","lineno":null}); Total lines: 302
+L0: [Input: Search]
+L1: 
+L2: [Input]
+L3: 
+L4: Mar 21
+L5: ## Mar 21 Deep Dive - The Kobold
+L6: 
+L7: 【0†Dump Stat】
+L8: 
+L9: 【1†Deep Dive】
+L10: 
+L11: Quick View
+L12: 
+L13: 【2†Kobold Sticker - Dump Stat】
+L14: 
+L15: $2.00
+L16: 
+L17: These kobolds are ready to toss rocks!
+L18: 
+L19: Shipping Included, select Free Shipping at checkout
+L20: Size: 2” x 4.25”, perfect for water bottles, computers, notebooks, and more!
+L21: Material: Heavy-Duty Waterproof Laminate, can be used Indoor and Outdoor
+L22: Application: Clean and dry the surface before applying the sticker.
+L23: 
+L24: Drawn by our friend, 【3†Hasel-Anne†linktr.ee】
+L25: 
+L26: Read the 【4†Kobold Deep Dive】
+L27: [Input]
+L28: 
+L29: Add to cart
+L30: 
+L31: The Kobold.  Those annoying little rat-like creatures that have somehow survived through the editions, even though they only have 1-4 hit points.  It’s probably because there are so many of them… and that makes it nearly impossible to kill them all off. Just when you think you have all 200 of the little lizard things wiped out, those last fifty or so scurry away to breed and live to fight another day.
+L32: This deep dive will be about the kobold development in history, lore and fighting techniques. Being cannon fodder hasn’t changed much for these guys, but the creature has transformed from being a complete pushover and compared to a goblin, to now being involved in the lore of Tiamat.
+L33: ### OD&D - Kobold
+L34: 
+L35: > Goblin/Kobold
+L36: > Number Appearing: 40-400
+L37: > Armor Class: 6/7
+L38: > Move in Inches: 6
+L39: > Hit Dice: 1- 1 1/2
+L40: > % in Lair: 50%
+L41: > Type or amount of Treasure: 1-6 G.P. ea.
+L42: Even though the kobold was one of the original creatures in D&D, it didn't even merit a unique description of itself, as it was described as the weaker cousin to the goblin. This is pretty pathetic considering how weak the goblin was. And we all know that calling someone a goblin is extremely rude. Not only is this a slight against the majestic kobold, this is also a personal attack against Dump Stat.
+L43: We here at Dump Stat, at least Stephen, thinks they are the greatest creature to ever spring to life on the pages of the monster manual… Chris has other opinions.
+L44: Like many of the monsters in OD&D, information is pretty sparse. It is worth noticing that the number appearing is 40-400.  Can you say pack tactics anyone? Kobolds on their own, or in small groups, will run or be quickly slaughtered by even 1st level adventurers. Forty kobolds… well that’s another story altogether, though the fact that the 【5†barbarian gets a horde】 at higher levels means that even 400 kobolds aren’t much of an issue.
+L45: Information on the kobold is pretty limited in OD&D, but that is not uncommon in the original version.
+L46: What little information we have on them was released in the 【6†White Box (1974)†en.wikipedia.org】. They are listed as a Chaos monster and the DM was told to treat them as a goblin… but weaker. Not a bright day for the Kobold back then, which is pry for the best since they took a -1 to their attacks in daylight.
+L47: ### AD&D 1e - Kobold
+L48: 
+L49: Before we begin… I would like to address a horrible slight that the Kobolds experienced in 1e, and I’m not talking about the fact that they look like weird dog/rat/reptile creatures. It’s that the 1e Monster Manual says: It is possible that goblins are distantly related to kobolds. Is there no end to the suffering the awesome kobold must endure? Anyway, here are the stats:
+L50: > Frequency: Uncommon
+L51: > No. Appearing: 40-400
+L52: > Armor Class: 7
+L53: > Move: 6"
+L54: > Hit Dice: 1-4 hit points
+L55: > % in Lair: 40%
+L56: > Treasure Type: Individuals J, O, Q (x5) in lair
+L57: > No. of Attacks: 1
+L58: > Damage/Attack: 1-4 or by weapon
+L59: > Special Attacks: Nil
+L60: > Special Defenses: Nil
+L61: > Magic resistance: Nil
+L62: > Intelligence: Average (low)
+L63: > Alignment: Lawful Evil
+L64: > Size: S (3' tall)
+L65: > Psionic Ability: Nil
+L66: > Attack/Defense modes: Nil
+L67: 
+L68: 【7†Image: Monster Manual, 1977 TSR, Inc.†images.squarespace-cdn.com】
+L69: Monster Manual, 1977 TSR, Inc.
+L70: So now we get a little more information on these little bastards. The Kobold starts to get fleshed out a little more, but you have to hunt for some of the information. They are broken into tribes, and the powerful tribes rule with an iron hand and force the weaker tribes to work for them. Since they hate bright light, they are usually found in the deep dark forest or in underground lairs. They are little creatures filled with hate, and love to kill and torture.  It is made very clear that they hate gnomes.
+L71: They will attack them on sight. Based on some of the sparse lore, they have been at war with the gnomes for a long time.
+L72: The root cause of this hatred comes from a conflict between the Kobold god Kurtulmak and the Gnome god Garl Glittergold (Deities & Demigods, pg. 109-110). There is a one line mentioning of Glittergold collapsing the Kurtulmak’s cavern in his description. It’s a one line explanation that leaves a lot to be desired, but we know a kernel of the lore behind why they hate each other. So, if your party has a gnome in it, be prepared to be attacked.
+L73: Remember those 40-400 kobolds? That number per encounter hasn’t changed, but now we have them fleshed out a bit more. They have the option to wield a variety of weapons (a chart is given in the AD&D MM, pg. 57) and will be led by a leader and his two guards. These three will have max hit points of 4, an AC of 6 and do 1-6 points of damage.
+L74: If you find their lair, we are talking 200-400 kobolds milling about with their 30-300 eggs - yes, kobolds are hatched. Leading this mob of Kobolds is the Chieftain, who interestingly enough gets no stats in the Monster Manual, many more guards and a 65% chance that there will be pets/mounts there that will also fight, either 2-5 wild boars, or 1-4 giant weasels.
+L75: I know that many of you are thinking that one or two well placed fireballs could wipe out most of the threat and the rest would flee. You are probably right. We know that kobolds aren’t the smartest of creatures, but that doesn’t mean they are completely stupid and don’t know how to fight and survive.
+L76: It is noted under the Kurtulmak description that he taught the kobolds the ways of mining, ambushing and looting.  I can envision  roaming groups of kobolds, laying in wait for unsuspecting adventures, striking quick, then fleeing to regroup if the battle turns against them. This is widely popularized in 【8†Tucker’s Kobolds†media.wizards.com】, a tale of brave Kobolds protecting their lair from high level adventurers to great effect.
+L77: Kobolds eventually become a playable race in 1989 thanks to Joseph Clay in Dragon #141. I have one last, final note about these 1e Kobolds… they can live up to 135 years. For such weak little guys, they sure do cling to life pretty hard.
+L78: ### 2e - Kobold
+L79: > Climate/Terrain: Any land
+L80: > Frequency: Uncommon
+L81: > Organization: Tribe
+L82: > Activity Cycle: Night
+L83: > Diet: Omnivore
+L84: > Intelligence: Average (8-10)
+L85: > Treasure J,O (Qx5)
+L86: > Alignment: Lawful Evil
+L87: > No. Appearing: 5-20 (5d4)
+L88: > Armor Class: 7 (10)
+L89: > Movement: 6
+L90: > Hit Dice: 1/2 (1-4 HP)
+L91: > THAC0: 20
+L92: > No. of Attacks: 1
+L93: > Damage/Attack: 1-4 or 1-6 (by weapon)
+L94: > Special Attacks: Nil
+L95: > Special Defenses: Nil
+L96: > Magic Resistance: Nil
+L97: > Size: S (3' tall)
+L98: > Morale: Average (8-10)
+L99: > XP Value: 7
+L100: > Chiefs/Guards 15
+L101: And the information on the kobold continues to get more developed.  The opening description of the kobold in 2e goes into some depth:
+L102: > “Kobolds are a cowardly, sadistic race of short humanoids that vigorously contest the human and demi-human races for living space and food. They especially dislike gnomes and attack them on sight.
+L103: >
+L104: > Barely clearing 3 feet in height, kobolds have scaly hides that range from dark, rusty brown to a rusty black. They smell of damp dogs and stagnant water. Their eyes glow like a bright red spark and they have two small horns ranging from tan to white. Because of the kobolds’ fondness for wearing raggedy garb of red and orange, their non-prehensile rat-like tails, and their language (which sounds like small dogs yapping), these fell creatures are often not taken seriously.
+L105: This is often a fatal mistake, for what they lack in size and strength they make up in ferocity and tenacity.”
+L106: 【9†Image: Monstrous Compendium 1, 1989 TSR, Inc.†images.squarespace-cdn.com】
+L107: 
+L108: Monstrous Compendium 1, 1989 TSR, Inc.
+L109: I love it. The detail that was put into making them look and feel like little evil creatures is fantastic, and the last line starts to clearly state how badly a pack of kobolds can fuck up your day. No longer should we view the kobold as a tiny little rodent that will run at the first sign of a fight (unless it’s a gnome of course), but an intelligent tribe of evil little bastards that shouldn’t be underestimated. Even if they look like they got their picture swapped for hideous goblins.
+L110: The 2e Monstrous Manual goes into depth about combat for each monster and the kobold is no exception.  They now have guerrilla tactics available to them when they fight. Smartly, kobolds will attack at a distance whenever possible, as they can now use javelins and spears. When the kobolds have overwhelming numbers on an enemy, they will attack in waves.
+L111: I would venture to say that over the years of fighting and the knowledge that kobolds are naturally wary of all spell casters, they would not group tightly together when swarming a party.  I bet that they have learned that those pesky AoE spells hurt… a lot.
+L112: And we get even more detail on what happens when the party stumbles into the kobold lair.  Along with the same information we had in 1e, we get an approximate number of guards (5-20 or 5d4), improved stats for the chieftain and his guards (AC 5, HP 7 and increased damage to 1-8), and the possibility of shaman(s) being present, giving the tribe some basic spell casting at their disposal.
+L113: Again, it’s not like a kobold with 4 HP is scary, but when there are 400 of them with their leader, his bodyguards and a couple Wild Boars… well, there is a certain quality in quantity.
+L114: 【10†Image: Monstrous Manual, 1993 TSR Inc.†images.squarespace-cdn.com】
+L115: 
+L116: Monstrous Manual, 1993 TSR Inc.
+L117: We are also given a description of how kobolds love traps.
+L118: This fits in perfectly with everything we have learned about the little rat… dog… things… They seem like the type of creature that would have you fall into a pit of spikes, and kick you while you're impaled.  The Monstrous Manual states that they like to set up pits, crossbows and mechanical traps.  To us, this gives the sense that the kobolds are more intelligent than their earlier brethren, as even simple mechanical traps require an average level intelligence.
+L119: To add to the evil flavor of the kobold, they will even have murder holes close by to watch from and then they will pour flaming oil, shoot arrows or even drop poisonous insects on the victims of their traps.  Who the hell would think of dropping a tarantula on someone stuck in a pit, already skewered by a spike?
+L120: Kobolds, that’s who.
+L121: ### 3.5e - Kobold
+L122: > Kobold, 1st-Level Warrior
+L123: > Size/Type: Small Humanoid (Reptilian)
+L124: > Hit Dice: 1d8 (4 hp)
+L125: > Initiative: +1
+L126: > Speed: 30 ft. (6 squares)
+L127: > Armor Class: 15 (+1 size, +1 Dex, +1 natural, +2 leather), touch 12, flat-footed 14
+L128: > Base Attack/Grapple: +1/-4
+L129: > Attack: Spear +1 melee (1d6-1/×3) or sling +3 ranged (1d3-1)
+L130: > Full Attack: Spear +1 melee (1d6-1/×3) or sling +3 ranged (1d3-1)
+L131: > Space/Reach: 5 ft./5 ft.
+L132: > Special Attacks: —
+L133: > Special Qualities: Darkvision 60 ft., light sensitivity
+L134: > Saves: Fort +2, Ref +1, Will -1
+L135: > Abilities: Str 9, Dex 13, Con 10, Int 10, Wis 9, Cha 8
+L136: > Skills: Craft (trapmaking) +2, Hide +6, Listen +2, Move Silently +2, Profession (miner) +2, Search +2, Spot +2
+L137: > Feats: Alertness
+L138: > Environment: Temperate forests
+L139: > Organization: Gang (4-9), band (10-100 plus 100% noncombatants plus 1 3rd-level sergeant per 20 adults and 1 leader of 4th-6th level), warband (10-24 plus 2-4 dire weasels), tribe (40-400 plus 1 3rd-level sergeant per 20 adults, 1 or 2 lieutenants of 4th or 5th level, 1 leader of 6th-8th level, and 5-8 dire weasels)
+L140: > Challenge Rating: ¼
+L141: > Treasure: Standard
+L142: > Alignment: Usually lawful evil
+L143: > Advancement: By character class
+L144: > Level Adjustment: +0
+L145: 【11†Image: 3e Monster Manual, 2000 WotC 3.5e Monster Manual, 2003 WotC†images.squarespace-cdn.com】
+L146: 
+L147: 3e Monster Manual, 2000 WotC
+L148: 3.5e Monster Manual, 2003 WotC
+L149: 3e gives the kobold some buffs that, while not making them much of a threat when there are only 5-10, makes them much more interesting when you run into a band of 50 kobolds.  They now have an average of 4 HP instead of 2, and can each have a maximum of 8 if the DM so wishes.  That’s a pretty big increase for what amounts to fodder. I get that a party of five 4th levels character can still defeat them, but when they attack in large numbers, you better have those AoE spells ready.
+L150: The pesky little lizards also get a nice buff to their AC.  An AC15 makes them harder to hit than in previous editions. Though, once you get past level 5 you’re probably only going to miss on a 1. The real threat is for lower level characters without magic weapons and limited spells, they will need to think out their tactics very carefully when they are being attacked by a warband of kobolds. If one character gets surrounded by 5 or 6 kobolds, it could result in death in just a round.
+L151: We like the new organization breakdown; since the kobold are listed as 1st level warriors, the DM gets valuable information just glancing at the top of their stat block. No rummaging around stat blocks trying to figure out when you are supposed to use this creature. It’s a nice quality of life change, and one that all DMs appreciate. Our stats are also better starting to mirror how things are done in 5e, and makes altering monsters from past editions to 5e a lot easier.
+L152: These little guys were released in the first Monster Manual and are still at war with the Gnomes. Interestingly, the Gnomes have a bit of text that states that they try to not kill their enemies… unless they are kobolds. Which is pretty rude seeing how it is the Gnomes’ fault for this hate anyways. Visually, our kobolds are looking more reptile like than a dog, which is a huge relief, but the Monster Manual makes mention that they speak Draconic like a yapping dog… when will this injustice ever end?
+L153: More of these guys were released in Unearthed Arcana (2004): the Aquatic, Arctic, Desert, Earth & Jungle kobold with slight reflavoring and adjusted stats.
+L154: ### 4e - Kobold
+L155: > Kobold Minion - Level 1 Minion
+L156: > Small natural humanoid, XP 25
+L157: > Initiative +3  / Senses Perception +1, darkvision
+L158: > HP A minion dies when hit by an attack that deals damage
+L159: > AC 15; Fortitude 11, Reflex 13, Will 11; see also trap sense
+L160: > Speed 6
+L161: > Spear (standard; at-will) • Weapon +5 vs. AC; 2 damage.
+L162: > Spear (standard; at-will) • Weapon Range 10/20; +5 vs. AC; 2 damage.
+L163: > Shifty (minor, at-will) The kobold shifts 1 square as a minor action.
+L164: > Trap Sense The kobold gains a +2 bonus to all defenses against traps.
+L165: > Alignment Evil  / Languages Draconic
+L166: > Skills Stealth +5, Thievery +5
+L167: > Str 8 (-1)  Dex 16 (+3)  Wis 12 (+1)  Con 12 (+1)  Int 9 (-1)  Cha 10 (+0)
+L168: > Equipment hide armor, light shield, 3 spears
+L169: Our kobolds have grown into… minions! This means death the moment someone sneezes a bit too hard around them. While I know that that is a bit of an unfair characterization when they had several different versions of kobold, it still stands that the kobold really and truly is just a minion in any game. Very few kobolds are going to be much of a challenge unless you get 40 of them in a room together, and even then… one 【12†fireball】 and they all go poof.
+L170: 【13†Image: Monster Manual, 2008 WotC†images.squarespace-cdn.com】
+L171: 
+L172: Monster Manual, 2008 WotC
+L173: In the Monster Manual, we only get but a small chunk of information, but now they resemble the dragons they now revere and worship, and if the dragon pays them enough attention, the dragon will lead these little cowards. They are sneaky and love their traps, and if they fail leading adventurers into a trap they will sneak up and attack them in huge numbers. In the Monster Manual they detail several different kobolds for your group of unfortunate adventurers to be ambushed by:
+L174: Kobold Skirmisher, Level 1 Skirmisher - 27 HP
+L175: A mean kobold built for close fighting with their Mob Attacks, +1 to attack rolls for each kobold adjacent to their target, and their ability to shift around their opponents allows them to move about the battlefield causing havoc. When the going gets too tough, they’ll run away through trap-leaden tunnels.
+L176: Kobold Slinger, Level 1 Artillery - 24 HP
+L177: Ranged attacks get deadly in the hands of these badasses. They have a Special Attack where they can launch specialized ammunition that can immobilize, inflict fire damage or cause a penalty to attack rolls.
+L178: Kobold Dragonshield, Level 2 Soldier - 36 HP
+L179: The first kobold with a decent AC of 18 and a nice boost to their HP. They not only get Mob Attacks, but whenever their enemy shifts around them, they can immediately shift with their enemy. It’s pretty impressive for these little guys to be following you around the battlefield when all you want to do is get away. They also get resistance to a specific damage type based on the dragon they serve, i.e. blue dragon gives lightning resistance.
+L180: Kobold Wyrmpriest, Level 3 Artillery (Leader) - 36 HP
+L181: Our first kobold that can truly be feared with it’s magical attack, healing abilities and even a dragon breath attack. These guys are no joke, and they are happy to remind you of that when they shoot their breath attack that deals 1d10 + 3 of any type of damage that the dragon they revere is.
+L182: Kobold Slyblade, Level 4 Lurker - 42 HP
+L183: The final kobold in the Monster Manual, and he is certainly the last kobold you want to run into. When they have minion kobolds about, they can use their Sly Dodge to let a minion kobold take that damage for them. This kills the minion, but leaves the Slyblade free of damage, he then gets to go in and start delivering damage. Sneaky little dragon.
+L184: The 4e Kobolds are pretty awesome, and don’t forget that these guys may have a dragon as their leader, so once you’re done getting blasted by a kobold fire breath, you are already warmed up for the real thing.
+L185: ### 5e - Kobold
+L186: > Kobold / Small humanoid (kobold), lawful evil
+L187: > Armor Class 12 / Hit Points 5 (2d6 - 2) / Speed 30 ft.
+L188: > STR 7 (-2) | DEX 15 (+2) | CON 9 (-1) | INT 8 (-1) | WIS 7 (-2) | CHA 8 (-1)
+L189: > Senses darkvision 60 ft., passive Perception 8 / Languages Common, Draconic
+L190: > Challenge 1/8 (25 XP)
+L191: > Sunlight Sensitivity. While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.
+L192: > Pack Tactics. The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally isn't incapacitated.
+L193: > Dagger. Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.
+L194: > Sling. Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage.
+L195: So now we come to the latest incarnation of the mighty kobold. While it is very much like its predecessor, a small little weakling, it has several things that help it shine. Mostly its Pack Tactics ability that gives them a greater chance of hitting their targets. Though, they should stay out of the light as sunlight is not their friend.
+L196: 
+L197: 【14†Image: Monster Manual, 2014 WotC†images.squarespace-cdn.com】
+L198: 
+L199: Monster Manual, 2014 WotC
+L200: The kobold’s lore now gets a major upgrade from previous versions. Kurtulmak is still their primary god, but it turns out good old Kurtulmak was actually a vassal of Tiamat. As the legend goes, the sneaky little bastard Garl Glittergold managed to steal a small trinket from Tiamat’s hoard. Rightfully pissed off, Tiamat sent Kurtulmak to retrieve the item from Garl Glittergold. While still vague, lore has it that Garl pulled a trick on poor Kurtulmark and trapped him underground for all eternity.
+L201: Kobolds still worship their trapped god, with kobold zealots determined to find and release Kurtulmak from his underground prison. If that was ever to happen, I’d hate to be a gnome… which isn’t to say I’d ever like being a gnome in the first place.
+L202: Left out of the 5e stat block is the number of kobolds appearing.  I know 5e doesn’t include that in the monster descriptions, but I do miss that from previous editions. What it does tell you is that kobolds have pack tactics and that is a huge advantage to the little bastards. If six kobolds are all around you, each one would get advantage. Add the fact that they get +4 to hit and suddenly you may have a problem.
+L203: A dagger won’t do that much damage but six daggers will, especially if you are a lower level.
+L204: And to make matters even worse, fifteen kobolds come out of the forest and surround your party of 5.  Three per player may not seem like to much of a problem. Of course if you have gnome, it may be 15 versus 1, but that’s another matter. The kobolds split up and 5 go after the wizard, 5 after the rogue (they think he is a little trickster and they hate pranks, remember?) Now the other 5 split up amongst three other party members.
+L205: If the wizard can get out or get assistance it isn’t too bad, right?  Then out of the woods come five sling stones plummeting the poor wizard, because hiding in the woods are the ranged reinforcements, who get the same bonuses with their slings as their brethren attacking with daggers. Those other five little bastards could then give the melee attackers cover to escape if they started to get overwhelmed.  Or they could come out of the forest to help pick your corpses clean.
+L206: These little guys, while still pretty weak, really benefit when hanging out with their own and really only attack when they have superiority in numbers.
+L207: A nice addition to the kobolds, are the Winged Kobold.  They are also known as Urds, and they have appeared as far back as 2e, but they are now given their own stats block and are described as distant relatives of the kobold. Plus, instead of being viewed as the sickly second cousins to the kobolds, they are now part of the mighty kobold race, and their wings are gifts from Tiamat herself.
+L208: The kobolds continue their expansion into 5e with Volo’s Guide to Monsters which gives players the ability to play as one, as well as giving information about the lairs of kobolds and just how tricky they can be with their traps.
+L209: And that wraps up the kobold. The once dog/rat creatures compared to weak goblins are now standing on their own feet, or wings, as worshippers of dragons and fierce warriors… so long as you get them in a pack. Otherwise, they’ll run away behind some traps.
+L210: Header Art Credit: WotC - Volo’s Guide to Monsters, 2016
+L211: ## Stay up to date on all Deep Dives & Rewind posts!
+L212: 
+L213: We will only email you every other week when we release a Deep Dive or Rewind post!
+L214: 
+L215: Email Address [Input: Email Address]
+L216: 
+L217: Sign Up
+L218: 
+L219: We respect your privacy and promise to only email you for things you want.
+L220: 
+L221: 【0†Dump Stat】
+L222: 
+L223: 【1†Deep Dive】
+L224: 
+L225: 【15†kobold】, 【16†lore】, 【17†history】, 【18†dnd】, 【19†dungeons and dragons】, 【20†Dungeons & Dragons】, 【21†urd】, 【22†1e】, 【23†2e】, 【24†3e】, 【25†3.5e】, 【26†4e】, 【27†5e】, 【28†od&d】
+L226: 
+L227: 【0†Dump Stat】
+L228: 
+L229: Show 9 comments
+L230: 【0†Dump Stat】
+L231: ### Bring Your City To Life!
+L232: 
+L233: Featuring over 100 city-themed NPCs compatible with the 2024 5e ruleset, this sourcebook covers the full gamut of people you’ll find within the city.
+L234: 
+L235: 【29†Stock Your City Now】
+L236: 
+L237: * * *
+L238: ## Our Latest Articles
+L239: 
+L240: Deep Dives
+L241: 
+L242: 【30†Deep Dive - The Changeling】
+L243: 
+L244: Are they a child swapped at birth or an everchanging shapeshifter who acts as spies and assassins? Join us as we look at the Changeling.
+L245: 
+L246: 【30†Read more →】
+L247: 
+L248: The GM Is Always Right
+L249: 
+L250: 【31†How Clank! Teaches You to Build Better Dungeons】
+L251: 
+L252: Do you enjoy the boardgame Clank!? Here are 3 lessons to learn about building fun and exciting dungeons.
+L253: 
+L254: 【31†Read more →】
+L255: 
+L256: A Player's Perspective
+L257: 
+L258: 【32†Adventurer's Guide to the Planar Travel - A Magic Item】
+L259: With the Adventurer’s Guide to Planar Travel, you can travel the cosmos with confidence and possibly go mad in the process.
+L260: 
+L261: 【32†Read more →】
+L262: 
+L263: 【33†Tool Craft - PDF】
+L264: 
+L265: $20.00
+L266: #### Tool Craft is your guide for making tools, kits, and supplies useful in your 5th edition campaign.
+L267: 
+L268: Game Masters and players alike will discover a hoard of new magic items, recipes for crafting powerful equipment, and the tools every adventurer needs to survive anywhere, from the darkest dungeons to the most dangerous jungles.
+L269: Within this 164-page tome are detailed rules for 40 tools, kits, and supplies. From Alchemist’s Supplies to Wandmaker’s Tools, you’ll learn how to craft a potion of healing, bottle powerful elixirs, build a battle wand, or construct a palace to rule your realm.
+L270: 
+L271: Tool Craft is to be used with the 5th edition of the world’s largest role-playing game.
+L272: ### 【34†Tool Craft - Hardcove or Softcover】
+L273: 
+L274: ### 【35†Roll20 VTT†marketplace.roll20.net】
+L275: 
+L276: 【35†Get this book on Roll20†marketplace.roll20.net】!
+L277: 
+L278: Add to cart
+L279: 
+L280: * * *
+L281: 
+L282: * * *
+L283: ## Join the Dump Stat Mailing List!
+L284: 
+L285: Once a week on Saturday we will send out a single email with the latest posts from Dump Stat Adventures!
+L286: 
+L287: Email Address [Input: Email Address]
+L288: 
+L289: Sign Up
+L290: 
+L291: We respect your privacy and will only send one email on Saturday with our posts from the last week. You can unsubscribe at any time!
+L292: 
+L293: We have sent you a confirmation email. To join our mailing list, you must confirm your subscription.
+L294: 
+L295: Thank you!
+L296: -Chris & Stephen
+L297: 
+L298: * * *
+L299: 【36†Apr 4 Deep Dive - The Mimic】 【37†Mar 7 Rewind - Cursed Magic Items】
+L300: 
+L301: 【38†0】
+
