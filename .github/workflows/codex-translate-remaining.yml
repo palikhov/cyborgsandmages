@@ -53,12 +53,6 @@ jobs:
               "url": "https://acoup.blog/2019/08/29/collections-this-isnt-sparta-part-iii-spartan-women/",
               "selector": ".entry-content",
               "images": [f"/images/acoup-this-isnt-sparta-part-iii-spartan-women-{i}.{('jpg' if i in (4,5,6,7,10) else 'png')}" for i in range(1,12)]
-            },
-            {
-              "slug": "alexandrian-eternal-lies-severn-valley",
-              "url": "https://thealexandrian.net/wordpress/37389/roleplaying-games/eternal-lies-severn-valley",
-              "selector": ".entry-content, .post-content, article",
-              "images": [f"/images/alexandrian-eternal-lies-severn-valley-{i}.jpg" for i in range(1,5)]
             }
           ]
 
