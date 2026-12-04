@@ -124,11 +124,25 @@ jobs:
                   for attr in ("srcset","data-src","data-orig-file","data-large-file","data-medium-file"):
                       im.attrs.pop(attr, None)
                   used += 1
+              # Batch adjacent blocks to keep the number of translation requests low.
               translated = []
+              batch = ""
               for child in list(root.children):
-                  if isinstance(child, Tag):
-                      translated.append(translate_html(str(child)))
-                      time.sleep(.15)
+                  if not isinstance(child, Tag):
+                      continue
+                  piece = str(child)
+                  if batch and len(batch) + len(piece) > 3400:
+                      translated.append(translate_html(batch))
+                      batch = ""
+                  if len(piece) > 3400:
+                      if batch:
+                          translated.append(translate_html(batch))
+                          batch = ""
+                      translated.append(translate_html(piece))
+                  else:
+                      batch += "\n" + piece
+              if batch:
+                  translated.append(translate_html(batch))
               body_html = "\n".join(translated)
               markdown = md(body_html, heading_style="ATX", bullets="-").strip()
               markdown = re.sub(r"\n{3,}", "\n\n", markdown)
