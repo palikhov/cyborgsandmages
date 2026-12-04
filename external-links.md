@@ -6927,14 +6927,6 @@
 
 - `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
 
-## <https://thealexandrian.net/wordpress/40424/roleplaying-games/blades-in-the-dark-progress-clocks>
-
-- `src/content/posts/translations/alexandrian-failure-for-the-beginning-gm.mdx`
-- `src/content/posts/translations/alexandrian-gming-on-a-time-limit.mdx`
-- `src/content/posts/translations/alexandrian-node-based-design-prepping-plot.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-beginning-act-ii.mdx`
-- `src/content/posts/translations/alexandrian-storm-kings-remix-part-5d-making-alliances.mdx`
-
 ## <https://thealexandrian.net/wordpress/40459/roleplaying-games/random-gm-tip-learning-a-new-rpg>
 
 - `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
@@ -10272,6 +10264,10 @@
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
 
+## <https://www.amazon.com/Blades-Dark-John-Harper/dp/1613171323>
+
+- `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
+
 ## <https://www.amazon.com/Sparta-Ultimate-Warriors-Everything-Civilization-ebook/dp/B01F4JXA76>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
@@ -12062,6 +12058,10 @@
 ## <https://www.thealexandrian.net/creations/advanced-rules/stat-block-ogl.html>
 
 - `src/content/posts/translations/alexandrian-revised-3-5-stat-blocks.mdx`
+
+## <https://www.thealexandrian.net/creations/bladesinthedark/progress-clocks-alexandrian.zip>
+
+- `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
 ## <https://www.thealexandrian.net/creations/talesfromthetable/khunbaral.html>
 
