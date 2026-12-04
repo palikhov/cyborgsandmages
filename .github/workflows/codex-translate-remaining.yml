@@ -157,4 +157,5 @@ jobs:
           git config user.email codex-asset-fetch@users.noreply.github.com
           git add tmp/translated-remaining
           git commit -m "Prepare remaining translated article drafts"
+          git pull --rebase origin codex-asset-fetch-20261204
           git push origin HEAD:codex-asset-fetch-20261204
