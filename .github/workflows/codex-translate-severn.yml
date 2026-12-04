@@ -1,0 +1,63 @@
+name: Codex translate Severn Valley
+
+on:
+  push:
+    paths:
+      - '.github/workflows/codex-translate-severn.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex-asset-fetch-20261204
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Translate cached source
+        run: |
+          cat > /tmp/severn.py <<'PY'
+          import json, re, time
+          from pathlib import Path
+          import requests
+          source = Path("tmp/severn-source.md").read_text(encoding="utf-8")
+          session = requests.Session()
+          session.headers["User-Agent"] = "Mozilla/5.0 Codex article localization"
+          def tr(text):
+              for attempt in range(7):
+                  r = session.post("https://translate.googleapis.com/translate_a/single",
+                      params={"client":"gtx","sl":"en","tl":"ru","dt":"t"}, data={"q":text}, timeout=60)
+                  if r.status_code == 200:
+                      return "".join(x[0] for x in r.json()[0] if x and x[0])
+                  time.sleep(2 + attempt * 2)
+              r.raise_for_status()
+          paras = source.split("\n\n")
+          batches, cur = [], ""
+          for p in paras:
+              piece = p + "\n\n"
+              if cur and len(cur) + len(piece) > 3300:
+                  batches.append(cur); cur = ""
+              cur += piece
+          if cur: batches.append(cur)
+          translated = "\n".join(tr(x) for x in batches)
+          translated = translated.replace("[IMAGE_CHURCH]", "![Церковь на Хай-стрит](/images/alexandrian-eternal-lies-severn-valley-2.jpg)")
+          translated = translated.replace("[IMAGE_BRICHESTER]", "![Бричестер](/images/alexandrian-eternal-lies-severn-valley-3.jpg)")
+          payload = {"url":"https://thealexandrian.net/wordpress/37389/roleplaying-games/eternal-lies-severn-valley","title_original":"Eternal Lies – Severn Valley","title_ru":"Eternal Lies: долина Северна","images_expected":4,"images_used":3,"markdown":translated.strip()}
+          out=Path("tmp/translated-remaining"); out.mkdir(parents=True,exist_ok=True)
+          (out/"alexandrian-eternal-lies-severn-valley.json").write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
+          PY
+          python /tmp/severn.py
+      - name: Commit translated draft
+        run: |
+          git config user.name codex-asset-fetch
+          git config user.email codex-asset-fetch@users.noreply.github.com
+          git add tmp/translated-remaining/alexandrian-eternal-lies-severn-valley.json
+          git commit -m "Prepare Severn Valley translated draft"
+          git pull --rebase origin codex-asset-fetch-20261204
+          git push origin HEAD:codex-asset-fetch-20261204
