@@ -1,0 +1,152 @@
+name: Codex translate remaining articles
+
+on:
+  push:
+    paths:
+      - '.github/workflows/codex-translate-remaining.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex-asset-fetch-20261204
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 markdownify
+      - name: Fetch, translate, and preserve article structure
+        run: |
+          cat > /tmp/translate.py <<'PY'
+          import json, re, time
+          from pathlib import Path
+          import requests
+          from bs4 import BeautifulSoup, Tag
+          from markdownify import markdownify as md
+
+          jobs = [
+            {
+              "slug": "acoup-this-isnt-sparta-part-vii-spartan-ends",
+              "url": "https://acoup.blog/2019/09/27/collections-this-isnt-sparta-part-vii-spartan-ends/",
+              "selector": ".entry-content",
+              "images": [f"/images/acoup-this-isnt-sparta-part-vii-spartan-ends-{i}.{('jpg' if i == 7 else 'png')}" for i in range(1,8)]
+            },
+            {
+              "slug": "acoup-that-dothraki-horde-part-iv-screamers-and-howlers",
+              "url": "https://acoup.blog/2021/01/08/collections-that-dothraki-horde-part-iv-screamers-and-howlers/",
+              "selector": ".entry-content",
+              "images": [f"/images/acoup-that-dothraki-horde-part-iv-{i}.{('png' if i in (9,11,13,14) else 'jpg')}" for i in range(1,16)]
+            },
+            {
+              "slug": "acoup-this-isnt-sparta-part-ii-spartan-equality",
+              "url": "https://acoup.blog/2019/08/23/collections-this-isnt-sparta-part-ii-spartan-equality/",
+              "selector": ".entry-content",
+              "images": [f"/images/acoup-this-isnt-sparta-part-ii-spartan-equality-{i}.{('jpg' if i in (4,8) else 'png')}" for i in range(1,14)]
+            },
+            {
+              "slug": "acoup-this-isnt-sparta-part-iii-spartan-women",
+              "url": "https://acoup.blog/2019/08/29/collections-this-isnt-sparta-part-iii-spartan-women/",
+              "selector": ".entry-content",
+              "images": [f"/images/acoup-this-isnt-sparta-part-iii-spartan-women-{i}.{('jpg' if i in (4,5,6,7,10) else 'png')}" for i in range(1,12)]
+            },
+            {
+              "slug": "alexandrian-eternal-lies-severn-valley",
+              "url": "https://thealexandrian.net/wordpress/37389/roleplaying-games/eternal-lies-severn-valley",
+              "selector": ".entry-content, .post-content, article",
+              "images": [f"/images/alexandrian-eternal-lies-severn-valley-{i}.jpg" for i in range(1,5)]
+            }
+          ]
+
+          session = requests.Session()
+          session.headers["User-Agent"] = "Mozilla/5.0 Codex article localization"
+
+          def translate_text(text):
+              if not text or not re.search(r"[A-Za-z]", text):
+                  return text
+              for attempt in range(7):
+                  try:
+                      r = session.post(
+                          "https://translate.googleapis.com/translate_a/single",
+                          params={"client":"gtx","sl":"en","tl":"ru","dt":"t"},
+                          data={"q": text},
+                          timeout=60,
+                      )
+                      r.raise_for_status()
+                      data = r.json()
+                      return "".join(x[0] for x in data[0] if x and x[0])
+                  except Exception:
+                      if attempt == 6: raise
+                      time.sleep(2 + attempt * 2)
+
+          def translate_html(fragment):
+              if len(fragment) <= 4200:
+                  return translate_text(fragment)
+              soup = BeautifulSoup(fragment, "html.parser")
+              for node in soup.find_all(string=True):
+                  raw = str(node)
+                  if re.search(r"[A-Za-z]", raw):
+                      chunks = [raw[i:i+3500] for i in range(0,len(raw),3500)]
+                      node.replace_with("".join(translate_text(x) for x in chunks))
+              return str(soup)
+
+          out = Path("tmp/translated-remaining")
+          out.mkdir(parents=True, exist_ok=True)
+          for job in jobs:
+              html = session.get(job["url"], timeout=60).text
+              soup = BeautifulSoup(html, "html.parser")
+              title = (soup.select_one("h1.entry-title") or soup.select_one("h1"))
+              root = soup.select_one(job["selector"])
+              if root is None:
+                  raise RuntimeError(f"No article body: {job['url']}")
+              for bad in root.select("script,style,noscript,.sharedaddy,.jp-relatedposts,.sd-sharing-enabled,.wpcnt,.code-block,.post-likes-widget,.sharedaddy"):
+                  bad.decompose()
+              # Drop WordPress subscription/footer material when it slipped inside entry-content.
+              for node in list(root.find_all(["h2","h3","p"])):
+                  txt = node.get_text(" ", strip=True)
+                  if txt.startswith(("Published by ", "Like this:", "Share this:", "Support A Collection of Unmitigated Pedantry")):
+                      for later in list(node.find_all_next()):
+                          if later is not node and root in later.parents:
+                              later.decompose()
+                      node.decompose()
+                      break
+              imgs = root.find_all("img")
+              used = 0
+              for im in imgs:
+                  if used >= len(job["images"]):
+                      im.decompose()
+                      continue
+                  im["src"] = job["images"][used]
+                  for attr in ("srcset","data-src","data-orig-file","data-large-file","data-medium-file"):
+                      im.attrs.pop(attr, None)
+                  used += 1
+              translated = []
+              for child in list(root.children):
+                  if isinstance(child, Tag):
+                      translated.append(translate_html(str(child)))
+                      time.sleep(.15)
+              body_html = "\n".join(translated)
+              markdown = md(body_html, heading_style="ATX", bullets="-").strip()
+              markdown = re.sub(r"\n{3,}", "\n\n", markdown)
+              payload = {
+                  "url": job["url"],
+                  "title_original": title.get_text(" ", strip=True) if title else job["slug"],
+                  "title_ru": translate_text(title.get_text(" ", strip=True)) if title else job["slug"],
+                  "images_expected": len(job["images"]),
+                  "images_used": used,
+                  "markdown": markdown,
+              }
+              (out / f"{job['slug']}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+          PY
+          python /tmp/translate.py
+      - name: Commit translated drafts
+        run: |
+          git config user.name codex-asset-fetch
+          git config user.email codex-asset-fetch@users.noreply.github.com
+          git add tmp/translated-remaining
+          git commit -m "Prepare remaining translated article drafts"
+          git push origin HEAD:codex-asset-fetch-20261204
