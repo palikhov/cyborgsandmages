@@ -803,12 +803,6 @@
 
 - `src/content/posts/translations/alexandrian-swap-notes-for-your-gm-screen.mdx`
 
-## <http://harbinger-of-doom.blogspot.com/2014/08/d-5th-edition-mastermind-roguish.html>
-
-- `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
-- `src/content/posts/translations/tribality-rogue-class-part-three.mdx`
-- `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
-
 ## <http://harbinger-of-doom.blogspot.com/2014/09/d-5e-royal-bloodline-sorcerous-origin.html>
 
 - `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
@@ -834,12 +828,6 @@
 
 - `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
 - `src/content/posts/translations/tribality-warlock-class-part-three.mdx`
-
-## <http://harbinger-of-doom.blogspot.com/2015/05/d-5e-divine-trickster-rogue-archetype.html>
-
-- `src/content/posts/translations/tribality-avenger-part-one-and-onlyish.mdx`
-- `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
-- `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
 
 ## <http://harbinger-of-doom.blogspot.com/2015/08/d-5e-demon-scarred-barbarian-path.html>
 
@@ -1139,6 +1127,10 @@
 ## <http://paleoplanet69529.yuku.com/topic/14119/202lb-yew-warbow?page=12>
 
 - `src/content/posts/translations/bookandsword-how-heavy-were-iron-age-bows-part-1.mdx`
+
+## <http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Agis*.html>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-v-spartan-government.mdx`
 
 ## <http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Lycurgus*.html>
 
@@ -3302,24 +3294,8 @@
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
-
-## <https://acoup.blog/2019/09/05/collections-this-isnt-sparta-part-iv-spartan-wealth>
-
-- `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
-
-## <https://acoup.blog/2019/09/12/collections-this-isnt-sparta-part-v-spartan-government>
-
-- `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-v-spartan-government.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
@@ -3349,13 +3325,6 @@
 
 ## <https://acoup.blog/2020/03/17/new-acquisitions-hoplite-style-disease-control-march-17-2020>
 
-- `src/content/posts/translations/acoup-universal-warrior-part-iia.mdx`
-
-## <https://acoup.blog/2020/03/20/collections-why-dont-we-use-chemical-weapons-anymore>
-
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-iii-host-of-saruman.mdx`
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-v-ladders-are-chaos.mdx`
-- `src/content/posts/translations/acoup-fortification-part-v-age-of-industrial-firepower.mdx`
 - `src/content/posts/translations/acoup-universal-warrior-part-iia.mdx`
 
 ## <https://acoup.blog/2020/03/27/a-trip-through-dhuoda-of-uzes-carolingian-values>
@@ -3526,6 +3495,8 @@
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-v-spartan-government.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
@@ -3759,6 +3730,10 @@
 
 - `src/content/posts/translations/coinsandscrolls-indulgences-and-clerical-services.mdx`
 
+## <https://books.google.ca/books?id=cwwAAAAAMBAJ&pg=PA12&source=gbs_toc_r&hl=en>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://books.google.com/books?id=xGwaCAAAQBAJ&pg=PA3&lpg=PA3&dq=ld50+48+feet&source=bl&ots=i04cd_BrOK&sig=AjzlZHftKsRAL1l-fBXTTDe8wz0&hl=en&sa=X&ved=0ahUKEwjYjuHAoIzLAhUUwWMKHZFCBMgQ6AEIMzAD>
 
 - `src/content/posts/translations/delta-falling-revisited.mdx`
@@ -3823,6 +3798,7 @@
 ## <https://chs.harvard.edu/CHS/article/display/5625.part-iii-structures-chapter-8-thomas-j-figueira-the-demography-of-the-spartan-helots>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
 
 ## <https://chs.harvard.edu/chapter/part-iii-structures-chapter-8-thomas-j-figueira-the-demography-of-the-spartan-helots>
 
@@ -3947,6 +3923,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-beginning-act-ii.mdx`
 
+## <https://commons.wikimedia.org/wiki/Category:Nuclear,_Biological,_Chemical_suits>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://commons.wikimedia.org/wiki/File:Barcelona_2016-275%2Ejpg>
 
 - `src/content/posts/translations/alexandrian-ptolus-simple-simulationist-tactics-half-across-the-river.mdx`
@@ -3966,6 +3946,10 @@
 ## <https://commons.wikimedia.org/wiki/File:Windmill_5243862712_4e732973c7_o%2Ejpg>
 
 - `src/content/posts/translations/alexandrian-ptolus-adventure-from-gear-management.mdx`
+
+## <https://comptroller.defense.gov/Portals/45/Documents/defbudget/fy2016/FY16_ITEF_J_Book.pdf>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://core20rpg.wordpress.com>
 
@@ -4629,6 +4613,18 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 
+## <https://en.wikipedia.org/wiki/9M730_Burevestnik>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/AN/SEQ-3_Laser_Weapon_System>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Able_Archer_83>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Ambergris>
 
 - `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
@@ -4637,25 +4633,61 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Barrel_bomb>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Battle_of_Cannae>
 
 - `src/content/posts/translations/alexandrian-ptolus-dynamic-terrain.mdx`
+
+## <https://en.wikipedia.org/wiki/Battle_of_Medina_Ridge>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Bertran_de_Born>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Bombing_of_Warsaw_in_World_War_II>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Brigandine>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Chemical_warfare>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Chemical_weapons_in_World_War_I>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Classical_Hollywood_cinema>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Convention_on_Cluster_Munitions>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Cuban_intervention_in_Angola>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Davy_Crockett_(nuclear_device)>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Defeat_in_detail>
 
 - `src/content/posts/translations/alexandrian-ptolus-battles-at-the-door.mdx`
+
+## <https://en.wikipedia.org/wiki/Einsatzgruppen>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Falcata>
 
@@ -4665,6 +4697,14 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-prepping-porphyry-house.mdx`
 
+## <https://en.wikipedia.org/wiki/Fuzzy_set>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Geneva_Protocol>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Gladius>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -4673,13 +4713,25 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Gulf_War>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Henry_the_Young_King>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/History_of_chemical_warfare>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Hugh_V_of_Lusignan>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
+
+## <https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Khopesh>
 
@@ -4701,6 +4753,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Lost_Generation>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
@@ -4712,6 +4768,10 @@
 ## <https://en.wikipedia.org/wiki/Master_Chief_(Halo)>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
+
+## <https://en.wikipedia.org/wiki/Median_lethal_dose>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Memorandum_of_understanding>
 
@@ -4737,9 +4797,25 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Mustard_gas>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Native_Americans_in_the_United_States>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/North_Yemen_Civil_War>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Nuclear_artillery>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Ottawa_Treaty>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Pankration>
 
@@ -4748,6 +4824,14 @@
 ## <https://en.wikipedia.org/wiki/Peloponnesian_War>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
+
+## <https://en.wikipedia.org/wiki/Railgun>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Second_Battle_of_Fallujah>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Sedlec_Ossuary>
 
@@ -4761,9 +4845,25 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Shell_Crisis_of_1915>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Soviet_war_crimes>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://en.wikipedia.org/wiki/Spartan:_Total_Warrior>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
+
+## <https://en.wikipedia.org/wiki/Special:Redirect?title=File%3AStateLibQld_1_102384_Air_Raid_Warden_testing_new_equipment_in_Brisbane%2C_October_1942.jpg>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)>
 
@@ -4772,6 +4872,10 @@
 ## <https://en.wikipedia.org/wiki/The_West_(miniseries)>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Trolley_problem>
 
@@ -4784,6 +4888,10 @@
 ## <https://en.wikipedia.org/wiki/Ulaanbaatar>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Use_of_chemical_weapons_in_the_Syrian_Civil_War>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Western_(genre)>
 
@@ -5280,6 +5388,7 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
 
 ## <https://nordiclarp.org/2015/03/02/bleed-the-spillover-between-player-and-character>
 
@@ -6504,13 +6613,6 @@
 
 - `src/content/posts/translations/alexandrian-untested-loot-damage.mdx`
 
-## <https://thealexandrian.net/wordpress/35614/roleplaying-games/review-hoard-of-the-dragon-queen>
-
-- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-- `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-- `src/content/posts/translations/alexandrian-remixing-hoard-of-the-dragon-queen.mdx`
-- `src/content/posts/translations/alexandrian-storm-kings-remix-part-5b-solutions.mdx`
-
 ## <https://thealexandrian.net/wordpress/35768/roleplaying-games/check-this-out-turn-undead-in-blackmoor>
 
 - `src/content/posts/translations/alexandrian-ptolus-reinventing-zombies.mdx`
@@ -6577,13 +6679,6 @@
 ## <https://thealexandrian.net/wordpress/36844/roleplaying-games/hexcrawl-part-13-hexcrawl-cheat-sheets>
 
 - `src/content/posts/translations/alexandrian-hexcrawl.mdx`
-
-## <https://thealexandrian.net/wordpress/36914/roleplaying-games/the-railroading-manifesto-part-3-penumbra-of-problems>
-
-- `src/content/posts/translations/alexandrian-gm-dont-list-15-railroaders-fallacy.mdx`
-- `src/content/posts/translations/alexandrian-node-based-design-prepping-plot.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-behind-the-tale-of-itarek.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-magic-item-wish-lists.mdx`
 
 ## <https://thealexandrian.net/wordpress/36969/roleplaying-games/the-railroading-manifesto-part-5-more-chokers>
 
@@ -6751,15 +6846,6 @@
 ## <https://thealexandrian.net/wordpress/38507/roleplaying-games/kitchen-sink-brust>
 
 - `src/content/posts/translations/alexandrian-ptolus-fantasy-materials.mdx`
-
-## <https://thealexandrian.net/wordpress/38570/roleplaying-games/art-of-rulings-10-fortune-positioning>
-
-- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
-- `src/content/posts/translations/alexandrian-ask-22-why-pbta.mdx`
-- `src/content/posts/translations/alexandrian-failure-for-the-beginning-gm.mdx`
-- `src/content/posts/translations/alexandrian-gming-on-a-time-limit.mdx`
-- `src/content/posts/translations/alexandrian-rulings-in-practice-gathering-information.mdx`
-- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 
 ## <https://thealexandrian.net/wordpress/38589/roleplaying-games/review-ten-candles>
 
@@ -7231,13 +7317,6 @@
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
 
-## <https://thealexandrian.net/wordpress/4136/roleplaying-games/reactions-to-odd-encounter-probability>
-
-- `src/content/posts/translations/alexandrian-art-of-pacing-1.mdx`
-- `src/content/posts/translations/alexandrian-art-of-the-key-4-adversary-rosters.mdx`
-- `src/content/posts/translations/alexandrian-dungeons-player-mapping.mdx`
-- `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-
 ## <https://thealexandrian.net/wordpress/41367/roleplaying-games/dragon-heist-remix-part-4c-cassalanter-villa>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
@@ -7334,13 +7413,6 @@
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
 
-## <https://thealexandrian.net/wordpress/42918/roleplaying-games/dragon-heist-remix-part-7-how-the-remix-works>
-
-- `src/content/posts/translations/alexandrian-ask-1-dejected-in-dragon-heist.mdx`
-- `src/content/posts/translations/alexandrian-ask-15-speedrunning-dragon-heist.mdx`
-- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-- `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-2-node-based-campaigns.mdx`
-
 ## <https://thealexandrian.net/wordpress/42965/roleplaying-games/left-hand-of-mythos-a-trail-of-cthulhu-scenario>
 
 - `src/content/posts/translations/alexandrian-prop-provenance.mdx`
@@ -7391,13 +7463,6 @@
 
 - `src/content/posts/translations/alexandrian-hexcrawl-5e-1.mdx`
 - `src/content/posts/translations/alexandrian-resting-in-the-dungeon.mdx`
-
-## <https://thealexandrian.net/wordpress/43280/roleplaying-games/dragon-heist-a-night-in-trollskull-manor>
-
-- `src/content/posts/translations/alexandrian-ask-2-invested-in-dragon-heist.mdx`
-- `src/content/posts/translations/alexandrian-campaign-status-supporting-cast.mdx`
-- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-- `src/content/posts/translations/alexandrian-scenario-structure-challenge-6-innkeepers.mdx`
 
 ## <https://thealexandrian.net/wordpress/43291/roleplaying-games/a-night-in-trollskull-manor-part-2-setting-up-trollskull-manor>
 
@@ -7896,13 +7961,6 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
-## <https://thealexandrian.net/wordpress/46338/roleplaying-games/random-gm-tips-making-clues>
-
-- `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
-- `src/content/posts/translations/alexandrian-how-to-remix-adventure.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-art-handouts.mdx`
-- `src/content/posts/translations/alexandrian-three-clue-rule.mdx`
-
 ## <https://thealexandrian.net/wordpress/46362/roleplaying-games/every-edition-of-dd-a-quick-history-of-the-worlds-first-roleplaying-game>
 
 - `src/content/posts/translations/alexandrian-framing-combat-encounters.mdx`
@@ -8042,13 +8100,6 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
-## <https://thealexandrian.net/wordpress/47215/roleplaying-games/some-brief-thoughts-on-campaign-structures>
-
-- `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
-- `src/content/posts/translations/alexandrian-long-term-scenario-hooks.mdx`
-- `src/content/posts/translations/alexandrian-managing-prep-load.mdx`
-- `src/content/posts/translations/alexandrian-untested-5e-advanced-resting.mdx`
-
 ## <https://thealexandrian.net/wordpress/47226/roleplaying-games/review-brindlewood-bay>
 
 - `src/content/posts/translations/alexandrian-running-detectives-zero-result.mdx`
@@ -8133,13 +8184,6 @@
 ## <https://thealexandrian.net/wordpress/48122/roleplaying-games/remixing-avernus-fan-addendum-poisoned-poseidon-key-tominar>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-
-## <https://thealexandrian.net/wordpress/48130/roleplaying-games/ptolus-remix-the-mrathrach-agenda>
-
-- `src/content/posts/translations/alexandrian-campaign-status-trackers.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-all-your-zaug-belong-to-us.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-clues-linking-scenarios.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-one-scenario-or-two.mdx`
 
 ## <https://thealexandrian.net/wordpress/48166/roleplaying-games/quick-gm-tip-players-on-deck>
 
@@ -8330,13 +8374,6 @@
 ## <https://thealexandrian.net/wordpress/49641/roleplaying-games/nights-black-agents-system-cheat-sheet>
 
 - `src/content/posts/translations/alexandrian-gming-on-a-time-limit.mdx`
-
-## <https://thealexandrian.net/wordpress/49659/roleplaying-games/review-nights-black-agents>
-
-- `src/content/posts/translations/alexandrian-epilogues-skipping-time.mdx`
-- `src/content/posts/translations/alexandrian-gm-dont-list-19-ignoring-character-backstories.mdx`
-- `src/content/posts/translations/alexandrian-music-in-roleplaying-games.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
 
 ## <https://thealexandrian.net/wordpress/49710/roleplaying-games/review-nights-black-agents-the-zalozhniy-quartet>
 
@@ -8733,23 +8770,9 @@
 
 - `src/content/posts/translations/alexandrian-you-cant-do-that-here.mdx`
 
-## <https://thealexandrian.net/wordpress/599/roleplaying-games/tales-from-the-table-bumbling-in-freeport>
-
-- `src/content/posts/translations/alexandrian-abused-gamer-syndrome.mdx`
-- `src/content/posts/translations/alexandrian-adaptation-reincorporation.mdx`
-- `src/content/posts/translations/alexandrian-advanced-node-based-design-part-2-node-navigation.mdx`
-- `src/content/posts/translations/alexandrian-dont-prep-plots.mdx`
-
 ## <https://thealexandrian.net/wordpress/640/roleplaying-games/reactions-to-odd-wandering-adventures>
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-
-## <https://thealexandrian.net/wordpress/7223/roleplaying-games/101-curious-items-part-1>
-
-- `src/content/posts/translations/alexandrian-pineappling.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-treasure-with-context.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-unsolved-mysteries.mdx`
-- `src/content/posts/translations/alexandrian-running-mysteries-enigma.mdx`
 
 ## <https://thealexandrian.net/wordpress/7401/roleplaying-games/legends-labyrinths-sidebar-reference-system-srs>
 
@@ -8840,14 +8863,6 @@
 ## <https://thealexandrian.net/wordpress/9647/roleplaying-games/dread-pacing-problems>
 
 - `src/content/posts/translations/alexandrian-backup-pcs.mdx`
-
-## <https://thealexandrian.net/wordpress/991/roleplaying-games/tales-from-the-table-unexpected-successes>
-
-- `src/content/posts/translations/alexandrian-dont-prep-plots.mdx`
-- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-laying-groundwork.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-prepping-situations-is-cool.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-session-9-miscellanea.mdx`
 
 ## <https://thealexandrian.net/wordpress/tag/advanced-d20-rules>
 
@@ -9658,6 +9673,14 @@
 
 - `src/content/posts/translations/angrygm-i-hate-ability-scores.mdx`
 
+## <https://theangrygm.com/a-campaign-managers-guide-to-selfishness>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/a-campaign-managery-digression-changing-character-faces>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
 ## <https://theangrygm.com/a-scenario-design-interlude-why-are-we-here>
 
 - `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
@@ -9666,16 +9689,13 @@
 
 - `src/content/posts/translations/angrygm-lost-player-skills-mapping.mdx`
 
-## <https://theangrygm.com/babys-first-dungeon-1>
-
-- `src/content/posts/translations/angrygm-battletoads-problem.mdx`
-- `src/content/posts/translations/angrygm-simple-campaign-first-adventure.mdx`
-- `src/content/posts/translations/angrygm-start-a-campaign-1-introduction.mdx`
-- `src/content/posts/translations/angrygm-supplement-bulls-ccg.mdx`
-
 ## <https://theangrygm.com/babys-first-dungeon-2>
 
 - `src/content/posts/translations/angrygm-battletoads-problem.mdx`
+
+## <https://theangrygm.com/campaign-managery-introduction>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
 
 ## <https://theangrygm.com/challenge-or-goal>
 
@@ -9685,6 +9705,10 @@
 
 - `src/content/posts/translations/angrygm-pretty-good-dungeon-introduction.mdx`
 
+## <https://theangrygm.com/envisioning-a-campaign>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
 ## <https://theangrygm.com/everything-about-conflict>
 
 - `src/content/posts/translations/angrygm-motivational-xp.mdx`
@@ -9692,6 +9716,10 @@
 ## <https://theangrygm.com/from-zero-to-pitch-in-24-hours>
 
 - `src/content/posts/translations/angrygm-drowning-in-armor-systems-part-1.mdx`
+
+## <https://theangrygm.com/game-first-or-group-first>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
 
 ## <https://theangrygm.com/gaming-in-fits-and-starts>
 
@@ -9762,6 +9790,14 @@
 
 - `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
 
+## <https://theangrygm.com/office-hours-personal-boundaries>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/on-being-true>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
 ## <https://theangrygm.com/open-endedness-open-challenges-and-hat-theory>
 
 - `src/content/posts/translations/angrygm-rant-box-text.mdx`
@@ -9780,6 +9816,10 @@
 
 - `src/content/posts/translations/angrygm-anatomy-of-a-game.mdx`
 
+## <https://theangrygm.com/professor-angrys-office-hours-you-aint-a-behavioral-engineer>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
 ## <https://theangrygm.com/quality-wins-and-losses>
 
 - `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
@@ -9791,6 +9831,14 @@
 ## <https://theangrygm.com/scenario-design-that-makes-a-statement>
 
 - `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
+
+## <https://theangrygm.com/scheduling-and-attendance-i>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/scheduling-and-attendance-ii>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
 
 ## <https://theangrygm.com/series/angrys-open-world-game>
 
@@ -9847,12 +9895,25 @@
 
 - `src/content/posts/translations/angrygm-pretty-good-dungeon-introduction.mdx`
 
-## <https://theangrygm.com/true-campaign-managery>
+## <https://theangrygm.com/to-session-zero-or-not-to-session-zero>
 
-- `src/content/posts/translations/angrygm-true-mechanical-managery-experience-and-advancement-systems-ii.mdx`
-- `src/content/posts/translations/angrygm-true-mechanical-managery-experience-and-advancement-systems.mdx`
-- `src/content/posts/translations/angrygm-true-mechanical-managery-when-death-comes-calling-ii.mdx`
-- `src/content/posts/translations/angrygm-true-mechanical-managery.mdx`
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/true-mechanical-managery-character-replacement-policies-i>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/true-mechanical-managery-character-replacement-policies-ii>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/true-mechanical-managery-when-death-comes-calling-i>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
+
+## <https://theangrygm.com/true-meeting-hostery>
+
+- `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
 
 ## <https://theangrygm.com/viewpoint-characters>
 
@@ -10018,6 +10079,7 @@
 ## <https://twitter.com/NickBurns/status/1160291841901596672?ref_src=twsrc%5Etfw>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
 
 ## <https://twitter.com/Roelkonijn>
 
@@ -10126,6 +10188,10 @@
 ## <https://wallacelive.wallacecollection.org/eMP/eMuseumPlus?service=direct/1/ResultListView/result.t1.collection_list.$TspTitleImageLink.link&sp=10&sp=Scollection&sp=SfieldValue&sp=0&sp=1&sp=2&sp=SdetailList&sp=21&sp=Sdetail&sp=3&sp=F&sp=T&sp=41>
 
 - `src/content/posts/translations/acoup-battle-of-helms-deep-part-vi-is-this-a-good-sword.mdx`
+
+## <https://warontherocks.com/2020/02/who-needs-landmines>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://warontherocks.com/index.php?s=A2%2FAD>
 
@@ -10376,9 +10442,21 @@
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
 
+## <https://www.amazon.com/Absolute-Weapon-Atomic-Power-Reprint/dp/0836927540>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://www.amazon.com/Blades-Dark-John-Harper/dp/1613171323>
 
 - `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
+
+## <https://www.amazon.com/Escalation-Metaphors-Scenarios-Herman-Kahn/dp/1412811627>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://www.amazon.com/Military-Power-Explaining-Victory-Defeat/dp/0691128022>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://www.amazon.com/Sparta-Ultimate-Warriors-Everything-Civilization-ebook/dp/B01F4JXA76>
 
@@ -10869,6 +10947,14 @@
 
 - `src/content/posts/translations/dmdavid-brilliance-of-unrealistic-hit-points.mdx`
 
+## <https://www.cia.gov/library/readingroom/docs/DOC_0000284028.pdf>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://www.cma.army.mil/wp-content/uploads/CMA-Milestones-2018.pdf?pdf=milestones-in-us-chem-weapons-history>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://www.cnbc.com/2019/12/27/the-10-most-dangerous-jobs-in-america-according-to-bls-data.html>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-iia.mdx`
@@ -10920,6 +11006,10 @@
 ## <https://www.d20srd.org/srd/equipment/weapons.htm>
 
 - `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
+
+## <https://www.defencetalk.com/turkey-wants-the-agm-154ac-joint-standoff-weapons-3429>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://www.defense.gov/Explore/News/Article/Article/1850344/dod-official-cites-widening-military-civilian-gap>
 
@@ -11698,6 +11788,10 @@
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
 
+## <https://www.fortbraggsurplus.us/M50-Gas-Mask-p/m50-gas-mask.htm>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://www.gamedeveloper.com/design/the-history-of-the-fireball-spell>
 
 - `src/content/posts/translations/dump-stat-deep-dive-fireball-spell.mdx`
@@ -11817,6 +11911,10 @@
 ## <https://www.instagram.com/dumpstatadventures>
 
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
+
+## <https://www.jcs.mil/Portals/36/Documents/Doctrine/pubs/jp3_11.pdf?ver=2018-12-07-091639-697>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://www.jstor.org/stable/40206972>
 
@@ -11954,6 +12052,14 @@
 
 - `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
 
+## <https://www.nti.org/learn/countries/russia/chemical>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://www.nti.org/learn/countries/united-states/chemical>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
 ## <https://www.nybooks.com/articles/1995/06/22/ur-fascism>
 
 - `src/content/posts/translations/acoup-fremen-mirage-interlude.mdx`
@@ -11966,6 +12072,10 @@
 ## <https://www.onenote.com>
 
 - `src/content/posts/translations/manage-your-information.mdx`
+
+## <https://www.opcw.org/media-centre/news/2017/09/opcw-director-general-commends-major-milestone-russia-completes>
+
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://www.opengamingstore.com/collections/jon-brazer-enterprises/products/13-fighter-talents-and-maneuvers-13th-age-compatible>
 
@@ -12038,6 +12148,9 @@
 ## <https://www.patreon.com/user?u=20122096>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-v-spartan-government.mdx`
+- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://www.pbs.org/program/irena-sendler>
 
@@ -12054,6 +12167,14 @@
 ## <https://www.prismaticwasteland.com/blog/my-favorite-trap>
 
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <https://www.profantasy.com/products/cc3.asp>
+
+- `src/content/posts/translations/angry-gm-babys-first-dungeon-1.mdx`
+
+## <https://www.profantasy.com/products/dd3.asp>
+
+- `src/content/posts/translations/angry-gm-babys-first-dungeon-1.mdx`
 
 ## <https://www.publicmedievalist.com/curious-case-weapon-didnt-exist>
 
