@@ -167,6 +167,7 @@ jobs:
           }
           fs.writeFileSync(path.join(outRoot,'meta','failures.json'),JSON.stringify(failures,null,2));
           if(failures.length) process.exitCode=1;
+          })();
           NODE
       - name: Upload generated package
         if: always()
