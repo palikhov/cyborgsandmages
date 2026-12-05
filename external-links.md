@@ -1140,6 +1140,10 @@
 
 - `src/content/posts/translations/bookandsword-how-heavy-were-iron-age-bows-part-1.mdx`
 
+## <http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Lycurgus*.html>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+
 ## <http://philgamer.wordpress.com/2008/08/01/workweeks-weekends-for-dungeons-dragons>
 
 - `src/content/posts/translations/thecoremechanic-defining-sandbox-gaming.mdx`
@@ -3296,47 +3300,33 @@
 ## <https://acoup.blog/2019/08/16/miscellanea-sparta-glossary>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-
-## <https://acoup.blog/2019/08/23/collections-this-isnt-sparta-part-ii-spartan-equality>
-
-- `src/content/posts/translations/acoup-logistics-part-i-the-problem.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-- `src/content/posts/translations/total-generalship-part-iiic-morale-and-cohesion.mdx`
-
-## <https://acoup.blog/2019/08/29/collections-this-isnt-sparta-part-iii-spartan-women>
-
-- `src/content/posts/translations/acoup-bread-4-markets-merchants-tax-man.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-- `src/content/posts/translations/practical-polytheism-part-iv-little-gods-and-big-people.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
 ## <https://acoup.blog/2019/09/05/collections-this-isnt-sparta-part-iv-spartan-wealth>
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
 ## <https://acoup.blog/2019/09/12/collections-this-isnt-sparta-part-v-spartan-government>
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-
-## <https://acoup.blog/2019/09/27/collections-this-isnt-sparta-part-vii-spartan-ends>
-
-- `src/content/posts/translations/acoup-battle-of-helms-deep-part-viii-the-mind-of-saruman.mdx`
-- `src/content/posts/translations/acoup-fremen-mirage-part-i.mdx`
-- `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
-- `src/content/posts/translations/acoup-fremen-mirage-part-iv.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
-- `src/content/posts/translations/acoup-universal-warrior-part-iii.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
 ## <https://acoup.blog/2019/10/11/collections-the-preposterous-tactics-of-the-loot-train-battle-game-of-thrones-s7e4>
 
 - `src/content/posts/translations/acoup-shield-walls-and-spacing.mdx`
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://acoup.blog/2019/10/18/collections-the-battlefield-after-the-battle>
 
@@ -3398,21 +3388,18 @@
 ## <https://acoup.blog/2020/12/04/collections-that-dothraki-horde-part-i-barbarian-couture>
 
 - `src/content/posts/translations/acoup-clothing-1-high-fiber.mdx`
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 - `src/content/posts/translations/acoup-universal-warrior-part-iii.mdx`
 
 ## <https://acoup.blog/2020/12/11/collections-that-dothraki-horde-part-ii-subsistence-on-the-hoof>
 
 - `src/content/posts/translations/acoup-clothing-1-high-fiber.mdx`
 - `src/content/posts/translations/acoup-logistics-part-i-the-problem.mdx`
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
-## <https://acoup.blog/2021/01/08/collections-that-dothraki-horde-part-iv-screamers-and-howlers>
+## <https://acoup.blog/2020/12/18/collections-that-dothraki-horde-part-iii-horse-fiddles>
 
-- `src/content/posts/translations/acoup-universal-warrior-part-i.mdx`
-- `src/content/posts/translations/acoup-universal-warrior-part-iib.mdx`
-- `src/content/posts/translations/acoup-why-archers-didnt-volley-fire.mdx`
-- `src/content/posts/translations/total-generalship-part-i-reports.mdx`
-- `src/content/posts/translations/total-generalship-part-iiia-discipline.mdx`
-- `src/content/posts/translations/total-generalship-part-iiib-officers.mdx`
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://acoup.blog/2021/05/07/collections-teaching-paradox-europa-universalis-iv-part-ii-red-queens>
 
@@ -3537,7 +3524,10 @@
 ## <https://acoup.blog?p=14627>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
 ## <https://acws.co.uk/gilhams/gilhcomp.htm>
 
@@ -3644,6 +3634,14 @@
 ## <https://awkwardturtle.itch.io/waypoints>
 
 - `src/content/posts/translations/d66kobolds-faction-procedures-dolmenwood-example.mdx`
+
+## <https://awoiaf.westeros.org/index.php/Arakh>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://awoiaf.westeros.org/index.php/Dothraki>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://axthetable.wordpress.com/2017/10/23/the-origin-of-the-term-story-games>
 
@@ -3821,6 +3819,10 @@
 ## <https://ceres.mcu.es/pages/Main>
 
 - `src/content/posts/translations/acoup-journey-of-the-roman-gladius.mdx`
+
+## <https://chs.harvard.edu/CHS/article/display/5625.part-iii-structures-chapter-8-thomas-j-figueira-the-demography-of-the-spartan-helots>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 
 ## <https://chs.harvard.edu/chapter/part-iii-structures-chapter-8-thomas-j-figueira-the-demography-of-the-spartan-helots>
 
@@ -4619,6 +4621,10 @@
 
 - `src/content/posts/translations/d66kobolds-faction-procedures-dolmenwood-example.mdx`
 
+## <https://en.wikipedia.org/wiki/2020_Inner_Mongolia_protests>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/300_Original_Motion_Picture_Soundtrack>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
@@ -4639,13 +4645,29 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Brigandine>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Classical_Hollywood_cinema>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/Defeat_in_detail>
 
 - `src/content/posts/translations/alexandrian-ptolus-battles-at-the-door.mdx`
 
+## <https://en.wikipedia.org/wiki/Falcata>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/False_memory>
 
 - `src/content/posts/translations/alexandrian-ptolus-prepping-porphyry-house.mdx`
+
+## <https://en.wikipedia.org/wiki/Gladius>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://en.wikipedia.org/wiki/Great_helm>
 
@@ -4659,9 +4681,33 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Khopesh>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Kilij>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Kopis>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Kukri>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Lamellar_armour>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/Lost_Generation>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
+
+## <https://en.wikipedia.org/wiki/Macuahuitl>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://en.wikipedia.org/wiki/Master_Chief_(Halo)>
 
@@ -4671,13 +4717,37 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-contract-handouts.mdx`
 
+## <https://en.wikipedia.org/wiki/Millionaire>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+
+## <https://en.wikipedia.org/wiki/Mongol_Empire>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Mongolia>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Mongols>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/Morgan_Bible>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Native_Americans_in_the_United_States>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/Pankration>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+
+## <https://en.wikipedia.org/wiki/Peloponnesian_War>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
 ## <https://en.wikipedia.org/wiki/Sedlec_Ossuary>
 
@@ -4687,17 +4757,45 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
 
+## <https://en.wikipedia.org/wiki/Shamshir>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/Spartan:_Total_Warrior>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
+
+## <https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/The_West_(miniseries)>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://en.wikipedia.org/wiki/Trolley_problem>
 
 - `src/content/posts/translations/alexandrian-ptolus-moral-dilemmas-of-magic.mdx`
 
+## <https://en.wikipedia.org/wiki/Turban_helmet>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Ulaanbaatar>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Western_(genre)>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://en.wikipedia.org/wiki/William_VIII,_Duke_of_Aquitaine>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
+
+## <https://en.wikiquote.org/wiki/For_a_Few_Dollars_More>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://en.wiktionary.org/wiki/diachronic>
 
@@ -4722,6 +4820,10 @@
 ## <https://erinmevans.com/books>
 
 - `src/content/posts/translations/slushlush-lonely-planet-vayemniri-more-draconic.mdx`
+
+## <https://ew.com/article/2015/06/03/george-rr-martin-thrones-violence-women>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://example.com/canonical-article-url>
 
@@ -4802,6 +4904,18 @@
 
 - `src/content/posts/translations/alexandrian-visualizing-combat.mdx`
 
+## <https://gameofthrones.fandom.com/wiki/Arakh>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://gameofthrones.fandom.com/wiki/Dothraki>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://gameofthrones.fandom.com/wiki/Rape>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://geekandsundry.com/5-tips-for-creating-rpg-villains-with-bite>
 
 - `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
@@ -4830,6 +4944,10 @@
 ## <https://github.com/tadashi-aikawa/obsidian-various-complements-plugin>
 
 - `src/content/posts/translations/gnomestew-prepping-your-game-in-obsidian.mdx`
+
+## <https://global.oup.com/us/companion.websites/9780199997329/student/materials/chapter23/commentary>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
 
 ## <https://gnomestew.com/adding-safety-tools>
 
@@ -5161,6 +5279,7 @@
 ## <https://newrepublic.com/article/154685/defense-sparta>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 
 ## <https://nordiclarp.org/2015/03/02/bleed-the-spillover-between-player-and-character>
 
@@ -6266,17 +6385,6 @@
 
 - `src/content/posts/translations/alexandrian-creating-noble-titles.mdx`
 
-## <https://thealexandrian.net/wordpress/237/roleplaying-games/the-tomb-of-horrors>
-
-- `src/content/posts/translations/alexandrian-adaptation-reincorporation.mdx`
-- `src/content/posts/translations/alexandrian-art-of-the-key-2-essential-key.mdx`
-- `src/content/posts/translations/alexandrian-gm-dont-list-2-rolling-to-failure.mdx`
-- `src/content/posts/translations/alexandrian-how-to-remix-adventure.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-fair-peril.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-firewalling-player-knowledge.mdx`
-- `src/content/posts/translations/alexandrian-review-carcosa.mdx`
-- `src/content/posts/translations/alexandrian-running-portals.mdx`
-
 ## <https://thealexandrian.net/wordpress/2460/roleplaying-games/in-the-shadow-of-the-spire-prelude-2-the-awakening-ranthir>
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
@@ -6527,14 +6635,6 @@
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-commentary-on-the-info-dump.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-using-lore-books.mdx`
-
-## <https://thealexandrian.net/wordpress/37389/roleplaying-games/eternal-lies-severn-valley>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-memorable-npcs.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-unique-path-of-actual-play.mdx`
-- `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-2-node-based-campaigns.mdx`
-- `src/content/posts/translations/alexandrian-using-revelation-lists.mdx`
 
 ## <https://thealexandrian.net/wordpress/37399/roleplaying-games/eternal-lies-ethiopia>
 
@@ -9862,6 +9962,10 @@
 
 - `src/content/posts/translations/coinsandscrolls-building-castles.mdx`
 
+## <https://tvtropes.org/pmwiki/pmwiki.php/Main/ProtagonistCenteredMorality>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+
 ## <https://twitter.com/BrandesStoddard/status/1058075523367268353>
 
 - `src/content/posts/translations/brandes-leveling-up-your-background.mdx`
@@ -9906,6 +10010,14 @@
 ## <https://twitter.com/MilHist_Lee>
 
 - `src/content/posts/translations/acoup-siege-of-gondor-part-i-logistics.mdx`
+
+## <https://twitter.com/NickBurns/status/1160291048532279296?ref_src=twsrc%5Etfw>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
+
+## <https://twitter.com/NickBurns/status/1160291841901596672?ref_src=twsrc%5Etfw>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 
 ## <https://twitter.com/Roelkonijn>
 
@@ -10289,17 +10401,41 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-what-magic-looks-like.mdx`
 
+## <https://www.amazon.com/exec/obidos/ASIN/0935696121/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
 ## <https://www.amazon.com/exec/obidos/ASIN/0935696318/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/1565044851/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/1588461017/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/1588461033/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-looting-consumables.mdx`
 
+## <https://www.amazon.com/exec/obidos/ASIN/1588461505/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/158846153X/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
 ## <https://www.amazon.com/exec/obidos/ASIN/1588467899/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-a-confusion-of-names.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/1588467953/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/1588469395/digitalcomi0a-20>
 
@@ -10312,6 +10448,7 @@
 ## <https://www.amazon.com/exec/obidos/ASIN/1589780086/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/1950568172/digitalcomi0a-20>
 
@@ -10493,6 +10630,10 @@
 ## <https://www.bookandsword.com/2023/08/12/how-heavy-was-the-shield-from-the-fayum>
 
 - `src/content/posts/translations/acoup-roman-infantry-tactics-pilum.mdx`
+
+## <https://www.bowdoin.edu/~prael/lesson/tables.htm>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 
 ## <https://www.brandesstoddard.com/2011/06/achievement-based-advancement>
 
@@ -10956,6 +11097,10 @@
 ## <https://www.dmsguild.com/product/17424/WGA4-Vecna-Lives-2e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/17473/Return-to-the-Tomb-of-Horrors-2e?affiliate_id=81207>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
 ## <https://www.dmsguild.com/product/17554/FR5-The-Savage-Frontier-1e?affiliate_id=81207>
 
@@ -11473,6 +11618,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-running-campaign-bluebooking.mdx`
 
+## <https://www.drivethrurpg.com/product/894/The-Vault-of-Larin-Karr?affiliate_id=81207>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
 ## <https://www.drivethrurpg.com/product/99063/An-Echo-Resounding-A-Sourcebook-for-Lordship-and-War>
 
 - `src/content/posts/translations/augury-ignored-three-types-of-hexcrawl.mdx`
@@ -11557,6 +11706,10 @@
 
 - `src/content/posts/translations/pleasures-of-osr-secrecy-and-discovery.mdx`
 
+## <https://www.giantitp.com/cgi-bin/GiantITP/ootscript>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
 ## <https://www.giantitp.com/comics/oots0126.html>
 
 - `src/content/posts/translations/angrygm-magic-is-bulls-in-dd.mdx`
@@ -11625,6 +11778,10 @@
 
 - `src/content/posts/translations/ludusludorum-low-prep-3-sandbox-campaign.mdx`
 
+## <https://www.grunge.com/153163/the-real-history-game-of-thrones-is-based-on>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://www.gutenberg.org/ebooks/169>
 
 - `src/content/posts/translations/ludusludorum-classical-medieval-fairy-tale-western.mdx`
@@ -11645,9 +11802,17 @@
 
 - `src/content/posts/translations/acoup-logistics-part-i-the-problem.mdx`
 
+## <https://www.hollywoodreporter.com/live-feed/game-thrones-director-dealing-death-sky-stunning-dragon-scene-1027255>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://www.huffpost.com/entry/game-of-thrones-red-wedding-black-dinner-real-events_n_3393099>
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
+
+## <https://www.imdb.com/title/tt0055190>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://www.instagram.com/dumpstatadventures>
 
@@ -11781,6 +11946,10 @@
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
 
+## <https://www.necromancergames.com>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
 ## <https://www.necropraxis.com/2014/02/03/overloading-the-encounter-die>
 
 - `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
@@ -11866,6 +12035,10 @@
 
 - `src/content/posts/translations/alexandrian-why-dd.mdx`
 
+## <https://www.patreon.com/user?u=20122096>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://www.pbs.org/program/irena-sendler>
 
 - `src/content/posts/translations/ludus-population-engine.mdx`
@@ -11925,6 +12098,10 @@
 ## <https://www.reddit.com/r/AskHistorians/comments/8g1s7n/im_a_knight_in_the_medeival_era_ive_just_charged/dy9ba21>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
+
+## <https://www.reddit.com/r/AskHistorians/comments/934hfj/what_was_the_casualty_rate_for_battles_between>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://www.reddit.com/r/AskHistorians/comments/rqxa0t/did_medieval_archers_fire_in_volleys>
 
@@ -12010,6 +12187,10 @@
 
 - `src/content/posts/translations/acoup-universal-warrior-part-iib.mdx`
 
+## <https://www.spartan.com/en>
+
+- `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
+
 ## <https://www.spartan.com/en/warrior>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
@@ -12058,10 +12239,6 @@
 ## <https://www.thealexandrian.net/creations/advanced-rules/stat-block-ogl.html>
 
 - `src/content/posts/translations/alexandrian-revised-3-5-stat-blocks.mdx`
-
-## <https://www.thealexandrian.net/creations/bladesinthedark/progress-clocks-alexandrian.zip>
-
-- `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
 ## <https://www.thealexandrian.net/creations/talesfromthetable/khunbaral.html>
 
@@ -12180,10 +12357,22 @@
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
 
+## <https://www.westeros.org/Citadel/SSM/Entry/6040>
+
+- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
 ## <https://www.wired.com/story/racy-dandd-module-oral-history>
 
 - `src/content/posts/translations/dmdavid-palace-silver-princess-scandal.mdx`
 - `src/content/posts/translations/dmdavid-palace-silver-princess-story.mdx`
+
+## <https://www.wizards.com/default.asp?x=dnd%2Foa%2F20051031a>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
+## <https://www.wizards.com/dnd>
+
+- `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
 ## <https://www.wizards.com/dnd/mapper/launcher.htm>
 
