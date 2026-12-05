@@ -1,4 +1,4 @@
-name: Codex batch translation 2026-12-05
+name: Codex remaining translation batch 2026-12-05
 on:
   push:
     branches: [codex/batch-2026-12-05]
@@ -43,6 +43,9 @@ jobs:
             ['http://harbinger-of-doom.blogspot.com/2014/08/d-5th-edition-mastermind-roguish.html','harbinger-of-doom-dnd-5e-mastermind-roguish-archetype','Brandes Stoddard',['Переводы','Brandes Stoddard','D&D 2014','Архетипы','Плут','Домашние правила']],
             ['http://harbinger-of-doom.blogspot.com/2015/05/d-5e-divine-trickster-rogue-archetype.html','harbinger-of-doom-dnd-5e-divine-trickster-rogue-archetype','Brandes Stoddard',['Переводы','Brandes Stoddard','D&D 2014','Архетипы','Плут','Домашние правила']]
           ];
+          const cleanSources = JSON.parse(fs.readFileSync('tmp/codex-clean-sources-2026-12-05.json','utf8'));
+          const sourceByUrl = new Map(cleanSources.map(x=>[x.url,x]));
+          items.splice(0,items.length,...items.filter(x=>sourceByUrl.has(x[0])));
 
           const outRoot='generated';
           fs.mkdirSync(path.join(outRoot,'src/content/posts/translations'),{recursive:true});
@@ -109,13 +112,16 @@ jobs:
           }
           async function processItem([url,slug,author,tags],index){
             console.log('PROCESS',index+1,url);
-            const page=await fetchRetry(url);
-            const html=await page.text();
-            const finalUrl=page.url;
-            const $=cheerio.load(html);
-            const root=articleRoot($,new URL(finalUrl).hostname);
+            const cached=sourceByUrl.get(url);
+            const finalUrl=cached.final_url||url;
+            const $=cheerio.load(cached.text);
+            const root=$.root();
             root.find('script,style,noscript,form,.sharedaddy,.share-buttons,.jp-relatedposts,.related-posts,.advertisement,.ad,.newsletter,.subscribe').remove();
-            let originalTitle=$('meta[property="og:title"]').attr('content') || $('h1').first().text().trim() || $('title').text().trim();
+            const allImgs=cached.image_links||[];
+            const cutoff=allImgs.findIndex(x=>/gravatar|emoji|smilies|avatar/i.test(x));
+            const bodyImgs=(cutoff>=0?allImgs.slice(0,cutoff):allImgs).filter(x=>/thealexandrian\.net\/images\//i.test(x)&&!/logo|patreon|award|featured|bibliography|dreammachine/i.test(x));
+            for(const src of bodyImgs.slice().reverse()) root.prepend('<p><img src="'+src+'" alt=""></p>');
+            let originalTitle=cached.title || $('h1,h2,h3').first().text().trim();
             originalTitle=originalTitle.replace(/\s*[|–—-]\s*(The Alexandrian|A Collection of Unmitigated Pedantry|The Angry GM).*$/i,'').trim();
             const imageMap=[];
             const seen=new Set();
@@ -174,7 +180,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: translated-batch-2026-12-05
+          name: translated-batch-remaining-2026-12-05
           path: generated
           if-no-files-found: error
           retention-days: 2
