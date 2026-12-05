@@ -3496,7 +3496,6 @@
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-iii-spartan-women.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
-- `src/content/posts/translations/acoup-this-isnt-sparta-part-v-spartan-government.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
@@ -4613,14 +4612,6 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 
-## <https://en.wikipedia.org/wiki/9M730_Burevestnik>
-
-- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
-
-## <https://en.wikipedia.org/wiki/AN/SEQ-3_Laser_Weapon_System>
-
-- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
-
 ## <https://en.wikipedia.org/wiki/Able_Archer_83>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -4824,14 +4815,6 @@
 ## <https://en.wikipedia.org/wiki/Peloponnesian_War>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
-
-## <https://en.wikipedia.org/wiki/Railgun>
-
-- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
-
-## <https://en.wikipedia.org/wiki/Second_Battle_of_Fallujah>
-
-- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://en.wikipedia.org/wiki/Sedlec_Ossuary>
 
@@ -10951,10 +10934,6 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
-## <https://www.cma.army.mil/wp-content/uploads/CMA-Milestones-2018.pdf?pdf=milestones-in-us-chem-weapons-history>
-
-- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
-
 ## <https://www.cnbc.com/2019/12/27/the-10-most-dangerous-jobs-in-america-according-to-bls-data.html>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-iia.mdx`
@@ -12072,10 +12051,6 @@
 ## <https://www.onenote.com>
 
 - `src/content/posts/translations/manage-your-information.mdx`
-
-## <https://www.opcw.org/media-centre/news/2017/09/opcw-director-general-commends-major-milestone-russia-completes>
-
-- `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
 ## <https://www.opengamingstore.com/collections/jon-brazer-enterprises/products/13-fighter-talents-and-maneuvers-13th-age-compatible>
 
