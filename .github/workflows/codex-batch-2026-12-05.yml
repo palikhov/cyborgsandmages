@@ -1,207 +1,28 @@
-name: Codex first translation batch 2026-12-05
+name: Codex package generated batch 2026-12-05
 on:
   push:
     branches: [codex/batch-2026-12-05]
-    paths-ignore: ['generated/**']
+    paths-ignore: ['transfer/**']
 permissions:
   contents: write
 jobs:
-  generate:
+  package:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Install extraction tools
-        run: npm install --no-save cheerio turndown turndown-plugin-gfm
-      - name: Extract, translate, and localize
-        shell: bash
+      - name: Create verified transfer chunks
         run: |
-          node <<'NODE'
-          (async()=>{
-          const fs = require('fs');
-          const path = require('path');
-          const cheerio = require('cheerio');
-          const TurndownService = require('turndown');
-          const { gfm } = require('turndown-plugin-gfm');
-
-          const items = [
-            ['https://acoup.blog/2019/09/05/collections-this-isnt-sparta-part-iv-spartan-wealth','acoup-this-isnt-sparta-part-iv-spartan-wealth','Bret Devereaux',['Переводы','Bret Devereaux','История','Античность','Экономика и общество']],
-            ['https://acoup.blog/2019/09/12/collections-this-isnt-sparta-part-v-spartan-government','acoup-this-isnt-sparta-part-v-spartan-government','Bret Devereaux',['Переводы','Bret Devereaux','История','Античность','Политика и общество']],
-            ['https://thealexandrian.net/wordpress/38570/roleplaying-games/art-of-rulings-10-fortune-positioning','alexandrian-art-of-rulings-10-fortune-positioning','Alexandrian',['Переводы','Alexandrian','Советы ведущим','Вождение игры']],
-            ['https://thealexandrian.net/wordpress/991/roleplaying-games/tales-from-the-table-unexpected-successes','alexandrian-tales-from-the-table-unexpected-successes','Alexandrian',['Переводы','Alexandrian','Игровые истории','Вождение игры']],
-            ['https://acoup.blog/2020/03/20/collections-why-dont-we-use-chemical-weapons-anymore','acoup-why-dont-we-use-chemical-weapons-anymore','Bret Devereaux',['Переводы','Bret Devereaux','История','Военное дело','Оружие']],
-            ['https://thealexandrian.net/wordpress/35614/roleplaying-games/review-hoard-of-the-dragon-queen','alexandrian-review-hoard-of-the-dragon-queen','Alexandrian',['Переводы','Alexandrian','Обзоры','D&D 2014','Приключения']],
-            ['https://thealexandrian.net/wordpress/36914/roleplaying-games/the-railroading-manifesto-part-3-penumbra-of-problems','alexandrian-the-railroading-manifesto-part-3-penumbra-of-problems','Alexandrian',['Переводы','Alexandrian','Советы ведущим','Вождение игры','Рельсы']],
-            ['https://thealexandrian.net/wordpress/4136/roleplaying-games/reactions-to-odd-encounter-probability','alexandrian-reactions-to-odd-encounter-probability','Alexandrian',['Переводы','Alexandrian','Советы ведущим','Случайные встречи']],
-            ['https://thealexandrian.net/wordpress/42918/roleplaying-games/dragon-heist-remix-part-7-how-the-remix-works','alexandrian-dragon-heist-remix-part-7-how-the-remix-works','Alexandrian',['Переводы','Alexandrian','D&D 2014','Приключения','Вождение игры']],
-            ['https://thealexandrian.net/wordpress/43280/roleplaying-games/dragon-heist-a-night-in-trollskull-manor','alexandrian-dragon-heist-a-night-in-trollskull-manor','Alexandrian',['Переводы','Alexandrian','D&D 2014','Игровые истории']],
-            ['https://thealexandrian.net/wordpress/46338/roleplaying-games/random-gm-tips-making-clues','alexandrian-random-gm-tips-making-clues','Alexandrian',['Переводы','Alexandrian','Советы ведущим','Расследования','Улики']],
-            ['https://thealexandrian.net/wordpress/47215/roleplaying-games/some-brief-thoughts-on-campaign-structures','alexandrian-some-brief-thoughts-on-campaign-structures','Alexandrian',['Переводы','Alexandrian','Советы ведущим','Структура кампании']],
-            ['https://thealexandrian.net/wordpress/48130/roleplaying-games/ptolus-remix-the-mrathrach-agenda','alexandrian-ptolus-remix-the-mrathrach-agenda','Alexandrian',['Переводы','Alexandrian','Толус','Приключения','Вождение игры']],
-            ['https://thealexandrian.net/wordpress/49659/roleplaying-games/review-nights-black-agents','alexandrian-review-nights-black-agents','Alexandrian',['Переводы','Alexandrian','Обзоры','GUMSHOE','Шпионские игры']],
-            ['https://thealexandrian.net/wordpress/599/roleplaying-games/tales-from-the-table-bumbling-in-freeport','alexandrian-tales-from-the-table-bumbling-in-freeport','Alexandrian',['Переводы','Alexandrian','Игровые истории','Вождение игры']],
-            ['https://thealexandrian.net/wordpress/7223/roleplaying-games/101-curious-items-part-1','alexandrian-101-curious-items-part-1','Alexandrian',['Переводы','Alexandrian','Таблицы','Предметы']],
-            ['https://theangrygm.com/babys-first-dungeon-1','angry-gm-babys-first-dungeon-1','Angry GM',['Переводы','Angry GM','Советы ведущим','Подземелья','Дизайн приключений']],
-            ['https://theangrygm.com/true-campaign-managery','angry-gm-true-campaign-managery','Angry GM',['Переводы','Angry GM','Советы ведущим','Структура кампании']],
-            ['http://harbinger-of-doom.blogspot.com/2014/08/d-5th-edition-mastermind-roguish.html','harbinger-of-doom-dnd-5e-mastermind-roguish-archetype','Brandes Stoddard',['Переводы','Brandes Stoddard','D&D 2014','Архетипы','Плут','Домашние правила']],
-            ['http://harbinger-of-doom.blogspot.com/2015/05/d-5e-divine-trickster-rogue-archetype.html','harbinger-of-doom-dnd-5e-divine-trickster-rogue-archetype','Brandes Stoddard',['Переводы','Brandes Stoddard','D&D 2014','Архетипы','Плут','Домашние правила']]
-          ];
-          const cleanSources = JSON.parse(fs.readFileSync('tmp/codex-clean-sources-2026-12-05.json','utf8'));
-          const sourceByUrl = new Map(cleanSources.map(x=>[x.url,x]));
-          items.splice(0,items.length,...items.filter(x=>!sourceByUrl.has(x[0])));
-
-          const outRoot='generated';
-          fs.mkdirSync(path.join(outRoot,'src/content/posts/translations'),{recursive:true});
-          fs.mkdirSync(path.join(outRoot,'public/images'),{recursive:true});
-          fs.mkdirSync(path.join(outRoot,'meta'),{recursive:true});
-          const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-          const yamlQuote=s=>'"'+String(s).replace(/\\/g,'\\\\').replace(/"/g,'\\"').replace(/\n/g,' ')+'"';
-          async function fetchRetry(url, opts={}, tries=4) {
-            let last;
-            for(let i=0;i<tries;i++){
-              try{
-                const r=await fetch(url,{redirect:'follow',headers:{'user-agent':'Mozilla/5.0 (compatible; CyborgsAndMagesTranslation/1.0)','accept-language':'en-US,en;q=0.9'},...opts});
-                if(r.ok) return r;
-                last=new Error(r.status+' '+r.statusText);
-              }catch(e){last=e}
-              await sleep(1500*(i+1));
-            }
-            throw last;
-          }
-          async function translateOne(text) {
-            if(!text || !text.trim()) return text;
-            const u='https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ru&dt=t&q='+encodeURIComponent(text);
-            const r=await fetchRetry(u,{},5);
-            const j=await r.json();
-            return (j[0]||[]).map(x=>x[0]).join('');
-          }
-          async function translateNodes(nodes) {
-            const useful=nodes.filter(x=>x.text.trim());
-            for(let start=0;start<useful.length;){
-              let end=start, size=0, parts=[];
-              while(end<useful.length && size+useful[end].text.length<2800 && parts.length<20){
-                parts.push('ZXQSEP'+String(parts.length).padStart(3,'0')+'ZXQ\n'+useful[end].text);
-                size+=useful[end].text.length+20; end++;
-              }
-              const joined=parts.join('\nZXQENDZXQ\n');
-              let tr='';
-              try { tr=await translateOne(joined); } catch(e) { console.warn('batch translation failed',e.message); }
-              let split=tr.split(/\s*ZXQENDZXQ\s*/);
-              if(split.length===parts.length){
-                split=split.map(x=>x.replace(/^\s*ZXQSEP\s*\d+\s*ZXQ\s*/i,''));
-                for(let i=0;i<split.length;i++) useful[start+i].node.data=split[i];
-              } else {
-                for(let i=start;i<end;i++){
-                  try { useful[i].node.data=await translateOne(useful[i].text); await sleep(120); }
-                  catch(e){ console.warn('node translation failed',e.message); }
-                }
-              }
-              start=end;
-              await sleep(300);
-            }
-          }
-          function articleRoot($, host) {
-            const sels=host.includes('blogspot')?['.post-body.entry-content','.post-body']:
-              host.includes('thealexandrian')?['.entry-content','.post-content','.postcontent','.post_content','.post-body','article']:
-              ['.entry-content','.post-content','.post-body','article'];
-            for(const s of sels){const x=$(s).first(); if(x.length && x.text().trim().length>500) return x;}
-            throw new Error('article root not found');
-          }
-          function extFrom(type,url){
-            const map={'image/jpeg':'.jpg','image/png':'.png','image/gif':'.gif','image/webp':'.webp','image/svg+xml':'.svg'};
-            if(map[type?.split(';')[0]]) return map[type.split(';')[0]];
-            const m=new URL(url).pathname.match(/\.(jpe?g|png|gif|webp|svg)$/i);
-            return m?'.'+m[1].toLowerCase().replace('jpeg','jpg'):'.jpg';
-          }
-          async function processItem([url,slug,author,tags],index){
-            console.log('PROCESS',index+1,url);
-            const cached=sourceByUrl.get(url);
-            let finalUrl, $, root, originalTitle;
-            if(cached){
-              finalUrl=cached.final_url||url;
-              $=cheerio.load(cached.text);
-              root=$.root();
-              const allImgs=cached.image_links||[];
-              const cutoff=allImgs.findIndex(x=>/gravatar|emoji|smilies|avatar/i.test(x));
-              const bodyImgs=(cutoff>=0?allImgs.slice(0,cutoff):allImgs).filter(x=>/thealexandrian\.net\/images\//i.test(x)&&!/logo|patreon|award|featured|bibliography|dreammachine/i.test(x));
-              for(const src of bodyImgs.slice().reverse()) root.prepend('<p><img src="'+src+'" alt=""></p>');
-              originalTitle=cached.title || $('h1,h2,h3').first().text().trim();
-            } else {
-              const page=await fetchRetry(url);
-              const html=await page.text();
-              finalUrl=page.url;
-              $=cheerio.load(html);
-              root=articleRoot($,new URL(finalUrl).hostname);
-              originalTitle=$('meta[property="og:title"]').attr('content') || $('h1').first().text().trim() || $('title').text().trim();
-            }
-            root.find('script,style,noscript,form,.sharedaddy,.share-buttons,.jp-relatedposts,.related-posts,.advertisement,.ad,.newsletter,.subscribe').remove();
-            originalTitle=originalTitle.replace(/\s*[|–—-]\s*(The Alexandrian|A Collection of Unmitigated Pedantry|The Angry GM).*$/i,'').trim();
-            const imageMap=[];
-            const seen=new Set();
-            for(const el of root.find('img').toArray()){
-              const img=$(el);
-              let src=img.attr('data-orig-file')||img.attr('data-large-file')||img.attr('data-lazy-src')||img.attr('src');
-              if(!src) { img.remove(); continue; }
-              try { src=new URL(src,finalUrl).href; } catch { img.remove(); continue; }
-              if(/gravatar|emoji|smilies|avatar|logo|badge|pixel|tracking/i.test(src)){img.remove();continue;}
-              if(seen.has(src)){ img.attr('src',seen.get(src)); continue; }
-              try{
-                const ir=await fetchRetry(src,{},3);
-                const buf=Buffer.from(await ir.arrayBuffer());
-                if(buf.length<1500){img.remove();continue;}
-                const ext=extFrom(ir.headers.get('content-type'),ir.url);
-                const local='/images/'+slug+'-'+(imageMap.length+1)+ext;
-                fs.writeFileSync(path.join(outRoot,'public',local),buf);
-                seen.add(src,local); imageMap.push({source:src,local,size:buf.length});
-                img.attr('src',local);
-                img.removeAttr('srcset').removeAttr('sizes').removeAttr('data-src').removeAttr('data-lazy-src').removeAttr('data-orig-file').removeAttr('data-large-file');
-              }catch(e){ console.warn('image failed',src,e.message); img.remove(); }
-            }
-            const nodes=[];
-            root.find('*').addBack().contents().each((_,n)=>{
-              if(n.type!=='text') return;
-              const p=n.parent && n.parent.name;
-              if(['script','style','code','pre'].includes(p)) return;
-              if(n.data && n.data.trim()) nodes.push({node:n,text:n.data});
-            });
-            await translateNodes(nodes);
-            const title=await translateOne(originalTitle);
-            const td=new TurndownService({headingStyle:'atx',bulletListMarker:'-',emDelimiter:'*',strongDelimiter:'**'});
-            td.use(gfm);
-            td.addRule('removeEmptyLinks',{filter:n=>n.nodeName==='A'&&!n.textContent.trim(),replacement:()=>''});
-            let body=td.turndown(root.html()||'').replace(/\n{3,}/g,'\n\n').trim();
-            body=body.replace(/\\([<>])/g,'$1');
-            const plain=root.text().replace(/\s+/g,' ').trim();
-            let description=plain.slice(0,220);
-            if(description.length===220) description=description.replace(/\s+\S*$/,'')+'…';
-            const date=new Date(Date.UTC(2026,11,5,7,index*3));
-            const iso=date.toISOString().replace('.000Z','+02:00');
-            const fm=['---','title: '+yamlQuote(title),'description: '+yamlQuote(description),'date: '+iso,'tags:',...tags.map(t=>'  - '+t),'author: '+author,'translator: Codex по инструкциям Антона "Palant" Палихова','---','', '[Оригинал]('+url+')',''];
-            const mdx=fm.join('\n')+body+'\n';
-            fs.writeFileSync(path.join(outRoot,'src/content/posts/translations',slug+'.mdx'),mdx,'utf8');
-            fs.writeFileSync(path.join(outRoot,'meta',slug+'.json'),JSON.stringify({url,finalUrl,slug,originalTitle,title,author,tags,images:imageMap,wordCount:body.split(/\s+/).length},null,2));
-          }
-          const failures=[];
-          for(let i=0;i<items.length;i++){
-            try{await processItem(items[i],i)}catch(e){console.error('FAILED',items[i][0],e);failures.push({url:items[i][0],error:String(e.stack||e)})}
-          }
-          fs.writeFileSync(path.join(outRoot,'meta','failures.json'),JSON.stringify(failures,null,2));
-          if(failures.length) process.exitCode=1;
-          })();
-          NODE
-      - name: Commit generated package
-        if: always()
+          mkdir -p transfer
+          rm -f transfer/chunk-* transfer/manifest.txt
+          tar -czf /tmp/codex-generated-20261205.tar.gz generated
+          sha256sum /tmp/codex-generated-20261205.tar.gz | sed 's#  /tmp/.*#  codex-generated-20261205.tar.gz#' > transfer/manifest.txt
+          wc -c /tmp/codex-generated-20261205.tar.gz >> transfer/manifest.txt
+          base64 -w 0 /tmp/codex-generated-20261205.tar.gz | split -b 600000 -d -a 3 - transfer/chunk-
+      - name: Commit transfer chunks
         run: |
           git config user.name codex-batch
           git config user.email codex-batch@users.noreply.github.com
-          git add -f generated
-          git commit -m "chore: store generated translation package" || exit 0
+          git add -f transfer
+          git commit -m "chore: package generated translation batch"
           git push
-      - name: Upload generated package
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: translated-batch-first-2026-12-05
-          path: generated
-          if-no-files-found: error
-          retention-days: 2
