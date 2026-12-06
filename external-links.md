@@ -48,11 +48,6 @@
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-6-part-1.mdx`
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
-## <http://arsludi.lamemage.com/index.php/29/same-description-same-rule>
-
-- `src/content/posts/translations/alexandrian-gm-dont-list-1-morphing-reality.mdx`
-- `src/content/posts/translations/alexandrian-rules-vs-rulings.mdx`
-
 ## <http://arsludi.lamemage.com/index.php/94/west-marches-running-your-own>
 
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
@@ -178,11 +173,6 @@
 
 - `src/content/posts/translations/alexandrian-encumbrance-by-stone-design-notes.mdx`
 
-## <http://deltasdnd.blogspot.com/2008/03/1-2-3-infinity.html>
-
-- `src/content/posts/translations/alexandrian-art-of-pacing-3-filling-the-frame.mdx`
-- `src/content/posts/translations/alexandrian-evocative-descriptions.mdx`
-
 ## <http://deltasdnd.blogspot.com/2009/12/gygax-on-chainmails-fantasy-scale.html>
 
 - `src/content/posts/translations/delta-review-5e-battlesystem-draft.mdx`
@@ -227,11 +217,6 @@
 
 - `src/content/posts/translations/delta-spells-through-ages-protection-from-evil.mdx`
 
-## <http://deltasdnd.blogspot.com/2011/11/book-of-war-heroes.html>
-
-- `src/content/posts/translations/delta-dnd-next-battlesystem.mdx`
-- `src/content/posts/translations/delta-review-5e-battlesystem-draft.mdx`
-
 ## <http://deltasdnd.blogspot.com/2012/03/back-from-dead.html>
 
 - `src/content/posts/translations/delta-ghouls-through-literature.mdx`
@@ -259,11 +244,6 @@
 ## <http://deltasdnd.blogspot.com/2013/05/spells-through-ages-dispel-magic.html>
 
 - `src/content/posts/translations/delta-contra-counterspells.mdx`
-
-## <http://deltasdnd.blogspot.com/2013/06/scifi-saturday-jumping-void.html>
-
-- `src/content/posts/translations/delta-scifi-saturday-asimov-hyperspace-part-1.mdx`
-- `src/content/posts/translations/delta-scifi-saturday-asimov-hyperspace-part-2.mdx`
 
 ## <http://deltasdnd.blogspot.com/2014/03/oed-update-v-101.html>
 
@@ -326,11 +306,6 @@
 
 - `src/content/posts/translations/dmdavid-city-state-weird-questions.mdx`
 
-## <http://dmdavid.com/tag/a-lack-of-ability-checks-once-shaped-how-people-played-dungeons-dragons>
-
-- `src/content/posts/translations/dmdavid-ability-checks-history.mdx`
-- `src/content/posts/translations/dmdavid-challenging-player-skill.mdx`
-
 ## <http://dmdavid.com/tag/a-priest-a-warlock-and-a-dwarf-walk-into-a-bar-and-nothing-happens>
 
 - `src/content/posts/translations/dmdavid-encouraging-role-playing.mdx`
@@ -350,11 +325,6 @@
 ## <http://dmdavid.com/tag/gen-con-2013-recap-and-the-dd-championship-visits-the-lost-city>
 
 - `src/content/posts/translations/dmdavid-delegate-game-mastering.mdx`
-
-## <http://dmdavid.com/tag/hitting-the-to-hit-sweet-spot>
-
-- `src/content/posts/translations/dmdavid-brilliance-of-unrealistic-hit-points.mdx`
-- `src/content/posts/translations/dmdavid-proficiency-and-bounded-accuracy-in-dd-next.mdx`
 
 ## <http://dmdavid.com/tag/how-dd-next-moves-toward-a-simpler-core-game>
 
@@ -521,11 +491,6 @@
 ## <http://dreamsinthelichhouse.blogspot.com/2011/03/illusionism-and-sandbox-part-2.html>
 
 - `src/content/posts/translations/dreams-lich-house-shell-game-in-the-sandbox.mdx`
-
-## <http://dreamsinthelichhouse.blogspot.com/2011/07/die-strahd-die.html>
-
-- `src/content/posts/translations/hackslashmaster-illusion-can-rob-your-game-of-fun.mdx`
-- `src/content/posts/translations/hackslashmaster-resurrecting-the-quantum-ogre.mdx`
 
 ## <http://dreamsinthelichhouse.blogspot.com/2011/07/sandbox-triangle.html>
 
@@ -815,27 +780,12 @@
 
 - `src/content/posts/translations/tribality-warlock-class-part-two.mdx`
 
-## <http://harbinger-of-doom.blogspot.com/2014/12/d-5e-investigator-roguish-archetype.html>
-
-- `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
-- `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
-
 ## <http://harbinger-of-doom.blogspot.com/2015/03/d-5e-problems-in-warlock-design.html>
 
 - `src/content/posts/translations/tribality-warlock-class-part-three.mdx`
 
-## <http://harbinger-of-doom.blogspot.com/2015/04/d-5e-new-warlock-invocations.html>
-
-- `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
-- `src/content/posts/translations/tribality-warlock-class-part-three.mdx`
-
 ## <http://harbinger-of-doom.blogspot.com/2015/08/d-5e-demon-scarred-barbarian-path.html>
 
-- `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
-
-## <http://harbinger-of-doom.blogspot.com/2015/10/d-5e-nightgaunt-rogue-archetype.html>
-
-- `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
 - `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
 
 ## <http://help.surveymonkey.com/articles/en_US/kb/5-Tips-for-Writing-a-Great-Survey>
@@ -2303,11 +2253,6 @@
 
 - `src/content/posts/translations/creighton-6-common-gming-mistakes.mdx`
 
-## <http://www.creightonbroadhurst.com/gm-advice-are-we-too-obsessed-with-balance>
-
-- `src/content/posts/translations/creighton-gm-advice-4-reasons-you-should-have-a-copy-of-your-pcs-sheets.mdx`
-- `src/content/posts/translations/creighton-gygax-on-saving-characters.mdx`
-
 ## <http://www.creightonbroadhurst.com/gm-advice-how-to-use-evernote-to-help-run-your-session>
 
 - `src/content/posts/translations/creighton-5-ios-apps-that-help-me-run-my-campaign.mdx`
@@ -3342,12 +3287,6 @@
 
 - `src/content/posts/translations/acoup-bread-4-markets-merchants-tax-man.mdx`
 
-## <https://acoup.blog/2020/12/18/collections-that-dothraki-horde-part-iii-horse-fiddles>
-
-- `src/content/posts/translations/acoup-that-dothraki-horde-part-i-barbarian-couture.mdx`
-- `src/content/posts/translations/acoup-that-dothraki-horde-part-ii-subsistence-on-the-hoof.mdx`
-- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
-
 ## <https://acoup.blog/2021/05/07/collections-teaching-paradox-europa-universalis-iv-part-ii-red-queens>
 
 - `src/content/posts/translations/acoup-fortification-part-i-besiegers-playbook.mdx`
@@ -3412,11 +3351,6 @@
 ## <https://acoup.blog/2023/06/16/collections-how-to-raise-a-roman-army-the-dilectus>
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
-
-## <https://acoup.blog/2023/06/30/collections-the-marian-reforms-werent-a-thing>
-
-- `src/content/posts/translations/acoup-ancient-mediterranean-mercenaries.mdx`
-- `src/content/posts/translations/acoup-roman-infantry-tactics-pilum.mdx`
 
 ## <https://acoup.blog/2023/08/25/collections-how-to-roman-republic-part-iiic-ten-tribunes-two-censors-and-twenty-six-guys>
 
@@ -3491,11 +3425,6 @@
 
 ## <https://alldeadgenerations.blogspot.com/2022/06/a-manifesto-for-proceduralism.html>
 
-- `src/content/posts/translations/what-is-a-dungeon-crawl.mdx`
-
-## <https://alldeadgenerations.blogspot.com/2023/08/maxims-of-osr.html>
-
-- `src/content/posts/translations/alldeadgenerations-jaquays-your-dungeon.mdx`
 - `src/content/posts/translations/what-is-a-dungeon-crawl.mdx`
 
 ## <https://alldeadgenerations.blogspot.com/2024/01/the-underground-maze.html>
@@ -3813,18 +3742,8 @@
 
 - `src/content/posts/translations/coinsandscrolls-three-estates.mdx`
 
-## <https://coinsandscrolls.blogspot.com/2017/06/osr-1d100-actually-medieval-professions.html>
-
-- `src/content/posts/translations/billhook-cities-fixed-at-last.mdx`
-- `src/content/posts/translations/coinsandscrolls-three-estates.mdx`
-
 ## <https://coinsandscrolls.blogspot.com/2017/06/osr-class-fighters.html>
 
-- `src/content/posts/translations/coinsandscrolls-three-estates.mdx`
-
-## <https://coinsandscrolls.blogspot.com/2017/06/osr-class-knights.html>
-
-- `src/content/posts/translations/coinsandscrolls-death-taxes-and-death-taxes.mdx`
 - `src/content/posts/translations/coinsandscrolls-three-estates.mdx`
 
 ## <https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html>
@@ -3951,16 +3870,6 @@
 ## <https://critical-hits.com/blog/2010/02/10/let-me-tell-you-about-my-campaign-age-of-awakening>
 
 - `src/content/posts/translations/critical-hits-youve-decided-to-run-a-dd-campaign.mdx`
-
-## <https://critical-hits.com/blog/2010/10/20/the-architect-dm-give-it-some-structure>
-
-- `src/content/posts/translations/critical-hits-architect-dm-negative-space-in-dungeons.mdx`
-- `src/content/posts/translations/critical-hits-architect-dm-structural-dungeon-design.mdx`
-
-## <https://critical-hits.com/blog/2011/02/16/the-architect-dm-open-spaces-design-toolbox>
-
-- `src/content/posts/translations/critical-hits-architect-dm-how-to-improvise-fantasy-buildings.mdx`
-- `src/content/posts/translations/critical-hits-architect-dm-negative-space-in-dungeons.mdx`
 
 ## <https://critical-hits.com/blog/2011/10/05/the-architect-dm-dungeon-interconnectivity>
 
@@ -4106,11 +4015,6 @@
 
 - `src/content/posts/translations/dmdavid-most-important-gamer-after-gary.mdx`
 - `src/content/posts/translations/dmdavid-turns-and-turn-order-are-the-worst.mdx`
-
-## <https://dmdavid.com/tag/faking-choices-for-dd-players>
-
-- `src/content/posts/translations/dmdavid-choose-your-adventure-pacing-decisions.mdx`
-- `src/content/posts/translations/dmdavid-difficult-dilemmas.mdx`
 
 ## <https://dmdavid.com/tag/for-10-years-dd-suffered-from-an-unplayable-initiative-system-blame-the-games-wargaming-roots>
 
@@ -6628,12 +6532,6 @@
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 
-## <https://thealexandrian.net/wordpress/37137/roleplaying-games/eternal-lies-books-of-the-los-angeles-cult-ucla-lot>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-eternal-lies-savitrees-research.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-commentary-on-the-info-dump.mdx`
-
 ## <https://thealexandrian.net/wordpress/37154/roleplaying-games/eternal-lies-books-of-the-los-angeles-cult-cults-library-part-1>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
@@ -7199,12 +7097,6 @@
 
 - `src/content/posts/translations/alexandrian-session-0-modules.mdx`
 
-## <https://thealexandrian.net/wordpress/41278/roleplaying-games/dragon-heist-remix-part-2-gralhund-villa>
-
-- `src/content/posts/translations/alexandrian-ask-1-dejected-in-dragon-heist.mdx`
-- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
-
 ## <https://thealexandrian.net/wordpress/41287/roleplaying-games/dragon-heist-remix-part-5c-the-nimblewright-investigation>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
@@ -7625,12 +7517,6 @@
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 - `src/content/posts/translations/remixing-avernus-streetcrawling-tools.mdx`
 
-## <https://thealexandrian.net/wordpress/44713/roleplaying-games/remixing-avernus-part-5b-b-streetcrawl-in-elturel>
-
-- `src/content/posts/translations/alexandrian-remixing-avernus-5c-a-pointcrawl-elturel.mdx`
-- `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-- `src/content/posts/translations/alexandrian-running-the-city-part-2-life-in-the-city.mdx`
-
 ## <https://thealexandrian.net/wordpress/44728/roleplaying-games/remixing-avernus-addendum-dms-guild-capsule-reviews>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
@@ -7656,12 +7542,6 @@
 ## <https://thealexandrian.net/wordpress/44908/roleplaying-games/dragon-heist-remix-addendum-the-blinded-stone>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
-
-## <https://thealexandrian.net/wordpress/44917/roleplaying-games/rulings-in-practice-sanity-checks>
-
-- `src/content/posts/translations/alexandrian-ask-20-transferable-techniques.mdx`
-- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
-- `src/content/posts/translations/alexandrian-running-horror.mdx`
 
 ## <https://thealexandrian.net/wordpress/44925/roleplaying-games/44925>
 
@@ -7875,12 +7755,6 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
-## <https://thealexandrian.net/wordpress/46295/roleplaying-games/hexcrawl-tool-tracks>
-
-- `src/content/posts/translations/alexandrian-ask-21-open-table-tracking.mdx`
-- `src/content/posts/translations/alexandrian-framing-combat-encounters.mdx`
-- `src/content/posts/translations/alexandrian-whither-exploration.mdx`
-
 ## <https://thealexandrian.net/wordpress/46321/roleplaying-games/remixing-avernus-addendum-adventurers-league-capsule-reviews>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
@@ -7964,12 +7838,6 @@
 ## <https://thealexandrian.net/wordpress/46787/roleplaying-games/remixing-avernus-part-7g-the-devils-of-baldurs-gate>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-
-## <https://thealexandrian.net/wordpress/46824/roleplaying-games/5e-encumbrance-by-stone>
-
-- `src/content/posts/translations/alexandrian-encumbrance-by-stone-design-notes.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-treasure-logistics.mdx`
-- `src/content/posts/translations/alexandrian-untested-loot-damage.mdx`
 
 ## <https://thealexandrian.net/wordpress/46883/roleplaying-games/remixing-avernus-part-7h-avernian-random-encounters>
 
@@ -8682,12 +8550,6 @@
 
 - `src/content/posts/translations/alexandrian-design-notes-adversary-rosters.mdx`
 
-## <https://thealexandrian.net/wordpress/580/roleplaying-games/tales-from-the-table-in-the-depths-of-khunbaral>
-
-- `src/content/posts/translations/alexandrian-design-notes-adversary-rosters.mdx`
-- `src/content/posts/translations/alexandrian-dont-prep-plots.mdx`
-- `src/content/posts/translations/alexandrian-node-based-scenario-design-part-5-plot-vs-node.mdx`
-
 ## <https://thealexandrian.net/wordpress/5813/roleplaying-games/hard-system-limits-in-scenario-design>
 
 - `src/content/posts/translations/alexandrian-you-cant-do-that-here.mdx`
@@ -8695,12 +8557,6 @@
 ## <https://thealexandrian.net/wordpress/640/roleplaying-games/reactions-to-odd-wandering-adventures>
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-
-## <https://thealexandrian.net/wordpress/7401/roleplaying-games/legends-labyrinths-sidebar-reference-system-srs>
-
-- `src/content/posts/translations/alexandrian-art-of-the-key-3-hierarchy-of-reference.mdx`
-- `src/content/posts/translations/alexandrian-in-defense-of-system-mastery.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-session-9-miscellanea.mdx`
 
 ## <https://thealexandrian.net/wordpress/7418/roleplaying-games/8-reasons-to-buy-legends-labyrinths-even-if-you-never-play-it>
 
@@ -8717,12 +8573,6 @@
 ## <https://thealexandrian.net/wordpress/776/roleplaying-games/blood-shield-bandits>
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-
-## <https://thealexandrian.net/wordpress/7842/roleplaying-games/justins-house-rules-for-odd>
-
-- `src/content/posts/translations/alexandrian-gm-dont-list-1-morphing-reality.mdx`
-- `src/content/posts/translations/alexandrian-untested-hardcore-opportunity-attacks.mdx`
-- `src/content/posts/translations/alexandrian-untested-loot-damage.mdx`
 
 ## <https://thealexandrian.net/wordpress/7849/roleplaying-games/reactions-to-odd-turns-rounds-and-segments-oh-my>
 
@@ -9719,12 +9569,6 @@
 ## <https://theangrygm.com/on-being-true>
 
 - `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
-
-## <https://theangrygm.com/open-endedness-open-challenges-and-hat-theory>
-
-- `src/content/posts/translations/angrygm-rant-box-text.mdx`
-- `src/content/posts/translations/angrygm-real-game-masters-run-half-baked-adventures.mdx`
-- `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
 
 ## <https://theangrygm.com/order-matters-guided-nonlinearity-and-closed-openness>
 
@@ -12381,12 +12225,6 @@
 
 - `src/content/posts/translations/tribality-artificer-class-part-one.mdx`
 - `src/content/posts/translations/tribality-artificer-class-part-seven.mdx`
-
-## <https://www.tribality.com/2019/05/15/unearthed-arcana-the-artificer-returns-breakdown>
-
-- `src/content/posts/translations/tribality-artificer-class-part-one.mdx`
-- `src/content/posts/translations/tribality-artificer-class-part-seven.mdx`
-- `src/content/posts/translations/tribality-artificer-class-part-two.mdx`
 
 ## <https://www.tribality.com/2019/11/05/ua-class-feature-variants-breakdown-part-two>
 

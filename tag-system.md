@@ -225,7 +225,9 @@
 | `Creighton Broadhurst` | `Creighton Broadhurst` |
 | `Daniel Maragni` | `Daniel Maragni` |
 | `David Hartlage` | `David Hartlage` |
+| `DM David` | `David Hartlage` |
 | `Delta` | `Delta` |
+| `Dan Collins` | `Delta` |
 | `DragnaCarta` | `DragnaCarta` |
 | `Dump Stat` | `Dump Stat` |
 | `Dwiz` | `Dwiz` |
