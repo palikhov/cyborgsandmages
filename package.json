@@ -11,6 +11,8 @@
 		"build": "astro build",
 		"preview": "astro preview",
 		"astro": "astro",
+		"translation:publish": "node scripts/publish-translation.mjs",
+		"translation:terms": "node scripts/audit-translation-terms.mjs",
 		"format": "prettier --plugin-search-dir . --write ."
 	},
 	"devDependencies": {

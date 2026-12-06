@@ -1,0 +1,89 @@
+diff --git a/.agents/skills/translate-publish-article/SKILL.md b/.agents/skills/translate-publish-article/SKILL.md
+--- a/.agents/skills/translate-publish-article/SKILL.md
++++ b/.agents/skills/translate-publish-article/SKILL.md
+@@ -9,7 +9,9 @@
+ 
+ Перед любыми действиями с публикацией полностью прочитай [рабочий процесс](references/workflow.md) и следуй ему. Не ограничивайся планом, если работа не заблокирована отсутствующим URL, недоступным оригиналом, конфликтующим существующим материалом или необходимым разрешением.
+ 
+-Перед переводом один раз прочитай [словарь терминов](../../../translation-glossary.md) в корне репозитория и применяй его по правилам рабочего процесса. Словарь ведёт пользователь; не изменяй его без явного запроса.
++Перед переводом один раз прочитай [словарь терминов](../../../translation-glossary.md) в корне репозитория и применяй его по правилам рабочего процесса. Словарь ведёт пользователь; не изменяй его без явного запроса.
++
++Сразу после сохранения оригинала выполни `pnpm translation:terms select <снимок.json>`. Передай подборку редактору. В манифест новой статьи добавь `sourceSnapshot` с путём к этому снимку; при итоговой проверке разбери замечания по каждому вхождению.
+ 
+ Каждый перевод обязан иметь ровно один авторский тег, соответствующий полю `author` по `tag-system.md`. Если автора ещё нет в реестре авторских тегов, добавь для него один уникальный канонический тег и соответствие до проверки публикации. Это требование относится только к категории `translations`.
+ 
+diff --git a/.agents/skills/translate-publish-article/references/workflow.md b/.agents/skills/translate-publish-article/references/workflow.md
+--- a/.agents/skills/translate-publish-article/references/workflow.md
++++ b/.agents/skills/translate-publish-article/references/workflow.md
+@@ -168,7 +168,9 @@
+ 
+ Переведи все содержательные элементы оригинала по правилам раздела «Перевод». Не сокращай повторения, оговорки и примеры только потому, что они кажутся избыточными. Не улучшай аргументацию автора и не добавляй пояснения от себя.
+ 
+-### 2. Сверка с оригиналом
++### 2. Сверка с оригиналом
++
++Для каждого выбранного по оригиналу термина найди соответствующее место в переводе. При нескольких значениях сверь контекст и редакцию игры. Проверь первое содержательное упоминание класса в основном тексте, включая курсивный оригинал в скобках. После исправления прочитай фразу с предлогом, согласуемыми словами и местоимениями. Прогони проверку на окончательной версии MDX.
+ 
+ Последовательно сопоставь перевод с сохранённой рабочей копией оригинала. Проверь каждый заголовок, абзац, пункт списка, цитату, таблицу, примечание, подпись, alt-текст и содержательную ссылку. Нельзя ограничиваться общим перечитыванием статьи.
+ 
+diff --git a/.agents/skills/translate-publish-article/references/helpers.md b/.agents/skills/translate-publish-article/references/helpers.md
+--- a/.agents/skills/translate-publish-article/references/helpers.md
++++ b/.agents/skills/translate-publish-article/references/helpers.md
+@@ -78,7 +78,9 @@
+ - Запись нескольких файлов не является единой транзакцией. При ошибке отчёт перечислит уже записанные файлы; исправь причину и повтори `preview`, `apply`, `check`, сохраняя пользовательские изменения.
+ - Неожиданный формат реестра вызывает ошибку. Обработай нужные записи вручную, сохранив неизвестное содержимое; целиком реестры в контекст не выводи.
+ 
+-После изменения помощников запускай:
++Для работы со словарём используй `pnpm translation:terms select <снимок.json>`, для проверки одной статьи — `pnpm translation:terms one <файл.mdx> [снимок.json]`, для аудита — `pnpm translation:terms latest <N>`. Добавь `--json` для машинного отчёта. Команды публикации принимают `sourceSnapshot` в манифесте и используют исходный текст для пояснения замечаний. Автоматические правила охватывают DC и Artificer. Остальные термины из выборки сверяет редактор.
++
++После изменения помощников запускай:
+ 
+ ```text
+ node --test .agents/skills/translate-publish-article/scripts/lookup-registries.test.mjs .agents/skills/translate-publish-article/scripts/publication.test.mjs .agents/skills/translate-publish-article/scripts/source-cache.test.mjs
+diff --git a/.agents/skills/translate-publish-article/scripts/publication-lib.mjs b/.agents/skills/translate-publish-article/scripts/publication-lib.mjs
+--- a/.agents/skills/translate-publish-article/scripts/publication-lib.mjs
++++ b/.agents/skills/translate-publish-article/scripts/publication-lib.mjs
+@@ -2,7 +2,8 @@
+ import { resolve, relative, dirname, isAbsolute, extname } from 'node:path';
+ import { createRequire } from 'node:module';
+ import { pathToFileURL, fileURLToPath } from 'node:url';
+-import { normalizeUrl } from './lookup-registries.mjs';
++import { normalizeUrl } from './lookup-registries.mjs';
++import { withTerminology } from '../../../../scripts/publication-terms.mjs';
+ 
+ export const repositoryRoot = fileURLToPath(new URL('../../../../', import.meta.url));
+ const require = createRequire(import.meta.url);
+@@ -194,7 +195,7 @@
+       if (url.hash && !target.anchors.has(decodeURIComponent(url.hash.slice(1)))) throw new Error('Heading anchor does not exist');
+     });
+   }
+-  return { ok: errors.length === 0, errors, warnings, images: article.images.length };
++  return withTerminology(root, path, article, options, { ok: errors.length === 0, errors, warnings, images: article.images.length });
+ }
+ 
+ export function commitFiles(root, changes) {
+diff --git a/.agents/skills/translate-publish-article/scripts/publish-article.mjs b/.agents/skills/translate-publish-article/scripts/publish-article.mjs
+--- a/.agents/skills/translate-publish-article/scripts/publish-article.mjs
++++ b/.agents/skills/translate-publish-article/scripts/publish-article.mjs
+@@ -171,7 +171,7 @@
+   const translationAfter = updateTranslations(translationsText, [originalTitle, data.title, data.author, data.translator, `<${canonicalUrl}>`, `<https://cyborgsandmages.com${internalPath}>`], key);
+   if (externalAfter !== externalText) changes.push({ path: 'external-links.md', before: externalText, after: externalAfter });
+   if (translationAfter !== translationsText) changes.push({ path: 'translated-articles.md', before: translationsText, after: translationAfter });
+-  return { changes, report: { ok: true, article: path, changedFiles: changes.map(change => change.path), internalLinksReplaced: replacements.length, updatedBacklinks, addedExternalUrls, fullUrl: `https://cyborgsandmages.com${internalPath}`, warnings } };
++  return { changes, report: { ok: true, article: path, changedFiles: changes.map(change => change.path), internalLinksReplaced: replacements.length, updatedBacklinks, addedExternalUrls, fullUrl: `https://cyborgsandmages.com${internalPath}`, warnings, terminology: finalValidation.terminology } };
+ }
+ 
+ export async function runPublication(root, input, mode) {
+diff --git a/.agents/skills/translate-publish-article/scripts/publication.test.mjs b/.agents/skills/translate-publish-article/scripts/publication.test.mjs
+--- a/.agents/skills/translate-publish-article/scripts/publication.test.mjs
++++ b/.agents/skills/translate-publish-article/scripts/publication.test.mjs
+@@ -19,7 +19,8 @@
+   t.after(() => { if (dirname(resolve(root)) !== resolve(tmpdir()) || !root.includes('publication-test-')) throw new Error('Unsafe cleanup'); rmSync(root, { recursive: true, force: true }); });
+   const put = (name, text) => { const path = safePath(root, name); mkdirSync(dirname(path), { recursive: true }); writeFileSync(path, text); };
+   put('src/content/config.ts', readFileSync(join(repositoryRoot, 'src/content/config.ts')));
+-  put('tag-system.md', readFileSync(join(repositoryRoot, 'tag-system.md')));
++  put('tag-system.md', readFileSync(join(repositoryRoot, 'tag-system.md')));
++  put('translation-glossary.md', readFileSync(join(repositoryRoot, 'translation-glossary.md')));
+   put(target, front('https://example.com/related', '## Section\n\nTarget.'));
+   put(article, front('https://example.com/new', '## Section\n\n[**Related**](https://example.com/related#section)\n\n[Remaining](https://other.com/page?utm_source=test)\n\n[Video](https://www.youtube.com/watch?v=video)\n\n[Short video](https://youtu.be/video)\n\n[Embedded video](https://www.youtube-nocookie.com/embed/video)'));
+   put(old, front('https://example.com/old', '[New][new]\n\n[new]: https://example.com/new#section "Title"\n\n`https://example.com/new`\n\n```md\n[Code](https://example.com/new)\n```'));
