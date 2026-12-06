@@ -302,6 +302,10 @@
 
 - `src/content/posts/translations/alexandrian-alexanders-rule.mdx`
 
+## <http://dmdavid.com/tag/22-reasons-why-a-non-player-character-wont-cooperate>
+
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+
 ## <http://dmdavid.com/tag/a-butcher-a-baker-and-naughty-nannies-in-the-city-state-of-the-invincible-overlord>
 
 - `src/content/posts/translations/dmdavid-city-state-weird-questions.mdx`
@@ -309,14 +313,24 @@
 ## <http://dmdavid.com/tag/a-priest-a-warlock-and-a-dwarf-walk-into-a-bar-and-nothing-happens>
 
 - `src/content/posts/translations/dmdavid-encouraging-role-playing.mdx`
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
 
 ## <http://dmdavid.com/tag/choosing-which-type-of-perception-check-fits-a-situation>
 
 - `src/content/posts/translations/dmdavid-is-it-noticed-how-to-run-alertness.mdx`
 
+## <http://dmdavid.com/tag/create-better-encounters-by-considering-what-your-monsters-want>
+
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+
+## <http://dmdavid.com/tag/delegate-to-run-better-role-playing-game-sessions-by-doing-less>
+
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+
 ## <http://dmdavid.com/tag/everything-i-know-about-tracking-initiative>
 
 - `src/content/posts/translations/dmdavid-delegate-game-mastering.mdx`
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
 
 ## <http://dmdavid.com/tag/evolution-of-the-skill-challenge>
 
@@ -334,6 +348,14 @@
 
 - `src/content/posts/translations/dmdavid-threat-nearly-killed-dnd-twice.mdx`
 
+## <http://dmdavid.com/tag/how-to-end-combat-encounters-before-they-become-a-grind>
+
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+
+## <http://dmdavid.com/tag/how-to-reveal-backstory-in-a-role-playing-game>
+
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+
 ## <http://dmdavid.com/tag/matters-of-taste>
 
 - `src/content/posts/translations/dmdavid-proficiency-and-bounded-accuracy-in-dd-next.mdx`
@@ -349,6 +371,10 @@
 ## <http://dmdavid.com/tag/puzzle-traps>
 
 - `src/content/posts/translations/dmdavid-fun-of-mysteries.mdx`
+
+## <http://dmdavid.com/tag/running-scenes-and-summaries-that-free-players-and-reveal-characters>
+
+- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
 
 ## <http://dmdavid.com/tag/saving-throw-proficiency-and-ghouls>
 
@@ -381,6 +407,10 @@
 ## <http://dmdavid.com/tag/the-pros-and-cons-of-dds-ability-checks>
 
 - `src/content/posts/translations/dmdavid-challenging-player-skill.mdx`
+
+## <http://dmdavid.com/tag/the-threat-that-nearly-killed-dungeons-dragons-twice>
+
+- `src/content/posts/translations/dmdavid-why-fourth-edition-seemed-like-the-savior-dd-needed.mdx`
 
 ## <http://dmdavid.com/tag/tomb-of-horrors-still-ranks-as-dungeons-dragons-best-villain>
 
@@ -804,16 +834,6 @@
 
 - `src/content/posts/translations/running-ruined-cities.mdx`
 
-## <http://hillcantons.blogspot.com/2010/11/introducing-mystery-and-legend-into.html>
-
-- `src/content/posts/translations/pleasures-of-osr-emergent-story-and-open-worlds.mdx`
-- `src/content/posts/translations/proairetic-code-player-driven-mystery-sandbox.mdx`
-
-## <http://hillcantons.blogspot.com/2010/11/introducing-mystery-and-legend-into_05.html>
-
-- `src/content/posts/translations/pleasures-of-osr-emergent-story-and-open-worlds.mdx`
-- `src/content/posts/translations/proairetic-code-player-driven-mystery-sandbox.mdx`
-
 ## <http://hillcantons.blogspot.com/2012/05/designing-undercities-giant.html>
 
 - `src/content/posts/translations/pointcrawling-undercities.mdx`
@@ -918,6 +938,14 @@
 ## <http://kellri.blogspot.com/2008/07/cdd4-final-version-3.html>
 
 - `src/content/posts/translations/hackslashmaster-so-called-wilderness.mdx`
+
+## <http://markstretton.blogspot.com/2016/07/how-effective-is-arrow-against-charging.html>
+
+- `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
+
+## <http://markstretton.blogspot.com/2016/08/how-many-arrows-can-warbow-shoot.html>
+
+- `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
 
 ## <http://maziriansgarden.blogspot.com/2015/09/to-where-have-i-opened-way.html>
 
@@ -1044,6 +1072,7 @@
 
 ## <http://oldguyrpg.blogspot.com/2009/06/dispelling-myth-sandbox-prep.html>
 
+- `src/content/posts/translations/hillcantons-introducing-mystery-and-legend-into-sandbox.mdx`
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
 
 ## <http://oxrep.classics.ox.ac.uk/databases/shipwrecks_database>
@@ -2265,11 +2294,6 @@
 
 - `src/content/posts/translations/creighton-borderland-of-adventure.mdx`
 
-## <http://www.creightonbroadhurst.com/how-i-use-evernote-to-organise-my-campaign>
-
-- `src/content/posts/translations/creighton-5-ios-apps-that-help-me-run-my-campaign.mdx`
-- `src/content/posts/translations/creighton-borderland-of-adventure.mdx`
-
 ## <http://www.creightonbroadhurst.com/ill-write-131000-design-words-in-2019>
 
 - `src/content/posts/translations/creighton-2-campaign-prep-is-awesome.mdx`
@@ -2285,6 +2309,7 @@
 ## <http://www.creightonbroadhurst.com/shattered-star-setup>
 
 - `src/content/posts/translations/creighton-gm-advice-4-reasons-you-should-have-a-copy-of-your-pcs-sheets.mdx`
+- `src/content/posts/translations/creighton-how-i-use-evernote-to-organise-my-campaign.mdx`
 
 ## <http://www.creightonbroadhurst.com/the-concept-of-cr-appropriate-challenges-is-too-ingrained-in-our-minds>
 
@@ -2317,6 +2342,10 @@
 ## <http://www.d20pfsrd.com/gamemastering/other-rules/settlements>
 
 - `src/content/posts/translations/fistsofcinderandstone-designing-settlements.mdx`
+
+## <http://www.d20play.com>
+
+- `src/content/posts/translations/dmdavid-sharpshooters-worst-thing-in-dd.mdx`
 
 ## <http://www.d20srd.org/srd/epic/monsters/leshay.htm>
 
@@ -2958,6 +2987,14 @@
 
 - `src/content/posts/translations/creighton-borderland-of-adventure.mdx`
 
+## <http://www.ragingswan.com/20-things-to-find-in-a-vermin-infested-dungeon>
+
+- `src/content/posts/translations/creighton-how-i-use-evernote-to-organise-my-campaign.mdx`
+
+## <http://www.ragingswan.com/20-things-to-find-on-a-beach>
+
+- `src/content/posts/translations/creighton-how-i-use-evernote-to-organise-my-campaign.mdx`
+
 ## <http://www.ragingswan.com/free-resources>
 
 - `src/content/posts/translations/creighton-3-things-behind-gm-screen.mdx`
@@ -3094,6 +3131,10 @@
 ## <http://www.simetric.co.uk/si_materials.htm>
 
 - `src/content/posts/translations/chrisharrison-sling-medieval-europe.mdx`
+
+## <http://www.sjgames.com/killer>
+
+- `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
 
 ## <http://www.sorcerers.net/Games/Torment/Walkthrough/act3-underground/underground-overview.php>
 
@@ -3244,11 +3285,6 @@
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
-## <https://acoup.blog/2019/10/11/collections-the-preposterous-tactics-of-the-loot-train-battle-game-of-thrones-s7e4>
-
-- `src/content/posts/translations/acoup-shield-walls-and-spacing.mdx`
-- `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
-
 ## <https://acoup.blog/2019/11/22/collections-why-are-there-no-empires-in-age-of-empires>
 
 - `src/content/posts/translations/acoup-battle-of-helms-deep-part-iv-men-of-rohan.mdx`
@@ -3257,19 +3293,9 @@
 
 - `src/content/posts/translations/acoup-bread-2-big-farms.mdx`
 
-## <https://acoup.blog/2019/12/12/collections-a-trip-through-cicero-natural-law>
-
-- `src/content/posts/translations/acoup-bread-2-big-farms.mdx`
-- `src/content/posts/translations/acoup-universal-warrior-part-iii.mdx`
-
 ## <https://acoup.blog/2020/03/17/new-acquisitions-hoplite-style-disease-control-march-17-2020>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-iia.mdx`
-
-## <https://acoup.blog/2020/03/27/a-trip-through-dhuoda-of-uzes-carolingian-values>
-
-- `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
-- `src/content/posts/translations/acoup-bread-2-big-farms.mdx`
 
 ## <https://acoup.blog/2020/04/24/fireside-friday-april-24-2020>
 
@@ -3302,11 +3328,7 @@
 ## <https://acoup.blog/2021/09/17/collections-no-mans-land-part-i-the-trench-stalemate>
 
 - `src/content/posts/translations/acoup-fortification-part-v-age-of-industrial-firepower.mdx`
-
-## <https://acoup.blog/2021/09/24/collections-no-mans-land-part-ii-breaking-the-stalemate>
-
-- `src/content/posts/translations/acoup-fortification-part-v-age-of-industrial-firepower.mdx`
-- `src/content/posts/translations/total-generalship-part-iiib-officers.mdx`
+- `src/content/posts/translations/acoup-no-mans-land-part-ii-breaking-stalemate.mdx`
 
 ## <https://acoup.blog/2021/10/08/collections-luigi-cadorna-was-the-worst>
 
@@ -3351,15 +3373,40 @@
 ## <https://acoup.blog/2023/06/16/collections-how-to-raise-a-roman-army-the-dilectus>
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
+
+## <https://acoup.blog/2023/07/21/collections-how-to-roman-republic-101-part-i-spqr>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
+
+## <https://acoup.blog/2023/07/27/collections-how-to-roman-republic-101-part-ii-romans-assemble>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
+
+## <https://acoup.blog/2023/08/11/collections-how-to-roman-republic-101-part-iiia-starting-down-the-path-of-honors>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
+
+## <https://acoup.blog/2023/08/18/collections-how-to-roman-republic-101-part-iiib-imperium>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
 
 ## <https://acoup.blog/2023/08/25/collections-how-to-roman-republic-part-iiic-ten-tribunes-two-censors-and-twenty-six-guys>
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
 
-## <https://acoup.blog/2023/10/20/collections-how-to-roman-republic-101-addenda-the-socii>
+## <https://acoup.blog/2023/09/22/collections-how-to-roman-republic-part-iv-the-senate>
 
-- `src/content/posts/translations/acoup-ancient-mediterranean-mercenaries.mdx`
-- `src/content/posts/translations/acoup-roman-infantry-tactics-pilum.mdx`
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
+
+## <https://acoup.blog/2023/10/06/collections-how-to-roman-republic-part-v-the-courts>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
+
+## <https://acoup.blog/2023/11/03/collections-how-to-roman-republic-101-addenda-the-provinces>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
 
 ## <https://acoup.blog/2024/01/19/collections-phalanxs-twilight-legions-triumph-part-ia-heirs-of-alexander>
 
@@ -3380,11 +3427,6 @@
 ## <https://acoup.blog/2024/05/24/collections-on-the-reign-of-alexander-iii-of-macedon-the-great-part-ii>
 
 - `src/content/posts/translations/acoup-ancient-mediterranean-mercenaries.mdx`
-
-## <https://acoup.blog/2024/06/07/collections-how-to-raise-a-tribal-army-in-pre-roman-europe-part-i-aristocrats-retainers-and-clients>
-
-- `src/content/posts/translations/acoup-ancient-mediterranean-mercenaries.mdx`
-- `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
 
 ## <https://acoup.blog/2024/06/14/collections-how-to-raise-a-tribal-army-in-pre-roman-europe-part-ii-government-without-states>
 
@@ -3514,10 +3556,12 @@
 
 ## <https://awoiaf.westeros.org/index.php/Arakh>
 
+- `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://awoiaf.westeros.org/index.php/Dothraki>
 
+- `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
 ## <https://axthetable.wordpress.com/2017/10/23/the-origin-of-the-term-story-games>
@@ -3766,11 +3810,6 @@
 
 - `src/content/posts/translations/coinsandscrolls-underground-economy.mdx`
 
-## <https://coinsandscrolls.blogspot.com/2019/06/osr-mercenary-pointcrawl-in-14th.html>
-
-- `src/content/posts/translations/coinsandscrolls-hireling-morale-and-fear.mdx`
-- `src/content/posts/translations/sienas-six-mile-hex.mdx`
-
 ## <https://coinsandscrolls.blogspot.com/2019/07/book-notes-captains-of-fortune-profiles.html>
 
 - `src/content/posts/translations/coinsandscrolls-hireling-morale-and-fear.mdx`
@@ -4001,6 +4040,7 @@
 
 ## <https://dmdavid.com/tag/dungeon-masters-instead-of-plots-prepare-secrets-clues-and-leads>
 
+- `src/content/posts/translations/dmdavid-descent-into-avernus-flawed-hooks.mdx`
 - `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
 
 ## <https://dmdavid.com/tag/end-your-descriptions-with-something-that-inspires-players-to-act>
@@ -4010,16 +4050,6 @@
 ## <https://dmdavid.com/tag/event-driven-d-theyre-about-villains>
 
 - `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
-
-## <https://dmdavid.com/tag/every-version-of-dd-has-initiative-but-no-rule-changed-as-much>
-
-- `src/content/posts/translations/dmdavid-most-important-gamer-after-gary.mdx`
-- `src/content/posts/translations/dmdavid-turns-and-turn-order-are-the-worst.mdx`
-
-## <https://dmdavid.com/tag/for-10-years-dd-suffered-from-an-unplayable-initiative-system-blame-the-games-wargaming-roots>
-
-- `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
-- `src/content/posts/translations/dmdavid-turns-and-turn-order-are-the-worst.mdx`
 
 ## <https://dmdavid.com/tag/forcing-characters-into-tough-choices>
 
@@ -4037,19 +4067,17 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
-## <https://dmdavid.com/tag/how-the-flawed-hooks-in-descent-into-avernus-might-make-dd-players-feel-railroaded>
-
-- `src/content/posts/translations/dmdavid-choose-your-adventure-pacing-decisions.mdx`
-- `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
-
 ## <https://dmdavid.com/tag/how-to-build-a-dd-monk-so-good-that-dms-want-to-cheat>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
-## <https://dmdavid.com/tag/how-to-use-scenes-and-summaries-to-focus-on-the-best-parts-of-a-role-playing-adventure>
+## <https://dmdavid.com/tag/how-to-build-a-dd-polearm-master-that-might-be-better-than-a-sharpshooter>
 
-- `src/content/posts/translations/dmdavid-choose-your-adventure-pacing-decisions.mdx`
-- `src/content/posts/translations/dmdavid-npc-wont-cooperate.mdx`
+- `src/content/posts/translations/dmdavid-sharpshooters-worst-thing-in-dd.mdx`
+
+## <https://dmdavid.com/tag/how-to-build-a-sharpshooter-who-wins-dd-if-the-rest-of-your-group-doesnt-mind>
+
+- `src/content/posts/translations/dmdavid-sharpshooters-worst-thing-in-dd.mdx`
 
 ## <https://dmdavid.com/tag/if-a-mind-flayer-fed-on-dd-pcs-brains-it-would-go-hungry-should-pc-intelligence-matter>
 
@@ -4058,6 +4086,10 @@
 ## <https://dmdavid.com/tag/if-you-want-to-write-games-for-everyone-play-with-everyone>
 
 - `src/content/posts/translations/dmdavid-11-dm-tips-winter-fantasy-2020.mdx`
+
+## <https://dmdavid.com/tag/improve-the-start-of-baldurs-gate-descent-into-avernus-with-these-2-add-on-adventures>
+
+- `src/content/posts/translations/dmdavid-descent-into-avernus-flawed-hooks.mdx`
 
 ## <https://dmdavid.com/tag/little-known-dd-classics-fez>
 
@@ -4091,19 +4123,9 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
-## <https://dmdavid.com/tag/sharpshooters-are-the-worst-thing-in-dd-but-that-speaks-well-of-fifth-edition>
-
-- `src/content/posts/translations/dmdavid-find-fun-in-traps.mdx`
-- `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
-
 ## <https://dmdavid.com/tag/stop-favoring-perception-for-searches-in-dd>
 
 - `src/content/posts/translations/dmdavid-find-fun-in-traps.mdx`
-
-## <https://dmdavid.com/tag/strong-moral-dilemmas-in-dd-and-the-unwanted-kind-that-keeps-appearing>
-
-- `src/content/posts/translations/dmdavid-difficult-dilemmas.mdx`
-- `src/content/posts/translations/dmdavid-end-combat-before-grind.mdx`
 
 ## <https://dmdavid.com/tag/tag/winter-fantasy>
 
@@ -4116,11 +4138,6 @@
 ## <https://dmdavid.com/tag/the-4-unwritten-rules-no-dungeon-master-should-break>
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
-
-## <https://dmdavid.com/tag/the-media-furor-that-introduced-the-bizarre-intellectual-game-of-dungeons-dragons-to-america>
-
-- `src/content/posts/translations/dmdavid-palace-silver-princess-scandal.mdx`
-- `src/content/posts/translations/dmdavid-palace-silver-princess-story.mdx`
 
 ## <https://dmdavid.com/tag/the-one-dd-playtest-big-and-small-surprises-and-why-i-like-the-controversial-critical-hit-rule>
 
@@ -4138,28 +4155,14 @@
 
 - `src/content/posts/translations/angrygm-magical-item-analysis-pregame.mdx`
 
-## <https://dmdavid.com/tag/when-you-describe-outcomes-flatter-your-games-heroes-and-monsters>
-
-- `src/content/posts/translations/dmdavid-d20-tests-make-experts-look-inept.mdx`
-- `src/content/posts/translations/dmdavid-swingy-d20-checks-feature.mdx`
-
 ## <https://dmdavid.com/tag/why-dungeons-dragons-and-role-playing-took-years-to-leave-the-dungeon>
 
+- `src/content/posts/translations/dmdavid-descent-into-avernus-flawed-hooks.mdx`
 - `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
-
-## <https://dmdavid.com/tag/why-fourth-edition-seemed-like-the-savior-dungeons-dragons-needed>
-
-- `src/content/posts/translations/dmdavid-fixing-obnoxious-people-shrank-appeal.mdx`
-- `src/content/posts/translations/dmdavid-threat-nearly-killed-dnd-twice.mdx`
 
 ## <https://dmdavid.com/tag/would-dungeons-dragons-play-better-if-it-stayed-loyal-to-how-gary-gygax-awarded-hit-points>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
-
-## <https://dmdavid.com/tag/would-you-play-with-a-dungeon-master-who-kept-your-character-sheet-and-hid-your-pcs-hit-points>
-
-- `src/content/posts/translations/dmdavid-11-dm-tips-winter-fantasy-2020.mdx`
-- `src/content/posts/translations/dmdavid-fixing-obnoxious-people-shrank-appeal.mdx`
 
 ## <https://dnd.dragonmag.com/2019/10/23/from-the-creators-unraveling-ravenloft/content.html>
 
@@ -4269,16 +4272,6 @@
 
 - `src/content/posts/translations/dumpstat-deep-dive-the-shield-guardian.mdx`
 
-## <https://dumpstatadventures.com/blog/deep-dive-druid-class>
-
-- `src/content/posts/translations/dumpstat-deep-dive-ranger-class.mdx`
-- `src/content/posts/translations/dumpstat-deep-dive-rogue-class.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-history-of-bigby>
-
-- `src/content/posts/translations/deep-dive-the-named-spells-ii.mdx`
-- `src/content/posts/translations/deep-dive-the-named-spells.mdx`
-
 ## <https://dumpstatadventures.com/blog/deep-dive-history-of-the-raven-queen>
 
 - `src/content/posts/translations/dumpstat-deep-dive-rogue-class.mdx`
@@ -4311,11 +4304,6 @@
 
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
 
-## <https://dumpstatadventures.com/blog/deep-dive-the-gnoll>
-
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
-- `src/content/posts/translations/dumpstat-tactics-surprise.mdx`
-
 ## <https://dumpstatadventures.com/blog/deep-dive-the-hell-hound>
 
 - `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
@@ -4327,11 +4315,6 @@
 ## <https://dumpstatadventures.com/blog/deep-dive-the-lizardfolk>
 
 - `src/content/posts/translations/dumpstat-tactics-surprise.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-the-mind-flayer>
-
-- `src/content/posts/translations/deep-dive-the-quaggoth.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring.mdx`
 
 ## <https://dumpstatadventures.com/blog/deep-dive-the-owlbear>
 
@@ -4352,11 +4335,6 @@
 ## <https://dumpstatadventures.com/blog/deep-dive-the-wyvern>
 
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-warlock-class>
-
-- `src/content/posts/translations/deep-dive-the-wight.mdx`
-- `src/content/posts/translations/dumpstat-basic-principles-successful-adventuring-part-3.mdx`
 
 ## <https://dumpstatadventures.com/blog/rewind-the-lost-spells>
 
@@ -4438,11 +4416,6 @@
 
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
 
-## <https://dumpstatadventures.com/the-gm-is-always-right/the-planes-plane-of-fire>
-
-- `src/content/posts/translations/deep-dive-the-named-spells-ii.mdx`
-- `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
-
 ## <https://dumpstatadventures.com/the-gm-is-always-right/the-planes-the-abyss>
 
 - `src/content/posts/translations/deep-dive-the-wight.mdx`
@@ -4466,11 +4439,6 @@
 ## <https://effectiviology.com/benjamin-franklin-effect>
 
 - `src/content/posts/translations/dmdavid-loveable-npcs.mdx`
-
-## <https://elmc.at/how-to-set-up-and-use-faction-turns>
-
-- `src/content/posts/translations/faction-procedures-comparative-review.mdx`
-- `src/content/posts/translations/patchworkpaladin-the-faction-turn.mdx`
 
 ## <https://emdt.bigcartel.com/product/castle-xyntillan>
 
@@ -4740,6 +4708,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Turnip_Winter>
+
+- `src/content/posts/translations/acoup-no-mans-land-part-ii-breaking-stalemate.mdx`
+
 ## <https://en.wikipedia.org/wiki/Ulaanbaatar>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -4783,6 +4755,10 @@
 ## <https://erinmevans.com/books>
 
 - `src/content/posts/translations/slushlush-lonely-planet-vayemniri-more-draconic.mdx`
+
+## <https://evernote.com>
+
+- `src/content/posts/translations/creighton-how-i-use-evernote-to-organise-my-campaign.mdx`
 
 ## <https://ew.com/article/2015/06/03/george-rr-martin-thrones-violence-women>
 
@@ -5103,11 +5079,6 @@
 
 - `src/content/posts/translations/angrygm-battletoads-problem.mdx`
 
-## <https://koboldpress.com/howling-tower-baiting-the-hook>
-
-- `src/content/posts/translations/dmdavid-adventures-missing-hook.mdx`
-- `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
-
 ## <https://legacy.drivethrurpg.com/product/19676/Book-of-Fiends?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-all-your-zaug-belong-to-us.mdx`
@@ -5132,11 +5103,6 @@
 
 - `src/content/posts/translations/ludusludorum-exemplary-elves-1.mdx`
 
-## <https://ludusludorum.com/2014/10/24/the-village-of-mistmill>
-
-- `src/content/posts/translations/ludusludorum-get-medieval-town.mdx`
-- `src/content/posts/translations/ludusludorum-get-medieval-village.mdx`
-
 ## <https://ludusludorum.com/2015/01/31/get-medieval-what-were-the-middle-ages>
 
 - `src/content/posts/translations/ludusludorum-medieval-warfare-1.mdx`
@@ -5149,6 +5115,14 @@
 
 - `src/content/posts/translations/ludusludorum-get-medieval-village.mdx`
 
+## <https://ludusludorum.com/wp-content/uploads/2014/10/Class-Demographics-for-5th-Edition-The-Population-Engine.xlsx>
+
+- `src/content/posts/translations/ludusludorum-village-of-mistmill.mdx`
+
+## <https://ludusludorum.com/wp-content/uploads/2014/10/Mistmill-A-Town.pdf>
+
+- `src/content/posts/translations/ludusludorum-village-of-mistmill.mdx`
+
 ## <https://lukegearing.itch.io/wolves-upon-the-coast-grand-campaign>
 
 - `src/content/posts/translations/sam-sorensen-which-rules-elide.mdx`
@@ -5156,6 +5130,10 @@
 ## <https://magic.wizards.com/en/articles/archive/making-magic/ten-things-every-game-needs-part-1-part-2-2011-12-19>
 
 - `src/content/posts/translations/angrygm-the-gms-burden-and-other-stories.mdx`
+
+## <https://mausritter.com>
+
+- `src/content/posts/translations/elmc-how-to-set-up-and-use-faction-turns.mdx`
 
 ## <https://mausritter.com/srd/hexcrawl-toolbox>
 
@@ -5192,6 +5170,10 @@
 ## <https://merricb.com/2014/07/07/a-primer-on-hit-points-and-healing-in-the-new-dungeons-dragons>
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
+
+## <https://merricb.com/category/descent-into-avernus>
+
+- `src/content/posts/translations/dmdavid-descent-into-avernus-flawed-hooks.mdx`
 
 ## <https://methodsetmadness.blogspot.com/2019/06/fire-blood-book-review.html>
 
@@ -5253,6 +5235,10 @@
 
 - `src/content/posts/translations/manage-your-information.mdx`
 
+## <https://offspring.lifehacker.com/how-to-start-a-d-d-club-at-your-school-1832357861>
+
+- `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
+
 ## <https://og.myth-weavers.com/generate_dungeon.php>
 
 - `src/content/posts/translations/ludusludorum-low-prep-1-nostalgia-crawl.mdx`
@@ -5290,6 +5276,10 @@
 ## <https://patchworkpaladin.com/2025/01/03/playtime-dungeon-time-wilderness-time-journey-time-faction-turns-and-calendars>
 
 - `src/content/posts/translations/patchworkpaladin-the-faction-turn.mdx`
+
+## <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/5*.html>
+
+- `src/content/posts/translations/acoup-how-to-roman-republic-addenda-socii.mdx`
 
 ## <https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/3A*.html>
 
@@ -5743,11 +5733,6 @@
 
 ## <https://standsinfire.wordpress.com/2015/11/25/this-is-halloween-roguish-archetype-the-jinx>
 
-- `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
-
-## <https://standsinfire.wordpress.com/2015/12/06/al-qadim-adventures-the-holy-slayer>
-
-- `src/content/posts/translations/tribality-avenger-part-one-and-onlyish.mdx`
 - `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
 
 ## <https://standsinfire.wordpress.com/2016/01/12/al-qadim-adventures-the-college-of-barbers>
@@ -9785,6 +9770,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 
+## <https://truedungeon.com>
+
+- `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
+
 ## <https://tsojcanth.wordpress.com/2013/08/20/free-pdf-burgs-bailiffs-warfare-too>
 
 - `src/content/posts/translations/coinsandscrolls-building-castles.mdx`
@@ -9942,6 +9931,10 @@
 ## <https://vk.com/@trpgkingdom-poteryannye-navyki-igroka-mapper>
 
 - `src/content/posts/translations/angrygm-lost-player-skills-mapping.mdx`
+
+## <https://vrv.co/series/GRNQZ129R/HarmonQuest>
+
+- `src/content/posts/translations/dmdavid-hidden-character-sheets-and-hit-points.mdx`
 
 ## <https://wallacelive.wallacecollection.org/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=60511&viewType=detailView>
 
@@ -10353,6 +10346,14 @@
 ## <https://www.amazon.com/exec/obidos/ASIN/B0CNRGJD21/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-combat-verticality.mdx`
+
+## <https://www.amazon.com/gp/product/0615642047/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=dmdavid-20&creative=9325&linkCode=as2&creativeASIN=0615642047&linkId=9d05108e9138a9ea5b5feef793779d36>
+
+- `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
+
+## <https://www.amazon.com/gp/product/B013PSZ46S/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=dmdavid-20&creative=9325&linkCode=as2&creativeASIN=B013PSZ46S&linkId=de3c1c37363f9610201a410d6c87993c>
+
+- `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
 
 ## <https://www.arkenstonepublishing.net/isabout/2021/02/18/the-sacrament-of-death>
 
@@ -10910,6 +10911,10 @@
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/17002/Monster-Manual-1e?affiliate_id=8278>
+
+- `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
+
 ## <https://www.dmsguild.com/product/17065/S3-Expedition-to-the-Barrier-Peaks-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-dungeon-pacing-room-by-room.mdx`
@@ -10973,6 +10978,10 @@
 ## <https://www.dmsguild.com/product/192379/Wrath-of-the-Minotaur-2e>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/242645/The-LichQueens-Begotten?affiliate_id=8278>
+
+- `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
 
 ## <https://www.dmsguild.com/product/246330/The-Commander--A-Class-of-Leadership-and-Combat-Tactics>
 
@@ -11835,6 +11844,10 @@
 - `src/content/posts/translations/acoup-fremen-mirage-interlude.mdx`
 - `src/content/posts/translations/acoup-universal-warrior-part-iii.mdx`
 
+## <https://www.nytimes.com/1979/09/08/archives/tunnels-are-searched-for-missing-student-described-as-brilliant.html>
+
+- `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
+
 ## <https://www.nytimes.com/2025/04/03/arts/humanities-grants-canceled-doge.html>
 
 - `src/content/posts/translations/acoup-why-archers-didnt-volley-fire.mdx`
@@ -11913,6 +11926,7 @@
 
 ## <https://www.patreon.com/user?u=20122096>
 
+- `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-iv-spartan-wealth.mdx`
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-v-spartan-government.mdx`
@@ -12037,6 +12051,10 @@
 ## <https://www.rjd20.com/search/label/The%20Worldforge>
 
 - `src/content/posts/translations/rjd20-major-powers-in-your-dd-setting.mdx`
+
+## <https://www.roleplayingtips.com/rptn/rpt619-5-tips-design-diabolical-dilemmas>
+
+- `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
 
 ## <https://www.rpg.net/columns/advanced-designers-and-dragons/advanced-designers-and-dragons56.phtml>
 
@@ -12237,6 +12255,10 @@
 ## <https://www.twitch.tv/videos/1610553185>
 
 - `src/content/posts/translations/alexandrian-review-gardens-of-ynn-stygian-library.mdx`
+
+## <https://www.un.org/en/universal-declaration-human-rights>
+
+- `src/content/posts/translations/acoup-trip-through-cicero-natural-law.mdx`
 
 ## <https://www.usf.edu/arts-sciences/departments/world-languages/about-us/hedrick.aspx>
 

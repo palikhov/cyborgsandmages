@@ -92,6 +92,7 @@
 - `DragnaCarta`
 - `Dump Stat`
 - `Dwiz`
+- `elmcat`
 - `Eric Diaz`
 - `Erik Scott de Bie`
 - `Erin D. Smale`
@@ -231,6 +232,7 @@
 | `DragnaCarta` | `DragnaCarta` |
 | `Dump Stat` | `Dump Stat` |
 | `Dwiz` | `Dwiz` |
+| `elmcat` | `elmcat` |
 | `Ed Greenwood` | `Эд Гринвуд` |
 | `Eric Diaz` | `Eric Diaz` |
 | `Erik Scott de Bie` | `Erik Scott de Bie` |
