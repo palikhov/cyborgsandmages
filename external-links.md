@@ -3322,6 +3322,10 @@
 
 - `src/content/posts/translations/hackslashmaster-on-rules-of-game.mdx`
 
+## <http://www.thealexandrian.net>
+
+- `src/content/posts/translations/alexandrian-the-dreaming-arts.mdx`
+
 ## <http://www.thearma.org/essays/howacutworks.htm>
 
 - `src/content/posts/translations/arma-historical-sword-weights.mdx`
@@ -3622,6 +3626,10 @@
 ## <https://adamtooze.substack.com/p/chartbook-128-mission-command-natos?s=w>
 
 - `src/content/posts/translations/total-generalship-part-iiib-officers.mdx`
+
+## <https://aeonsnaugauries.blogspot.com/2010/11/splintering-shields-by-material.html>
+
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
 
 ## <https://alldeadgenerations.blogspot.com/2019/07/time-risk-economy-part-ii.html>
 
@@ -4862,6 +4870,10 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
+## <https://en.wikipedia.org/wiki/Trials_and_Tribble-ations>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
+
 ## <https://en.wikipedia.org/wiki/Trolley_problem>
 
 - `src/content/posts/translations/alexandrian-ptolus-moral-dilemmas-of-magic.mdx`
@@ -5089,6 +5101,10 @@
 
 - `src/content/posts/translations/creighton-gygax-on-treasure.mdx`
 
+## <https://grognardia.blogspot.com/2008/12/dwimmermount-campaign-house-rules.html>
+
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
+
 ## <https://grognardia.blogspot.com/2009/01/dwimmermount-begins.html>
 
 - `src/content/posts/translations/alexandrian-thinking-about-morale.mdx`
@@ -5313,10 +5329,6 @@
 ## <https://media.wizards.com/2014/downloads/dnd/TuckersKobolds.pdf>
 
 - `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
-
-## <https://media.wizards.com/2018/dnd/downloads/UA-Artificer-2019.pdf>
-
-- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
 
 ## <https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1315>
 
@@ -6248,6 +6260,10 @@
 
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
 
+## <https://swordsofminaria.blogspot.com/2010/07/mmmmmm-system.html>
+
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
+
 ## <https://t.co/WfNQ9LPupJ>
 
 - `src/content/posts/translations/alexandrian-gm-dont-list-13-boxed-text-pitfalls.mdx`
@@ -6580,14 +6596,6 @@
 - `src/content/posts/translations/alexandrian-ptolus-cutting-on-the-cliffhanger.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-urban-splits.mdx`
 
-## <https://thealexandrian.net/wordpress/31509/roleplaying-games/the-art-of-pacing-part-5-bangs>
-
-- `src/content/posts/translations/alexandrian-film-banging-agendas-and-bangs.mdx`
-
-## <https://thealexandrian.net/wordpress/32605/roleplaying-games/film-banging-alien>
-
-- `src/content/posts/translations/alexandrian-film-banging-agendas-and-bangs.mdx`
-
 ## <https://thealexandrian.net/wordpress/3343/roleplaying-games/untested-the-local-magic-market-part-2-greyhawk>
 
 - `src/content/posts/translations/alexandrian-untested-the-local-magic-market.mdx`
@@ -6702,6 +6710,7 @@
 ## <https://thealexandrian.net/wordpress/37184/roleplaying-games/eternal-lies-act-ii-floating-scenes>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
 
 ## <https://thealexandrian.net/wordpress/37406/roleplaying-games/eternal-lies-the-obelisk-of-axum>
 
@@ -6842,6 +6851,10 @@
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
 
+## <https://thealexandrian.net/wordpress/3898/roleplaying-games/gary-gygaxs-house-rules-for-odd>
+
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
+
 ## <https://thealexandrian.net/wordpress/3903/roleplaying-games/reactions-to-odd-character-sheets>
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
@@ -6863,6 +6876,7 @@
 - `src/content/posts/translations/alexandrian-game-structures-addendum-katanas-trenchcoats.mdx`
 - `src/content/posts/translations/alexandrian-gm-dont-list-10-idea-rolls.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-developing-taint.mdx`
+- `src/content/posts/translations/alexandrian-random-gm-tips-making-clues.mdx`
 - `src/content/posts/translations/alexandrian-rulings-in-practice-gathering-information.mdx`
 - `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 - `src/content/posts/translations/alexandrian-standoffs-surprise.mdx`
@@ -7183,6 +7197,7 @@
 
 - `src/content/posts/translations/alexandrian-ask-1-dejected-in-dragon-heist.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41132/roleplaying-games/in-the-shadow-of-the-spire-session-17a-shilukars-lair>
 
@@ -7208,11 +7223,14 @@
 ## <https://thealexandrian.net/wordpress/41225/roleplaying-games/dragon-heist-remix-part-1b-other-factions>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41238/roleplaying-games/dragon-heist-remix-part-1c-player-character-factions>
 
 - `src/content/posts/translations/alexandrian-ask-2-invested-in-dragon-heist.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
 
 ## <https://thealexandrian.net/wordpress/41262/roleplaying-games/thought-of-the-day-evolution-of-session-zero>
 
@@ -7221,15 +7239,19 @@
 ## <https://thealexandrian.net/wordpress/41287/roleplaying-games/dragon-heist-remix-part-5c-the-nimblewright-investigation>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41302/roleplaying-games/dragon-heist-remix-part-3-faction-outposts>
 
 - `src/content/posts/translations/alexandrian-ask-15-speedrunning-dragon-heist.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-2-gralhund-villa.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41308/roleplaying-games/dragon-heist-remix-part-3b-more-faction-outposts>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/4131/roleplaying-games/reactions-to-odd-experience-points>
 
@@ -7239,30 +7261,39 @@
 ## <https://thealexandrian.net/wordpress/41316/roleplaying-games/dragon-heist-remix-part-3c-response-teams>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41326/roleplaying-games/dragon-heist-remix-part-3d-other-response-teams>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41345/roleplaying-games/dragon-heist-remix-part-4-the-eyes-of-the-stone>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
 
 ## <https://thealexandrian.net/wordpress/41356/roleplaying-games/dragon-heist-remix-part-4b-bregan-daerthe-sea-maidens-faire>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
+- `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
 
 ## <https://thealexandrian.net/wordpress/41367/roleplaying-games/dragon-heist-remix-part-4c-cassalanter-villa>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41380/roleplaying-games/dragon-heist-remix-part-4d-xanathars-lair>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/41390/roleplaying-games/dragon-heist-remix-4e-zhentarim-kolat-towers>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/4142/random/definitions-of-science-fiction>
 
@@ -7283,32 +7314,40 @@
 ## <https://thealexandrian.net/wordpress/42791/roleplaying-games/dragon-heist-remix-part-5-clues-and-timelines>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42801/roleplaying-games/dragon-heist-remix-part-5b-finding-floon>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42806/roleplaying-games/dragon-heist-remix-part-5d-backtracking-dalakhar-kalain>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42810/roleplaying-games/dragon-heist-remix-part-5e-outpost-and-lair-revelation-lists>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
+- `src/content/posts/translations/alexandrian-random-gm-tips-making-clues.mdx`
 
 ## <https://thealexandrian.net/wordpress/42815/roleplaying-games/dragon-heist-remix-part-6-golorr-artifacts>
 
 - `src/content/posts/translations/alexandrian-ask-15-speedrunning-dragon-heist.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42819/roleplaying-games/dragon-heist-remix-part-6b-the-brandath-crypts>
 
 - `src/content/posts/translations/alexandrian-ask-15-speedrunning-dragon-heist.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42824/roleplaying-games/dragon-heist-remix-part-6c-the-vault>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42831/roleplaying-games/over-the-edge-one-weird-twist>
 
@@ -7317,6 +7356,7 @@
 ## <https://thealexandrian.net/wordpress/42841/roleplaying-games/dragon-heist-remix-addendum-first-impressions>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 - `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-creating-the-characters.mdx`
 
 ## <https://thealexandrian.net/wordpress/42848/roleplaying-games/over-the-edge-3rd-edition-system-cheat-sheet>
@@ -7330,14 +7370,17 @@
 ## <https://thealexandrian.net/wordpress/42890/roleplaying-games/dragon-heist-remix-part-6d-faction-reports-of-the-grand-game-gralhund-and-jarlaxle>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42898/roleplaying-games/dragon-heist-part-6e-cassalanter-faction-report-on-the-grand-game>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42907/roleplaying-games/dragon-heist-remix-part-6f-faction-reports-xanathar-and-zhentarim>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 
 ## <https://thealexandrian.net/wordpress/42912/roleplaying-games/dragon-heist-remix-addendum-fancy-props>
 
@@ -7397,10 +7440,28 @@
 ## <https://thealexandrian.net/wordpress/43291/roleplaying-games/a-night-in-trollskull-manor-part-2-setting-up-trollskull-manor>
 
 - `src/content/posts/translations/alexandrian-ask-5-ordering-from-gms-menu.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx`
+
+## <https://thealexandrian.net/wordpress/43305/roleplaying-games/a-night-in-trollskull-manor-part-3-patron-tables-events>
+
+- `src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx`
+
+## <https://thealexandrian.net/wordpress/43312/roleplaying-games/a-night-in-trollskull-manor-patron-topics-agendas>
+
+- `src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx`
+
+## <https://thealexandrian.net/wordpress/43319/roleplaying-games/a-night-in-trollskull-manor-part-5-patrons>
+
+- `src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx`
+
+## <https://thealexandrian.net/wordpress/43320/roleplaying-games/a-night-in-trollskull-manor-part-6-renaer-friends>
+
+- `src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx`
 
 ## <https://thealexandrian.net/wordpress/43336/roleplaying-games/a-night-in-trollskull-manor-addendum-manor-menu>
 
 - `src/content/posts/translations/alexandrian-ask10.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx`
 
 ## <https://thealexandrian.net/wordpress/43368/roleplaying-games/design-notes-scenario-hooks-for-over-the-edge>
 
@@ -7511,6 +7572,7 @@
 ## <https://thealexandrian.net/wordpress/44127/roleplaying-games/dragon-heist-remix-addendum-the-dragon-of-dragon-heist>
 
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
+- `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-back-back-to-the-dungeon.mdx`
 
 ## <https://thealexandrian.net/wordpress/44160/roleplaying-games/dragon-heist-the-final-session>
@@ -7736,6 +7798,7 @@
 
 ## <https://thealexandrian.net/wordpress/45480/roleplaying-games/running-castle-blackmoor-part-11-blackmoor>
 
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
 - `src/content/posts/translations/alexandrian-running-castle-blackmoor.mdx`
 
 ## <https://thealexandrian.net/wordpress/45486/roleplaying-games/from-waterdeep-to-avernus>
@@ -7875,6 +7938,10 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
+## <https://thealexandrian.net/wordpress/46340/roleplaying-games/random-gm-tip-making-clues-part-2>
+
+- `src/content/posts/translations/alexandrian-random-gm-tips-making-clues.mdx`
+
 ## <https://thealexandrian.net/wordpress/46362/roleplaying-games/every-edition-of-dd-a-quick-history-of-the-worlds-first-roleplaying-game>
 
 - `src/content/posts/translations/alexandrian-framing-combat-encounters.mdx`
@@ -7954,6 +8021,10 @@
 ## <https://thealexandrian.net/wordpress/46787/roleplaying-games/remixing-avernus-part-7g-the-devils-of-baldurs-gate>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
+
+## <https://thealexandrian.net/wordpress/46825/roleplaying-games/5e-encumbrance-by-stone-part-2-the-sheet>
+
+- `src/content/posts/translations/alexandrian-5e-encumbrance-by-stone.mdx`
 
 ## <https://thealexandrian.net/wordpress/46883/roleplaying-games/remixing-avernus-part-7h-avernian-random-encounters>
 
@@ -8696,6 +8767,7 @@
 
 ## <https://thealexandrian.net/wordpress/7849/roleplaying-games/reactions-to-odd-turns-rounds-and-segments-oh-my>
 
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
 
 ## <https://thealexandrian.net/wordpress/8157/roleplaying-games/on-the-matter-of-quantum-ogres>
@@ -9958,6 +10030,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 
+## <https://trollsmyth.blogspot.com/2008/05/shields-shall-be-splintered.html>
+
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
+
 ## <https://truedungeon.com>
 
 - `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
@@ -10170,6 +10246,10 @@
 ## <https://web.archive.org/web/20100324065908/http://webamused.com:80/bumblers?p=160>
 
 - `src/content/posts/translations/rambling-bumblers-sandbox-play.mdx`
+
+## <https://web.archive.org/web/20100327201346/https:/www.rpgblog2.com/2010/03/d-rules-variants-perrin-conventions.html>
+
+- `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
 
 ## <https://web.archive.org/web/20110419191117/http://www.maisonstclaire.org/resources/pricelist/pricelist.html>
 
@@ -10408,6 +10488,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-roleplaying-ability-damage.mdx`
 
+## <https://www.amazon.com/exec/obidos/ASIN/0747240590/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
+
 ## <https://www.amazon.com/exec/obidos/ASIN/0786928735/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-dilemma-gauntlet.mdx`
@@ -10428,6 +10512,10 @@
 ## <https://www.amazon.com/exec/obidos/ASIN/0935696318/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/0954752635/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/1565044851/digitalcomi0a-20>
 
@@ -10469,6 +10557,14 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/1848636172/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
+
+## <https://www.amazon.com/exec/obidos/ASIN/1908983493/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/1950568172/digitalcomi0a-20>
 
@@ -11944,6 +12040,10 @@
 
 - `src/content/posts/translations/acoup-siege-of-gondor-part-v-flails.mdx`
 
+## <https://www.lulu.com/content/976187>
+
+- `src/content/posts/translations/alexandrian-tales-from-the-table-unexpected-successes.mdx`
+
 ## <https://www.maximumfun.org/sound-young-america/george-r-r-martin-author-song-ice-and-fire-series-interview-sound-young-america>
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
@@ -11983,6 +12083,10 @@
 ## <https://www.metmuseum.org/art/collection/search/548575?searchField=All&sortBy=Relevance&where=Egypt&ft=weaving&offset=40&rpp=20&pos=45>
 
 - `src/content/posts/translations/acoup-clothing-3-spin-me-right-round.mdx`
+
+## <https://www.monstercaesar.com/Gallery/Innsmouth_look>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
 
 ## <https://www.montecookgames.com/announcing-ptolus-for-5e-and-the-cypher-system>
 
@@ -12325,6 +12429,10 @@
 
 - `src/content/posts/translations/delta-gygax-leveling-up-monsters.mdx`
 
+## <https://www.technoirrpg.com>
+
+- `src/content/posts/translations/alexandrian-random-gm-tips-making-clues.mdx`
+
 ## <https://www.thealexandrian.net/8216/roleplaying-games/rpgnet-and-me>
 
 - `src/content/posts/translations/alexandrian-rpgnet-review-legions-of-hell.mdx`
@@ -12346,6 +12454,10 @@
 
 - `src/content/posts/translations/alexandrian-revised-3-5-stat-blocks.mdx`
 
+## <https://www.thealexandrian.net/creations/eternal-lies/1.3-cult-books-UCLA.pdf>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-books-of-the-los-angeles-cult-ucla-lot.mdx`
+
 ## <https://www.thealexandrian.net/creations/eternal-lies/2.1-bangkok-diorama.zip>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-bangkok.mdx`
@@ -12363,10 +12475,6 @@
 - `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
 
 ## <https://www.thealexandrian.net/creations/eternal-lies/2.2-ethiopia-props.zip>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
-
-## <https://www.thealexandrian.net/creations/eternal-lies/2.2-ethiopia.pdf>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
 
@@ -12393,6 +12501,10 @@
 ## <https://www.thealexandrian.net/creations/eternal-lies/addendum-newspapers.pdf>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-addendum-local-newspapers.mdx`
+
+## <https://www.thealexandrian.net/creations/misc/dreaming-arts-ogl.pdf>
+
+- `src/content/posts/translations/alexandrian-the-dreaming-arts.mdx`
 
 ## <https://www.thealexandrian.net/creations/numenera/violet-spiral-gambit/violet-spiral-gambit-props.zip>
 
