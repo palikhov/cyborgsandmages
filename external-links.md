@@ -1362,11 +1362,6 @@
 
 - `src/content/posts/translations/dmdavid-city-state-weird-questions.mdx`
 
-## <http://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings>
-
-- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
-- `src/content/posts/translations/alexandrian-disarming-magical-traps.mdx`
-
 ## <http://thecampaign20xx.blogspot.com/2014/08/tyranny-of-dragons-hoard-of-dragon.html>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
@@ -3720,6 +3715,10 @@
 
 - `src/content/posts/translations/alexandrian-memorable-npcs.mdx`
 
+## <https://atlas-games.com/specialops>
+
+- `src/content/posts/translations/alexandrian-feng-shui-using-the-shot-counter.mdx`
+
 ## <https://awkwardturtle.itch.io/waypoints>
 
 - `src/content/posts/translations/d66kobolds-faction-procedures-dolmenwood-example.mdx`
@@ -4609,6 +4608,10 @@
 ## <https://effectiviology.com/benjamin-franklin-effect>
 
 - `src/content/posts/translations/dmdavid-loveable-npcs.mdx`
+
+## <https://elizabethsampat.itch.io/blowback>
+
+- `src/content/posts/translations/alexandrian-review-nights-black-agents.mdx`
 
 ## <https://emdt.bigcartel.com/product/castle-xyntillan>
 
@@ -6368,6 +6371,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-adventure-not-taken.mdx`
 
+## <https://thealexandrian.net/wordpress/15294/roleplaying-games/rpgnet-reviews-unknown-armies-a-roleplaying-game-of-transcendental-horror-and-furious-roleplaying>
+
+- `src/content/posts/translations/alexandrian-rulings-in-practice-sanity-checks.mdx`
+
 ## <https://thealexandrian.net/wordpress/15339/roleplaying-games/deus-ex-tactical-hacking-part-2-tools-for-tactical-hacking>
 
 - `src/content/posts/translations/alexandrian-deus-ex-tactical-hacking.mdx`
@@ -6391,6 +6398,7 @@
 
 ## <https://thealexandrian.net/wordpress/1665/roleplaying-games/skill-challenges-wtf>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-10-fortune-positioning.mdx`
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/1716/roleplaying-games/remixing-keep-on-the-shadowfell-part-2-the-kobold-lair>
@@ -6483,6 +6491,7 @@
 
 ## <https://thealexandrian.net/wordpress/1971/roleplaying-games/playtesting-4th-edition-part-6-skill-challenges>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-10-fortune-positioning.mdx`
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/1977/roleplaying-games/the-end-of-the-ooze-lord>
@@ -6643,6 +6652,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-bond-the-opposite-of-bond.mdx`
 
+## <https://thealexandrian.net/wordpress/36436/fiction/thought-of-the-day-a-lovecraft-primer>
+
+- `src/content/posts/translations/alexandrian-rulings-in-practice-sanity-checks.mdx`
+
 ## <https://thealexandrian.net/wordpress/36490/roleplaying-games/thinking-about-urbancrawls-part-2-applying-the-crawl>
 
 - `src/content/posts/translations/alexandrian-thinking-about-urbancrawls.mdx`
@@ -6686,6 +6699,10 @@
 ## <https://thealexandrian.net/wordpress/36844/roleplaying-games/hexcrawl-part-13-hexcrawl-cheat-sheets>
 
 - `src/content/posts/translations/alexandrian-hexcrawl.mdx`
+
+## <https://thealexandrian.net/wordpress/36964/roleplaying-games/the-railroading-manifesto-part-4-chokers>
+
+- `src/content/posts/translations/alexandrian-the-railroading-manifesto-part-3-penumbra-of-problems.mdx`
 
 ## <https://thealexandrian.net/wordpress/37055/roleplaying-games/ex-rpgnet-review-three-days-to-kill>
 
@@ -6754,17 +6771,9 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-firewalling-player-knowledge.mdx`
 
-## <https://thealexandrian.net/wordpress/37960/roleplaying-games/art-of-rulings-part-2-intention-and-method>
-
-- `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
-
 ## <https://thealexandrian.net/wordpress/37985/roleplaying-games/thought-of-the-day-abstract-distance-systems-in-rpgs>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
-
-## <https://thealexandrian.net/wordpress/38039/roleplaying-games/art-of-rulings-part-5-skill-and-difficulty>
-
-- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 
 ## <https://thealexandrian.net/wordpress/38047/roleplaying-games/lost-laboratories-of-arn>
 
@@ -6772,7 +6781,6 @@
 
 ## <https://thealexandrian.net/wordpress/38140/roleplaying-games/art-of-rulings-part-6-fictional-cleromancy>
 
-- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-3-mcguffin-keep-away.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-4-heists.mdx`
 
@@ -6782,14 +6790,6 @@
 - `src/content/posts/translations/alexandrian-rulings-in-practice-gathering-information.mdx`
 - `src/content/posts/translations/alexandrian-stealthy-thoughts.mdx`
 - `src/content/posts/translations/alexandrian-xandering-the-dungeon-addendum-xandering-on-the-small-scale.mdx`
-
-## <https://thealexandrian.net/wordpress/38333/roleplaying-games/art-of-rulings-part-1-rulings-not-rules>
-
-- `src/content/posts/translations/alexandrian-rulings-in-practice-perception-tests.mdx`
-
-## <https://thealexandrian.net/wordpress/38341/roleplaying-games/art-of-rulings-part-3-the-spectrum-of-gm-fiat>
-
-- `src/content/posts/translations/alexandrian-rulings-in-practice-perception-tests.mdx`
 
 ## <https://thealexandrian.net/wordpress/38341/roleplaying-games/in-the-shadow-of-the-spire-session-3a-on-the-murderers-trail>
 
@@ -6801,10 +6801,6 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-deciphering-scripts.mdx`
-
-## <https://thealexandrian.net/wordpress/38368/roleplaying-games/art-of-rulings-part-2-intention-and-method>
-
-- `src/content/posts/translations/alexandrian-rulings-in-practice-perception-tests.mdx`
 
 ## <https://thealexandrian.net/wordpress/38416/roleplaying-games/in-the-shadow-of-the-spire-session-4a-riot-in-oldtown>
 
@@ -6859,13 +6855,19 @@
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
 
+## <https://thealexandrian.net/wordpress/391/reviews/what-im-reading-grades>
+
+- `src/content/posts/translations/alexandrian-review-hoard-of-the-dragon-queen.mdx`
+
 ## <https://thealexandrian.net/wordpress/39128/roleplaying-games/art-of-rulings-11-narrative-vs-action-resolution>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-10-fortune-positioning.mdx`
 - `src/content/posts/translations/alexandrian-dogpiling-the-check.mdx`
 
 ## <https://thealexandrian.net/wordpress/39142/roleplaying-games/art-of-rulings-12-hidden-vs-open-difficulty-numbers>
 
 - `src/content/posts/translations/alexandrian-fistfuls-of-dice.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-perception-tests.mdx`
 
 ## <https://thealexandrian.net/wordpress/39183/roleplaying-games/review-strange-revelations-the-strange>
 
@@ -6890,6 +6892,10 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-reinventing-zombies.mdx`
+
+## <https://thealexandrian.net/wordpress/39367/roleplaying-games/art-of-rulings-13-hidden-vs-open-stakes>
+
+- `src/content/posts/translations/alexandrian-rulings-in-practice-perception-tests.mdx`
 
 ## <https://thealexandrian.net/wordpress/39390/roleplaying-games/in-the-shadow-of-the-spire-session-7b-blood-in-the-depths>
 
@@ -7069,6 +7075,7 @@
 ## <https://thealexandrian.net/wordpress/40374/roleplaying-games/random-gm-tip-visualizing-city-block-maps>
 
 - `src/content/posts/translations/alexandrian-gamemastery-101.mdx`
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-5b-b-streetcrawl-in-elturel.mdx`
 
 ## <https://thealexandrian.net/wordpress/40459/roleplaying-games/random-gm-tip-learning-a-new-rpg>
 
@@ -7306,6 +7313,10 @@
 ## <https://thealexandrian.net/wordpress/4220/roleplaying-games/update-from-the-crypt-of-luan-phien>
 
 - `src/content/posts/translations/alexandrian-alexanders-rule.mdx`
+
+## <https://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings>
+
+- `src/content/posts/translations/alexandrian-disarming-magical-traps.mdx`
 
 ## <https://thealexandrian.net/wordpress/4263/roleplaying-games/random-gm-tips-the-art-of-description>
 
@@ -7748,6 +7759,7 @@
 - `src/content/posts/translations/alexandrian-ptolus-dilemma-gauntlet.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-monster-environment.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-using-scenery-traps.mdx`
+- `src/content/posts/translations/alexandrian-rulings-in-practice-sanity-checks.mdx`
 - `src/content/posts/translations/alexandrian-running-mysteries-hints.mdx`
 
 ## <https://thealexandrian.net/wordpress/45025/roleplaying-games/rulings-in-practice-traps-part-2-advanced-techniques>
@@ -7907,6 +7919,10 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
+## <https://thealexandrian.net/wordpress/46116/roleplaying-games/5e-hexcrawl-part-3-watch-actions>
+
+- `src/content/posts/translations/alexandrian-hexcrawl-tool-tracks.mdx`
+
 ## <https://thealexandrian.net/wordpress/46140/roleplaying-games/remixing-avernus-part-7-exploring-avernus>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
@@ -7921,6 +7937,7 @@
 
 - `src/content/posts/translations/alexandrian-campaign-status-restocking-checklists.mdx`
 - `src/content/posts/translations/alexandrian-framing-combat-encounters.mdx`
+- `src/content/posts/translations/alexandrian-hexcrawl-tool-tracks.mdx`
 
 ## <https://thealexandrian.net/wordpress/46229/roleplaying-games/5e-hexcrawl-part-6-watch-checklists>
 
@@ -8168,6 +8185,10 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
+## <https://thealexandrian.net/wordpress/48139/roleplaying-games/the-mrathrach-agenda-part-2a-aggah-shans-lair-maps>
+
+- `src/content/posts/translations/alexandrian-ptolus-remix-the-mrathrach-agenda.mdx`
+
 ## <https://thealexandrian.net/wordpress/48166/roleplaying-games/quick-gm-tip-players-on-deck>
 
 - `src/content/posts/translations/alexandrian-ask-8-distracted-at-table.mdx`
@@ -8175,6 +8196,7 @@
 ## <https://thealexandrian.net/wordpress/48247/roleplaying-games/the-mrathrach-agenda-part-3a-the-mrathrach-machine>
 
 - `src/content/posts/translations/alexandrian-music-in-roleplaying-games.mdx`
+- `src/content/posts/translations/alexandrian-ptolus-remix-the-mrathrach-agenda.mdx`
 
 ## <https://thealexandrian.net/wordpress/48274/roleplaying-games/in-the-shadow-of-the-spire-session-28a-the-maw-beckons>
 
@@ -8189,9 +8211,14 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 
+## <https://thealexandrian.net/wordpress/48332/roleplaying-games/the-mrathrach-agenda-part-4-the-balacazar-job>
+
+- `src/content/posts/translations/alexandrian-ptolus-remix-the-mrathrach-agenda.mdx`
+
 ## <https://thealexandrian.net/wordpress/48337/roleplaying-games/the-mrathrach-agenda-part-5-mrathrach-table-raids>
 
 - `src/content/posts/translations/alexandrian-ptolus-one-scenario-or-two.mdx`
+- `src/content/posts/translations/alexandrian-ptolus-remix-the-mrathrach-agenda.mdx`
 
 ## <https://thealexandrian.net/wordpress/48430/roleplaying-games/in-the-shadow-of-the-spire-session-29a-wraiths-and-wards>
 
@@ -8357,15 +8384,21 @@
 ## <https://thealexandrian.net/wordpress/49641/roleplaying-games/nights-black-agents-system-cheat-sheet>
 
 - `src/content/posts/translations/alexandrian-gming-on-a-time-limit.mdx`
+- `src/content/posts/translations/alexandrian-review-nights-black-agents.mdx`
 
 ## <https://thealexandrian.net/wordpress/49710/roleplaying-games/review-nights-black-agents-the-zalozhniy-quartet>
 
 - `src/content/posts/translations/alexandrian-empower-prep-rachov-principle.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
+- `src/content/posts/translations/alexandrian-review-nights-black-agents.mdx`
 
 ## <https://thealexandrian.net/wordpress/4974/roleplaying-games/halls-of-the-mad-mage>
 
 - `src/content/posts/translations/alexandrian-xandering-the-dungeon-part-2-xandering-techniques.mdx`
+
+## <https://thealexandrian.net/wordpress/49741/roleplaying-games/review-nights-black-agents-the-persephone-extraction>
+
+- `src/content/posts/translations/alexandrian-review-nights-black-agents.mdx`
 
 ## <https://thealexandrian.net/wordpress/49910/roleplaying-games/review-dd-starter-set>
 
@@ -8429,6 +8462,10 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-agenda-pressure.mdx`
+
+## <https://thealexandrian.net/wordpress/50713/roleplaying-games/untested-nights-black-agents-funding>
+
+- `src/content/posts/translations/alexandrian-review-nights-black-agents.mdx`
 
 ## <https://thealexandrian.net/wordpress/50720/roleplaying-games/in-translation-dragon-heist-remix>
 
@@ -8739,6 +8776,7 @@
 
 ## <https://thealexandrian.net/wordpress/5813/roleplaying-games/hard-system-limits-in-scenario-design>
 
+- `src/content/posts/translations/alexandrian-review-nights-black-agents.mdx`
 - `src/content/posts/translations/alexandrian-you-cant-do-that-here.mdx`
 
 ## <https://thealexandrian.net/wordpress/640/roleplaying-games/reactions-to-odd-wandering-adventures>
@@ -8748,6 +8786,10 @@
 ## <https://thealexandrian.net/wordpress/667/roleplaying-games/what-got-you-into-dd>
 
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/7227/roleplaying-games/101-curious-items-part-2>
+
+- `src/content/posts/translations/alexandrian-101-curious-items-part-1.mdx`
 
 ## <https://thealexandrian.net/wordpress/7418/roleplaying-games/8-reasons-to-buy-legends-labyrinths-even-if-you-never-play-it>
 
@@ -12543,6 +12585,10 @@
 - `src/content/posts/translations/alexandrian-game-structures-part-3-dungeoncrawl.mdx`
 - `src/content/posts/translations/alexandrian-in-defense-of-system-mastery.mdx`
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://www.thealexandrian.net/dreammachine/roleplaying/rule-supplements.html>
+
+- `src/content/posts/translations/alexandrian-legends-labyrinths-sidebar-reference-system-srs.mdx`
 
 ## <https://www.theatlantic.com/science/archive/2018/05/scientists-reclaim-the-long-lost-economic-history-of-rome/560339>
 
