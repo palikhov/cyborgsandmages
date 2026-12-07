@@ -120,6 +120,10 @@
 
 - `src/content/posts/translations/delta-castle-construction-costs.mdx`
 
+## <http://boggswood.blogspot.com/2014/08/turn-undead-are-we-getting-it-wrong.html>
+
+- `src/content/posts/translations/alexandrian-check-this-out-turn-undead-in-blackmoor.mdx`
+
 ## <http://cavalrygames.com/ten-candles>
 
 - `src/content/posts/translations/alexandrian-smart-prep-1.mdx`
@@ -457,6 +461,10 @@
 
 - `src/content/posts/translations/delta-review-5e-battlesystem-draft.mdx`
 
+## <http://dnd.wizards.com/articles/unearthed-arcana/artificer>
+
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
+
 ## <http://dnd.wizards.com/dungeons-and-dragons/story/factions>
 
 - `src/content/posts/translations/detect-magic-hoard-dragon-queen-factions.mdx`
@@ -542,9 +550,17 @@
 
 - `src/content/posts/translations/coinsandscrolls-dont-you-know-theres-war-on.mdx`
 
+## <http://en.wikipedia.org/wiki/FidoNet>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <http://en.wikipedia.org/wiki/Jessica_Fletcher>
 
 - `src/content/posts/translations/rambling-bumblers-sandbox-not-simulation.mdx`
+
+## <http://en.wikipedia.org/wiki/Name_That_Tune>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-prime-requisites.mdx`
 
 ## <http://en.wikipedia.org/wiki/Nonlinear_gameplay>
 
@@ -657,6 +673,14 @@
 
 - `src/content/posts/translations/brandesstoddard-crafting-systems-part-two.mdx`
 
+## <http://forums.gleemax.com/showpost.php?p=16114921&postcount=11>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <http://forums.gleemax.com/showthread.php?t=491801>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <http://forums.na.leagueoflegends.com/board/showthread.php?t=1910796>
 
 - `src/content/posts/translations/tribality-monk-class-part-two.mdx`
@@ -725,6 +749,10 @@
 ## <http://grognardia.blogspot.com/2008/08/example.html>
 
 - `src/content/posts/translations/thecoremechanic-defining-sandbox-gaming.mdx`
+
+## <http://grognardia.blogspot.com/2008/09/gygaxian-naturalism.html>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-prime-requisites.mdx`
 
 ## <http://grognardia.blogspot.com/2008/09/interview-tim-kask-part-i.html>
 
@@ -817,6 +845,10 @@
 ## <http://harbinger-of-doom.blogspot.com/2015/08/d-5e-demon-scarred-barbarian-path.html>
 
 - `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
+
+## <http://harbinger-of-doom.blogspot.com/2017/01/d-5e-alchemical-experimentation.html>
+
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
 
 ## <http://help.surveymonkey.com/articles/en_US/kb/5-Tips-for-Writing-a-Great-Survey>
 
@@ -1183,6 +1215,10 @@
 
 - `src/content/posts/translations/alexandrian-universal-npc-roleplaying-template.mdx`
 
+## <http://rpg.drivethrustuff.com/product/129405/The-Strange-corebook?affiliate_id=81207>
+
+- `src/content/posts/translations/alexandrian-the-strange-violet-spiral-gambit.mdx`
+
 ## <http://rpg.drivethrustuff.com/product/27955/City-Supplement-1-Dweredell?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-universal-npc-roleplaying-template.mdx`
@@ -1325,6 +1361,11 @@
 ## <http://thealexandrian.net/wordpress/36526/roleplaying-games/thinking-about-urbancrawls-part-6-old-school-inspiration>
 
 - `src/content/posts/translations/dmdavid-city-state-weird-questions.mdx`
+
+## <http://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings>
+
+- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
+- `src/content/posts/translations/alexandrian-disarming-magical-traps.mdx`
 
 ## <http://thecampaign20xx.blogspot.com/2014/08/tyranny-of-dragons-hoard-of-dragon.html>
 
@@ -1564,6 +1605,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-roleplaying-ability-damage.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/0394511859/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/0545139708/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-flashback-visions.mdx`
@@ -1581,9 +1626,17 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-symbiotic-tactics.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/0786901799/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-blue-doors-of-ptolus.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/0786931310/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-developing-taint.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/0786948728/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-blue-doors-of-ptolus.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/0786948809/digitalcomi0a-20>
 
@@ -1607,6 +1660,22 @@
 - `src/content/posts/translations/alexandrian-ptolus-hear-the-reinforcements.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-simple-simulationist-tactics-half-across-the-river.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/0874310253/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/0874310652/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/087431223X/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/0874313007/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/0880388595/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-advanced-node-based-design-part-2-node-navigation.mdx`
@@ -1615,9 +1684,25 @@
 
 - `src/content/posts/translations/alexandrian-advanced-node-based-design-part-2-node-navigation.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/0935696474/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/0935696725/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/0953998134/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-untested-d20-piggybacking.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/0984583505/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-magic-in-the-set-dressing.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/1558782001/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-prime-requisites.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/1568820690/digitalcomi0a-20>
 
@@ -1662,12 +1747,38 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-dynamic-terrain.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/1594720525/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/1601252293/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-hexcrawl-5e-1.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/1880494000/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/1888906006/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/1889546011/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/1896776132/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/1896776329/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/1908983493/digitalcomi0a-20>
 
+- `src/content/posts/translations/alexandrian-eternal-lies-addendum-hotels.mdx`
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 - `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-1.mdx`
 
@@ -1681,6 +1792,7 @@
 
 ## <http://www.amazon.com/exec/obidos/ASIN/1934859079/digitalcomi0a-20>
 
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/B00000JRSB/digitalcomi0a-20>
@@ -1691,18 +1803,46 @@
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/B000F0GSUQ/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/B000FC11A6/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-back-back-to-the-dungeon.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B000I9ILM2/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/B000I9TY4G/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-ptolus-tpk-gamble.mdx`
 
+## <http://www.amazon.com/exec/obidos/ASIN/B000JISJRY/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-arnesons-machines.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B000KRW1BO/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
 ## <http://www.amazon.com/exec/obidos/ASIN/B000M5Y63U/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-hexcrawl-5e-1.mdx`
 - `src/content/posts/translations/alexandrian-hexcrawl.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B000MUDYR4/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B000PE37QA/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B000R4GDPA/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/B000VS28UQ/digitalcomi0a-20>
 
@@ -1736,6 +1876,22 @@
 ## <http://www.amazon.com/exec/obidos/ASIN/B0042SSUS0/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B006UUK1YE/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-arnesons-machines.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B00LEU3188/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-arnesons-machines.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B01CJW334Q/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-reactions-to-odd-arnesons-machines.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B075JL493G/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/B07731LM4G/digitalcomi0a-20>
 
@@ -2237,11 +2393,6 @@
 - `src/content/posts/translations/creighton-how-i-use-slack-to-help-run-my-campaign.mdx`
 - `src/content/posts/translations/creighton-mine-is-conan-meets-cthulhu-in-a-megadungeon-whats-yours.mdx`
 
-## <http://www.creightonbroadhurst.com/gaming-advice-4-reasons-evernote-is-a-great-gamer-tool>
-
-- `src/content/posts/translations/creighton-5-ios-apps-that-help-me-run-my-campaign.mdx`
-- `src/content/posts/translations/creighton-gm-advice-4-reasons-you-should-have-a-copy-of-your-pcs-sheets.mdx`
-
 ## <http://www.creightonbroadhurst.com/gaming-advice-5-more-reasons-evernote-is-an-amazing-gamers-tool>
 
 - `src/content/posts/translations/creighton-5-ios-apps-that-help-me-run-my-campaign.mdx`
@@ -2253,6 +2404,7 @@
 ## <http://www.creightonbroadhurst.com/gaming-advice-how-to-use-evernote-as-a-player>
 
 - `src/content/posts/translations/creighton-5-ios-apps-that-help-me-run-my-campaign.mdx`
+- `src/content/posts/translations/creighton-broadhurst-gaming-advice-4-reasons-evernote-is-a-great-gamer-tool.mdx`
 
 ## <http://www.creightonbroadhurst.com/gloamhold>
 
@@ -2285,6 +2437,7 @@
 ## <http://www.creightonbroadhurst.com/gm-advice-how-to-use-evernote-to-help-run-your-session>
 
 - `src/content/posts/translations/creighton-5-ios-apps-that-help-me-run-my-campaign.mdx`
+- `src/content/posts/translations/creighton-broadhurst-gaming-advice-4-reasons-evernote-is-a-great-gamer-tool.mdx`
 
 ## <http://www.creightonbroadhurst.com/gm-advice-the-illusion-of-dungeon-detail>
 
@@ -2484,6 +2637,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-adventure-from-gear-management.mdx`
 
+## <http://www.drivethrurpg.com/product/177767/Alchemist-5E?src=hottest_filtered>
+
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
+
 ## <http://www.drivethrurpg.com/product/19507/Champions-5th-Edition-PDF?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-running-campaign-bluebooking.mdx`
@@ -2499,6 +2656,7 @@
 ## <http://www.drivethrurpg.com/product/240654/Numenera-Discovery?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-cypher-bad-guys.mdx`
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-magic-in-the-set-dressing.mdx`
 
 ## <http://www.drivethrurpg.com/product/89888/Red-Tide-Campaign-Sourcebook-and-Sandbox-Toolkit>
@@ -2552,6 +2710,10 @@
 ## <http://www.enworld.org/forum/showthread.php?t=167628>
 
 - `src/content/posts/translations/alexandrian-fetishizing-balance.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?t=230567>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <http://www.enworld.org/showthread.php?t=168563>
 
@@ -4758,6 +4920,7 @@
 
 ## <https://evernote.com>
 
+- `src/content/posts/translations/creighton-broadhurst-gaming-advice-4-reasons-evernote-is-a-great-gamer-tool.mdx`
 - `src/content/posts/translations/creighton-how-i-use-evernote-to-organise-my-campaign.mdx`
 
 ## <https://ew.com/article/2015/06/03/george-rr-martin-thrones-violence-women>
@@ -5150,6 +5313,10 @@
 ## <https://media.wizards.com/2014/downloads/dnd/TuckersKobolds.pdf>
 
 - `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
+
+## <https://media.wizards.com/2018/dnd/downloads/UA-Artificer-2019.pdf>
+
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
 
 ## <https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1315>
 
@@ -6093,6 +6260,10 @@
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
 
+## <https://thealexandrian.net/about>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <https://thealexandrian.net/about/bibliography>
 
 - `src/content/posts/translations/alexandrian-rpgnet-review-traps-treachery.mdx`
@@ -6119,10 +6290,9 @@
 
 - `src/content/posts/translations/alexandrian-alexanders-rule.mdx`
 
-## <https://thealexandrian.net/wordpress/10686/roleplaying-games/thought-of-the-day-the-design-history-of-saving-throws>
+## <https://thealexandrian.net/wordpress/1022/roleplaying-games/4th-edition-thoughts-on-skills>
 
-- `src/content/posts/translations/alexandrian-dd-next-playtest-first-impressions.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-player-facing-mechanics.mdx`
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/1105/roleplaying-games/three-clue-rule-part-4-corollaries>
 
@@ -6157,11 +6327,6 @@
 
 - `src/content/posts/translations/alexandrian-are-we-really-this-stupid.mdx`
 
-## <https://thealexandrian.net/wordpress/12094/roleplaying-games/thought-of-the-day-history-of-rpg-mechanical-design>
-
-- `src/content/posts/translations/alexandrian-game-structures-part-8-importance-of-clean-structures.mdx`
-- `src/content/posts/translations/alexandrian-game-structures-part-9-archaic-game-structures.mdx`
-
 ## <https://thealexandrian.net/wordpress/1231/roleplaying-games/the-intemperate-jungle>
 
 - `src/content/posts/translations/alexandrian-re-running-the-megadungeon.mdx`
@@ -6183,27 +6348,34 @@
 
 - `src/content/posts/translations/alexandrian-game-structures-part-2-game-structure-basics.mdx`
 
-## <https://thealexandrian.net/wordpress/13185/roleplaying-games/untested-d20-piggybacking>
-
-- `src/content/posts/translations/alexandrian-stealthy-thoughts.mdx`
-- `src/content/posts/translations/alexandrian-the-numbers-that-we-say.mdx`
-
 ## <https://thealexandrian.net/wordpress/13202/reviews/what-im-reading-74-collected-fantasies-of-clark-ashton-smith-volume-1>
 
 - `src/content/posts/translations/alexandrian-ptolus-adventure-not-taken.mdx`
-
-## <https://thealexandrian.net/wordpress/15244/roleplaying-games/thought-of-the-day-blue-doors-of-ptolus>
-
-- `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-laying-groundwork.mdx`
 
 ## <https://thealexandrian.net/wordpress/15339/roleplaying-games/deus-ex-tactical-hacking-part-2-tools-for-tactical-hacking>
 
 - `src/content/posts/translations/alexandrian-deus-ex-tactical-hacking.mdx`
 
+## <https://thealexandrian.net/wordpress/1542/roleplaying-games/4th-edition-dissociated-mechanics-part-7-social-challenges>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <https://thealexandrian.net/wordpress/1545/roleplaying-games/dissociated-mechanics>
 
 - `src/content/posts/translations/alexandrian-advanced-d20-extra-effort.mdx`
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1582/roleplaying-games/keep-on-the-shadowfell-first-impressions>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1628/roleplaying-games/keep-on-the-shadowfell-analyzing-design-part-3-remixing-the-chamber-of-secrets>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1665/roleplaying-games/skill-challenges-wtf>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/1716/roleplaying-games/remixing-keep-on-the-shadowfell-part-2-the-kobold-lair>
 
@@ -6260,6 +6432,7 @@
 ## <https://thealexandrian.net/wordpress/1799/roleplaying-games/i-miss-my-10-foot-pole>
 
 - `src/content/posts/translations/alexandrian-importance-of-character-creation.mdx`
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/1861/roleplaying-games/keep-on-the-shadowfell-the-complete-collection>
 
@@ -6272,18 +6445,47 @@
 - `src/content/posts/translations/alexandrian-strip-mining-adventure-modules.mdx`
 - `src/content/posts/translations/alexandrian-xandering-the-dungeon-part-4-xandering-the-keep-on-the-shadowfell.mdx`
 
+## <https://thealexandrian.net/wordpress/1941/roleplaying-games/playtesting-4th-edition-part-1-combat>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1946/roleplaying-games/playtesting-4th-edition-part-2-running-combat>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1957/roleplaying-games/playtesting-4th-edition-part-3-characters>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1961/roleplaying-games/playtesting-4th-edition-part-4-the-nova-cycle>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1967/roleplaying-games/playtesting-4th-edition-part-5-dissociated-mechanics>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1971/roleplaying-games/playtesting-4th-edition-part-6-skill-challenges>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <https://thealexandrian.net/wordpress/1977/roleplaying-games/the-end-of-the-ooze-lord>
 
+- `src/content/posts/translations/alexandrian-art-of-rulings-14-group-actions.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-behind-the-tale-of-itarek.mdx`
+
+## <https://thealexandrian.net/wordpress/1983/roleplaying-games/playtesting-4th-edition-part-7-gutting-non-combat>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <https://thealexandrian.net/wordpress/1991/roleplaying-games/playtesting-4th-edition-part-8-balance-and-prep>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/1997/roleplaying-games/playtesting-4th-edition-part-9-dd-is-dead-long-live-4th-edition>
 
 - `src/content/posts/translations/alexandrian-dd-word-clouds.mdx`
-
-## <https://thealexandrian.net/wordpress/2008/roleplaying-games/playtesting-4th-edition>
-
-- `src/content/posts/translations/alexandrian-1dd-5e-skill-system-is-bad.mdx`
-- `src/content/posts/translations/alexandrian-why-dd.mdx`
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/2028/roleplaying-games/playtesting-4th-edition-compiled>
 
@@ -6349,11 +6551,6 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 
-## <https://thealexandrian.net/wordpress/2610/roleplaying-games/reactions-to-odd-the-ur-game>
-
-- `src/content/posts/translations/alexandrian-ptolus-antecedent-magic.mdx`
-- `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-
 ## <https://thealexandrian.net/wordpress/2621/roleplaying-games/odd-in-the-caverns-of-thracia-part-2-the-first-foray>
 
 - `src/content/posts/translations/alexandrian-odd-caverns-thracia-part-1-character-creation.mdx`
@@ -6391,15 +6588,9 @@
 
 - `src/content/posts/translations/alexandrian-film-banging-agendas-and-bangs.mdx`
 
-## <https://thealexandrian.net/wordpress/32626/roleplaying-games/film-banging-alien>
+## <https://thealexandrian.net/wordpress/3343/roleplaying-games/untested-the-local-magic-market-part-2-greyhawk>
 
-- `src/content/posts/translations/alexandrian-art-of-pacing-1.mdx`
-- `src/content/posts/translations/alexandrian-art-of-pacing-6-more-advanced-techniques.mdx`
-
-## <https://thealexandrian.net/wordpress/3339/roleplaying-games/untested-the-local-magic-market>
-
-- `src/content/posts/translations/alexandrian-campaign-status-event-fallout.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-buying-magic-items.mdx`
+- `src/content/posts/translations/alexandrian-untested-the-local-magic-market.mdx`
 
 ## <https://thealexandrian.net/wordpress/3381/roleplaying-games/reactions-to-odd-vampires-as-lycanthropes>
 
@@ -6413,22 +6604,28 @@
 
 - `src/content/posts/translations/alexandrian-cypher-bad-guys.mdx`
 
+## <https://thealexandrian.net/wordpress/34998/roleplaying-games/numenera-the-wandering-walk>
+
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
+
 ## <https://thealexandrian.net/wordpress/35046/roleplaying-games/numenera-system-cheat-sheet-final-version>
 
 - `src/content/posts/translations/alexandrian-low-stakes-tests.mdx`
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 
 ## <https://thealexandrian.net/wordpress/35363/roleplaying-games/numenera-calibrating-your-expectations>
 
 - `src/content/posts/translations/alexandrian-dd-5e-calibrating-expectations.mdx`
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 
 ## <https://thealexandrian.net/wordpress/35499/roleplaying-games/numenera-the-art-of-gm-intrusions>
 
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 - `src/content/posts/translations/alexandrian-untested-loot-damage.mdx`
 
-## <https://thealexandrian.net/wordpress/35768/roleplaying-games/check-this-out-turn-undead-in-blackmoor>
+## <https://thealexandrian.net/wordpress/35598/roleplaying-games/untested-gumshoe-heat-track>
 
-- `src/content/posts/translations/alexandrian-ptolus-reinventing-zombies.mdx`
-- `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
 
 ## <https://thealexandrian.net/wordpress/36036/theater/shakespeare-sunday-aye-no-no-aye-mortal-and-immortal-conflict>
 
@@ -6458,11 +6655,6 @@
 
 - `src/content/posts/translations/alexandrian-thinking-about-urbancrawls.mdx`
 
-## <https://thealexandrian.net/wordpress/36542/roleplaying-games/thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild>
-
-- `src/content/posts/translations/alexandrian-art-of-pacing-prepping-bangs.mdx`
-- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls.mdx`
-
 ## <https://thealexandrian.net/wordpress/36553/roleplaying-games/thinking-about-urbancrawls-part-8-other-old-school-cities>
 
 - `src/content/posts/translations/alexandrian-thinking-about-urbancrawls.mdx`
@@ -6483,19 +6675,9 @@
 
 - `src/content/posts/translations/alexandrian-thinking-about-urbancrawls.mdx`
 
-## <https://thealexandrian.net/wordpress/36748/roleplaying-games/film-banging-the-matrix>
-
-- `src/content/posts/translations/alexandrian-art-of-pacing-1.mdx`
-- `src/content/posts/translations/alexandrian-art-of-pacing-6-more-advanced-techniques.mdx`
-
 ## <https://thealexandrian.net/wordpress/36844/roleplaying-games/hexcrawl-part-13-hexcrawl-cheat-sheets>
 
 - `src/content/posts/translations/alexandrian-hexcrawl.mdx`
-
-## <https://thealexandrian.net/wordpress/36969/roleplaying-games/the-railroading-manifesto-part-5-more-chokers>
-
-- `src/content/posts/translations/alexandrian-ptolus-beginning-act-ii.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-trigger-and-stitch.mdx`
 
 ## <https://thealexandrian.net/wordpress/37055/roleplaying-games/ex-rpgnet-review-three-days-to-kill>
 
@@ -6517,31 +6699,18 @@
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 
-## <https://thealexandrian.net/wordpress/37154/roleplaying-games/eternal-lies-books-of-the-los-angeles-cult-cults-library-part-1>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-using-lore-books.mdx`
-
 ## <https://thealexandrian.net/wordpress/37184/roleplaying-games/eternal-lies-act-ii-floating-scenes>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 
-## <https://thealexandrian.net/wordpress/37399/roleplaying-games/eternal-lies-ethiopia>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-custom-game-structures.mdx`
-
 ## <https://thealexandrian.net/wordpress/37406/roleplaying-games/eternal-lies-the-obelisk-of-axum>
 
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-
-## <https://thealexandrian.net/wordpress/37443/uncategorized/eternal-lies-malta>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
 
 ## <https://thealexandrian.net/wordpress/37465/roleplaying-games/eternal-lies-mexico-city>
 
+- `src/content/posts/translations/alexandrian-eternal-lies-malta.mdx`
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
 
 ## <https://thealexandrian.net/wordpress/37480/roleplaying-games/eternal-lies-yucatan>
@@ -6563,11 +6732,6 @@
 ## <https://thealexandrian.net/wordpress/37517/roleplaying-games/eternal-lies-after-action-report>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-
-## <https://thealexandrian.net/wordpress/37585/roleplaying-games/the-strange-violet-spiral-gambit>
-
-- `src/content/posts/translations/alexandrian-five-node-mystery.mdx`
-- `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-1.mdx`
 
 ## <https://thealexandrian.net/wordpress/37738/roleplaying-games/star-wars-red-peace>
 
@@ -6602,11 +6766,6 @@
 - `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-3-mcguffin-keep-away.mdx`
 - `src/content/posts/translations/alexandrian-scenario-structure-challenge-4-heists.mdx`
-
-## <https://thealexandrian.net/wordpress/38317/roleplaying-games/art-of-rulings-addendum-let-it-ride-on-the-death-star>
-
-- `src/content/posts/translations/alexandrian-ptolus-let-it-ride-interrogation.mdx`
-- `src/content/posts/translations/alexandrian-stealthy-thoughts.mdx`
 
 ## <https://thealexandrian.net/wordpress/38327/roleplaying-games/eclipse-phase-system-cheat-sheet-v2>
 
@@ -6679,11 +6838,6 @@
 
 - `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-1.mdx`
 
-## <https://thealexandrian.net/wordpress/3883/roleplaying-games/reactions-to-odd-prime-requisites>
-
-- `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-- `src/content/posts/translations/alexandrian-the-many-types-of-balance.mdx`
-
 ## <https://thealexandrian.net/wordpress/3891/roleplaying-games/reactions-to-odd-the-scope-of-the-game>
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
@@ -6736,11 +6890,6 @@
 - `src/content/posts/translations/alexandrian-ptolus-adding-a-new-player.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-npc-spellbooks.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-secret-campaign-journal.mdx`
-
-## <https://thealexandrian.net/wordpress/39430/roleplaying-games/art-of-rulings-14-group-actions>
-
-- `src/content/posts/translations/alexandrian-dogpiling-the-check.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-show-the-help.mdx`
 
 ## <https://thealexandrian.net/wordpress/39469/roleplaying-games/in-the-shadow-of-the-spire-interlude-visions-on-the-edge-of-the-void>
 
@@ -6808,19 +6957,9 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 
-## <https://thealexandrian.net/wordpress/39722/roleplaying-games/eternal-lies-addendum-local-newspapers>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-your-hidden-toolbox.mdx`
-
 ## <https://thealexandrian.net/wordpress/39731/roleplaying-games/eternal-lies-addendum-airports>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-
-## <https://thealexandrian.net/wordpress/39736/roleplaying-games/eternal-lies-addendum-hotels>
-
-- `src/content/posts/translations/alexandrian-eternal-lies-remix.mdx`
-- `src/content/posts/translations/alexandrian-running-the-city.mdx`
 
 ## <https://thealexandrian.net/wordpress/39768/roleplaying-games/infinity-rpg-system-cheat-sheet>
 
@@ -6880,10 +7019,9 @@
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-npc-allies.mdx`
 
-## <https://thealexandrian.net/wordpress/40081/roleplaying-games/numenera-welcome-to-the-ninth-world>
+## <https://thealexandrian.net/wordpress/40046/roleplaying-games/numenera-the-aldeia-approach>
 
-- `src/content/posts/translations/alexandrian-music-in-roleplaying-games.mdx`
-- `src/content/posts/translations/alexandrian-ptolus-magic-in-the-set-dressing.mdx`
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 
 ## <https://thealexandrian.net/wordpress/40095/roleplaying-games/scenario-structure-challenge-3-mcguffin-keep-away>
 
@@ -6948,10 +7086,9 @@
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
 
-## <https://thealexandrian.net/wordpress/40610/roleplaying-games/the-dreaming-arts>
+## <https://thealexandrian.net/wordpress/40614/roleplaying-games/the-dreaming-arts-dreamsight-part-1>
 
-- `src/content/posts/translations/alexandrian-ptolus-diegetic-mechanics.mdx`
-- `src/content/posts/translations/alexandrian-wondrous-landscapes-7-mystic-mountains.mdx`
+- `src/content/posts/translations/alexandrian-the-dreaming-arts.mdx`
 
 ## <https://thealexandrian.net/wordpress/40658/roleplaying-games/notes-on-writing-horror-scenarios-the-sandy-petersen-way>
 
@@ -6974,11 +7111,6 @@
 ## <https://thealexandrian.net/wordpress/40746/roleplaying-games/in-the-shadow-of-the-spire-session-15c-the-taint-of-ghul>
 
 - `src/content/posts/translations/alexandrian-in-the-shadow-of-the-spire.mdx`
-
-## <https://thealexandrian.net/wordpress/40781/roleplaying-games/reactions-to-odd-arnesons-machines>
-
-- `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-- `src/content/posts/translations/alexandrian-running-castle-blackmoor.mdx`
 
 ## <https://thealexandrian.net/wordpress/40799/roleplaying-games/running-castle-blackmoor-part-2-special-monsters>
 
@@ -7038,6 +7170,10 @@
 
 - `src/content/posts/translations/alexandrian-running-the-city.mdx`
 - `src/content/posts/translations/alexandrian-smart-prep-4-campaign-status-documents.mdx`
+
+## <https://thealexandrian.net/wordpress/41057/roleplaying-games/the-dreaming-arts-dream-pacts>
+
+- `src/content/posts/translations/alexandrian-the-dreaming-arts.mdx`
 
 ## <https://thealexandrian.net/wordpress/4106/roleplaying-games/random-gm-tips-getting-the-players-to-care-part>
 
@@ -7139,11 +7275,6 @@
 ## <https://thealexandrian.net/wordpress/4220/roleplaying-games/update-from-the-crypt-of-luan-phien>
 
 - `src/content/posts/translations/alexandrian-alexanders-rule.mdx`
-
-## <https://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings>
-
-- `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
-- `src/content/posts/translations/alexandrian-disarming-magical-traps.mdx`
 
 ## <https://thealexandrian.net/wordpress/4263/roleplaying-games/random-gm-tips-the-art-of-description>
 
@@ -8543,6 +8674,10 @@
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
 
+## <https://thealexandrian.net/wordpress/667/roleplaying-games/what-got-you-into-dd>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <https://thealexandrian.net/wordpress/7418/roleplaying-games/8-reasons-to-buy-legends-labyrinths-even-if-you-never-play-it>
 
 - `src/content/posts/translations/alexandrian-enter-the-boss.mdx`
@@ -8566,6 +8701,10 @@
 ## <https://thealexandrian.net/wordpress/8157/roleplaying-games/on-the-matter-of-quantum-ogres>
 
 - `src/content/posts/translations/alexandrian-smart-prep-2-principles.mdx`
+
+## <https://thealexandrian.net/wordpress/8257/roleplaying-games/rpgnet-reviews-immortal-the-invisible-war>
+
+- `src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx`
 
 ## <https://thealexandrian.net/wordpress/8282/roleplaying-games/in-the-shadow-of-the-spire-session-1a-investigating-the-past>
 
@@ -8600,6 +8739,7 @@
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
 - `src/content/posts/translations/alexandrian-in-defense-of-system-mastery.mdx`
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/wordpress/9449/roleplaying-games/gamma-world-playtest-report>
 
@@ -8657,6 +8797,10 @@
 
 - `src/content/posts/translations/alexandrian-hexcrawl.mdx`
 
+## <https://thealexandrian.net?p=1861>
+
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
 ## <https://thealexandrian.net?p=2105>
 
 - `src/content/posts/translations/alexandrian-ptolus-best-laid-plans.mdx`
@@ -8710,21 +8854,47 @@
 
 - `src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx`
 
+## <https://thealexandrian.net?p=35363>
+
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
+
 ## <https://thealexandrian.net?p=36473>
 
 - `src/content/posts/translations/alexandrian-linear-mediums-rpg-examples.mdx`
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
 
 ## <https://thealexandrian.net?p=36490>
 
 - `src/content/posts/translations/alexandrian-thinking-about-urbancrawls.mdx`
 
+## <https://thealexandrian.net?p=36553>
+
+- `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
+## <https://thealexandrian.net?p=36745>
+
+- `src/content/posts/translations/alexandrian-film-banging-the-matrix.mdx`
+
 ## <https://thealexandrian.net?p=36900>
 
 - `src/content/posts/translations/alexandrian-node-based-design-prepping-plot.mdx`
+- `src/content/posts/translations/alexandrian-the-railroading-manifesto-part-5-more-chokers.mdx`
+
+## <https://thealexandrian.net?p=36982>
+
+- `src/content/posts/translations/alexandrian-the-railroading-manifesto-part-5-more-chokers.mdx`
+
+## <https://thealexandrian.net?p=37163>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-books-of-the-los-angeles-cult-cults-library-part-1.mdx`
 
 ## <https://thealexandrian.net?p=37184>
 
 - `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-4-nodes-arent-everything.mdx`
+
+## <https://thealexandrian.net?p=37590>
+
+- `src/content/posts/translations/alexandrian-the-strange-violet-spiral-gambit.mdx`
 
 ## <https://thealexandrian.net?p=39390>
 
@@ -8750,6 +8920,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-sequencing.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-prepping-situations-is-cool.mdx`
+
+## <https://thealexandrian.net?p=39731>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-addendum-hotels.mdx`
 
 ## <https://thealexandrian.net?p=3975>
 
@@ -8926,6 +9100,10 @@
 
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
 
+## <https://thealexandrian.net?p=43664>
+
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
+
 ## <https://thealexandrian.net?p=43830>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
@@ -9034,6 +9212,10 @@
 - `src/content/posts/translations/alexandrian-ptolus-player-initiated-vectors.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-re-skinning.mdx`
 
+## <https://thealexandrian.net?p=46297>
+
+- `src/content/posts/translations/alexandrian-the-railroading-manifesto-part-5-more-chokers.mdx`
+
 ## <https://thealexandrian.net?p=46479>
 
 - `src/content/posts/translations/alexandrian-resting-in-the-dungeon.mdx`
@@ -9065,6 +9247,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-background-to-foreground.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-counterintelligence-vectors.mdx`
+
+## <https://thealexandrian.net?p=47577>
+
+- `src/content/posts/translations/alexandrian-the-railroading-manifesto-part-5-more-chokers.mdx`
 
 ## <https://thealexandrian.net?p=47595>
 
@@ -9405,6 +9591,10 @@
 
 - `src/content/posts/translations/alexandrian-campaign-status-supporting-cast.mdx`
 
+## <https://thealexandrian.net?p=53385>
+
+- `src/content/posts/translations/alexandrian-art-of-rulings-14-group-actions.mdx`
+
 ## <https://thealexandrian.net?p=53470>
 
 - `src/content/posts/translations/alexandrian-rpgnet-review-legions-of-hell.mdx`
@@ -9478,6 +9668,10 @@
 
 - `src/content/posts/translations/angry-gm-true-campaign-managery.mdx`
 
+## <https://theangrygm.com/gameangry>
+
+- `src/content/posts/translations/angrygm-simple-campaign-characters.mdx`
+
 ## <https://theangrygm.com/gaming-in-fits-and-starts>
 
 - `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
@@ -9501,6 +9695,10 @@
 ## <https://theangrygm.com/how-to-run-a-biblical-campaign>
 
 - `src/content/posts/translations/angrygm-angry-open-world-lesson-four.mdx`
+
+## <https://theangrygm.com/how-you-handle-your-dice-bag>
+
+- `src/content/posts/translations/angrygm-simple-campaign-characters.mdx`
 
 ## <https://theangrygm.com/inertia-fighting-failure>
 
@@ -9607,11 +9805,6 @@
 
 - `src/content/posts/translations/angrygm-angry-open-world.mdx`
 
-## <https://theangrygm.com/simple-campaign-characters>
-
-- `src/content/posts/translations/angrygm-simple-campaign-starter-town.mdx`
-- `src/content/posts/translations/angrygm-supplement-bulls-ccg.mdx`
-
 ## <https://theangrygm.com/speaking-off-the-cuff>
 
 - `src/content/posts/translations/angrygm-rant-box-text.mdx`
@@ -9627,11 +9820,6 @@
 ## <https://theangrygm.com/support-theangrygm-com>
 
 - `src/content/posts/translations/angrygm-real-game-masters-run-half-baked-adventures.mdx`
-
-## <https://theangrygm.com/talk-is-cheap-so-is-thought>
-
-- `src/content/posts/translations/angrygm-lost-player-skills-calling.mdx`
-- `src/content/posts/translations/angrygm-lost-player-skills-mapping.mdx`
 
 ## <https://theangrygm.com/tao-of-dice>
 
@@ -9897,11 +10085,6 @@
 ## <https://twitter.com/xv40rds>
 
 - `src/content/posts/translations/acoup-battle-of-helms-deep-part-ii-total-warg.mdx`
-
-## <https://udan-adan.blogspot.com/2016/11/conceptual-density-or-what-are-rpg.html>
-
-- `src/content/posts/translations/bearded-devil-how-i-run-a-citycrawl-campaign.mdx`
-- `src/content/posts/translations/silverarmpress-a-web-of-hooks.mdx`
 
 ## <https://uh.edu/~cldue/texts/demeter.html>
 
@@ -10503,6 +10686,7 @@
 
 ## <https://www.brandesstoddard.com/2019/01/dd-5e-medium-armor>
 
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
 - `src/content/posts/translations/tribality-warlord-class-part-five.mdx`
 
 ## <https://www.britannica.com/animal/Diplodocus>
@@ -11286,6 +11470,7 @@
 
 - `src/content/posts/translations/tribality-artificer-class-part-five.mdx`
 - `src/content/posts/translations/tribality-artificer-class-part-six.mdx`
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
 
 ## <https://www.drivethrurpg.com/product/194344/Apocalypse-World-2nd-Ed?affiliate_id=81207>
 
@@ -11531,6 +11716,10 @@
 
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
 
+## <https://www.facebook.com/groups/DnD5th>
+
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
+
 ## <https://www.failuretolerated.com/a-small-rant-about-investigation-in-rpgs>
 
 - `src/content/posts/translations/why-most-ttrpg-mysteries-suck.mdx`
@@ -11767,6 +11956,10 @@
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
 
+## <https://www.merriam-webster.com/dictionary/homunculus>
+
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
+
 ## <https://www.merriam-webster.com/dictionary/tariff>
 
 - `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
@@ -11798,6 +11991,10 @@
 ## <https://www.montecookgames.com/store/product/invisible-sun-preorder>
 
 - `src/content/posts/translations/alexandrian-ptolus-running-campaign-bluebooking.mdx`
+
+## <https://www.montecookgames.com/store/product/numenera-discovery-and-destiny-preorder>
+
+- `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 
 ## <https://www.museicapitolini.org/en/percorso/scalone-0>
 
@@ -12068,6 +12265,10 @@
 
 - `src/content/posts/translations/alexandrian-roleplaying-games-vs-storytelling.mdx`
 
+## <https://www.scientificamerican.com/article/why-our-brains-do-not-intuitively-grasp-probabilities>
+
+- `src/content/posts/translations/alexandrian-art-of-rulings-14-group-actions.mdx`
+
 ## <https://www.scribd.com/doc/271962069/Godfathom>
 
 - `src/content/posts/translations/ludusludorum-low-prep-6-blending-scenarios.mdx`
@@ -12157,6 +12358,46 @@
 
 - `src/content/posts/translations/alexandrian-eternal-lies-savitrees-research.mdx`
 
+## <https://www.thealexandrian.net/creations/eternal-lies/2.2-ethiopia-diorama.zip>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/2.2-ethiopia-props.zip>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/2.2-ethiopia.pdf>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/2.3-malta-diorama.zip>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-malta.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/2.3-malta-props.zip>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-malta.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/2.3-malta.pdf>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-malta.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/addendum-hotels-props.zip>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-addendum-hotels.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/addendum-hotels.pdf>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-addendum-hotels.mdx`
+
+## <https://www.thealexandrian.net/creations/eternal-lies/addendum-newspapers.pdf>
+
+- `src/content/posts/translations/alexandrian-eternal-lies-addendum-local-newspapers.mdx`
+
+## <https://www.thealexandrian.net/creations/numenera/violet-spiral-gambit/violet-spiral-gambit-props.zip>
+
+- `src/content/posts/translations/alexandrian-the-strange-violet-spiral-gambit.mdx`
+
 ## <https://www.thealexandrian.net/creations/talesfromthetable/khunbaral.html>
 
 - `src/content/posts/translations/alexandrian-three-clue-rule.mdx`
@@ -12189,6 +12430,7 @@
 
 - `src/content/posts/translations/alexandrian-game-structures-part-3-dungeoncrawl.mdx`
 - `src/content/posts/translations/alexandrian-in-defense-of-system-mastery.mdx`
+- `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://www.theatlantic.com/science/archive/2018/05/scientists-reclaim-the-long-lost-economic-history-of-rome/560339>
 
@@ -12226,10 +12468,9 @@
 
 - `src/content/posts/translations/total-generalship-part-ii-commands.mdx`
 
-## <https://www.tribality.com/2017/01/09/unearthed-arcana-artificer-breakdown>
+## <https://www.tribality.com/2016/09/01/the-problem-of-ogre-power>
 
-- `src/content/posts/translations/tribality-artificer-class-part-one.mdx`
-- `src/content/posts/translations/tribality-artificer-class-part-seven.mdx`
+- `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
 
 ## <https://www.tribality.com/2017/11/29/xanathars-guide-breakdown-part-two>
 
@@ -12238,11 +12479,6 @@
 ## <https://www.tribality.com/2017/11/30/alternative-death-resurrection-systems-5e>
 
 - `src/content/posts/translations/flutesloot-building-a-necromancer-5e.mdx`
-
-## <https://www.tribality.com/2019/03/03/unearthed-arcana-artificer-breakdown-part-two>
-
-- `src/content/posts/translations/tribality-artificer-class-part-one.mdx`
-- `src/content/posts/translations/tribality-artificer-class-part-seven.mdx`
 
 ## <https://www.tribality.com/2019/11/05/ua-class-feature-variants-breakdown-part-two>
 
