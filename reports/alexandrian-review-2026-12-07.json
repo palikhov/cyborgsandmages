@@ -1,0 +1,1264 @@
+{
+  "date": "2026-12-07",
+  "range": "2026-11-30 — 2026-12-07, Europe/Kiev",
+  "author": "Justin Alexander",
+  "reviewed": 65,
+  "changed": 59,
+  "renamed": 20,
+  "automaticPublicationChecks": 62,
+  "manualComponentChecks": 3,
+  "terminologyFindings": 0,
+  "buildRun": false,
+  "limitations": [
+    "В «D&D 5e: нагрузка в стоунах» в самом оригинале определения с >1/3 и >2/3 расходятся с числовым примером, использующим границы 3 и 6 включительно. Авторские пороги сохранены; самостоятельный пересмотр правил не выполнялся.",
+    "Не восстановлены две исходные иллюстрации: первичная иллюстрация Blades in the Dark и портрет Лаэраль в статье о Бале корабелов. Тексты и имеющиеся локальные иллюстрации проверены; ZIP с часами и шрифтами доступен.",
+    "Надписи внутри растровых схем, включая Night’s Black Agents и схемы ремикса «Драконьего куша», остаются английскими. Русские alt-тексты и расположение схем проверены; графическая локализация не выполнялась.",
+    "Проверка касается текстов статей и их технического оформления, а не полной редакторской проверки содержимого всех прикреплённых PDF/ZIP/RTF. Ссылки и наличие локальных файлов проверены.",
+    "Изменения сохранены в проекте. В ходе работы история Git обновлялась параллельно; для подсчёта редакторских правок использовано исходное состояние 9d28bc4e, совпадающее с начальным перечнем. Локализация файла в статье об Эфиопии уже присутствовала при её проверке и не включена в число редакторских правок. Я не выполнял коммит, отправку в удалённый репозиторий или развёртывание сайта."
+  ],
+  "articles": [
+    {
+      "article": "src/content/posts/translations/alexandrian-101-curious-items-part-1.mdx",
+      "title": "101 диковинный предмет — часть 1",
+      "date": "2026-12-05T07:45:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/7223/roleplaying-games/101-curious-items-part-1",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-101-curious-items-part-1",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Все25 предметов и вводные абзацы сверены. Уточнены разряженные палочки и случайное направление стрелки компаса, добавлены английские названия Paladin/detect magic при первом упоминании, восстановлена ссылка на часть2."
+      ],
+      "sourceSha256": "497bb042eb93f171dc303766268339e786f3420a9aa465943985010befc53288",
+      "mdxSha256": "23a1eb9e597f5d1af7ce97c108f9879f72003c9545ed49b2f9080bf0427b2a95",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-5e-encumbrance-by-stone.mdx",
+      "title": "D&D 5e: нагрузка в стоунах",
+      "date": "2026-12-06T06:19:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/46824/roleplaying-games/5e-encumbrance-by-stone",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-5e-encumbrance-by-stone",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Восстановлена утраченная ссылка на часть 2; исправлена формулировка единицы переносимого веса, добавлен оригинал encumbrance. Обе таблицы веса и таблица Силы 1–30 сверены."
+      ],
+      "sourceSha256": "9de8b372bc33c625f9110869784c82cdeb09453dc5087ba6e57bc342cfbab9c3",
+      "mdxSha256": "297a7512c7518c203c118adf8b15dc104ef57cb60c0084ad4475982599a866c8",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-art-of-rulings-10-fortune-positioning.mdx",
+      "title": "Искусство суждений — глава 10: расположение проверки",
+      "date": "2026-12-05T07:06:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/38570/roleplaying-games/art-of-rulings-10-fortune-positioning",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-art-of-rulings-10-fortune-positioning",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название согласовано: Искусство суждений — глава10",
+        "blade runner: бегущий с клинком→бегущий по лезвию",
+        "Восстановлены десятилетия в истории терминологии и выстрел в голову в примере",
+        "Восстановлены содержательные ссылки, навигация1/11",
+        "Обе иллюстрации просмотрены, добавлены alt; обложка Apocalypse World перенесена к связанному тексту"
+      ],
+      "sourceSha256": "40ae2fc86c73d7027c8fccba5b1a9689c4d3a6426edc7ea45fa1850de43d5cf1",
+      "mdxSha256": "85e57782a2a8b20c99b2c2f7c6fd6abe31e0365d18e432220a9a769e688998c7",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-art-of-rulings-14-group-actions.mdx",
+      "title": "Искусство суждений — глава 14: групповые действия",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/39430/roleplaying-games/art-of-rulings-14-group-actions",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-art-of-rulings-14-group-actions",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название и навигация согласованы с циклом",
+        "Исправлена запятая казалось бы",
+        "Вероятности и четыре типа действий сверены; смысловых расхождений не обнаружено"
+      ],
+      "sourceSha256": "0d14f2d9a8c5cb59c0b45caaeaca088351a88726e68c3c570f28a5e9e84769f9",
+      "mdxSha256": "054c93b7716fc1fdd1e83dfd0f0447ac9f82919f8884270762adad145d869254",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-art-of-rulings-addendum-let-it-ride-on-the-death-star.mdx",
+      "title": "Искусство суждений — дополнение: продлённый бросок на «Звезде Смерти»",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/38317/roleplaying-games/art-of-rulings-addendum-let-it-ride-on-the-death-star",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-art-of-rulings-addendum-let-it-ride-on-the-death-star",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название цикла согласовано",
+        "Термин продлённый бросок соответствует главе8",
+        "Вся сцена и действие сохраняющихся результатов сверены; расхождений не обнаружено"
+      ],
+      "sourceSha256": "cc5da5ccc5a6db317120467a30e97e57a82a2fff016ead1f472bf6d3311510be",
+      "mdxSha256": "d96a736228b43dc0e56543a7369a090f167d6d7d62044f3c3e5b01a749b16809",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome.mdx",
+      "title": "Искусство суждений — глава 9: описание исхода",
+      "date": "2026-12-03T10:47:48+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/38466/roleplaying-games/art-of-rulings-part-9-narrating-outcome",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-art-of-rulings-part-9-narrating-outcome",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название согласовано с циклом и главой6",
+        "IC: интегральная схема→программы противодействия вторжению",
+        "Калька пронести мысли→сохранить соображения",
+        "Первое упоминание класса Barbarian на английском курсивом"
+      ],
+      "sourceSha256": "26e285ffdbcc49be3074a580a8de7de5cee433d7ee2b2d060a3be6c397c9fc91",
+      "mdxSha256": "a4dd279911847ff6e3f64de16a7f5e407b2ad06d38618cfb9206c75356b80b3b",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx",
+      "title": "Blades in the Dark: часы прогресса",
+      "date": "2026-12-04T04:20:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/40424/roleplaying-games/blades-in-the-dark-progress-clocks",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-blades-in-the-dark-progress-clocks",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полный текст сверён: вероятности/число сегментов/символы шрифта/лицензия верны. Согласовано название «Искусство суждений», восстановлена ссылка на существующую часть1. Основная иллюстрация исходника отсутствует в MDX и среди файлов с данным slug; байты изображений не добавлялись."
+      ],
+      "sourceSha256": "2e3e242619ee1d5843f069d5e5d67fc0e33efe43f34a0b198b2d1b34edf08578",
+      "mdxSha256": "f92ed5b9c7b9e830e38e7c2bdf56e67643a0bfb9ee34d5e842f2d84464a9239a",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-check-this-out-turn-undead-in-blackmoor.mdx",
+      "title": "Впечатления от OD&D: изгнание нежити в Блэкмуре",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/35768/roleplaying-games/check-this-out-turn-undead-in-blackmoor",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-check-this-out-turn-undead-in-blackmoor",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлен смысл: речь о фактической игре группы Блэкмура, а не о человеке по имени Блэкмур."
+      ],
+      "sourceSha256": "e3d00efe341b3cfb9ba01d4704d787ef9293a25c39f252ebe3290c90834ff791",
+      "mdxSha256": "1c50e7d81187f0adbe3c2e3a91cf008ae9f93e0c113882120944a77328c177a2",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor.mdx",
+      "title": "«Драконий куш»: ночь в поместье «Тролльего черепа»",
+      "date": "2026-12-05T07:27:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/43280/roleplaying-games/dragon-heist-a-night-in-trollskull-manor",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-dragon-heist-a-night-in-trollskull-manor",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Ренейр согласован с циклом; вероятность события изложена однозначно: 1 на 1d6; 5–10 минут переданы как диапазон.",
+        "Восстановлены переходы к частям 2–6 и меню, ссылка на ремикс; добавлено первое английское название длительного отдыха."
+      ],
+      "sourceSha256": "9dda7c25c2e98bf35ed217d1242c914a7720b4e8dac4b71043414828e41a47ec",
+      "mdxSha256": "c708ad5f4c6323a40706d57f5910211abb3d1f151b7cf408b8b60b687d3f4340",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-dragon-heist-remix-part-2-gralhund-villa.mdx",
+      "title": "Ремикс «Драконьего куша» — часть 2: вилла Гралхандов",
+      "date": "2026-12-06T06:37:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/41278/roleplaying-games/dragon-heist-remix-part-2-gralhund-villa",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-dragon-heist-remix-part-2-gralhund-villa",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Гралханды, Далакар, Занатар, нимблрайт, Око и форпосты согласованы с частью 1. В описании исправлено число наблюдающих фракций: 3.",
+        "Устранены возврат Камня вместо завладения, результат ровно 16 вместо успешной проверки с КС 16, преувеличение «легендарная жила» и несогласованное местоимение Ока.",
+        "Сверены обе таблицы противников, раунды, численность, номера помещений и ход налёта. Восстановлена ссылка на списки противников."
+      ],
+      "sourceSha256": "08f8631703b0c0dc56b337abd03d31d3d1b17c8eeeff091a5e664ee2bad3d7ae",
+      "mdxSha256": "1d1d3217a2c2e7d33dc70e92f6ed7b884ea13de484d64ba3dd496accd222d0a6",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx",
+      "title": "Ремикс «Драконьего куша» — часть 7: как работает ремикс",
+      "date": "2026-12-05T07:24:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/42918/roleplaying-games/dragon-heist-remix-part-7-how-the-remix-works",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Согласованы имена, названия фракций, Очей, Ярмарки, крипт и цикла «Ведение кампании».",
+        "Восстановлены 25 ссылок оглавления, ссылки в практическом разборе и исходная нумерация рабочих разделов 0.0–6.1.",
+        "Три структурные схемы возвращены к соответствующим абзацам, добавлены русские alt-тексты; сохранены авторские числа и оговорки."
+      ],
+      "sourceSha256": "a9ff3d102f016e3e5e0f536e8322cf5592d6d88d7b88b376959db5d13e32d9fd",
+      "mdxSha256": "87ade01eb251514f271bc1a410ad13812a71c62c49b6003ed0ee9e5021b630cf",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eclipse-phase-ego-hunter-prep-notes.mdx",
+      "title": "Eclipse Phase: Ego Hunter — заметки для подготовки",
+      "date": "2026-12-06T04:25:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/20441/roleplaying-games/eclipse-phase-ego-hunter-prep-notes",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eclipse-phase-ego-hunter-prep-notes",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка не обнаружила смысловых пропусков; добавлены beta forks и stat blocks при первом употреблении специальных терминов."
+      ],
+      "sourceSha256": "48a289f60fb8b725ccaa4ce2dec24eb295c77ea762cfb5171d7cb1e176cad007",
+      "mdxSha256": "8de877d7345c0793d5fcb63c83d70e14d36f9533e150386a04e9033fffbe1c5f",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-addendum-hotels.mdx",
+      "title": "Eternal Lies: дополнение «Отели»",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/39736/roleplaying-games/eternal-lies-addendum-hotels",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-addendum-hotels",
+      "changed": false,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Содержательная, литературная и терминологическая проверка не выявила подтверждённых ошибок."
+      ],
+      "sourceSha256": "caadcbf27723d1324ed4608a2659f3c8c75ebc47de6bd39688410a5c8cafdb7d",
+      "mdxSha256": "a59326287e95b6cf4865d2e414703f303a8da8f768bc2b486a42dd7848d286d6",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-addendum-local-newspapers.mdx",
+      "title": "Eternal Lies: дополнение «Местные газеты»",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/39722/roleplaying-games/eternal-lies-addendum-local-newspapers",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-addendum-local-newspapers",
+      "changed": false,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Смысл, структура, факты и ссылки переданы корректно."
+      ],
+      "sourceSha256": "2d46148ae90b6e8acabcd0619dc8bd7185b420bbd655c4f6d74c57e10eaeb0d8",
+      "mdxSha256": "4825e649575e9d43c9cc2dc54d3de2b60f7346e20355d7dfc2649630eb1c5678",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-bangkok.mdx",
+      "title": "Eternal Lies: Бангкок",
+      "date": "2026-12-06T05:30:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37196/roleplaying-games/eternal-lies-bangkok",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-bangkok",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Уточнена оценка bland pap: пресный, а не безвкусный. У первого упоминания fireball добавлен английский термин. Остальной текст сверён полностью."
+      ],
+      "sourceSha256": "3cd9395a973d212569eee75c9602828dfb10a61e7b8b12328d07267b9e47b5b6",
+      "mdxSha256": "5a9855e67403d23cba1314f9531efec48a1e49e6d3758bad9269d091ae07aee0",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-books-of-the-los-angeles-cult-cults-library-part-1.mdx",
+      "title": "Eternal Lies: книги лос-анджелесского культа — библиотека Эчаваррии, часть 1",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37154/roleplaying-games/eternal-lies-books-of-the-los-angeles-cult-cults-library-part-1",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-books-of-the-los-angeles-cult-cults-library-part-1",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название цикла Eternal Lies; первый Cthulhu Mythos; проверки на 1/2 пункта вместо обязательной потери; восстановлено языческое поклонение Ахту. Два варианта описания первого сборника намеренно сохранены — так устроен оригинал."
+      ],
+      "sourceSha256": "4c1f69cfb0cee6c92b9181fd2510304d654631d8eb148dca92cf4069d53122a3",
+      "mdxSha256": "5bd76f447fcb0176de5c5d07c9bb3083c1258d0259372d93fdff191adeba7a73",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-books-of-the-los-angeles-cult-ucla-lot.mdx",
+      "title": "Eternal Lies: книги лос-анджелесского культа — собрание UCLA",
+      "date": "2026-12-06T06:24:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37137/roleplaying-games/eternal-lies-books-of-the-los-angeles-cult-ucla-lot",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-books-of-the-los-angeles-cult-ucla-lot",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название цикла Eternal Lies; 3 dozen исправлено с 30 на 36; унифицированы Зев Пасти и Разлом Зева; направление from the world восстановлено как из мира; исправлены параметры проверок Стабильности; английские термины при первом упоминании; восстановлены потерянные ссылки на PDF и библиотеку; шесть иллюстраций возвращены к соответствующим описаниям. Fishing the River of Songs в одном абзаце оригинала — очевидная описка; название согласовано с заголовком Stars."
+      ],
+      "sourceSha256": "9876a0da49515829a0754911320a7e5b1683d27abcd78df82272f47c8163ee89",
+      "mdxSha256": "587a78344741b88474c6140213c2a76785d67d67386b11456701e6faed6d61b0",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-ethiopia.mdx",
+      "title": "Eternal Lies: Эфиопия",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37399/roleplaying-games/eternal-lies-ethiopia",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-ethiopia",
+      "changed": false,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Шкала жары 0–6, величины, частота помощи, три условия восстановления и сопутствующие пояснения сверены полностью; подтверждённых ошибок нет."
+      ],
+      "sourceSha256": "902429e14de71d5f4e171442e19a766f80b080da44f77d3f274e3d090699d5a2",
+      "mdxSha256": "05b4920392a64e969eb23cd7b4a4601eccef5f05b87f75055707d9d54c293acc",
+      "technicalReview": "manual-known-File-components",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-malta.mdx",
+      "title": "Eternal Lies: Мальта",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37443/roleplaying-games/eternal-lies-malta",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-malta",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Разлом Зева согласован с базовым ремиксом; к заклинанию добавлено оригинальное название. Остальной текст сверён полностью."
+      ],
+      "sourceSha256": "e0ea91340c13be51a3efad29fbf690ee3ffd0d2527ee6f496e0e4fddca9590ba",
+      "mdxSha256": "d52797d2ab222e308276d7c8a4609aa9229c5be9d7d680f1162c28c167b06a69",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-savitrees-research.mdx",
+      "title": "Eternal Lies: исследования Савитри",
+      "date": "2026-12-06T05:40:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37217/roleplaying-games/eternal-lies-savitrees-research",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-savitrees-research",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Эчаваррия, Зев Пасти, долина Северна; единая терминология Стабильности, специального резерва, беглого просмотра; исправлены кальки toe in the water и different monster; восстановлена содержательная ссылка на объяснение финальных открытий; оригиналы названий способностей при первом упоминании."
+      ],
+      "sourceSha256": "cf4115e229034469d03d2eb1228e4f1847cdafbd49185ccff83a51e2e8161582",
+      "mdxSha256": "17dcf1fbbf630f059e87c05ea64cde2ad63ebd28064a00c449005896bdaaa57b",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx",
+      "title": "Eternal Lies: долина Северна",
+      "date": "2026-12-04T06:40:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37389/roleplaying-games/eternal-lies-severn-valley",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-eternal-lies-severn-valley",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Основной текст полностью переработан после поабзацной сверки: многочисленные машинные кальки, неверные субъект и причинность, Birch как фамилия, имена, единое название долины и Эмпориума; восстановлены пропущенные сведения о статуе за 40 CAD, отсылка Trials and Tribble-ations, название The Last Revelation of Glaaki, источники и финальный переход к Эфиопии. Сохранены все разделы, примеры, варианты развития, числа и авторские оговорки. Добавлены File к уже имеющимся локальным PDF/ZIP."
+      ],
+      "sourceSha256": "d18eb56fba3d1b08a3863e836df6482c1803af59601e89398bca9984d1a5fe07",
+      "mdxSha256": "fd60d65b31fb1529fc646442a95647a49da9ec80c01bbc3dc4f8bfceabcc808b",
+      "technicalReview": "manual-known-File-components",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-fantasy-names.mdx",
+      "title": "Фэнтезийные имена",
+      "date": "2026-12-06T04:40:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/24620/roleplaying-games/fantasy-names",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-fantasy-names",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Вводные абзацы, цитата и весь список имён сверены. Ошибочный заголовок «Совет по итогам игры» заменён на «Совет по плейтесту»; список сохранён без потерь."
+      ],
+      "sourceSha256": "a1b8c6114502d848b47e142436d9b8a191ad89b0285065e25e5d7a293b670255",
+      "mdxSha256": "5e84fcf576c83e7cae48ddc73dfb60c6667f7a883501e3f0d054598fdf9fe2d0",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-feng-shui-using-the-shot-counter.mdx",
+      "title": "Feng Shui: как пользоваться счётчиком моментов",
+      "date": "2026-12-06T06:00:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/43593/roleplaying-games/feng-shui-using-the-shot-counter",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-feng-shui-using-the-shot-counter",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Весь текст сверён. Исправлен противоположный смысл о цветах: разные формы жетонов позволяют повторно использовать цвета, занятые ИП; восстановлены содержательные ссылки."
+      ],
+      "sourceSha256": "abfab60e7dc24e25c486a77b9aae6261add709e346bed9173b6f9d11b9de7492",
+      "mdxSha256": "06c86cb44606c0e84bdd1a923814acdf1b01b3007fc82b7727eeef1471398fab",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-film-banging-agendas-and-bangs.mdx",
+      "title": "Киноимпульсы: повестки и импульсы за пределами НРИ",
+      "date": "2026-12-06T05:10:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/32599/roleplaying-games/film-banging-agendas-and-bangs-from-non-rpg-media",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-film-banging-agendas-and-bangs",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название цикла унифицировано как «Киноимпульсы» по двум другим частям и оглавлению «Искусства темпа».",
+        "Технические термины bang/agenda приведены к «импульс/повестка» по ранее опубликованному «Искусству темпа».",
+        "Восстановлена внутренняя ссылка на теорию кадрирования вместо неверной исходной ссылки на bangs; неверный URL следующей части 32605 заменён внутренней ссылкой на существующую статью 32626."
+      ],
+      "sourceSha256": "64f4bd94a3a881bc99b0c8c8c7b243db7cb9a37a304ca42f89e83e136977dfca",
+      "mdxSha256": "fefee249c1c7094a5211c96fe1c23f83aa839cdb15d11e734d71c8980c6c4ba2",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-film-banging-alien.mdx",
+      "title": "Киноимпульсы: «Чужой»",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/32626/roleplaying-games/film-banging-alien",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-film-banging-alien",
+      "changed": false,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка всех пяти сцен с архивом originals; подтверждённых ошибок перевода не найдено, MDX не изменялся."
+      ],
+      "sourceSha256": "209f4fdf4828732d3b5d839839ddd48ef221cc9e61139ab4cbc4cb7a1b07c5d4",
+      "mdxSha256": "70838555f2905b3283ac707e1d1b361a8bee6b46cf7dd8d66f61129a49805088",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-film-banging-the-matrix.mdx",
+      "title": "Киноимпульсы: «Матрица»",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/36748/roleplaying-games/film-banging-the-matrix",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-film-banging-the-matrix",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Убрана калька «Можно спорить, что»: в оригинале one could argue that означает «Можно утверждать».",
+        "Уточнена физическая власть Нео над Матрицей; фраза перечитана после правки."
+      ],
+      "sourceSha256": "92990f7bb11287a9929152520a41b62222aaf1f838fdc8044ce3d1079bb25315",
+      "mdxSha256": "bf333815c246eb0e777d44bbba01baf99ba390a0914908375b7a7171daafe15b",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-hexcrawl-tool-tracks.mdx",
+      "title": "Инструменты гекскраула: следы",
+      "date": "2026-12-06T06:20:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/46295/roleplaying-games/hexcrawl-tool-tracks",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-hexcrawl-tool-tracks",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Восстановлены потерянные содержательные ссылки на основной цикл, дозорные действия и систему встреч.",
+        "Труп бандита вместо двусмысленного тела тяжело раненного бандита: в оригинале прямо dead body.",
+        "Рейнджер по словарю, английское название класса при первом упоминании.",
+        "Английские названия Tracker, fireball и проверок навыков при первом упоминании.",
+        "Заключительная навигация восстановлена ссылкой и согласована с опубликованным названием Гекскраул в D&D 5e.",
+        "Полностью сопоставлены вступление, все виды и четыре масштаба следов, примеры существ и признаки. Пропусков основного текста нет."
+      ],
+      "sourceSha256": "c733b0a96c5c817a2a4c1581395b9fd5f41a0614f9510e671dce73c08b8e07be",
+      "mdxSha256": "b61bf1abb8d7cbd8bf8b0325992443a9717f9e07fc6d6d7f78ca97800a1eaa63",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx",
+      "title": "Домашние правила Джастина для OD&D",
+      "date": "2026-12-06T06:21:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/7842/roleplaying-games/justins-house-rules-for-odd",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-justins-house-rules-for-odd",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Восстановлены девять содержательных гиперссылок оригинала. Гекскроул исправлен на гекскраул. Название цикла и prime requisite согласованы с соседними статьями. Исправлено «щит можно пожертвовать» на творительный падеж. Melee attack переведено как атака в ближнем бою вместо двусмысленного рукопашная. Добавлены оригинальные обозначения процедур/КЗ."
+      ],
+      "sourceSha256": "76fa0cf9dd11abdcae0ab07e3c11860b465df3a566d3c62ed150e41995e55aca",
+      "mdxSha256": "0a4d2570c5f1e2d61d3dcf6353881b18710f849a0d64dac160cefc2bce27f18d",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx",
+      "title": "Лаборатория Зверя",
+      "date": "2026-12-03T11:05:26+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/44020/roleplaying-games/laboratory-of-the-beast",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-laboratory-of-the-beast",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полный текст и численные правила дверей/проклятий сверены. Добавлены Cleric/remove curse при первом содержательном упоминании; согласованы подписи двух перекрёстных ссылок с названиями переводов."
+      ],
+      "sourceSha256": "64305c7a08270713220bf58ae6f9fafbd394db2520b6fdd457e1adb61a55e83e",
+      "mdxSha256": "f8abc00af715fd52ca503af9a127cf42e8ccedf4dd46f9036dbc8c103d988efc",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-legends-labyrinths-sidebar-reference-system-srs.mdx",
+      "title": "Legends & Labyrinths: система справок на полях",
+      "date": "2026-12-06T06:18:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/7401/roleplaying-games/legends-labyrinths-sidebar-reference-system-srs",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-legends-labyrinths-sidebar-reference-system-srs",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Все три версии заклинания и справки сверены, численные параметры сохранены. Заголовок/вводный термин исправлены на «система справок на полях», добавлен entangle, восстановлена ссылка на Rule Supplements (сам целевой старый ресурс недоступен инструменту)."
+      ],
+      "sourceSha256": "f580dc3cb38be0f5f33ea225e0f35546a6f2c09c850dfef9d8575716bf47503d",
+      "mdxSha256": "f332ea8b66cd07ff096a9541977b49a989167d3ae82028d7bb54a81b4ad261c1",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx",
+      "title": "Нуменера: добро пожаловать в Девятый мир",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/40081/roleplaying-games/numenera-welcome-to-the-ninth-world",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка с сохранённым HTML. Смысловых пропусков не обнаружено. Исправлена иерархия заголовков пяти пунктов и русское согласование фразы о личном опыте игры. Название «Нуменера» согласуется с ранее опубликованной статьёй о фрактальных персонажах."
+      ],
+      "sourceSha256": "919770e106e297f144a0b3b5c84c96d09e75d2c991ebb2b9358366f6387b8835",
+      "mdxSha256": "d6b32630810e3bbe5668c941adb3abe8235aef55c70e00b2cdf5a5aa9d7b175f",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-odd-caverns-thracia-part-1-character-creation.mdx",
+      "title": "OD&D в Пещерах Фракии — часть 1: создание персонажей",
+      "date": "2026-12-06T05:15:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/2619/roleplaying-games/odd-in-the-caverns-of-thracia-part-1-character-creation",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-odd-caverns-thracia-part-1-character-creation",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Цикл «Реакции» приведён к «Впечатлениям». Prime requisite единообразно «главная характеристика». Клирики исправлены на словарных клериков; воины согласованы с соседними статьями; оригинальные классы добавлены курсивом при первом упоминании. Смягчено ошибочное усиление seemed to confirm; убраны кальки про круг и стеклянные челюсти. После замен исправлены предлог и согласование."
+      ],
+      "sourceSha256": "17ab6c6d726cbbc27fb5e5a7043d81a0fca20c0356e4024d1799a857fd8af6ea",
+      "mdxSha256": "4db4613eb08b3aa7cf47b056d4a58c246021fa8e0e0175e634f2f6bbe71f00f7",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx",
+      "title": "Плейтест четвёртой редакции D&D",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/2008/roleplaying-games/playtesting-4th-edition",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-playtesting-4th-edition",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Все упоминания Keep on the Shadowfell приведены к ранее принятому в статье о ксандрировании названию «Крепость Царства Теней»; падежи перечитаны.",
+        "either/or больше не превращает неопределённую авторскую догадку о причине недовольства игроков в утверждение о двух разных группах игроков.",
+        "within 5/6 squares передано как не дальше пяти/шести клеток вместо формулировки о ровно пяти/шести клетках; adjacent уточнено как соседняя клетка.",
+        "nova передано как разовый расход всех сильнейших способностей, а не как отдельный вид «способностей сверхновой».",
+        "Huge у гуулворга сохранено как категория Огромного размера, а не просто качественное прилагательное огромный.",
+        "not actually true передано «на самом деле это неверно» вместо смягчающего «не совсем так».",
+        "Уточнена естественная формулировка выбора цели дурного глаза; убраны тяжёлая конструкция сравнения редакций и неправильный порядок «если я захотел бы»."
+      ],
+      "sourceSha256": "aeb68e235287a10413045195f7b4c81788160f7b52c6c59adb9563d7d97fffa2",
+      "mdxSha256": "c9b9349638ffc423dc81ddf603e23665554c33fdf6a01f6db90c8c6057168e16",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-ptolus-remix-the-mrathrach-agenda.mdx",
+      "title": "Ремикс Толуса: заговор «Мратрах»",
+      "date": "2026-12-05T07:36:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/48130/roleplaying-games/ptolus-remix-the-mrathrach-agenda",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-ptolus-remix-the-mrathrach-agenda",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Полная последовательная сверка всех20 зон, таблицы охраны и раздаток. Исправлены запрет телепортации (прежний текст утверждал обратное), cot/privy/johns/bolt hole/fencing, повреждённые денежные единицы, усиленная охрана, дробящий урон удалён как отсутствующий в оригинале; урон ковра теперь действует каждый раунд, а не только после погружения; восстановлены ссылки на части2–5, заголовки зон и русская грамматика. Исправлен системный тег на D&D5e, поскольку эти заметки адаптированы к5e. Название «замысел мратрахов» исправлено на «заговор „Мратрах“»."
+      ],
+      "sourceSha256": "72e7e9f23d25ad9b0c31801ff44ed51590091cd0c4b7ca3433ae1bd7780b69d5",
+      "mdxSha256": "2e365886827964ef931eae7cb8d11aaa83c7d8e9e0a64492e184a7d7d8cfee8c",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-quarterbacking-in-co-op-games.mdx",
+      "title": "Мысль дня: альфа-игрок в кооперативных играх",
+      "date": "2026-12-06T05:20:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/35063/board-games/thought-of-the-day-quarterbacking-in-co-op-games",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-quarterbacking-in-co-op-games",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "«Альфа-квотербек» приведён к «альфа-игроку» по заголовку, оригинальный термин сохранён при первом упоминании.",
+        "Отсутствие мотивации скрывать сведения больше не передано как отсутствие препятствий делиться ими.",
+        "Восстановлена категоричность авторского суждения об игре с предателем (not actually co-op).",
+        "Слово expertise здесь обозначает опыт игрока и не является умением D&D «Экспертиза»; автоматическую подборку применял по контексту."
+      ],
+      "sourceSha256": "670fc99fcb75e14cc8b4a3cd4bbcee180d54c7020895a0be3d628f928a46a2b8",
+      "mdxSha256": "57e2ed710fd7373683b3f0e979a6b9251825b3aac2dba7bf485a0627ffc972bd",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-random-gm-tip-collecting-initiative.mdx",
+      "title": "Случайный совет для Мастера: как собирать результаты инициативы",
+      "date": "2026-12-06T06:10:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/50260/roleplaying-games/random-gm-tip-collecting-initiative",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-random-gm-tip-collecting-initiative",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название согласовано с ранее опубликованным циклом «Случайный совет для Мастера»; уточнено, что собираются результаты инициативы.",
+        "Восстановлена ссылка автора на ранее описанный приём.",
+        "never change больше не смягчено до «почти никогда»; проверены порядок опроса, Numenera и отложенные броски."
+      ],
+      "sourceSha256": "52fea9e78deafe4f8ad667005b1a9eecd73355e24fedb22040c3d1874bd9032a",
+      "mdxSha256": "918a0388dbb2600803af4fca2688aa33014c664bb58bcd3a345ec08dab9844ec",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-random-gm-tips-making-clues.mdx",
+      "title": "Случайный совет для Мастера: как придумывать улики",
+      "date": "2026-12-05T07:36:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/46338/roleplaying-games/random-gm-tips-making-clues",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-random-gm-tips-making-clues",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название согласовано с циклом «Случайный совет для Мастера».",
+        "Восстановлены потерянные ссылки на списки откровений, узловое построение, «Тайную жизнь узлов», сбор информации, игровые системы, газеты, ремикс и следующую часть.",
+        "can work не усиливается до безусловного «работает».",
+        "В примере с пиццей уточнено, что имя стоит на наклейке доставки."
+      ],
+      "sourceSha256": "808c0ab5a586eee4f78e3b00d1baa566e135adfcb93f15c209863dad8778fd5c",
+      "mdxSha256": "9f2102cfb77349faff53875064562d08ec25ec81fc8a2b9bfb510264619fca6e",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-reactions-to-odd-arnesons-machines.mdx",
+      "title": "Впечатления от OD&D: машины Арнесона",
+      "date": "2026-12-07T06:07:40+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/40781/roleplaying-games/reactions-to-odd-arnesons-machines",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-reactions-to-odd-arnesons-machines",
+      "changed": false,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полностью сверены перечисления, диапазоны и гипотезы о машинах; содержательных ошибок не выявлено, файл не менялся."
+      ],
+      "sourceSha256": "0e975a2b02e2d848c4226919450d8001818653c798ee2fafd0ba4aa2240f8452",
+      "mdxSha256": "bf900da7fadaca07f827b234165930300fbd5b47296db4a511f7bfbfa63450ed",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-reactions-to-odd-encounter-probability.mdx",
+      "title": "Впечатления от OD&D: вероятность случайной встречи",
+      "date": "2026-12-05T07:21:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/4136/roleplaying-games/reactions-to-odd-encounter-probability",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-reactions-to-odd-encounter-probability",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название и ссылка на цикл приведены к «Впечатления от OD&D». Добавлены английские обозначения процедур при первом упоминании. Все числа и таблицы сверены."
+      ],
+      "sourceSha256": "4ee44280383808073557b89536be363a1b9efeb14e298e572ff45609de485ad7",
+      "mdxSha256": "11b7554e780c20e75644057bfcf562c44bc7b607807d12c6a1b3bd7314093317",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-reactions-to-odd-prime-requisites.mdx",
+      "title": "Впечатления от OD&D: главные характеристики",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/3883/roleplaying-games/reactions-to-odd-prime-requisites",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-reactions-to-odd-prime-requisites",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Добавлено английское название паладина при первом упоминании класса. Все численные требования и таблица опыта сверены."
+      ],
+      "sourceSha256": "ed398c3eb018941d53b8e010a48fce7c904ce08806ea49c5711fe4ccc257c491",
+      "mdxSha256": "8060d578f5b72f3e6db1772e13c81429777972c89ee238ef9578932d3470e768",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-reactions-to-odd-the-ur-game.mdx",
+      "title": "Впечатления от OD&D: праигра",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/2610/roleplaying-games/reactions-to-odd-the-ur-game",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-reactions-to-odd-the-ur-game",
+      "changed": false,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка боевых цитат, рассуждений и ссылок; содержательных ошибок не выявлено, файл не менялся."
+      ],
+      "sourceSha256": "bd6a31d2caac755dea15d7924863e9d6960e753833a25818dd36511949be84bd",
+      "mdxSha256": "7efe15019b2cb0822aafbf933f69b5cbb89d4bc24fbb7d004e7a609afa90d853",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-remixing-avernus-part-5b-b-streetcrawl-in-elturel.mdx",
+      "title": "Ремикс «Авернуса» — часть 5B-B: стриткраул в Эльтуреле",
+      "date": "2026-12-06T06:25:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/44713/roleplaying-games/remixing-avernus-part-5b-b-streetcrawl-in-elturel",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-remixing-avernus-part-5b-b-streetcrawl-in-elturel",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Полный текст и все процедурные шаги сверены. Название «Ремикс „Авернуса“», стриткраул/поинткраул согласованы с соседями; гекскраул — со словарём. Уточнено определение начальной позиции по кости с наименьшим значением; вероятности «1 к4» заменены на однозначные «1 из4»; восстановлены потерянные ссылки на другие статьи и термин GMPC."
+      ],
+      "sourceSha256": "2192f275c89fb8ddd0484a683e114bd20c25f5d3c44b1e1fd41bc52557b640f3",
+      "mdxSha256": "23ea355baa8f0dbad99c53738523daadf242b7e80b819a69bb3503c312472d1f",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-review-hoard-of-the-dragon-queen.mdx",
+      "title": "Обзор «Клада Королевы драконов»",
+      "date": "2026-12-05T07:33:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/35614/roleplaying-games/review-hoard-of-the-dragon-queen",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-review-hoard-of-the-dragon-queen",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Весь обзор сверён. Уточнены кальки «железная дорога»/«ошибки непрерывности», восстановлены ссылки на узловую структуру и систему оценок. Авторские оценки и спорные фактические утверждения оригинала не подменялись."
+      ],
+      "sourceSha256": "7a5328978ea194b9afb6e20f6b44cb921f9b090f9ce8c35dc7515e1e475601ac",
+      "mdxSha256": "7e18b0fdc04b89ad6110e4494b2673091abc24565b92e0afb7b801c14cfd0dca",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-review-nights-black-agents.mdx",
+      "title": "Обзор: Night’s Black Agents",
+      "date": "2026-12-05T07:39:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/49659/roleplaying-games/review-nights-black-agents",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-review-nights-black-agents",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полный обзор сверён по абзацам. Исправлен41 сырой машинный абзац; Conspyramid больше не теряется в «Заговоре», Heat согласован как Жар, переведены Human Terrain/asset interviews/Tag-Team, уничтожение серверов больше не «заражение», восстановлен смысл stay lateral и however. Отредактированы режимы Burn/Dust/Mirror/Stakes, грамматика/тон; восстановлены все содержательные ссылки и дополнительное чтение. Все7 иллюстраций просмотрены; им добавлен осмысленный alt, схемы и иллюстрации возвращены к соответствующим разделам. Надписи внутри растровых схем сохранены на английском."
+      ],
+      "sourceSha256": "76fbbb67a99fcd801ee34692295316bbb18d87fce09fee2210093448366fe057",
+      "mdxSha256": "36b7e7b34a0d1a3fcc01c0880610d81493d00864453a90be46b96285de928140",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-rulings-in-practice-perception-tests.mdx",
+      "title": "Решения на практике: проверки восприятия",
+      "date": "2026-12-06T05:50:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/40309/roleplaying-games/rulings-in-practice-perception-type-tests",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-rulings-in-practice-perception-tests",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлены4 неверных целевых ссылки: ставки→глава13, сложность→глава5, усмотрение→глава4, uncertain tasks→глава12",
+        "optional resources/limited-use abilities: убрана неверная калька",
+        "Восстановлена оговорка про момент назначения броска у двери",
+        "Восстановлена вопросительная модальность последней рекомендации",
+        "Тавтология замечают увиденное и тяжёлый буквальный оборот отсутствие истины устранены"
+      ],
+      "sourceSha256": "83a8e6cab4c141425c5fc829e8c5188ef06af4190faf19150672acd025826207",
+      "mdxSha256": "92f3ac744bb9de4b3c34c6f804fb3ff099dd0734320c5ad71adcd2c95eaeaf72",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-rulings-in-practice-sanity-checks.mdx",
+      "title": "Решения на практике: проверки рассудка",
+      "date": "2026-12-06T06:23:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/44917/roleplaying-games/rulings-in-practice-sanity-checks",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-rulings-in-practice-sanity-checks",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка текста, всех трёх систем рассудка и финального рассуждения о Мифах.",
+        "Исправлено согласование «с довольно большим запасом Рассудка».",
+        "Сохранено исходное отсутствие обычного способа восстановления, вместо ошибочного оттенка «почти невозможно».",
+        "Восстановлены содержательные ссылки и оригинальные названия пяти шкал Unknown Armies; fortune at the beginning согласовано как проверка в начале.",
+        "Идиоматическое again передано как «почему, напомните», без добавления повторного приступа безумия.",
+        "Словарь: expertise здесь общий опыт/умения, не особенность класса D&D «Экспертиза»."
+      ],
+      "sourceSha256": "44863f601f3a78036097948d3291dadf68ea8b9e3c4a7948d440a39350c16044",
+      "mdxSha256": "3af74505ea2f60275f31c2d7cc778b253ab62105d5b92624c7130c5373256acc",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx",
+      "title": "Решения на практике: социальные навыки",
+      "date": "2026-12-03T10:51:14+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/43360/roleplaying-games/rulings-in-practice-social-skills",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-rulings-in-practice-social-skills",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка всех абзацев, примеров, цитаты из Infinity и диалогов.",
+        "Согласованы названия приёмов: продлённый бросок, проверка в середине; morale penalty связано с боевым духом.",
+        "Уточнены исходные английские названия навыков и механик при первом упоминании, включая класс Barbarian и заклинание dominate person.",
+        "Сглажены кальки в идиоме long knives, описании принадлежности персонажа игроку и двухэтапного разрешения."
+      ],
+      "sourceSha256": "3f85ab39a98f177f3d014cfb04db0c0dae5442b14b8cdb32a392ab78cb0c4742",
+      "mdxSha256": "5c386d090097344e333fc6b80d5c049cdab85a294367439e3d8258a2d39de512",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx",
+      "title": "Ведение кампании — «Драконий куш»: бал в Доме корабелов",
+      "date": "2026-12-03T12:15:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/42944/roleplaying-games/running-the-campaign-dragon-heist-a-party-at-shipswrights-house",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "«Ограбление драконов» заменено на «Драконий куш» в заголовке и основном тексте; название статьи о планировании приёма согласовано с существующей публикацией.",
+        "Исправлено направление подчинения: лусканцы, на которых работал Зорд. Убрана добавленная торговая гильдия охотников.",
+        "Ренейр, нимблрайты, Ярмарка морской девы и Проводы флота согласованы; восстановлены содержательные ссылки."
+      ],
+      "sourceSha256": "cdbf78c27c10b8f87ae384f74e50e0740d63dc2cc91d99714aabd66cb50c26f9",
+      "mdxSha256": "bd5a31caa6e6b9d65f37804f8cc8c3d3c2a7b41c27b72ee18c32636e22422a81",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-creating-the-characters.mdx",
+      "title": "Ведение кампании — «Драконий куш»: создание персонажей",
+      "date": "2026-12-03T11:28:47+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/45149/roleplaying-games/running-the-campaign-dragon-heist-creating-the-characters",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-running-the-campaign-dragon-heist-creating-the-characters",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "High elf больше не переведён как «высокая эльфийка»: «высшая эльфийка».",
+        "Восстановлены модальные оговорки «не менее чем в 95 случаях» и «думаю, Сара обнаружила». Устранена калька «физика персонажа»."
+      ],
+      "sourceSha256": "24dc968d2d814bb1d5a452b4a34e51fad6ca83672cf796237d9227c43771a903",
+      "mdxSha256": "0881f33930da2f6afc874ed44dfc22f10f674b170348fc86f9969abb88231f34",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-some-brief-thoughts-on-campaign-structures.mdx",
+      "title": "Несколько кратких мыслей о структурах кампаний",
+      "date": "2026-12-05T07:33:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/47215/roleplaying-games/some-brief-thoughts-on-campaign-structures",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-some-brief-thoughts-on-campaign-structures",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлена грамматически неверная фраза, где «подготовка песочницы» одновременно «ведётся и даёт опыт»: разведены подготовка, ведение и игровой опыт.",
+        "Восстановлены потерянные ссылки на структуры сценариев, гекскраул, Smart Prep, «Спуск в Авернус», ремикс, Choose Your Own Adventure и узловое построение.",
+        "Проверены четыре структуры, две оси подготовки, пример AC/DC и авторские оговорки."
+      ],
+      "sourceSha256": "e64fd3226d52bb361f53c9c29749d72903f11054aff5693096e481649257a6e0",
+      "mdxSha256": "231b1016a1a5ef80ca2244d68106bc9920573d74a1ca8c991458ebeb8fc037da",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-tales-from-the-table-bumbling-in-freeport.mdx",
+      "title": "Истории из-за стола: неуклюжие приключения во Фрипорте",
+      "date": "2026-12-05T07:42:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/599/roleplaying-games/tales-from-the-table-bumbling-in-freeport",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-tales-from-the-table-bumbling-in-freeport",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка всех эпизодов с оригиналом; добавлено английское название класса Wizard при первом содержательном упоминании."
+      ],
+      "sourceSha256": "f5f0eb066971747c86072a930cd639f2461e4dbd5fb089c08941a10c11e1fb44",
+      "mdxSha256": "7f99e74b381d9d986f2ec4e153f90f30a6947da94d9bf99051846a30f97dca29",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-tales-from-the-table-in-the-depths-of-khunbaral.mdx",
+      "title": "Истории из-за стола: в глубинах Кунбарала",
+      "date": "2026-12-06T06:22:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/580/roleplaying-games/tales-from-the-table-in-the-depths-of-khunbaral",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-tales-from-the-table-in-the-depths-of-khunbaral",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "«Байки из-за стола» приведены к названию цикла «Истории из-за стола».",
+        "Единообразие shadowdancers: «танцоры теней» в обеих частях текста.",
+        "Добавлены английские названия пяти классов при первом упоминании и расшифровка Показателя Опасности.",
+        "Устранены кальки в описании огневого блицкрига, финального авторского комментария и сравнении с ножом и маслом."
+      ],
+      "sourceSha256": "303450e8aa8d3772f1849ceaef66cd16959e8fe25f1b244ccc92949b9070a610",
+      "mdxSha256": "61f85ed703340bedc6ebda9ae1f2cc38e224260eb7041f57688648a822e070fa",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-tales-from-the-table-unexpected-successes.mdx",
+      "title": "Истории из-за стола: неожиданные успехи",
+      "date": "2026-12-05T07:09:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/991/roleplaying-games/tales-from-the-table-unexpected-successes",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-tales-from-the-table-unexpected-successes",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлено сужение исходного not ... when до «до того, как»: теперь письма могли быть написаны не в период руководства Крассека.",
+        "Исправлено время события: утрачен несколько столетий назад именно экземпляр книги, а не только вера в его утрату.",
+        "Оригиналы навыков Search/Craft/Knowledge добавлены при первом упоминании; проверены КС16, КС22, 3000 зм, 4d20 и 01.",
+        "Восстановлены ссылки на кампанию Толуса и мини-приключение; заголовок «Неожиданные успехи» во множественном числе, как в оригинале."
+      ],
+      "sourceSha256": "d1d6d81f708581100daebe7212abe69d7d70ae4458c114f82cf0690b3b05702a",
+      "mdxSha256": "3ed7d7abe3d0cd7507b3a074056cf5d372c82757cf0d6fea81c73ec3f033c870",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-the-dreaming-arts.mdx",
+      "title": "Искусства Грёзы",
+      "date": "2026-12-07T03:00:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/40610/roleplaying-games/the-dreaming-arts",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-the-dreaming-arts",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлен падеж «довериться Песне Грёзы». Восстановлена иллюстрация из локального originals.",
+        "Последовательно сверены лор, три пути и правила навыка. Противоречие trained-only / without any training сохранено как в оригинале. Ранее добавленный лицензионный блок не редактировался."
+      ],
+      "sourceSha256": "36a3f4496b9a7c9383cd9352990d6f6b90ce51f945d2a7500e8e5093ae6acb47",
+      "mdxSha256": "ff1b0115684653843bbea99035b9384c44c66b417660b079136449c605c692ee",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-the-railroading-manifesto-part-3-penumbra-of-problems.mdx",
+      "title": "Манифест о рельсоводстве — часть 3: полутень проблем",
+      "date": "2026-12-05T07:18:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/36914/roleplaying-games/the-railroading-manifesto-part-3-penumbra-of-problems",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-the-railroading-manifesto-part-3-penumbra-of-problems",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Полная сверка всех разделов и аргумента о песочнице.",
+        "Название согласовано как «Манифест о рельсоводстве — часть 3: полутень проблем»; ссылка на часть4 подписана «Ограничители».",
+        "Смысл precariously balanced восстановлен: хрупкий баланс вместо ошибочного «тщательно сбалансированные».",
+        "Player agency уточнена как свобода действий игроков.",
+        "Восстановлены ссылки на игровые структуры, подготовку ситуаций, «Искусство суждений» и следующую часть; устранены кальки."
+      ],
+      "sourceSha256": "0572cb527d4508ce3e874f01bf3c8f4d825ec2e4954804d89cfcc2b634706229",
+      "mdxSha256": "d834cb5cc25777ab2b55d1b1cca35929aed76856d2537a7f684089d5977a8238",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-the-railroading-manifesto-part-5-more-chokers.mdx",
+      "title": "Манифест о рельсоводстве — часть 5: другие ограничители",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/36969/roleplaying-games/the-railroading-manifesto-part-5-more-chokers",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-the-railroading-manifesto-part-5-more-chokers",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название цикла: Манифест о рельсоводстве, согласовано с частью 1.",
+        "Ограничение способов решения — точнее, чем двусмысленное ограничение решений.",
+        "Информационные стрелки — литературная правка заголовка.",
+        "Все абзацы, примеры, шесть гексов, ограничения ресурсов, сроки, награды, события, 90 сессий и заключение сверены. Содержательных пропусков нет."
+      ],
+      "sourceSha256": "23dbbf98ffb68f410d04db0edf84c6d10fc24a27fc17b17e3832fd644d2396e1",
+      "mdxSha256": "33d745ece0b0d32a8462a683fa1af7af81926729ff708f632e95c0ca29538a67",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-the-strange-violet-spiral-gambit.mdx",
+      "title": "The Strange — «Гамбит фиолетовой спирали»",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/37585/roleplaying-games/the-strange-violet-spiral-gambit",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-the-strange-violet-spiral-gambit",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Violet spiral перенесён к первому упоминанию; sorcerous assets передано как подспорье, чтобы не смешивать с механикой преимущества D&D; Список откровений согласован с термином revelations list. Проверены все узлы и указания источников улик."
+      ],
+      "sourceSha256": "eab7265164416d9516d8823a97d7286429e4428212f7609e6993b971df05b58d",
+      "mdxSha256": "fb8b021a12f7de39fe50c105d9417149f11fd992ce21a055029eb8d61f047163",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx",
+      "title": "Гробница ужасов",
+      "date": "2026-12-04T04:25:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/237/roleplaying-games/the-tomb-of-horrors",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-the-tomb-of-horrors",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Убраны буквальные «синергия»/«ролевое настроение», сохранён смысл. Для уже скачанных RTF и ZIP добавлены компоненты File. Сверены шахты, глубины, ловушки, КС, урон, раздатки и ссылки на карты."
+      ],
+      "sourceSha256": "bb21d79e50521f03696da06944f1d07eac9ff6942f5260e3baa20567a430deae",
+      "mdxSha256": "a572ef399aeb49bbe7980e46ea920282d0c4b97eeac08c0ca3c4b9ae591ecb9d",
+      "technicalReview": "manual-known-File-components",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-thinking-about-morale.mdx",
+      "title": "Размышляя о боевом духе",
+      "date": "2026-12-06T05:00:00+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/2477/roleplaying-games/thinking-about-morale",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-thinking-about-morale",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Испытания Воли заменены на спасброски Воли с английским названием при первом упоминании. Имя Малишевски согласовано с Домашними правилами Джастина. Название цикла унифицировано. После терминологических замен перечитана фраза и исправлено «обычное» на «обычный»."
+      ],
+      "sourceSha256": "4f6af3ef28325c5ee1a63704172662ec5740ea8bc928c5b545043698d30d48ca",
+      "mdxSha256": "8ca5297f5d7eaa3ed75aed7aad8089ebbad7751101769e7fe909849fb163dd5d",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx",
+      "title": "Размышления о городском исследовании — часть 7: города-государства Judges Guild",
+      "date": "2026-12-07T06:07:39+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/36542/roleplaying-games/thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Недавнее возрождение издательства вместо не подтверждённого оригиналом возрождения интереса к нему.",
+        "Название уже согласовано с опубликованным началом цикла: Размышления о городском исследовании. Сверены все разделы о четырёх изданиях и заключение; вероятность 38%, процедура 1к6 и процентного броска, длительности ходов, 20%/10%, 10–60 футов, 80 страниц, 1–2 уровня, нормы слухов и взаимодействий сохранены. Подтверждённых технических ошибок нет."
+      ],
+      "sourceSha256": "fc07b372635614e302e76348688bcdd2f4a89d42080b7c0514d8cf0ddc41a98b",
+      "mdxSha256": "a89ce9781e23cbd6f2b17911f6825b7a1e4edc6c7fcc677745766b419a9ed871",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-thought-of-the-day-blue-doors-of-ptolus.mdx",
+      "title": "Мысль дня: двери из синей стали в Толусе",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/15244/roleplaying-games/thought-of-the-day-blue-doors-of-ptolus",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-thought-of-the-day-blue-doors-of-ptolus",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "resistant to knock больше не переведено как абсолютное «не поддаются»: двери сопротивляются воздействию заклинания.",
+        "Проверены противопоставление исследования по комнатам/подземной дикой местности и внутримировые точки перехода."
+      ],
+      "sourceSha256": "72f10b742e6141a904e71582acc7d8d03da26e9a5e8f7aa7a2d8022c19b09ffc",
+      "mdxSha256": "08ce5e03a2aed7dd7b176eec2d849d9a528a89e35423dc5520906a99458d1878",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design.mdx",
+      "title": "Мысль дня: история разработки механик НРИ",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/12094/roleplaying-games/thought-of-the-day-history-of-rpg-mechanical-design",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-thought-of-the-day-history-of-rpg-mechanical-design",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Устранены калька «видна одна дуга» и неудачное «ранние зачинщики».",
+        "Проверены шесть стадий, временная шкала 1970–1990-х, имена систем и заключение о d20/STG."
+      ],
+      "sourceSha256": "fe35df97355848e395813f3bd7036df44149b3410d8436d8f5921eb74a0d132b",
+      "mdxSha256": "28d26cfac8aa2b18cc8089e26be49757f1f483a8bea900f93758b3503bf50d85",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-thought-of-the-day-the-design-history-of-saving-throws.mdx",
+      "title": "Мысль дня: как менялись спасброски",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/10686/roleplaying-games/thought-of-the-day-the-design-history-of-saving-throws",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-thought-of-the-day-the-design-history-of-saving-throws",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлено объяснение механики 4e: бросок передаётся от защитника атакующему, а не «меняются местами бросающая и защищающаяся стороны».",
+        "Добавлен оригинал fighter при первом содержательном упоминании класса. Все исторические сравнения и авторская степень уверенности сверены."
+      ],
+      "sourceSha256": "0694fe4165049459b3fee797b3d63855ea83f811ab53ca1b52801474377aae36",
+      "mdxSha256": "e407c5b1b4975cc25ce326c3f93a7b58643d403abded6b2e91606728229fd35e",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-untested-d20-piggybacking.mdx",
+      "title": "Непроверенное правило d20: проверки за лидером",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/13185/roleplaying-games/untested-d20-piggybacking",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-untested-d20-piggybacking",
+      "changed": true,
+      "titleChanged": true,
+      "editorialReview": "full",
+      "notes": [
+        "Название цикла Untested согласовано с преобладающим «Непроверенное правило»; остальной текст, вероятности и этапы групповой проверки полностью сверены."
+      ],
+      "sourceSha256": "fb7670511b776b077203694c32eddf6ee016c6203dc23c54411e79489c795c4f",
+      "mdxSha256": "26c4d298f03bbc84249fa0317ce0809a9d7bbcbf6c6438453deeabdd7ce72980",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    },
+    {
+      "article": "src/content/posts/translations/alexandrian-untested-the-local-magic-market.mdx",
+      "title": "Непроверенное правило: местный рынок магических предметов",
+      "date": "2026-12-07T06:07:38+02:00",
+      "originalUrl": "https://thealexandrian.net/wordpress/3339/roleplaying-games/untested-the-local-magic-market",
+      "publicUrl": "https://cyborgsandmages.com/posts/translations/alexandrian-untested-the-local-magic-market",
+      "changed": true,
+      "titleChanged": false,
+      "editorialReview": "full",
+      "notes": [
+        "Исправлено pawnshops: владельцы ломбардов вместо ростовщиков. Уточнена естественная формулировка обращения с процедурой. Все расчёты рынка сверены."
+      ],
+      "sourceSha256": "13568bf2fc6616dd4792712ce439c0027f75c2689b74a90da9d851ff327f87d1",
+      "mdxSha256": "e9b353ec311861d8805e6f5cbd8991b5c8b1f034b2626ff867c3d30dcb4f45bc",
+      "technicalReview": "publication-check-passed",
+      "technicalWarnings": [],
+      "terminologyDiagnostics": []
+    }
+  ]
+}
