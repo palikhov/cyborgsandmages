@@ -4689,6 +4689,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-battles-at-the-door.mdx`
 
+## <https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_(1974)>
+
+- `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
+
 ## <https://en.wikipedia.org/wiki/Einsatzgruppen>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -12351,9 +12355,17 @@
 
 - `src/content/posts/translations/acoup-why-archers-didnt-volley-fire.mdx`
 
+## <https://www.reddit.com/r/DnDBehindTheScreen/comments/44w4eh/barbarians_kits_culture_technology>
+
+- `src/content/posts/translations/dump-stat-deep-dive-barbarian-class.mdx`
+
 ## <https://www.reddit.com/r/asoiaf/comments/3pt6su/no_spoilers_ever_wonder_how_far_apart_stuff_is>
 
 - `src/content/posts/translations/preposterous-logistics-of-the-loot-train-battle.mdx`
+
+## <https://www.reddit.com/r/characterdrawing/comments/8fi5jh/rf_a_little_angry_halfling_barbearian>
+
+- `src/content/posts/translations/dump-stat-deep-dive-barbarian-class.mdx`
 
 ## <https://www.reddit.com/r/gamedesign/comments/b5qdi0/the_tyranny_of_fun>
 
