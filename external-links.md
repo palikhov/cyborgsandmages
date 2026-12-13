@@ -613,6 +613,10 @@
 
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
+## <http://en.wikipedia.org/wiki/Horizon>
+
+- `src/content/posts/translations/trilemma-how-far-can-you-see-on-hex-map.mdx`
+
 ## <http://en.wikipedia.org/wiki/Inattentional_blindness>
 
 - `src/content/posts/translations/goblinpunch-false-hydra.mdx`
@@ -1466,6 +1470,10 @@
 ## <http://spriggans-den.com?p=3442>
 
 - `src/content/posts/translations/romantic-fantasy-revisited-3.mdx`
+
+## <http://steamtunnel.blogspot.ca/2009/12/in-praise-of-6-mile-hex.html>
+
+- `src/content/posts/translations/trilemma-how-far-can-you-see-on-hex-map.mdx`
 
 ## <http://stores.lulu.com/FightOn>
 
@@ -4411,6 +4419,10 @@
 ## <https://cropwatch.unl.edu/determining-seeding-rate-your-winter-wheat>
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
+
+## <https://d4caltrops.com>
+
+- `src/content/posts/translations/d4caltrops-wilderness-landmarks-and-overland-discoveries.mdx`
 
 ## <https://d66kobolds.blogspot.com/2021/03/play-worlds-not-rules-design-challenge.html>
 
