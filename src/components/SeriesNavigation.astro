@@ -3,9 +3,11 @@ import type { ReadingGuide } from "~utils/readingOrder";
 
 interface Props {
 	guide?: ReadingGuide;
+	slug: string;
 }
 
 const { series, collections = [] } = Astro.props.guide ?? {};
+const current = "/posts/" + (series?.alternativeOf ?? Astro.props.slug);
 ---
 
 {
@@ -14,17 +16,28 @@ const { series, collections = [] } = Astro.props.guide ?? {};
 			{series && (
 				<>
 					<strong>{series.name} · {series.current}</strong>
-					<div class="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+					<div class="mt-2 flex flex-wrap items-start gap-x-5 gap-y-2">
 						{series.first && <a href={series.first.href}>К началу</a>}
-						{series.previous && <a href={series.previous.href} rel="prev">← {series.previous.label}</a>}
-						<a href={series.contents}>Оглавление</a>
-						{series.next && <a href={series.next.href} rel="next">{series.next.label} →</a>}
+						{series.previous && <a href={series.previous.href} rel="prev" title={series.previous.label}>← Предыдущая часть</a>}
+						{series.chapters ? (
+							<details class="open:w-full">
+								<summary class="cursor-pointer underline">Оглавление</summary>
+								<ul class="mt-2 space-y-2">
+									{series.chapters.map(({ href, label }) => (
+										<li>{href === current
+											? <strong aria-current="step">{label}</strong>
+											: <a href={href}>{label}</a>}</li>
+									))}
+								</ul>
+							</details>
+						) : <a href={series.contents}>Оглавление</a>}
+						{series.next && <a href={series.next.href} rel="next" title={series.next.label}>Следующая часть →</a>}
 					</div>
 				</>
 			)}
 			{collections.length > 0 && (
 				<div class:list={["flex flex-wrap gap-x-4 gap-y-1", { "mt-3": series }]}>
-					<strong>В подборках</strong>
+					<strong>По теме</strong>
 					{collections.map(({ href, label }) => <a href={href}>{label}</a>)}
 				</div>
 			)}

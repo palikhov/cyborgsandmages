@@ -15,7 +15,7 @@ const parserOptions = {
 };
 const parser = createProcessor(parserOptions);
 const group = process.argv[2];
-assert(["FR", "AL"].includes(group), "Use FR or AL");
+assert(["FR", "AL", "AU"].includes(group), "Use FR, AL or AU");
 const apply = process.argv.includes("--apply");
 const final = process.argv.includes("--final");
 assert(!(apply && final));
@@ -87,7 +87,20 @@ function verify(source, text, start, links) {
 async function processRow(row) {
   const {source, links = []} = row;
   const {file, raw, text, start} = page(source);
-  if (!links.length) return "unchanged";
+  if (row.restored) {
+    for (const item of row.restored) await targetCheck(item.target);
+    verify(source, text, start, row.restored);
+  }
+  if (row.download) {
+    const pdf = new URL("../../../public" + row.download, import.meta.url);
+    assert.equal(readFileSync(pdf).subarray(0, 5).toString(), "%PDF-");
+    let hits = 0;
+    walk(parser.parse(text.slice(start)), n => {
+      if (n.type === "link" && n.url === row.download) hits++;
+    });
+    assert.equal(hits, 1);
+  }
+  if (!links.length) return row.download || row.restored ? "done" : "unchanged";
   let plain = text;
   let shift = 0;
   for (const l of links) {

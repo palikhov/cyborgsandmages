@@ -589,6 +589,10 @@
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
 
+## <http://dwdstudios.com/node/9158>
+
+- `src/content/posts/translations/goblinpunch-d100-minor-magical-items.mdx`
+
 ## <http://elfmaidsandoctopi.blogspot.ca/2017/02/d100-terrible-letter-from-home.html>
 
 - `src/content/posts/translations/coinsandscrolls-dont-you-know-theres-war-on.mdx`
@@ -700,6 +704,10 @@
 
 - `src/content/posts/translations/beyond-fomalhaut-dirt-cheap-sandbox.mdx`
 
+## <http://forgottenrealms.wikia.com/wiki/Dodkong>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
 ## <http://forum.candlekeep.com/topic.asp?TOPIC_ID=2261>
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-2-part-2.mdx`
@@ -793,6 +801,10 @@
 
 - `src/content/posts/translations/hackslashmaster-magical-plus-one-weapons.mdx`
 
+## <http://goblinpunch.blogspot.com/2014/05/magic-weapons-again-magic-weapons-again.html>
+
+- `src/content/posts/translations/goblinpunch-d100-minor-magical-items.mdx`
+
 ## <http://goblinpunch.blogspot.com/2014/06/boss-mechanics-from-world-of-warcraft.html>
 
 - `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
@@ -804,10 +816,6 @@
 ## <http://goblinpunch.blogspot.com/2014/09/some-monsters-or-whatever.html>
 
 - `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
-
-## <http://goblinpunch.blogspot.com/2015/01/d100-minor-magical-items.html>
-
-- `src/content/posts/translations/goblin-punch-osr-style-challenges-rulings-not-rules.mdx`
 
 ## <http://goblinpunch.blogspot.com/2015/01/rival-adventuring-parties.html>
 
@@ -1063,6 +1071,7 @@
 ## <http://jrients.blogspot.com/2008/12/party-like-its-999.html>
 
 - `src/content/posts/translations/alexandrian-advanced-node-based-design-part-2-node-navigation.mdx`
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
 
 ## <http://jrients.blogspot.com/2009/12/exploration.html>
 
@@ -1300,6 +1309,10 @@
 ## <http://retiredadventurer.blogspot.ca/2017/02/considerations-on-restocking-dungeons.html>
 
 - `src/content/posts/translations/radiant-quests-and-restocking.mdx`
+
+## <http://retiredadventurer.blogspot.com>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
 
 ## <http://revolution21days.blogspot.com/2008/06/endless-campaign.html>
 
@@ -1548,6 +1561,10 @@
 
 - `src/content/posts/translations/dumpstat-running-a-game-in-darkness-gm-tips.mdx`
 
+## <http://todistantlands.blogspot.com>
+
+- `src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx`
+
 ## <http://tribality.com/2014/11/05/dragon-masks-tyranny-of-dragons>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
@@ -1592,6 +1609,10 @@
 ## <http://turner.faculty.swau.edu/mathematics/materialslibrary/roman>
 
 - `src/content/posts/translations/coinsandscrolls-land-and-investments.mdx`
+
+## <http://tvtropes.org/pmwiki/pmwiki.php/Main/GlassCannon>
+
+- `src/content/posts/translations/themonstersknow-undead-tactics-liches.mdx`
 
 ## <http://twitter.com/alphastream>
 
@@ -1722,6 +1743,18 @@
 ## <http://wothbora.googlepages.com/constructingpdfs>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
+
+## <http://wp.me/p29WiM-1X1>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <http://wp.me/p29WiM-1ZY>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <http://wp.me/p29WiM-210>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
 
 ## <http://www.13thagesrd.com/classes/monk>
 
@@ -2750,6 +2783,30 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://www.dndclassics.com/product/17159/B3-Palace-of-the-Silver-Princess-Basic?it=1>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+
+## <http://www.dndclassics.com/product/17536/The-Dungeon-of-Death-2e?it=1>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+
+## <http://www.dndclassics.com/product/28616/Silver-Marches-3e?it=1>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+
+## <http://www.dndclassics.com/product/3737/The-Forge-of-Fury-3e?it=1>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+
+## <http://www.dndclassics.com/product/3740/Sons-of-Gruumsh-35?it=1>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+
+## <http://www.dndclassics.com/product_reviews.php?products_id=17104&it=1>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+
 ## <http://www.dragonsfoot.org>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
@@ -2808,6 +2865,10 @@
 - `src/content/posts/translations/alexandrian-cypher-bad-guys.mdx`
 - `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-magic-in-the-set-dressing.mdx`
+
+## <http://www.drivethrurpg.com/product/86467/Stars-Without-Number-Free-Edition>
+
+- `src/content/posts/translations/gnomestew-factions-as-characters.mdx`
 
 ## <http://www.drivethrurpg.com/product/89888/Red-Tide-Campaign-Sourcebook-and-Sandbox-Toolkit>
 
@@ -3206,9 +3267,21 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-electronic-game-table.mdx`
 
+## <http://www.necropraxis.com>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
 ## <http://www.necropraxis.com/2013/12/07/improved-area-keys>
 
 - `src/content/posts/translations/alexandrian-art-of-the-key-2-essential-key.mdx`
+
+## <http://www.necropraxis.com/2014/12/23/hazard-system-v0-2>
+
+- `src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx`
+
+## <http://www.nj-pbem.com/data/Places/PlaceoftheUnicorn.htm>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
 
 ## <http://www.norcalblogs.com/watts/2007/03>
 
@@ -3452,6 +3525,10 @@
 
 - `src/content/posts/translations/alexandrian-review-isle-of-the-unknown.mdx`
 
+## <http://www.sasquatchgamestudio.com/products/primeval-thule>
+
+- `src/content/posts/translations/gnomestew-factions-as-characters.mdx`
+
 ## <http://www.shamusyoung.com/twentysidedtale?p=1010>
 
 - `src/content/posts/translations/alexandrian-running-combat.mdx`
@@ -3483,6 +3560,10 @@
 ## <http://www.superdan.net/software/gridmapper>
 
 - `src/content/posts/translations/delta-gygax-on-dungeon-design.mdx`
+
+## <http://www.syrinscape.com>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
 ## <http://www.tcmacaves.org/robberbaron/rb_history.html>
 
@@ -3849,17 +3930,54 @@
 
 - `src/content/posts/translations/acoup-iron-1-mining.mdx`
 
+## <https://amzn.to/2BPbDmp>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://amzn.to/2M7Kiig>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://amzn.to/2OWmeTY>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://amzn.to/2OXxv5I>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
 ## <https://amzn.to/2OkqGcE>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
+## <https://amzn.to/2SzqpEU>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
 ## <https://amzn.to/2n2IqRh>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://amzn.to/2raOyGa>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
+## <https://amzn.to/2ubUgIt>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://amzn.to/2wPX3Zo>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://amzn.to/2wQhK7t>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://amzn.to/30dSXvG>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://angrystaffofficer.com/2016/12/14/stop-calling-us-warriors>
 
@@ -4542,6 +4660,10 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <https://dnd.dragonmag.com/2021/02/24/maps-of-the-month-icewind-dale-dragon-heist-and-ghosts-of-saltmarsh/content.html>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
 ## <https://dnd.wizards.com/articles/features/basicrules>
 
 - `src/content/posts/translations/ludusludorum-low-prep-3-sandbox-campaign.mdx`
@@ -5212,6 +5334,74 @@
 
 - `src/content/posts/translations/acoup-iron-2-trees-for-blooms.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Abbathor>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Besilmer>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Caladorn_Cassalanter>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Delzoun>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Gond>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Lathander>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Mielikki>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Mirt>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Mystra>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Netherese>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Seldarine>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Silvanus>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Sune>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Tempus>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Tymora>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Uruth_Ukrypt>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
 ## <https://forlornencystment.blogspot.com/2024/01/character-progression-and-tiers-of-play.html>
 
 - `src/content/posts/translations/forlorn-encystment-on-settlements.mdx`
@@ -5415,6 +5605,10 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <https://imgur.com/a/WySmg5i>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://inkwellideas.com/free-tools/random-city-map-generator>
 
 - `src/content/posts/translations/ludusludorum-low-prep-2-tarterian-highway.mdx`
@@ -5583,6 +5777,10 @@
 ## <https://merricb.com/2014/07/07/a-primer-on-hit-points-and-healing-in-the-new-dungeons-dragons>
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
+
+## <https://merricb.com/2019/01/02/waterdeep-dragon-heist-opening-stages>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
 ## <https://merricb.com/category/descent-into-avernus>
 
@@ -5809,6 +6007,10 @@
 ## <https://plus.google.com/104927909965528500794>
 
 - `src/content/posts/translations/goblin-punch-osr-style-challenges-rulings-not-rules.mdx`
+
+## <https://plus.google.com/112930467093459615645>
+
+- `src/content/posts/translations/goblinpunch-d100-minor-magical-items.mdx`
 
 ## <https://plus.google.com/113028938340277151754/posts>
 
@@ -6087,6 +6289,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 
+## <https://slyflourish.com/2024_dmg_encounter_building_versus_the_lazy_benchmark.html>
+
+- `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
+
 ## <https://slyflourish.com/5e_campaign_worksheet.html>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
@@ -6099,9 +6305,14 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
+## <https://slyflourish.com/ancient_monuments.html>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
 ## <https://slyflourish.com/balancing_combat_for_one_on_one.html>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/build_worlds_not_stories.html>
 
@@ -6110,6 +6321,7 @@
 ## <https://slyflourish.com/building_1st_level_encounters.html>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/building_great_dnd_characters.html>
 
@@ -6145,6 +6357,7 @@
 
 ## <https://slyflourish.com/guide_to_published_adventures.html>
 
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
 ## <https://slyflourish.com/high_level_swarms.html>
@@ -6155,6 +6368,10 @@
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
+## <https://slyflourish.com/instant_npc_for_dnd_5e.html>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
 ## <https://slyflourish.com/integrating_characters.html>
 
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
@@ -6162,10 +6379,15 @@
 ## <https://slyflourish.com/lazy_5e_monster_building_resource_document.html>
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
+- `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
 ## <https://slyflourish.com/lazy_approach_to_stronger_monsters.html>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
+
+## <https://slyflourish.com/lazy_gm_resource_document.html>
+
+- `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
 ## <https://slyflourish.com/lazy_prep_through_handouts.html>
 
@@ -6175,6 +6397,10 @@
 
 - `src/content/posts/translations/ludusludorum-low-prep-6-blending-scenarios.mdx`
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
+
+## <https://slyflourish.com/lazydmsworkbook>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/lazydmsworkbook/index.html>
 
@@ -6196,6 +6422,10 @@
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
+## <https://slyflourish.com/random_trap_generator.html>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
 ## <https://slyflourish.com/randomness_creativity_and_dnd.html>
 
 - `src/content/posts/translations/dmdavid-role-of-die-roll-love-letter.mdx`
@@ -6203,9 +6433,15 @@
 ## <https://slyflourish.com/relics.html>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://slyflourish.com/reskinning_monsters.html>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 
 ## <https://slyflourish.com/returnofthelazydm>
 
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 
@@ -6221,9 +6457,9 @@
 
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 
-## <https://slyflourish.com/running_icespire_peak.html>
+## <https://slyflourish.com/run_easy_battles.html>
 
-- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
 ## <https://slyflourish.com/seven_samurai_dnd.html>
 
@@ -6237,10 +6473,6 @@
 
 - `src/content/posts/translations/dmdavid-end-combat-before-grind.mdx`
 
-## <https://slyflourish.com/the_lazy_encounter_benchmark.html>
-
-- `src/content/posts/translations/slyflourish-running-hordes.mdx`
-
 ## <https://slyflourish.com/three_choices.html>
 
 - `src/content/posts/translations/dmdavid-help-party-make-choices.mdx`
@@ -6253,9 +6485,25 @@
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
+## <https://slyflourish.com/toh_session_zero.html>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
+## <https://slyflourish.com/tweaking_attributes.html>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
 ## <https://slyflourish.com/tying_pcs_to_published_adventures.html>
 
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
+
+## <https://slyflourish.com/what_does_cr_mean.html>
+
+- `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
+
+## <https://slyflourish.com/write_your_encounter_benchmark.html>
+
+- `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
 ## <https://songoftheblade.wordpress.com/2016/10/13/a-history-of-the-fighters-extra-attacks-versus-low-level-monsters>
 
@@ -6651,13 +6899,54 @@
 
 - `src/content/posts/translations/alexandrian-gm-dont-list-13-boxed-text-pitfalls.mdx`
 
+## <https://tabletopbuilds.com/ability-checks>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/complete-guide-to-spell-scrolls>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/complete-guide-to-tools-in-dnd-5e>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/components>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/flagship-build-twilight-domain-cleric>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/healthy-paranoia>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/know-your-options-5e-variant-rules-guide>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://tabletopbuilds.com/optimized-feat-guide-for-dd-5e>
 
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 - `src/content/posts/translations/tabletopbuilds-the-myth-of-party-roles.mdx`
+
+## <https://tabletopbuilds.com/optimized-race-and-lineage-guide>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://tabletopbuilds.com/rest-casting-dnd-5e>
 
 - `src/content/posts/translations/tabletopbuilds-the-myth-of-party-roles.mdx`
+
+## <https://tabletopbuilds.com/spell-spotlight-find-familiar>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/the-squishy-caster-fallacy>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://tabletopbuilds.com/top-5-spells-that-deal-damage-in-dd-5e>
 
@@ -10616,6 +10905,10 @@
 
 - `src/content/posts/translations/starships-in-silhouette.mdx`
 
+## <https://valeurrpg.com/waterdeep-dragon-heist-maps>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
 ## <https://valloric.github.io/statblock5e>
 
 - `src/content/posts/translations/angrygm-monster-building-202-supplement.mdx`
@@ -10916,11 +11209,13 @@
 
 ## <https://www.amazon.com/Dungeon-Masters-Guide-Core-Rulebook/dp/0786965622/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=5UQGH4F76XZIJEU2&creativeASIN=0786965622>
 
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://www.amazon.com/Dungeons-Dragons-Starter-Set-Fundamentals/dp/0786965592/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=GCSMYQB22BV5VWEK&creativeASIN=0786965592>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
 ## <https://www.amazon.com/Escalation-Metaphors-Scenarios-Herman-Kahn/dp/1412811627>
@@ -10931,6 +11226,10 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
+## <https://www.amazon.com/Monster-Manual-Core-Rulebook-Wizards/dp/0786965614/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=3IOCHKLMVDQGHXG4&creativeASIN=0786965614>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
 ## <https://www.amazon.com/Pathfinder-Flip-Mat-Basic-Paizo-Publishing/dp/1601255381/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=53WIQO27773RKS63&creativeASIN=1601255381>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
@@ -10940,9 +11239,17 @@
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
+## <https://www.amazon.com/Princes-Apocalypse-D-Accessory/dp/0786965789/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=CF3Z5JECJQLAXLVD&creativeASIN=0786965789>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
 ## <https://www.amazon.com/Sparta-Ultimate-Warriors-Everything-Civilization-ebook/dp/B01F4JXA76>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
+
+## <https://www.amazon.com/Storm-Kings-Thunder-Dungeons-Dragons/dp/0786966009/ref=as_li_ss_tl?_encoding=UTF8&psc=1&refRID=ZCDM38H8RECP57Q6E5TF&linkCode=sl1&tag=slyflourish-20&linkId=b5116796c185055222847dc4454c71f7>
+
+- `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/0312862075/digitalcomics>
 
@@ -11723,6 +12030,10 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/240322/Rats-of-Waterdeep?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
 ## <https://www.dmsguild.com/product/242645/The-LichQueens-Begotten?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
@@ -11732,9 +12043,29 @@
 - `src/content/posts/translations/tribality-warlord-class-part-five.mdx`
 - `src/content/posts/translations/tribality-warlord-class-part-six.mdx`
 
+## <https://www.dmsguild.com/product/251792/Unseen-Waterdeep?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://www.dmsguild.com/product/251816/Waterdeep-City-Encounters?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
 ## <https://www.dmsguild.com/product/251816/Waterdeep-City-Encounters?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-running-the-city.mdx`
+
+## <https://www.dmsguild.com/product/252855/Blue-Alley?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://www.dmsguild.com/product/254063/Volos-Waterdeep-Enchiridion-5e?term=volo%27s+waterdeep&test_epoch=0?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://www.dmsguild.com/product/254715/Durnans-Guide-to-Tavernkeeping?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
 ## <https://www.dmsguild.com/product/269398/Heroes-of-Baldurs-Gate-5e?affiliate_id=81207>
 
@@ -11747,6 +12078,10 @@
 ## <https://www.dmsguild.com/product/28797/Red-Hand-of-Doom-3e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-5e-waging-war.mdx`
+
+## <https://www.dmsguild.com/product/323607/A-Guide-to-Waterdeep-Dragon-Heist?affiliate_id=301495>
+
+- `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
 ## <https://www.dmsguild.com/product/328476/DDAL1000-Ice-Road-Trackers?affiliate_id=8278>
 
@@ -11768,6 +12103,10 @@
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
 
+## <https://www.dndbeyond.com/backgrounds/haunted-one>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://www.dndbeyond.com/claim/source/dnd-international-day-of-play-2025>
 
 - `src/content/posts/translations/alexandrian-whither-dungeon-goblin-trouble.mdx`
@@ -11776,6 +12115,322 @@
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
 
+## <https://www.dndbeyond.com/equipment/airship>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/antimatter-rifle>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/antitoxin>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/backpack>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/ball-bearings-bag-of-1-000>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/barding>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/black-sap>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/blasting-powder>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/blight-ichor>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/bomb>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/caltrops-bag-of-20>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/canoe>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/case-map-or-scroll>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/chariot>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/climbers-kit>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/clothing-cold-weather>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/component-pouch>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/crampons>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/crawler-mucus-contact>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/crowbar>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/dragons-blood>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/dreamlily>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/drow-poison-injury>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/dynamite-stick>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/essence-of-ether-inhaled>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/explosive-seed>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/galley>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/grappling-hook>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/grenade-fragmentation>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/grenade-launcher>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/grenade-smoke>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/gunpowder-keg>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/gunpowder-powder-horn>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/healers-kit>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/holy-water-flask>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/hourglass>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/hunting-trap>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/keelboat>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/ladder-10-foot>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/lantern-bullseye>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/lantern-hooded>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/lock>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/longship>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/magnifying-glass>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/manacles>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/midnight-tears-ingested>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/mirror-steel>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/muroosa-balm>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/musket>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/oil-flask>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/oil-of-taggit-contact>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/olisuba-leaf>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/piton>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/pole-10-foot>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/purple-worm-poison-injury>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/ram-portable>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/rations-1-day>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/revolver>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/rifle-hunting>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/rope-hempen-50-feet>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/rowboat>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/saddle-exotic>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/saddle-military>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/sailing-ship>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/skyship>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/soothsalts>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/spiked-armor>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/spyglass>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/tent-two-person>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/theki-root>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/tinderbox>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/torch>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/torpor-ingested>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/truth-serum-ingested>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/warship>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/waterskin>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/willowshade-oil>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/wyvern-poison-injury>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/equipment/yklwa>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://www.dndbeyond.com/essentials/continue-the-adventure>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
@@ -11783,6 +12438,18 @@
 ## <https://www.dndbeyond.com/feats/chef>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+
+## <https://www.dndbeyond.com/magic-items/spellguard-shield>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/marketplace/sourcebooks/players-handbook>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/marketplace/sourcebooks/xanathars-guide-to-everything>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://www.dndbeyond.com/monsters/16762-aboleth>
 
@@ -11796,9 +12463,21 @@
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
 
+## <https://www.dndbeyond.com/monsters/camel>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://www.dndbeyond.com/monsters/commoner>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+
+## <https://www.dndbeyond.com/monsters/draft-horse>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/monsters/elephant>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://www.dndbeyond.com/monsters/guard>
 
@@ -11807,6 +12486,26 @@
 ## <https://www.dndbeyond.com/monsters/mage>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+
+## <https://www.dndbeyond.com/monsters/mastiff>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/monsters/moorbounder>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/monsters/mule>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/monsters/riding-horse>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/monsters/warhorse>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://www.dndbeyond.com/posts/1251-claim-your-copy-of-lost-mine-of-phandelver-and>
 
@@ -11820,17 +12519,42 @@
 
 - `src/content/posts/translations/dump-stat-deep-dive-fireball-spell.mdx`
 
+## <https://www.dndbeyond.com/search?q=Robe%20of%20Scintillating%20Colors>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/sources/basic-rules/appendix-a-conditions>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/sources/basic-rules/combat>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://www.dndbeyond.com/sources/basic-rules/equipment>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://www.dndbeyond.com/sources/basic-rules/monsters>
 
 - `src/content/posts/translations/flutesloot-building-a-necromancer-5e.mdx`
 
+## <https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
 ## <https://www.dndbeyond.com/sources/lmop>
 
 - `src/content/posts/translations/social-encounter-statblocks-dnd-5e.mdx`
+
+## <https://www.dndbeyond.com/sources/phb/equipment>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/sources/phb/sorcerer>
+
+- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://www.dndbeyond.com/sources/sac/sage-advice-compendium>
 
@@ -12651,6 +13375,26 @@
 
 - `src/content/posts/translations/papers-pencils-no-prep-social-encounters.mdx`
 
+## <https://www.paperspencils.com/bringing-pcs-back-as-cyborgs>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <https://www.paperspencils.com/making-cleric-magic-weirder-glory-from-god>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <https://www.paperspencils.com/on-a-red-world-alone-handling-factions>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <https://www.paperspencils.com/spell-lists-stuck-here-are-some-magic-words>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <https://www.paperspencils.com/spending-money-training>
+
+- `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
 ## <https://www.paperspencils.com/stuff-which-never-works>
 
 - `src/content/posts/translations/papers-pencils-making-encumbrance-work.mdx`
@@ -12809,6 +13553,10 @@
 ## <https://www.reddit.com/r/DnDBehindTheScreen/comments/44w4eh/barbarians_kits_culture_technology>
 
 - `src/content/posts/translations/dump-stat-deep-dive-barbarian-class.mdx`
+
+## <https://www.reddit.com/r/DragonOfIcespirePeak/comments/haq9gt/doip_full_campaign_review>
+
+- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://www.reddit.com/r/asoiaf/comments/3pt6su/no_spoilers_ever_wonder_how_far_apart_stuff_is>
 
@@ -13076,6 +13824,14 @@
 ## <https://www.themonstersknow.com>
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
+
+## <https://www.themonstersknow.com/intellect-devourer-tactics>
+
+- `src/content/posts/translations/themonstersknow-mind-flayer-tactics.mdx`
+
+## <https://www.themonstersknow.com/undead-tactics-vampires>
+
+- `src/content/posts/translations/themonstersknow-mind-flayer-tactics.mdx`
 
 ## <https://www.thevintagenews.com/2018/03/10/game-of-thrones-red-wedding>
 

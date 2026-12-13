@@ -137,6 +137,7 @@
 - `Kobold Press`
 - `ktrey`
 - `Light`
+- `Lilith / Majin Evelyn`
 - `Lordmatteus`
 - `LS`
 - `lorekeeper0`
@@ -144,6 +145,7 @@
 - `M.T.Black`
 - `Magician`
 - `Mark A. Hart`
+- `Mark Kernow`
 - `Martin Ralya`
 - `Melan`
 - `Michael Prescott`
@@ -170,6 +172,7 @@
 - `Ruprecht`
 - `S. John Ross`
 - `Sam Sorensen`
+- `Scrivener of Doom`
 - `Sean K. Reynolds and Owen K.C. Stephens`
 - `Sean McGovern`
 - `Sean Manning`
@@ -292,6 +295,7 @@
 | `Kobold Press` | `Kobold Press` |
 | `ktrey` | `ktrey` |
 | `Light` | `Light` |
+| `Lilith / Majin Evelyn` | `Lilith / Majin Evelyn` |
 | `Lordmatteus` | `Lordmatteus` |
 | `LS` | `LS` |
 | `lorekeeper0` | `lorekeeper0` |
@@ -299,6 +303,7 @@
 | `M.T.Black` | `M.T.Black` |
 | `Magician` | `Magician` |
 | `Mark A. Hart` | `Mark A. Hart` |
+| `Mark Kernow` | `Mark Kernow` |
 | `Martin Ralya` | `Martin Ralya` |
 | `Martin-TT` | `Martin Ralya` |
 | `Melan` | `Melan` |
@@ -330,6 +335,7 @@
 | `Ruprecht` | `Ruprecht` |
 | `S. John Ross` | `S. John Ross` |
 | `Sam Sorensen` | `Sam Sorensen` |
+| `Scrivener of Doom` | `Scrivener of Doom` |
 | `Sean K. Reynolds and Owen K.C. Stephens` | `Sean K. Reynolds and Owen K.C. Stephens` |
 | `Sean McGovern` | `Sean McGovern` |
 | `Sean Manning` | `Sean Manning` |
