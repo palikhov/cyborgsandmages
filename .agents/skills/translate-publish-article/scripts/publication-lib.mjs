@@ -1,4 +1,4 @@
-import { readFileSync, existsSync, realpathSync, mkdirSync, writeFileSync } from 'node:fs';
+import { readFileSync, statSync, existsSync, realpathSync, mkdirSync, writeFileSync } from 'node:fs';
 import { resolve, relative, dirname, isAbsolute, extname } from 'node:path';
 import { createRequire } from 'node:module';
 import { pathToFileURL, fileURLToPath } from 'node:url';
@@ -175,7 +175,29 @@ export async function validateArticle(root, path, options = {}, text = readFileS
   if (article.original) await attempt('Canonical original URL', () => { if (normalizeUrl(article.original.url) !== article.original.url) throw new Error('Remove tracking, fragment and trailing slash'); });
   await attempt('MDX syntax', () => compile(article.body, { remarkPlugins: [gfm] }));
   if (article.nodes.some(n => n.type === 'heading' && n.depth === 1)) errors.push('Body headings must start at level 2');
-  if (article.nodes.some(n => /^mdx/.test(n.type))) errors.push('JSX, imports and MDX expressions require manual handling; use plain Markdown for automatic processing');
+  const downloads = new Set();
+  for (const node of article.nodes.filter(n => /^mdx/.test(n.type))) {
+    if (node.type !== 'mdxJsxFlowElement' || node.name !== 'File' || node.children.length ||
+        node.attributes.length !== 2 || !node.attributes.every(a =>
+          a.type === 'mdxJsxAttribute' && ['file', 'title'].includes(a.name) && typeof a.value === 'string')) {
+      errors.push('JSX, imports and MDX expressions require manual handling except static File downloads');
+      continue;
+    }
+    await attempt('File download', () => {
+      const { file, title } = Object.fromEntries(node.attributes.map(a => [a.name, a.value]));
+      if (!file || !title?.trim() || !/^[\p{L}\p{N}_-][\p{L}\p{N}_. ()-]*\.[a-z0-9]+$/iu.test(file))
+        throw new Error('Expected a local filename and a title');
+      if (!title.endsWith('(' + extname(file).slice(1).toUpperCase() + ')'))
+        throw new Error('Title must include the file extension: ' + file);
+      if (downloads.has(file)) throw new Error('Duplicate component: ' + file);
+      downloads.add(file);
+      const url = '/files/downloads/' + file;
+      if (!article.links.some(item => item.url.startsWith('/files/downloads/') &&
+          decodeURIComponent(item.url) === url && item.node.position.start.offset < node.position.start.offset))
+        throw new Error('Missing preceding link: ' + file);
+      if (!statSync(safePath(root, 'public' + url)).isFile()) throw new Error('Not a file: ' + file);
+    });
+  }
   for (const item of article.images) await attempt(`Image ${item.url}`, async () => {
     if (!item.url.startsWith('/images/')) throw new Error('Expected local /images/ URL');
     await checkImage(root, `public${decodeURIComponent(item.url)}`);

@@ -518,6 +518,10 @@
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-8.mdx`
 
+## <http://dreamsandfevers.blogspot.com/2019/09/12-marvels-of-science.html>
+
+- `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
+
 ## <http://dreamsinthelichhouse.blogspot.com/2011/03/illusionism-and-sandbox-3-resolutions.html>
 
 - `src/content/posts/translations/dreams-lich-house-shell-game-in-the-sandbox.mdx`
@@ -979,6 +983,10 @@
 
 - `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
 
+## <http://maziriansgarden.blogspot.com/2013/11/the-chatelaine-of-storms.html>
+
+- `src/content/posts/translations/maziriansgarden-cultivating-relationships.mdx`
+
 ## <http://maziriansgarden.blogspot.com/2015/09/to-where-have-i-opened-way.html>
 
 - `src/content/posts/translations/downtime-activities-magical-research.mdx`
@@ -1011,6 +1019,7 @@
 
 - `src/content/posts/translations/downtime-activities-building-an-institution.mdx`
 - `src/content/posts/translations/downtime-activities-martial-training.mdx`
+- `src/content/posts/translations/maziriansgarden-cultivating-relationships.mdx`
 - `src/content/posts/translations/using-multiple-downtime-actions-for-an-adventure-hiatus.mdx`
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
 
@@ -1830,6 +1839,10 @@
 ## <http://www.amazon.com/exec/obidos/ASIN/B000MUDYR4/digitalcomi0a-20>
 
 - `src/content/posts/translations/alexandrian-thinking-about-urbancrawls-part-7-city-states-of-the-judges-guild.mdx`
+
+## <http://www.amazon.com/exec/obidos/ASIN/B000NQRE9Q/digitalcomi0a-20>
+
+- `src/content/posts/translations/alexandrian-rulings-practice-traps-3.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/B000PE37QA/digitalcomi0a-20>
 
@@ -3662,6 +3675,14 @@
 
 - `src/content/posts/translations/acoup-iron-1-mining.mdx`
 
+## <https://amzn.to/2n2IqRh>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
+## <https://amzn.to/2raOyGa>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
 ## <https://angrystaffofficer.com/2016/12/14/stop-calling-us-warriors>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-i.mdx`
@@ -3832,6 +3853,10 @@
 ## <https://blog.d4caltrops.com/search/label/wilderness%20tier>
 
 - `src/content/posts/translations/d4caltrops-wilderness-stocking-expanded.mdx`
+
+## <https://blog.thesconesalone.com/2018/07/dragon-warrior-and-how-i-discovered.html>
+
+- `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
 
 ## <https://blogs.bl.uk/digitisedmanuscripts/2013/09/knight-v-snail.html>
 
@@ -4182,6 +4207,7 @@
 ## <https://diyanddragons.blogspot.com/2019/04/your-life-is-forfeit.html>
 
 - `src/content/posts/translations/diy-and-dragons-alternatives-to-darkvision.mdx`
+- `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
 
 ## <https://diyanddragons.blogspot.com/2020/08/xp-for-exploration-maps-monster.html>
 
@@ -4785,6 +4811,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-contract-handouts.mdx`
 
+## <https://en.wikipedia.org/wiki/Metroidvania>
+
+- `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
+
 ## <https://en.wikipedia.org/wiki/Millionaire>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
@@ -4824,6 +4854,10 @@
 ## <https://en.wikipedia.org/wiki/Ottawa_Treaty>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/P_versus_NP_problem>
+
+- `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
 
 ## <https://en.wikipedia.org/wiki/Pankration>
 
@@ -5079,10 +5113,6 @@
 ## <https://gnomestew.com/how-do-i-pick-the-right-game>
 
 - `src/content/posts/translations/gnomestew-where-do-i-start-with-a-campaign.mdx`
-
-## <https://gnomestew.com/roles-for-social-encounters>
-
-- `src/content/posts/translations/gnomestew-7-tips-better-ttrpg-player.mdx`
 
 ## <https://gnomestew.com/whats-in-my-session-zero-toolbox>
 
@@ -5852,6 +5882,14 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
+## <https://slyflourish.com/balancing_combat_for_one_on_one.html>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
+## <https://slyflourish.com/building_1st_level_encounters.html>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
 ## <https://slyflourish.com/fronts_in_dnd.html>
 
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
@@ -5873,8 +5911,17 @@
 
 - `src/content/posts/translations/dmdavid-role-of-die-roll-love-letter.mdx`
 
+## <https://slyflourish.com/relics.html>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
+## <https://slyflourish.com/running_icespire_peak.html>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
 ## <https://slyflourish.com/sharing_secrets.html>
 
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
 
 ## <https://slyflourish.com/ten_tips_from_gencon_2015.html>
@@ -10518,6 +10565,10 @@
 
 - `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
+## <https://www.amazon.com/Dungeons-Dragons-Starter-Set-Fundamentals/dp/0786965592/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=GCSMYQB22BV5VWEK&creativeASIN=0786965592>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+
 ## <https://www.amazon.com/Escalation-Metaphors-Scenarios-Herman-Kahn/dp/1412811627>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -11357,6 +11408,10 @@
 ## <https://www.dndbeyond.com/compendium/rules/dmg/dungeon-masters-workshop>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+
+## <https://www.dndbeyond.com/essentials/continue-the-adventure>
+
+- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 
 ## <https://www.dndbeyond.com/feats/chef>
 

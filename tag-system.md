@@ -61,6 +61,7 @@
 - `Alphastream`
 - `Amaril`
 - `Angry GM`
+- `Angela Murray`
 - `Anne Hunter`
 - `Anthony Huso`
 - `Arbrethil`
@@ -99,6 +100,7 @@
 - `Erin M. Evans`
 - `Flutes`
 - `Forlorn Encystment`
+- `Gareth Ryder-Hanrahan`
 - `Graham Robert Scott`
 - `Gus L`
 - `Harry Menear`
@@ -109,6 +111,7 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `Jay Dragon`
+- `Jared Rascher`
 - `Jeff McAleer`
 - `Jeff Rients`
 - `Jens D.`
@@ -126,6 +129,7 @@
 - `Jonathan Jacobs`
 - `Josh Storey`
 - `Joshua Macy`
+- `Keith Ammann`
 - `Kelly Pawlik`
 - `Kenneth Hodges`
 - `KibblesTasty`
@@ -198,6 +202,7 @@
 | `Alphastream` | `Alphastream` |
 | `Amaril` | `Amaril` |
 | `Angry GM` | `Angry GM` |
+| `Angela Murray` | `Angela Murray` |
 | `Anne Hunter` | `Anne Hunter` |
 | `Anthony Huso` | `Anthony Huso` |
 | `Arbrethil` | `Arbrethil` |
@@ -240,6 +245,7 @@
 | `Erin M. Evans` | `Erin M. Evans` |
 | `Flutes` | `Flutes` |
 | `Forlorn Encystment` | `Forlorn Encystment` |
+| `Gareth Ryder-Hanrahan` | `Gareth Ryder-Hanrahan` |
 | `Graham Robert Scott` | `Graham Robert Scott` |
 | `Gus L` | `Gus L` |
 | `hackandslash` | `Courtney Campbell` |
@@ -251,6 +257,7 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `Jay Dragon` | `Jay Dragon` |
+| `Jared Rascher` | `Jared Rascher` |
 | `Jeff McAleer` | `Jeff McAleer` |
 | `Jeff Rients` | `Jeff Rients` |
 | `Jens D.` | `Jens D.` |
@@ -271,6 +278,7 @@
 | `Joshua Macy` | `Joshua Macy` |
 | `Justin Alexander` | `Alexandrian` |
 | `Roger Moore` | `Роджер Мур` |
+| `Keith Ammann` | `Keith Ammann` |
 | `Kelly Pawlik` | `Kelly Pawlik` |
 | `Kenneth Hodges` | `Kenneth Hodges` |
 | `KibblesTasty` | `KibblesTasty` |
@@ -287,6 +295,7 @@
 | `Michael "Chgowiz" Shorten` | `Michael "Chgowiz" Shorten` |
 | `Mike Mearls` | `Mike Mearls` |
 | `Майкл Мирлз` | `Mike Mearls` |
+| `Michael E. Shea` | `Sly Flourish` |
 | `Mike Shea` | `Sly Flourish` |
 | `Monte Cook` | `Monte Cook` |
 | `Murkdice` | `Murkdice` |

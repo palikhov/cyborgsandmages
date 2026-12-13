@@ -1,0 +1,32 @@
+{
+  "article": "src/content/posts/translations/alexandrian-rulings-practice-traps-3.mdx",
+  "canonicalUrl": "https://thealexandrian.net/wordpress/45029/roleplaying-games/rulings-in-practice-traps-part-3-traps-in-practice-raiders-of-the-lost-ark",
+  "originalTitle": "Rulings in Practice: Traps – Part 3: Traps in Practice (Raiders of the Lost Ark)",
+  "date": "2026-12-13",
+  "category": "translations",
+  "verifiedAliases": [
+    {
+      "urls": [
+        "http://thealexandrian.net/wordpress/38140/roleplaying-games/art-of-rulings-part-6-fictional-cleromancy",
+        "https://thealexandrian.net/wordpress/38140/roleplaying-games/art-of-rulings-part-6-fictional-cleromancy"
+      ],
+      "evidence": "Страницы HTTP и HTTPS вернули 200 и одинаковый canonical HTTPS."
+    },
+    {
+      "urls": [
+        "http://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings",
+        "https://thealexandrian.net/wordpress/4238/roleplaying-games/the-art-of-rulings"
+      ],
+      "evidence": "Страницы HTTP и HTTPS вернули 200 и одинаковый canonical HTTPS."
+    },
+    {
+      "urls": [
+        "https://thealexandrian.net/?p=45020",
+        "https://thealexandrian.net/wordpress/45020/roleplaying-games/rulings-in-practice-traps"
+      ],
+      "evidence": "Переход по ?p=45020 привёл на указанный canonical первой части."
+    }
+  ],
+  "excludeExternal": [],
+  "sourceSnapshot": "originals/alexandrian-rulings-practice-traps-3/source.json"
+}

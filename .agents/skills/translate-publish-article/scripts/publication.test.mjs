@@ -187,3 +187,18 @@ test('failed image batch writes nothing and size limit is enforced', async t => 
   assert.equal(existsSync(join(root, 'public/images/batch-1.png')), false);
   await assert.rejects(() => downloadImages(root, { slug: 'limit', images: [input.images[0]], maxBytes: 1 }, async () => new Response(png, { headers: { 'content-type': 'image/png' } })), /maxBytes/);
 });
+
+test('only static File components for previously linked local downloads are accepted', async t => {
+  const { root, put, input } = fixture(t);
+  const link = '[Download](/files/downloads/Sheet_1.pdf)\n\n';
+  const component = '<File file="Sheet_1.pdf" title="Sheet (PDF)" />';
+  const validate = body => validateArticle(root, article, input, front(input.canonicalUrl, body));
+  assert.equal((await validate(link + component)).ok, false);
+  put('public/files/downloads/Sheet_1.pdf', 'test');
+  assert.equal((await validate(link + component)).ok, true);
+  for (const body of [component, link + component + '\n\n' + component, link + '<Other />',
+    link + component.replace('(PDF)', '(ZIP)'), link + component.replace('Sheet_1', '../Sheet_1'),
+    link + '<File file={name} title="Sheet (PDF)" />', link + component.replace('/>', 'extra="1" />')]) {
+    assert.equal((await validate(body)).ok, false, body);
+  }
+});
