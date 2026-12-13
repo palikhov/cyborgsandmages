@@ -1,12 +1,11 @@
 import type { APIRoute } from "astro";
-import { getCollection } from "astro:content";
+import { getPublicPosts } from "~utils/publicPosts";
 import placeholder from "~assets/branding/placeholder.webp";
 
 export const prerender = false;
 
 export const GET: APIRoute = async ({ url }) => {
-	const now = new Date();
-	const posts = await getCollection("posts", ({ data }) => !data.draft && new Date(data.date) <= now);
+	const posts = await getPublicPosts();
 	const current = url.searchParams.get("current");
 	const candidates = posts.length > 1 ? posts.filter(({ slug }) => slug !== current) : posts;
 	const post = candidates[Math.floor(Math.random() * candidates.length)];

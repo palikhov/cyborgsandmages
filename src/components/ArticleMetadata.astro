@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import { SITE_TITLE } from "src/consts";
 import JsonLd from "~components/JsonLd.astro";
 
 interface Props {
@@ -17,7 +18,7 @@ const metadata = {
 	"headline": data.title,
 	"description": data.description,
 	"inLanguage": "ru",
-	"author": { "@type": "Person", "name": data.author, "url": data.authorUrl },
+	"author": { "@type": data.author === SITE_TITLE ? "Organization" : "Person", "name": data.author, "url": data.authorUrl },
 	"translator": data.translator ? { "@type": "Person", "name": data.translator } : undefined,
 	"datePublished": data.date.toISOString(),
 	"dateModified": data.updatedAt?.toISOString(),

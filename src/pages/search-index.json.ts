@@ -1,4 +1,4 @@
-import { getCollection } from "astro:content";
+import { getPublicPosts } from "~utils/publicPosts";
 import { plainText, type SearchDocument } from "../utils/search";
 
 export const prerender = true;
@@ -12,8 +12,7 @@ const sources = import.meta.glob<string>("../content/posts/**/*.{md,mdx}", {
 });
 
 export async function GET() {
-	const now = new Date();
-	const posts = await getCollection("posts", ({ data }) => !data.draft && data.date <= now);
+	const posts = await getPublicPosts();
 	const documents: SearchDocument[] = posts.map((post) => {
 		const source = sources[`../content/posts/${post.id}`];
 		if (typeof source !== "string") {

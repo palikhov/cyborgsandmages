@@ -1,5 +1,7 @@
 ---
-import { type CollectionEntry, getCollection } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import { isPlaceholder } from "~utils/indexing";
+import { getRoutablePosts } from "~utils/publicPosts";
 import ArticleLayout from "~layouts/ArticleLayout.astro";
 import Aside from "~components/Aside.astro";
 import Verse from "~components/Verse.astro";
@@ -10,12 +12,13 @@ import Link from "~components/Link.astro";
 import File from "~components/File.astro";
 import Youtube from "~components/Youtube.astro";
 import AIQA from "~components/AIQA.svelte";
+import SeriesNavigation from "~components/SeriesNavigation.astro";
 import RelatedPosts from "~components/RelatedPosts.astro";
 import { createRelatedPostLookup } from "~utils/relatedPosts";
 
 export async function getStaticPaths() {
-	const posts = await getCollection("posts");
-	const getRelatedPosts = createRelatedPostLookup(posts);
+	const posts = await getRoutablePosts();
+	const getRelatedPosts = createRelatedPostLookup(posts.filter((post) => !isPlaceholder(post.slug)));
 
 	return posts.map((post) => ({
 		params: { slug: post.slug },
@@ -54,5 +57,6 @@ const { Content, headings } = await post.render();
 		}}
 	/>
 
+	<SeriesNavigation slug={post.slug} />
 	<RelatedPosts posts={relatedPosts} />
 </ArticleLayout>

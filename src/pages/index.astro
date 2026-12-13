@@ -1,5 +1,5 @@
 ---
-import { getCollection } from "astro:content";
+import { getPublicPosts } from "~utils/publicPosts";
 import { Image } from "astro:assets";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
@@ -7,10 +7,7 @@ import RandomArticle from "~components/RandomArticle.astro";
 import banner from "~assets/branding/banner.jpg";
 import { SITE_DESCRIPTION, SITE_TITLE } from "src/consts";
 
-const allPosts = await getCollection(
-	"posts",
-	({ data }) => !data.draft && new Date(data.date) <= new Date()
-);
+const allPosts = await getPublicPosts();
 
 const posts = allPosts.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
 const latestPosts = posts.slice(0, 6);

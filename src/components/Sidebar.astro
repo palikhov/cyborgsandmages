@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import { getCollection } from "astro:content";
+import { getPublicPosts } from "~utils/publicPosts";
 //import FormattedDate from '~components/FormattedDate.astro';
 
 import { SITE_FRIENDS } from "../consts";
@@ -12,8 +12,7 @@ export interface Props {
 
 const { headings, links } = Astro.props;
 
-const posts = (await getCollection("posts"))
-	.filter((post) => !post.data.draft && new Date(post.data.date) <= new Date())
+const posts = (await getPublicPosts())
 	.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
 	.slice(0, 6);
 ---

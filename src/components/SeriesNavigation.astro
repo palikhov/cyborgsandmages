@@ -1,0 +1,23 @@
+---
+import { readingOrder } from "~utils/readingOrder";
+
+interface Props {
+	slug: string;
+}
+
+const series = readingOrder(Astro.props.slug);
+---
+
+{
+	series && (
+		<nav aria-label={`Навигация по циклу «${series.name}»`} class="my-8 border-y border-brand-mist py-4 font-sans text-base">
+			<strong>{series.name} · Часть {series.number} из {series.total}</strong>
+			<div class="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+				{series.first && <a href={series.first}>К первой части</a>}
+				{series.previous && <a href={series.previous} rel="prev">← Часть {series.number - 1}</a>}
+				<a href={series.contents}>Оглавление</a>
+				{series.next && <a href={series.next} rel="next">Часть {series.number + 1} →</a>}
+			</div>
+		</nav>
+	)
+}

@@ -15,6 +15,10 @@
 
 - `src/content/posts/translations/hackslashmaster-magical-plus-one-weapons.mdx`
 
+## <http://amzn.to/1UucCvV>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
 ## <http://anydice.com/program/12e6>
 
 - `src/content/posts/translations/critical-hits-dd-advantage-vs-flat-bonuses.mdx`
@@ -160,6 +164,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
+
+## <http://crystalcaste.com/mm5/merchant.mvc?Screen=CTGY&Store_Code=CC&Category_Code=CM>
+
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
 ## <http://cyclopeatron.blogspot.com/2011/03/blog-readers-dont-want-creative-content.html>
 
@@ -331,10 +339,9 @@
 
 - `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
 
-## <http://dmdavid.com/tag/everything-i-know-about-tracking-initiative>
+## <http://dmdavid.com/tag/dungeon-masters-screen>
 
-- `src/content/posts/translations/dmdavid-delegate-game-mastering.mdx`
-- `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
 
 ## <http://dmdavid.com/tag/evolution-of-the-skill-challenge>
 
@@ -359,6 +366,10 @@
 ## <http://dmdavid.com/tag/how-to-reveal-backstory-in-a-role-playing-game>
 
 - `src/content/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts.mdx`
+
+## <http://dmdavid.com/tag/living-forgotten-realms-battle-interactive>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
 
 ## <http://dmdavid.com/tag/matters-of-taste>
 
@@ -554,9 +565,25 @@
 
 - `src/content/posts/translations/coinsandscrolls-dont-you-know-theres-war-on.mdx`
 
+## <http://en.wikipedia.org/wiki/Alien_hand_syndrome>
+
+- `src/content/posts/translations/goblinpunch-false-hydra.mdx`
+
+## <http://en.wikipedia.org/wiki/Bandersnatch>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
+## <http://en.wikipedia.org/wiki/Confabulation>
+
+- `src/content/posts/translations/goblinpunch-false-hydra.mdx`
+
 ## <http://en.wikipedia.org/wiki/FidoNet>
 
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
+
+## <http://en.wikipedia.org/wiki/Inattentional_blindness>
+
+- `src/content/posts/translations/goblinpunch-false-hydra.mdx`
 
 ## <http://en.wikipedia.org/wiki/Jessica_Fletcher>
 
@@ -569,6 +596,10 @@
 ## <http://en.wikipedia.org/wiki/Nonlinear_gameplay>
 
 - `src/content/posts/translations/thecoremechanic-defining-sandbox-gaming.mdx`
+
+## <http://en.wikipedia.org/wiki/Split-brain>
+
+- `src/content/posts/translations/goblinpunch-false-hydra.mdx`
 
 ## <http://en.wiktionary.org/wiki/moot_point>
 
@@ -726,17 +757,53 @@
 
 - `src/content/posts/translations/romantic-fantasy-revisited-2.mdx`
 
+## <http://goblinpunch.blogspot.com/2013/05/wtf-are-those-goblins-doing.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
 ## <http://goblinpunch.blogspot.com/2014/02/weird-swords-and-not-swords.html>
 
 - `src/content/posts/translations/hackslashmaster-magical-plus-one-weapons.mdx`
+
+## <http://goblinpunch.blogspot.com/2014/06/boss-mechanics-from-world-of-warcraft.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
 
 ## <http://goblinpunch.blogspot.com/2014/09/7-myths-everyone-believes-about-druids.html>
 
 - `src/content/posts/translations/detect-magic-hoard-dragon-queen-general.mdx`
 
+## <http://goblinpunch.blogspot.com/2014/09/some-monsters-or-whatever.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
 ## <http://goblinpunch.blogspot.com/2015/01/d100-minor-magical-items.html>
 
 - `src/content/posts/translations/goblin-punch-osr-style-challenges-rulings-not-rules.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/01/rival-adventuring-parties.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/05/what-is-tested.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/06/4-legs-of-table-mimic-where-interesting.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/07/character-fusion.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/07/hd-1-ac-leather-sword-1d6.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/12/graveyard-nymph.html>
+
+- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
 
 ## <http://gregbilsland.wordpress.com/2010/08/12/my-dungeon-has-empty-rooms>
 
@@ -897,6 +964,7 @@
 
 ## <http://incompetech.com/graphpaper/hexagonal>
 
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 - `src/content/posts/translations/welsh-piper-may-the-hex-be-with-you.mdx`
 
 ## <http://index.rpg.net/display-entry.phtml>
@@ -1144,6 +1212,10 @@
 
 - `src/content/posts/translations/creighton-borderland-of-adventure.mdx`
 
+## <http://paizo.com/products/btpy9fkg?Pathfinder-Combat-Pad>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
 ## <http://paleoplanet69529.yuku.com/topic/14119/202lb-yew-warbow?page=12>
 
 - `src/content/posts/translations/bookandsword-how-heavy-were-iron-age-bows-part-1.mdx`
@@ -1200,6 +1272,10 @@
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-iv.mdx`
 
+## <http://roalddahl.wikia.com/wiki/Vermicious_Knids>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
 ## <http://roguelikedeveloper.blogspot.com/2009/10/quest-for-quests-puzzle-part-two.html>
 
 - `src/content/posts/translations/alexandrian-advanced-node-based-design-part-1-moving-between-nodes.mdx`
@@ -1223,6 +1299,10 @@
 ## <http://rpg.drivethrustuff.com/product/114133/Numenera?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-universal-npc-roleplaying-template.mdx`
+
+## <http://rpg.drivethrustuff.com/product/118994/13th-Age-Core-Book?affiliate_id=70406>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 
 ## <http://rpg.drivethrustuff.com/product/129405/The-Strange-corebook?affiliate_id=81207>
 
@@ -1447,6 +1527,10 @@
 
 - `src/content/posts/translations/romantic-fantasy-revisited-1.mdx`
 
+## <http://trollsmyth.blogspot.com>
+
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
+
 ## <http://trollsmyth.blogspot.com/2008/05/maybe-this-is-how-d-was-played.html>
 
 - `src/content/posts/translations/thecoremechanic-defining-sandbox-gaming.mdx`
@@ -1458,10 +1542,15 @@
 ## <http://trollsmyth.blogspot.com/2011/09/hex-mapping-part-17.html>
 
 - `src/content/posts/translations/papers-pencils-hex-crawling-encounters.mdx`
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
 ## <http://turner.faculty.swau.edu/mathematics/materialslibrary/roman>
 
 - `src/content/posts/translations/coinsandscrolls-land-and-investments.mdx`
+
+## <http://twitter.com/alphastream>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 
 ## <http://udan-adan.blogspot.co.uk/2015/07/gaming-in-fantasy-central-asia-more.html?showComment=1484734886213>
 
@@ -1556,6 +1645,14 @@
 ## <http://udan-adan.blogspot.com/2021/05/meet-new-boss-some-thoughts-on-domain.html>
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
+
+## <http://untimately.blogspot.com>
+
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
+
+## <http://untimately.blogspot.com/2012/02/wilderness-movement-costs.html>
+
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
 ## <http://web.archive.org/web/20060223104632/http://www.wizards.com/default.asp?x=dnd/dd/20060216a>
 
@@ -2715,6 +2812,10 @@
 
 - `src/content/posts/translations/alexandrian-smart-prep-1.mdx`
 
+## <http://www.enworld.org/forum/showthread.php?331868-Gamehackery-The-Initiative-Initiative>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
 ## <http://www.enworld.org/forum/showthread.php?t=167628>
 
 - `src/content/posts/translations/alexandrian-fetishizing-balance.mdx`
@@ -2838,6 +2939,14 @@
 
 - `src/content/posts/translations/alexandrian-use-of-gm-screens.mdx`
 
+## <http://www.hitoncrit.com>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
+## <http://www.hitoncrit.com/dm-screen-tent-cards>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
 ## <http://www.howlingtower.com/2012/01/to-hit-vs-armor-class.html>
 
 - `src/content/posts/translations/dmdavid-proficiency-and-bounded-accuracy-in-dd-next.mdx`
@@ -2939,6 +3048,10 @@
 ## <http://www.legendsandlabyrinths.com>
 
 - `src/content/posts/translations/alexandrian-ptolus-session-9-miscellanea.mdx`
+
+## <http://www.livingforgottenrealms.com>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
 
 ## <http://www.lotfp.com/store/index.php?category_id=0&keyword=veins%20of%20the%20earth&product_id=262&route=product%2Fproduct>
 
@@ -4155,6 +4268,7 @@
 ## <https://deltasdnd.blogspot.com/2012/02/damn-you-gygax-part-3.html>
 
 - `src/content/posts/translations/delta-damn-you-gygax-part-4.mdx`
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
 ## <https://deltasdnd.blogspot.com/2012/09/was-module-b1-good-design.html>
 
@@ -5102,6 +5216,10 @@
 
 - `src/content/posts/translations/gnomestew-7-tips-better-ttrpg-player.mdx`
 
+## <https://gnomestew.com/be-a-better-player-play-the-game-at-the-table>
+
+- `src/content/posts/translations/gnomestew-be-a-better-player-know-yourself.mdx`
+
 ## <https://gnomestew.com/campaign-management-in-obsidian>
 
 - `src/content/posts/translations/how-to-take-player-notes.mdx`
@@ -5117,14 +5235,6 @@
 ## <https://gnomestew.com/whats-in-my-session-zero-toolbox>
 
 - `src/content/posts/translations/gnomestew-7-tips-better-ttrpg-player.mdx`
-
-## <https://goblinpunch.blogspot.com/2014/09/false-hydra.html>
-
-- `src/content/posts/translations/alexandrian-running-background-adventures.mdx`
-
-## <https://goblinpunch.blogspot.com/2016/01/dungeon-checklist.html>
-
-- `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
 
 ## <https://goblinpunch.blogspot.com/2017/10/impact.html>
 
@@ -5878,6 +5988,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 
+## <https://slyflourish.com/5e_encounter_building.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
 ## <https://slyflourish.com/add_necrotic_damage.html>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
@@ -5890,9 +6004,25 @@
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 
+## <https://slyflourish.com/damage_pool.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/flow.html>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
 ## <https://slyflourish.com/fronts_in_dnd.html>
 
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
+
+## <https://slyflourish.com/high_level_swarms.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/improving_boss_fights.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://slyflourish.com/lazy_5e_monster_building_resource_document.html>
 
@@ -5902,10 +6032,26 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
+## <https://slyflourish.com/lazy_prep_through_handouts.html>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
 ## <https://slyflourish.com/lazydm>
 
 - `src/content/posts/translations/ludusludorum-low-prep-6-blending-scenarios.mdx`
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
+
+## <https://slyflourish.com/lazydmsworkbook/index.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/mob_calculator.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/quests_for_villains.html>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 
 ## <https://slyflourish.com/randomness_creativity_and_dnd.html>
 
@@ -5915,22 +6061,49 @@
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 
+## <https://slyflourish.com/returnofthelazydm>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
+## <https://slyflourish.com/returnofthelazydm/index.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/reusing_secrets_and_clues.html>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
+## <https://slyflourish.com/revealing_secrets.html>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
 ## <https://slyflourish.com/running_icespire_peak.html>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 
-## <https://slyflourish.com/sharing_secrets.html>
+## <https://slyflourish.com/seven_samurai_dnd.html>
 
-- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
-- `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://slyflourish.com/ten_tips_from_gencon_2015.html>
 
 - `src/content/posts/translations/dmdavid-end-combat-before-grind.mdx`
 
+## <https://slyflourish.com/the_lazy_encounter_benchmark.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
 ## <https://slyflourish.com/three_choices.html>
 
 - `src/content/posts/translations/dmdavid-help-party-make-choices.mdx`
+
+## <https://slyflourish.com/throwing_away_secrets.html>
+
+- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
+## <https://slyflourish.com/tips_to_speed_up_combat.html>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://songoftheblade.wordpress.com/2016/10/13/a-history-of-the-fighters-extra-attacks-versus-low-level-monsters>
 
@@ -10565,6 +10738,10 @@
 
 - `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
+## <https://www.amazon.com/Dungeon-Masters-Guide-Core-Rulebook/dp/0786965622/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=5UQGH4F76XZIJEU2&creativeASIN=0786965622>
+
+- `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
 ## <https://www.amazon.com/Dungeons-Dragons-Starter-Set-Fundamentals/dp/0786965592/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=GCSMYQB22BV5VWEK&creativeASIN=0786965592>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
@@ -10726,6 +10903,10 @@
 ## <https://www.amazon.com/gp/product/0615642047/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=dmdavid-20&creative=9325&linkCode=as2&creativeASIN=0615642047&linkId=9d05108e9138a9ea5b5feef793779d36>
 
 - `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
+
+## <https://www.amazon.com/gp/product/B0006ZERXA/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=dmdavid-20&creative=9325&linkCode=as2&creativeASIN=B0006ZERXA&linkId=97790e80f50e5f31fdea1edfd927c6a7>
+
+- `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
 
 ## <https://www.amazon.com/gp/product/B013PSZ46S/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=dmdavid-20&creative=9325&linkCode=as2&creativeASIN=B013PSZ46S&linkId=de3c1c37363f9610201a410d6c87993c>
 
@@ -12276,18 +12457,23 @@
 
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
 
-## <https://www.paperspencils.com/making-travel-more-engaging>
-
-- `src/content/posts/translations/papers-pencils-hex-crawling-encounters.mdx`
-- `src/content/posts/translations/papers-pencils-making-encumbrance-work.mdx`
-
 ## <https://www.paperspencils.com/stuff-which-never-works>
 
 - `src/content/posts/translations/papers-pencils-making-encumbrance-work.mdx`
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
+
+## <https://www.paperspencils.com/suppositions-on-tabletop-rpg-time-tracking>
+
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
+
+## <https://www.paperspencils.com/tag/spicing-up-the-battlemat>
+
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
 ## <https://www.paperspencils.com/why-hex-maps-need-to-come-back>
 
 - `src/content/posts/translations/papers-pencils-hex-crawling-encounters.mdx`
+- `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
 ## <https://www.paratime.ca/cartography/index.html>
 
@@ -12409,6 +12595,10 @@
 ## <https://www.reddit.com/r/AskHistorians/comments/rqxa0t/did_medieval_archers_fire_in_volleys>
 
 - `src/content/posts/translations/acoup-why-archers-didnt-volley-fire.mdx`
+
+## <https://www.reddit.com/r/DnD/comments/9uyxlm/false_hydra_art>
+
+- `src/content/posts/translations/goblinpunch-false-hydra.mdx`
 
 ## <https://www.reddit.com/r/DnDBehindTheScreen/comments/44w4eh/barbarians_kits_culture_technology>
 

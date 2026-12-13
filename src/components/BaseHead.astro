@@ -1,5 +1,6 @@
 ---
 import { SITE_DESCRIPTION, SITE_TITLE } from "src/consts";
+import { isIndexablePath } from "~utils/indexing";
 import "../styles/global.css";
 
 export interface Props {
@@ -36,6 +37,8 @@ const documentTitle =
 	name="generator"
 	content={Astro.generator}
 />
+
+{!isIndexablePath(Astro.url.pathname) && <meta name="robots" content="noindex" />}
 
 <!-- Canonical URL -->
 <link

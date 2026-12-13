@@ -1,15 +1,16 @@
 ---
-import { type CollectionEntry, getCollection } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import { getPublicPosts } from "~utils/publicPosts";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
 
 export async function getStaticPaths() {
-	const allPosts = await getCollection("posts");
+	const allPosts = await getPublicPosts();
 	const uniqueTags = [...new Set(allPosts.flatMap((post) => post.data.tags))];
 
 	const paths = uniqueTags.map((tag) => {
 		const filteredPosts = allPosts
-			.filter((post) => post.data.tags.includes(tag) && !post.data.draft && new Date(post.data.date) <= new Date())
+			.filter((post) => post.data.tags.includes(tag))
 			.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
 
 		return {

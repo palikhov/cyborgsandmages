@@ -179,6 +179,7 @@
 - `Steve D`
 - `The Robgoblin`
 - `The Usual Tongues`
+- `Tiffany Reynolds`
 - `Tomás Giménez Rioja`
 - `Unknown`
 - `W. F. Smith`
@@ -331,6 +332,7 @@
 | `The Angry GM` | `Angry GM` |
 | `The Robgoblin` | `The Robgoblin` |
 | `The Usual Tongues` | `The Usual Tongues` |
+| `Tiffany Reynolds` | `Tiffany Reynolds` |
 | `Tomás Giménez Rioja` | `Tomás Giménez Rioja` |
 | `Unknown` | `Unknown` |
 | `W. F. Smith` | `W. F. Smith` |

@@ -9,6 +9,7 @@ import svelte from "@astrojs/svelte";
 import tailwind from "@astrojs/tailwind";
 import vercel from "@astrojs/vercel";
 
+import { isIndexablePath } from "./src/utils/indexing.ts";
 import { sitemapCopier } from "./sitemap-copier.ts";
 
 // https://astro.build/config
@@ -46,7 +47,7 @@ export default defineConfig({
 			syntaxHighlight: false
 		}),
 		tailwind(),
-		sitemap(),
+		sitemap({ filter: (page) => isIndexablePath(new URL(page).pathname) }),
 		sitemapCopier()
 	],
 	vite: {
