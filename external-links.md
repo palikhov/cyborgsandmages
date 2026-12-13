@@ -38,6 +38,7 @@
 ## <http://amzn.to/2AAyMYa>
 
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
 ## <http://anydice.com/program/12e6>
 
@@ -154,6 +155,10 @@
 ## <http://blog.trilemma.com/2015/10/the-water-shade.html>
 
 - `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
+
+## <http://blogofholding.com?p=6570>
+
+- `src/content/posts/translations/power-score-dungeons-dragons-guide-to-downtime.mdx`
 
 ## <http://bloodofprokopius.blogspot.com/2011/12/meditating-on-random-encounter-tables.html>
 
@@ -507,6 +512,10 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://dnd.wizards.com/articles/features/sage-advice-june2015>
+
+- `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
+
 ## <http://dnd.wizards.com/articles/features/sageadvice_july2015>
 
 - `src/content/posts/translations/dmdavid-four-annoying-spells.mdx`
@@ -755,6 +764,10 @@
 
 - `src/content/posts/translations/hex-basics-2-getting-started.mdx`
 
+## <http://forum.rpg.net/showthread.php?739379-5e-How-would-you-model-working-out-as-a-downtime-activity>
+
+- `src/content/posts/translations/power-score-dungeons-dragons-guide-to-downtime.mdx`
+
 ## <http://forum.rpg.net/showthread.php?t=120418>
 
 - `src/content/posts/translations/alexandrian-ua-style-rumors-for-dd.mdx`
@@ -929,6 +942,10 @@
 
 - `src/content/posts/translations/alexandrian-art-of-the-key-2-essential-key.mdx`
 
+## <http://hackslashmaster.blogspot.com>
+
+- `src/content/posts/translations/papers-pencils-managing-a-hub-town-buying-equipment-after-first-level.mdx`
+
 ## <http://hackslashmaster.blogspot.com/2011/02/on-tricks-empty-rooms-and-basic-trap.html>
 
 - `src/content/posts/translations/papers-pencils-flux-space-in-dungeons.mdx`
@@ -984,6 +1001,10 @@
 ## <http://harbinger-of-doom.blogspot.com/2015/03/d-5e-problems-in-warlock-design.html>
 
 - `src/content/posts/translations/tribality-warlock-class-part-three.mdx`
+
+## <http://harbinger-of-doom.blogspot.com/2015/06/d-5e-magic-item-economy.html>
+
+- `src/content/posts/translations/power-score-dungeons-dragons-guide-to-downtime.mdx`
 
 ## <http://harbinger-of-doom.blogspot.com/2015/08/d-5e-demon-scarred-barbarian-path.html>
 
@@ -1148,13 +1169,14 @@
 
 - `src/content/posts/translations/pleasures-of-osr-emergent-story-and-open-worlds.mdx`
 
+## <http://maziriansgarden.blogspot.com/2019/08/downtime-activities-non-magical-research.html>
+
+- `src/content/posts/translations/maziriansgarden-magic-items-are-born-not-made.mdx`
+
 ## <http://maziriansgarden.blogspot.com/2019/09/splendid-items.html>
 
 - `src/content/posts/translations/downtime-activities-magical-research.mdx`
-
-## <http://maziriansgarden.blogspot.com/2019/11/magic-items-are-born-not-made.html>
-
-- `src/content/posts/translations/downtime-activities-magical-research.mdx`
+- `src/content/posts/translations/maziriansgarden-magic-items-are-born-not-made.mdx`
 
 ## <http://maziriansgarden.blogspot.com/2020/06/pleasures-of-osr-overcoming-challenges.html>
 
@@ -1389,6 +1411,10 @@
 
 - `src/content/posts/translations/alexandrian-xandering-the-dungeon-addendum-xandering-on-the-small-scale.mdx`
 
+## <http://roll1d12.blogspot.com/2014/09/downtime-activities-puny-humanoids.html>
+
+- `src/content/posts/translations/power-score-dungeons-dragons-guide-to-downtime.mdx`
+
 ## <http://rolltop-indigo.blogspot.com/2018/05/deadly-goobers-hollow-points-another.html>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
@@ -1494,10 +1520,6 @@
 
 - `src/content/posts/translations/dmdavid-challenging-player-skill.mdx`
 
-## <http://slyflourish.com/making_counterspell_awesome.html>
-
-- `src/content/posts/translations/dmdavid-four-annoying-spells.mdx`
-
 ## <http://soogagames.blogspot.ca/2015/10/the-far-war.html>
 
 - `src/content/posts/translations/coinsandscrolls-dont-you-know-theres-war-on.mdx`
@@ -1572,9 +1594,17 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://thecampaign20xx.blogspot.com/2015/07/dungeons-dragons-great-list-of-food.html>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
 ## <http://thecampaign20xx.blogspot.com/2016/02/tyranny-of-dragons-frozen-castle.html>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://thecampaign20xx.blogspot.com/2019/10/dungeons-dragons-guide-to-mordenkainen.html>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
 ## <http://thedragonsflagon.blogspot.com/2012/05/secret-door-triggers.html>
 
@@ -2255,6 +2285,10 @@
 ## <http://www.cartographersguild.com/content>
 
 - `src/content/posts/translations/hex-basics-2-getting-started.mdx`
+
+## <http://www.columbia.edu/itc/classics/bagnall/3995/readings/b-d2-1d.htm>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
 ## <http://www.columbiagames.com/cgi-bin/query/cfg/zoom.cfg?product_id=4751>
 
@@ -3404,9 +3438,17 @@
 
 - `src/content/posts/translations/acoup-fortification-part-i-besiegers-playbook.mdx`
 
+## <http://www.perseus.tufts.edu/hopper/text?doc=Dem.+59+104&fromdoc=Perseus%3Atext%3A1999.01.0080>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
 ## <http://www.perseus.tufts.edu/hopper/text?doc=Liv.+44+42&fromdoc=Perseus%3Atext%3A1999.02.0165>
 
 - `src/content/posts/translations/acoup-battle-of-helms-deep-part-vi-is-this-a-good-sword.mdx`
+
+## <http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0058%3Abook%3D3%3Asection%3D1275b>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
 ## <http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0148%3Abook%3D3%3Awhiston+chapter%3D5%3Awhiston+section%3D1>
 
@@ -3822,6 +3864,11 @@
 
 - `src/content/posts/translations/acoup-bread-4-markets-merchants-tax-man.mdx`
 
+## <https://acoup.blog/2021/01/15/miscellanea-insurrections-ancient-and-modern-and-also-meet-the-academicats>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
 ## <https://acoup.blog/2021/05/07/collections-teaching-paradox-europa-universalis-iv-part-ii-red-queens>
 
 - `src/content/posts/translations/acoup-fortification-part-i-besiegers-playbook.mdx`
@@ -3832,7 +3879,12 @@
 
 ## <https://acoup.blog/2021/06/25/collections-the-queens-latin-or-who-were-the-romans-part-ii-citizens-and-allies>
 
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
+
+## <https://acoup.blog/2021/07/09/fireside-friday-july-9-2021>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
 
 ## <https://acoup.blog/2021/09/17/collections-no-mans-land-part-i-the-trench-stalemate>
 
@@ -3858,6 +3910,8 @@
 ## <https://acoup.blog/2022/08/19/collections-this-isnt-sparta-retrospective>
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
 ## <https://acoup.blog/2022/10/07/collections-teaching-paradox-crusader-kings-iii-part-iii-constructivisting-a-kingdom>
 
@@ -3867,17 +3921,17 @@
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
 
+## <https://acoup.blog/2023/01/13/referenda-ad-senatum-january-13-2023-roman-traditionalism-ancient-dates-and-imperial-spies>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
 ## <https://acoup.blog/2023/02/03/collections-the-nitpicks-of-power-part-iii-that-numenorean-charge>
 
 - `src/content/posts/translations/acoup-shield-walls-and-spacing.mdx`
 
-## <https://acoup.blog/2023/03/10/collections-how-to-polis-101-part-i-component-parts>
+## <https://acoup.blog/2023/03/03/fireside-friday-march-3-2023>
 
-- `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
-
-## <https://acoup.blog/2023/03/24/collections-how-to-polis-101-part-iib-archons>
-
-- `src/content/posts/translations/acoup-ancient-mediterranean-mercenaries.mdx`
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
 ## <https://acoup.blog/2023/06/16/collections-how-to-raise-a-roman-army-the-dilectus>
 
@@ -3974,6 +4028,10 @@
 
 - `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
 
+## <https://agora.ascsa.net/id/agora/monument/square%20peristyle>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
 ## <https://alldeadgenerations.blogspot.com>
 
 - `src/content/posts/translations/goblinpunch-how-to-handle-parley-as-osr-dm.mdx`
@@ -4062,6 +4120,30 @@
 ## <https://amzn.to/30dSXvG>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://amzn.to/3GhzbSN>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
+## <https://amzn.to/3KZBAod>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
+## <https://amzn.to/3v02K3Q>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://amzn.to/3yL6R7u>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://amzn.to/3zZ4IFA>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
+## <https://amzn.to/40bc8kf>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
 
 ## <https://angrystaffofficer.com/2016/12/14/stop-calling-us-warriors>
 
@@ -4307,6 +4389,14 @@
 
 - `src/content/posts/translations/dmdavid-fifth-editions-secret-error.mdx`
 
+## <https://bundleofholding.com/presents/2025Explorations>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
+## <https://bundleofholding.com/presents/TalesOfTheValiant>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
 ## <https://cairnrpg.com/second-edition/wardens-guide/setting-seeds>
 
 - `src/content/posts/translations/faction-procedures-comparative-review.mdx`
@@ -4331,6 +4421,10 @@
 ## <https://chs.harvard.edu/event/battle-of-plataea>
 
 - `src/content/posts/translations/bookandsword-how-heavy-were-iron-age-bows-part-1.mdx`
+
+## <https://classics-at.chs.harvard.edu/classics17-tulley>
+
+- `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
 
 ## <https://classless-kobolds.itch.io/the-lounge-temple-of-asavraki>
 
@@ -4772,6 +4866,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://dnd.dragonmag.com/2021/04/12/maps-of-the-month-candlekeep-mysteries/content.html>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
 ## <https://dnd.wizards.com/articles/features/basicrules>
 
 - `src/content/posts/translations/ludusludorum-low-prep-3-sandbox-campaign.mdx`
@@ -4787,6 +4885,10 @@
 ## <https://dnd.wizards.com/articles/features/dratalk_nijkamp>
 
 - `src/content/posts/translations/dmdavid-rules-varied-groups-of-heroes.mdx`
+
+## <https://dnd.wizards.com/articles/features/james-haeck-dd-writing>
+
+- `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
 
 ## <https://dnd.wizards.com/articles/news/rageofdemons>
 
@@ -4810,6 +4912,10 @@
 
 - `src/content/posts/translations/dumpstat-pricing-magic-items-part-8.mdx`
 
+## <https://dndblogs.com>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
 ## <https://docs.google.com/document/d/1iNureGCB69H_lTcVgpiv4Av2Sj9_sKNmm8QU496V4Zc/edit?usp=sharing>
 
 - `src/content/posts/translations/rjd20-ask-loaded-focused-questions.mdx`
@@ -4822,6 +4928,10 @@
 ## <https://docs.google.com/spreadsheets/d/1xckMUATltAexbI6H5JVd1sFagaxjto78wV1alj3WUwE/edit?usp=sharing>
 
 - `src/content/posts/translations/dumpstat-pricing-magic-items-part-8.mdx`
+
+## <https://doi.org/10.2307/631640>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
 ## <https://doi.org/10.2972/hesperia.90.4.0747>
 
@@ -5068,13 +5178,29 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
+## <https://en.wikipedia.org/wiki/Acrocorinth>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+
+## <https://en.wikipedia.org/wiki/Agora>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+
 ## <https://en.wikipedia.org/wiki/Ambergris>
 
 - `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
 
+## <https://en.wikipedia.org/wiki/Ancient_Greece>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+
 ## <https://en.wikipedia.org/wiki/Angevin_Empire>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
+
+## <https://en.wikipedia.org/wiki/Areopagus>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
 
 ## <https://en.wikipedia.org/wiki/Barrel_bomb>
 
@@ -5096,9 +5222,21 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
+## <https://en.wikipedia.org/wiki/Bouleuterion>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
 ## <https://en.wikipedia.org/wiki/Brigandine>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Cabinet_of_Germany>
+
+- `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
+
+## <https://en.wikipedia.org/wiki/Cadmea>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
 
 ## <https://en.wikipedia.org/wiki/Chemical_warfare>
 
@@ -5111,6 +5249,10 @@
 ## <https://en.wikipedia.org/wiki/Classical_Hollywood_cinema>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)>
+
+- `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
 
 ## <https://en.wikipedia.org/wiki/Convention_on_Cluster_Munitions>
 
@@ -5156,6 +5298,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Gortyn_code>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
 ## <https://en.wikipedia.org/wiki/Great_helm>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
@@ -5179,6 +5325,10 @@
 ## <https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Justus_Hermann_Lipsius>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
 ## <https://en.wikipedia.org/wiki/Khopesh>
 
@@ -5248,6 +5398,10 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Murder_trial_of_O._J._Simpson>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
 ## <https://en.wikipedia.org/wiki/Mustard_gas>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -5263,6 +5417,10 @@
 ## <https://en.wikipedia.org/wiki/Nuclear_artillery>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/On_the_False_Embassy>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
 ## <https://en.wikipedia.org/wiki/Ottawa_Treaty>
 
@@ -5280,6 +5438,23 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
+## <https://en.wikipedia.org/wiki/Pericles>
+
+- `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
+
+## <https://en.wikipedia.org/wiki/Plataea>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+
+## <https://en.wikipedia.org/wiki/Pnyx>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://en.wikipedia.org/wiki/Prytaneion>
+
+- `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+
 ## <https://en.wikipedia.org/wiki/Sedlec_Ossuary>
 
 - `src/content/posts/translations/alexandrian-ptolus-using-scenery-traps.mdx`
@@ -5295,6 +5470,10 @@
 ## <https://en.wikipedia.org/wiki/Shell_Crisis_of_1915>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
 ## <https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War>
 
@@ -5312,6 +5491,10 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
+## <https://en.wikipedia.org/wiki/Stoa_Basileios>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
 ## <https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -5320,6 +5503,14 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Theatre_of_Dionysus>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://en.wikipedia.org/wiki/Theodorus_of_Samos>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
 ## <https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -5327,6 +5518,10 @@
 ## <https://en.wikipedia.org/wiki/Trials_and_Tribble-ations>
 
 - `src/content/posts/translations/alexandrian-eternal-lies-severn-valley.mdx`
+
+## <https://en.wikipedia.org/wiki/Triangulation_(surveying)>
+
+- `src/content/posts/translations/tabletopbuilds-locate-object.mdx`
 
 ## <https://en.wikipedia.org/wiki/Trolley_problem>
 
@@ -5367,6 +5562,10 @@
 ## <https://en.wiktionary.org/wiki/quern>
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
+
+## <https://enpublishingrpg.com/products/level-up-trials-treasures>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
 ## <https://equinehelper.com/what-is-a-gaited-horse>
 
@@ -5458,9 +5657,25 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Category:In-universe_books_by_subject>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Cheating_Death_by_Spell_and_Incantation>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Delzoun>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Deneir>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Far_Realm>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Gond>
 
@@ -5480,11 +5695,20 @@
 
 ## <https://forgottenrealms.fandom.com/wiki/Mystra>
 
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Netherese>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Nycoptic_Manuscripts>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Oghma>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne>
 
@@ -5500,11 +5724,24 @@
 
 ## <https://forgottenrealms.fandom.com/wiki/Sune>
 
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Tempus>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/The_Ascension_of_Vlaakith>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/The_Great_Realms_in_the_Stars>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Tome_of_the_Dragon>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Tymora>
 
@@ -5513,6 +5750,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Uruth_Ukrypt>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Weave>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
 ## <https://forlornencystment.blogspot.com/2024/01/character-progression-and-tiers-of-play.html>
 
@@ -5843,6 +6084,10 @@
 
 - `src/content/posts/translations/ludusludorum-village-of-mistmill.mdx`
 
+## <https://lukegearing.blot.im/reputation-tables>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
 ## <https://lukegearing.itch.io/wolves-upon-the-coast-grand-campaign>
 
 - `src/content/posts/translations/sam-sorensen-which-rules-elide.mdx`
@@ -5862,6 +6107,10 @@
 ## <https://maziriansgarden.blogspot.com/2018/04/city-state-of-invincible-overlord-city.html>
 
 - `src/content/posts/translations/mazirians-garden-rules-for-citycrawling.mdx`
+
+## <https://maziriansgarden.blogspot.com/2020/04/downtime-activities-spiritual-exercises.html>
+
+- `src/content/posts/translations/maziriansgarden-group-downtime-remembering-the-dead.mdx`
 
 ## <https://maziriansgarden.blogspot.com/2020/08/the-carriages-of-zyan.html>
 
@@ -6310,6 +6559,10 @@
 
 - `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
 
+## <https://research-bulletin.chs.harvard.edu/2013/08/30/public-slavery-politics-and-expertise-in-classical-athens>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
 ## <https://research.britishmuseum.org/research/collection_online/collection_object_details.aspx?objectId=463448&partId=1>
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
@@ -6382,6 +6635,10 @@
 
 - `src/content/posts/translations/practical-polytheism-part-ii-practice.mdx`
 
+## <https://save.vs.totalpartykill.ca/blog/negative-space-reprise>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
 ## <https://save.vs.totalpartykill.ca/grab-bag/wastes>
 
 - `src/content/posts/translations/silverarmpress-a-web-of-hooks.mdx`
@@ -6446,6 +6703,10 @@
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
+## <https://slyflourish.com/acereraks_spells.html>
+
+- `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
+
 ## <https://slyflourish.com/add_necrotic_damage.html>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
@@ -6472,9 +6733,29 @@
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
+## <https://slyflourish.com/choose_monsters_based_on_the_story.html>
+
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
+
+## <https://slyflourish.com/crap_I_keep_in_my_tackle_box.html>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
 ## <https://slyflourish.com/damage_pool.html>
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/deep_dive_with_robin_laws.html>
+
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
+
+## <https://slyflourish.com/defending_out_of_the_fun.html>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
+## <https://slyflourish.com/dials_of_monster_difficulty.html>
+
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
 ## <https://slyflourish.com/dm_walk_away_kit.html>
 
@@ -6511,6 +6792,7 @@
 
 ## <https://slyflourish.com/improving_boss_fights.html>
 
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://slyflourish.com/instant_npc_for_dnd_5e.html>
@@ -6522,22 +6804,30 @@
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 
+## <https://slyflourish.com/lazy_5e_magic_item_prices.html>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
 ## <https://slyflourish.com/lazy_5e_monster_building_resource_document.html>
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
-## <https://slyflourish.com/lazy_approach_to_stronger_monsters.html>
-
-- `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
-
 ## <https://slyflourish.com/lazy_gm_resource_document.html>
 
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
+## <https://slyflourish.com/lazy_magic_items.html>
+
+- `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
+
 ## <https://slyflourish.com/lazy_prep_through_handouts.html>
 
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
+## <https://slyflourish.com/lazy_treasure_parcels.html>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
 ## <https://slyflourish.com/lazydm>
 
@@ -6559,6 +6849,10 @@
 ## <https://slyflourish.com/mob_calculator.html>
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/nastier_specials.html>
+
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
 ## <https://slyflourish.com/quests_for_villains.html>
 
@@ -6616,9 +6910,21 @@
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
+## <https://slyflourish.com/static_monster_damage.html>
+
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
+
+## <https://slyflourish.com/storytelling_with_spells_fireball.html>
+
+- `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
+
 ## <https://slyflourish.com/ten_tips_from_gencon_2015.html>
 
 - `src/content/posts/translations/dmdavid-end-combat-before-grind.mdx`
+
+## <https://slyflourish.com/the_stories_of_magic_items.html>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
 ## <https://slyflourish.com/three_choices.html>
 
@@ -6627,6 +6933,10 @@
 ## <https://slyflourish.com/throwing_away_secrets.html>
 
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
+## <https://slyflourish.com/timing_sessions.html>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
 ## <https://slyflourish.com/tips_to_speed_up_combat.html>
 
@@ -6639,6 +6949,10 @@
 ## <https://slyflourish.com/tweaking_attributes.html>
 
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
+## <https://slyflourish.com/tweaking_monster_hit_points.html>
+
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
 ## <https://slyflourish.com/tying_characters_to_a_campaigns_theme.html>
 
@@ -6655,6 +6969,10 @@
 ## <https://slyflourish.com/write_your_encounter_benchmark.html>
 
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
+
+## <https://slyflourish.podbean.com>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
 ## <https://songoftheblade.wordpress.com/2016/10/13/a-history-of-the-fighters-extra-attacks-versus-low-level-monsters>
 
@@ -7058,25 +7376,23 @@
 
 - `src/content/posts/translations/alexandrian-gm-dont-list-13-boxed-text-pitfalls.mdx`
 
-## <https://tabletopbuilds.com/ability-checks>
-
-- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
-
 ## <https://tabletopbuilds.com/basic-build-series-paladin>
 
 - `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
 
 ## <https://tabletopbuilds.com/complete-guide-to-spell-scrolls>
 
+- `src/content/posts/translations/tabletopbuilds-components.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://tabletopbuilds.com/complete-guide-to-tools-in-dnd-5e>
 
+- `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
-## <https://tabletopbuilds.com/components>
+## <https://tabletopbuilds.com/core-tenets>
 
-- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+- `src/content/posts/translations/tabletopbuilds-components.mdx`
 
 ## <https://tabletopbuilds.com/flagship-build-twilight-domain-cleric>
 
@@ -7085,6 +7401,14 @@
 ## <https://tabletopbuilds.com/know-your-options-5e-variant-rules-guide>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/metagaming>
+
+- `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
+
+## <https://tabletopbuilds.com/more-min-than-max-asis-versus-feats>
+
+- `src/content/posts/translations/tabletopbuilds-components.mdx`
 
 ## <https://tabletopbuilds.com/optimized-feat-guide-for-dd-5e>
 
@@ -7103,6 +7427,7 @@
 
 ## <https://tabletopbuilds.com/spell-spotlight-find-familiar>
 
+- `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://tabletopbuilds.com/the-squishy-caster-fallacy>
@@ -10922,6 +11247,14 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 
+## <https://topostext.org/work.php?work_id=89>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://traversefantasy.blogspot.com/2023/07/treasure-dice-for-experience-dice.html>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
 ## <https://trollsmyth.blogspot.com/2008/05/shields-shall-be-splintered.html>
 
 - `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
@@ -11389,6 +11722,7 @@
 
 ## <https://www.amazon.com/Monster-Manual-Core-Rulebook-Wizards/dp/0786965614/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=3IOCHKLMVDQGHXG4&creativeASIN=0786965614>
 
+- `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 
 ## <https://www.amazon.com/Pathfinder-Flip-Mat-Basic-Paizo-Publishing/dp/1601255381/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=53WIQO27773RKS63&creativeASIN=1601255381>
@@ -11398,6 +11732,7 @@
 ## <https://www.amazon.com/Players-Handbook-Dungeons-Dragons-Wizards/dp/0786965606/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=BRA3KRG36IN5H3YC&creativeASIN=0786965606>
 
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
+- `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
 ## <https://www.amazon.com/Princes-Apocalypse-D-Accessory/dp/0786965789/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=CF3Z5JECJQLAXLVD&creativeASIN=0786965789>
@@ -11665,6 +12000,7 @@
 ## <https://www.blogofholding.com?p=7182>
 
 - `src/content/posts/translations/it-takes-a-village-to-stock-a-hex.mdx`
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
 
 ## <https://www.blogofholding.com?p=7182&cpage=1>
 
@@ -11761,10 +12097,30 @@
 
 - `src/content/posts/translations/acoup-clothing-1-high-fiber.mdx`
 
+## <https://www.britishmuseum.org/collection/object/G_1816-0610-19>
+
+- `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
+
+## <https://www.britishmuseum.org/collection/object/G_1852-0707-13>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
+## <https://www.britishmuseum.org/collection/object/G_1864-1007-222>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
 ## <https://www.britishmuseum.org/collection/object/G_1866-0806-1>
 
 - `src/content/posts/translations/acoup-iron-4a-steel-yourself.mdx`
 - `src/content/posts/translations/acoup-journey-of-the-roman-gladius.mdx`
+
+## <https://www.britishmuseum.org/collection/object/G_1867-0508-1175>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://www.britishmuseum.org/collection/object/G_1867-0508-1284>
+
+- `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
 
 ## <https://www.britishmuseum.org/collection/object/G_1873-0820-304>
 
@@ -11773,6 +12129,10 @@
 ## <https://www.britishmuseum.org/collection/object/G_1894-1101-182>
 
 - `src/content/posts/translations/acoup-bread-4-markets-merchants-tax-man.mdx`
+
+## <https://www.britishmuseum.org/collection/object/G_1973-0303-2>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
 ## <https://www.britishmuseum.org/collection/object/H_1915-0503-1>
 
@@ -11898,6 +12258,10 @@
 
 - `src/content/posts/translations/dmdavid-multi-level-battles-extraordinary.mdx`
 
+## <https://www.cairn-int.info/journal-clio-women-gender-history-2016-1-page-185.htm>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
+
 ## <https://www.cambridge.org/core/journals/antiquity/article/architecture-of-access-ramps-at-ancient-greek-healing-sanctuaries/3C28B200442E222601E3034170F275A6>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-iib.mdx`
@@ -11989,6 +12353,10 @@
 ## <https://www.defense.gov/Explore/News/Article/Article/1850344/dod-official-cites-widening-military-civilian-gap>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-i.mdx`
+
+## <https://www.degruyter.com/serial/utxocg-b/html?lang=en>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
 ## <https://www.degruyterbrill.com/document/doi/10.1515/9783110796841-005/html?lang=en>
 
@@ -12244,6 +12612,14 @@
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-5e-waging-war.mdx`
 
+## <https://www.dmsguild.com/product/309926/Trinkets-of-Baldurs-Gate?affiliate_id=3014>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://www.dmsguild.com/product/311436/Elminsters-Candlekeep-Companion?affiliate_id=3014>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
 ## <https://www.dmsguild.com/product/323607/A-Guide-to-Waterdeep-Dragon-Heist?affiliate_id=301495>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -12255,6 +12631,10 @@
 ## <https://www.dmsguild.com/product/339685/CCCBMGMOON81-Blood-on-the-Moors>
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
+
+## <https://www.dmsguild.com/product/351468/Candlekeep-Mysteries-Maps--Sarah-of-Yellowcrest-Manor?affiliate_id=3014>
+
+- `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
 ## <https://www.dmsguild.com/product/3723/Book-of-Vile-Darkness-3e?affiliate_id=81207>
 
@@ -12832,6 +13212,10 @@
 - `src/content/posts/translations/alexandrian-ptolus-distributing-chaos-lorebooks.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-one-scenario-or-two.mdx`
 
+## <https://www.drivethrurpg.com/en/product/417937/Downtime-in-Zyan>
+
+- `src/content/posts/translations/maziriansgarden-group-downtime-remembering-the-dead.mdx`
+
 ## <https://www.drivethrurpg.com/en/product/448187/burning-wheel-gold-revised?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-checks-versus-attack-rolls.mdx`
@@ -13166,6 +13550,10 @@
 
 - `src/content/posts/translations/how-much-combat-is-in-dd.mdx`
 
+## <https://www.enworld.org/threads/its-time-to-vote-for-your-most-anticipated-ttrpg-of-2026.716726>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
 ## <https://www.enworld.org/threads/magic-item-math-of-5e.437937>
 
 - `src/content/posts/translations/angrygm-magical-item-analysis-pregame.mdx`
@@ -13361,6 +13749,10 @@
 ## <https://www.jstor.org/stable/40206972>
 
 - `src/content/posts/translations/alexandrian-ptolus-fantasy-sewers.mdx`
+
+## <https://www.jstor.org/stable/639282>
+
+- `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
 ## <https://www.keithrobinson.me/thekyngdoms/interviews/garygygax.php>
 
@@ -13668,6 +14060,10 @@
 
 - `src/content/posts/translations/alexandrian-why-dd.mdx`
 
+## <https://www.patreon.com/slyflourish>
+
+- `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
+
 ## <https://www.patreon.com/user?u=20122096>
 
 - `src/content/posts/translations/acoup-preposterous-tactics-loot-train-battle.mdx`
@@ -13684,13 +14080,29 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
 
+## <https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=D.H.miourgo/s&highlight=demiurge>
+
+- `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
+
+## <https://www.playthepast.org?p=2850>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
 ## <https://www.polygon.com/2014/7/9/5882509/dungeons-and-dragons-gender-sexuality>
 
 - `src/content/posts/translations/ludusludorum-dd-isnt-even-human.mdx`
 
+## <https://www.prismaticwasteland.com/blog/bury-your-gold-on-abstract-wealth>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
 ## <https://www.prismaticwasteland.com/blog/doppelgnger-dos-and-donts>
 
 - `src/content/posts/translations/prismaticwasteland-social-monsters.mdx`
+
+## <https://www.prismaticwasteland.com/blog/exploding-the-encounter-die>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
 
 ## <https://www.prismaticwasteland.com/blog/hacking-lockpicking-to-unlock-hacking>
 
@@ -13699,6 +14111,14 @@
 ## <https://www.prismaticwasteland.com/blog/my-favorite-trap>
 
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <https://www.prismaticwasteland.com/blog/overloading-the-random-encounter-table>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
+## <https://www.prismaticwasteland.com/blog/the-xp-bowl-and-xp-bubbles>
+
+- `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
 
 ## <https://www.prismaticwasteland.com/shop/p/barkeep-bundle>
 
@@ -13879,6 +14299,18 @@
 ## <https://www.spartan.com/pages/training-center>
 
 - `src/content/posts/translations/acoup-universal-warrior-part-iii.mdx`
+
+## <https://www.stoa.org/demos/article_law_glossary@page=16&greekEncoding=UnicodeC.html>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
+## <https://www.stoa.org/demos/article_law_glossary@page=36&greekEncoding=UnicodeC.html>
+
+- `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
+## <https://www.stormthecastle.com/medieval/blacksmithing-at-the-renaissance-faire.htm>
+
+- `src/content/posts/translations/papers-pencils-managing-a-hub-town-buying-equipment-after-first-level.mdx`
 
 ## <https://www.surveymonkey.com/blog/en/blog/2012/04/13/10-online-survey-tips>
 

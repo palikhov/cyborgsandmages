@@ -1,0 +1,27 @@
+{
+  "article": "src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx",
+  "canonicalUrl": "https://slyflourish.com/making_counterspell_awesome.html",
+  "originalTitle": "Making Counterspell Awesome",
+  "date": "2026-12-13",
+  "category": "translations",
+  "verifiedAliases": [
+    {
+      "urls": [
+        "http://slyflourish.com/making_counterspell_awesome.html",
+        "https://slyflourish.com/making_counterspell_awesome.html"
+      ],
+      "evidence": "Старый HTTP-адрес перенаправляет на HTTPS. Совпадают заголовок, og:url и текст всех блоков после заголовка."
+    }
+  ],
+  "excludeExternal": [
+    {
+      "url": "https://slyflourish.com",
+      "reason": "Ссылка в уведомлении о лицензии материала"
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "reason": "Ссылка в уведомлении о лицензии материала"
+    }
+  ],
+  "sourceSnapshot": "originals/slyflourish-making-counterspell-awesome/source.json"
+}

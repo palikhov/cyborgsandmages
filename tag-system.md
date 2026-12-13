@@ -104,6 +104,7 @@
 - `Graham Robert Scott`
 - `Gus L`
 - `Harry Menear`
+- `Icebrick1`
 - `Courtney Campbell`
 - `Iestwyn`
 - `Imperium Romanum`
@@ -160,6 +161,7 @@
 - `Old Dungeon Master`
 - `Opal`
 - `Orkish Odyssey`
+- `pandaniel`
 - `Patchwork Paladin`
 - `Phenomen`
 - `Phil Vecchione`
@@ -263,6 +265,7 @@
 | `hackandslash` | `Courtney Campbell` |
 | `hackslashmaster` | `Courtney Campbell` |
 | `Harry Menear` | `Harry Menear` |
+| `Icebrick1` | `Icebrick1` |
 | `Iestwyn` | `Iestwyn` |
 | `Imperium Romanum` | `Imperium Romanum` |
 | `J. Clements` | `J. Clements` |
@@ -325,6 +328,7 @@
 | `Old Dungeon Master` | `Old Dungeon Master` |
 | `Opal` | `Opal` |
 | `Orkish Odyssey` | `Orkish Odyssey` |
+| `pandaniel` | `pandaniel` |
 | `Patchwork Paladin` | `Patchwork Paladin` |
 | `Phenomen` | `Phenomen` |
 | `Phil Vecchione` | `Phil Vecchione` |

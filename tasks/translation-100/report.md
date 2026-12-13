@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 72 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 93 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -78,27 +78,27 @@
 | 70 | [48](results/48/report.md) | [Песочница стартового набора № 2. Старый Совиный колодец](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-2-old-owl-well.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx) |
 | 71 | [49](results/49/report.md) | [Песочница стартового набора № 3. Руины Громодерева](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-3-ruins-of.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-3-ruins-of-thundertree.mdx) |
 | 72 | [50](results/50/report.md) | [Песочница стартового набора № 8. Болото Мёртвых](https://my-realms.blogspot.com/2014/09/starter-set-sandbox-8-mere-of-dead-men.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx) |
-| 73 | 53 | [Путеводитель по «Тайнам Кэндлкипа»](https://thecampaign20xx.blogspot.com/2021/05/a-guide-to-candlekeep-mysteries.html) | Ожидает | — |
-| 74 | 54 | [Чем заняться между приключениями в D&D](https://thecampaign20xx.blogspot.com/2015/08/dungeons-dragons-guide-to-downtime.html) | Ожидает | — |
-| 75 | 56 | [Общий простой. Как почтить память погибшего](https://maziriansgarden.blogspot.com/2024/06/group-downtime-activities-remembering.html?m=0) | Ожидает | — |
-| 76 | 59 | [На что тратить золото после первого уровня](https://www.paperspencils.com/managing-a-hub-town-buying-equipment-after-first-level/) | Ожидает | — |
-| 77 | 60 | [Как играть в мире с меновой торговлей](https://www.prismaticwasteland.com/blog/its-the-barter-economy-stupid) | Ожидает | — |
-| 78 | 61 | [Как рождаются волшебные вещи](https://maziriansgarden.blogspot.com/2019/11/magic-items-are-born-not-made.html) | Ожидает | — |
-| 79 | 63 | [Простые правила изготовления предметов для 5e](https://slyflourish.com/lazy_5e_crafting_guidelines.html) | Ожидает | — |
-| 80 | 66 | [Как вести кобольдов](https://www.themonstersknow.com/kobold-tactics/) | Ожидает | — |
-| 81 | 69 | [Как вести скелетов, зомби и теней](https://www.themonstersknow.com/undead-tactics-skeletons-zombies-shadows/) | Ожидает | — |
-| 82 | 70 | [Как вести гулей и вурдалаков](https://www.themonstersknow.com/undead-tactics-ghouls-ghasts/) | Ожидает | — |
-| 83 | 73 | [Как вести бехолдера](https://www.themonstersknow.com/beholder-tactics/) | Ожидает | — |
-| 84 | 76 | [Как усилить столкновение с минимумом подготовки](https://slyflourish.com/lazy_approach_to_stronger_monsters.html) | Ожидает | — |
-| 85 | 79 | [Как сделать «Контрзаклинание» зрелищным](https://slyflourish.com/making_counterspell_awesome.html) | Ожидает | — |
-| 86 | 81 | [Как работают компоненты заклинаний в D&D 5e](https://tabletopbuilds.com/components/) | Ожидает | — |
-| 87 | 82 | [Как применять заклинание «Поиск предмета»](https://tabletopbuilds.com/locate-object/) | Ожидает | — |
-| 88 | 83 | [Проверки характеристик в D&D 5e](https://tabletopbuilds.com/ability-checks/) | Ожидает | — |
-| 89 | 84 | [Как устроен полис. I. Составные части](https://acoup.blog/2023/03/10/collections-how-to-polis-101-part-i-component-parts/) | Ожидает | — |
-| 90 | 85 | [Как устроен полис. IIа. Политическое устройство](https://acoup.blog/2023/03/17/collections-how-to-polis-part-iia-politeia-in-the-polis/) | Ожидает | — |
-| 91 | 86 | [Как устроен полис. IIб. Архонты](https://acoup.blog/2023/03/24/collections-how-to-polis-101-part-iib-archons/) | Ожидает | — |
-| 92 | 87 | [Как устроен полис. IIв. Суды](https://acoup.blog/2023/04/07/collections-how-to-polis-101-part-iic-the-courts/) | Ожидает | — |
-| 93 | 88 | [Как устроен полис. III. За пределами круга граждан](https://acoup.blog/2023/04/14/collections-how-to-polis-part-iii-people-and-gods-beyond-the-politai/) | Ожидает | — |
+| 73 | [53](results/53/report.md) | [Как провести «Тайны Кэндлкипа». Путеводитель Мастера](https://thecampaign20xx.blogspot.com/2021/05/a-guide-to-candlekeep-mysteries.html) | Опубликовано | [MDX](../../src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx) |
+| 74 | [54](results/54/report.md) | [Чем заняться между приключениями в D&D](https://thecampaign20xx.blogspot.com/2015/08/dungeons-dragons-guide-to-downtime.html) | Опубликовано | [MDX](../../src/content/posts/translations/power-score-dungeons-dragons-guide-to-downtime.mdx) |
+| 75 | [56](results/56/report.md) | [Групповые занятия во время простоя. Память о погибших](https://maziriansgarden.blogspot.com/2024/06/group-downtime-activities-remembering.html?m=0) | Опубликовано | [MDX](../../src/content/posts/translations/maziriansgarden-group-downtime-remembering-the-dead.mdx) |
+| 76 | [59](results/59/report.md) | [Город между приключениями. Покупка снаряжения после первого уровня](https://www.paperspencils.com/managing-a-hub-town-buying-equipment-after-first-level/) | Опубликовано | [MDX](../../src/content/posts/translations/papers-pencils-managing-a-hub-town-buying-equipment-after-first-level.mdx) |
+| 77 | [60](results/60/report.md) | [Всё дело в меновой торговле, дурачок!](https://www.prismaticwasteland.com/blog/its-the-barter-economy-stupid) | Опубликовано | [MDX](../../src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx) |
+| 78 | [61](results/61/report.md) | [Магические предметы рождаются, а не создаются](https://maziriansgarden.blogspot.com/2019/11/magic-items-are-born-not-made.html) | Опубликовано | [MDX](../../src/content/posts/translations/maziriansgarden-magic-items-are-born-not-made.mdx) |
+| 79 | [63](results/63/report.md) | [Изготовление предметов в 5e для ленивого Мастера](https://slyflourish.com/lazy_5e_crafting_guidelines.html) | Опубликовано | [MDX](../../src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx) |
+| 80 | [66](results/66/report.md) | [Тактика кобольдов](https://www.themonstersknow.com/kobold-tactics/) | Опубликовано | [MDX](../../src/content/posts/translations/themonstersknow-kobold-tactics.mdx) |
+| 81 | [69](results/69/report.md) | [Тактика нежити. Скелеты, зомби и тени](https://www.themonstersknow.com/undead-tactics-skeletons-zombies-shadows/) | Опубликовано | [MDX](../../src/content/posts/translations/themonstersknow-undead-tactics-skeletons-zombies-shadows.mdx) |
+| 82 | [70](results/70/report.md) | [Тактика нежити. Упыри и вурдалаки](https://www.themonstersknow.com/undead-tactics-ghouls-ghasts/) | Опубликовано | [MDX](../../src/content/posts/translations/themonstersknow-undead-tactics-ghouls-ghasts.mdx) |
+| 83 | [73](results/73/report.md) | [Тактика бехолдера](https://www.themonstersknow.com/beholder-tactics/) | Опубликовано | [MDX](../../src/content/posts/translations/themonstersknow-beholder-tactics.mdx) |
+| 84 | [76](results/76/report.md) | [Как ленивому Мастеру усложнить столкновение](https://slyflourish.com/lazy_approach_to_stronger_monsters.html) | Опубликовано | [MDX](../../src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx) |
+| 85 | [79](results/79/report.md) | [Как сделать контрзаклинание зрелищным](https://slyflourish.com/making_counterspell_awesome.html) | Опубликовано | [MDX](../../src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx) |
+| 86 | [81](results/81/report.md) | [Компоненты заклинаний в D&D 5e. Краткая памятка](https://tabletopbuilds.com/components/) | Опубликовано | [MDX](../../src/content/posts/translations/tabletopbuilds-components.mdx) |
+| 87 | [82](results/82/report.md) | [Заклинания D&D 5e в центре внимания. Поиск предмета](https://tabletopbuilds.com/locate-object/) | Опубликовано | [MDX](../../src/content/posts/translations/tabletopbuilds-locate-object.mdx) |
+| 88 | [83](results/83/report.md) | [Руководство по проверкам характеристик в D&D 5e](https://tabletopbuilds.com/ability-checks/) | Опубликовано | [MDX](../../src/content/posts/translations/tabletopbuilds-ability-checks.mdx) |
+| 89 | [84](results/84/report.md) | [Как устроен полис. Часть I. Составные части](https://acoup.blog/2023/03/10/collections-how-to-polis-101-part-i-component-parts/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx) |
+| 90 | [85](results/85/report.md) | [Как устроен полис. Часть IIa. Полития в полисе](https://acoup.blog/2023/03/17/collections-how-to-polis-part-iia-politeia-in-the-polis/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx) |
+| 91 | [86](results/86/report.md) | [Как устроен полис. Часть IIb. Архонты](https://acoup.blog/2023/03/24/collections-how-to-polis-101-part-iib-archons/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx) |
+| 92 | [87](results/87/report.md) | [Как устроен полис. Часть IIc. Суды](https://acoup.blog/2023/04/07/collections-how-to-polis-101-part-iic-the-courts/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx) |
+| 93 | [88](results/88/report.md) | [Как устроен полис. Часть III. Люди и боги за пределами круга граждан](https://acoup.blog/2023/04/14/collections-how-to-polis-part-iii-people-and-gods-beyond-the-politai/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx) |
 | 94 | 89 | [Греческая и финикийская колонизация](https://acoup.blog/2023/10/13/collections-ancient-greek-and-phoenician-colonization/) | Ожидает | — |
 | 95 | 92 | [Политика между приключениями](https://gnomestew.com/troys-crock-pot-politics-in-campaign-downtime/) | Ожидает | — |
 | 96 | 94 | [По руинам города от точки к точке. Часть 1](https://hillcantons.blogspot.com/2013/04/pointcrawling-urban-ruins-part-one.html) | Ожидает | — |
