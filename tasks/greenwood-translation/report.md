@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 54. Дубли — 0, блокировки — 0, в работе — 0, ждут перевода — 120.
+Из 174 материалов опубликовано в репозитории 71. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 101.
 
 ## Сверки
 
@@ -11,6 +11,9 @@
 - [Третья десятка](results/reviews/after-30.md)
 - [Четвёртая десятка](results/reviews/after-40.md)
 - [Пятая десятка](results/reviews/after-50.md)
+- [Шестая десятка](results/reviews/after-60.md)
+- [Короткие предания Королевств](results/reviews/series-little.md)
+- [Сверка публикаций 61–70](results/reviews/after-70.md)
 
 Исправлено расхождений при межстатейной сверке — 6. Нерешённых терминов — 0.
 
@@ -72,10 +75,28 @@
 | 52 | [169486415](results/169486415/report.md) | [Короткие предания Королевств № 43](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-43.mdx) |
 | 53 | [170180741](results/170180741/report.md) | [Короткие предания Королевств № 44](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-44.mdx) |
 | 54 | [170848486](results/170848486/report.md) | [Короткие предания Королевств № 45](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-45.mdx) |
+| 55 | [173122047](results/173122047/report.md) | [Короткие предания Королевств № 46](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-46.mdx) |
+| 56 | [173185312](results/173185312/report.md) | [Короткие предания Королевств № 47](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-47.mdx) |
+| 57 | [173499430](results/173499430/report.md) | [Короткие предания Королевств № 48](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-48.mdx) |
+| 58 | [174835506](results/174835506/report.md) | [Короткие предания Королевств № 49](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-49.mdx) |
+| 59 | [175519029](results/175519029/report.md) | [Короткие предания Королевств № 50](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-50.mdx) |
+| 60 | [176200184](results/176200184/report.md) | [Короткие предания Королевств № 51](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-51.mdx) |
+| 61 | [176848827](results/176848827/report.md) | [Короткие предания Королевств № 52](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-52.mdx) |
+| 62 | [177496934](results/177496934/report.md) | [Короткие предания Королевств № 53](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-53.mdx) |
+| 63 | [78325068](results/78325068/report.md) | [Странности Вотердипа](../../src/content/posts/forgotten-realms/ed-greenwood-weirdnesses-of-waterdeep.mdx) |
+| 64 | [78325342](results/78325342/report.md) | [Воло снова в седле](../../src/content/posts/forgotten-realms/ed-greenwood-volo-rides-again.mdx) |
+| 65 | [78325427](results/78325427/report.md) | [Дома и быт полуросликов Фаэруна](../../src/content/posts/forgotten-realms/ed-greenwood-halfling-homes-and-home-life-in-faerun.mdx) |
+| 66 | [78325502](results/78325502/report.md) | [Некоторые тайные общества Королевств](../../src/content/posts/forgotten-realms/ed-greenwood-some-secret-societies-in-the-realms.mdx) |
+| 67 | [78661746](results/78661746/report.md) | [На сцену выходят верховные правители Сембии](../../src/content/posts/forgotten-realms/ed-greenwood-the-overmasters-of-sembia-strut-onstage.mdx) |
+| 68 | [78763469](results/78763469/report.md) | [Тарсулт](../../src/content/posts/forgotten-realms/ed-greenwood-tharsult.mdx) |
+| 70 | [79088174](results/79088174/report.md) | [Зазесспур в 1490-е годы ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-zazesspur-in-the-1490s-dr.mdx) |
+| 71 | [79276925](results/79276925/report.md) | [Что и где искать в Сюзейле](../../src/content/posts/forgotten-realms/ed-greenwood-some-of-whats-where-in-suzail.mdx) |
+| 73 | [79623530](results/79623530/report.md) | [Каково это — придумывать чудовищ](../../src/content/posts/forgotten-realms/ed-greenwood-being-the-monster-man.mdx) |
 
 ## Дубли
 
-Нет.
+- [78957324](results/78957324/report.md) — «Прогулка по Иммерси» уже опубликована 1 июня 2023 года. Совпадают маршрут из 13 улиц, уникальные истории жителей и примечания к карте. https://cyborgsandmages.com/posts/translations/ed-greenwood-immersea
+- [79438781](results/79438781/report.md) — Существующая статья от 15 февраля 2025 года содержит тот же текст Гринвуда, включая варианты произношения, семь наставлений, четыре молитвы, проявления и раннюю историю культа. Отдельных фрагментов для новой публикации нет. https://cyborgsandmages.com/posts/articles/sune-deity
 
 ## Блокировки
 
