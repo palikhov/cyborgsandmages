@@ -80,11 +80,15 @@ const seriesNames: Record<string, string> = {
 	"Строим вполне неплохое подземелье": "Строим вполне неплохое подземелье"
 };
 
-export function lostLore(posts: Entry[]) {
+function numberedIssues(posts: Entry[], pattern: RegExp) {
 	return posts.flatMap(({ slug, data }) => {
-		const match = /^forgotten-realms\/(?:ed-greenwood-)?lost-lore-of-the-realms-(\d+)$/.exec(slug);
+		const match = pattern.exec(slug);
 		return match ? [{ slug, number: Number(match[1]), title: data.title }] : [];
 	}).sort((a, b) => a.number - b.number);
+}
+
+export function lostLore(posts: Entry[]) {
+	return numberedIssues(posts, /^forgotten-realms\/(?:ed-greenwood-)?lost-lore-of-the-realms-(\d+)$/);
 }
 
 // A tagged article may be relevant even when it isn't in the short introductory list.
@@ -196,6 +200,9 @@ export function createReadingGuides(posts: Entry[], sources: Record<string, stri
 		if (hub && collections[hub]) for (const slug of def.chapters) addCollection(slug, hub);
 	}
 	addSeries("Утраченные предания Королевств", "/forgotten-realms/1#lost-lore", lostLore(posts), true);
+	// Some Little Lore issues are included in Lost Lore instead of having separate posts.
+	const littleLore = numberedIssues(posts, /^forgotten-realms\/(?:ed-greenwood-)?little-lore-(\d+)$/);
+	if (littleLore.length > 1) addSeries("Короткие предания Королевств", "", littleLore, true);
 
 	for (const [alt, main] of Object.entries(alternativeChapters)) {
 		const primary = guides.get(main);

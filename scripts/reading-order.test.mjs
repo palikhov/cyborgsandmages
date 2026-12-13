@@ -117,6 +117,17 @@ test("Lost Lore preserves issue numbers across gaps and both URL conventions", (
 	assert.equal(series.contents, "/forgotten-realms/1#lost-lore");
 });
 
+test("Little Lore lists only standalone issues in numerical order", () => {
+	const issues = ["ed-greenwood-little-lore-10", "little-lore-4", "ed-greenwood-little-lore-1", "lost-lore-of-the-realms-8"]
+		.map((id) => entry("forgotten-realms/" + id));
+	const map = createReadingGuides(issues, {});
+	const series = map.get(issues[1].slug).series;
+	assert.equal(series.current, "Выпуск № 4");
+	assert.equal(series.previous.label, "Выпуск № 1");
+	assert.equal(series.next.label, "Выпуск № 10");
+	assert.deepEqual(series.chapters.map(c => c.href), [2, 1, 0].map(i => "/posts/" + issues[i].slug));
+});
+
 test("all public articles lead to a relevant existing index or a shared topic", () => {
 	const tags = new Map();
 	for (const { data } of posts) for (const tag of new Set(data.tags)) tags.set(tag, (tags.get(tag) ?? 0) + 1);
