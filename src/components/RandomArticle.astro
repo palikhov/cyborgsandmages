@@ -5,13 +5,15 @@ import placeholder from "~assets/branding/placeholder.webp";
 
 interface Props {
 	post: CollectionEntry<"posts">;
+	total: number;
 }
 
-const { post } = Astro.props;
+const { post, total } = Astro.props;
 ---
 
 <section
 	data-random-article={post.slug}
+	data-total={total}
 	aria-labelledby="random-article-heading"
 	class="my-6 grid overflow-hidden rounded-lg border border-brand-gold bg-brand-mist sm:grid-cols-[2fr_3fr]">
 	<div class="relative aspect-video sm:aspect-auto">
@@ -51,48 +53,56 @@ const { post } = Astro.props;
 </section>
 
 <script>
-	const card = document.querySelector<HTMLElement>("[data-random-article]");
-	const cover = card?.querySelector("img");
-	const title = card?.querySelector("[data-title]");
-	const author = card?.querySelector("[data-author]");
-	const description = card?.querySelector("[data-description]");
-	const read = card?.querySelector<HTMLAnchorElement>("[data-read]");
-	const reroll = card?.querySelector<HTMLButtonElement>("[data-reroll]");
-	const error = card?.querySelector<HTMLElement>("[data-error]");
+	import { pickPreview, previewPath, type PreviewPart } from "../utils/randomArticles";
 
-	if (card && cover && title && author && description && read && reroll && error) {
-		let loading = false;
-		const showRandomArticle = async (requested: boolean) => {
-			if (loading) return;
-			loading = true;
-			reroll.disabled = true;
-			error.textContent = "";
-			try {
-				const query = new URLSearchParams({ preview: "1" });
-				if (requested) query.set("current", card.dataset.randomArticle ?? "");
-				const response = await fetch(`/random-article?${query}`, { signal: AbortSignal.timeout(8000) });
+	document.addEventListener("astro:page-load", () => {
+		const card = document.querySelector<HTMLElement>("[data-random-article]");
+		const cover = card?.querySelector("img");
+		const title = card?.querySelector("[data-title]");
+		const author = card?.querySelector("[data-author]");
+		const description = card?.querySelector("[data-description]");
+		const read = card?.querySelector<HTMLAnchorElement>("[data-read]");
+		const reroll = card?.querySelector<HTMLButtonElement>("[data-reroll]");
+		const error = card?.querySelector<HTMLElement>("[data-error]");
+
+		if (card && cover && title && author && description && read && reroll && error && reroll.hidden) {
+			const total = Number(card.dataset.total);
+			if (total < 2) return;
+			const loadPart = async (part: number): Promise<PreviewPart> => {
+				const response = await fetch(previewPath(part), { signal: AbortSignal.timeout(8000) });
 				if (!response.ok) throw new Error("Article preview unavailable");
-				const article = await response.json();
-				card.dataset.randomArticle = article.slug;
-				cover.removeAttribute("srcset");
-				cover.src = article.cover;
-				cover.dataset.placeholderCover = article.isPlaceholderCover ? "true" : "false";
-				title.textContent = article.title;
-				author.textContent = `Автор: ${article.author}`;
-				description.textContent = article.description;
-				read.href = article.href;
-			} catch {
-				if (requested) {
-					error.textContent = "Не удалось загрузить другую статью. Попробуйте ещё раз.";
+				return response.json();
+			};
+			let loading = false;
+			const showRandomArticle = async (requested: boolean) => {
+				if (loading) return;
+				loading = true;
+				reroll.disabled = true;
+				error.textContent = "";
+				try {
+					const article = await pickPreview(total, card.dataset.randomArticle ?? null, loadPart);
+					if (!article) return;
+					card.dataset.randomArticle = article.slug;
+					cover.removeAttribute("srcset");
+					cover.src = article.cover;
+					cover.dataset.placeholderCover = article.isPlaceholderCover ? "true" : "false";
+					title.textContent = article.title;
+					author.textContent = `Автор: ${article.author}`;
+					description.textContent = article.description;
+					read.href = article.href;
+				} catch {
+					if (requested) {
+						error.textContent = "Не удалось загрузить другую статью. Попробуйте ещё раз.";
+					}
+				} finally {
+					loading = false;
+					reroll.disabled = false;
 				}
-			} finally {
-				loading = false;
-				reroll.disabled = false;
-			}
-		};
+			};
 
-		reroll.hidden = false;
-		reroll.addEventListener("click", () => void showRandomArticle(true));
-		void showRandomArticle(false);
-	}
+			reroll.hidden = false;
+			reroll.addEventListener("click", () => void showRandomArticle(true));
+			void showRandomArticle(false);
+		}
+	});
 </script>

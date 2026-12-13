@@ -1,34 +1,33 @@
 import type { APIRoute } from "astro";
-import { getPublicPosts } from "~utils/publicPosts";
-import placeholder from "~assets/branding/placeholder.webp";
+import { readFile } from "node:fs/promises";
+import { pickPreview, type PreviewPart } from "../utils/randomArticles";
 
 export const prerender = false;
 
+async function loadPart(part: number): Promise<PreviewPart> {
+	return JSON.parse(await readFile(`dist/client/random-articles/${part}.json`, "utf8"));
+}
+
 export const GET: APIRoute = async ({ url }) => {
-	const posts = await getPublicPosts();
-	const current = url.searchParams.get("current");
-	const candidates = posts.length > 1 ? posts.filter(({ slug }) => slug !== current) : posts;
-	const post = candidates[Math.floor(Math.random() * candidates.length)];
-	const href = post ? `/posts/${post.slug}/` : "/articles/1";
+	// Vite removes this development-only import from the production function.
+	const local = import.meta.env.DEV ? await (await import("../utils/previewCatalog")).previewCatalog() : null;
+	const first = local?.[0] ?? (await loadPart(0));
+	const post = await pickPreview(
+		first.total,
+		url.searchParams.get("current"),
+		async (part) => local?.[part] ?? (part === 0 ? first : loadPart(part))
+	);
 
 	if (url.searchParams.get("preview") === "1") {
 		const headers = { "Cache-Control": "no-store" };
 		if (!post) return new Response(null, { status: 404, headers });
-		return Response.json({
-			slug: post.slug,
-			title: post.data.title,
-			author: post.data.author,
-			description: post.data.description,
-			cover: (post.data.cover ?? placeholder).src,
-			isPlaceholderCover: !post.data.cover,
-			href
-		}, { headers });
+		return Response.json(post, { headers });
 	}
 
 	return new Response(null, {
 		status: 302,
 		headers: {
-			Location: href,
+			Location: post ? new URL(post.href, url).pathname : "/articles/1",
 			"Cache-Control": "no-store"
 		}
 	});

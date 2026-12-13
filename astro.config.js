@@ -10,6 +10,8 @@ import tailwind from "@astrojs/tailwind";
 import vercel from "@astrojs/vercel";
 
 import { isIndexablePath } from "./src/utils/indexing.ts";
+import { partCount, previewPath } from "./src/utils/randomArticles.ts";
+import { reportRenderSize } from "./scripts/report-render-size.mjs";
 import { sitemapCopier } from "./sitemap-copier.ts";
 
 // https://astro.build/config
@@ -17,6 +19,7 @@ export default defineConfig({
 	site: "https://cyborgsandmages.com",
 	output: "static",
 	adapter: vercel({
+		includeFiles: Array.from({ length: partCount }, (_, part) => `dist/client${previewPath(part)}`),
 		webAnalytics: {
 			enabled: true
 		}
@@ -28,6 +31,17 @@ export default defineConfig({
 	},
 
 	integrations: [
+		{
+			name: "static-images",
+			hooks: {
+				"astro:config:setup": ({ command, updateConfig }) => {
+					// Every HTML page is prerendered. Keep Sharp for builds and local development only.
+					if (command === "build") {
+						updateConfig({ image: { endpoint: { entrypoint: "./src/staticImageEndpoint.ts" } } });
+					}
+				}
+			}
+		},
 		svelte(),
 		mdx({
 			remarkRehype: {
@@ -48,7 +62,13 @@ export default defineConfig({
 		}),
 		tailwind(),
 		sitemap({ filter: (page) => isIndexablePath(new URL(page).pathname) }),
-		sitemapCopier()
+		sitemapCopier(),
+		{
+			name: "render-size",
+			hooks: {
+				"astro:build:done": ({ logger }) => reportRenderSize(logger, partCount)
+			}
+		}
 	],
 	vite: {
 		plugins: [

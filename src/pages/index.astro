@@ -178,7 +178,7 @@ const projects = [
 			</div>
 		</section>
 
-		{posts.length > 0 && <RandomArticle post={posts[Math.floor(Math.random() * posts.length)]} />}
+		{posts.length > 0 && <RandomArticle post={posts[Math.floor(Math.random() * posts.length)]} total={posts.length} />}
 
 		<section class="py-8">
 			<div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">

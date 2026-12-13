@@ -62,22 +62,25 @@ const { Content, headings } = await post.render();
 	{...post}
 	{headings}>
 	<AIQA
-		article={post}
+		title={post.data.title}
+		author={post.data.author}
 		client:visible
 	/>
 
-	<Content
-		components={{
-			Aside: Aside,
-			Verse: Verse,
-			Link: Link,
-			File: File,
-			Youtube: Youtube,
-			Creature: Creature,
-			Item: Item,
-			Generator: Generator
-		}}
-	/>
+	<div data-article-body>
+		<Content
+			components={{
+				Aside: Aside,
+				Verse: Verse,
+				Link: Link,
+				File: File,
+				Youtube: Youtube,
+				Creature: Creature,
+				Item: Item,
+				Generator: Generator
+			}}
+		/>
+	</div>
 
 	<SeriesNavigation {guide} slug={post.slug} />
 	<RelatedPosts posts={relatedPosts} />

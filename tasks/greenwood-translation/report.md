@@ -1,17 +1,18 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 41. Дубли — 0, блокировки — 0, в работе — 0, ждут перевода — 133.
+Из 174 материалов опубликовано в репозитории 54. Дубли — 0, блокировки — 0, в работе — 0, ждут перевода — 120.
 
 ## Сверки
 
-- [Сверка первых десяти переводов](results/reviews/after-10.md)
-- [Вторая десятка](results/reviews/after-20.md)
 - [Сверка после первых трёх переводов](results/reviews/after-3.md)
+- [Сверка первых десяти переводов](results/reviews/after-10.md)
+- [Утраченные предания Забытых Королевств](results/reviews/series-lost.md)
+- [Вторая десятка](results/reviews/after-20.md)
 - [Третья десятка](results/reviews/after-30.md)
 - [Четвёртая десятка](results/reviews/after-40.md)
-- [Утраченные предания Забытых Королевств](results/reviews/series-lost.md)
+- [Пятая десятка](results/reviews/after-50.md)
 
-Исправлено расхождений при межстатейной сверке — 5. Нерешённых терминов — 0.
+Исправлено расхождений при межстатейной сверке — 6. Нерешённых терминов — 0.
 
 ## Публикации
 
@@ -58,6 +59,19 @@
 | 39 | [161165477](results/161165477/report.md) | [Короткие предания Королевств № 30](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-30.mdx) |
 | 40 | [161771156](results/161771156/report.md) | [Короткие предания Королевств № 31](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-31.mdx) |
 | 41 | [162409148](results/162409148/report.md) | [Короткие предания Королевств № 32](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-32.mdx) |
+| 42 | [163029022](results/163029022/report.md) | [Короткие предания Королевств № 33](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-33.mdx) |
+| 43 | [163673623](results/163673623/report.md) | [Короткие предания Королевств № 34](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-34.mdx) |
+| 44 | [164498250](results/164498250/report.md) | [Короткие предания Королевств № 35](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-35.mdx) |
+| 45 | [164955415](results/164955415/report.md) | [Короткие предания Королевств № 36](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-36.mdx) |
+| 46 | [165704959](results/165704959/report.md) | [Короткие предания Королевств № 37](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-37.mdx) |
+| 47 | [166142456](results/166142456/report.md) | [Короткие предания Королевств № 38](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-38.mdx) |
+| 48 | [166944837](results/166944837/report.md) | [Короткие предания Королевств № 39](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-39.mdx) |
+| 49 | [167589177](results/167589177/report.md) | [Короткие предания Королевств № 40](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-40.mdx) |
+| 50 | [168229106](results/168229106/report.md) | [Короткие предания Королевств № 41](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-41.mdx) |
+| 51 | [168889752](results/168889752/report.md) | [Короткие предания Королевств № 42](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-42.mdx) |
+| 52 | [169486415](results/169486415/report.md) | [Короткие предания Королевств № 43](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-43.mdx) |
+| 53 | [170180741](results/170180741/report.md) | [Короткие предания Королевств № 44](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-44.mdx) |
+| 54 | [170848486](results/170848486/report.md) | [Короткие предания Королевств № 45](../../src/content/posts/forgotten-realms/ed-greenwood-little-lore-45.mdx) |
 
 ## Дубли
 
