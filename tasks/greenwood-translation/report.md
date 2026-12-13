@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 11. Дубли — 0, блокировки — 0, в работе — 0, ждут перевода — 163.
+Из 174 материалов опубликовано в репозитории 13. Дубли — 0, блокировки — 0, в работе — 0, ждут перевода — 161.
 
 ## Сверки
 
@@ -24,6 +24,8 @@
 | 9 | [168227245](results/168227245/report.md) | [Утраченные предания Забытых Королевств № 69](../../src/content/posts/forgotten-realms/lost-lore-of-the-realms-69.mdx) |
 | 10 | [168888535](results/168888535/report.md) | [Утраченные предания Забытых Королевств № 70](../../src/content/posts/forgotten-realms/lost-lore-of-the-realms-70.mdx) |
 | 11 | [169485471](results/169485471/report.md) | [Утраченные предания Забытых Королевств № 71](../../src/content/posts/forgotten-realms/lost-lore-of-the-realms-71.mdx) |
+| 12 | [176843943](results/176843943/report.md) | [Утраченные предания Забытых Королевств № 79](../../src/content/posts/forgotten-realms/lost-lore-of-the-realms-79.mdx) |
+| 13 | [176199286](results/176199286/report.md) | [Утраченные предания Забытых Королевств № 80](../../src/content/posts/forgotten-realms/lost-lore-of-the-realms-80.mdx) |
 
 ## Дубли
 
