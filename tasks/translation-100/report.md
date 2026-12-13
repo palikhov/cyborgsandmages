@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 99 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 100 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -105,7 +105,7 @@
 | 97 | [95](results/95/report.md) | [Гекскраул на скорую руку](https://blog.trilemma.com/2014/08/dirty-hex-crawl.html) | Опубликовано | [MDX](../../src/content/posts/translations/trilemma-dirty-hex-crawl.mdx) |
 | 98 | [97](results/97/report.md) | [Как составлять таблицы встреч. Переработанная и дополненная версия](https://www.paperspencils.com/structuring-encounter-tables-amended-restated/) | Опубликовано | [MDX](../../src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx) |
 | 99 | [99](results/99/report.md) | [Сто бед и опасностей дикой местности](https://blog.d4caltrops.com/2025/05/d100-wilderness-woes-hinterland-hazards.html) | Опубликовано | [MDX](../../src/content/posts/translations/d4caltrops-d100-wilderness-woes-hinterland-hazards.mdx) |
-| 100 | 100 | [Сценки для случайных встреч в пути](https://blog.d4caltrops.com/2021/03/wilderness-encounter-vignette-tables.html) | Ожидает | — |
+| 100 | [100](results/100/report.md) | [Зарисовки для встреч в дикой местности](https://blog.d4caltrops.com/2021/03/wilderness-encounter-vignette-tables.html) | Опубликовано | [MDX](../../src/content/posts/translations/d4caltrops-wilderness-encounter-vignette-tables.mdx) |
 
 ## Блокировки
 

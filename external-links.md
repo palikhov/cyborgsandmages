@@ -4315,6 +4315,10 @@
 
 - `src/content/posts/translations/d4caltrops-wilderness-stocking-expanded.mdx`
 
+## <https://blog.d4caltrops.com/search/label/hexes>
+
+- `src/content/posts/translations/d4caltrops-wilderness-encounter-vignette-tables.mdx`
+
 ## <https://blog.d4caltrops.com/search/label/wilderness%20tier>
 
 - `src/content/posts/translations/d4caltrops-wilderness-stocking-expanded.mdx`
@@ -4600,6 +4604,7 @@
 ## <https://d4caltrops.com>
 
 - `src/content/posts/translations/d4caltrops-d100-wilderness-woes-hinterland-hazards.mdx`
+- `src/content/posts/translations/d4caltrops-wilderness-encounter-vignette-tables.mdx`
 - `src/content/posts/translations/d4caltrops-wilderness-landmarks-and-overland-discoveries.mdx`
 
 ## <https://d66kobolds.blogspot.com/2021/03/play-worlds-not-rules-design-challenge.html>
@@ -14079,6 +14084,10 @@
 ## <https://www.paratime.ca/cartography/index.html>
 
 - `src/content/posts/translations/ludusludorum-low-prep-3-sandbox-campaign.mdx`
+
+## <https://www.patreon.com/EdGreenwood/posts/little-lore-7-147784497>
+
+- `src/content/posts/forgotten-realms/lost-lore-of-the-realms-1.mdx`
 
 ## <https://www.patreon.com/cw/justinalexander>
 
