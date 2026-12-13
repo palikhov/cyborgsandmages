@@ -201,6 +201,10 @@
 
 - `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
+## <http://csc-rpg.byethost32.com>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <http://cyclopeatron.blogspot.com/2011/03/blog-readers-dont-want-creative-content.html>
 
 - `src/content/posts/translations/alexandrian-alexanders-rule.mdx`
@@ -1011,6 +1015,10 @@
 
 - `src/content/posts/translations/pointcrawling-ruins-revisited.mdx`
 
+## <http://holeinthetoad.blogspot.com>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <http://imdb.com/random/name>
 
 - `src/content/posts/translations/detect-magic-structured-improvisation-hdq-sandbox.mdx`
@@ -1298,6 +1306,10 @@
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
 
+## <http://ravencrowking.blogspot.com/2019/05/okay-this-is-crosspost-from-thread-on.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <http://ravencrowking.blogspot.hu/2011/05/c-is-for-choices-context-and.html>
 
 - `src/content/posts/translations/beyond-fomalhaut-dirt-cheap-sandbox.mdx`
@@ -1345,6 +1357,10 @@
 ## <http://roleplayingtips.com/readissue.php?number=156>
 
 - `src/content/posts/translations/alexandrian-five-node-mystery.mdx`
+
+## <http://rolesrules.blogspot.com/2012/04/osr-contradiction-2-player-skill-vs.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
 ## <http://rolesrules.blogspot.com/2013/09/considerations-of-one-shot-dungeon.html>
 
@@ -3230,6 +3246,14 @@
 
 - `src/content/posts/translations/delta-dnd-next-battlesystem.mdx`
 
+## <http://www.lulu.com/shop/gongfarmers-local-282/2017-gongfarmers-almanac-volume-4/ebook/product-23456162.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
+## <http://www.lulu.com/shop/gongfarmers-local-282/2017-gongfarmers-almanac-volume-7/ebook/product-23457479.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <http://www.lulu.com/shop/matthew-finch/quick-primer-for-old-school-gaming/ebook/product-3159558.html>
 
 - `src/content/posts/translations/what-is-a-dungeon-crawl.mdx`
@@ -4521,10 +4545,22 @@
 
 - `src/content/posts/translations/ludusludorum-get-medieval-town.mdx`
 
+## <https://diyanddragons.blogspot.com/2019/03/5e-backgrounds-lifepaths-random.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
+## <https://diyanddragons.blogspot.com/2019/03/5e-backgrounds-what-do-they-ask-of-us.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <https://diyanddragons.blogspot.com/2019/04/your-life-is-forfeit.html>
 
 - `src/content/posts/translations/diy-and-dragons-alternatives-to-darkvision.mdx`
 - `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
+
+## <https://diyanddragons.blogspot.com/2019/05/crawl-thulhu.html>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
 ## <https://diyanddragons.blogspot.com/2020/08/xp-for-exploration-maps-monster.html>
 
@@ -4654,6 +4690,10 @@
 ## <https://dmdavid.com/tag/the-4-unwritten-rules-no-dungeon-master-should-break>
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
+
+## <https://dmdavid.com/tag/the-history-of-traps-in-dungeons-dragons>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
 ## <https://dmdavid.com/tag/the-one-dd-playtest-big-and-small-surprises-and-why-i-like-the-controversial-critical-hit-rule>
 
@@ -5920,6 +5960,10 @@
 
 - `src/content/posts/translations/patchworkpaladin-the-faction-turn.mdx`
 
+## <https://pelgranepress.com/2011/12/22/the-dracula-dossier>
+
+- `src/content/posts/translations/pelgrane-see-page-xx-improv-and-gumshoe-scenario-structure.mdx`
+
 ## <https://pelgranepress.com/2018/03/20/playing-to-lift-making-characters-shine>
 
 - `src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx`
@@ -5927,6 +5971,14 @@
 ## <https://pelgranepress.com/nights-black-agents>
 
 - `src/content/posts/translations/pelgrane-i-know-a-guy-integrating-player-generated-characters-into-adventures.mdx`
+
+## <https://pelgranepress.com/product/the-armitage-files>
+
+- `src/content/posts/translations/pelgrane-see-page-xx-improv-and-gumshoe-scenario-structure.mdx`
+
+## <https://pelgranepress.com/product/the-dracula-dossier-edom-files>
+
+- `src/content/posts/translations/pelgrane-see-page-xx-improv-and-gumshoe-scenario-structure.mdx`
 
 ## <https://pelgranepress.com/product/trail-of-cthulhu>
 
@@ -6945,6 +6997,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://tabletopbuilds.com/basic-build-series-paladin>
+
+- `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
+
 ## <https://tabletopbuilds.com/complete-guide-to-spell-scrolls>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
@@ -6961,16 +7017,13 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
-## <https://tabletopbuilds.com/healthy-paranoia>
-
-- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
-
 ## <https://tabletopbuilds.com/know-your-options-5e-variant-rules-guide>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://tabletopbuilds.com/optimized-feat-guide-for-dd-5e>
 
+- `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 - `src/content/posts/translations/tabletopbuilds-the-myth-of-party-roles.mdx`
 
@@ -6980,6 +7033,7 @@
 
 ## <https://tabletopbuilds.com/rest-casting-dnd-5e>
 
+- `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
 - `src/content/posts/translations/tabletopbuilds-the-myth-of-party-roles.mdx`
 
 ## <https://tabletopbuilds.com/spell-spotlight-find-familiar>
@@ -11895,6 +11949,10 @@
 
 - `src/content/posts/translations/dragon-cults.mdx`
 
+## <https://www.deviantart.com/decepticoin>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <https://www.deviantart.com/docwendigo/art/Dark-Ritual-358386909>
 
 - `src/content/posts/translations/flutesloot-building-a-necromancer-5e.mdx`
@@ -12533,6 +12591,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/monsters/mind-flayer>
+
+- `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
+
 ## <https://www.dndbeyond.com/monsters/moorbounder>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
@@ -12571,6 +12633,7 @@
 
 ## <https://www.dndbeyond.com/sources/basic-rules/combat>
 
+- `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
 ## <https://www.dndbeyond.com/sources/basic-rules/equipment>
@@ -12610,6 +12673,10 @@
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
 - `src/content/posts/translations/dmdavid-palace-silver-princess-story.mdx`
+
+## <https://www.drivethrurpg.com/browse/pub/12704/Discerning-Dhole-Productions>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
 ## <https://www.drivethrurpg.com/browse/pub/5797/Calidar-Publishing?affiliate_id=428743>
 
@@ -12806,6 +12873,10 @@
 - `src/content/posts/translations/tribality-artificer-class-part-six.mdx`
 - `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown-part-two.mdx`
 
+## <https://www.drivethrurpg.com/product/186498/Nowhere-City-Nights-DCC-RPG>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
+
 ## <https://www.drivethrurpg.com/product/194344/Apocalypse-World-2nd-Ed?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-standoffs-surprise.mdx`
@@ -12831,6 +12902,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
 - `src/content/posts/translations/alexandrian-ptolus-post-it-mapping.mdx`
+
+## <https://www.drivethrurpg.com/product/234617/Crawlthulhu-Issue-1>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
 ## <https://www.drivethrurpg.com/product/237544/The-Gardens-Of-Ynn>
 
@@ -12877,6 +12952,10 @@
 
 - `src/content/posts/translations/alexandrian-long-term-scenario-hooks.mdx`
 - `src/content/posts/translations/alexandrian-memorable-npcs.mdx`
+
+## <https://www.drivethrurpg.com/product/275220/Crawlthulhu-Issue-2>
+
+- `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
 ## <https://www.drivethrurpg.com/product/28306/ODD-Dungeons--Dragons-Original-Edition-0e?affiliate_id=81207>
 

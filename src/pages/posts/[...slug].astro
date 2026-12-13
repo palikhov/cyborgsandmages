@@ -1,4 +1,5 @@
 ---
+import { readFileSync } from "node:fs";
 import type { CollectionEntry } from "astro:content";
 import { isPlaceholder } from "~utils/indexing";
 import { getRoutablePosts } from "~utils/publicPosts";
@@ -16,7 +17,6 @@ import SeriesNavigation from "~components/SeriesNavigation.astro";
 import RelatedPosts from "~components/RelatedPosts.astro";
 import { createReadingGuides, type ReadingGuide } from "~utils/readingOrder";
 import { createRelatedPostLookup } from "~utils/relatedPosts";
-import tagRegistry from "../../../tag-system.md?raw";
 
 export async function getStaticPaths() {
 	const posts = await getRoutablePosts();
@@ -37,6 +37,8 @@ export async function getStaticPaths() {
 	const sources = Object.fromEntries(Object.entries(indexes).map(([path, text]) => [
 		path.slice("../../content/posts/".length, -".mdx".length), text
 	]));
+	// Astro can compile .md imports as components even with ?raw.
+	const tagRegistry = readFileSync("tag-system.md", "utf8");
 	const guides = createReadingGuides(listed, sources, tagRegistry);
 
 	return posts.map((post) => ({

@@ -53,7 +53,7 @@ $source = Get-Content -Raw -Encoding utf8 -LiteralPath $item.source | ConvertFro
 $work = node $batch prepare $id | ConvertFrom-Json
 if ($LASTEXITCODE -ne 0) { throw 'Проверь источник этой статьи' }
 $snapshot = $work.snapshot
-pnpm translation:terms select $snapshot
+pnpm.cmd translation:terms select $snapshot
 node $batch terms $id
 ```
 
@@ -89,12 +89,12 @@ node $batch terms $id
 
 ```powershell
 $manifest = Join-Path $work.cacheDir 'publication.json'
-pnpm translation:publish validate $manifest
-pnpm translation:publish preview $manifest
+pnpm.cmd translation:publish validate $manifest
+pnpm.cmd translation:publish preview $manifest
 # Только после фиксации результатов обеих проверок и перепроверки правок
-pnpm translation:publish apply $manifest
-pnpm translation:publish check $manifest
-pnpm translation:terms one $item.article $snapshot
+pnpm.cmd translation:publish apply $manifest
+pnpm.cmd translation:publish check $manifest
+pnpm.cmd translation:terms one $item.article $snapshot
 ```
 
 При изменениях повтори затронутые проверки. После сбоя между применением и проверкой сначала установи, что уже записано. Не повторяй применение вслепую. Сверь обе стороны ссылок и повторно проверь статьи, изменившиеся при добавлении следующих выпусков.

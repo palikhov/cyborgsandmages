@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 55 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 60 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -61,11 +61,11 @@
 | 53 | [7](results/7/report.md) | [Как играть в поддержку других](https://www.nordiclarp.org/2026/12/09/how-to-play-to-lift/) | Опубликовано | [MDX](../../src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx) |
 | 54 | [8](results/8/report.md) | [Метагейминг? Вообще-то…](https://gnomestew.com/metagaming-well-actually/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-metagaming-well-actually.mdx) |
 | 55 | [9](results/9/report.md) | [У меня есть секрет](https://gnomestew.com/i-have-a-secret/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-i-have-a-secret.mdx) |
-| 56 | 12 | [Здоровая паранойя в D&D](https://tabletopbuilds.com/healthy-paranoia/) | Ожидает | — |
-| 57 | 16 | [Как импровизировать внутри сценария GUMSHOE](https://pelgranepress.com/2018/01/03/see-page-xx-improv-and-gumshoe-scenario-structure/) | Ожидает | — |
-| 58 | 19 | [Кто будет разговаривать со свидетелем?](https://pelgranepress.com/2025/05/28/see-page-xx-who-does-the-talking/) | Ожидает | — |
-| 59 | 20 | [Расследования в Dungeon Crawl Classics](https://diyanddragons.blogspot.com/2019/06/investigations-in-dcc.html) | Ожидает | — |
-| 60 | 26 | [Конфликт как основа повторяющегося персонажа](https://gnomestew.com/the-conflict-rule-of-npc-design/) | Ожидает | — |
+| 56 | [12](results/12/report.md) | [Здоровая паранойя в D&D](https://tabletopbuilds.com/healthy-paranoia/) | Опубликовано | [MDX](../../src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx) |
+| 57 | [16](results/16/report.md) | [См. стр. XX. Импровизация и структура сценария в GUMSHOE](https://pelgranepress.com/2018/01/03/see-page-xx-improv-and-gumshoe-scenario-structure/) | Опубликовано | [MDX](../../src/content/posts/translations/pelgrane-see-page-xx-improv-and-gumshoe-scenario-structure.mdx) |
+| 58 | [19](results/19/report.md) | [См. стр. XX. Кто будет говорить?](https://pelgranepress.com/2025/05/28/see-page-xx-who-does-the-talking/) | Опубликовано | [MDX](../../src/content/posts/translations/pelgrane-see-page-xx-who-does-the-talking.mdx) |
+| 59 | [20](results/20/report.md) | [Расследования в DCC](https://diyanddragons.blogspot.com/2019/06/investigations-in-dcc.html) | Опубликовано | [MDX](../../src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx) |
+| 60 | [26](results/26/report.md) | [Правило конфликта при создании НИП](https://gnomestew.com/the-conflict-rule-of-npc-design/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-the-conflict-rule-of-npc-design.mdx) |
 | 61 | 28 | [Когда персонажи Мастера разговаривают друг с другом](https://gnomestew.com/when-npcs-speak-amongst-themselves/) | Ожидает | — |
 | 62 | 30 | [Чудовища, которые угрожают доверию](https://www.prismaticwasteland.com/blog/social-monsters) | Ожидает | — |
 | 63 | 32 | [Можно ли применять социальные способности к другим героям?](https://pelgranepress.com/2016/06/01/see-p-xx-using-interpersonal-abilities-on-other-gumshoe-pcs/) | Ожидает | — |

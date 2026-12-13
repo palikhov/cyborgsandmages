@@ -194,6 +194,7 @@
 - `Unknown`
 - `W. F. Smith`
 - `Wallace Cleaves`
+- `Walt Ciechanowski`
 - `Wayne E. Lee`
 - `Xaosseed`
 - `Мартин Кристофер`
@@ -359,6 +360,7 @@
 | `Unknown` | `Unknown` |
 | `W. F. Smith` | `W. F. Smith` |
 | `Wallace Cleaves` | `Wallace Cleaves` |
+| `Walt Ciechanowski` | `Walt Ciechanowski` |
 | `Wayne E. Lee` | `Wayne E. Lee` |
 | `Xaosseed` | `Xaosseed` |
 | `Yora` | `Мартин Кристофер` |
