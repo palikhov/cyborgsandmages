@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 50 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 52 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -56,8 +56,8 @@
 | 48 | [91](results/91/report.md) | [Дайте им штаб! Карты угроз для игроков](https://gnomestew.com/give-them-a-war-room-player-facing-threat-maps/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-give-them-a-war-room-player-facing-threat-maps.mdx) |
 | 49 | [96](results/96/report.md) | [Как далеко видно на гекс-карте?](https://blog.trilemma.com/2014/07/how-far-can-you-see-on-hex-map.html) | Опубликовано | [MDX](../../src/content/posts/translations/trilemma-how-far-can-you-see-on-hex-map.mdx) |
 | 50 | [98](results/98/report.md) | [Сто ориентиров в дикой местности и сто дорожных находок](https://blog.d4caltrops.com/2022/10/d100-wilderness-landmarks-d100-overland.html) | Опубликовано | [MDX](../../src/content/posts/translations/d4caltrops-wilderness-landmarks-and-overland-discoveries.mdx) |
-| 51 | 1 | [Советы игрокам из «Крепости на Пограничье» сегодня](https://gnomestew.com/b2-tips-to-the-players-revisited/) | Ожидает | — |
-| 52 | 5 | [Как создать героя для конкретной кампании D&D](https://slyflourish.com/building_great_dnd_characters.html) | Ожидает | — |
+| 51 | [1](results/1/report.md) | [Советы игрокам из B2 «Крепость на Пограничье» спустя годы](https://gnomestew.com/b2-tips-to-the-players-revisited/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-b2-tips-to-the-players-revisited.mdx) |
+| 52 | [5](results/5/report.md) | [Как создать отличного персонажа для D&D](https://slyflourish.com/building_great_dnd_characters.html) | Опубликовано | [MDX](../../src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx) |
 | 53 | 7 | [Как помочь другому игроку раскрыть роль](https://www.nordiclarp.org/2026/12/09/how-to-play-to-lift/) | Ожидает | — |
 | 54 | 8 | [Всегда ли мешает метагейминг?](https://gnomestew.com/metagaming-well-actually/) | Ожидает | — |
 | 55 | 9 | [У меня есть секрет](https://gnomestew.com/i-have-a-secret/) | Ожидает | — |

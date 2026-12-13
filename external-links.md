@@ -35,6 +35,10 @@
 
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 
+## <http://amzn.to/2AAyMYa>
+
+- `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
+
 ## <http://anydice.com/program/12e6>
 
 - `src/content/posts/translations/critical-hits-dd-advantage-vs-flat-bonuses.mdx`
@@ -4522,6 +4526,10 @@
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
 
+## <https://dmdavid.com/tag/10-ways-to-build-a-character-that-will-earn-the-love-of-your-party>
+
+- `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
+
 ## <https://dmdavid.com/tag/4-pop-culture-assumptions-that-dungeons-dragons-destroyed>
 
 - `src/content/posts/translations/dmdavid-most-important-gamer-after-gary.mdx`
@@ -6326,6 +6334,10 @@
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
+## <https://slyflourish.com/be_a_great_player.html>
+
+- `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
+
 ## <https://slyflourish.com/build_worlds_not_stories.html>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
@@ -6334,10 +6346,6 @@
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
-
-## <https://slyflourish.com/building_great_dnd_characters.html>
-
-- `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 
 ## <https://slyflourish.com/damage_pool.html>
 
@@ -6386,6 +6394,7 @@
 
 ## <https://slyflourish.com/integrating_characters.html>
 
+- `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 
 ## <https://slyflourish.com/lazy_5e_monster_building_resource_document.html>
@@ -6459,6 +6468,7 @@
 
 ## <https://slyflourish.com/returnofthelazydm/index.html>
 
+- `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://slyflourish.com/reusing_secrets_and_clues.html>
@@ -6504,6 +6514,10 @@
 ## <https://slyflourish.com/tweaking_attributes.html>
 
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+
+## <https://slyflourish.com/tying_characters_to_a_campaigns_theme.html>
+
+- `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 
 ## <https://slyflourish.com/tying_pcs_to_published_adventures.html>
 

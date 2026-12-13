@@ -129,6 +129,7 @@
 - `Jonathan Jacobs`
 - `Josh Storey`
 - `Joshua Macy`
+- `Katrine Wind`
 - `Keith Ammann`
 - `Kelly Pawlik`
 - `Kenneth Hodges`
@@ -285,6 +286,7 @@
 | `Jonathan Jacobs` | `Jonathan Jacobs` |
 | `Josh Storey` | `Josh Storey` |
 | `Joshua Macy` | `Joshua Macy` |
+| `Katrine Wind` | `Katrine Wind` |
 | `Justin Alexander` | `Alexandrian` |
 | `Roger Moore` | `Роджер Мур` |
 | `Keith Ammann` | `Keith Ammann` |
