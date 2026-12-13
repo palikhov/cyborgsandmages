@@ -2,6 +2,7 @@
 import { readFileSync } from "node:fs";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import { getPublicPosts } from "~utils/publicPosts";
+import { tagPath } from "~utils/tagPath";
 
 const tagRegistry = readFileSync("tag-system.md", "utf8");
 
@@ -66,7 +67,7 @@ const description = "Справочник тегов";
 					{tags.map((tag) => (
 						<li>
 							{counts.has(tag) ? <a
-								href={`/tags/${encodeURIComponent(tag)}`}
+								href={tagPath(tag)}
 								class="inline-flex items-baseline gap-2 rounded border border-brand-crimson px-2 py-0.5 hover:bg-brand-crimson hover:text-white">
 								{tag}
 								<span class="text-xs tabular-nums">{counts.get(tag)}</span>

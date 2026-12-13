@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import { getPublicPosts } from "~utils/publicPosts";
+import { tagPath, tagSegment } from "~utils/tagPath";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
 
@@ -14,8 +15,8 @@ export async function getStaticPaths() {
 			.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
 
 		return {
-			params: { tag },
-			props: { posts: filteredPosts, redirectTo: null as string | null }
+			params: { tag: tagSegment(tag) },
+			props: { tag, posts: filteredPosts, redirectTo: null as string | null }
 		};
 	});
 	const legacyTags = {
@@ -27,14 +28,13 @@ export async function getStaticPaths() {
 		.filter(([, tag]) => uniqueTags.includes(tag))
 		.map(([legacy, tag]) => ({
 			params: { tag: legacy },
-			props: { posts: [], redirectTo: `/tags/${encodeURIComponent(tag)}` }
+			props: { tag, posts: [], redirectTo: tagPath(tag) }
 		}))];
 }
 
 if (Astro.props.redirectTo) return Astro.redirect(Astro.props.redirectTo, 301);
 
-const { tag } = Astro.params;
-const { posts } = Astro.props;
+const { tag, posts } = Astro.props;
 
 const title = `Статьи с тэгом «${tag}»`;
 const description = `Статьи с тэгом «${tag}»`;

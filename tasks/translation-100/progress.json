@@ -520,8 +520,18 @@
     "report": "tasks/translation-100/results/5/report.md"
   },
   "7": {
+    "state": "done",
+    "editorial": {
+      "fidelity": "Сверены редакторское вступление, цитаты, шесть приёмов, советы организаторам, библиография, четыре игры и обе сноски. Play to Lift передано как «игра в поддержку других». Сохранена рекомендованная форма цитирования. В библиографии стоит When Larp Grows Up, на обложке PDF — As Larp Grows Up. Повторно сверены изменённые места.",
+      "proofreading": "Перечитан текст целиком. Уточнены формулировки о совместной игре, погружении, статусе персонажей, сигналах согласия и желания участвовать. Исправлены синтаксис и согласование в примерах.",
+      "independent": "Независимая сверка подтвердила полноту и контекстный перевод expertise и traits вне D&D. Уточнены пример с еретиком, заголовок о погружении и степень мастерства."
+    },
+    "technical": "Этапы validate, preview, apply и check прошли со снимком оригинала. Повторное применение не требует изменений. Проверка translation:terms one — замечаний: 0.",
+    "report": "tasks/translation-100/results/7/report.md"
+  },
+  "8": {
     "state": "working",
-    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-1LuZhC",
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-qjX2rV",
     "step": "translation"
   }
 }

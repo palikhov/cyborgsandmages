@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import { tagPath } from '~utils/tagPath';
 import type { CollectionEntry } from 'astro:content';
 import FormattedDate from '~components/FormattedDate.astro';
 import placeholder from '~assets/branding/placeholder.webp';
@@ -51,7 +52,7 @@ const { post } = Astro.props;
 			{
 				post.data.tags.sort().flatMap((tag) => (
 					<a
-						href={`/tags/${tag}`}
+						href={tagPath(tag)}
 						class="tag">
 						{tag}
 					</a>

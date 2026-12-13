@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 52 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 53 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -58,7 +58,7 @@
 | 50 | [98](results/98/report.md) | [Сто ориентиров в дикой местности и сто дорожных находок](https://blog.d4caltrops.com/2022/10/d100-wilderness-landmarks-d100-overland.html) | Опубликовано | [MDX](../../src/content/posts/translations/d4caltrops-wilderness-landmarks-and-overland-discoveries.mdx) |
 | 51 | [1](results/1/report.md) | [Советы игрокам из B2 «Крепость на Пограничье» спустя годы](https://gnomestew.com/b2-tips-to-the-players-revisited/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-b2-tips-to-the-players-revisited.mdx) |
 | 52 | [5](results/5/report.md) | [Как создать отличного персонажа для D&D](https://slyflourish.com/building_great_dnd_characters.html) | Опубликовано | [MDX](../../src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx) |
-| 53 | 7 | [Как помочь другому игроку раскрыть роль](https://www.nordiclarp.org/2026/12/09/how-to-play-to-lift/) | Ожидает | — |
+| 53 | [7](results/7/report.md) | [Как играть в поддержку других](https://www.nordiclarp.org/2026/12/09/how-to-play-to-lift/) | Опубликовано | [MDX](../../src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx) |
 | 54 | 8 | [Всегда ли мешает метагейминг?](https://gnomestew.com/metagaming-well-actually/) | Ожидает | — |
 | 55 | 9 | [У меня есть секрет](https://gnomestew.com/i-have-a-secret/) | Ожидает | — |
 | 56 | 12 | [Здоровая паранойя в D&D](https://tabletopbuilds.com/healthy-paranoia/) | Ожидает | — |

@@ -1,0 +1,3057 @@
+{
+  "skill": "$translate-publish-article",
+  "category": "forgotten-realms",
+  "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+  "author": "Ed Greenwood",
+  "items": [
+    {
+      "id": "129635361",
+      "series": "lost",
+      "number": 1,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-1/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/as-promised-129635361",
+      "title": "Lost Lore of the Realms #1",
+      "postTitle": "As Promised: Realmslore!",
+      "date": "2025-05-22",
+      "sha256": "a511f9ebff7b87da3e9c61a8a6fd3a42c723537679e1f959715155e89bf58fbc",
+      "words": 1571,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-1.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms1.doc",
+          "bytes": 40960,
+          "sha256": "d9b7a3ed49661d28293b022fa4e78fc8c9084907736bcfa3af42c3603322a18c"
+        }
+      ],
+      "supplements": [
+        {
+          "title": "Little Lore #7",
+          "sourceUrl": "https://www.patreon.com/EdGreenwood/posts/little-lore-7-147784497",
+          "file": "little-lore-7.txt",
+          "date": "2026-01-09",
+          "sha256": "75d39d33679fd5377b656362ab0cbcd8e45435df359423ed789d60091f2388df"
+        }
+      ],
+      "position": 1
+    },
+    {
+      "id": "129694659",
+      "series": "lost",
+      "number": 2,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-2/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/more-realmslore-129694659",
+      "title": "Lost Lore of the Realms #2",
+      "postTitle": "More Realmslore!",
+      "date": "2025-05-23",
+      "sha256": "13ccca08b0fd767c925cb66b6fd443def9245b4d0064a021600d6a6cae69336c",
+      "words": 1414,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-2.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms2.doc",
+          "bytes": 39936,
+          "sha256": "a2260aaaaea28c44f9dd48fe83ea519a8f1602653270c740967e67c40a1cc96f"
+        }
+      ],
+      "position": 2
+    },
+    {
+      "id": "129937492",
+      "series": "lost",
+      "number": 3,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-3/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/as-promised-yet-129937492",
+      "title": "Lost Lore of the Realms #3",
+      "postTitle": "As Promised, yet more Realmslore!",
+      "date": "2025-05-26",
+      "sha256": "f9eaf9cce6df80145c84e37a038764cdb3c2f46f02affceb06d58928f3cab800",
+      "words": 1981,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-3.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms3.doc",
+          "bytes": 43008,
+          "sha256": "ab88c0f7fc903f3d7f474acb17510e5d75853d69f3f96099062c81bcb1ea8971"
+        }
+      ],
+      "position": 3
+    },
+    {
+      "id": "130550543",
+      "series": "lost",
+      "number": 4,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-4/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-4-130550543",
+      "title": "Lost Lore of the Realms #4",
+      "postTitle": "LOST LORE OF THE REALMS #4",
+      "date": "2025-06-03",
+      "sha256": "440ca3916e87645c94a5954195989e4b8068547d2c2d19f3724b0084884b4b6e",
+      "words": 1564,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-4.mdx",
+      "attachments": [],
+      "position": 4
+    },
+    {
+      "id": "131597406",
+      "series": "lost",
+      "number": 6,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-6/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/behold-more-131597406",
+      "title": "Lost Lore of the Realms #6",
+      "postTitle": "Behold, More Realmslore!",
+      "date": "2025-06-16",
+      "sha256": "8a2d90f428b108a5967a06a5a265272a343c1bfaf54e72dcf3da6fe16df8f1f2",
+      "words": 1795,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-6.mdx",
+      "attachments": [],
+      "position": 5
+    },
+    {
+      "id": "132124510",
+      "series": "lost",
+      "number": 7,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-7/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-7-132124510",
+      "title": "Lost Lore of the Realms #7",
+      "postTitle": "LOST LORE OF THE REALMS #7",
+      "date": "2025-06-23",
+      "sha256": "5bb600acd337bc6130ee672c62cce62ebccfa3afd3f72f0a94b9d792f653d5ad",
+      "words": 1549,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-7.mdx",
+      "attachments": [],
+      "position": 6
+    },
+    {
+      "id": "132892881",
+      "series": "lost",
+      "number": 8,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-8/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-8-132892881",
+      "title": "Lost Lore of the Realms #8",
+      "postTitle": "LOST LORE OF THE REALMS #8",
+      "date": "2025-06-30",
+      "sha256": "83acdda496d7340b16192db3a8b1c14f9710e2450acf1cf2ae207b1330d45b9f",
+      "words": 1937,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-8.mdx",
+      "attachments": [],
+      "position": 7
+    },
+    {
+      "id": "138986992",
+      "series": "lost",
+      "number": 19,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-19/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-19-138986992",
+      "title": "Lost Lore of the Realms #19",
+      "postTitle": "LOST LORE OF THE REALMS #19",
+      "date": "2025-09-16",
+      "sha256": "3382e147b98715eed3e23771a320446513317bbf9290c3b2b1a06c4c7235f156",
+      "words": 1865,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-19.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms19.doc",
+          "bytes": 40960,
+          "sha256": "0ecf1fbfbe69c1470bc9052af209787038403cac287706feb164c1a62596d82b"
+        }
+      ],
+      "position": 8
+    },
+    {
+      "id": "168227245",
+      "series": "lost",
+      "number": 69,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-69/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-69-168227245",
+      "title": "Lost Lore of the Realms #69",
+      "postTitle": "LOST LORE OF THE REALMS #69",
+      "date": "2026-08-31",
+      "sha256": "ba359791a7dc76830af2a3887bf714bf7f3b085e03615e75059153652c81b93e",
+      "words": 1858,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-69.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms69.docx",
+          "bytes": 21618,
+          "sha256": "ccf9e73450dfe034998e859de7dcda15ebf782d88915abce357ecdd85924ca62"
+        }
+      ],
+      "position": 9
+    },
+    {
+      "id": "168888535",
+      "series": "lost",
+      "number": 70,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-70/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-70-168888535",
+      "title": "Lost Lore of the Realms #70",
+      "postTitle": "LOST LORE OF THE REALMS #70",
+      "date": "2026-09-07",
+      "sha256": "ec991959f4d73317c58a2f0807ebe68765f0a470023b3e692d3e9dd8e38f4d3c",
+      "words": 1855,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-70.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms70.docx",
+          "bytes": 21383,
+          "sha256": "b0849655deed0d54641223d18f9a44f7851cf6d15cb7ea6bfe941ae6a9057a80"
+        }
+      ],
+      "position": 10
+    },
+    {
+      "id": "169485471",
+      "series": "lost",
+      "number": 71,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-71/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-71-169485471",
+      "title": "Lost Lore of the Realms #71",
+      "postTitle": "LOST LORE OF THE REALMS #71",
+      "date": "2026-09-14",
+      "sha256": "375ecac139fec3c7714c3aa3c1670027caf03ec10e84741bf47fbd183d082832",
+      "words": 1862,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-71.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms71.docx",
+          "bytes": 23455,
+          "sha256": "40eadcbdf6050e556337132b31a55d3562437193fa55e402e0a33c8fe21b916c"
+        }
+      ],
+      "position": 11
+    },
+    {
+      "id": "176843943",
+      "series": "lost",
+      "number": 79,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-79/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-79-176843943",
+      "title": "Lost Lore of the Realms #79",
+      "postTitle": "LOST LORE OF THE REALMS #79",
+      "date": "2026-11-30",
+      "sha256": "1fb1cd315b6daff70b444d0cf072ef3f4d30200fce6e09230d623cdeb63201b3",
+      "words": 2194,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-79.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms79.docx",
+          "bytes": 22015,
+          "sha256": "6bada0518d716ac0475249129fafcb9501369f6768b8597c1f797cfcd07caab9"
+        }
+      ],
+      "position": 12
+    },
+    {
+      "id": "176199286",
+      "series": "lost",
+      "number": 80,
+      "source": "originals/ed-greenwood-lost-lore-of-the-realms-80/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lost-lore-of-80-176199286",
+      "title": "Lost Lore of the Realms #80",
+      "postTitle": "LOST LORE OF THE REALMS #80",
+      "date": "2026-11-24",
+      "sha256": "1dac144a6d834e52dbe0f0cb9208a9a9755e6041a94e9304b0ebcdff80acb9fa",
+      "words": 1955,
+      "article": "src/content/posts/forgotten-realms/lost-lore-of-the-realms-80.mdx",
+      "attachments": [
+        {
+          "file": "LostLoreOfTheRealms80.docx",
+          "bytes": 22868,
+          "sha256": "e352b0b8f8dd6fdd95dddefcb2444c8da443edab4c84b8a31bf574c5e0be2f94"
+        }
+      ],
+      "position": 13
+    },
+    {
+      "id": "144920397",
+      "series": "little",
+      "number": 1,
+      "source": "originals/ed-greenwood-little-lore-1/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-144920397",
+      "title": "Little Lore #1",
+      "postTitle": "A LITTLE LORE",
+      "date": "2025-12-02",
+      "sha256": "e5606b520e9b4cfc3f93a116f7b32c337f50f22075e13f882e3506932e72678a",
+      "words": 86,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-1.mdx",
+      "attachments": [],
+      "position": 14
+    },
+    {
+      "id": "146156269",
+      "series": "little",
+      "number": 4,
+      "source": "originals/ed-greenwood-little-lore-4/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-4-146156269",
+      "title": "Little Lore #4",
+      "postTitle": "LITTLE LORE #4",
+      "date": "2025-12-18",
+      "sha256": "b964b615cb3dc5ac8f0c43c0d081199a2ccd7a5940fcf7d9b18c967455bbd3f4",
+      "words": 252,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-4.mdx",
+      "attachments": [],
+      "position": 15
+    },
+    {
+      "id": "146450368",
+      "series": "little",
+      "number": 5,
+      "source": "originals/ed-greenwood-little-lore-5/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-5-146450368",
+      "title": "Little Lore #5",
+      "postTitle": "LITTLE LORE #5",
+      "date": "2025-12-22",
+      "sha256": "3f6140b99d8ded0115b6d9f958daf3559ce342bf98695216775dc1d10941e106",
+      "words": 137,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-5.mdx",
+      "attachments": [],
+      "position": 16
+    },
+    {
+      "id": "148037677",
+      "series": "little",
+      "number": 8,
+      "source": "originals/ed-greenwood-little-lore-8/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-8-148037677",
+      "title": "Little Lore #8",
+      "postTitle": "LITTLE LORE #8",
+      "date": "2026-01-12",
+      "sha256": "5de32a77a4f873e72c36388f44f758e759f119fdf403e2a99a479853650fa02b",
+      "words": 213,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-8.mdx",
+      "attachments": [],
+      "position": 17
+    },
+    {
+      "id": "148626567",
+      "series": "little",
+      "number": 9,
+      "source": "originals/ed-greenwood-little-lore-9/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-9-148626567",
+      "title": "Little Lore #9",
+      "postTitle": "LITTLE LORE #9",
+      "date": "2026-01-19",
+      "sha256": "99d93b20353b67f7d53f992a2ab0e1a7923b0d7475717df253df011ae6af1a66",
+      "words": 82,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-9.mdx",
+      "attachments": [],
+      "position": 18
+    },
+    {
+      "id": "149182344",
+      "series": "little",
+      "number": 10,
+      "source": "originals/ed-greenwood-little-lore-10/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-10-149182344",
+      "title": "Little Lore #10",
+      "postTitle": "LITTLE LORE #10",
+      "date": "2026-01-26",
+      "sha256": "733713755bcdb37508cb9bf3938048c20982377cadac4a0850ef28730e629a47",
+      "words": 88,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-10.mdx",
+      "attachments": [],
+      "position": 19
+    },
+    {
+      "id": "149804090",
+      "series": "little",
+      "number": 11,
+      "source": "originals/ed-greenwood-little-lore-11/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-11-149804090",
+      "title": "Little Lore #11",
+      "postTitle": "LITTLE LORE #11",
+      "date": "2026-02-03",
+      "sha256": "68d48ec74e3a18b83e11338e2b195c9e0cb0863b9b599c7173394b38fc185c38",
+      "words": 47,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-11.mdx",
+      "attachments": [],
+      "position": 20
+    },
+    {
+      "id": "150325619",
+      "series": "little",
+      "number": 12,
+      "source": "originals/ed-greenwood-little-lore-12/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-12-150325619",
+      "title": "Little Lore #12",
+      "postTitle": "LITTLE LORE #12",
+      "date": "2026-02-09",
+      "sha256": "70aa3292a272dd759b06c366f92c02e7cdb4977b6027515bdc2ba1c1d2c1b739",
+      "words": 110,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-12.mdx",
+      "attachments": [],
+      "position": 21
+    },
+    {
+      "id": "150800458",
+      "series": "little",
+      "number": 13,
+      "source": "originals/ed-greenwood-little-lore-13/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-13-150800458",
+      "title": "Little Lore #13",
+      "postTitle": "LITTLE LORE #13",
+      "date": "2026-02-15",
+      "sha256": "4933c162ead68b4c7d885e00a234a107cc9625129a322682e464a913144bd78c",
+      "words": 51,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-13.mdx",
+      "attachments": [],
+      "position": 22
+    },
+    {
+      "id": "151468521",
+      "series": "little",
+      "number": 14,
+      "source": "originals/ed-greenwood-little-lore-14/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-14-151468521",
+      "title": "Little Lore #14",
+      "postTitle": "LITTLE LORE #14",
+      "date": "2026-02-23",
+      "sha256": "bdeaa4c8aace313aa1717b514b103b3c6f5294e9250c57b004f31c6a2d33d104",
+      "words": 173,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-14.mdx",
+      "attachments": [],
+      "position": 23
+    },
+    {
+      "id": "152076927",
+      "series": "little",
+      "number": 15,
+      "source": "originals/ed-greenwood-little-lore-15/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-15-152076927",
+      "title": "Little Lore #15",
+      "postTitle": "LITTLE LORE #15",
+      "date": "2026-03-02",
+      "sha256": "b86ed098274df57dbef58d86d7b6209db43751dcc6b57727988a96dc719bef40",
+      "words": 56,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-15.mdx",
+      "attachments": [],
+      "position": 24
+    },
+    {
+      "id": "152634235",
+      "series": "little",
+      "number": 16,
+      "source": "originals/ed-greenwood-little-lore-16/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-16-152634235",
+      "title": "Little Lore #16",
+      "postTitle": "LITTLE LORE #16",
+      "date": "2026-03-09",
+      "sha256": "b4b6482d1ff598c84a79ee5b2771997ef4d8783301d8fc405c1ef7e0613d9a3d",
+      "words": 176,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-16.mdx",
+      "attachments": [],
+      "position": 25
+    },
+    {
+      "id": "153102873",
+      "series": "little",
+      "number": 17,
+      "source": "originals/ed-greenwood-little-lore-17/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-17-153102873",
+      "title": "Little Lore #17",
+      "postTitle": "LITTLE LORE #17",
+      "date": "2026-03-15",
+      "sha256": "e3ca065fad5d9be0cfefdfc9aec2f320b4400cd56aa82a317b3f6680f2b7b3ca",
+      "words": 54,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-17.mdx",
+      "attachments": [],
+      "position": 26
+    },
+    {
+      "id": "153176936",
+      "series": "little",
+      "number": 18,
+      "source": "originals/ed-greenwood-little-lore-18/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-18-153176936",
+      "title": "Little Lore #18",
+      "postTitle": "LITTLE LORE #18",
+      "date": "2026-03-16",
+      "sha256": "52304e719bba958c84cd06fc54423a0aa814078b534a03e6251ed3c688dfd34f",
+      "words": 105,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-18.mdx",
+      "attachments": [],
+      "position": 27
+    },
+    {
+      "id": "154347022",
+      "series": "little",
+      "number": 19,
+      "source": "originals/ed-greenwood-little-lore-19/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-19-154347022",
+      "title": "Little Lore #19",
+      "postTitle": "LITTLE LORE #19",
+      "date": "2026-03-30",
+      "sha256": "01f6b859bf862e99fa86cff4d3eb89ad38534089e839815356f844f29e52300d",
+      "words": 192,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-19.mdx",
+      "attachments": [],
+      "position": 28
+    },
+    {
+      "id": "154923628",
+      "series": "little",
+      "number": 20,
+      "source": "originals/ed-greenwood-little-lore-20/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-20-154923628",
+      "title": "Little Lore #20",
+      "postTitle": "LITTLE LORE #20",
+      "date": "2026-04-06",
+      "sha256": "323f249f3f1bb02cf7055d88385394e34f5c60d45e4fef4e9dd6523e0bc2c17e",
+      "words": 72,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-20.mdx",
+      "attachments": [],
+      "position": 29
+    },
+    {
+      "id": "155524484",
+      "series": "little",
+      "number": 21,
+      "source": "originals/ed-greenwood-little-lore-21/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-21-155524484",
+      "title": "Little Lore #21",
+      "postTitle": "LITTLE LORE #21",
+      "date": "2026-04-13",
+      "sha256": "601ddeef34e85fa5711e72de21c0852f2ee0c66a5ef5b9aeda8d885f2a9483e4",
+      "words": 70,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-21.mdx",
+      "attachments": [],
+      "position": 30
+    },
+    {
+      "id": "156105059",
+      "series": "little",
+      "number": 22,
+      "source": "originals/ed-greenwood-little-lore-22/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-22-156105059",
+      "title": "Little Lore #22",
+      "postTitle": "LITTLE LORE #22",
+      "date": "2026-04-20",
+      "sha256": "aedc0cb2ff25f26057365284d98c456b8703c0c0a65a290c67ecddb06c1ccc08",
+      "words": 145,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-22.mdx",
+      "attachments": [],
+      "position": 31
+    },
+    {
+      "id": "156680358",
+      "series": "little",
+      "number": 23,
+      "source": "originals/ed-greenwood-little-lore-23/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-23-156680358",
+      "title": "Little Lore #23",
+      "postTitle": "LITTLE LORE #23",
+      "date": "2026-04-27",
+      "sha256": "3c3f3e9d81b279f7b898e05ae692ebaafdd3aa9d0281d8e8d196eb308470de7f",
+      "words": 78,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-23.mdx",
+      "attachments": [],
+      "position": 32
+    },
+    {
+      "id": "157346151",
+      "series": "little",
+      "number": 24,
+      "source": "originals/ed-greenwood-little-lore-24/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-24-157346151",
+      "title": "Little Lore #24",
+      "postTitle": "LITTLE LORE #24",
+      "date": "2026-05-04",
+      "sha256": "081d1297bef54e7df4fe3da1ac36d4fb3fbf91a889818938c58e3bd3ff19f04e",
+      "words": 91,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-24.mdx",
+      "attachments": [],
+      "position": 33
+    },
+    {
+      "id": "157972236",
+      "series": "little",
+      "number": 25,
+      "source": "originals/ed-greenwood-little-lore-25/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-25-157972236",
+      "title": "Little Lore #25",
+      "postTitle": "LITTLE LORE #25",
+      "date": "2026-05-11",
+      "sha256": "f74fe58b917d76286610c17558571758efbf9e9277477970f6a1d79985f9123d",
+      "words": 97,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-25.mdx",
+      "attachments": [],
+      "position": 34
+    },
+    {
+      "id": "158553856",
+      "series": "little",
+      "number": 26,
+      "source": "originals/ed-greenwood-little-lore-26/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-26-158553856",
+      "title": "Little Lore #26",
+      "postTitle": "LITTLE LORE #26",
+      "date": "2026-05-18",
+      "sha256": "ffac81c1ffe815f6e06bb9da059d2886c1d90b3cc1a399f3f61ebf1b33a96069",
+      "words": 146,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-26.mdx",
+      "attachments": [],
+      "position": 35
+    },
+    {
+      "id": "159235198",
+      "series": "little",
+      "number": 27,
+      "source": "originals/ed-greenwood-little-lore-27/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-27-159235198",
+      "title": "Little Lore #27",
+      "postTitle": "LITTLE LORE #27",
+      "date": "2026-05-26",
+      "sha256": "d1311f41e84ca090d6509bd58732eb8b7d22ef891aa39d6ffa4d74adf2c0888f",
+      "words": 223,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-27.mdx",
+      "attachments": [],
+      "position": 36
+    },
+    {
+      "id": "159856219",
+      "series": "little",
+      "number": 28,
+      "source": "originals/ed-greenwood-little-lore-28/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-28-159856219",
+      "title": "Little Lore #28",
+      "postTitle": "LITTLE LORE #28",
+      "date": "2026-06-01",
+      "sha256": "7fbcbdde0c994885b66e9495232aebec71d69eeb0bb65bdeb6908e0301ee0cef",
+      "words": 76,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-28.mdx",
+      "attachments": [],
+      "position": 37
+    },
+    {
+      "id": "160523742",
+      "series": "little",
+      "number": 29,
+      "source": "originals/ed-greenwood-little-lore-29/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-29-160523742",
+      "title": "Little Lore #29",
+      "postTitle": "LITTLE LORE #29",
+      "date": "2026-06-08",
+      "sha256": "0dcb008cc604ce2b064ab6f31c570607866496a2b042aad4e21c5851f58bc221",
+      "words": 95,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-29.mdx",
+      "attachments": [],
+      "position": 38
+    },
+    {
+      "id": "161165477",
+      "series": "little",
+      "number": 30,
+      "source": "originals/ed-greenwood-little-lore-30/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-30-161165477",
+      "title": "Little Lore #30",
+      "postTitle": "LITTLE LORE #30",
+      "date": "2026-06-15",
+      "sha256": "5fb8f012944e9f78dba761b051b4576141a0b9e7f6678e914869aaf79ad93948",
+      "words": 129,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-30.mdx",
+      "attachments": [],
+      "position": 39
+    },
+    {
+      "id": "161771156",
+      "series": "little",
+      "number": 31,
+      "source": "originals/ed-greenwood-little-lore-31/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-31-161771156",
+      "title": "Little Lore #31",
+      "postTitle": "LITTLE LORE #31",
+      "date": "2026-06-22",
+      "sha256": "7a92caafe2677026417eea2b6ed5aeb9458652540b51ac41e88c7977b489d78a",
+      "words": 207,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-31.mdx",
+      "attachments": [],
+      "position": 40
+    },
+    {
+      "id": "162409148",
+      "series": "little",
+      "number": 32,
+      "source": "originals/ed-greenwood-little-lore-32/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-32-162409148",
+      "title": "Little Lore #32",
+      "postTitle": "LITTLE LORE #32",
+      "date": "2026-06-29",
+      "sha256": "a92ee4ce14b7dd0b7256470fff917cd9b1fef6084093fbdc9f30a2ae7183bdb3",
+      "words": 155,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-32.mdx",
+      "attachments": [],
+      "position": 41
+    },
+    {
+      "id": "163029022",
+      "series": "little",
+      "number": 33,
+      "source": "originals/ed-greenwood-little-lore-33/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-33-163029022",
+      "title": "Little Lore #33",
+      "postTitle": "LITTLE LORE #33",
+      "date": "2026-07-06",
+      "sha256": "9eaa0e4a72ed3e0dc8f5a4cc19f6b90636002626e7557da2a574ba1cd9e7358b",
+      "words": 382,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-33.mdx",
+      "attachments": [],
+      "position": 42
+    },
+    {
+      "id": "163673623",
+      "series": "little",
+      "number": 34,
+      "source": "originals/ed-greenwood-little-lore-34/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-34-163673623",
+      "title": "Little Lore #34",
+      "postTitle": "LITTLE LORE #34",
+      "date": "2026-07-13",
+      "sha256": "6f423d77c71fcb61bdb139dfb1bb6f13d916a08d3ee4108aacb09a255afaff98",
+      "words": 150,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-34.mdx",
+      "attachments": [],
+      "position": 43
+    },
+    {
+      "id": "164498250",
+      "series": "little",
+      "number": 35,
+      "source": "originals/ed-greenwood-little-lore-35/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-35-164498250",
+      "title": "Little Lore #35",
+      "postTitle": "LITTLE LORE #35",
+      "date": "2026-07-22",
+      "sha256": "d50bb15c64e600daad729761bedd0a603eea96c7f514398dfa5f9311409177d5",
+      "words": 396,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-35.mdx",
+      "attachments": [],
+      "position": 44
+    },
+    {
+      "id": "164955415",
+      "series": "little",
+      "number": 36,
+      "source": "originals/ed-greenwood-little-lore-36/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-36-164955415",
+      "title": "Little Lore #36",
+      "postTitle": "LITTLE LORE #36",
+      "date": "2026-07-27",
+      "sha256": "0f375f5912535011364bea52a9ed82ca7f503c7c718bda15df3717684b3bbbde",
+      "words": 307,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-36.mdx",
+      "attachments": [],
+      "position": 45
+    },
+    {
+      "id": "165704959",
+      "series": "little",
+      "number": 37,
+      "source": "originals/ed-greenwood-little-lore-37/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-37-165704959",
+      "title": "Little Lore #37",
+      "postTitle": "LITTLE LORE #37",
+      "date": "2026-08-04",
+      "sha256": "a67e591d13217d43609275ab60194086cb776658a2a82f5ebecd2c4d1d36dd4b",
+      "words": 249,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-37.mdx",
+      "attachments": [],
+      "position": 46
+    },
+    {
+      "id": "166142456",
+      "series": "little",
+      "number": 38,
+      "source": "originals/ed-greenwood-little-lore-38/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-38-166142456",
+      "title": "Little Lore #38",
+      "postTitle": "LITTLE LORE #38",
+      "date": "2026-08-08",
+      "sha256": "25a2637a340a01274d692729f8a373ec4423c1f8fb83062ed2295bf52553bc24",
+      "words": 95,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-38.mdx",
+      "attachments": [],
+      "position": 47
+    },
+    {
+      "id": "166944837",
+      "series": "little",
+      "number": 39,
+      "source": "originals/ed-greenwood-little-lore-39/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-39-166944837",
+      "title": "Little Lore #39",
+      "postTitle": "LITTLE LORE #39",
+      "date": "2026-08-17",
+      "sha256": "40db272829bc664543b4b5656dfaacb6078b65f27e75636d6812e2a83a21ba2c",
+      "words": 40,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-39.mdx",
+      "attachments": [],
+      "position": 48
+    },
+    {
+      "id": "167589177",
+      "series": "little",
+      "number": 40,
+      "source": "originals/ed-greenwood-little-lore-40/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-40-167589177",
+      "title": "Little Lore #40",
+      "postTitle": "LITTLE LORE #40",
+      "date": "2026-08-25",
+      "sha256": "1586b8c8a568c8fd2c0a63a4076efb94ad5d971cb181ff0eb0c014e905b82e37",
+      "words": 191,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-40.mdx",
+      "attachments": [],
+      "position": 49
+    },
+    {
+      "id": "168229106",
+      "series": "little",
+      "number": 41,
+      "source": "originals/ed-greenwood-little-lore-41/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-41-168229106",
+      "title": "Little Lore #41",
+      "postTitle": "LITTLE LORE #41",
+      "date": "2026-08-31",
+      "sha256": "d226b1dc05dc6d53044225372e8349485c2e5525a605fee44dab68fc5d16cde2",
+      "words": 115,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-41.mdx",
+      "attachments": [],
+      "position": 50
+    },
+    {
+      "id": "168889752",
+      "series": "little",
+      "number": 42,
+      "source": "originals/ed-greenwood-little-lore-42/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-42-168889752",
+      "title": "Little Lore #42",
+      "postTitle": "LITTLE LORE #42",
+      "date": "2026-09-07",
+      "sha256": "8c6e18b3077cfcb045db4377adbcb8f296bd2e018d78782521afe025382b9523",
+      "words": 57,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-42.mdx",
+      "attachments": [],
+      "position": 51
+    },
+    {
+      "id": "169486415",
+      "series": "little",
+      "number": 43,
+      "source": "originals/ed-greenwood-little-lore-43/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-43-169486415",
+      "title": "Little Lore #43",
+      "postTitle": "LITTLE LORE #43",
+      "date": "2026-09-14",
+      "sha256": "da844f76d5f792bf3dacb5233d7cbedced76f8cfb05d351a58135bf60745a3c6",
+      "words": 142,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-43.mdx",
+      "attachments": [],
+      "position": 52
+    },
+    {
+      "id": "170180741",
+      "series": "little",
+      "number": 44,
+      "source": "originals/ed-greenwood-little-lore-44/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-44-170180741",
+      "title": "Little Lore #44",
+      "postTitle": "LITTLE LORE #44",
+      "date": "2026-09-21",
+      "sha256": "795594bf46a5d8edbae1da3160b2a5861a9ef0d672b11ef24022f491974709da",
+      "words": 81,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-44.mdx",
+      "attachments": [],
+      "position": 53
+    },
+    {
+      "id": "170848486",
+      "series": "little",
+      "number": 45,
+      "source": "originals/ed-greenwood-little-lore-45/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-45-170848486",
+      "title": "Little Lore #45",
+      "postTitle": "LITTLE LORE #45",
+      "date": "2026-09-29",
+      "sha256": "817f685d2de65bb4f55fffa2d07cc809868db6214c8078a64f200bce210971e4",
+      "words": 110,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-45.mdx",
+      "attachments": [],
+      "position": 54
+    },
+    {
+      "id": "173122047",
+      "series": "little",
+      "number": 46,
+      "source": "originals/ed-greenwood-little-lore-46/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-46-173122047",
+      "title": "Little Lore #46",
+      "postTitle": "LITTLE LORE #46",
+      "date": "2026-10-22",
+      "sha256": "92b85484fb72b139dab8344f604d869261846a7dc8339b150b35be9679601f7f",
+      "words": 114,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-46.mdx",
+      "attachments": [],
+      "position": 55
+    },
+    {
+      "id": "173185312",
+      "series": "little",
+      "number": 47,
+      "source": "originals/ed-greenwood-little-lore-47/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-47-173185312",
+      "title": "Little Lore #47",
+      "postTitle": "LITTLE LORE #47",
+      "date": "2026-10-23",
+      "sha256": "5cf333277216576f9cd7e9b0867372ebf6405dd17dafbbc11b6115eda3135db4",
+      "words": 129,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-47.mdx",
+      "attachments": [],
+      "position": 56
+    },
+    {
+      "id": "173499430",
+      "series": "little",
+      "number": 48,
+      "source": "originals/ed-greenwood-little-lore-48/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-48-173499430",
+      "title": "Little Lore #48",
+      "postTitle": "LITTLE LORE #48",
+      "date": "2026-10-27",
+      "sha256": "8c9b0aa01504d343b8d321ef64923cfbf36d6ddac168f75e512bd54bc05d2bfb",
+      "words": 92,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-48.mdx",
+      "attachments": [],
+      "position": 57
+    },
+    {
+      "id": "174835506",
+      "series": "little",
+      "number": 49,
+      "source": "originals/ed-greenwood-little-lore-49/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-49-174835506",
+      "title": "Little Lore #49",
+      "postTitle": "LITTLE LORE #49",
+      "date": "2026-11-09",
+      "sha256": "07fcdaf993482603380a51cf51802c63a2931d92159af57cd238766e5ab62d3a",
+      "words": 71,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-49.mdx",
+      "attachments": [],
+      "position": 58
+    },
+    {
+      "id": "175519029",
+      "series": "little",
+      "number": 50,
+      "source": "originals/ed-greenwood-little-lore-50/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-50-175519029",
+      "title": "Little Lore #50",
+      "postTitle": "LITTLE LORE #50",
+      "date": "2026-11-16",
+      "sha256": "74e6c50d879883975b81814177b99bfc89394458af55f1e8f75e93f1718a2f76",
+      "words": 142,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-50.mdx",
+      "attachments": [],
+      "position": 59
+    },
+    {
+      "id": "176200184",
+      "series": "little",
+      "number": 51,
+      "source": "originals/ed-greenwood-little-lore-51/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-51-176200184",
+      "title": "Little Lore #51",
+      "postTitle": "LITTLE LORE #51",
+      "date": "2026-11-24",
+      "sha256": "4390ae07539da10c7f2f6f7f51bbae96150f7184f47ae8af33339b8c9592b0e1",
+      "words": 83,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-51.mdx",
+      "attachments": [],
+      "position": 60
+    },
+    {
+      "id": "176848827",
+      "series": "little",
+      "number": 52,
+      "source": "originals/ed-greenwood-little-lore-52/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-52-176848827",
+      "title": "Little Lore #52",
+      "postTitle": "LITTLE LORE #52",
+      "date": "2026-11-30",
+      "sha256": "84d7a41f2d2fe3bf8222f02e7ca630b25b1f0cf04dd716fd832c72b0f4363a5e",
+      "words": 96,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-52.mdx",
+      "attachments": [],
+      "position": 61
+    },
+    {
+      "id": "177496934",
+      "series": "little",
+      "number": 53,
+      "source": "originals/ed-greenwood-little-lore-53/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/little-lore-53-177496934",
+      "title": "Little Lore #53",
+      "postTitle": "LITTLE LORE #53",
+      "date": "2026-12-07",
+      "sha256": "22f207c117fdbb0dd316d76b78e9b44941352635e1cfeae80dcff40d1cf30115",
+      "words": 192,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-little-lore-53.mdx",
+      "attachments": [],
+      "position": 62
+    },
+    {
+      "id": "78325068",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-weirdnesses-of-waterdeep/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/weirdnesses-of-78325068",
+      "title": "WEIRDNESSES OF WATERDEEP",
+      "postTitle": "WEIRDNESSES OF WATERDEEP",
+      "date": "2023-02-06",
+      "sha256": "bc6b07db0dd667552208b5b4ec093d96f5428026c4c4b0d9f8998ef79322ce8b",
+      "words": 1362,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-weirdnesses-of-waterdeep.mdx",
+      "attachments": [],
+      "position": 63
+    },
+    {
+      "id": "78325342",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-volo-rides-again/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/volo-rides-again-78325342",
+      "title": "Volo Rides Again",
+      "postTitle": "Volo Rides Again",
+      "date": "2023-02-06",
+      "sha256": "3ff1b3529ea4aaae65b642b4f64f5a04c3fd10cf2dc0f0aa3dcb6740b9c8fb11",
+      "words": 1156,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-volo-rides-again.mdx",
+      "attachments": [],
+      "position": 64
+    },
+    {
+      "id": "78325427",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-halfling-homes-and-home-life-in-faerun/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/halfling-homes-78325427",
+      "title": "HALFLING HOMES AND HOME LIFE IN FAERÛN",
+      "postTitle": "HALFLING HOMES AND HOME LIFE IN FAERÛN",
+      "date": "2023-02-06",
+      "sha256": "e88354debd9de7da0fb3a3a1bccefb4e3e3cbe2fb19e521e338f202d05b5a52c",
+      "words": 1109,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-halfling-homes-and-home-life-in-faerun.mdx",
+      "attachments": [],
+      "position": 65
+    },
+    {
+      "id": "78325502",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-some-secret-societies-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/some-secret-in-78325502",
+      "title": "SOME SECRET SOCIETIES IN THE REALMS",
+      "postTitle": "SOME SECRET SOCIETIES IN THE REALMS",
+      "date": "2023-02-06",
+      "sha256": "d19c343a626d61c62ef458f10fa651d94deecd6cdc884c1d027947fd56df513b",
+      "words": 1409,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-some-secret-societies-in-the-realms.mdx",
+      "attachments": [],
+      "position": 66
+    },
+    {
+      "id": "78661746",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-overmasters-of-sembia-strut-onstage/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/overmasters-of-78661746",
+      "title": "THE OVERMASTERS OF SEMBIA STRUT ONSTAGE",
+      "postTitle": "THE OVERMASTERS OF SEMBIA STRUT ONSTAGE",
+      "date": "2023-02-14",
+      "sha256": "5694e364d1daa9f6f4c099875d1ea916f409b0ab05496c946028d52687da5a6c",
+      "words": 1545,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-overmasters-of-sembia-strut-onstage.mdx",
+      "attachments": [],
+      "position": 67
+    },
+    {
+      "id": "78763469",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-tharsult/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/tharsult-78763469",
+      "title": "THARSULT",
+      "postTitle": "THARSULT",
+      "date": "2023-02-16",
+      "sha256": "540e1817a621e39af7dc3fe15b9721eb60a2e6f9e2a64a1c866df90ac28f99ca",
+      "words": 1935,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-tharsult.mdx",
+      "attachments": [],
+      "position": 68
+    },
+    {
+      "id": "78957324",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-a-walking-tour-of-immersea/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/walking-tour-of-78957324",
+      "title": "A WALKING TOUR OF IMMERSEA",
+      "postTitle": "A WALKING TOUR OF IMMERSEA",
+      "date": "2023-02-20",
+      "sha256": "ba8fbc935be8658ec3d9b1161f8aeb4323f0ae7531689c32106e5894d6f6b389",
+      "words": 1736,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-a-walking-tour-of-immersea.mdx",
+      "attachments": [],
+      "position": 69
+    },
+    {
+      "id": "79088174",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-zazesspur-in-the-1490s-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/zazesspur-in-dr-79088174",
+      "title": "ZAZESSPUR IN THE 1490S DR",
+      "postTitle": "ZAZESSPUR IN THE 1490S DR",
+      "date": "2023-02-23",
+      "sha256": "1373e3c04edc2a54e3895cbff225215c15f08511c1cb7bfa774fdc9f4dbb3af8",
+      "words": 2812,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-zazesspur-in-the-1490s-dr.mdx",
+      "attachments": [],
+      "position": 70
+    },
+    {
+      "id": "79276925",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-some-of-whats-where-in-suzail/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/some-of-whats-in-79276925",
+      "title": "SOME OF WHAT'S WHERE IN SUZAIL",
+      "postTitle": "SOME OF WHAT'S WHERE IN SUZAIL",
+      "date": "2023-02-27",
+      "sha256": "832f1bbe92a92f68cfc60fd051c9186e95e3e56e609ebc437a19b51419e61412",
+      "words": 1323,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-some-of-whats-where-in-suzail.mdx",
+      "attachments": [],
+      "position": 71
+    },
+    {
+      "id": "79438781",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-goddess-sune/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/goddess-sune-79438781",
+      "title": "THE GODDESS SUNE",
+      "postTitle": "THE GODDESS SUNE",
+      "date": "2023-03-02",
+      "sha256": "03b1bef209a70c6a45d81219ee43602a763839dc5ca065bd391702ab09f20a93",
+      "words": 1118,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-goddess-sune.mdx",
+      "attachments": [],
+      "position": 72
+    },
+    {
+      "id": "79623530",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-being-the-monster-man/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/being-monster-79623530",
+      "title": "BEING THE MONSTER MAN",
+      "postTitle": "BEING THE MONSTER MAN",
+      "date": "2023-03-06",
+      "sha256": "1c456acb37bea5a39c7be085ae08a6d212b261a36392e551203e868a6b1894de",
+      "words": 1252,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-being-the-monster-man.mdx",
+      "attachments": [],
+      "position": 73
+    },
+    {
+      "id": "79943948",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-house-of-the-hook-sword/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/house-of-hook-79943948",
+      "title": "THE HOUSE OF THE HOOK SWORD",
+      "postTitle": "THE HOUSE OF THE HOOK SWORD",
+      "date": "2023-03-13",
+      "sha256": "0f6d155c4360969159c7a7dcc1290cf289363b2dd94416eb179521f9a9a84a53",
+      "words": 1166,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-house-of-the-hook-sword.mdx",
+      "attachments": [],
+      "position": 74
+    },
+    {
+      "id": "80271754",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-elminster-gives-advice-to-visitors-to-waterdeep/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/elminster-gives-80271754",
+      "title": "ELMINSTER GIVES ADVICE TO VISITORS TO WATERDEEP",
+      "postTitle": "ELMINSTER GIVES ADVICE TO VISITORS TO WATERDEEP",
+      "date": "2023-03-20",
+      "sha256": "d7bb17e95f3bd90fe989aaef0a3861c4c973c91e2417c39b40412145e92e0cb3",
+      "words": 1415,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-elminster-gives-advice-to-visitors-to-waterdeep.mdx",
+      "attachments": [],
+      "position": 75
+    },
+    {
+      "id": "80636877",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-elven-lore/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/elven-lore-80636877",
+      "title": "ELVEN LORE",
+      "postTitle": "ELVEN LORE",
+      "date": "2023-03-28",
+      "sha256": "6931fcec36513aa06cb7936818d63d391217f7a8db7be965bffd352dde3ebcb9",
+      "words": 1503,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-elven-lore.mdx",
+      "attachments": [],
+      "position": 76
+    },
+    {
+      "id": "80993576",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-bright-isles/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/bright-isles-80993576",
+      "title": "THE BRIGHT ISLES",
+      "postTitle": "THE BRIGHT ISLES",
+      "date": "2023-04-04",
+      "sha256": "92d45f7853ab9f69b51e7f2b9de9b9d9e082d5c53f76dffb8907babc261d2297",
+      "words": 1105,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-bright-isles.mdx",
+      "attachments": [],
+      "position": 77
+    },
+    {
+      "id": "81297226",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-some-thoughts-on-playing-in-undermountain/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/some-thoughts-on-81297226",
+      "title": "SOME THOUGHTS ON PLAYING IN UNDERMOUNTAIN",
+      "postTitle": "SOME THOUGHTS ON PLAYING IN UNDERMOUNTAIN",
+      "date": "2023-04-10",
+      "sha256": "69602cb138dec87d91b3c61b162a9be0bd4e95ca13ce2c6b553f0a83779a31d2",
+      "words": 1682,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-some-thoughts-on-playing-in-undermountain.mdx",
+      "attachments": [],
+      "position": 78
+    },
+    {
+      "id": "81664332",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-ravenloft-and-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/ravenloft-and-81664332",
+      "title": "RAVENLOFT AND THE REALMS",
+      "postTitle": "RAVENLOFT AND THE REALMS",
+      "date": "2023-04-18",
+      "sha256": "03d9ae5afe1d9325c1f839586b01cb8f785e5bb73e8fc53bf6003082c6403c06",
+      "words": 2522,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-ravenloft-and-the-realms.mdx",
+      "attachments": [],
+      "position": 79
+    },
+    {
+      "id": "82007616",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-legendary-characters-of-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/legendary-of-82007616",
+      "title": "Legendary Characters of the Realms",
+      "postTitle": "Legendary Characters of the Realms",
+      "date": "2023-04-25",
+      "sha256": "92ffc1c2c97efaeb1c487ad63a3eba9576cab0cabdc854b74a36dfa19bb0b65f",
+      "words": 1182,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-legendary-characters-of-the-realms.mdx",
+      "attachments": [],
+      "position": 80
+    },
+    {
+      "id": "82365308",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-some-notes-about-coinage-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/some-notes-about-82365308",
+      "title": "SOME NOTES ABOUT COINAGE IN THE REALMS",
+      "postTitle": "SOME NOTES ABOUT COINAGE IN THE REALMS",
+      "date": "2023-05-02",
+      "sha256": "e8d3b65ccf13a06b4d75a9c0c721f3a1ee971f880b4f6c69a66fee9ae5a7a175",
+      "words": 2991,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-some-notes-about-coinage-in-the-realms.mdx",
+      "attachments": [],
+      "position": 81
+    },
+    {
+      "id": "82538698",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-volos-spells-cantrips-1/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/volos-spells-1-82538698",
+      "title": "VOLO'S SPELLS & CANTRIPS #1",
+      "postTitle": "VOLO'S SPELLS & CANTRIPS #1",
+      "date": "2023-05-05",
+      "sha256": "9c8abd27d86f91cdf2dbbc770ab08045eaf8b826a0c5cff3cb95e6b9ffb14e17",
+      "words": 2300,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-volos-spells-cantrips-1.mdx",
+      "attachments": [
+        {
+          "file": "volo_spells_cantrips.zip",
+          "bytes": 11072996,
+          "sha256": "55eb632721658b4c4d8e6ca27138ab247fa886cc734ecd7fce40bf5cfd887469"
+        },
+        {
+          "file": "35_volo_spells_cantrips.zip",
+          "bytes": 13165098,
+          "sha256": "38df600ee16b95ebd0d67f0bca37e9a0296f29dea81ea1adc1eb5dd904cc4f96"
+        }
+      ],
+      "position": 82
+    },
+    {
+      "id": "82710373",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-playing-in-undermountain-2/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/playing-in-2-82710373",
+      "title": "PLAYING IN UNDERMOUNTAIN #2",
+      "postTitle": "PLAYING IN UNDERMOUNTAIN #2",
+      "date": "2023-05-08",
+      "sha256": "8bf78dbfc3da488e6688479daa52b13b491bee217bca8b8567a31d3327175d0e",
+      "words": 2396,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-playing-in-undermountain-2.mdx",
+      "attachments": [],
+      "position": 83
+    },
+    {
+      "id": "82716185",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-traveling-to-ten-towns/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/traveling-to-ten-82716185",
+      "title": "TRAVELING TO TEN TOWNS",
+      "postTitle": "TRAVELING TO TEN TOWNS",
+      "date": "2023-05-09",
+      "sha256": "cde94230ceb322155c85989908440b9c8ce515c3fb035092632f1015b9465ff1",
+      "words": 1595,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-traveling-to-ten-towns.mdx",
+      "attachments": [],
+      "position": 84
+    },
+    {
+      "id": "82878148",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-sarphoons-seaspell/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/sarphoons-82878148",
+      "title": "SARPHOON'S SEASPELL",
+      "postTitle": "SARPHOON'S SEASPELL",
+      "date": "2023-05-12",
+      "sha256": "b4d75c526308523c82f3efef006f4d20cd8979f6751039f24a79e7eafb70f5e2",
+      "words": 246,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-sarphoons-seaspell.mdx",
+      "attachments": [
+        {
+          "file": "sarphoons_seaspell.pdf",
+          "bytes": 1514307,
+          "sha256": "dbab406378c96708364b38da8993f9e1c5989060a116b0db951739d10683654a"
+        }
+      ],
+      "position": 85
+    },
+    {
+      "id": "83066906",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-where-did-these-particular-ancient-ruins-come-from/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/where-did-these-83066906",
+      "title": "WHERE DID THESE PARTICULAR ANCIENT RUINS COME FROM?",
+      "postTitle": "WHERE DID THESE PARTICULAR ANCIENT RUINS COME FROM?",
+      "date": "2023-05-16",
+      "sha256": "2e54e50af9a76788246260c97e13f4bbfe7e32e94504c056a8519abc32beb186",
+      "words": 1608,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-where-did-these-particular-ancient-ruins-come-from.mdx",
+      "attachments": [],
+      "position": 86
+    },
+    {
+      "id": "83396924",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-yuan-ti-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/yuan-ti-in-83396924",
+      "title": "YUAN-TI IN THE REALMS",
+      "postTitle": "YUAN-TI IN THE REALMS",
+      "date": "2023-05-23",
+      "sha256": "18acac947e50d4e6358c1d19bddca183b9fe64990af08cdc367d65bc09797660",
+      "words": 1406,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-yuan-ti-in-the-realms.mdx",
+      "attachments": [],
+      "position": 87
+    },
+    {
+      "id": "83754888",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-giants-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/giants-in-realms-83754888",
+      "title": "GIANTS IN THE REALMS",
+      "postTitle": "GIANTS IN THE REALMS",
+      "date": "2023-05-30",
+      "sha256": "9fe9086e20e4814f0e50c34abeb0ea4ff35956920d91e5e0960e0d73364a86d8",
+      "words": 4756,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-giants-in-the-realms.mdx",
+      "attachments": [],
+      "position": 88
+    },
+    {
+      "id": "84135784",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-worldbuilding-keeping-time/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/worldbuilding-84135784",
+      "title": "WORLDBUILDING: KEEPING TIME",
+      "postTitle": "WORLDBUILDING: KEEPING TIME",
+      "date": "2023-06-06",
+      "sha256": "07b947ff40414c48707b04b97014bf3b346929bc40b25ab54ffc596d400a38b9",
+      "words": 1293,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-worldbuilding-keeping-time.mdx",
+      "attachments": [],
+      "position": 89
+    },
+    {
+      "id": "84492552",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-huralt-stoneshoulders-handy-guide-to-dwarves/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/huralt-handy-to-84492552",
+      "title": "HURALT STONESHOULDER’S HANDY GUIDE TO DWARVES",
+      "postTitle": "HURALT STONESHOULDER’S HANDY GUIDE TO DWARVES",
+      "date": "2023-06-13",
+      "sha256": "ee1206ceba13c33d50b65d3b53159022c7ad177cdb83e25fb303a36724366c00",
+      "words": 2604,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-huralt-stoneshoulders-handy-guide-to-dwarves.mdx",
+      "attachments": [],
+      "position": 90
+    },
+    {
+      "id": "84699632",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-swindles-of-waterdeep-with-notes-on-justice/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/swindles-of-with-84699632",
+      "title": "SWINDLES OF WATERDEEP, WITH NOTES ON JUSTICE",
+      "postTitle": "SWINDLES OF WATERDEEP, WITH NOTES ON JUSTICE",
+      "date": "2023-06-17",
+      "sha256": "8c39229806c99557f0bdd9169038b21927c753b061a7201bdfd40e5eab97c114",
+      "words": 1462,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-swindles-of-waterdeep-with-notes-on-justice.mdx",
+      "attachments": [],
+      "position": 91
+    },
+    {
+      "id": "84836825",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-best-lesser-known-clubs-in-neverwinter/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/best-lesser-in-84836825",
+      "title": "THE BEST LESSER-KNOWN CLUBS IN NEVERWINTER",
+      "postTitle": "THE BEST LESSER-KNOWN CLUBS IN NEVERWINTER",
+      "date": "2023-06-20",
+      "sha256": "2a56b42a948620f72b65c79d3801ba2bf17a15d816da318353841e007547770e",
+      "words": 4614,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-best-lesser-known-clubs-in-neverwinter.mdx",
+      "attachments": [
+        {
+          "file": "NeverwinterClubs.docx",
+          "bytes": 22582,
+          "sha256": "f2653e117871e347f25e391cdcd1026ef0a8444298441c32054e2aaccb3841ae"
+        }
+      ],
+      "position": 92
+    },
+    {
+      "id": "85125423",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-filfaeril-selazair-obarskyr-queen-fee/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/filfaeril-queen-85125423",
+      "title": "Filfaeril Selazair Obarskyr (Queen Fee)",
+      "postTitle": "Filfaeril Selazair Obarskyr (Queen Fee)",
+      "date": "2023-06-26",
+      "sha256": "4bfffad678b444dd4f19ca805d5b12adfb73fea451cc8bf5425a103662dd8ac6",
+      "words": 2320,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-filfaeril-selazair-obarskyr-queen-fee.mdx",
+      "attachments": [
+        {
+          "file": "FilfaerilLore.doc",
+          "bytes": 51200,
+          "sha256": "37b36d6d202fd86210c7b7b9a2527a150f0ef336735297d92c76e888eeedf699"
+        }
+      ],
+      "position": 93
+    },
+    {
+      "id": "85610279",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-lore-look-laeral-silverhand-video/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lore-look-laeral-85610279",
+      "title": "Lore Look: Laeral Silverhand (Video)",
+      "postTitle": "Lore Look: Laeral Silverhand (Video)",
+      "date": "2023-07-05",
+      "sha256": "8836346b739b035b0b99bff7de9f60bc382395a2d1081972b554470e81b1ecae",
+      "words": 8656,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-lore-look-laeral-silverhand-video.mdx",
+      "attachments": [
+        {
+          "file": "Laeral_pt1.docx",
+          "bytes": 17211,
+          "sha256": "25841c06fe7223dc31841e7ef0fb3636e1e76661fc2d40059c7b597407070ef3"
+        },
+        {
+          "file": "Laeral_pt2.docx",
+          "bytes": 14724,
+          "sha256": "9b0bc5f18074e0d242cefb47d47feed1a09d1e36f5ecde78dfeacde41232b9fd"
+        }
+      ],
+      "position": 94
+    },
+    {
+      "id": "85815342",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-murdane/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/murdane-85815342",
+      "title": "Murdane",
+      "postTitle": "Murdane",
+      "date": "2023-07-09",
+      "sha256": "e9c6c5240b0ece4d6a13d764bdd18b84747123dfadaa886da45847191a5888a9",
+      "words": 1109,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-murdane.mdx",
+      "attachments": [
+        {
+          "file": "Murdane.docx",
+          "bytes": 10548,
+          "sha256": "05d6074ffc664b6652463759dd8da45a30e8071aa3e264a01f7727b766038402"
+        }
+      ],
+      "position": 95
+    },
+    {
+      "id": "85816962",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-elminsters-mysterious-drow-apprentice/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/elminsters-drow-85816962",
+      "title": "ELMINSTER’S MYSTERIOUS DROW APPRENTICE",
+      "postTitle": "ELMINSTER’S MYSTERIOUS DROW APPRENTICE",
+      "date": "2023-07-09",
+      "sha256": "2b7f77c8ea9c5fa233472d980101c42da2b8377af8792499c887c27837771cf5",
+      "words": 2327,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-elminsters-mysterious-drow-apprentice.mdx",
+      "attachments": [
+        {
+          "file": "SusprinaArkenneld.docx",
+          "bytes": 9024,
+          "sha256": "c1b608110ecdaeac577026b89dc0661fe522b3eba63c9148bcdbaff0fb77c5f4"
+        }
+      ],
+      "position": 96
+    },
+    {
+      "id": "86727842",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-scornubel/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/scornubel-86727842",
+      "title": "Scornubel",
+      "postTitle": "Scornubel",
+      "date": "2023-07-27",
+      "sha256": "5bda188f5b63a510153d2020944814db735c35f4e7cdee8804be81e44a890e47",
+      "words": 4736,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-scornubel.mdx",
+      "attachments": [
+        {
+          "file": "SpotlightOnScornubel.docx",
+          "bytes": 21818,
+          "sha256": "dabed7cca569396be3999576ff8115b9f18a71134896b151367bb09e2a6bf805"
+        }
+      ],
+      "position": 97
+    },
+    {
+      "id": "86995475",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-masked-lords-of-waterdeep/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/masked-lords-of-86995475",
+      "title": "THE MASKED LORDS OF WATERDEEP",
+      "postTitle": "THE MASKED LORDS OF WATERDEEP",
+      "date": "2023-08-01",
+      "sha256": "b3bb2c2e03fa5812dcb40b0920770d18f6353fe57aa266698144dcc07282cdb7",
+      "words": 4974,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-masked-lords-of-waterdeep.mdx",
+      "attachments": [
+        {
+          "file": "Masked_Lords_Waterdeep.docx",
+          "bytes": 20883,
+          "sha256": "24247fb3e474ab42fbd200aea631c5c727e0c44855ddafe298d0581523d3ed2f"
+        }
+      ],
+      "position": 98
+    },
+    {
+      "id": "87400285",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-fangs-for-the-memories-the-most-interesting-vampires-in-the-realms-video/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/fangs-for-most-87400285",
+      "title": "FANGS FOR THE MEMORIES: THE MOST INTERESTING VAMPIRES IN THE REALMS (Video)",
+      "postTitle": "FANGS FOR THE MEMORIES: THE MOST INTERESTING VAMPIRES IN THE REALMS (Video)",
+      "date": "2023-08-09",
+      "sha256": "c5dd17374218131f9afa4bc3632fa6451afb912a1d60783e85466e309a6d475d",
+      "words": 4203,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-fangs-for-the-memories-the-most-interesting-vampires-in-the-realms-video.mdx",
+      "attachments": [
+        {
+          "file": "MostInterestingVampiresInTheRealms.docx",
+          "bytes": 19650,
+          "sha256": "cd09775fb1e700958cbee599a2411e75b408b51183f377d17fea7c7900be5464"
+        }
+      ],
+      "position": 99
+    },
+    {
+      "id": "87522638",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-people-names-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/people-names-in-87522638",
+      "title": "“PEOPLE NAMES” IN THE REALMS",
+      "postTitle": "“PEOPLE NAMES” IN THE REALMS",
+      "date": "2023-08-11",
+      "sha256": "973275abf521e081cd5aa5ef7000a649ae4a983ce5b55276abfeb6ac9ea38f08",
+      "words": 1198,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-people-names-in-the-realms.mdx",
+      "attachments": [
+        {
+          "file": "PeopleNamesInTheRealms.docx",
+          "bytes": 301277,
+          "sha256": "40e17dc0d018d5ac42b08c3d6ce960ab4667c335f648dcb7f8525bcd9b921cbf"
+        }
+      ],
+      "position": 100
+    },
+    {
+      "id": "87921923",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-sanitation-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/sanitation-in-87921923",
+      "title": "SANITATION IN THE REALMS",
+      "postTitle": "SANITATION IN THE REALMS",
+      "date": "2023-08-19",
+      "sha256": "1fd10f3aa91a11ca43a2b14c8f025a45b3b23b074fa8a289e3fb460ce07c4426",
+      "words": 1140,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-sanitation-in-the-realms.mdx",
+      "attachments": [
+        {
+          "file": "sanitation_in_the_realms.docx",
+          "bytes": 10419,
+          "sha256": "34570922afeada7e4e61d4895fa31807be8436633b89649d7bc7251fb28dd1dd"
+        }
+      ],
+      "position": 101
+    },
+    {
+      "id": "89290683",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-flay-that-mind/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/flay-that-mind-89290683",
+      "title": "FLAY THAT MIND",
+      "postTitle": "FLAY THAT MIND",
+      "date": "2023-09-15",
+      "sha256": "d3a5374a58a76e9ed3ffc88bfc9d058f8ee28165088377c39d06ce1054f1303e",
+      "words": 1407,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-flay-that-mind.mdx",
+      "attachments": [
+        {
+          "file": "FlayThatMind.docx",
+          "bytes": 10907,
+          "sha256": "740155d2140047d3ba4ead706223e37fe1673592cfcafb52c73a971b4826c471"
+        }
+      ],
+      "position": 102
+    },
+    {
+      "id": "89790390",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-madness-of-the-executioner/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/madness-of-89790390",
+      "title": "THE MADNESS OF THE EXECUTIONER",
+      "postTitle": "THE MADNESS OF THE EXECUTIONER",
+      "date": "2023-09-25",
+      "sha256": "ad437a82b4dcb61ca6264abbaadf5be89806fb9e38f6924f953cc0debd791259",
+      "words": 969,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-madness-of-the-executioner.mdx",
+      "attachments": [
+        {
+          "file": "madness_of_the_executioner.docx",
+          "bytes": 10168,
+          "sha256": "3b69d9b658fdc35e2f23aed9d7441a87e0277efc81a03294d48849b586313125"
+        }
+      ],
+      "position": 103
+    },
+    {
+      "id": "89958399",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-aeraera-roszarre-of-thay/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/aeraera-roszarre-89958399",
+      "title": "AERAERA ROSZARRE OF THAY",
+      "postTitle": "AERAERA ROSZARRE OF THAY",
+      "date": "2023-09-28",
+      "sha256": "abd0cc7cba19fc2fd93dc6df85920c5e4db342518cab87ab6fef11703043b0d3",
+      "words": 1342,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-aeraera-roszarre-of-thay.mdx",
+      "attachments": [
+        {
+          "file": "AeraeraRoszarreOfThay.docx",
+          "bytes": 10921,
+          "sha256": "7de1f0286e9a551ffd439d7fd9f3187c430c0deeae43aa8b21350f6bd2a5807e"
+        }
+      ],
+      "position": 104
+    },
+    {
+      "id": "91196225",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-veldorn-land-of-monsters/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/veldorn-land-of-91196225",
+      "title": "VELDORN: LAND OF MONSTERS",
+      "postTitle": "VELDORN: LAND OF MONSTERS",
+      "date": "2023-10-18",
+      "sha256": "dadaa1cedffd4d92532fd8ecdfb8bd0a90dd6937da2857ac86672a47dd31b073",
+      "words": 1752,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-veldorn-land-of-monsters.mdx",
+      "attachments": [
+        {
+          "file": "Veldorn.docx",
+          "bytes": 12388,
+          "sha256": "fdabed6738ddf22fa80a78562b0f42d36a8720c16eab42aa8cf1ce6e16fce7f9"
+        }
+      ],
+      "position": 105
+    },
+    {
+      "id": "91198110",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-lady-hope/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lady-hope-91198110",
+      "title": "LADY HOPE",
+      "postTitle": "LADY HOPE",
+      "date": "2023-10-20",
+      "sha256": "78c5200926a1ab0d4e6865056a991c1db54588bb53b787a1f3a48205b3b9dc60",
+      "words": 964,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-lady-hope.mdx",
+      "attachments": [
+        {
+          "file": "AlustrielLadyHope.docx",
+          "bytes": 9716,
+          "sha256": "f7efac3f214b4854ce13f206eb931e7b49152e17ca0f2a1668ec55554f44ed7b"
+        }
+      ],
+      "position": 106
+    },
+    {
+      "id": "91859072",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-a-look-at-aglarond/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/look-at-aglarond-91859072",
+      "title": "A LOOK AT AGLAROND",
+      "postTitle": "A LOOK AT AGLAROND",
+      "date": "2023-10-29",
+      "sha256": "0bcc3a073d89cba8a17e046bf3b58d596fb9777e3de99330fe21af4981ff9be3",
+      "words": 1483,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-a-look-at-aglarond.mdx",
+      "attachments": [
+        {
+          "file": "ALookAtAglarond.docx",
+          "bytes": 11599,
+          "sha256": "2945ff78393ccb4ec89c7666251819ef4c5cbb3830d7bf8c28711c76db0250f1"
+        }
+      ],
+      "position": 107
+    },
+    {
+      "id": "92551615",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-a-conversation-with-elminster-about-abeir/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/conversation-92551615",
+      "title": "A CONVERSATION WITH ELMINSTER ABOUT ABEIR",
+      "postTitle": "A CONVERSATION WITH ELMINSTER ABOUT ABEIR",
+      "date": "2023-11-09",
+      "sha256": "20025944def2a271464b5eb5c0127610818a021cf1391bbefbc427eb43817e90",
+      "words": 1896,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-a-conversation-with-elminster-about-abeir.mdx",
+      "attachments": [
+        {
+          "file": "Abeir.docx",
+          "bytes": 12621,
+          "sha256": "6ab70c528d45025339b2e66d7fa3cd6b5015b3bf5c3fa0e9c64165dc508d3bdd"
+        }
+      ],
+      "position": 108
+    },
+    {
+      "id": "93095231",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-guardian-god-of-halflings/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/guardian-god-of-93095231",
+      "title": "THE GUARDIAN GOD OF HALFLINGS",
+      "postTitle": "THE GUARDIAN GOD OF HALFLINGS",
+      "date": "2023-11-18",
+      "sha256": "c1d8e732703c18754bb4104ded00c71dee804e85dc1f41e0c1954c3a4bb6b378",
+      "words": 1580,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-guardian-god-of-halflings.mdx",
+      "attachments": [
+        {
+          "file": "Arvoreen.docx",
+          "bytes": 200358,
+          "sha256": "62cf5b0840fa1fa9e7f0716778a132e9beb03e589f9efdcb4e2caed6d5ce2308"
+        }
+      ],
+      "position": 109
+    },
+    {
+      "id": "93372455",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-how-the-bridge-was-held/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/how-bridge-was-93372455",
+      "title": "HOW THE BRIDGE WAS HELD",
+      "postTitle": "HOW THE BRIDGE WAS HELD",
+      "date": "2023-11-23",
+      "sha256": "3e5fada1b7529cdd9bb42dfd62c7ce95ca20c71304079ae7bbc2a01cd003fda1",
+      "words": 1689,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-how-the-bridge-was-held.mdx",
+      "attachments": [
+        {
+          "file": "ALUSTRIELHowTheBridgeWasHeld.docx",
+          "bytes": 12535,
+          "sha256": "392af04b69b72e0a66ec5275e3fe557a1be53453a1d8d15391a17c87becf0080"
+        }
+      ],
+      "position": 110
+    },
+    {
+      "id": "93919319",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-more-than-manshoons-lover-what-is-a-shadowsil/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/more-than-lover-93919319",
+      "title": "MORE THAN MANSHOON’S LOVER (WHAT IS A SHADOWSIL?)",
+      "postTitle": "MORE THAN MANSHOON’S LOVER (WHAT IS A SHADOWSIL?)",
+      "date": "2023-12-02",
+      "sha256": "7920b05024963454e887205f392145a270e8cab8059ec8c44d0ed54e34f2656b",
+      "words": 1844,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-more-than-manshoons-lover-what-is-a-shadowsil.mdx",
+      "attachments": [
+        {
+          "file": "TheShadowsil.docx",
+          "bytes": 12683,
+          "sha256": "78867ad461b2a85585e170a847b8b8a0de80846452b7caec499fffa8804accd4"
+        }
+      ],
+      "position": 111
+    },
+    {
+      "id": "94476766",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-volothamp-the-gem-city/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/volothamp-gem-94476766",
+      "title": "VOLOTHAMP: THE GEM CITY",
+      "postTitle": "VOLOTHAMP: THE GEM CITY",
+      "date": "2023-12-11",
+      "sha256": "e8a3eea8698a080bcebe61900683c074ca38b2380b98b7aa03bf4fca9f2e7e4e",
+      "words": 2667,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-volothamp-the-gem-city.mdx",
+      "attachments": [
+        {
+          "file": "VolothampTheGemCity.docx",
+          "bytes": 15728,
+          "sha256": "46edd5a7929d588bd8e53a7dc80f0075c2f35e4e0220f3e62246d6f8b2e765cc"
+        }
+      ],
+      "position": 112
+    },
+    {
+      "id": "94536293",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-waterdeeps-north-ward/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/waterdeeps-north-94536293",
+      "title": "WATERDEEP'S NORTH WARD",
+      "postTitle": "WATERDEEP'S NORTH WARD",
+      "date": "2023-12-12",
+      "sha256": "c15f0c336a191cb385fae3a10f0b19fbb3ac3eecebfd7a0dba85bb51c7337613",
+      "words": 3373,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-waterdeeps-north-ward.mdx",
+      "attachments": [
+        {
+          "file": "ALookAtNorthWard.docx",
+          "bytes": 12245,
+          "sha256": "942721d17c4b6d2534d0682f07b68d5e827e038ac55fc4c42411c498d7712d40"
+        }
+      ],
+      "position": 113
+    },
+    {
+      "id": "95734342",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-a-dove-glimpse-listening-to-braeven/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/dove-glimpse-to-95734342",
+      "title": "A DOVE GLIMPSE: LISTENING TO BRAEVEN",
+      "postTitle": "A DOVE GLIMPSE: LISTENING TO BRAEVEN",
+      "date": "2024-01-02",
+      "sha256": "91c14dd4ea5c81fe103f62daf46da8d4d3a58447cafd675538d3b26365186354",
+      "words": 1391,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-a-dove-glimpse-listening-to-braeven.mdx",
+      "attachments": [
+        {
+          "file": "DOVEListeningToBraeven.docx",
+          "bytes": 11886,
+          "sha256": "1a3fc089653275de8ea19bd354c7892edcbc084e9b62409062d865df7d0d771d"
+        }
+      ],
+      "position": 114
+    },
+    {
+      "id": "95736617",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-dove-falconhand-the-quiet-one/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/dove-falconhand-95736617",
+      "title": "DOVE FALCONHAND: THE QUIET ONE",
+      "postTitle": "DOVE FALCONHAND: THE QUIET ONE",
+      "date": "2024-01-02",
+      "sha256": "64c403bee4673aff1743b0e392a997c91cb748d971c6865679e7318952fa3154",
+      "words": 1374,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-dove-falconhand-the-quiet-one.mdx",
+      "attachments": [
+        {
+          "file": "DoveFalconhand.docx",
+          "bytes": 11104,
+          "sha256": "6b99aec34860badbc596d28e8ab861a996641394aeb2373bcfb7222fcaa20b7d"
+        }
+      ],
+      "position": 115
+    },
+    {
+      "id": "97050794",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-table-talk-of-waterdeep/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/table-talk-of-97050794",
+      "title": "TABLE TALK OF WATERDEEP",
+      "postTitle": "TABLE TALK OF WATERDEEP",
+      "date": "2024-01-23",
+      "sha256": "343d1660cf8b5fc797c13006e4d4f7a5aa80626eb00910756b0c9314a30d62b6",
+      "words": 1068,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-table-talk-of-waterdeep.mdx",
+      "attachments": [
+        {
+          "file": "TableTalkOfWaterdeep.docx",
+          "bytes": 10367,
+          "sha256": "3ebafd24d355f15c204440e8c7a4c6be6ce49c64f72b46145428ac3294561fa6"
+        }
+      ],
+      "position": 116
+    },
+    {
+      "id": "98370508",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-hawkstone-a-rangers-life/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/hawkstone-life-98370508",
+      "title": "HAWKSTONE: A RANGER'S LIFE",
+      "postTitle": "HAWKSTONE: A RANGER'S LIFE",
+      "date": "2024-02-13",
+      "sha256": "6e56d58d4d1f78278b14c9bd652412ccf041481b507d02046862709b3a0a54bc",
+      "words": 1467,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-hawkstone-a-rangers-life.mdx",
+      "attachments": [
+        {
+          "file": "Hawkstone.docx",
+          "bytes": 11225,
+          "sha256": "3d56ec2bb6d276da4123279b047c5c3065d82843e903d5ae494b0c6895a6c48a"
+        }
+      ],
+      "position": 117
+    },
+    {
+      "id": "98979486",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-a-mirt-glimpse-one-old-lord-too-many/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/mirt-glimpse-one-98979486",
+      "title": "A MIRT GLIMPSE: ONE OLD LORD TOO MANY",
+      "postTitle": "A MIRT GLIMPSE: ONE OLD LORD TOO MANY",
+      "date": "2024-02-22",
+      "sha256": "7d0c778fdddace7b0730bbd5b6f872adf29a892bec0916237115f1600c087ad8",
+      "words": 1263,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-a-mirt-glimpse-one-old-lord-too-many.mdx",
+      "attachments": [
+        {
+          "file": "MIRTOneOldLord.docx",
+          "bytes": 11594,
+          "sha256": "7d2116ba15cf0b264b872f27aa3818320586c47a191ef723df5f5635597fe3ec"
+        }
+      ],
+      "position": 118
+    },
+    {
+      "id": "99394551",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-shadowdale-today/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/shadowdale-today-99394551",
+      "title": "SHADOWDALE TODAY",
+      "postTitle": "SHADOWDALE TODAY",
+      "date": "2024-02-28",
+      "sha256": "8cb0bdc04beb700c480e3ae9a28cabc111b854946ac2ac7f5344186ecc15f215",
+      "words": 1780,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-shadowdale-today.mdx",
+      "attachments": [
+        {
+          "file": "ShadowdaleToday.docx",
+          "bytes": 12638,
+          "sha256": "758f241d6770d2a0e1c46fca431908377228d2e4e6952e22d0b1f63fca5f7c06"
+        }
+      ],
+      "position": 119
+    },
+    {
+      "id": "100058610",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-crownrood-a-readily-deployable-noble-house-of-cormyr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/crownrood-noble-100058610",
+      "title": "CROWNROOD: A \"READILY-DEPLOYABLE\" NOBLE HOUSE OF CORMYR",
+      "postTitle": "CROWNROOD: A \"READILY-DEPLOYABLE\" NOBLE HOUSE OF CORMYR",
+      "date": "2024-03-09",
+      "sha256": "099df11385feaf78d039b762f2748f94568963b4a0453f673c8af99b3f6ff040",
+      "words": 2687,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-crownrood-a-readily-deployable-noble-house-of-cormyr.mdx",
+      "attachments": [
+        {
+          "file": "crownrood_cormyr_nobility.docx",
+          "bytes": 15011,
+          "sha256": "34c9b4c8a2026d353d885bcfb868a8ac00e9f20a24d2b8e31ba07683b687a0f8"
+        }
+      ],
+      "position": 120
+    },
+    {
+      "id": "100062868",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-self-training-in-spellcraft-and-psionics-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/self-training-in-100062868",
+      "title": "SELF-TRAINING IN SPELLCRAFT AND PSIONICS IN THE REALMS",
+      "postTitle": "SELF-TRAINING IN SPELLCRAFT AND PSIONICS IN THE REALMS",
+      "date": "2024-03-09",
+      "sha256": "b7cafced33da49730b912a188b8ff19270fd278aa123d9b2dd9c45cc40867e9f",
+      "words": 1286,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-self-training-in-spellcraft-and-psionics-in-the-realms.mdx",
+      "attachments": [
+        {
+          "file": "self_training_magic_psionics.docx",
+          "bytes": 10549,
+          "sha256": "64f997000d9f06ef08a6e22253daf22812899a6b1ca1ae48e17aaf65d84b87ac"
+        }
+      ],
+      "position": 121
+    },
+    {
+      "id": "101109369",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-those-mysterious-hovering-balls-iron-spheres/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/those-mysterious-101109369",
+      "title": "THOSE MYSTERIOUS HOVERING BALLS (IRON SPHERES)",
+      "postTitle": "THOSE MYSTERIOUS HOVERING BALLS (IRON SPHERES)",
+      "date": "2024-03-26",
+      "sha256": "5a6f732014bd2c2853952b4da77ba7fbb2371c2542dacb7ecf3a81152ab88216",
+      "words": 1250,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-those-mysterious-hovering-balls-iron-spheres.mdx",
+      "attachments": [
+        {
+          "file": "IronSpheres.docx",
+          "bytes": 10736,
+          "sha256": "9886fc261371ee9ea6ea4f58fb8d9231ad0d4229dfc29bb45e4eff55c9d99e2f"
+        }
+      ],
+      "position": 122
+    },
+    {
+      "id": "101959856",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-lady-darktalon/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lady-darktalon-101959856",
+      "title": "THE LADY DARKTALON",
+      "postTitle": "THE LADY DARKTALON",
+      "date": "2024-04-08",
+      "sha256": "5f95b34d14624340424f30c3e26ff14fabb76f9cde9507b244cd34667f696ba9",
+      "words": 1835,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-lady-darktalon.mdx",
+      "attachments": [
+        {
+          "file": "LadyDarktalon.doc.docx",
+          "bytes": 12527,
+          "sha256": "8d4fc4f1c0e713337f9bf8f09ee5c5130c5312bced782ba7367b77905e3750aa"
+        }
+      ],
+      "position": 123
+    },
+    {
+      "id": "102237244",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-court-of-eilistraee/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/court-of-102237244",
+      "title": "THE COURT OF EILISTRAEE",
+      "postTitle": "THE COURT OF EILISTRAEE",
+      "date": "2024-04-16",
+      "sha256": "682c50ecfa84cf8e3ecd9ef370c0479cd3ad5550d7905d8a07e74e9544e7a105",
+      "words": 1415,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-court-of-eilistraee.mdx",
+      "attachments": [
+        {
+          "file": "EilistraeesCourt.docx",
+          "bytes": 11593,
+          "sha256": "ac622c6edaaac90712626855f37a81617cbf45aa2fffdc35ae75401bb6c6933d"
+        }
+      ],
+      "position": 124
+    },
+    {
+      "id": "103098399",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-nar-demon-binding/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/nar-demon-103098399",
+      "title": "NAR DEMON BINDING",
+      "postTitle": "NAR DEMON BINDING",
+      "date": "2024-04-26",
+      "sha256": "4422f07f986ff6efb5d7d974ade1fa9526a0f71b81cdd1c2ce949fc9f0e9bb2f",
+      "words": 1181,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-nar-demon-binding.mdx",
+      "attachments": [
+        {
+          "file": "NarDemonbinding.docx",
+          "bytes": 10549,
+          "sha256": "1100e9a333a744d4250bdae7f2a16f88aa0def07797db13f0962f7752758ad8d"
+        }
+      ],
+      "position": 125
+    },
+    {
+      "id": "103498379",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-imberlur-the-drow-city/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/imberlur-drow-103498379",
+      "title": "IMBERLUR THE DROW CITY",
+      "postTitle": "IMBERLUR THE DROW CITY",
+      "date": "2024-05-02",
+      "sha256": "8e23a6bffc086ec6519ec7cf2b5095cd225649d1ef2041b07d945232e386a32b",
+      "words": 1776,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-imberlur-the-drow-city.mdx",
+      "attachments": [
+        {
+          "file": "Imberlur.docx",
+          "bytes": 11861,
+          "sha256": "39431555990900f1273e3012f0f913d959d2b9be6d65446919f35aca71ee7dd7"
+        }
+      ],
+      "position": 126
+    },
+    {
+      "id": "103937876",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-night-of-too-many-wizards/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/night-of-too-103937876",
+      "title": "THE NIGHT OF TOO MANY WIZARDS",
+      "postTitle": "THE NIGHT OF TOO MANY WIZARDS",
+      "date": "2024-05-09",
+      "sha256": "dcf102279736d703d7448877ba1ad1f038d592d4e92046e995c29d0a3e656bee",
+      "words": 1979,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-night-of-too-many-wizards.mdx",
+      "attachments": [
+        {
+          "file": "TooManyWizards.docx",
+          "bytes": 14130,
+          "sha256": "658b53e055dc0150a7c6490702c5fb9dac6e5676f7bd384f8784738730910ba8"
+        }
+      ],
+      "position": 127
+    },
+    {
+      "id": "105561935",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-realmslore-nuggets/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/realmslore-105561935",
+      "title": "REALMSLORE NUGGETS",
+      "postTitle": "REALMSLORE NUGGETS",
+      "date": "2024-06-04",
+      "sha256": "a8787c367055dd0b9b8c4e8e0061787483e8079d04ca9fbcc89ac69b748a2a9b",
+      "words": 1131,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-nuggets.mdx",
+      "attachments": [],
+      "position": 128
+    },
+    {
+      "id": "106198669",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-nobles-nobles-everywhere-know-thy-sembian-nobles-in-1499-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/nobles-nobles-in-106198669",
+      "title": "NOBLES, NOBLES EVERYWHERE: KNOW THY SEMBIAN NOBLES IN 1499 DR",
+      "postTitle": "NOBLES, NOBLES EVERYWHERE: KNOW THY SEMBIAN NOBLES IN 1499 DR",
+      "date": "2024-06-14",
+      "sha256": "7afd14ca7600bbf9b9319b67a9a30a7bbc08ae0baf80357db6fb88306421fddc",
+      "words": 1814,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-nobles-nobles-everywhere-know-thy-sembian-nobles-in-1499-dr.mdx",
+      "attachments": [
+        {
+          "file": "SembianNobleHouses.docx",
+          "bytes": 144175,
+          "sha256": "e1fc7fcef6fd9fef1ad6e44ef612bdea69750ddb7fb1e94570c24db905fb781c"
+        }
+      ],
+      "position": 129
+    },
+    {
+      "id": "106439878",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-behind-false-faces-doppelgangers-everywhere/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/behind-false-106439878",
+      "title": "BEHIND FALSE FACES: DOPPELGANGERS EVERYWHERE",
+      "postTitle": "BEHIND FALSE FACES: DOPPELGANGERS EVERYWHERE",
+      "date": "2024-06-18",
+      "sha256": "f503acd1c87615ee56e02519a13dedd54a1db2d65fd688b5852eeaa190f466bf",
+      "words": 1696,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-behind-false-faces-doppelgangers-everywhere.mdx",
+      "attachments": [
+        {
+          "file": "Doppelgangers.docx",
+          "bytes": 143179,
+          "sha256": "a4094d107b92f781715291ea897fc39f3e8479450828fc32e85d8c0654a12a28"
+        }
+      ],
+      "position": 130
+    },
+    {
+      "id": "107205199",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-jewel-gleaming-bright-whats-afoot-in-the-city-of-berdusk-in-1499-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/jewel-gleaming-107205199",
+      "title": "JEWEL GLEAMING BRIGHT: WHAT'S AFOOT IN THE CITY OF BERDUSK IN 1499 DR",
+      "postTitle": "JEWEL GLEAMING BRIGHT: WHAT'S AFOOT IN THE CITY OF BERDUSK IN 1499 DR",
+      "date": "2024-07-01",
+      "sha256": "4e39184757fa55fc56b4fd397667c6f8bea647d4807c79f241ae0bb16ef0111c",
+      "words": 1606,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-jewel-gleaming-bright-whats-afoot-in-the-city-of-berdusk-in-1499-dr.mdx",
+      "attachments": [
+        {
+          "file": "Berdusk.docx",
+          "bytes": 142864,
+          "sha256": "ca90a42803cc53abd0a723db82b6a4387b84423dc33e640a98b0cbd09f85e557"
+        }
+      ],
+      "position": 131
+    },
+    {
+      "id": "107906470",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-pegleg-no-more-of-ott-steeltoes-and-gondan-prosthetics/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/pegleg-no-more-107906470",
+      "title": "PEGLEG NO MORE: OF OTT STEELTOES AND GONDAN PROSTHETICS",
+      "postTitle": "PEGLEG NO MORE: OF OTT STEELTOES AND GONDAN PROSTHETICS",
+      "date": "2024-07-11",
+      "sha256": "8cdeb94b768fce0cd81793ffba87afbd2f6969a5bd2fa848291beec1e3ddc601",
+      "words": 1461,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-pegleg-no-more-of-ott-steeltoes-and-gondan-prosthetics.mdx",
+      "attachments": [
+        {
+          "file": "PeglegNoMore.docx",
+          "bytes": 142500,
+          "sha256": "797c79957335c23a45804657a4d4dd2b2f9a5007d663b4206d0d28e12a0e6129"
+        }
+      ],
+      "position": 132
+    },
+    {
+      "id": "108837129",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-bold-blazons-to-strike-the-eye-the-heraldry-of-sembia-in-1499-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/bold-blazons-to-108837129",
+      "title": "BOLD BLAZONS TO STRIKE THE EYE: THE HERALDRY OF SEMBIA IN 1499 DR",
+      "postTitle": "BOLD BLAZONS TO STRIKE THE EYE: THE HERALDRY OF SEMBIA IN 1499 DR",
+      "date": "2024-07-26",
+      "sha256": "7ae2bc93e207a65f784d86b40b287cea07b0bcdde1a38c74da68c491466361b1",
+      "words": 1363,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-bold-blazons-to-strike-the-eye-the-heraldry-of-sembia-in-1499-dr.mdx",
+      "attachments": [
+        {
+          "file": "SembianHeraldry.docx",
+          "bytes": 10871,
+          "sha256": "3a7b65194abee74fe7369d56b94c5d4e76c07ea95cf7f41d9271b0f636dc5b2c"
+        }
+      ],
+      "position": 133
+    },
+    {
+      "id": "109152064",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-lords-of-waterdeep-in-1499-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/lords-of-in-1499-109152064",
+      "title": "THE LORDS OF WATERDEEP (IN 1499 DR)",
+      "postTitle": "THE LORDS OF WATERDEEP (IN 1499 DR)",
+      "date": "2024-08-01",
+      "sha256": "293519ebfffaaf1e210cccbc08daaebc99973091b42424c27090b8ed5cd8ea35",
+      "words": 3009,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-lords-of-waterdeep-in-1499-dr.mdx",
+      "attachments": [
+        {
+          "file": "lords_of_waterdeep_1499dr.pdf",
+          "bytes": 15488911,
+          "sha256": "f7d2ce2db5c5555b8f1107f21fc75545827a802e5938cc2518b131fc95f86061"
+        }
+      ],
+      "position": 134
+    },
+    {
+      "id": "109153237",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-patronage-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/patronage-in-109153237",
+      "title": "PATRONAGE IN THE REALMS",
+      "postTitle": "PATRONAGE IN THE REALMS",
+      "date": "2024-08-01",
+      "sha256": "41295d4dbaea4168f5a94b8918145fa8905a303d9dd17c0221a39cc0291cdc69",
+      "words": 1584,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-patronage-in-the-realms.mdx",
+      "attachments": [
+        {
+          "file": "PatronageInTheRealms.docx",
+          "bytes": 142776,
+          "sha256": "88fcfc047cb65626e20c4fae3698f4028e45c3797cabc93e375040aedb579933"
+        }
+      ],
+      "position": 135
+    },
+    {
+      "id": "110286829",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-wandering-eye/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/wandering-eye-110286829",
+      "title": "THE WANDERING EYE",
+      "postTitle": "THE WANDERING EYE",
+      "date": "2024-08-17",
+      "sha256": "134a95f7548ce748a557bcb241e5f998af9c22bf430a0885beda73ead867cea2",
+      "words": 4466,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-wandering-eye.mdx",
+      "attachments": [
+        {
+          "file": "TheWanderingEye.docx",
+          "bytes": 21528,
+          "sha256": "1f36543669acda7b7639d56181b5a60aaf9161108dbf668975bd16ef1f07bccc"
+        }
+      ],
+      "position": 136
+    },
+    {
+      "id": "110767783",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-checking-in-with-some-factions-cabals-and-secret-societies-1499-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/checking-in-with-110767783",
+      "title": "CHECKING IN WITH SOME FACTIONS, CABALS, AND SECRET SOCIETIES (1499 DR)",
+      "postTitle": "CHECKING IN WITH SOME FACTIONS, CABALS, AND SECRET SOCIETIES (1499 DR)",
+      "date": "2024-08-25",
+      "sha256": "07881665c6260decffed176abbec6e73d799b22f2dfbb12391b7349af2ce3ff5",
+      "words": 1615,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-checking-in-with-some-factions-cabals-and-secret-societies-1499-dr.mdx",
+      "attachments": [
+        {
+          "file": "CurrentFactionDoings - Copy.docx",
+          "bytes": 143065,
+          "sha256": "9015c76377f16a2973fa862611c5d2a10df6e7b572fd970c8ce2b732c681d86b"
+        }
+      ],
+      "position": 137
+    },
+    {
+      "id": "111026748",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-secrets-of-saerloon-whats-afoot-in-sembias-city-of-luxuries-in-1499-dr/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/secrets-of-whats-111026748",
+      "title": "SECRETS OF SAERLOON: WHAT'S AFOOT IN SEMBIA'S “CITY OF LUXURIES” IN 1499 DR",
+      "postTitle": "SECRETS OF SAERLOON: WHAT'S AFOOT IN SEMBIA'S “CITY OF LUXURIES” IN 1499 DR",
+      "date": "2024-08-29",
+      "sha256": "d5c2e32305ad6c4ca1e54326c511ff7bbaba3624505fbe20d7e2a9dd1d9f24f5",
+      "words": 1214,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-secrets-of-saerloon-whats-afoot-in-sembias-city-of-luxuries-in-1499-dr.mdx",
+      "attachments": [
+        {
+          "file": "SecretsOSaerloon.docx",
+          "bytes": 141934,
+          "sha256": "ededac6824fdbdf3b25bf8fee598ebc63e4a47ad53bd4afed1d972fa28d2b26e"
+        }
+      ],
+      "position": 138
+    },
+    {
+      "id": "111681757",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-purewaters-an-underdark-landmark/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/purewaters-111681757",
+      "title": "PUREWATERS: AN UNDERDARK LANDMARK",
+      "postTitle": "PUREWATERS: AN UNDERDARK LANDMARK",
+      "date": "2024-09-09",
+      "sha256": "ff35e096f8b8460592ed6071947b253d9f0e7fd5899c49a4150f74b3ae8f2d41",
+      "words": 1350,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-purewaters-an-underdark-landmark.mdx",
+      "attachments": [
+        {
+          "file": "Purewaters.docx",
+          "bytes": 142326,
+          "sha256": "8f32ef01052e0cbfb396aeb63c60f414f86f1e04753c39a2cefc3d565453bc6a"
+        }
+      ],
+      "position": 139
+    },
+    {
+      "id": "117164311",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-ever-a-hero-be-full-lyrics/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/ever-hero-be-117164311",
+      "title": "EVER A HERO BE (FULL LYRICS)",
+      "postTitle": "EVER A HERO BE (FULL LYRICS)",
+      "date": "2024-12-02",
+      "sha256": "b19004e04fa576b24898d964f5ab7016f8d8b22e479ed20dc6320a8f26842bd3",
+      "words": 350,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-ever-a-hero-be-full-lyrics.mdx",
+      "attachments": [],
+      "position": 140
+    },
+    {
+      "id": "119183098",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-gunpowder-smokepowder-gel-ignite-in-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/gunpowder-gel-in-119183098",
+      "title": "GUNPOWDER, SMOKEPOWDER, & GEL IGNITE IN THE REALMS",
+      "postTitle": "GUNPOWDER, SMOKEPOWDER, & GEL IGNITE IN THE REALMS",
+      "date": "2025-01-03",
+      "sha256": "a4092dee0cb7432f3b537bf2922451d38d9358b57d44d82c61f37c066cd77103",
+      "words": 1126,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-gunpowder-smokepowder-gel-ignite-in-the-realms.mdx",
+      "attachments": [],
+      "position": 141
+    },
+    {
+      "id": "119236204",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-spellcasting-101/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/spellcasting-101-119236204",
+      "title": "SPELLCASTING: 101",
+      "postTitle": "SPELLCASTING: 101",
+      "date": "2025-01-04",
+      "sha256": "63a5e866a098690fd4e74078855d3b28891361af2a6bc91982b94ae0b950f152",
+      "words": 1388,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-spellcasting-101.mdx",
+      "attachments": [],
+      "position": 142
+    },
+    {
+      "id": "119936380",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-seven-stars-of-selune/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/seven-stars-of-119936380",
+      "title": "THE SEVEN STARS OF SELUNE",
+      "postTitle": "THE SEVEN STARS OF SELUNE",
+      "date": "2025-01-13",
+      "sha256": "a27095c7a1ce0431ccffe05a2c7c65834fb181edb0131805070744eb6f268090",
+      "words": 1438,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-seven-stars-of-selune.mdx",
+      "attachments": [],
+      "position": 143
+    },
+    {
+      "id": "120482024",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-xammux/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/xammux-120482024",
+      "title": "XAMMUX",
+      "postTitle": "XAMMUX",
+      "date": "2025-01-21",
+      "sha256": "4eb4937ba270ee07e27455b9e5612a88b49cbe4d64948855f42474f98ae73bb8",
+      "words": 2020,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-xammux.mdx",
+      "attachments": [],
+      "position": 144
+    },
+    {
+      "id": "120565518",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-house-beltarn/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/house-beltarn-120565518",
+      "title": "HOUSE BELTARN",
+      "postTitle": "HOUSE BELTARN",
+      "date": "2025-01-25",
+      "sha256": "504534b2634149944d97e89f18eb092a83349487225b9c376a16cdcf8d942743",
+      "words": 1504,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-house-beltarn.mdx",
+      "attachments": [],
+      "position": 145
+    },
+    {
+      "id": "129550964",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-weddings-for-couples-devoted-to-mystra/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/realmslore-for-129550964",
+      "title": "Weddings for Couples Devoted to Mystra",
+      "postTitle": "Realmslore for you while I'm busyBusyBUSY creating!",
+      "date": "2025-05-21",
+      "sha256": "c766085ada94f0f9e6e53679ec966eb74abb419287b235b1b7880490766b03a8",
+      "words": 911,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-mystran-weddings.mdx",
+      "attachments": [
+        {
+          "file": "Mystran Weddings.doc",
+          "bytes": 34304,
+          "sha256": "bd9f5cbb3eae9d4da32b2ab6c3cef62eca7dce987933d3aaa242019ab195f6f9"
+        }
+      ],
+      "position": 146
+    },
+    {
+      "id": "136270537",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-planning-long-ago-campaigns/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/planning-long-136270537",
+      "title": "PLANNING LONG-AGO CAMPAIGNS",
+      "postTitle": "PLANNING LONG-AGO CAMPAIGNS",
+      "date": "2025-08-12",
+      "sha256": "f47755bf2f7e052b26832987696102ee00da863c8df5b38e2d19aebcd6e16299",
+      "words": 2282,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-planning-long-ago-campaigns.mdx",
+      "attachments": [
+        {
+          "file": "OldGreyhawkCampaign.doc",
+          "bytes": 47104,
+          "sha256": "dacff8564b202ee6d425f45d4793b96e8e5e16e8ef44f6dab5f86a08d2ed544b"
+        }
+      ],
+      "position": 147
+    },
+    {
+      "id": "141463870",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-unsung-heroes-and-heroines-of-the-realms/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/unsung-heroes-of-141463870",
+      "title": "UNSUNG HEROES AND HEROINES OF THE REALMS",
+      "postTitle": "UNSUNG HEROES AND HEROINES OF THE REALMS",
+      "date": "2025-10-24",
+      "sha256": "58fa04ca3d623c6b54e5a90fd6cc835df557315307d1391adb963aca915b908b",
+      "words": 1335,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-unsung-heroes-and-heroines-of-the-realms.mdx",
+      "attachments": [],
+      "position": 148
+    },
+    {
+      "id": "141464037",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-witch-dukes-bride/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/witch-dukes-141464037",
+      "title": "THE WITCH-DUKE’S BRIDE",
+      "postTitle": "THE WITCH-DUKE’S BRIDE",
+      "date": "2025-10-30",
+      "sha256": "2549bf45914c637046fe47e93f217f0309bb7d0aac44476ecdcba9964f638280",
+      "words": 1205,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-witch-dukes-bride.mdx",
+      "attachments": [],
+      "position": 149
+    },
+    {
+      "id": "141529930",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-how-scarlet-a-witch/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/how-scarlet-141529930",
+      "title": "HOW SCARLET A WITCH!",
+      "postTitle": "HOW SCARLET A WITCH!",
+      "date": "2025-11-06",
+      "sha256": "b956059327b89ef0f5c5785efa23cb5421973a829a94a600a8ccd8fe085da21d",
+      "words": 1070,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-how-scarlet-a-witch.mdx",
+      "attachments": [],
+      "position": 150
+    },
+    {
+      "id": "151734399",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-what-does-casting-arcane-spells-feel-like/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/what-does-arcane-151734399",
+      "title": "WHAT DOES CASTING ARCANE SPELLS FEEL LIKE?",
+      "postTitle": "WHAT DOES CASTING ARCANE SPELLS FEEL LIKE?",
+      "date": "2026-03-27",
+      "sha256": "234fe77d1dc2067b4c4be9a73c4dd4b16f7e69357ded538d6a75bad18dbbc1d3",
+      "words": 3186,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-what-does-casting-arcane-spells-feel-like.mdx",
+      "attachments": [
+        {
+          "file": "WhatCastingsFeelLike.docx",
+          "bytes": 150413,
+          "sha256": "5efea8d55c9514eebabb6e1848de843766ef25fa927b37e94bf3860d2e6de057"
+        }
+      ],
+      "position": 151
+    },
+    {
+      "id": "151804069",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-ideas-unchained/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/ideas-unchained-151804069",
+      "title": "IDEAS UNCHAINED",
+      "postTitle": "IDEAS UNCHAINED",
+      "date": "2026-04-10",
+      "sha256": "774906e11cccafbed892e2d02cbf882b0b09557f1bf7fd706593ae3a8c8dfd6d",
+      "words": 2019,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-ideas-unchained.mdx",
+      "attachments": [],
+      "position": 152
+    },
+    {
+      "id": "151816354",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-living-gate/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/living-gate-151816354",
+      "title": "THE LIVING GATE",
+      "postTitle": "THE LIVING GATE",
+      "date": "2026-05-15",
+      "sha256": "51174988635a7d4ec53275532ab6a456ca788831124e965037fb7f86f6dc4039",
+      "words": 1914,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-living-gate.mdx",
+      "attachments": [
+        {
+          "file": "Silvaereene.doc",
+          "bytes": 46592,
+          "sha256": "107c0a9cfdcba36b3320a9f1757a95384989c7e84ca2b1dae4f54ddcca8d9eb4"
+        }
+      ],
+      "position": 153
+    },
+    {
+      "id": "151821131",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-unsafe-havens/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/unsafe-havens-151821131",
+      "title": "UNSAFE HAVENS",
+      "postTitle": "UNSAFE HAVENS",
+      "date": "2026-06-12",
+      "sha256": "df65002a7316dabc7ff6e33437b270b12f7e852c1f766138122ead28c7fedc62",
+      "words": 2421,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-unsafe-havens.mdx",
+      "attachments": [
+        {
+          "file": "Unsafe Havens.doc",
+          "bytes": 47104,
+          "sha256": "28cda12e0a6f07c67940b95c6f82efa79fffd04d1496967ccfd6fe0844a1bb85"
+        }
+      ],
+      "position": 154
+    },
+    {
+      "id": "151893861",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-the-dark-secret-of-gaj/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/dark-secret-of-151893861",
+      "title": "THE DARK SECRET OF GAJ",
+      "postTitle": "THE DARK SECRET OF GAJ",
+      "date": "2026-06-26",
+      "sha256": "032b688061d1af8e1330cc7f741034ec5e4fa57cd9631e540fb69146232508db",
+      "words": 1747,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-the-dark-secret-of-gaj.mdx",
+      "attachments": [
+        {
+          "file": "TheDarkSecretOfGaj.doc",
+          "bytes": 44032,
+          "sha256": "32992456da38e799a38414bb57e4ba64b0e20e3217575f12f00cc0390fb84dc2"
+        }
+      ],
+      "position": 155
+    },
+    {
+      "id": "163114357",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-far-too-many-barons/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/far-too-many-163114357",
+      "title": "FAR TOO MANY BARONS",
+      "postTitle": "FAR TOO MANY BARONS",
+      "date": "2026-08-02",
+      "sha256": "fcd999ce618b0d16a6099ca146d6a12b97f66cf565fa388fc4506cf1cb45d015",
+      "words": 2380,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-far-too-many-barons.mdx",
+      "attachments": [
+        {
+          "file": "FarTooManyBarons.docx",
+          "bytes": 148619,
+          "sha256": "a41ef7e00269753b5820fda78e75f42ad17da060ff8b186b65ce4dfdd8682c35"
+        }
+      ],
+      "position": 156
+    },
+    {
+      "id": "174292903",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-know-thy-bestselling-sword-coast-creative-folks/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/know-thy-sword-174292903",
+      "title": "KNOW THY BESTSELLING SWORD COAST CREATIVE FOLKS",
+      "postTitle": "KNOW THY BESTSELLING SWORD COAST CREATIVE FOLKS",
+      "date": "2026-11-19",
+      "sha256": "9c9f02af38afe093a2c82b311f9a1675d2857958a1aa28939df52f6f8589e785",
+      "words": 1158,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-know-thy-bestselling-sword-coast-creative-folks.mdx",
+      "attachments": [
+        {
+          "file": "CreatorsToWatch.docx",
+          "bytes": 144812,
+          "sha256": "7e423c86f6f286c88a25d9bf8ceef084ba6864d714754c44313b6e68f504ee21"
+        }
+      ],
+      "position": 157
+    },
+    {
+      "id": "174295004",
+      "series": "articles",
+      "number": null,
+      "source": "originals/ed-greenwood-gallop-to-your-destiny/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/gallop-to-your-174295004",
+      "title": "GALLOP TO YOUR DESTINY",
+      "postTitle": "GALLOP TO YOUR DESTINY",
+      "date": "2026-12-04",
+      "sha256": "91b9f4fa4cefff1a27bda33804c3f9cce1932bd75248c14bc5f2dfe2400e430a",
+      "words": 1870,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-gallop-to-your-destiny.mdx",
+      "attachments": [
+        {
+          "file": "SlowCedricsGallop.docx",
+          "bytes": 146727,
+          "sha256": "7780e9fb1d997f4a3360eefa1333827d156d6aff4a961b2eb6d1597c03f2231c"
+        }
+      ],
+      "position": 158
+    },
+    {
+      "id": "78615782",
+      "series": "realmslore",
+      "number": 1,
+      "source": "originals/ed-greenwood-realmslore-episode-1/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/secrets-of-thay-78615782",
+      "title": "Realmslore #1 — Secrets of Thay",
+      "postTitle": "Secrets of Thay: #Realmslore Ep1 (Extended Video)",
+      "date": "2023-02-13",
+      "sha256": "69aa7746fdccc2393c197591f960e1c7f63f3310bd74561ec5cd01032acb7989",
+      "words": 10738,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-1.mdx",
+      "attachments": [],
+      "position": 159
+    },
+    {
+      "id": "79329740",
+      "series": "realmslore",
+      "number": 2,
+      "source": "originals/ed-greenwood-realmslore-episode-2/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/is-cormyr-d-ds-79329740",
+      "title": "Realmslore #2 — Is Cormyr D&D's Camelot?",
+      "postTitle": "Is Cormyr D&D's Camelot?: #Realmslore Ep2 (Extended Video)",
+      "date": "2023-02-28",
+      "sha256": "3133208e66602d58ec84134529ecc3f56e716ea94f629c70e20e2491f8fd94a0",
+      "words": 10002,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-2.mdx",
+      "attachments": [],
+      "position": 160
+    },
+    {
+      "id": "79842695",
+      "series": "realmslore",
+      "number": 3,
+      "source": "originals/ed-greenwood-realmslore-episode-3/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/how-magic-works-79842695",
+      "title": "Realmslore #3 — How Magic Works",
+      "postTitle": "How Magic Works: #Realmslore Ep3 (Extended Video)",
+      "date": "2023-03-10",
+      "sha256": "50e7593d2125e1cac74b9b45cb68bffd18df5e0ecd75765f752d35e16f793650",
+      "words": 7570,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-3.mdx",
+      "attachments": [],
+      "position": 161
+    },
+    {
+      "id": "80151351",
+      "series": "realmslore",
+      "number": 4,
+      "source": "originals/ed-greenwood-realmslore-episode-4/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/metropolis-to-be-80151351",
+      "title": "Realmslore #4 — Metropolis to Ruins: Can Myth Drannor Be Rebuilt?",
+      "postTitle": "Metropolis to Ruins: Can Myth Drannor Be Rebuilt?: #Realmslore Ep4 (Extended Video)",
+      "date": "2023-03-17",
+      "sha256": "9e3257b1773ac078f549583b2bcd0a51d257c85be7c234b91b20d5a95e66ef56",
+      "words": 7620,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-4.mdx",
+      "attachments": [],
+      "position": 162
+    },
+    {
+      "id": "80482910",
+      "series": "realmslore",
+      "number": 5,
+      "source": "originals/ed-greenwood-realmslore-episode-5/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/mysteries-of-d-d-80482910",
+      "title": "Realmslore #5 — Mysteries of D&D: Behind Manshoon's Mask",
+      "postTitle": "Mysteries of D&D: Behind Manshoon's Mask: #Realmslore Ep5 (Extended Video)",
+      "date": "2023-03-24",
+      "sha256": "c798b4f133fcaed46977cbd4befc2052709c419224c43008fd2b903ed1e35467",
+      "words": 7404,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-5.mdx",
+      "attachments": [],
+      "position": 163
+    },
+    {
+      "id": "80811231",
+      "series": "realmslore",
+      "number": 6,
+      "source": "originals/ed-greenwood-realmslore-episode-6/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/this-d-d-setting-80811231",
+      "title": "Realmslore #6 — This D&D Setting Is Older Than You Think...",
+      "postTitle": "This D&D Setting Is Older Than You Think...: #Realmslore Ep6 (Extended Video)",
+      "date": "2023-03-31",
+      "sha256": "01386c7397813b617b83a08e51a9a3e39667a587aa7856eefbb54db4fa5ddc4a",
+      "words": 7173,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-6.mdx",
+      "attachments": [],
+      "position": 164
+    },
+    {
+      "id": "81162539",
+      "series": "realmslore",
+      "number": 7,
+      "source": "originals/ed-greenwood-realmslore-episode-7/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/magic-flaming-d-81162539",
+      "title": "Realmslore #7 — Magic Flaming Skulls Protect D&D's Gangland",
+      "postTitle": "Magic Flaming Skulls Protect D&D's Gangland: #Realmslore Ep7 (Extended Video)",
+      "date": "2023-04-07",
+      "sha256": "453045a3dd8fb6089c5db499c208d86d69d7e978ca3bbd86bb42482b793c69da",
+      "words": 5191,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-7.mdx",
+      "attachments": [],
+      "position": 165
+    },
+    {
+      "id": "81507915",
+      "series": "realmslore",
+      "number": 8,
+      "source": "originals/ed-greenwood-realmslore-episode-8/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/candlekeep-of-d-81507915",
+      "title": "Realmslore #8 — Candlekeep: The Creator of D&D's Greatest Library Shares Its Secrets",
+      "postTitle": "Candlekeep: The Creator of D&D's Greatest Library Shares Its Secrets: #Realmslore Ep8 (Extended Video)",
+      "date": "2023-04-14",
+      "sha256": "510db006ad6a473776a848a0861b4ba2c73a73ef3ae2be1d32038c881c6fc19a",
+      "words": 3826,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-8.mdx",
+      "attachments": [],
+      "position": 166
+    },
+    {
+      "id": "81826550",
+      "series": "realmslore",
+      "number": 9,
+      "source": "originals/ed-greenwood-realmslore-episode-9/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/rise-fall-of-d-81826550",
+      "title": "Realmslore #9 — The Rise & Fall of Netheril (D&D's Ancient Empire)",
+      "postTitle": "The Rise & Fall of Netheril (D&D's Ancient Empire): #Realmslore Ep9 (Extended Video)",
+      "date": "2023-04-21",
+      "sha256": "a7081c11d866fa42aaed49ef1af0f50accfeaf190af36c262b7cf19f913a64d5",
+      "words": 6607,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-9.mdx",
+      "attachments": [],
+      "position": 167
+    },
+    {
+      "id": "82167474",
+      "series": "realmslore",
+      "number": 10,
+      "source": "originals/ed-greenwood-realmslore-episode-10/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/neverwinters-its-82167474",
+      "title": "Realmslore #10 — Neverwinter's Mastermind Shares Its Secrets for Your Next D&D Campaign",
+      "postTitle": "Neverwinter's Mastermind Shares Its Secrets for Your Next D&D Campaign: #Realmslore Ep10 (Extended Video)",
+      "date": "2023-04-28",
+      "sha256": "f2e42751f7423f31f86186e37fc60cb28e15e873bfaf89398ce8f22c83f0bc5a",
+      "words": 5908,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-10.mdx",
+      "attachments": [],
+      "position": 168
+    },
+    {
+      "id": "82537230",
+      "series": "realmslore",
+      "number": 11,
+      "source": "originals/ed-greenwood-realmslore-episode-11/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/who-is-volo-in-d-82537230",
+      "title": "Realmslore #11 — Who Is Volo in D&D? (His Creator Tells All)",
+      "postTitle": "Who Is Volo in D&D? (His Creator Tells All): #Realmslore Ep11 (Extended Video)",
+      "date": "2023-05-05",
+      "sha256": "d01c48330cf407f7e16479b9f219741add706301ae211730fe9ee379c128728e",
+      "words": 6537,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-11.mdx",
+      "attachments": [],
+      "position": 169
+    },
+    {
+      "id": "82862588",
+      "series": "realmslore",
+      "number": 12,
+      "source": "originals/ed-greenwood-realmslore-episode-12/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/dark-secret-in-82862588",
+      "title": "Realmslore #12 — The Dark Secret Stirring in Baldur's Gate",
+      "postTitle": "The Dark Secret Stirring in Baldur's Gate: #Realmslore Ep12 (Extended Video)",
+      "date": "2023-05-12",
+      "sha256": "d118248c34669224eccd5305da10be4ee7094089da602bb37c23bf58c19018b1",
+      "words": 9098,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-12.mdx",
+      "attachments": [],
+      "position": 170
+    },
+    {
+      "id": "83216416",
+      "series": "realmslore",
+      "number": 13,
+      "source": "originals/ed-greenwood-realmslore-episode-13/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/how-d-d-changed-83216416",
+      "title": "Realmslore #13 — How D&D Completely Changed the Original Unther",
+      "postTitle": "How D&D Completely Changed the Original Unther: #Realmslore Ep13 (Extended Video)",
+      "date": "2023-05-19",
+      "sha256": "839ab9f57eeb3eed2f4479807369d3a46300acd02b49ff280f50397b0fc0cd8d",
+      "words": 8438,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-13.mdx",
+      "attachments": [],
+      "position": 171
+    },
+    {
+      "id": "83577599",
+      "series": "realmslore",
+      "number": 14,
+      "source": "originals/ed-greenwood-realmslore-episode-14/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/top-10-beholders-83577599",
+      "title": "Realmslore #14 — Top 10 Beholders Who Can TPK You",
+      "postTitle": "Top 10 Beholders Who Can TPK You: #Realmslore Ep14 (Extended Video)",
+      "date": "2023-05-27",
+      "sha256": "3763fc52f4f252b0b8c9fa9ca5f19b15af15091e4c43cc19a0bc67e7f178495e",
+      "words": 3461,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-14.mdx",
+      "attachments": [
+        {
+          "file": "10_dangerous_beholders_transcript.doc",
+          "bytes": 64512,
+          "sha256": "1fd5e8b5bf2bbfa6a3c98ca9a64b302c53f912ac50826c72923b2d35e0b38321"
+        }
+      ],
+      "position": 172
+    },
+    {
+      "id": "83932426",
+      "series": "realmslore",
+      "number": 15,
+      "source": "originals/ed-greenwood-realmslore-episode-15/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/top-5-deadliest-83932426",
+      "title": "Realmslore #15 — Top 5 DEADLIEST Daggers for Your Next D&D Character",
+      "postTitle": "Top 5 DEADLIEST Daggers for Your Next D&D Character: #Realmslore Ep15 (Extended Video)",
+      "date": "2023-06-02",
+      "sha256": "be83c66ff5e6d418a2049acaba2ca92dd3709e33d0dfe360b211d4462a2747fb",
+      "words": 2001,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-15.mdx",
+      "attachments": [
+        {
+          "file": "5_deadliest_daggers.doc",
+          "bytes": 46080,
+          "sha256": "019b67d5409320919a357fe4cb631813d05ccd4af9668d7ea414bdb94fcf20f3"
+        }
+      ],
+      "position": 173
+    },
+    {
+      "id": "84307666",
+      "series": "realmslore",
+      "number": 16,
+      "source": "originals/ed-greenwood-realmslore-episode-16/source.json",
+      "url": "https://www.patreon.com/EdGreenwood/posts/these-thieves-84307666",
+      "title": "Realmslore #16 — These THIEVES will have you rerolling a rogue",
+      "postTitle": "These THIEVES will have you rerolling a rogue: #Realmslore Ep16 (Extended Video)",
+      "date": "2023-06-09",
+      "sha256": "2b168157700713f469a0a27af503817d5842cc522c18cb1a086861b9a9916b99",
+      "words": 2505,
+      "article": "src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-16.mdx",
+      "attachments": [
+        {
+          "file": "8_thieves.doc",
+          "bytes": 51712,
+          "sha256": "92192c6a776b6ef8dbee7aa174c3c2b1ecf0a7e73623a7f024849b47a114cb4e"
+        }
+      ],
+      "position": 174
+    }
+  ]
+}

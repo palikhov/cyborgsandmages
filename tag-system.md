@@ -177,6 +177,7 @@
 - `Sean K. Reynolds and Owen K.C. Stephens`
 - `Sean McGovern`
 - `Sean Manning`
+- `Senda Linaugh`
 - `Serban Ionita`
 - `Shawn Merwin`
 - `Skerples`
@@ -341,6 +342,7 @@
 | `Sean K. Reynolds and Owen K.C. Stephens` | `Sean K. Reynolds and Owen K.C. Stephens` |
 | `Sean McGovern` | `Sean McGovern` |
 | `Sean Manning` | `Sean Manning` |
+| `Senda Linaugh` | `Senda Linaugh` |
 | `Serban Ionita` | `Serban Ionita` |
 | `Shawn Merwin` | `Shawn Merwin` |
 | `Skerples` | `Skerples` |

@@ -1,4 +1,5 @@
 import { alternativeChapters, readingSeries } from "./readingSeries.ts";
+import { tagPath } from "./tagPath.ts";
 
 type Entry = { slug: string; data: { title: string; tags?: string[] } };
 type Link = { href: string; label: string };
@@ -244,7 +245,7 @@ export function createReadingGuides(posts: Entry[], sources: Record<string, stri
 			const tag = candidates.sort((a, b) =>
 				Number(general.has(a)) - Number(general.has(b)) || counts.get(a)! - counts.get(b)!
 			)[0];
-			if (tag) guide(slug).collections.unshift({ href: "/tags/" + encodeURIComponent(tag), label: tag });
+			if (tag) guide(slug).collections.unshift({ href: tagPath(tag), label: tag });
 			else if (tags.includes("Перевод")) addCollection(slug, "translations/translations-index");
 		}
 	}

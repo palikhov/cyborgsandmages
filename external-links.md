@@ -5908,6 +5908,10 @@
 
 - `src/content/posts/translations/patchworkpaladin-the-faction-turn.mdx`
 
+## <https://pelgranepress.com/2018/03/20/playing-to-lift-making-characters-shine>
+
+- `src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx`
+
 ## <https://pelgranepress.com/nights-black-agents>
 
 - `src/content/posts/translations/pelgrane-i-know-a-guy-integrating-player-generated-characters-into-adventures.mdx`
@@ -13353,6 +13357,18 @@
 ## <https://www.nethack.org>
 
 - `src/content/posts/translations/alexandrian-odd-caverns-thracia-part-1-character-creation.mdx`
+
+## <https://www.nordiclarp.org/2015/04/29/the-art-of-steering-bringing-the-player-and-the-character-back-together>
+
+- `src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx`
+
+## <https://www.nordiclarp.org/2018/02/21/play-lift-not-just-lose>
+
+- `src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx`
+
+## <https://www.nordiclarp.org/wiki/Seasons_of_Larp>
+
+- `src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx`
 
 ## <https://www.nti.org/learn/countries/russia/chemical>
 

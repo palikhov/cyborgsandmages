@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import { createReadingGuides, lostLore } from "../src/utils/readingOrder.ts";
+import { tagSegment, tagPath } from "../src/utils/tagPath.ts";
 
 import { createRequire } from "node:module";
 import { posix } from "node:path";
@@ -38,6 +39,21 @@ for (const path of readdirSync(root, { recursive: true })) {
 }
 const entry = (slug) => ({ slug, data: { title: slug } });
 const guides = createReadingGuides(posts, sources, read("../tag-system.md"));
+
+test("tag links resolve to unique single-segment Astro routes", () => {
+	const tags = new Set(posts.flatMap(post => post.data.tags));
+	tags.add("Lilith / Majin Evelyn");
+	tags.add("Lilith ~2f Majin Evelyn");
+	const routes = new Set();
+	for (const tag of tags) {
+		const segment = tagSegment(tag);
+		assert.match(segment, /^[^/\\?#%]+$/, tag);
+		assert.equal(decodeURIComponent(tagPath(tag)), "/tags/" + segment);
+		assert.ok(!routes.has(segment), tag);
+		routes.add(segment);
+	}
+	assert.equal(tagPath("D&D 5e"), "/tags/D%26D%205e");
+});
 
 test("series follow published reading order, with reciprocal steps and no loops", () => {
 	const groups = new Map();
@@ -115,7 +131,7 @@ test("all public articles lead to a relevant existing index or a shared topic", 
 			assert.ok(label && href !== "/posts/" + slug, slug);
 			if (href.startsWith("/tags/")) {
 				assert.ok(data.tags.includes(label) && tags.get(label) > 1, slug);
-				assert.equal(href, "/tags/" + encodeURIComponent(label));
+				assert.equal(href, tagPath(label));
 			} else if (href === "/srd/1") {
 				assert.ok(posts.some(post => post.slug.startsWith("srd/")));
 				assert.match(read("../src/consts.ts"), /path: "srd"/);

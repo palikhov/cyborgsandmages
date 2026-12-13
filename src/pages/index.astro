@@ -1,5 +1,6 @@
 ---
 import { getPublicPosts } from "~utils/publicPosts";
+import { tagPath } from "~utils/tagPath";
 import { Image } from "astro:assets";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
@@ -139,7 +140,7 @@ const projects = [
 			<div class="flex flex-wrap gap-2">
 				{
 					primaryTags.map(({ tag, count }) => (
-						<a href={`/tags/${tag}`} class="tag">
+						<a href={tagPath(tag)} class="tag">
 							{tag} <span class="text-brand-wave">{count}</span>
 						</a>
 					))
