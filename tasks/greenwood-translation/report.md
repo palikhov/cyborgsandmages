@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 71. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 101.
+Из 174 материалов опубликовано в репозитории 72. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 100.
 
 ## Сверки
 
@@ -92,6 +92,7 @@
 | 70 | [79088174](results/79088174/report.md) | [Зазесспур в 1490-е годы ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-zazesspur-in-the-1490s-dr.mdx) |
 | 71 | [79276925](results/79276925/report.md) | [Что и где искать в Сюзейле](../../src/content/posts/forgotten-realms/ed-greenwood-some-of-whats-where-in-suzail.mdx) |
 | 73 | [79623530](results/79623530/report.md) | [Каково это — придумывать чудовищ](../../src/content/posts/forgotten-realms/ed-greenwood-being-the-monster-man.mdx) |
+| 74 | [79943948](results/79943948/report.md) | [Дом Меча с Крюком](../../src/content/posts/forgotten-realms/ed-greenwood-the-house-of-the-hook-sword.mdx) |
 
 ## Дубли
 
