@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 60 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 72 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -66,18 +66,18 @@
 | 58 | [19](results/19/report.md) | [См. стр. XX. Кто будет говорить?](https://pelgranepress.com/2025/05/28/see-page-xx-who-does-the-talking/) | Опубликовано | [MDX](../../src/content/posts/translations/pelgrane-see-page-xx-who-does-the-talking.mdx) |
 | 59 | [20](results/20/report.md) | [Расследования в DCC](https://diyanddragons.blogspot.com/2019/06/investigations-in-dcc.html) | Опубликовано | [MDX](../../src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx) |
 | 60 | [26](results/26/report.md) | [Правило конфликта при создании НИП](https://gnomestew.com/the-conflict-rule-of-npc-design/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-the-conflict-rule-of-npc-design.mdx) |
-| 61 | 28 | [Когда персонажи Мастера разговаривают друг с другом](https://gnomestew.com/when-npcs-speak-amongst-themselves/) | Ожидает | — |
-| 62 | 30 | [Чудовища, которые угрожают доверию](https://www.prismaticwasteland.com/blog/social-monsters) | Ожидает | — |
-| 63 | 32 | [Можно ли применять социальные способности к другим героям?](https://pelgranepress.com/2016/06/01/see-p-xx-using-interpersonal-abilities-on-other-gumshoe-pcs/) | Ожидает | — |
-| 64 | 37 | [Как придать знаниям ценность](https://blog.trilemma.com/2015/10/making-knowledge-valuable.html) | Ожидает | — |
-| 65 | 39 | [Несколько ловушек](https://goblinpunch.blogspot.com/2018/08/some-traps.html?m=0) | Ожидает | — |
-| 66 | 41 | [Двадцать архитектурных деталей для запоминающегося подземелья](https://www.paperspencils.com/20-architectural-features-for-memorable-dungeons/) | Ожидает | — |
-| 67 | 42 | [Изменчивые участки подземелья](https://www.paperspencils.com/flux-space-in-dungeons/) | Ожидает | — |
-| 68 | 43 | [Уютные катакомбы. Пример изменчивого подземелья](https://www.paperspencils.com/the-cozy-catacombs-a-demonstration-of-flux-space/) | Ожидает | — |
-| 69 | 47 | [Песочница стартового набора № 1. Пик Ледяного Шпиля](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-1-icespire-peak.html) | Ожидает | — |
-| 70 | 48 | [Песочница стартового набора № 2. Старый Совиный колодец](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-2-old-owl-well.html) | Ожидает | — |
-| 71 | 49 | [Песочница стартового набора № 3. Руины Громового Дерева](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-3-ruins-of.html) | Ожидает | — |
-| 72 | 50 | [Песочница стартового набора № 8. Топь Мертвецов](https://my-realms.blogspot.com/2014/09/starter-set-sandbox-8-mere-of-dead-men.html) | Ожидает | — |
+| 61 | [28](results/28/report.md) | [Когда НИП разговаривают… между собой](https://gnomestew.com/when-npcs-speak-amongst-themselves/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-when-npcs-speak-amongst-themselves.mdx) |
+| 62 | [30](results/30/report.md) | [Социальные чудовища](https://www.prismaticwasteland.com/blog/social-monsters) | Опубликовано | [MDX](../../src/content/posts/translations/prismaticwasteland-social-monsters.mdx) |
+| 63 | [32](results/32/report.md) | [См. стр. XX. GUMSHOE. Способности к общению в разговорах между сыщиками](https://pelgranepress.com/2016/06/01/see-p-xx-using-interpersonal-abilities-on-other-gumshoe-pcs/) | Опубликовано | [MDX](../../src/content/posts/translations/pelgrane-see-p-xx-using-interpersonal-abilities-on-other-gumshoe-pcs.mdx) |
+| 64 | [37](results/37/report.md) | [Как придать знаниям ценность](https://blog.trilemma.com/2015/10/making-knowledge-valuable.html) | Опубликовано | [MDX](../../src/content/posts/translations/trilemma-making-knowledge-valuable.mdx) |
+| 65 | [39](results/39/report.md) | [Несколько ловушек](https://goblinpunch.blogspot.com/2018/08/some-traps.html?m=0) | Опубликовано | [MDX](../../src/content/posts/translations/goblinpunch-some-traps.mdx) |
+| 66 | [41](results/41/report.md) | [20 архитектурных деталей, которые сделают подземелье запоминающимся](https://www.paperspencils.com/20-architectural-features-for-memorable-dungeons/) | Опубликовано | [MDX](../../src/content/posts/translations/papers-pencils-20-architectural-features-for-memorable-dungeons.mdx) |
+| 67 | [42](results/42/report.md) | [Текучее пространство в подземельях](https://www.paperspencils.com/flux-space-in-dungeons/) | Опубликовано | [MDX](../../src/content/posts/translations/papers-pencils-flux-space-in-dungeons.mdx) |
+| 68 | [43](results/43/report.md) | [Уютные катакомбы. Как работает текучее пространство](https://www.paperspencils.com/the-cozy-catacombs-a-demonstration-of-flux-space/) | Опубликовано | [MDX](../../src/content/posts/translations/papers-pencils-the-cozy-catacombs-a-demonstration-of-flux-space.mdx) |
+| 69 | [47](results/47/report.md) | [Песочница стартового набора № 1. Пик Ледяного Шпиля](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-1-icespire-peak.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx) |
+| 70 | [48](results/48/report.md) | [Песочница стартового набора № 2. Старый Совиный колодец](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-2-old-owl-well.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx) |
+| 71 | [49](results/49/report.md) | [Песочница стартового набора № 3. Руины Громодерева](https://my-realms.blogspot.com/2014/07/starter-set-sandbox-3-ruins-of.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-3-ruins-of-thundertree.mdx) |
+| 72 | [50](results/50/report.md) | [Песочница стартового набора № 8. Болото Мёртвых](https://my-realms.blogspot.com/2014/09/starter-set-sandbox-8-mere-of-dead-men.html) | Опубликовано | [MDX](../../src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx) |
 | 73 | 53 | [Путеводитель по «Тайнам Кэндлкипа»](https://thecampaign20xx.blogspot.com/2021/05/a-guide-to-candlekeep-mysteries.html) | Ожидает | — |
 | 74 | 54 | [Чем заняться между приключениями в D&D](https://thecampaign20xx.blogspot.com/2015/08/dungeons-dragons-guide-to-downtime.html) | Ожидает | — |
 | 75 | 56 | [Общий простой. Как почтить память погибшего](https://maziriansgarden.blogspot.com/2024/06/group-downtime-activities-remembering.html?m=0) | Ожидает | — |

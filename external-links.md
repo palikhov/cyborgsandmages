@@ -70,6 +70,7 @@
 ## <http://archive.wizards.com/default.asp?x=dnd/wn/20040310a>
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-6-part-1.mdx`
+- `src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx`
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
 ## <http://arsludi.lamemage.com/index.php/94/west-marches-running-your-own>
@@ -139,14 +140,20 @@
 ## <http://blog.trilemma.com/2014/10/gameable-campaign-capital-in.html>
 
 - `src/content/posts/translations/trilemma-interesting-and-useful-dungeon-descriptions.mdx`
+- `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
 
 ## <http://blog.trilemma.com/2014/10/non-mechanical-difficulty-levels-for.html>
 
 - `src/content/posts/translations/trilemma-interesting-and-useful-dungeon-descriptions.mdx`
+- `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
 
 ## <http://blog.trilemma.com/2014/10/what-will-they-do-with-us.html>
 
 - `src/content/posts/translations/trilemma-interesting-and-useful-dungeon-descriptions.mdx`
+
+## <http://blog.trilemma.com/2015/10/the-water-shade.html>
+
+- `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
 
 ## <http://bloodofprokopius.blogspot.com/2011/12/meditating-on-random-encounter-tables.html>
 
@@ -589,6 +596,10 @@
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
 
+## <http://dungeonofsigns.blogspot.com>
+
+- `src/content/posts/translations/papers-pencils-flux-space-in-dungeons.mdx`
+
 ## <http://dungeonofsigns.blogspot.com/2014/01/1-sword-equivilents.html>
 
 - `src/content/posts/translations/hackslashmaster-magical-plus-one-weapons.mdx`
@@ -918,6 +929,10 @@
 
 - `src/content/posts/translations/alexandrian-art-of-the-key-2-essential-key.mdx`
 
+## <http://hackslashmaster.blogspot.com/2011/02/on-tricks-empty-rooms-and-basic-trap.html>
+
+- `src/content/posts/translations/papers-pencils-flux-space-in-dungeons.mdx`
+
 ## <http://hackslashmaster.blogspot.com/2011/09/on-list-of-ways-youre-ruining-your-game.html>
 
 - `src/content/posts/translations/dreams-lich-house-shell-game-in-the-sandbox.mdx`
@@ -1205,9 +1220,17 @@
 
 - `src/content/posts/translations/alexandrian-rules-vs-rulings.mdx`
 
-## <http://my-realms.blogspot.com/2014/07/starter-set-sandbox-3-ruins-of.html>
+## <http://my-realms.blogspot.com/2012/09/a-forgotten-realms-megadungeon-ii.html>
 
-- `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-4-part-1.mdx`
+- `src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx`
+
+## <http://my-realms.blogspot.com/2014/01/age-of-upheaval-3-campaign-arc-first.html>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx`
+
+## <http://my-realms.blogspot.com/2014/01/silver-marches-sandbox-13-shattered.html>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx`
 
 ## <http://myarmoury.com/feature_arms_gls.html>
 
@@ -2838,6 +2861,7 @@
 ## <http://www.dndclassics.com/product_reviews.php?products_id=17104&it=1>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
+- `src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx`
 
 ## <http://www.dragonsfoot.org>
 
@@ -3355,10 +3379,6 @@
 
 - `src/content/posts/translations/coinsandscrolls-building-castles.mdx`
 
-## <http://www.paperspencils.com/2017/07/09/flux-space-in-dungeons>
-
-- `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
-
 ## <http://www.patreon.com/justinalexander>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
@@ -3678,13 +3698,37 @@
 
 - `src/content/posts/translations/dmdavid-player-obligation.mdx`
 
+## <http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20140528>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-3-ruins-of-thundertree.mdx`
+
+## <http://www.wizards.com/Dnd/Article.aspx?x=dnd/dun/giants3>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
+
 ## <http://www.wizards.com/default.asp?x=dnd/4ex/20080505a>
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
 
+## <http://www.wizards.com/default.asp?x=dnd/wn/20020227a>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-3-ruins-of-thundertree.mdx`
+
+## <http://www.wizards.com/default.asp?x=dnd/wn/20030716a>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-3-ruins-of-thundertree.mdx`
+
 ## <http://www.wizards.com/dnd/Article.aspx?x=dnd/4ll/20111122>
 
 - `src/content/posts/translations/alexandrian-in-defense-of-system-mastery.mdx`
+
+## <http://www.wizards.com/dnd/Article.aspx?x=dnd/dragon/2013March>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
+
+## <http://www.wizards.com/dnd/Article.aspx?x=dnd/toon/G2>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
 
 ## <http://www.wolflair.com/hero_lab>
 
@@ -5576,6 +5620,7 @@
 - `src/content/posts/translations/goblinpunch-a-comprehensive-guide-to-secret-doors.mdx`
 - `src/content/posts/translations/goblinpunch-how-to-handle-parley-as-osr-dm.mdx`
 - `src/content/posts/translations/goblinpunch-puzzle-dos-and-donts-some-examples.mdx`
+- `src/content/posts/translations/goblinpunch-some-traps.mdx`
 
 ## <https://goblinpunch.blogspot.com/2017/10/impact.html>
 
@@ -5910,6 +5955,10 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <https://norn-noszka.com>
+
+- `src/content/posts/translations/prismaticwasteland-social-monsters.mdx`
+
 ## <https://obsidian.md>
 
 - `src/content/posts/translations/manage-your-information.mdx`
@@ -6091,6 +6140,10 @@
 ## <https://plus.google.com/+JonathanTweet/posts/LXCKdDqaZUy>
 
 - `src/content/posts/translations/gaming-logic-hit-points.mdx`
+
+## <https://plus.google.com/103667855585775066713>
+
+- `src/content/posts/translations/papers-pencils-the-cozy-catacombs-a-demonstration-of-flux-space.mdx`
 
 ## <https://plus.google.com/104927909965528500794>
 
@@ -6312,6 +6365,10 @@
 ## <https://rpg.stackexchange.com/questions/96829/remembering-to-add-tracks-and-signs-of-wandering-monsters/96854>
 
 - `src/content/posts/translations/encounter-grid-six-years-out.mdx`
+
+## <https://rpgcharacters.wordpress.com>
+
+- `src/content/posts/translations/papers-pencils-20-architectural-features-for-memorable-dungeons.mdx`
 
 ## <https://rpgcharacters.wordpress.com/2016/04/08/the-caravanserai>
 
@@ -6602,6 +6659,10 @@
 ## <https://songoftheblade.wordpress.com/2016/10/13/a-history-of-the-fighters-extra-attacks-versus-low-level-monsters>
 
 - `src/content/posts/translations/tribality-fighter-class-part-one.mdx`
+
+## <https://soogagames.blogspot.com/2018/08/34-good-traps.html?showComment=1534815083019>
+
+- `src/content/posts/translations/goblinpunch-some-traps.mdx`
 
 ## <https://sourcebooks.fordham.edu/source/542procopius-plague.asp>
 
@@ -6968,6 +7029,10 @@
 ## <https://stock.adobe.com/images/young-gymnast-girl-stretching-and-training-beauty-flexible-dancer-posing-in-studio/576039835>
 
 - `src/content/posts/translations/alexandrian-random-dd-tip-acrobatics-vs-athletics.mdx`
+
+## <https://stonewerks.wordpress.com>
+
+- `src/content/posts/translations/papers-pencils-20-architectural-features-for-memorable-dungeons.mdx`
 
 ## <https://store.steampowered.com/app/1434950/HighFleet>
 
@@ -13512,9 +13577,21 @@
 
 - `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
 
+## <https://www.paperspencils.com/dungeon-moon>
+
+- `src/content/posts/translations/papers-pencils-flux-space-in-dungeons.mdx`
+
+## <https://www.paperspencils.com/dungeon-of-signs-map-contest-entry>
+
+- `src/content/posts/translations/papers-pencils-20-architectural-features-for-memorable-dungeons.mdx`
+
 ## <https://www.paperspencils.com/making-cleric-magic-weirder-glory-from-god>
 
 - `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <https://www.paperspencils.com/on-a-red-world-alone>
+
+- `src/content/posts/translations/papers-pencils-flux-space-in-dungeons.mdx`
 
 ## <https://www.paperspencils.com/on-a-red-world-alone-handling-factions>
 
@@ -13611,6 +13688,10 @@
 
 - `src/content/posts/translations/ludusludorum-dd-isnt-even-human.mdx`
 
+## <https://www.prismaticwasteland.com/blog/doppelgnger-dos-and-donts>
+
+- `src/content/posts/translations/prismaticwasteland-social-monsters.mdx`
+
 ## <https://www.prismaticwasteland.com/blog/hacking-lockpicking-to-unlock-hacking>
 
 - `src/content/posts/translations/prismaticwasteland-hostile-negotiations-a-framework-for-social-combat.mdx`
@@ -13618,6 +13699,10 @@
 ## <https://www.prismaticwasteland.com/blog/my-favorite-trap>
 
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <https://www.prismaticwasteland.com/shop/p/barkeep-bundle>
+
+- `src/content/posts/translations/prismaticwasteland-social-monsters.mdx`
 
 ## <https://www.profantasy.com/products/cc3.asp>
 
