@@ -193,6 +193,7 @@
 - `The Usual Tongues`
 - `Tiffany Reynolds`
 - `Tomás Giménez Rioja`
+- `Troy E. Taylor`
 - `Unknown`
 - `W. F. Smith`
 - `Wallace Cleaves`
@@ -361,6 +362,7 @@
 | `The Usual Tongues` | `The Usual Tongues` |
 | `Tiffany Reynolds` | `Tiffany Reynolds` |
 | `Tomás Giménez Rioja` | `Tomás Giménez Rioja` |
+| `Troy E. Taylor` | `Troy E. Taylor` |
 | `Unknown` | `Unknown` |
 | `W. F. Smith` | `W. F. Smith` |
 | `Wallace Cleaves` | `Wallace Cleaves` |

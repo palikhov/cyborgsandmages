@@ -730,6 +730,7 @@
 
 ## <http://falsemachine.blogspot.com/2021/02/sticky-goblins.html>
 
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
 
 ## <http://fomalhaut.lfg.hu/2010/03/04/broken-wastes>
@@ -1037,10 +1038,6 @@
 ## <http://hillcantons.blogspot.com/2012/07/kezmarok-great-tour-part-one.html>
 
 - `src/content/posts/translations/running-ruined-cities.mdx`
-
-## <http://hillcantons.blogspot.com/2013/04/pointcrawling-urban-ruins-part-one.html>
-
-- `src/content/posts/translations/vertical-pointcrawls.mdx`
 
 ## <http://hillcantons.blogspot.com/2014/11/pointcrawl-series-index.html>
 
@@ -1390,6 +1387,10 @@
 ## <http://ringmar.net/irhistorynew/index.php/2015/10/09/were-the-manchus-nomads>
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-iv.mdx`
+
+## <http://riseupcomus.blogspot.com/2021/09/in-search-of-better-travel-rules.html>
+
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 
 ## <http://roalddahl.wikia.com/wiki/Vermicious_Knids>
 
@@ -3866,6 +3867,7 @@
 
 ## <https://acoup.blog/2021/01/15/miscellanea-insurrections-ancient-and-modern-and-also-meet-the-academicats>
 
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
 - `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
 - `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
@@ -3901,6 +3903,7 @@
 
 ## <https://acoup.blog/2022/02/11/collections-rome-decline-and-fall-part-iii-things>
 
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
 
 ## <https://acoup.blog/2022/04/01/collection-total-wars-missing-infantry-type>
@@ -4409,6 +4412,10 @@
 
 - `src/content/posts/translations/acoup-journey-of-the-roman-gladius.mdx`
 
+## <https://chiquitafajita.blogspot.com/2022/04/combined-encounter-checks-tables-using-d.html>
+
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
+
 ## <https://chs.harvard.edu/CHS/article/display/5625.part-iii-structures-chapter-8-thomas-j-figueira-the-demography-of-the-spartan-helots>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
@@ -4592,6 +4599,7 @@
 
 ## <https://d4caltrops.com>
 
+- `src/content/posts/translations/d4caltrops-d100-wilderness-woes-hinterland-hazards.mdx`
 - `src/content/posts/translations/d4caltrops-wilderness-landmarks-and-overland-discoveries.mdx`
 
 ## <https://d66kobolds.blogspot.com/2021/03/play-worlds-not-rules-design-challenge.html>
@@ -5146,6 +5154,10 @@
 
 - `src/content/posts/translations/dump-stat-fun-facts-spells-edition.mdx`
 
+## <https://dungeonofsigns.blogspot.com/2016/10/monster-design-and-necessity.html>
+
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
+
 ## <https://dysonlogos.blog/2016/08/05/the-grand-library-of-coruvon>
 
 - `src/content/posts/translations/alexandrian-visualizing-combat.mdx`
@@ -5250,6 +5262,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Colonies_in_antiquity>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
+
 ## <https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)>
 
 - `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
@@ -5277,6 +5293,10 @@
 ## <https://en.wikipedia.org/wiki/Einsatzgruppen>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Factory_(trading_post)>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
 
 ## <https://en.wikipedia.org/wiki/Falcata>
 
@@ -5430,6 +5450,10 @@
 
 - `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
 
+## <https://en.wikipedia.org/wiki/Paestum>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
+
 ## <https://en.wikipedia.org/wiki/Pankration>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
@@ -5438,9 +5462,21 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vii-spartan-ends.mdx`
 
+## <https://en.wikipedia.org/wiki/Penteconter>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
+
 ## <https://en.wikipedia.org/wiki/Pericles>
 
 - `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
+
+## <https://en.wikipedia.org/wiki/Phoenicia>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
+
+## <https://en.wikipedia.org/wiki/Phoenician_alphabet>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
 
 ## <https://en.wikipedia.org/wiki/Plataea>
 
@@ -5865,6 +5901,7 @@
 
 ## <https://goblinpunch.blogspot.com/2017/10/impact.html>
 
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
 
 ## <https://goblinpunch.blogspot.com/2020/04/lair-of-lamb-final.html>
@@ -6039,6 +6076,10 @@
 ## <https://ko-fi.com/noxaeturnus>
 
 - `src/content/posts/translations/angrygm-battletoads-problem.mdx`
+
+## <https://legacy.aonprd.com/ultimateCampaign/downtime.html>
+
+- `src/content/posts/translations/gnomestew-troys-crock-pot-politics-in-campaign-downtime.mdx`
 
 ## <https://legacy.drivethrurpg.com/product/19676/Book-of-Fiends?affiliate_id=81207>
 
@@ -7351,6 +7392,10 @@
 ## <https://stonewerks.wordpress.com>
 
 - `src/content/posts/translations/papers-pencils-20-architectural-features-for-memorable-dungeons.mdx`
+
+## <https://store.paizo.com/pathfinder-rpg-ultimate-campaign>
+
+- `src/content/posts/translations/gnomestew-troys-crock-pot-politics-in-campaign-downtime.mdx`
 
 ## <https://store.steampowered.com/app/1434950/HighFleet>
 
@@ -13902,6 +13947,10 @@
 
 - `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
 
+## <https://www.necropraxis.com/2017/11/22/hazard-system-v0-3>
+
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
+
 ## <https://www.nethack.org>
 
 - `src/content/posts/translations/alexandrian-odd-caverns-thracia-part-1-character-creation.mdx`
@@ -13996,6 +14045,10 @@
 ## <https://www.paperspencils.com/spending-money-training>
 
 - `src/content/posts/translations/papers-pencils-the-haven-turn.mdx`
+
+## <https://www.paperspencils.com/structuring-encounter-tables>
+
+- `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 
 ## <https://www.paperspencils.com/stuff-which-never-works>
 
@@ -14227,6 +14280,10 @@
 ## <https://www.redraggedfiend.com/practical-settlement-design-dnd>
 
 - `src/content/posts/translations/forlorn-encystment-on-settlements.mdx`
+
+## <https://www.researchgate.net/publication/236157707_Developments_in_Mediterranean_shipping_and_maritime_trade_from_200_BC_to_AD_1000>
+
+- `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
 
 ## <https://www.researchgate.net/publication/273946812_The_Invisible_Rules_of_Role-Playing_The_Social_Framework_of_Role-Playing_Process>
 

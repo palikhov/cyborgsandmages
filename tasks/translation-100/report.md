@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 93 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 99 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -99,12 +99,12 @@
 | 91 | [86](results/86/report.md) | [Как устроен полис. Часть IIb. Архонты](https://acoup.blog/2023/03/24/collections-how-to-polis-101-part-iib-archons/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx) |
 | 92 | [87](results/87/report.md) | [Как устроен полис. Часть IIc. Суды](https://acoup.blog/2023/04/07/collections-how-to-polis-101-part-iic-the-courts/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx) |
 | 93 | [88](results/88/report.md) | [Как устроен полис. Часть III. Люди и боги за пределами круга граждан](https://acoup.blog/2023/04/14/collections-how-to-polis-part-iii-people-and-gods-beyond-the-politai/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx) |
-| 94 | 89 | [Греческая и финикийская колонизация](https://acoup.blog/2023/10/13/collections-ancient-greek-and-phoenician-colonization/) | Ожидает | — |
-| 95 | 92 | [Политика между приключениями](https://gnomestew.com/troys-crock-pot-politics-in-campaign-downtime/) | Ожидает | — |
-| 96 | 94 | [По руинам города от точки к точке. Часть 1](https://hillcantons.blogspot.com/2013/04/pointcrawling-urban-ruins-part-one.html) | Ожидает | — |
-| 97 | 95 | [Гекскраул на скорую руку](https://blog.trilemma.com/2014/08/dirty-hex-crawl.html) | Ожидает | — |
-| 98 | 97 | [Как составлять таблицы встреч. Переработанная версия](https://www.paperspencils.com/structuring-encounter-tables-amended-restated/) | Ожидает | — |
-| 99 | 99 | [Сто опасностей дикой местности](https://blog.d4caltrops.com/2025/05/d100-wilderness-woes-hinterland-hazards.html) | Ожидает | — |
+| 94 | [89](results/89/report.md) | [Греческая и финикийская колонизация в древности](https://acoup.blog/2023/10/13/collections-ancient-greek-and-phoenician-colonization/) | Опубликовано | [MDX](../../src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx) |
+| 95 | [92](results/92/report.md) | [Из котелка Троя. Политика между приключениями](https://gnomestew.com/troys-crock-pot-politics-in-campaign-downtime/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-troys-crock-pot-politics-in-campaign-downtime.mdx) |
+| 96 | [94](results/94/report.md) | [Поинткраул городских руин. Часть первая](https://hillcantons.blogspot.com/2013/04/pointcrawling-urban-ruins-part-one.html) | Опубликовано | [MDX](../../src/content/posts/translations/hillcantons-pointcrawling-urban-ruins-part-one.mdx) |
+| 97 | [95](results/95/report.md) | [Гекскраул на скорую руку](https://blog.trilemma.com/2014/08/dirty-hex-crawl.html) | Опубликовано | [MDX](../../src/content/posts/translations/trilemma-dirty-hex-crawl.mdx) |
+| 98 | [97](results/97/report.md) | [Как составлять таблицы встреч. Переработанная и дополненная версия](https://www.paperspencils.com/structuring-encounter-tables-amended-restated/) | Опубликовано | [MDX](../../src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx) |
+| 99 | [99](results/99/report.md) | [Сто бед и опасностей дикой местности](https://blog.d4caltrops.com/2025/05/d100-wilderness-woes-hinterland-hazards.html) | Опубликовано | [MDX](../../src/content/posts/translations/d4caltrops-d100-wilderness-woes-hinterland-hazards.mdx) |
 | 100 | 100 | [Сценки для случайных встреч в пути](https://blog.d4caltrops.com/2021/03/wilderness-encounter-vignette-tables.html) | Ожидает | — |
 
 ## Блокировки
