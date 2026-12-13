@@ -21,6 +21,20 @@ const terms = rows.filter(r => r.length === 7);
 const norm = s => s.normalize('NFC').toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ');
 const output = v => console.log(JSON.stringify(v, null, 2));
 const next = items.find(r => status(r) === 'working') ?? items.find(r => status(r) === 'pending');
+const spoken = r => r.series === 'realmslore' || ['85610279','86727842','86995475'].includes(r.id);
+const finished = r => ['done', 'duplicate'].includes(status(r));
+const due = [];
+function requireReview(key) {
+  const path = dir + '/results/reviews/' + key + '.md';
+  if (!existsSync(path) || !read(path).trim()) due.push(path);
+}
+const translated = items.filter(r => status(r) === 'done').length;
+if (translated >= 3) requireReview('after-3');
+for (let n = 10; n <= translated; n += 10) requireReview('after-' + n);
+for (const [group, members] of Object.entries(Object.groupBy(items, r => r.series))) {
+  if (members.every(finished)) requireReview('series-' + group);
+}
+if (items.every(finished)) requireReview('final');
 
 function source(r) {
   const s = json(r.source);
@@ -77,7 +91,9 @@ function check() {
       if (st === 'duplicate') assert.ok(p.existingUrl && p.reason, 'Укажи перевод и основание');
       if (st === 'working') assert.ok(p.step, 'Укажи этап');
       if (st === 'done') {
-        assert.ok(['fidelity','proofreading','recheck','independent','glossary','technical'].every(k =>
+        const fields = ['fidelity','proofreading','recheck','independent','glossary','technical','formatReview','termUsage'];
+        if (spoken(r)) fields.push('transcriptReview');
+        assert.ok(fields.every(k =>
           typeof p[k] === 'string' && p[k].trim()), 'Неполный отчёт о проверках');
         assert.ok(['validate','preview','apply','check','terms'].every(k => p.checks?.[k] === true), 'Неполные проверки');
         assert.ok(existsSync(dir + '/results/' + r.id + '/report.md'));
@@ -93,21 +109,27 @@ function check() {
     .map(d => 'originals/' + d.name + '/source.json')
     .filter(p => !paths.has(p) && existsSync(p) && json(p).author === author);
   output({ count, titles: titles.length, terms: terms.length, attachments: items.flatMap(r => r.attachments).length,
-    next: next?.id ?? null, existing, extra, errors, complete: !errors.length && !extra.length && count.done + count.duplicate === items.length });
+    reviewsDue: due, next: due.length ? null : next?.id ?? null, existing, extra, errors,
+    complete: !due.length && !errors.length && !extra.length && count.done + count.duplicate === items.length });
   if (errors.length || extra.length || count.working > 1) process.exitCode = 1;
 }
 
 if (mode === 'check') check();
-else if (mode === 'next') output(next ? { ...next, progress: progress[next.id] } : { blocked: items.filter(r => status(r) === 'blocked').map(r => r.id) });
+else if (mode === 'next') {
+  if (due.length) output({ reviewsDue: due });
+  else if (next) output({ ...next, spoken: spoken(next), progress: progress[next.id] });
+  else output({ blocked: items.filter(r => status(r) === 'blocked').map(r => r.id) });
+}
 else if (mode === 'terms' || mode === 'prepare') {
   const r = items.find(x => x.id === id);
   assert.ok(r, 'Укажи ID Patreon из очереди');
   const s = source(r);
   const extras = (r.supplements ?? []).map(x => ({ ...x, text: read(join(dirname(r.source), x.file)) }));
   if (mode === 'terms') {
-    const corpus = norm([s.title, s.postTitle, s.text, ...extras.flatMap(x => [x.title, x.text])].join('\n'));
+    const searchable = value => norm(value).normalize('NFD').replace(/\p{M}/gu, '');
+    const corpus = searchable([s.title, s.postTitle, s.text, ...extras.flatMap(x => [x.title, x.text])].join('\n'));
     const matches = terms.filter(t => {
-      const key = norm(t[0]).replace(/[.*+?^$()|[\]\\]/g, '\\$&');
+      const key = searchable(t[0]).replace(/[.*+?^$(){}|[\]\\]/g, '\\$&');
       return new RegExp('(?<![\\p{L}\\p{N}])' + key + '(?![\\p{L}\\p{N}])', 'u').test(corpus) || t[5].split(/,\s*/).includes(id);
     });
     output({ titles: titles.filter(t => t[0] === id), matches });

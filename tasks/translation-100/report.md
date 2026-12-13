@@ -1,6 +1,6 @@
 # Перевод 100 статей
 
-В репозитории опубликовано и проверено 53 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
+В репозитории опубликовано и проверено 55 из 100 статей. Дублей — 0, блокировок — 0. Сборка, push и деплой не выполнялись.
 
 Позиции соответствуют порядку очереди. Номер в каталоге ведёт к отчёту о переводе.
 
@@ -59,8 +59,8 @@
 | 51 | [1](results/1/report.md) | [Советы игрокам из B2 «Крепость на Пограничье» спустя годы](https://gnomestew.com/b2-tips-to-the-players-revisited/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-b2-tips-to-the-players-revisited.mdx) |
 | 52 | [5](results/5/report.md) | [Как создать отличного персонажа для D&D](https://slyflourish.com/building_great_dnd_characters.html) | Опубликовано | [MDX](../../src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx) |
 | 53 | [7](results/7/report.md) | [Как играть в поддержку других](https://www.nordiclarp.org/2026/12/09/how-to-play-to-lift/) | Опубликовано | [MDX](../../src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx) |
-| 54 | 8 | [Всегда ли мешает метагейминг?](https://gnomestew.com/metagaming-well-actually/) | Ожидает | — |
-| 55 | 9 | [У меня есть секрет](https://gnomestew.com/i-have-a-secret/) | Ожидает | — |
+| 54 | [8](results/8/report.md) | [Метагейминг? Вообще-то…](https://gnomestew.com/metagaming-well-actually/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-metagaming-well-actually.mdx) |
+| 55 | [9](results/9/report.md) | [У меня есть секрет](https://gnomestew.com/i-have-a-secret/) | Опубликовано | [MDX](../../src/content/posts/translations/gnomestew-i-have-a-secret.mdx) |
 | 56 | 12 | [Здоровая паранойя в D&D](https://tabletopbuilds.com/healthy-paranoia/) | Ожидает | — |
 | 57 | 16 | [Как импровизировать внутри сценария GUMSHOE](https://pelgranepress.com/2018/01/03/see-page-xx-improv-and-gumshoe-scenario-structure/) | Ожидает | — |
 | 58 | 19 | [Кто будет разговаривать со свидетелем?](https://pelgranepress.com/2025/05/28/see-page-xx-who-does-the-talking/) | Ожидает | — |

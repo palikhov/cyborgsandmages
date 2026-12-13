@@ -1414,6 +1414,10 @@
 
 - `src/content/posts/translations/brandesstoddard-experimental-mechanics-dd-next-campaign.mdx`
 
+## <http://sasgeek.com>
+
+- `src/content/posts/translations/gnomestew-metagaming-well-actually.mdx`
+
 ## <http://saveordie.info?p=173>
 
 - `src/content/posts/translations/dmdavid-palace-silver-princess-scandal.mdx`
@@ -5309,6 +5313,10 @@
 - `src/content/posts/translations/creighton-broadhurst-gaming-advice-4-reasons-evernote-is-a-great-gamer-tool.mdx`
 - `src/content/posts/translations/creighton-how-i-use-evernote-to-organise-my-campaign.mdx`
 
+## <https://evilhat.com/product/improv-for-gamers-second-edition>
+
+- `src/content/posts/translations/gnomestew-metagaming-well-actually.mdx`
+
 ## <https://ew.com/article/2015/06/03/george-rr-martin-thrones-violence-women>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -5882,6 +5890,10 @@
 ## <https://olddungeonmaster.com/2016/12/02/dd-5e-metals>
 
 - `src/content/posts/translations/olddungeonmaster-weights-of-materials.mdx`
+
+## <https://one-shot.fandom.com/wiki/Campaign:Leenik_Geelo>
+
+- `src/content/posts/translations/gnomestew-metagaming-well-actually.mdx`
 
 ## <https://online.brescia.edu/psychology-news/pratfall-effect>
 
