@@ -14,24 +14,36 @@ import Youtube from "~components/Youtube.astro";
 import AIQA from "~components/AIQA.svelte";
 import SeriesNavigation from "~components/SeriesNavigation.astro";
 import RelatedPosts from "~components/RelatedPosts.astro";
+import { createReadingGuides, type ReadingGuide } from "~utils/readingOrder";
 import { createRelatedPostLookup } from "~utils/relatedPosts";
 
 export async function getStaticPaths() {
 	const posts = await getRoutablePosts();
-	const getRelatedPosts = createRelatedPostLookup(posts.filter((post) => !isPlaceholder(post.slug)));
+	const listed = posts.filter((post) => !isPlaceholder(post.slug));
+	const getRelatedPosts = createRelatedPostLookup(listed);
+	// MDX bodies may be absent from collection entries in production.
+	const indexes = import.meta.glob<string>(
+		["../../content/posts/articles/index-*.mdx", "../../content/posts/translations/*-index.mdx"],
+		{ query: "?raw", import: "default", eager: true }
+	);
+	const sources = Object.fromEntries(Object.entries(indexes).map(([path, text]) => [
+		path.slice("../../content/posts/".length, -".mdx".length), text
+	]));
+	const guides = createReadingGuides(listed, sources);
 
 	return posts.map((post) => ({
 		params: { slug: post.slug },
-		props: { post, relatedPosts: getRelatedPosts(post) }
+		props: { post, guide: guides.get(post.slug), relatedPosts: getRelatedPosts(post) }
 	}));
 }
 
 interface Props {
 	post: CollectionEntry<"posts">;
+	guide?: ReadingGuide;
 	relatedPosts: ReturnType<ReturnType<typeof createRelatedPostLookup>>;
 }
 
-const { post, relatedPosts } = Astro.props;
+const { post, guide, relatedPosts } = Astro.props;
 
 const { Content, headings } = await post.render();
 ---
@@ -57,6 +69,6 @@ const { Content, headings } = await post.render();
 		}}
 	/>
 
-	<SeriesNavigation slug={post.slug} />
+	<SeriesNavigation {guide} />
 	<RelatedPosts posts={relatedPosts} />
 </ArticleLayout>

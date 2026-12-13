@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPathsOptions } from "astro";
 import type { CollectionEntry } from "astro:content";
+import { lostLore } from "~utils/readingOrder";
 import { getPublicPosts } from "~utils/publicPosts";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
@@ -22,13 +23,14 @@ export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
 			.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
 
 		return paginate(filteredPosts, {
-			props: { meta },
+			props: { meta, issues: category === "forgotten-realms" ? lostLore(filteredPosts) : [] },
 			params: { category },
 			pageSize: 10
 		});
 	});
 }
-const { page, meta } = Astro.props;
+type LoreIssue = ReturnType<typeof lostLore>[number];
+const { page, meta, issues } = Astro.props;
 ---
 
 <BaseLayout
@@ -40,6 +42,24 @@ const { page, meta } = Astro.props;
 			<h1>{meta.title}</h1>
 			<p>{meta.description}</p>
 		</div>
+
+		{
+			page.currentPage === 1 && issues.length > 0 && (
+				<section id="lost-lore" class="prose mx-auto mt-6 max-w-none scroll-mt-24 font-sans">
+					<h2>Утраченные предания Королевств</h2>
+					<p>Ответы Эда Гринвуда по номерам выпусков. В списке только опубликованные переводы.</p>
+					<ul class="not-prose flex flex-wrap gap-2">
+						{issues.map(({ slug, number, title }: LoreIssue) => (
+							<li>
+								<a href={`/posts/${slug}`} title={title} aria-label={title} class="tag inline-block">
+									№ {number}
+								</a>
+							</li>
+						))}
+					</ul>
+				</section>
+			)
+		}
 
 		<div class="mt-12 flex flex-col">
 			{page.data.flatMap((post: CollectionEntry<"posts">) => <PostCard post={post} />)}

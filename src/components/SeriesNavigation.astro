@@ -1,23 +1,33 @@
 ---
-import { readingOrder } from "~utils/readingOrder";
+import type { ReadingGuide } from "~utils/readingOrder";
 
 interface Props {
-	slug: string;
+	guide?: ReadingGuide;
 }
 
-const series = readingOrder(Astro.props.slug);
+const { series, collections = [] } = Astro.props.guide ?? {};
 ---
 
 {
-	series && (
-		<nav aria-label={`Навигация по циклу «${series.name}»`} class="my-8 border-y border-brand-mist py-4 font-sans text-base">
-			<strong>{series.name} · Часть {series.number} из {series.total}</strong>
-			<div class="mt-2 flex flex-wrap gap-x-5 gap-y-2">
-				{series.first && <a href={series.first}>К первой части</a>}
-				{series.previous && <a href={series.previous} rel="prev">← Часть {series.number - 1}</a>}
-				<a href={series.contents}>Оглавление</a>
-				{series.next && <a href={series.next} rel="next">Часть {series.number + 1} →</a>}
-			</div>
+	(series || collections.length > 0) && (
+		<nav aria-label="Навигация по материалам" class="my-8 border-y border-brand-mist py-4 font-sans text-base">
+			{series && (
+				<>
+					<strong>{series.name} · {series.current}</strong>
+					<div class="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+						{series.first && <a href={series.first.href}>К началу</a>}
+						{series.previous && <a href={series.previous.href} rel="prev">← {series.previous.label}</a>}
+						<a href={series.contents}>Оглавление</a>
+						{series.next && <a href={series.next.href} rel="next">{series.next.label} →</a>}
+					</div>
+				</>
+			)}
+			{collections.length > 0 && (
+				<div class:list={["flex flex-wrap gap-x-4 gap-y-1", { "mt-3": series }]}>
+					<strong>В подборках</strong>
+					{collections.map(({ href, label }) => <a href={href}>{label}</a>)}
+				</div>
+			)}
 		</nav>
 	)
 }

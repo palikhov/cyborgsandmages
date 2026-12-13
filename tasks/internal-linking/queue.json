@@ -1,0 +1,110 @@
+[
+  {
+    "id": "FR01",
+    "source": "forgotten-realms/clergy-of-myrkul",
+    "line": 45,
+    "context": "жизни в Землях Лунного Моря, Долин",
+    "anchor": "Лунного Моря",
+    "target": "forgotten-realms/lunnoe-more-moonsea",
+    "why": "Открыть обзор региона, где действуют жрецы Миркула."
+  },
+  {
+    "id": "FR02",
+    "source": "forgotten-realms/flan-i-ego-okrestnosti",
+    "line": 21,
+    "context": "Наибольшее строение в Флане является",
+    "anchor": "Флане",
+    "target": "forgotten-realms/flan",
+    "why": "Дать историю и описание города перед перечнем его достопримечательностей."
+  },
+  {
+    "id": "FR03",
+    "source": "forgotten-realms/daggerdale-lordless-country-today",
+    "line": 52,
+    "context": "Кормантора, города Хиллсфар и королевства Кормир",
+    "anchor": "Хиллсфар",
+    "target": "forgotten-realms/hillsfar",
+    "why": "Показать город, чьи посланники выступают против захвата Даггердейла."
+  },
+  {
+    "id": "FR04",
+    "source": "forgotten-realms/zhentarim",
+    "line": 144,
+    "context": "на востоке - до стен Мулмастера, на севере",
+    "anchor": "Мулмастера",
+    "target": "forgotten-realms/mulmaster",
+    "why": "Показать город на восточной границе описанной территории. Не отождествлять эпохи."
+  },
+  {
+    "id": "EC01",
+    "source": "articles/economy-dnd-model-2",
+    "line": 37,
+    "context": "Создание волшебных предметов в лучшем случае",
+    "anchor": "Создание волшебных предметов",
+    "target": "articles/about-craft-magic-items-2",
+    "why": "Пояснить роль ингредиентов и мастерской при создании предмета."
+  },
+  {
+    "id": "EC02",
+    "source": "articles/economy-dnd-model-5",
+    "line": 162,
+    "context": "Стоимость снаряжения оговаривается как правило отдельно",
+    "anchor": "Стоимость снаряжения",
+    "target": "articles/about-mercenaries-3",
+    "why": "Показать таблицу расходов на экипировку при найме солдат."
+  },
+  {
+    "id": "EC03",
+    "source": "articles/about-soldiers",
+    "line": 31,
+    "context": "**Солдат** – это базовый вид наемного бойца",
+    "anchor": "Солдат",
+    "target": "articles/about-soldier-statblock",
+    "why": "Дать ведущему игровые параметры обычного солдата. Сохранить выделение слова."
+  },
+  {
+    "id": "EC04",
+    "source": "articles/about-frontier-demographics",
+    "line": 15,
+    "context": "• Наемники: умелые (skilled) и неумелые",
+    "anchor": "Наемники",
+    "target": "articles/economy-dnd-model-5",
+    "why": "Показать различия в оплате обученных и необученных наёмников."
+  },
+  {
+    "id": "AL01",
+    "source": "translations/alexandrian-hexcrawl-1",
+    "line": 19,
+    "context": "Ранее, в статьях об игровых структурах я уже описывал",
+    "anchor": "игровых структурах",
+    "target": "translations/alexandrian-game-structures-part-6-hexcrawls",
+    "why": "Показать процедуру исследования гексов, на которую ссылается автор."
+  },
+  {
+    "id": "AL02",
+    "source": "translations/alexandrian-game-structure-party-planning",
+    "line": 149,
+    "context": "примените Правило трёх улик (*Three Clue Rule*)",
+    "anchor": "Правило трёх улик",
+    "target": "translations/alexandrian-three-clue-rule",
+    "why": "Пояснить, зачем готовить три пути к цели приёма."
+  },
+  {
+    "id": "AL03",
+    "source": "translations/alexandrian-ask-3-hangover-cruise",
+    "line": 41,
+    "context": "понадобится список откровений (*revelation list*)",
+    "anchor": "список откровений",
+    "target": "translations/alexandrian-using-revelation-lists",
+    "why": "Показать, как составить список для расследования."
+  },
+  {
+    "id": "AL04",
+    "source": "translations/alexandrian-campaign-status-restocking-checklists",
+    "line": 37,
+    "context": "к замене списка противников (*adversary roster*)",
+    "anchor": "списка противников",
+    "target": "translations/alexandrian-art-of-the-key-4-adversary-rosters",
+    "why": "Показать, как вести список обитателей подземелья при пополнении."
+  }
+]

@@ -133,16 +133,20 @@
 - `Kelly Pawlik`
 - `Kenneth Hodges`
 - `KibblesTasty`
+- `kobo1d`
 - `Kobold Press`
 - `ktrey`
 - `Light`
 - `Lordmatteus`
 - `LS`
 - `lorekeeper0`
+- `Lori Caskey-Sigety`
 - `M.T.Black`
 - `Magician`
 - `Mark A. Hart`
+- `Martin Ralya`
 - `Melan`
+- `Michael Prescott`
 - `Michael "Chgowiz" Shorten`
 - `Mike Mearls`
 - `Monte Cook`
@@ -161,6 +165,7 @@
 - `Riley Silverman`
 - `RJ`
 - `Robert Conley`
+- `Robin Laws`
 - `Ronny`
 - `Ruprecht`
 - `S. John Ross`
@@ -283,16 +288,21 @@
 | `Kelly Pawlik` | `Kelly Pawlik` |
 | `Kenneth Hodges` | `Kenneth Hodges` |
 | `KibblesTasty` | `KibblesTasty` |
+| `kobo1d` | `kobo1d` |
 | `Kobold Press` | `Kobold Press` |
 | `ktrey` | `ktrey` |
 | `Light` | `Light` |
 | `Lordmatteus` | `Lordmatteus` |
 | `LS` | `LS` |
 | `lorekeeper0` | `lorekeeper0` |
+| `Lori Caskey-Sigety` | `Lori Caskey-Sigety` |
 | `M.T.Black` | `M.T.Black` |
 | `Magician` | `Magician` |
 | `Mark A. Hart` | `Mark A. Hart` |
+| `Martin Ralya` | `Martin Ralya` |
+| `Martin-TT` | `Martin Ralya` |
 | `Melan` | `Melan` |
+| `Michael Prescott` | `Michael Prescott` |
 | `Michael "Chgowiz" Shorten` | `Michael "Chgowiz" Shorten` |
 | `Mike Mearls` | `Mike Mearls` |
 | `Майкл Мирлз` | `Mike Mearls` |
@@ -314,6 +324,8 @@
 | `Riley Silverman` | `Riley Silverman` |
 | `RJ` | `RJ` |
 | `Robert Conley` | `Robert Conley` |
+| `Robin D. Laws` | `Robin Laws` |
+| `Robin Laws` | `Robin Laws` |
 | `Ronny` | `Ronny` |
 | `Ruprecht` | `Ruprecht` |
 | `S. John Ross` | `S. John Ross` |
