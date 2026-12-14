@@ -1,6 +1,6 @@
 # Перенос WordPress
 
-Из 50 обработано 33. Готово в копии — 33. В основном дереве — 0. Дубли — 0. Заблокировано — 0.
+Из 50 обработано 38. Готово в копии — 38. В основном дереве — 0. Дубли — 0. Заблокировано — 0.
 
 | ID | Статья | Состояние | Рисунков в тексте |
 |---|---|---|---|
@@ -37,12 +37,12 @@
 | [WP-031](results/WP-031/report.md) | Элдрет Велуутра. Победный Клинок Народа | ready | 2 |
 | [WP-032](results/WP-032/report.md) | Обзор Врат Балдура | ready | 6 |
 | [WP-033](results/WP-033/report.md) | История Врат Балдура | ready | 6 |
-| WP-034 | Верхний и Нижний Города Балдура | pending | — |
-| WP-035 | Внешний Город Врат Балдура | pending | — |
-| WP-036 | Врата Балдура в Путеводителе Воло по Побережью Меча | pending | — |
-| WP-037 | THE CITY OF DANGER: RECONSTRUCTION | pending | — |
-| WP-038 | PERSONALITIES: WHO YOU NEED TO KNOW, AND WHO YOU HAVE TO KNOW | pending | — |
-| WP-039 | The Arcane Edict in Mulmaster | pending | — |
+| [WP-034](results/WP-034/report.md) | Верхний и Нижний город Врат Балдура | ready | 17 |
+| [WP-035](results/WP-035/report.md) | Внешний город Врат Балдура | ready | 9 |
+| [WP-036](results/WP-036/report.md) | Врата Балдура в «Путеводителе Воло по Побережью Мечей» | ready | 11 |
+| [WP-037](results/WP-037/report.md) | Мулмастер. Восстановление Города Опасностей | ready | 1 |
+| [WP-038](results/WP-038/report.md) | Мулмастер. С кем стоит познакомиться и без знакомства с кем не обойтись | ready | 0 |
+| [WP-039](results/WP-039/report.md) | Эдикт о запрете магии в Мулмастере | working | 0 |
 | WP-040 | Mulmaster and the East (13xx DR) | pending | — |
 | WP-041 | Текущее Состояние Хиллсфара | pending | — |
 | WP-042 | Thayan Resurrection (eng) | pending | — |

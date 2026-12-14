@@ -8,7 +8,7 @@
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [after-70](results/reviews/after-70.md) · [after-80](results/reviews/after-80.md) · [after-90](results/reviews/after-90.md) · [athalantar](results/reviews/athalantar.md) · [cult-of-the-dragon](results/reviews/cult-of-the-dragon.md) · [eyes-of-the-dragon](results/reviews/eyes-of-the-dragon.md) · [kormul](results/reviews/kormul.md) · [thar](results/reviews/thar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [vellurith](results/reviews/vellurith.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [after-70](results/reviews/after-70.md) · [after-80](results/reviews/after-80.md) · [after-90](results/reviews/after-90.md) · [athalantar](results/reviews/athalantar.md) · [cult-of-the-dragon](results/reviews/cult-of-the-dragon.md) · [eyes-of-the-dragon](results/reviews/eyes-of-the-dragon.md) · [final](results/reviews/final.md) · [kormul](results/reviews/kormul.md) · [thar](results/reviews/thar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [vellurith](results/reviews/vellurith.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -114,3 +114,25 @@
 | FTR-100 | [После падения](results/FTR-100/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20160816160331/http://dnd.wizards.com/articles/features/after-fall) |
 | FTR-101 | [Новомодные проклятия Королевств](results/FTR-101/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20161012042410/http://dnd.wizards.com:80/articles/features/newly-fashionable-curses-realms) |
 | FTR-102 | [Многоликий Мэншун](results/FTR-102/report.md) | опубликован | 2 | [не открыта](https://web.archive.org/web/20161228105728/http://dnd.wizards.com:80/articles/features/manshoon-manyfaced) |
+
+## Итог после повторных проверок
+
+14 декабря 2026 года. [Итоговая сверка](results/reviews/final.md) охватывает все 327 страниц и 102 выпуска, включая оба варианта каждого из FTR-066 и FTR-068. На 92 опубликованных MDX приходятся 52 иллюстрации и 46 обложек. Проверены все четыре этапа регистрации и отдельный подбор терминов для каждой статьи, 11 тестов навигации и подборок. Все 102 названия и 4151 значение учтены в глоссарии. В индивидуальных отчётах указаны редакторские решения, в том числе места, где технические подробности обобщены.
+
+Семь прежних переводов подтверждены по содержанию. FTR-007 и FTR-090–092 включены в оглавление вместе с новыми публикациями. FTR-087–089 остаются в собственной серии. Всего 99 доступных в репозитории выпусков. У трёх оставшихся есть сокращённые черновики, к которым отдельно подготовлены 3 иллюстрации и 3 обложки. Они не входят в число публикаций. Повторно проверены все три. Для регистрации необходим полный текст.
+
+| Выпуск | Черновик | Что осталось сокращённым |
+| --- | --- | --- |
+| [FTR-059](results/FTR-059/report.md) | [Карта Таэлона Моргира](results/FTR-059/draft.mdx) | Изготовление и обслуживание оружия в последнем примере |
+| [FTR-079](results/FTR-079/report.md) | [Бесподобный клинок Пранчэрла](results/FTR-079/draft.mdx) | Устройство, сокрытие и применение оружия |
+| [FTR-085](results/FTR-085/report.md) | [Мельница предателей](results/FTR-085/draft.mdx) | Оружейная мастерская и боевые сцены |
+
+Адреса выпусков FTR-034, FTR-042 и FTR-046 на Candlekeep подтверждены по SHA-256. У 99 адресов Wayback проверка по сети не удалась. Основными источниками послужили локальные PDF. Для [FTR-021](results/FTR-021/report.md) не удалось опознать отсутствующий в PDF объект. В [FTR-045](results/FTR-045/report.md) конец совпадает с доступной второй копией. Проверка очереди не выявила ошибок, новых PDF, пропущенных сверок или незавершённых операций. Из-за трёх блокировок итоговый флаг `complete` остаётся `false`.
+
+Публикация означает добавление в репозиторий. Сборка и выкладка сайта в задачу не входили.
+
+## Предыдущие этапы
+
+- [Первая сотня](../translation-100/report.md) — 100 новых публикаций, 0 дублей и 0 блокировок.
+- [Эд Гринвуд](../greenwood-translation/report.md) — 172 новые публикации, 2 дубля и 0 блокировок.
+- Всего за три этапа рассмотрено 376 записей, опубликовано 364 новых перевода, подтверждено 9 дублей, отложено 3 статьи.
