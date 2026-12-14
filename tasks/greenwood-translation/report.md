@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 167. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 5.
+Из 174 материалов опубликовано в репозитории 172. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 0.
 
 ## Сверки
 
@@ -24,6 +24,9 @@
 - [Сверка после 150 публикаций Гринвуда](results/reviews/after-150.md)
 - [Самостоятельные материалы Эда Гринвуда](results/reviews/series-articles.md)
 - [Сверка переводов 151–160](results/reviews/after-160.md)
+- [После 170 публикаций](results/reviews/after-170.md)
+- [«Предания Королевств» № 1–16](results/reviews/series-realmslore.md)
+- [Итоговая сверка 174 материалов Эда Гринвуда](results/reviews/final.md)
 
 Исправлено расхождений при межстатейной сверке — 10. Нерешённых терминов — 0.
 
@@ -200,6 +203,11 @@
 | 167 | [81826550](results/81826550/report.md) | [Предания Королевств № 9. Расцвет и падение Незерила, древней империи D&D](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-9.mdx) |
 | 168 | [82167474](results/82167474/report.md) | [Предания Королевств № 10. Создатель Невервинтера раскрывает тайны города для вашей следующей кампании D&D](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-10.mdx) |
 | 169 | [82537230](results/82537230/report.md) | [Предания Королевств № 11. Кто такой Воло в D&D? Рассказывает его создатель](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-11.mdx) |
+| 170 | [82862588](results/82862588/report.md) | [Предания Королевств № 12. Под Вратами Балдура пробуждается мрачная тайна](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-12.mdx) |
+| 171 | [83216416](results/83216416/report.md) | [Предания Королевств № 13. Как D&D изменила первоначальный замысел Унтера](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-13.mdx) |
+| 172 | [83577599](results/83577599/report.md) | [Предания Королевств № 14. Десять бехолдеров, способных уничтожить весь отряд](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-14.mdx) |
+| 173 | [83932426](results/83932426/report.md) | [Предания Королевств № 15. Пять смертоносных кинжалов для вашего следующего персонажа D&D](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-15.mdx) |
+| 174 | [84307666](results/84307666/report.md) | [Предания Королевств № 16. После знакомства с этими ворами вам захочется бросить кости и создать себе плута](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-16.mdx) |
 
 ## Дубли
 

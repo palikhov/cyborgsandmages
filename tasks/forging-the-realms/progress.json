@@ -1,1 +1,19 @@
-{}
+{
+  "FTR-001": {
+    "state": "working",
+    "step": "pages",
+    "next": "Сопоставить текст и изображения со страницами",
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-m1shlW",
+    "pages": 2,
+    "images": 3,
+    "imageErrors": 0,
+    "emptyPages": 0,
+    "net": {
+      "status": 429,
+      "url": "https://web.archive.org/web/20130622211417/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20120907",
+      "mime": "text/html",
+      "len": 1869,
+      "title": "429 Too Many Requests"
+    }
+  }
+}
