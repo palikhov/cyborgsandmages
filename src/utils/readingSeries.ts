@@ -27,7 +27,8 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-making-the-trains-run-on-time",
 			"forgotten-realms/forging-the-realms-so-what-do-ye-do-for-a-living",
 			"forgotten-realms/forging-the-realms-all-the-news-and-then-some",
-			"forgotten-realms/forging-the-realms-the-mushroom-man"
+			"forgotten-realms/forging-the-realms-the-mushroom-man",
+			"forgotten-realms/forging-the-realms-whats-he-got-in-his-wagons"
 		]
 	},
 	{
