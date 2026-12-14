@@ -79,7 +79,9 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-jarasson-founder-of-guilds",
 			"forgotten-realms/forging-the-realms-outcast-house",
 			"forgotten-realms/forging-the-realms-tales-hanging-by-threads",
-			"forgotten-realms/forging-the-realms-the-eye-tyrants-predicament"
+			"forgotten-realms/forging-the-realms-the-eye-tyrants-predicament",
+			"forgotten-realms/forging-the-realms-the-house-of-the-falling-axe",
+			"forgotten-realms/forging-the-realms-the-rhauligans"
 		]
 	},
 	{

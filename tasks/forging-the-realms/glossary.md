@@ -73,9 +73,9 @@
 | FTR-065 | статья | Outcast House | Дом изгоев | сверено |
 | FTR-066 | статья | Tales Hanging by Threads | Сказания на ниточке | сверено |
 | FTR-067 | статья | The Eye Tyrant's Predicament | Дилемма глазного тирана | сверено |
-| FTR-068 | статья | The House of the Falling Axe | — | ожидает |
-| FTR-069 | статья | The Rhauligans | — | ожидает |
-| FTR-070 | статья | Curse of the Dread Throne | — | ожидает |
+| FTR-068 | статья | The House of the Falling Axe | Дом падающего топора | сверено |
+| FTR-069 | статья | The Rhauligans | Раулиганы | сверено |
+| FTR-070 | статья | Curse of the Dread Throne | Проклятие Трона Ужаса | сверено |
 | FTR-071 | статья | So Many Reaching Hands | — | ожидает |
 | FTR-072 | статья | The Skalantur Scandal | — | ожидает |
 | FTR-073 | статья | And On the Way He Lost It | — | ожидает |
@@ -114,19 +114,19 @@
 | Оригинал | Русская форма | Вид | Контекст | Статус | ID | Основание и варианты |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mirt | Мирт | имя | главный герой рассказов | сверено | FTR-001, FTR-011, FTR-040 | По глоссарию Гринвуда в том же значении |
-| Forgotten Realms | Забытые Королевства | сеттинг | название в тексте | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда. По контексту «название в тексте» и значению оригинала |
-| Ed Greenwood | Эд Гринвуд | автор | автор рубрики | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда в том же значении |
-| Grand Master of the Realms | великий мастер Королевств | эпитет | Эд Гринвуд во вступлении | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По контексту «Эд Гринвуд во вступлении» и значению оригинала |
-| Realms | Королевства | сеттинг | краткое название Забытых Королевств | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда. Заголовок и авторская речь |
-| D&D | D&D | игра | игра в кампании Гринвуда | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда в том же значении |
-| campaign | кампания | игровой формат | последовательность связанных событий | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда. По контексту «последовательность связанных событий» и значению оригинала |
-| Forging the Forgotten Realms | Как ковались Забытые Королевства | рубрика | полное название во вступлении | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | Сохранена метафора ковки из английского названия |
-| Ed | Эд | имя | Гринвуд в подводке | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По написанию оригинала и контексту «Гринвуд в подводке» |
-| Elminster | Эльминстер | персонаж | маг | сверено | FTR-001, FTR-002, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-023, FTR-024, FTR-025, FTR-032, FTR-034, FTR-035, FTR-040, FTR-045, FTR-047, FTR-048, FTR-052, FTR-054, FTR-057, FTR-058, FTR-059, FTR-060, FTR-064 | По глоссарию Гринвуда. См. ed-greenwood-a-new-road-to-lichdom.mdx. |
+| Forgotten Realms | Забытые Королевства | сеттинг | название в тексте | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда. По контексту «название в тексте» и значению оригинала |
+| Ed Greenwood | Эд Гринвуд | автор | автор рубрики | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда в том же значении |
+| Grand Master of the Realms | великий мастер Королевств | эпитет | Эд Гринвуд во вступлении | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По контексту «Эд Гринвуд во вступлении» и значению оригинала |
+| Realms | Королевства | сеттинг | краткое название Забытых Королевств | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда. Заголовок и авторская речь |
+| D&D | D&D | игра | игра в кампании Гринвуда | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда в том же значении |
+| campaign | кампания | игровой формат | последовательность связанных событий | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда. По контексту «последовательность связанных событий» и значению оригинала |
+| Forging the Forgotten Realms | Как ковались Забытые Королевства | рубрика | полное название во вступлении | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | Сохранена метафора ковки из английского названия |
+| Ed | Эд | имя | Гринвуд в подводке | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По написанию оригинала и контексту «Гринвуд в подводке» |
+| Elminster | Эльминстер | персонаж | маг | сверено | FTR-001, FTR-002, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-023, FTR-024, FTR-025, FTR-032, FTR-034, FTR-035, FTR-040, FTR-045, FTR-047, FTR-048, FTR-052, FTR-054, FTR-057, FTR-058, FTR-059, FTR-060, FTR-064, FTR-069, FTR-070 | По глоссарию Гринвуда. См. ed-greenwood-a-new-road-to-lichdom.mdx. |
 | Mirt the Moneylender | Мирт Ростовщик | персонаж | прозвище Мирта | сверено | FTR-001, FTR-040 | По глоссарию Гринвуда. По другим статьям Гринвуда |
 | the Moneylender | Ростовщик | прозвище | Мирт | сверено | FTR-001, FTR-040 | По глоссарию Гринвуда. Ср. Mirt the Moneylender |
 | Dungeons & Dragons | Dungeons & Dragons | игра | полное название игры | сверено | FTR-001, FTR-016 | По глоссарию Гринвуда в том же значении |
-| setting | сеттинг | игровой мир | выбор места действия | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда. По контексту «выбор места действия» и значению оригинала |
+| setting | сеттинг | игровой мир | выбор места действия | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда. По контексту «выбор места действия» и значению оригинала |
 | Old Wolf | Старый Волк | прозвище | Мирт в бытность наёмником | сверено | FTR-001 | В прежнем глоссарии с артиклем the |
 | Mirt the Merciless | Мирт Беспощадный | прозвание | прозвание наёмника | сверено | FTR-001 | По глоссарию Гринвуда в том же значении |
 | Fritz Leiber | Фриц Лейбер | писатель | рассказы о Ланкмаре | сверено | FTR-001 | По глоссарию Гринвуда. Как в bearded-devil-how-i-run-a-citycrawl-campaign |
@@ -149,16 +149,16 @@
 | Durnan | Дурнан | персонаж | друг Мирта | сверено | FTR-001, FTR-035 | По глоссарию Гринвуда в том же значении |
 | thinking man’s Conan | Конан для интеллектуалов | эпитет | Дурнан | сверено | FTR-001 | По контексту «Дурнан» и значению оригинала |
 | rogue | плут | амплуа | весёлый плут Мирт, до появления классов | сверено | FTR-001, FTR-018, FTR-065 | По глоссарию Гринвуда. По контексту «весёлый плут Мирт, до появления классов» и значению оригинала |
-| Sword Coast | Побережье Мечей | словарь | маршрут Мирта | словарь | FTR-001, FTR-011, FTR-012, FTR-016, FTR-022, FTR-024, FTR-025, FTR-039, FTR-041, FTR-045, FTR-047, FTR-051, FTR-059, FTR-062, FTR-064, FTR-065, FTR-066 | По глоссарию Гринвуда в том же значении |
-| Waterdeep | Вотердип | словарь | город Дурнана, в тегах Глубоководье | словарь | FTR-001, FTR-008, FTR-009, FTR-010, FTR-016, FTR-018, FTR-020, FTR-023, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-035, FTR-039, FTR-040, FTR-041, FTR-044, FTR-048, FTR-049, FTR-050, FTR-054, FTR-056, FTR-057, FTR-059, FTR-061, FTR-063, FTR-064, FTR-065, FTR-066 | По глоссарию Гринвуда в том же значении |
+| Sword Coast | Побережье Мечей | словарь | маршрут Мирта | словарь | FTR-001, FTR-011, FTR-012, FTR-016, FTR-022, FTR-024, FTR-025, FTR-039, FTR-041, FTR-045, FTR-047, FTR-051, FTR-059, FTR-062, FTR-064, FTR-065, FTR-066, FTR-068 | По глоссарию Гринвуда в том же значении |
+| Waterdeep | Вотердип | словарь | город Дурнана, в тегах Глубоководье | словарь | FTR-001, FTR-008, FTR-009, FTR-010, FTR-016, FTR-018, FTR-020, FTR-023, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-035, FTR-039, FTR-040, FTR-041, FTR-044, FTR-048, FTR-049, FTR-050, FTR-054, FTR-056, FTR-057, FTR-059, FTR-061, FTR-063, FTR-064, FTR-065, FTR-066, FTR-068, FTR-069 | По глоссарию Гринвуда в том же значении |
 | Deepwater | Дипуотер | топоним | отвергнутое имя Вотердипа | сверено | FTR-001 | Транскрипция с оригиналом для игры слов |
 | New England | Новая Англия | регион | ассоциации с названием гавани | сверено | FTR-001 | По контексту «ассоциации с названием гавани» и значению оригинала |
 | Sea of Swords | Море Мечей | море | к западу от Побережья Мечей | сверено | FTR-001 | По глоссарию Гринвуда в том же значении |
 | alternate Prime Material Planes | альтернативные Первичные Материальные планы | космология | параллельные миры | сверено | FTR-001 | По форме Prime Material из предыдущего глоссария |
 | magical gates | волшебные врата | магия | переходы между мирами | сверено | FTR-001 | По контексту «переходы между мирами» и значению оригинала |
 | portals | портал | магия | врата между мирами | сверено | FTR-001, FTR-034, FTR-040 | По глоссарию Гринвуда в том же значении |
-| dragons | дракон | существо | легенды нашего мира | сверено | FTR-001, FTR-010, FTR-011, FTR-012, FTR-016, FTR-028, FTR-042, FTR-043, FTR-045, FTR-047, FTR-049, FTR-052, FTR-058, FTR-059, FTR-062, FTR-067 | По глоссарию Гринвуда в том же значении |
-| wizards | волшебник | обозначение | волшебники в рассказе о параллельных мирах | сверено | FTR-001, FTR-003, FTR-008, FTR-009, FTR-010, FTR-011, FTR-015, FTR-016, FTR-019, FTR-026, FTR-027, FTR-028, FTR-032, FTR-034, FTR-035, FTR-036, FTR-037, FTR-039, FTR-047, FTR-049, FTR-052, FTR-054, FTR-055, FTR-057, FTR-058, FTR-062 | По глоссарию Гринвуда в том же значении |
+| dragons | дракон | существо | легенды нашего мира | сверено | FTR-001, FTR-010, FTR-011, FTR-012, FTR-016, FTR-028, FTR-042, FTR-043, FTR-045, FTR-047, FTR-049, FTR-052, FTR-058, FTR-059, FTR-062, FTR-067, FTR-068 | По глоссарию Гринвуда в том же значении |
+| wizards | волшебник | обозначение | волшебники в рассказе о параллельных мирах | сверено | FTR-001, FTR-003, FTR-008, FTR-009, FTR-010, FTR-011, FTR-015, FTR-016, FTR-019, FTR-026, FTR-027, FTR-028, FTR-032, FTR-034, FTR-035, FTR-036, FTR-037, FTR-039, FTR-047, FTR-049, FTR-052, FTR-054, FTR-055, FTR-057, FTR-058, FTR-062, FTR-070 | По глоссарию Гринвуда в том же значении |
 | Michael Moorcock | Майкл Муркок | писатель | слово «мультивселенная» | сверено | FTR-001 | По глоссарию Гринвуда в том же значении |
 | multiverse | мультивселенная | космология | все миры | сверено | FTR-001 | По глоссарию Гринвуда. По контексту «все миры» и значению оригинала |
 | fairyland | страна фей | место | сказки и предания | сверено | FTR-001 | По контексту «сказки и предания» и значению оригинала |
@@ -170,21 +170,21 @@
 | Faerûnian | фаэрунский | прилагательное | растения Фаэруна | сверено | FTR-001, FTR-011, FTR-029, FTR-034, FTR-048, FTR-051, FTR-058, FTR-062 | По глоссарию Гринвуда в том же значении |
 | gemstones | драгоценный камень | понятие | подробности устройства мира | сверено | FTR-001, FTR-062 | По глоссарию Гринвуда в том же значении |
 | escape routes | путь к отступлению | выражение | бегство Мирта | сверено | FTR-001, FTR-057 | По глоссарию Гринвуда в том же значении |
-| About the Author | Об авторе | подзаголовок | биографическая справка | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По контексту «биографическая справка» и значению оригинала |
-| Realmslore | предания Королевств | выражение | общее название сведений о мире | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда. Вступление к № 6. В данном месте не название цикла расшифровок. |
+| About the Author | Об авторе | подзаголовок | биографическая справка | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По контексту «биографическая справка» и значению оригинала |
+| Realmslore | предания Королевств | выражение | общее название сведений о мире | сверено | FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда. Вступление к № 6. В данном месте не название цикла расшифровок. |
 | Ham Acting | фиглярство | авторское выражение | отцовское название отыгрыша | сверено | FTR-002 | По контексту «отцовское название отыгрыша» и значению оригинала |
 | character | персонаж | игровая роль | Ham Acting Across a Table · игровая роль | сверено | FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-010, FTR-013, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-028, FTR-033, FTR-034, FTR-042, FTR-049 | По глоссарию Гринвуда, character в том же значении |
 | Drizzt | Дриззт | личное имя | Ham Acting Across a Table · личное имя | сверено | FTR-002 | По глоссарию Гринвуда, Drizzt в том же значении |
-| player | игрок | игровая роль | Ham Acting Across a Table · игровая роль | сверено | FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По глоссарию Гринвуда, player в том же значении |
+| player | игрок | игровая роль | Ham Acting Across a Table · игровая роль | сверено | FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда, player в том же значении |
 | DM | Мастер | игровая роль | Ham Acting Across a Table · игровая роль | сверено | FTR-002, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-013, FTR-014, FTR-016, FTR-017, FTR-020, FTR-021, FTR-026, FTR-028, FTR-032, FTR-033, FTR-043, FTR-049, FTR-050, FTR-055, FTR-056, FTR-059, FTR-060, FTR-063 | По глоссарию Гринвуда, DM в том же значении |
 | Roleplaying | отыгрыш | игровое понятие | речь и поступки от лица персонажа | сверено | FTR-002, FTR-003, FTR-004, FTR-006, FTR-008, FTR-009, FTR-013, FTR-021, FTR-026, FTR-028, FTR-044 | По контексту «речь и поступки от лица персонажа» и значению оригинала |
 | NASA | НАСА | агентство | пародия на трансляцию космического полёта | сверено | FTR-002 | По контексту «пародия на трансляцию космического полёта» и значению оригинала |
-| fighter | воин | класс | Ham Acting Across a Table · класс | сверено | FTR-002, FTR-041, FTR-059 | По глоссарию Гринвуда, Fighter в том же значении |
+| fighter | воин | класс | Ham Acting Across a Table · класс | сверено | FTR-002, FTR-041, FTR-059, FTR-068 | По глоссарию Гринвуда, Fighter в том же значении |
 | board games | настольная игра | досуг | Ham Acting Across a Table · досуг | сверено | FTR-002 | По глоссарию Гринвуда, board games в том же значении |
 | elves | эльф | народ | Ham Acting Across a Table · народ | сверено | FTR-002, FTR-010, FTR-012, FTR-023, FTR-024, FTR-034, FTR-036, FTR-045, FTR-060 | По глоссарию Гринвуда, elves в том же значении |
-| dwarves | дварф | народ | мнимое приключение | сверено | FTR-002, FTR-003, FTR-010, FTR-022, FTR-023, FTR-024, FTR-030, FTR-034, FTR-060, FTR-065 | Основной словарь, dwarf |
-| monsters | чудовище | собирательное обозначение | Ham Acting Across a Table · собирательное обозначение | сверено | FTR-002, FTR-003, FTR-008, FTR-009, FTR-010, FTR-011, FTR-013, FTR-015, FTR-020, FTR-022, FTR-023, FTR-024, FTR-025, FTR-028, FTR-029, FTR-033, FTR-036, FTR-037, FTR-044, FTR-045, FTR-047, FTR-055, FTR-057, FTR-061, FTR-062, FTR-067 | По глоссарию Гринвуда, monsters в том же значении |
-| spells | заклинание | магия | игровое волшебство | сверено | FTR-002, FTR-003, FTR-009, FTR-010, FTR-012, FTR-014, FTR-024, FTR-026, FTR-027, FTR-028, FTR-030, FTR-034, FTR-035, FTR-036, FTR-037, FTR-041, FTR-045, FTR-052, FTR-053, FTR-055, FTR-056, FTR-058, FTR-062, FTR-063, FTR-066, FTR-067 | По контексту «игровое волшебство» и значению оригинала |
+| dwarves | дварф | народ | мнимое приключение | сверено | FTR-002, FTR-003, FTR-010, FTR-022, FTR-023, FTR-024, FTR-030, FTR-034, FTR-060, FTR-065, FTR-068 | Основной словарь, dwarf |
+| monsters | чудовище | собирательное обозначение | Ham Acting Across a Table · собирательное обозначение | сверено | FTR-002, FTR-003, FTR-008, FTR-009, FTR-010, FTR-011, FTR-013, FTR-015, FTR-020, FTR-022, FTR-023, FTR-024, FTR-025, FTR-028, FTR-029, FTR-033, FTR-036, FTR-037, FTR-044, FTR-045, FTR-047, FTR-055, FTR-057, FTR-061, FTR-062, FTR-067, FTR-068, FTR-070 | По глоссарию Гринвуда, monsters в том же значении |
+| spells | заклинание | магия | игровое волшебство | сверено | FTR-002, FTR-003, FTR-009, FTR-010, FTR-012, FTR-014, FTR-024, FTR-026, FTR-027, FTR-028, FTR-030, FTR-034, FTR-035, FTR-036, FTR-037, FTR-041, FTR-045, FTR-052, FTR-053, FTR-055, FTR-056, FTR-058, FTR-062, FTR-063, FTR-066, FTR-067, FTR-070 | По контексту «игровое волшебство» и значению оригинала |
 | Asmodeus | Асмодей | божество | Ham Acting Across a Table · божество | сверено | FTR-002, FTR-004, FTR-053 | По глоссарию Гринвуда, Asmodeus в том же значении |
 | Monty Python | «Монти Пайтон» | комик-группа | Ham Acting Across a Table · комик-группа | сверено | FTR-002, FTR-056 | По глоссарию Гринвуда, Monty Python в том же значении |
 | pixie | пикси | существо | роль за столом | сверено | FTR-002 | По контексту «роль за столом» и значению оригинала |
@@ -197,10 +197,10 @@
 | Frodo | Фродо | персонаж | Ham Acting Across a Table · персонаж | сверено | FTR-002 | По глоссарию Гринвуда, Frodo в том же значении |
 | the Ring | Кольцо | артефакт | Ham Acting Across a Table · артефакт | сверено | FTR-002 | По глоссарию Гринвуда, the Ring в том же значении |
 | Mount Doom | Роковая гора | местность | Ham Acting Across a Table · местность | сверено | FTR-002 | По глоссарию Гринвуда, Mount Doom в том же значении |
-| king | король | титул | правитель в примере морального выбора | сверено | FTR-002, FTR-004, FTR-011, FTR-014, FTR-016, FTR-020, FTR-021, FTR-027, FTR-028, FTR-034, FTR-035, FTR-042, FTR-050 | По контексту «правитель в примере морального выбора» и значению оригинала |
+| king | король | титул | правитель в примере морального выбора | сверено | FTR-002, FTR-004, FTR-011, FTR-014, FTR-016, FTR-020, FTR-021, FTR-027, FTR-028, FTR-034, FTR-035, FTR-042, FTR-050, FTR-070 | По контексту «правитель в примере морального выбора» и значению оригинала |
 | American | американский | определение | Ham Acting Across a Table · определение | сверено | FTR-002 | По глоссарию Гринвуда, American в том же значении |
 | NPCs | неигровые персонажи | правила | Ham Acting Across a Table · правила | сверено | FTR-002, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-016, FTR-017, FTR-018, FTR-019, FTR-025, FTR-026 | По глоссарию Гринвуда, NPCs в том же значении |
-| beholder | бехолдер | существо | Ham Acting Across a Table · существо | сверено | FTR-002, FTR-017, FTR-021, FTR-051, FTR-067 | По глоссарию Гринвуда, beholder в том же значении |
+| beholder | бехолдер | существо | Ham Acting Across a Table · существо | сверено | FTR-002, FTR-017, FTR-021, FTR-051, FTR-067, FTR-070 | По глоссарию Гринвуда, beholder в том же значении |
 | dragon | дракон | существо | Мастер изображает дракона | сверено | FTR-002, FTR-010, FTR-014, FTR-018, FTR-021, FTR-024, FTR-027, FTR-028, FTR-032, FTR-035, FTR-045, FTR-047, FTR-050, FTR-054, FTR-057, FTR-058, FTR-060 | Единственное число dragons |
 | inn | постоялый двор | заведение | место ночлега | сверено | FTR-003, FTR-012, FTR-013, FTR-019, FTR-046, FTR-055 | По контексту «место ночлега» и значению оригинала |
 | power groups | влиятельная группировка | объединение | Just a Typical Night in an Inn · объединение | сверено | FTR-003, FTR-034, FTR-040, FTR-047, FTR-064 | По глоссарию Гринвуда, power groups в том же значении |
@@ -208,18 +208,18 @@
 | Myth Drannor | Миф Драннор | город | Just a Typical Night in an Inn · город | сверено | FTR-003, FTR-009, FTR-010, FTR-011, FTR-013, FTR-042, FTR-055 | По глоссарию Гринвуда, Myth Drannor в том же значении |
 | Shadowdale | Тенистая Долина | место | Just a Typical Night in an Inn · место | сверено | FTR-003, FTR-009, FTR-010, FTR-024, FTR-025, FTR-040, FTR-045, FTR-052, FTR-058, FTR-059 | По глоссарию Гринвуда, Shadowdale в том же значении |
 | Arabel | Арабель | город | Just a Typical Night in an Inn · город | сверено | FTR-003, FTR-019, FTR-038, FTR-039, FTR-048 | По глоссарию Гринвуда, Arabel в том же значении |
-| Cormyrean | кормирский | прилагательное | Just a Typical Night in an Inn · прилагательное | сверено | FTR-003, FTR-013, FTR-020, FTR-038, FTR-039, FTR-040, FTR-042, FTR-043, FTR-044, FTR-046, FTR-048, FTR-050, FTR-055 | По глоссарию Гринвуда, Cormyrean в том же значении |
+| Cormyrean | кормирский | прилагательное | Just a Typical Night in an Inn · прилагательное | сверено | FTR-003, FTR-013, FTR-020, FTR-038, FTR-039, FTR-040, FTR-042, FTR-043, FTR-044, FTR-046, FTR-048, FTR-050, FTR-055, FTR-069 | По глоссарию Гринвуда, Cormyrean в том же значении |
 | Arabellan | арабельский | прилагательное | купцы из Арабеля | сверено | FTR-003 | По контексту «купцы из Арабеля» и значению оригинала |
 | Tilver’s Gap | Тилверский проход | местность | торговый путь через горы | сверено | FTR-003 | По принятой форме Тилвертон |
 | Dales | Долины | краткое название | Just a Typical Night in an Inn · краткое название | сверено | FTR-003, FTR-009, FTR-010, FTR-012, FTR-019, FTR-029, FTR-066 | По глоссарию Гринвуда, Dales в том же значении |
-| Cormyr | Кормир | регион | Just a Typical Night in an Inn · регион | сверено | FTR-003, FTR-008, FTR-009, FTR-010, FTR-012, FTR-013, FTR-017, FTR-018, FTR-019, FTR-020, FTR-029, FTR-032, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-050, FTR-058, FTR-066 | По глоссарию Гринвуда, Cormyr в том же значении |
+| Cormyr | Кормир | регион | Just a Typical Night in an Inn · регион | сверено | FTR-003, FTR-008, FTR-009, FTR-010, FTR-012, FTR-013, FTR-017, FTR-018, FTR-019, FTR-020, FTR-029, FTR-032, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-050, FTR-058, FTR-066, FTR-069 | По глоссарию Гринвуда, Cormyr в том же значении |
 | highroad blades | клинки больших дорог | местное выражение | разбойники | сверено | FTR-003 | По контексту «разбойники» и значению оригинала |
 | Knights | Рыцари | краткое название | Just a Typical Night in an Inn · краткое название | сверено | FTR-003, FTR-009, FTR-010, FTR-017, FTR-042, FTR-055 | По глоссарию Гринвуда, Knights в том же значении |
 | bugbear | багбер | народ | Just a Typical Night in an Inn · народ | сверено | FTR-003 | По глоссарию Гринвуда, Bugbear в том же значении |
 | Purple Dragons | Пурпурные Драконы | организация | Just a Typical Night in an Inn · организация | сверено | FTR-003, FTR-043 | По глоссарию Гринвуда, Purple Dragons в том же значении |
 | hobgoblin | хобгоблин | существо | Just a Typical Night in an Inn · существо | сверено | FTR-003, FTR-061 | По глоссарию Гринвуда, hobgoblin в том же значении |
 | Moonsea Ride | тракт Лунного моря | дорога | торговый путь | сверено | FTR-003 | «Утраченные предания Королевств» № 18 |
-| adventurer | искатель приключений | роль | Just a Typical Night in an Inn · роль | сверено | FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-011, FTR-018, FTR-019, FTR-026, FTR-028, FTR-029, FTR-033, FTR-035, FTR-041, FTR-042, FTR-047, FTR-049, FTR-055, FTR-059, FTR-065 | По глоссарию Гринвуда, adventurer в том же значении |
+| adventurer | искатель приключений | роль | Just a Typical Night in an Inn · роль | сверено | FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-011, FTR-018, FTR-019, FTR-026, FTR-028, FTR-029, FTR-033, FTR-035, FTR-041, FTR-042, FTR-047, FTR-049, FTR-055, FTR-059, FTR-065, FTR-068 | По глоссарию Гринвуда, adventurer в том же значении |
 | way-inn | придорожный постоялый двор | заведение | Just a Typical Night in an Inn · заведение | сверено | FTR-003 | По глоссарию Гринвуда, way-inn в том же значении |
 | robber baron | барон-разбойник | титул | Just a Typical Night in an Inn · титул | сверено | FTR-003, FTR-055, FTR-057 | По глоссарию Гринвуда, robber baron в том же значении |
 | Helm and Hearth | «Шлем и очаг» | заведение | укреплённый постоялый двор | сверено | FTR-003 | По контексту «укреплённый постоялый двор» и значению оригинала |
@@ -229,7 +229,7 @@
 | Dragons | Драконы | краткое название | солдаты Кормира | сверено | FTR-003 | Сокращение Пурпурных Драконов |
 | Helm | «Шлем» | краткое название | постоялый двор | сверено | FTR-003 | Сокращение «Шлем и очаг», не бог |
 | runs | наплыв | местное выражение | сезонный поток путников | сверено | FTR-003 | По контексту «сезонный поток путников» и значению оригинала |
-| orc | орк | народ | Just a Typical Night in an Inn · народ | сверено | FTR-003, FTR-004, FTR-013, FTR-047, FTR-058 | По глоссарию Гринвуда, orc в том же значении |
+| orc | орк | народ | Just a Typical Night in an Inn · народ | сверено | FTR-003, FTR-004, FTR-013, FTR-047, FTR-058, FTR-068 | По глоссарию Гринвуда, orc в том же значении |
 | PCs | персонажи игроков | правила | Just a Typical Night in an Inn · правила | сверено | FTR-003, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-016, FTR-021, FTR-026, FTR-027, FTR-033, FTR-045, FTR-061 | По глоссарию Гринвуда, PCs в том же значении |
 | keep a few coins warm | погреть в кармане пару монет | поговорка | экономия на ночлеге | сверено | FTR-003 | По контексту «экономия на ночлеге» и значению оригинала |
 | hardcoin | туго с монетой | выражение | денежные затруднения | сверено | FTR-003 | По контексту «денежные затруднения» и значению оригинала |
@@ -237,7 +237,7 @@
 | Sembian | сембийский | прилагательное | Just a Typical Night in an Inn · прилагательное | сверено | FTR-003, FTR-006, FTR-009, FTR-013, FTR-019, FTR-024, FTR-029, FTR-039, FTR-042, FTR-043, FTR-046, FTR-048, FTR-050, FTR-057 | По глоссарию Гринвуда, Sembian в том же значении |
 | factors | факторы | торговля | Just a Typical Night in an Inn · торговля | сверено | FTR-003, FTR-042, FTR-065 | По глоссарию Гринвуда, factors в том же значении |
 | Hillsfar | Хиллсфар | город | Just a Typical Night in an Inn · город | сверено | FTR-003, FTR-009, FTR-022, FTR-036 | По глоссарию Гринвуда, Hillsfar в том же значении |
-| thieves | вор | роль | Just a Typical Night in an Inn · роль | сверено | FTR-003, FTR-015, FTR-016, FTR-025, FTR-026, FTR-036, FTR-037, FTR-039, FTR-044, FTR-055, FTR-062, FTR-066 | По глоссарию Гринвуда, thieves в том же значении |
+| thieves | вор | роль | Just a Typical Night in an Inn · роль | сверено | FTR-003, FTR-015, FTR-016, FTR-025, FTR-026, FTR-036, FTR-037, FTR-039, FTR-044, FTR-055, FTR-062, FTR-066, FTR-068 | По глоссарию Гринвуда, thieves в том же значении |
 | Zhentarim | Зентарим | словарь | Just a Typical Night in an Inn · словарь | словарь | FTR-003, FTR-009, FTR-010, FTR-017, FTR-039, FTR-040, FTR-054, FTR-055 | По глоссарию Гринвуда, Zhentarim в том же значении |
 | Jhessail | Джессейл | имя | волшебница из отряда Рыцарей | сверено | FTR-003, FTR-009 | Женское, не склоняется, по звучанию имени |
 | Florin | Флорин | имя | Just a Typical Night in an Inn · имя | сверено | FTR-003, FTR-009, FTR-035, FTR-055 | По глоссарию Гринвуда, Florin в том же значении |
@@ -247,7 +247,7 @@
 | mage | маг | обозначение персонажа | Just a Typical Night in an Inn · обозначение персонажа | сверено | FTR-003, FTR-009, FTR-028, FTR-035, FTR-036 | По глоссарию Гринвуда, mage в том же значении |
 | War Wizard | Боевой маг | организация | член магической службы Кормира | сверено | FTR-003, FTR-013, FTR-028, FTR-040, FTR-042, FTR-043, FTR-046, FTR-056, FTR-058 | В прежнем глоссарии War Wizards |
 | under the cloak | под плащом | местное выражение | тайная служба | сверено | FTR-003 | По контексту «тайная служба» и значению оригинала |
-| tenday | декада | время | Just a Typical Night in an Inn · время | сверено | FTR-003, FTR-013, FTR-032, FTR-044, FTR-046, FTR-048, FTR-053, FTR-054, FTR-056 | По глоссарию Гринвуда, tenday в том же значении |
+| tenday | декада | время | Just a Typical Night in an Inn · время | сверено | FTR-003, FTR-013, FTR-032, FTR-044, FTR-046, FTR-048, FTR-053, FTR-054, FTR-056, FTR-070 | По глоссарию Гринвуда, tenday в том же значении |
 | Tilverton | Тилвертон | город | кормирская тюрьма | сверено | FTR-003 | «Утраченные предания Королевств» № 18 |
 | Cormyreans | кормирец | житель | Just a Typical Night in an Inn · житель | сверено | FTR-003, FTR-020, FTR-038 | По глоссарию Гринвуда, Cormyreans в том же значении |
 | Irlstral | Ирлстрал | фамилия | купцы, хозяева постоялого двора | сверено | FTR-003 | Первое полное написание, мужской род склоняется |
@@ -258,7 +258,7 @@
 | Zhent | зентский | прилагательное | Just a Typical Night in an Inn · прилагательное | сверено | FTR-003, FTR-009, FTR-010, FTR-019, FTR-020, FTR-039, FTR-055 | По глоссарию Гринвуда, Zhent в том же значении |
 | Irstrals | Ирлстралы | фамилия | во множественном числе | сверено | FTR-003 | Вариант без первого l, та же семья по сюжету |
 | Zhentil Keep | Зентильская твердыня | город | Just a Typical Night in an Inn · город | сверено | FTR-003, FTR-009, FTR-019 | По глоссарию Гринвуда, Zhentil Keep в том же значении |
-| Sembia | Сембия | регион | Just a Typical Night in an Inn · регион | сверено | FTR-003, FTR-009, FTR-012, FTR-013, FTR-019, FTR-020, FTR-022, FTR-029, FTR-031, FTR-034, FTR-037, FTR-039, FTR-042, FTR-043, FTR-046, FTR-048, FTR-054, FTR-064 | По глоссарию Гринвуда, Sembia в том же значении |
+| Sembia | Сембия | регион | Just a Typical Night in an Inn · регион | сверено | FTR-003, FTR-009, FTR-012, FTR-013, FTR-019, FTR-020, FTR-022, FTR-029, FTR-031, FTR-034, FTR-037, FTR-039, FTR-042, FTR-043, FTR-046, FTR-048, FTR-054, FTR-064, FTR-069 | По глоссарию Гринвуда, Sembia в том же значении |
 | Ends Are Sometimes Better Left Loose | Иногда концы лучше не завязывать | подзаголовок | расширенная версия заголовка | сверено | FTR-004 | По контексту «расширенная версия заголовка» и значению оригинала |
 | loose end | незавязанный конец | приём | незаконченная линия приключения | сверено | FTR-004, FTR-017 | Единственное число loose ends |
 | challenges | испытания | игровое понятие | трудности, с которыми сталкиваются герои | сверено | FTR-004, FTR-009, FTR-014, FTR-018, FTR-032 | По контексту «трудности, с которыми сталкиваются герои» и значению оригинала |
@@ -271,7 +271,7 @@
 | princess | принцесса | титул | Ends Better Left Loose · титул | сверено | FTR-004, FTR-010, FTR-021, FTR-033, FTR-041 | По глоссарию Гринвуда, princess в том же значении |
 | commoners | простолюдин | общественное положение | Ends Better Left Loose · общественное положение | сверено | FTR-004, FTR-020, FTR-021, FTR-029, FTR-039, FTR-040, FTR-047, FTR-048 | По глоссарию Гринвуда, commoners в том же значении |
 | Satisfaction is very much a moving target. | Удовольствие — та ещё движущаяся мишень. | изречение | слова бабушки автора | сверено | FTR-004 | По контексту «слова бабушки автора» и значению оригинала |
-| humans | человек | народ | Ends Better Left Loose · народ | сверено | FTR-004, FTR-005, FTR-009, FTR-010, FTR-011, FTR-012, FTR-016, FTR-019, FTR-023, FTR-024, FTR-025, FTR-030, FTR-033, FTR-034, FTR-037, FTR-042, FTR-047, FTR-051, FTR-052, FTR-060, FTR-065, FTR-067 | По глоссарию Гринвуда, humans в том же значении |
+| humans | человек | народ | Ends Better Left Loose · народ | сверено | FTR-004, FTR-005, FTR-009, FTR-010, FTR-011, FTR-012, FTR-016, FTR-019, FTR-023, FTR-024, FTR-025, FTR-030, FTR-033, FTR-034, FTR-037, FTR-042, FTR-047, FTR-051, FTR-052, FTR-060, FTR-065, FTR-067, FTR-070 | По глоссарию Гринвуда, humans в том же значении |
 | Zelazny | Желязны | фамилия | автор «Хроник Амбера» | сверено | FTR-004 | По Roger Zelazny в глоссарии Гринвуда |
 | Amber | Хроники Амбера | цикл | Ends Better Left Loose · цикл | сверено | FTR-004 | По глоссарию Гринвуда, Amber в том же значении |
 | CEO | генеральный директор | должность | преемственность власти | сверено | FTR-004 | По контексту «преемственность власти» и значению оригинала |
@@ -343,7 +343,7 @@
 | pregenerated player characters | готовые персонажи игроков | правила | начало кампании | сверено | FTR-008 | По контексту «начало кампании» и значению оригинала |
 | backstories | предыстории | подготовка | сведения о прошлом героев | сверено | FTR-008 | По контексту «сведения о прошлом героев» и значению оригинала |
 | charter | хартия | документ | разрешение на приключения в Кормире | сверено | FTR-008, FTR-013, FTR-023, FTR-032, FTR-044 | По royal charter из пакета Гринвуда |
-| adventuring band | отряд искателей приключений | объединение | держатель хартии | сверено | FTR-008, FTR-010, FTR-011, FTR-013, FTR-016, FTR-020, FTR-028, FTR-029, FTR-032, FTR-037, FTR-044, FTR-052, FTR-062 | По контексту «держатель хартии» и значению оригинала |
+| adventuring band | отряд искателей приключений | объединение | держатель хартии | сверено | FTR-008, FTR-010, FTR-011, FTR-013, FTR-016, FTR-020, FTR-028, FTR-029, FTR-032, FTR-037, FTR-044, FTR-052, FTR-062, FTR-068 | По контексту «держатель хартии» и значению оригинала |
 | Company of the Dragon | Компания Дракона | отряд | условное название | сверено | FTR-008 | По контексту «условное название» и значению оригинала |
 | Wyvern | Виверна | название | вариант названия Компании | сверено | FTR-008 | По контексту «вариант названия Компании» и значению оригинала |
 | Basilisk | Василиск | название | вариант названия Компании | сверено | FTR-008, FTR-013 | По контексту «вариант названия Компании» и значению оригинала |
@@ -356,15 +356,15 @@
 | skills | навык | игровое понятие | The Player Pack · игровое понятие | сверено | FTR-008, FTR-033 | По глоссарию Гринвуда, skills в том же значении |
 | adventure hooks | завязка приключения | игровой термин | The Player Pack · игровой термин | сверено | FTR-008, FTR-010, FTR-012, FTR-017, FTR-049, FTR-055, FTR-063 | По глоссарию Гринвуда, adventure hooks в том же значении |
 | envoys | посланник | занятие | The Player Pack · занятие | сверено | FTR-008 | По глоссарию Гринвуда, envoys в том же значении |
-| sages | мудрец | занятие | The Player Pack · занятие | сверено | FTR-008, FTR-013, FTR-035, FTR-045, FTR-051, FTR-052, FTR-053, FTR-054, FTR-056, FTR-058, FTR-059, FTR-060, FTR-062, FTR-063, FTR-065 | По глоссарию Гринвуда, sages в том же значении |
+| sages | мудрец | занятие | The Player Pack · занятие | сверено | FTR-008, FTR-013, FTR-035, FTR-045, FTR-051, FTR-052, FTR-053, FTR-054, FTR-056, FTR-058, FTR-059, FTR-060, FTR-062, FTR-063, FTR-065, FTR-069 | По глоссарию Гринвуда, sages в том же значении |
 | shrines | святилища | место | ориентиры поблизости | сверено | FTR-008, FTR-044, FTR-061 | По контексту «ориентиры поблизости» и значению оригинала |
-| tavern | таверна | заведение | The Player Pack · заведение | сверено | FTR-008, FTR-010, FTR-012, FTR-013, FTR-016, FTR-019, FTR-020, FTR-032, FTR-037, FTR-045, FTR-055, FTR-066 | По глоссарию Гринвуда, tavern в том же значении |
+| tavern | таверна | заведение | The Player Pack · заведение | сверено | FTR-008, FTR-010, FTR-012, FTR-013, FTR-016, FTR-019, FTR-020, FTR-032, FTR-037, FTR-045, FTR-055, FTR-066, FTR-068 | По глоссарию Гринвуда, tavern в том же значении |
 | compass rose | роза ветров | картография | единственный знак на карте | сверено | FTR-008 | По контексту «единственный знак на карте» и значению оригинала |
-| curse | проклятие | магия | The Player Pack · магия | сверено | FTR-008, FTR-033, FTR-049, FTR-053, FTR-054, FTR-056 | По глоссарию Гринвуда, curse в том же значении |
+| curse | проклятие | магия | The Player Pack · магия | сверено | FTR-008, FTR-033, FTR-049, FTR-053, FTR-054, FTR-056, FTR-070 | По глоссарию Гринвуда, curse в том же значении |
 | class | класс | игровое понятие | сведения о герое | сверено | FTR-008 | По контексту «сведения о герое» и значению оригинала |
 | clergy | духовенство | группа | The Player Pack · группа | сверено | FTR-008, FTR-018, FTR-057, FTR-058, FTR-061 | По глоссарию Гринвуда, clergy в том же значении |
 | clerics | клерик | служитель культа | старшие члены духовенства | сверено | FTR-008, FTR-036, FTR-061 | По словарю Cleric, здесь указана иерархия |
-| Tethyr | Тетир | регион | The Player Pack · регион | сверено | FTR-008, FTR-044, FTR-047, FTR-053, FTR-054, FTR-059 | По глоссарию Гринвуда, Tethyr в том же значении |
+| Tethyr | Тетир | регион | The Player Pack · регион | сверено | FTR-008, FTR-044, FTR-047, FTR-053, FTR-054, FTR-059, FTR-069 | По глоссарию Гринвуда, Tethyr в том же значении |
 | Westgate | Вестгейт | город | The Player Pack · город | сверено | FTR-008, FTR-013, FTR-019, FTR-020, FTR-029, FTR-032, FTR-034, FTR-037, FTR-042, FTR-044, FTR-046, FTR-048, FTR-056 | По глоссарию Гринвуда, Westgate в том же значении |
 | surprise adventure | приключение-сюрприз | приём | неожиданное начало игры | сверено | FTR-009 | По контексту «неожиданное начало игры» и значению оригинала |
 | Dungeon Master | Мастер | игровая роль | The Surprise Adventure · игровая роль | сверено | FTR-009, FTR-017, FTR-028, FTR-039, FTR-056, FTR-059 | По глоссарию Гринвуда, Dungeon Master в том же значении |
@@ -400,7 +400,7 @@
 | mass teleport | массовая телепортация | заклинание | перемещение Рыцарей | сверено | FTR-009 | По контексту «перемещение Рыцарей» и значению оригинала |
 | mercenaries | наёмник | занятие | The Surprise Adventure · занятие | сверено | FTR-009, FTR-032, FTR-037, FTR-039, FTR-044, FTR-047, FTR-062, FTR-065, FTR-066 | По глоссарию Гринвуда, mercenaries в том же значении |
 | hireswords | наёмные клинки | выражение | отряд в особняке | сверено | FTR-009 | По контексту «отряд в особняке» и значению оригинала |
-| assassins | наёмный убийца | занятие | The Surprise Adventure · занятие | сверено | FTR-009 | По глоссарию Гринвуда, assassins в том же значении |
+| assassins | наёмный убийца | занятие | The Surprise Adventure · занятие | сверено | FTR-009, FTR-068 | По глоссарию Гринвуда, assassins в том же значении |
 | Yarlharks | Ярлхарки | семья | сембийские владельцы особняка | сверено | FTR-009 | Семейная фамилия Yarlhark, в ед. числе Ярлхарк |
 | Mourngrym Amcathra | Морнгрим Амкатра | персонаж | The Surprise Adventure · персонаж | сверено | FTR-009 | По глоссарию Гринвуда, Mourngrym Amcathra в том же значении |
 | Yarlhark | Ярлхарк | фамилия | член сембийской семьи | сверено | FTR-009 | По контексту «член сембийской семьи» и значению оригинала |
@@ -415,7 +415,7 @@
 | flying skull | летающий череп | существо | дерзкий собеседник | сверено | FTR-010 | По контексту «дерзкий собеседник» и значению оригинала |
 | power gauntlets | рукавицы силы | магический предмет | снаряжение принцессы | сверено | FTR-010, FTR-036 | По контексту «снаряжение принцессы» и значению оригинала |
 | Raudraera | Раудраэра | имя | принцесса | сверено | FTR-010 | По написанию оригинала и контексту «принцесса» |
-| orcs | орк | народ | противники принцессы | сверено | FTR-010, FTR-017, FTR-022, FTR-023, FTR-032, FTR-044, FTR-065 | По orc в глоссарии цикла |
+| orcs | орк | народ | противники принцессы | сверено | FTR-010, FTR-017, FTR-022, FTR-023, FTR-032, FTR-044, FTR-065, FTR-068 | По orc в глоссарии цикла |
 | adventure hook | завязка приключения | игровой термин | исчезновение дракона | сверено | FTR-010, FTR-017 | По adventure hooks |
 | lair | логово | место | The Friendly Monster · место | сверено | FTR-010, FTR-047 | По глоссарию Гринвуда, lair в том же значении |
 | Eagles | орлы | существа | The Friendly Monster · существа | сверено | FTR-010 | По глоссарию Гринвуда, Eagles в том же значении |
@@ -429,7 +429,7 @@
 | Good Guys | Хорошие Парни | условная роль | заведомые союзники | сверено | FTR-010 | По контексту «заведомые союзники» и значению оригинала |
 | Bad Guys | Плохие Парни | условная роль | заведомые противники | сверено | FTR-010 | По контексту «заведомые противники» и значению оригинала |
 | help or hack | помогать или рубить | выражение | два простейших варианта | сверено | FTR-010 | По контексту «два простейших варианта» и значению оригинала |
-| armor | доспехи | снаряжение | The Friendly Monster · снаряжение | сверено | FTR-010, FTR-015, FTR-016, FTR-017, FTR-030, FTR-032, FTR-035, FTR-059 | По глоссарию Гринвуда, armor в том же значении |
+| armor | доспехи | снаряжение | The Friendly Monster · снаряжение | сверено | FTR-010, FTR-015, FTR-016, FTR-017, FTR-030, FTR-032, FTR-035, FTR-059, FTR-068 | По глоссарию Гринвуда, armor в том же значении |
 | great helm | большой шлем | доспехи | головной убор таинственного наблюдателя | сверено | FTR-010 | По контексту «головной убор таинственного наблюдателя» и значению оригинала |
 | visor | забрало | доспехи | часть шлема | сверено | FTR-010, FTR-018, FTR-053 | В отличие от щитка в другом контексте |
 | teleporting | телепортация | способ перемещения | The Friendly Monster · способ перемещения | сверено | FTR-010, FTR-035 | По глоссарию Гринвуда, teleporting в том же значении |
@@ -437,7 +437,7 @@
 | Dalefolk | житель Долин | житель | The Friendly Monster · житель | сверено | FTR-010, FTR-039, FTR-055 | По глоссарию Гринвуда, Dalefolk в том же значении |
 | wild boar | кабан | животное | настоящий облик наблюдателя | сверено | FTR-010, FTR-057 | По контексту «настоящий облик наблюдателя» и значению оригинала |
 | mages | маг | занятие | заклинатели из Амна | сверено | FTR-010, FTR-024, FTR-025, FTR-028, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-054, FTR-062 | По mage, не подписчики |
-| Amn | Амн | регион | The Friendly Monster · регион | сверено | FTR-010, FTR-020, FTR-022, FTR-032, FTR-036, FTR-037, FTR-040, FTR-047, FTR-051, FTR-054, FTR-057, FTR-059, FTR-062 | По глоссарию Гринвуда, Amn в том же значении |
+| Amn | Амн | регион | The Friendly Monster · регион | сверено | FTR-010, FTR-020, FTR-022, FTR-032, FTR-036, FTR-037, FTR-040, FTR-047, FTR-051, FTR-054, FTR-057, FTR-059, FTR-062, FTR-069 | По глоссарию Гринвуда, Amn в том же значении |
 | friendly neutral | дружественный нейтрал | отношение | как жителям Долин видится наблюдатель | сверено | FTR-010 | По контексту «как жителям Долин видится наблюдатель» и значению оригинала |
 | The God Catcher | Ловец богов | роман | книга Эрин Эванс | сверено | FTR-010, FTR-028 | По названию статуи в power-score-a-guide-to-waterdeep-dragon-heist |
 | Erin Evans | Эрин Эванс | писательница | The Friendly Monster · писательница | сверено | FTR-010, FTR-028 | По глоссарию Гринвуда, Erin Evans в том же значении |
@@ -449,8 +449,8 @@
 | Tom Bombadil | Том Бомбадил | имя | персонаж Толкина | сверено | FTR-010 | По написанию оригинала и контексту «персонаж Толкина» |
 | The Lord of the Rings | Властелин колец | роман | The Friendly Monster · роман | сверено | FTR-010 | По глоссарию Гринвуда, The Lord of the Rings в том же значении |
 | Chosen of Mystra | Избранный Мистры | титул | The Friendly Monster · титул | сверено | FTR-010, FTR-052, FTR-054 | По глоссарию Гринвуда, Chosen of Mystra в том же значении |
-| Mystra | Мистра | божество | The Friendly Monster · божество | сверено | FTR-010, FTR-052, FTR-054, FTR-058 | По глоссарию Гринвуда, Mystra в том же значении |
-| Harpers | Арфисты | организация | The Friendly Monster · организация | сверено | FTR-010, FTR-011, FTR-031, FTR-062 | По глоссарию Гринвуда, Harpers в том же значении |
+| Mystra | Мистра | божество | The Friendly Monster · божество | сверено | FTR-010, FTR-052, FTR-054, FTR-058, FTR-070 | По глоссарию Гринвуда, Mystra в том же значении |
+| Harpers | Арфисты | организация | The Friendly Monster · организация | сверено | FTR-010, FTR-011, FTR-031, FTR-062, FTR-068, FTR-069 | По глоссарию Гринвуда, Harpers в том же значении |
 | Zhent | зент | член организации | рядовой участник Зентарима | сверено | FTR-010, FTR-017, FTR-022, FTR-038, FTR-055 | По Zhents, здесь существительное |
 | Red Wizard | Красный Волшебник | организация | маг Тэя | сверено | FTR-010, FTR-052 | По Red Wizards предыдущего пакета |
 | curses | проклятие | магия | ограничение свободы выбора | сверено | FTR-010, FTR-054, FTR-055, FTR-058 | По контексту «ограничение свободы выбора» и значению оригинала |
@@ -461,9 +461,9 @@
 | Hondryre | Хондрир | персонаж | The Friendly Monster · персонаж | сверено | FTR-010 | По глоссарию Гринвуда, Hondryre в том же значении |
 | Marlrondur | Марлрондур | имя | нага-хранитель | сверено | FTR-010 | По написанию оригинала и контексту «нага-хранитель» |
 | guardian naga | нага-хранитель | существо | Марлрондур | сверено | FTR-010 | По guardian nagas предыдущего пакета |
-| fell magic | тёмная магия | магия | The Friendly Monster · магия | сверено | FTR-010 | По глоссарию Гринвуда, fell magic в том же значении |
+| fell magic | тёмная магия | магия | The Friendly Monster · магия | сверено | FTR-010, FTR-070 | По глоссарию Гринвуда, fell magic в том же значении |
 | doppelgangers | доппельгангер | существо | заговорщики | сверено | FTR-010, FTR-016, FTR-025, FTR-033, FTR-043, FTR-050, FTR-060 | По doppelganger предыдущего пакета |
-| Faerûn | Фаэрун | география | The Friendly Monster · география | сверено | FTR-010, FTR-011, FTR-015, FTR-022, FTR-023, FTR-024, FTR-032, FTR-035, FTR-039, FTR-040, FTR-041, FTR-044, FTR-045, FTR-046, FTR-047, FTR-051, FTR-052, FTR-053, FTR-054, FTR-058, FTR-060, FTR-061, FTR-064, FTR-067 | По глоссарию Гринвуда, Faerûn в том же значении |
+| Faerûn | Фаэрун | география | The Friendly Monster · география | сверено | FTR-010, FTR-011, FTR-015, FTR-022, FTR-023, FTR-024, FTR-032, FTR-035, FTR-039, FTR-040, FTR-041, FTR-044, FTR-045, FTR-046, FTR-047, FTR-051, FTR-052, FTR-053, FTR-054, FTR-058, FTR-060, FTR-061, FTR-064, FTR-067, FTR-068, FTR-069 | По глоссарию Гринвуда, Faerûn в том же значении |
 | Anlarahlatha | Анларахлата | имя | глава эльфийского рода | сверено | FTR-010 | По написанию оригинала и контексту «глава эльфийского рода» |
 | Friendly Monsterdom | мир Дружелюбных чудовищ | игра слов | авторское обобщение | сверено | FTR-010 | По контексту «авторское обобщение» и значению оригинала |
 | drow | дроу | народ | The Friendly Monster · народ | сверено | FTR-010, FTR-013, FTR-017, FTR-022, FTR-023, FTR-057 | По глоссарию Гринвуда, Drow в том же значении |
@@ -482,13 +482,13 @@
 | Main Street | Главная улица | место | поговорка о маленьком городке | сверено | FTR-011 | По контексту «поговорка о маленьком городке» и значению оригинала |
 | boxcars | крытый вагон | транспорт | воображаемые перевозки | сверено | FTR-011 | По контексту «воображаемые перевозки» и значению оригинала |
 | Shining Sea | Сияющее море | море | Making the Trains Run on Time · море | сверено | FTR-011 | По глоссарию Гринвуда, Shining Sea в том же значении |
-| Tharsult | Тарсулт | островное государство | Making the Trains Run on Time · островное государство | сверено | FTR-011, FTR-012, FTR-035 | По глоссарию Гринвуда, Tharsult в том же значении |
+| Tharsult | Тарсулт | островное государство | Making the Trains Run on Time · островное государство | сверено | FTR-011, FTR-012, FTR-035, FTR-069 | По глоссарию Гринвуда, Tharsult в том же значении |
 | Calimshan | Калимшан | регион | Making the Trains Run on Time · регион | сверено | FTR-011, FTR-022, FTR-047 | По глоссарию Гринвуда, Calimshan в том же значении |
 | Lake of Steam | Озеро Пара | место | Making the Trains Run on Time · место | сверено | FTR-011, FTR-047 | По глоссарию Гринвуда, Lake of Steam в том же значении |
 | Border Kingdoms | Пограничные Королевства | регион | Making the Trains Run on Time · регион | сверено | FTR-011, FTR-018, FTR-047 | По глоссарию Гринвуда, Border Kingdoms в том же значении |
 | Sheirtalar | Шейрталар | город | Making the Trains Run on Time · город | сверено | FTR-011 | По глоссарию Гринвуда, Sheirtalar в том же значении |
 | Lapaliiya | Лапалийя | регион | Making the Trains Run on Time · регион | сверено | FTR-011 | По глоссарию Гринвуда, Lapaliiya в том же значении |
-| Tashalar | Ташалар | регион | Making the Trains Run on Time · регион | сверено | FTR-011 | По глоссарию Гринвуда, Tashalar в том же значении |
+| Tashalar | Ташалар | регион | Making the Trains Run on Time · регион | сверено | FTR-011, FTR-069 | По глоссарию Гринвуда, Tashalar в том же значении |
 | Chult | Чульт | регион | Making the Trains Run on Time · регион | сверено | FTR-011 | По глоссарию Гринвуда, Chult в том же значении |
 | Lantan | Лантан | регион | Making the Trains Run on Time · регион | сверено | FTR-011 | По глоссарию Гринвуда, Lantan в том же значении |
 | pirates | пират | занятие | морской разбой | сверено | FTR-011, FTR-018, FTR-019, FTR-029, FTR-048 | Не название клуба |
@@ -511,15 +511,15 @@
 | duchy | герцогство | владение | Пограничные Королевства | сверено | FTR-011 | По контексту «Пограничные Королевства» и значению оригинала |
 | Lantanna | лантанский | прилагательное | изобретения Лантана | сверено | FTR-011, FTR-012 | От Lantan, здесь определение |
 | wonderworks | диковинка | изделие | лантанское изобретение | сверено | FTR-011, FTR-012 | По контексту «лантанское изобретение» и значению оригинала |
-| illithids | иллитид | существо | Making the Trains Run on Time · существо | сверено | FTR-011, FTR-022, FTR-033, FTR-052, FTR-067 | По глоссарию Гринвуда, Illithids в том же значении |
+| illithids | иллитид | существо | Making the Trains Run on Time · существо | сверено | FTR-011, FTR-022, FTR-033, FTR-052, FTR-067, FTR-068 | По глоссарию Гринвуда, Illithids в том же значении |
 | rogue | отщепенец | статус | изгнанные иллитиды | сверено | FTR-011, FTR-039 | Не класс плута |
 | raiding parties | отряд налётчиков | группа | наёмники изгнанников | сверено | FTR-011 | По контексту «наёмники изгнанников» и значению оригинала |
-| beholders | бехолдер | существо | отношения с иллитидами | сверено | FTR-011, FTR-033, FTR-051, FTR-058, FTR-060, FTR-067 | По beholder |
+| beholders | бехолдер | существо | отношения с иллитидами | сверено | FTR-011, FTR-033, FTR-051, FTR-058, FTR-060, FTR-067, FTR-070 | По beholder |
 | demi-humans | получеловек | термин | Making the Trains Run on Time · термин | сверено | FTR-011 | По глоссарию Гринвуда, demi-humans в том же значении |
 | eye tyrants | глазной тиран | прозвание | бехолдер | сверено | FTR-011, FTR-051, FTR-067 | По eye tyrant из прежнего пакета |
 | Code of the Harpers | Code of the Harpers | книга | книга Гринвуда об Арфистах | сверено | FTR-011 | Библиографическое название по PDF без добавления артикля, ср. deep-dive-red-wizards-of-thay |
 | Secrets of the Magisters | Secrets of the Magisters | книга | вторая книга Гринвуда | сверено | FTR-011 | Как у автора для поиска книги |
-| Dragon | Dragon | журнал | Making the Trains Run on Time · журнал | сверено | FTR-011 | По глоссарию Гринвуда, Dragon в том же значении |
+| Dragon | Dragon | журнал | Making the Trains Run on Time · журнал | сверено | FTR-011, FTR-070 | По глоссарию Гринвуда, Dragon в том же значении |
 | Tom Wham | Том Уэм | имя | автор игр | сверено | FTR-011 | По написанию оригинала и контексту «автор игр» |
 | Snits | Snits | игры | серия Тома Уэма | сверено | FTR-011 | Сохранено авторское краткое обозначение серии |
 | Elefant Hunt | Elefant Hunt | игра | игра Тома Уэма | сверено | FTR-011 | Сохранена авторская орфография названия |
@@ -533,39 +533,39 @@
 | provisions card | карта провизии | компонент игры | запас в путь | сверено | FTR-011 | По контексту «запас в путь» и значению оригинала |
 | points | очко | параметр игры | счёт за доставку груза | сверено | FTR-011 | По контексту «счёт за доставку груза» и значению оригинала |
 | sailing seasons | навигационный сезон | время игры | срок партии | сверено | FTR-011 | По контексту «срок партии» и значению оригинала |
-| Umberlee | Амберли | божество | Making the Trains Run on Time · божество | сверено | FTR-011 | По глоссарию Гринвуда, Umberlee в том же значении |
+| Umberlee | Амберли | божество | Making the Trains Run on Time · божество | сверено | FTR-011, FTR-070 | По глоссарию Гринвуда, Umberlee в том же значении |
 | turning pirate | податься в пираты | действие в игре | борьба за очки | сверено | FTR-011 | По контексту «борьба за очки» и значению оригинала |
 | play the voyage | разыграть плавание | приём | определить исход путешествия | сверено | FTR-011 | По контексту «определить исход путешествия» и значению оригинала |
-| merchant | купец | занятие | участник торговли | сверено | FTR-011, FTR-015, FTR-016, FTR-017, FTR-020, FTR-028, FTR-029, FTR-043, FTR-047, FTR-050, FTR-051, FTR-053, FTR-057, FTR-059, FTR-062, FTR-066 | По контексту «участник торговли» и значению оригинала |
+| merchant | купец | занятие | участник торговли | сверено | FTR-011, FTR-015, FTR-016, FTR-017, FTR-020, FTR-028, FTR-029, FTR-043, FTR-047, FTR-050, FTR-051, FTR-053, FTR-057, FTR-059, FTR-062, FTR-066, FTR-068, FTR-069 | По контексту «участник торговли» и значению оригинала |
 | fixer | решала | обозначение занятия | Making the Trains Run on Time · обозначение занятия | сверено | FTR-011 | По глоссарию Гринвуда, fixer в том же значении |
 | Grand Sceptanar | великий сцептанар | титул | верховный правитель | сверено | FTR-011 | По форме сцептанара в ed-greenwood-a-new-road-to-lichdom |
-| nobles | дворянин | сословие | Making the Trains Run on Time · сословие | сверено | FTR-011, FTR-020, FTR-021, FTR-029, FTR-031, FTR-032, FTR-038, FTR-039, FTR-040, FTR-041, FTR-046, FTR-048, FTR-049, FTR-050, FTR-056, FTR-057, FTR-064, FTR-065 | По глоссарию Гринвуда, nobles в том же значении |
+| nobles | дворянин | сословие | Making the Trains Run on Time · сословие | сверено | FTR-011, FTR-020, FTR-021, FTR-029, FTR-031, FTR-032, FTR-038, FTR-039, FTR-040, FTR-041, FTR-046, FTR-048, FTR-049, FTR-050, FTR-056, FTR-057, FTR-064, FTR-065, FTR-069 | По глоссарию Гринвуда, nobles в том же значении |
 | traveling traders | странствующий торговец | занятие | независимые купцы | сверено | FTR-012, FTR-045, FTR-059 | По контексту «независимые купцы» и значению оригинала |
 | craftworker-merchants | ремесленник-торговец | занятие | сам производит и продаёт | сверено | FTR-012 | По контексту «сам производит и продаёт» и значению оригинала |
 | secret agent | тайный агент | занятие | побочные поручения | сверено | FTR-012, FTR-028 | По контексту «побочные поручения» и значению оригинала |
 | caravan merchants | караванный купец | занятие | спутники торговцев | сверено | FTR-012, FTR-013, FTR-041, FTR-047, FTR-048, FTR-052, FTR-053 | По контексту «спутники торговцев» и значению оригинала |
-| ale | эль | напиток | плата за новости | сверено | FTR-012, FTR-024, FTR-032, FTR-060 | По контексту «плата за новости» и значению оригинала |
+| ale | эль | напиток | плата за новости | сверено | FTR-012, FTR-024, FTR-032, FTR-060, FTR-068 | По контексту «плата за новости» и значению оригинала |
 | wayfarers | путник | местное обозначение | So What Do Ye Do for a Living? · местное обозначение | сверено | FTR-012, FTR-060 | По глоссарию Гринвуда, wayfarers в том же значении |
 | locksmith | замочных дел мастер | занятие | пример полезного знакомства | сверено | FTR-012, FTR-044 | По контексту «пример полезного знакомства» и значению оригинала |
 | Priapurl | Приапурл | город | So What Do Ye Do for a Living? · город | сверено | FTR-012, FTR-061 | По глоссарию Гринвуда, Priapurl в том же значении |
 | Thadras | Тадрас | имя | старый мастер из Приапурла | сверено | FTR-012 | По написанию оригинала и контексту «старый мастер из Приапурла» |
 | Lock Lane | Замочный переулок | улица | адрес мастера | сверено | FTR-012 | По контексту «адрес мастера» и значению оригинала |
-| temple | храм | место поклонения | So What Do Ye Do for a Living? · место поклонения | сверено | FTR-012, FTR-014, FTR-018, FTR-021, FTR-035, FTR-039, FTR-043, FTR-061 | По глоссарию Гринвуда, temple в том же значении |
+| temple | храм | место поклонения | So What Do Ye Do for a Living? · место поклонения | сверено | FTR-012, FTR-014, FTR-018, FTR-021, FTR-035, FTR-039, FTR-043, FTR-061, FTR-068, FTR-070 | По глоссарию Гринвуда, temple в том же значении |
 | Waukeen | Вокин | божество | So What Do Ye Do for a Living? · божество | сверено | FTR-012, FTR-047 | По глоссарию Гринвуда, Waukeen в том же значении |
 | Raunwyvern Street | улица Раунвиверн | улица | у храма Вокин | сверено | FTR-012 | По контексту «у храма Вокин» и значению оригинала |
 | Heartlands | Сердцеземье | регион | So What Do Ye Do for a Living? · регион | сверено | FTR-012, FTR-022, FTR-025, FTR-030, FTR-031, FTR-032, FTR-036, FTR-046, FTR-058, FTR-059, FTR-061, FTR-065 | По глоссарию Гринвуда, Heartlands в том же значении |
 | Inner Sea | Внутреннее море | география | So What Do Ye Do for a Living? · география | сверено | FTR-012, FTR-024, FTR-036, FTR-041 | По глоссарию Гринвуда, Inner Sea в том же значении |
-| DR | ЛД | сокращение | So What Do Ye Do for a Living? · сокращение | сверено | FTR-012, FTR-034, FTR-035, FTR-036, FTR-041, FTR-042, FTR-044, FTR-047, FTR-048, FTR-054, FTR-056, FTR-058, FTR-059, FTR-061, FTR-062, FTR-064, FTR-066 | По глоссарию Гринвуда, DR в том же значении |
+| DR | ЛД | сокращение | So What Do Ye Do for a Living? · сокращение | сверено | FTR-012, FTR-034, FTR-035, FTR-036, FTR-041, FTR-042, FTR-044, FTR-047, FTR-048, FTR-054, FTR-056, FTR-058, FTR-059, FTR-061, FTR-062, FTR-064, FTR-066, FTR-068, FTR-069, FTR-070 | По глоссарию Гринвуда, DR в том же значении |
 | kenku | кенку | народ | So What Do Ye Do for a Living? · народ | сверено | FTR-012, FTR-020, FTR-035 | По глоссарию Гринвуда, kenku в том же значении |
 | Zherend Arjhool | Жеренд Арджул | имя | кенку из Нарубела | сверено | FTR-012 | По написанию оригинала и контексту «кенку из Нарубела» |
 | Narubel | Нарубел | город | So What Do Ye Do for a Living? · город | сверено | FTR-012 | По глоссарию Гринвуда, Narubel в том же значении |
 | pickled slugs | маринованные слизни | товар | деликатес | сверено | FTR-012 | По ed-greenwood-realmslore-nuggets |
 | handkeg | бочонок | тара | мера при продаже слизней | сверено | FTR-012, FTR-015 | По контексту «мера при продаже слизней» и значению оригинала |
-| Glarasteer Rhauligan | Гларастир Раулиган | имя | торговец навершиями башен | сверено | FTR-012 | По написанию оригинала и контексту «торговец навершиями башен» |
-| turret tops | навершие башни | товар | изделия Раулигана | сверено | FTR-012 | По контексту «изделия Раулигана» и значению оригинала |
+| Glarasteer Rhauligan | Гларастир Раулиган | имя | торговец навершиями башен | сверено | FTR-012, FTR-069 | По написанию оригинала и контексту «торговец навершиями башен» |
+| turret tops | навершие башни | товар | изделия Раулигана | сверено | FTR-012, FTR-069 | По контексту «изделия Раулигана» и значению оригинала |
 | spires | шпиль | товар | коническая крыша | сверено | FTR-012 | По контексту «коническая крыша» и значению оригинала |
 | ribs | рёбра | архитектура | части деревянного каркаса | сверено | FTR-012 | По контексту «части деревянного каркаса» и значению оригинала |
-| Rhauligan | Раулиган | фамилия | Гларастир | сверено | FTR-012 | По контексту «Гларастир» и значению оригинала |
+| Rhauligan | Раулиган | фамилия | Гларастир | сверено | FTR-012, FTR-069 | По контексту «Гларастир» и значению оригинала |
 | weathercap | колпак от непогоды | архитектура | пологая кровля | сверено | FTR-012 | По контексту «пологая кровля» и значению оригинала |
 | battlements | зубчатый парапет | архитектура | So What Do Ye Do for a Living? · архитектура | сверено | FTR-012, FTR-014, FTR-024, FTR-037 | По глоссарию Гринвуда, battlements в том же значении |
 | trapdoors | люк | архитектура | выход на площадку | сверено | FTR-012, FTR-024 | По контексту «выход на площадку» и значению оригинала |
@@ -584,8 +584,8 @@
 | Nacacia | Накасия | персонаж | So What Do Ye Do for a Living? · персонаж | сверено | FTR-012 | По глоссарию Гринвуда, Nacacia в том же значении |
 | Obarskyr | Обарскир | фамилия | королевский дом | сверено | FTR-012, FTR-042, FTR-046, FTR-050 | По Obarskyrs предыдущего глоссария |
 | Ilast Sendru | Иласт Сендру | имя | полуэльф с Тарсулта | сверено | FTR-012 | По написанию оригинала и контексту «полуэльф с Тарсулта» |
-| half-elf | полуэльф | народ | Сендру | сверено | FTR-012, FTR-022, FTR-035, FTR-042, FTR-045, FTR-047, FTR-066 | По half-elves |
-| poison | яд | эффект | So What Do Ye Do for a Living? · эффект | сверено | FTR-012, FTR-021, FTR-027 | По глоссарию Гринвуда, poison в том же значении |
+| half-elf | полуэльф | народ | Сендру | сверено | FTR-012, FTR-022, FTR-035, FTR-042, FTR-045, FTR-047, FTR-066, FTR-068 | По half-elves |
+| poison | яд | эффект | So What Do Ye Do for a Living? · эффект | сверено | FTR-012, FTR-021, FTR-027, FTR-070 | По глоссарию Гринвуда, poison в том же значении |
 | copperbright | медный блеск | товар | ткань из дисков | сверено | FTR-012 | По контексту «ткань из дисков» и значению оригинала |
 | plate armor | латы | снаряжение | So What Do Ye Do for a Living? · снаряжение | сверено | FTR-012, FTR-045 | По глоссарию Гринвуда, plate armor в том же значении |
 | bluebeast | синий зверь | товар | двусторонний мех | сверено | FTR-012 | По контексту «двусторонний мех» и значению оригинала |
@@ -599,7 +599,7 @@
 | Kalgalast | Калгаласт | фамилия | Орвиир | сверено | FTR-012 | По контексту «Орвиир» и значению оригинала |
 | Jalathra "Jalath" Bravren | Джалатра «Джалат» Браврен | имя | торговка в маске | сверено | FTR-012 | По написанию оригинала и контексту «торговка в маске» |
 | Jalath | Джалат | краткое имя | предпочтительная форма имени | сверено | FTR-012 | По контексту «предпочтительная форма имени» и значению оригинала |
-| Scornubel | Скорнубел | город | So What Do Ye Do for a Living? · город | сверено | FTR-012, FTR-015, FTR-025, FTR-036, FTR-041, FTR-051, FTR-059, FTR-061, FTR-062, FTR-065, FTR-066 | По глоссарию Гринвуда, Scornubel в том же значении |
+| Scornubel | Скорнубел | город | So What Do Ye Do for a Living? · город | сверено | FTR-012, FTR-015, FTR-025, FTR-036, FTR-041, FTR-051, FTR-059, FTR-061, FTR-062, FTR-065, FTR-066, FTR-068 | По глоссарию Гринвуда, Scornubel в том же значении |
 | wooden mask | деревянная маска | предмет | возможно зачарована | сверено | FTR-012 | По контексту «возможно зачарована» и значению оригинала |
 | dimension door | дверь в пространстве | заклинание | So What Do Ye Do for a Living? · заклинание | сверено | FTR-012 | По глоссарию Гринвуда, dimension door в том же значении |
 | fly | полёт | заклинание | So What Do Ye Do for a Living? · заклинание | сверено | FTR-012 | По глоссарию Гринвуда, fly в том же значении |
@@ -629,7 +629,7 @@
 | Mistledale | Туманная Долина | место | All the News, and Then Some · место | сверено | FTR-013 | По глоссарию Гринвуда, Mistledale в том же значении |
 | Iron Throne | Железный Трон | организация | All the News, and Then Some · организация | сверено | FTR-013 | По глоссарию Гринвуда, Iron Throne в том же значении |
 | Iron Throne | Железный трон | предмет | сиденье королей из телесериала | сверено | FTR-013 | Не организация Королевств |
-| kings | король | титул | All the News, and Then Some · титул | сверено | FTR-013, FTR-018, FTR-020, FTR-025, FTR-032, FTR-034, FTR-035 | По глоссарию Гринвуда, kings в том же значении |
+| kings | король | титул | All the News, and Then Some · титул | сверено | FTR-013, FTR-018, FTR-020, FTR-025, FTR-032, FTR-034, FTR-035, FTR-070 | По глоссарию Гринвуда, kings в том же значении |
 | metagaming | метагейминг | практика игры | All the News, and Then Some · практика игры | сверено | FTR-013, FTR-019 | По глоссарию Гринвуда, metagaming в том же значении |
 | Essembra | Эссембра | место | слухи о дроу | сверено | FTR-013 | По baldurs-gate-books |
 | brigands | разбойник | занятие | сембийцы | сверено | FTR-013, FTR-015, FTR-022, FTR-029, FTR-036, FTR-043, FTR-044, FTR-057 | По контексту «сембийцы» и значению оригинала |
@@ -646,7 +646,7 @@
 | touch | касание | дистанция | All the News, and Then Some · дистанция | сверено | FTR-013, FTR-054 | По глоссарию Гринвуда, Touch в том же значении |
 | magic item | магический предмет | правила | источник превращения | сверено | FTR-013, FTR-034, FTR-054, FTR-056 | По magic items |
 | Royal Palace | Королевский дворец | здание | All the News, and Then Some · здание | сверено | FTR-013, FTR-038 | По глоссарию Гринвуда, Royal Palace в том же значении |
-| Suzail | Сюзейл | город | All the News, and Then Some · город | сверено | FTR-013, FTR-019, FTR-020, FTR-028, FTR-029, FTR-031, FTR-032, FTR-036, FTR-038, FTR-040, FTR-043, FTR-044, FTR-048, FTR-050, FTR-060 | По глоссарию Гринвуда, Suzail в том же значении |
+| Suzail | Сюзейл | город | All the News, and Then Some · город | сверено | FTR-013, FTR-019, FTR-020, FTR-028, FTR-029, FTR-031, FTR-032, FTR-036, FTR-038, FTR-040, FTR-043, FTR-044, FTR-048, FTR-050, FTR-060, FTR-069 | По глоссарию Гринвуда, Suzail в том же значении |
 | court clerk | придворный писец | занятие | родственник каретников | сверено | FTR-013 | По контексту «родственник каретников» и значению оригинала |
 | Roysil | Ройсил | фамилия | семья каретников | сверено | FTR-013 | По контексту «семья каретников» и значению оригинала |
 | Hilp | Хилп | место | родина Ройсилов | сверено | FTR-013 | По контексту «родина Ройсилов» и значению оригинала |
@@ -655,24 +655,24 @@
 | Roysils | Ройсилы | семья | из Хилпа | сверено | FTR-013 | По контексту «из Хилпа» и значению оригинала |
 | Ethark | «Этарк» | сокращение | торговая компания | сверено | FTR-013 | По контексту «торговая компания» и значению оригинала |
 | Purple Dragon | Пурпурный Дракон | организация | служба в Кормире | сверено | FTR-013, FTR-020, FTR-040, FTR-043 | По Purple Dragons, не Тауглор |
-| Highknight | Высший рыцарь | должность | следит за Компанией | сверено | FTR-013, FTR-046 | По lost-lore-of-the-realms-47 и Highknights |
+| Highknight | Высший рыцарь | должность | следит за Компанией | сверено | FTR-013, FTR-046, FTR-069 | По lost-lore-of-the-realms-47 и Highknights |
 | Highknight of Cormyr | Высший рыцарь Кормира | должность | тайная служба | сверено | FTR-013 | По контексту «тайная служба» и значению оригинала |
 | Redfaern Hall | Редфаэрн-холл | организация | сембийское торговое объединение | сверено | FTR-013 | По контексту «сембийское торговое объединение» и значению оригинала |
 | trading cabal | тайный купеческий союз | объединение | Редфаэрн-холл | сверено | FTR-013 | По контексту «Редфаэрн-холл» и значению оригинала |
 | Etharks | Этарки | коллективное имя | соперники Редфаэрн-холла | сверено | FTR-013 | По контексту «соперники Редфаэрн-холла» и значению оригинала |
-| Harper | Арфист | член организации | All the News, and Then Some · член организации | сверено | FTR-013, FTR-050, FTR-066 | По глоссарию Гринвуда, Harper в том же значении |
+| Harper | Арфист | член организации | All the News, and Then Some · член организации | сверено | FTR-013, FTR-050, FTR-066, FTR-068 | По глоссарию Гринвуда, Harper в том же значении |
 | War Wizards | Боевые маги | организация | All the News, and Then Some · организация | сверено | FTR-013, FTR-019, FTR-031, FTR-038, FTR-040, FTR-043, FTR-046, FTR-048, FTR-056 | По глоссарию Гринвуда, War Wizards в том же значении |
 | Royal Magician | Королевский маг | должность | All the News, and Then Some · должность | сверено | FTR-013, FTR-017, FTR-046, FTR-056 | По глоссарию Гринвуда, Royal Magician в том же значении |
 | Vangerdahast | Вангердагаст | персонаж | All the News, and Then Some · персонаж | сверено | FTR-013, FTR-017, FTR-046, FTR-047, FTR-056 | По глоссарию Гринвуда, Vangerdahast в том же значении |
 | thief | вор | игровая роль | All the News, and Then Some · игровая роль | сверено | FTR-013, FTR-016, FTR-059 | По глоссарию Гринвуда, Thief в том же значении |
 | Company | Компания | краткое название | Компания Василиска | сверено | FTR-013 | По контексту «Компания Василиска» и значению оригинала |
 | smugglers | контрабандист | занятие | All the News, and Then Some · занятие | сверено | FTR-013, FTR-037, FTR-039, FTR-065 | По глоссарию Гринвуда, smugglers в том же значении |
-| lord | лорд | титул | All the News, and Then Some · титул | сверено | FTR-013, FTR-016, FTR-018, FTR-020, FTR-029, FTR-037, FTR-041, FTR-043, FTR-049 | По глоссарию Гринвуда, Lord в том же значении |
+| lord | лорд | титул | All the News, and Then Some · титул | сверено | FTR-013, FTR-016, FTR-018, FTR-020, FTR-029, FTR-037, FTR-041, FTR-043, FTR-049, FTR-068 | По глоссарию Гринвуда, Lord в том же значении |
 | pass phrase | пароль | сведения | слова на будущее | сверено | FTR-013 | По контексту «слова на будущее» и значению оригинала |
 | vizier | визирь | должность | предатель | сверено | FTR-013, FTR-062 | По контексту «предатель» и значению оригинала |
 | Mushroom Man | человек-гриб | прозвище | вскрик дворянки о микониде | сверено | FTR-014 | По контексту «вскрик дворянки о микониде» и значению оригинала |
 | The Mushroom Man Crashed through the Window | В окно с грохотом влетел человек-гриб | подзаголовок | начало истории в замке | сверено | FTR-014 | По контексту «начало истории в замке» и значению оригинала |
-| spy | шпион | занятие | условленная встреча в библиотеке | сверено | FTR-014, FTR-019, FTR-040, FTR-044, FTR-053 | По контексту «условленная встреча в библиотеке» и значению оригинала |
+| spy | шпион | занятие | условленная встреча в библиотеке | сверено | FTR-014, FTR-019, FTR-040, FTR-044, FTR-053, FTR-069 | По контексту «условленная встреча в библиотеке» и значению оригинала |
 | noblewoman | дворянка | сословие | в библиотеке | сверено | FTR-014, FTR-046 | По контексту «в библиотеке» и значению оригинала |
 | courtier | придворный | статус | ухажёр | сверено | FTR-014, FTR-016, FTR-038, FTR-066 | По контексту «ухажёр» и значению оригинала |
 | guards | стражник | занятие | патруль в замке | сверено | FTR-014, FTR-016, FTR-037, FTR-041, FTR-043, FTR-055, FTR-056, FTR-057, FTR-059 | По контексту «патруль в замке» и значению оригинала |
@@ -692,9 +692,9 @@
 | goblin | гоблин | существо | трёхтысячный шестой по счёту | сверено | FTR-014, FTR-037 | Не название языка |
 | wizard | волшебник | класс | The Mushroom Man · класс | сверено | FTR-014, FTR-021, FTR-024, FTR-025, FTR-027, FTR-028, FTR-034, FTR-036, FTR-038, FTR-043, FTR-048, FTR-052, FTR-055, FTR-056, FTR-057, FTR-058, FTR-062 | По глоссарию Гринвуда, wizard в том же значении |
 | Watch | стража | организация | The Mushroom Man · организация | сверено | FTR-014, FTR-016, FTR-031, FTR-056 | По глоссарию Гринвуда, Watch в том же значении |
-| wagons | повозка | транспорт | караванные перевозки | сверено | FTR-015, FTR-024, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-044, FTR-053, FTR-059, FTR-065, FTR-066 | По контексту «караванные перевозки» и значению оригинала |
-| mercantile trade | торговля | занятие | основа жизни держав | сверено | FTR-015 | По контексту «основа жизни держав» и значению оригинала |
-| merchants | купец | занятие | купцы в пути | сверено | FTR-015, FTR-025, FTR-029, FTR-037, FTR-039, FTR-043, FTR-044, FTR-047, FTR-048, FTR-049, FTR-052, FTR-053, FTR-057, FTR-058, FTR-059, FTR-062, FTR-064, FTR-065, FTR-066 | По merchant в FTR-011 |
+| wagons | повозка | транспорт | караванные перевозки | сверено | FTR-015, FTR-024, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-044, FTR-053, FTR-059, FTR-065, FTR-066, FTR-068 | По контексту «караванные перевозки» и значению оригинала |
+| mercantile trade | торговля | занятие | основа жизни держав | сверено | FTR-015, FTR-068 | По контексту «основа жизни держав» и значению оригинала |
+| merchants | купец | занятие | купцы в пути | сверено | FTR-015, FTR-025, FTR-029, FTR-037, FTR-039, FTR-043, FTR-044, FTR-047, FTR-048, FTR-049, FTR-052, FTR-053, FTR-057, FTR-058, FTR-059, FTR-062, FTR-064, FTR-065, FTR-066, FTR-068, FTR-069, FTR-070 | По merchant в FTR-011 |
 | pack mules | вьючный мул | транспорт | сухопутные перевозки | сверено | FTR-015 | По контексту «сухопутные перевозки» и значению оригинала |
 | caravan-load | целый караван | мера | груз каравана | сверено | FTR-015 | По контексту «груз каравана» и значению оригинала |
 | gate guards | привратная стража | служба | у городских ворот | сверено | FTR-015 | По контексту «у городских ворот» и значению оригинала |
@@ -727,11 +727,11 @@
 | Quelzard | Квелзард | имя | доппельгангер из Вотердипа | сверено | FTR-016 | По написанию оригинала и контексту «доппельгангер из Вотердипа» |
 | Patron of Adventurers | покровитель искателей приключений | роль | доппельгангер-опекун | сверено | FTR-016 | По контексту «доппельгангер-опекун» и значению оригинала |
 | patron | покровитель | роль | тайный помощник за долю добычи | сверено | FTR-016, FTR-020, FTR-029, FTR-033, FTR-040 | Отдельно от покровителя колдуна и нанимателя |
-| Adventurers | искатель приключений | роль | подопечные Квелзарда | сверено | FTR-016, FTR-017, FTR-018, FTR-020, FTR-021, FTR-022, FTR-024, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-052, FTR-053, FTR-054, FTR-055, FTR-057, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067 | По adventurer |
+| Adventurers | искатель приключений | роль | подопечные Квелзарда | сверено | FTR-016, FTR-017, FTR-018, FTR-020, FTR-021, FTR-022, FTR-024, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-052, FTR-053, FTR-054, FTR-055, FTR-057, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-070 | По adventurer |
 | sidekicks | спутник | роль | напарник героя | сверено | FTR-016 | По контексту «напарник героя» и значению оригинала |
 | henchmen | помощник | роль | подручный героя | сверено | FTR-016, FTR-024 | По контексту «подручный героя» и значению оригинала |
 | hangers-on | прихлебатель | роль | окружение героев | сверено | FTR-016 | По контексту «окружение героев» и значению оригинала |
-| doppelganger | доппельгангер | существо | Quelzard, Patron of Adventurers · существо | сверено | FTR-016, FTR-025 | По глоссарию Гринвуда, doppelganger в том же значении |
+| doppelganger | доппельгангер | существо | Quelzard, Patron of Adventurers · существо | сверено | FTR-016, FTR-025, FTR-070 | По глоссарию Гринвуда, doppelganger в том же значении |
 | greater doppelganger | высший доппельгангер | существо | позднейшие правила | сверено | FTR-016 | По greater doppelgangers предыдущего пакета |
 | Fred | Фред | условное имя | заурядный представитель народа | сверено | FTR-016 | По контексту «заурядный представитель народа» и значению оригинала |
 | ordinary joe | самый обыкновенный малый | выражение | пояснение сравнения с Фредом | сверено | FTR-016 | По контексту «пояснение сравнения с Фредом» и значению оригинала |
@@ -740,7 +740,7 @@
 | Shallar | шаллар | народ | Quelzard, Patron of Adventurers · народ | сверено | FTR-016 | По глоссарию Гринвуда, Shallar в том же значении |
 | Company of Crazed Venturers | Отряд Безумных Искателей Приключений | отряд | Quelzard, Patron of Adventurers · отряд | сверено | FTR-016 | По глоссарию Гринвуда, Company of Crazed Venturers в том же значении |
 | PC | персонаж игрока | игровая роль | относится к составу отряда | сверено | FTR-016, FTR-026, FTR-027, FTR-045 | По PCs |
-| shapeshifting | смена облика | способность | Quelzard, Patron of Adventurers · способность | сверено | FTR-016, FTR-025, FTR-050, FTR-067 | По глоссарию Гринвуда, shapeshifting в том же значении |
+| shapeshifting | смена облика | способность | Quelzard, Patron of Adventurers · способность | сверено | FTR-016, FTR-025, FTR-050, FTR-067, FTR-070 | По глоссарию Гринвуда, shapeshifting в том же значении |
 | hirelings | наёмный работник | роль | одна из личин покровителя | сверено | FTR-016, FTR-020, FTR-025, FTR-026 | По контексту «одна из личин покровителя» и значению оригинала |
 | Waterdhavian | вотердипский | прилагательное | Quelzard, Patron of Adventurers · прилагательное | сверено | FTR-016, FTR-041, FTR-048, FTR-049, FTR-056, FTR-058, FTR-059, FTR-062, FTR-065, FTR-066 | По глоссарию Гринвуда, Waterdhavian в том же значении |
 | trait | Особенность | словарь | Quelzard, Patron of Adventurers · словарь | словарь | FTR-016 | По глоссарию Гринвуда, Trait в том же значении |
@@ -755,7 +755,7 @@
 | Venturers | Искатели | краткое название | Безумные Искатели Приключений | сверено | FTR-016 | По контексту «Безумные Искатели Приключений» и значению оригинала |
 | Lords of Waterdeep | Лорды Вотердипа | организация | Quelzard, Patron of Adventurers · организация | сверено | FTR-016 | По глоссарию Гринвуда, Lords of Waterdeep в том же значении |
 | guildmasters | глава гильдии | должность | Quelzard, Patron of Adventurers · должность | сверено | FTR-016, FTR-025, FTR-040, FTR-047, FTR-051 | По глоссарию Гринвуда, guildmasters в том же значении |
-| Piergeiron | Пиргерон | словарь | Quelzard, Patron of Adventurers · словарь | словарь | FTR-016 | По глоссарию Гринвуда, Piergeiron в том же значении |
+| Piergeiron | Пиргерон | словарь | Quelzard, Patron of Adventurers · словарь | словарь | FTR-016, FTR-068 | По глоссарию Гринвуда, Piergeiron в том же значении |
 | level | ярус | часть подземелья | верхний ярус Подгорья | сверено | FTR-016, FTR-027 | Не уровень персонажа |
 | Undermountain | Подгорье | подземелье | Quelzard, Patron of Adventurers · подземелье | сверено | FTR-016, FTR-027, FTR-035, FTR-049, FTR-065 | По глоссарию Гринвуда, Undermountain в том же значении |
 | Castle Ward | Замковый район | район | Quelzard, Patron of Adventurers · район | сверено | FTR-016, FTR-059, FTR-066 | По глоссарию Гринвуда, Castle Ward в том же значении |
@@ -790,7 +790,7 @@
 | envoy | посланник | занятие | случайный гость | сверено | FTR-017, FTR-020, FTR-049, FTR-050 | По контексту «случайный гость» и значению оригинала |
 | queen | королева | титул | пример неудачного выхода | сверено | FTR-017, FTR-021, FTR-050 | Не установлен конкретный персонаж |
 | plot twist | сюжетный поворот | приём | бытовая неожиданность | сверено | FTR-017 | По контексту «бытовая неожиданность» и значению оригинала |
-| sage | мудрец | занятие | предупредил отряд | сверено | FTR-017, FTR-024, FTR-035, FTR-052, FTR-058, FTR-062, FTR-065 | По sages, не прозвище |
+| sage | мудрец | занятие | предупредил отряд | сверено | FTR-017, FTR-024, FTR-035, FTR-052, FTR-058, FTR-062, FTR-065, FTR-070 | По sages, не прозвище |
 | orc horde | орочья орда | войско | When Stuff Happens, What's a DM to do? · войско | сверено | FTR-017 | По глоссарию Гринвуда, orc horde в том же значении |
 | wizard | волшебница | класс | раненая заклинательница | сверено | FTR-017, FTR-022 | Здесь женский род по herself |
 | spell | заклинание | понятие | When Stuff Happens, What's a DM to do? · понятие | сверено | FTR-017, FTR-027, FTR-028, FTR-030, FTR-034, FTR-052, FTR-054, FTR-060, FTR-063, FTR-066 | По глоссарию Гринвуда, spell в том же значении |
@@ -800,14 +800,14 @@
 | legacy | наследие | тема | память о герое | сверено | FTR-018, FTR-045 | По контексту «память о герое» и значению оригинала |
 | noble domains | дворянские владения | владение | земли знати | сверено | FTR-018 | Не домен персонажа |
 | cathedral | собор | здание | постройка в память о герое | сверено | FTR-018 | По контексту «постройка в память о герое» и значению оригинала |
-| castle | замок | здание | память о герое | сверено | FTR-018, FTR-019, FTR-024, FTR-035, FTR-036, FTR-037, FTR-044, FTR-050, FTR-052, FTR-053, FTR-056, FTR-057, FTR-059 | Не конкретный Замок |
+| castle | замок | здание | память о герое | сверено | FTR-018, FTR-019, FTR-024, FTR-035, FTR-036, FTR-037, FTR-044, FTR-050, FTR-052, FTR-053, FTR-056, FTR-057, FTR-059, FTR-069 | Не конкретный Замок |
 | spellbooks | книга заклинаний | предмет | When Stuff Happens, Leaving a Legacy · предмет | сверено | FTR-018, FTR-045, FTR-052 | По глоссарию Гринвуда, spellbooks в том же значении |
 | Azoun IV | Азун IV | монарх | When Stuff Happens, Leaving a Legacy · монарх | сверено | FTR-018, FTR-046 | По глоссарию Гринвуда, Azoun IV в том же значении |
 | treasure hunts | поиски сокровищ | сюжет | посмертная затея | сверено | FTR-018, FTR-054 | По контексту «посмертная затея» и значению оригинала |
 | Blackbeard | Чёрная Борода | прозвище | знаменитый пират | сверено | FTR-018 | По контексту «знаменитый пират» и значению оригинала |
 | Kurskyn | Курскин | имя | вспыльчивый пират | сверено | FTR-018 | По написанию оригинала и контексту «вспыльчивый пират» |
 | Dardolphin Isle | остров Дардолфин | остров | родина Курскина | сверено | FTR-018 | По контексту «родина Курскина» и значению оригинала |
-| dwarf | дварф | словарь | When Stuff Happens, Leaving a Legacy · словарь | словарь | FTR-018, FTR-022, FTR-023, FTR-026, FTR-035, FTR-047, FTR-059, FTR-065 | По глоссарию Гринвуда, dwarf в том же значении |
+| dwarf | дварф | словарь | When Stuff Happens, Leaving a Legacy · словарь | словарь | FTR-018, FTR-022, FTR-023, FTR-026, FTR-035, FTR-047, FTR-059, FTR-065, FTR-068 | По глоссарию Гринвуда, dwarf в том же значении |
 | Dark Shalyss | Тёмная Шалисс | имя | пиратка | сверено | FTR-018 | По написанию оригинала и контексту «пиратка» |
 | wereshark | акула-оборотень | существо | Шалисс | сверено | FTR-018 | По Weresharks в прошлом глоссарии и lost-lore-of-the-realms-80 |
 | Marrhrek | Маррек | имя | безумный король Вараэзела | сверено | FTR-018 | По написанию оригинала и контексту «безумный король Вараэзела» |
@@ -817,7 +817,7 @@
 | Daunten Manthor | Донтен Мантор | имя | лорд, оставивший рифмованные загадки | сверено | FTR-018 | По написанию оригинала и контексту «лорд, оставивший рифмованные загадки» |
 | Manthor | Мантор | фамилия | Донтен из Вотердипа | сверено | FTR-018 | По контексту «Донтен из Вотердипа» и значению оригинала |
 | flying suit of armor | летающие доспехи | магический предмет | клад Мантора | сверено | FTR-018 | По контексту «клад Мантора» и значению оригинала |
-| gold coins | золотые монеты | деньги | содержимое доспехов | сверено | FTR-018 | По контексту «содержимое доспехов» и значению оригинала |
+| gold coins | золотые монеты | деньги | содержимое доспехов | сверено | FTR-018, FTR-068 | По контексту «содержимое доспехов» и значению оригинала |
 | raising from the dead | возвращение к жизни | магия | помощь детям | сверено | FTR-018 | Речь о действии, не обязательно конкретное заклинание |
 | knighthood | рыцарское звание | награда | заслуженные почести | сверено | FTR-018 | По контексту «заслуженные почести» и значению оригинала |
 | crown | корона | власть | служба правителю без указания страны | сверено | FTR-018, FTR-029, FTR-050 | Не монета и не конкретная держава |
@@ -841,23 +841,23 @@
 | Ruskrus | Раскрус | имя | хромой трактирщик | сверено | FTR-019 | По написанию оригинала и контексту «хромой трактирщик» |
 | snapshot detail | деталь как на снимке | приём | мгновенный портрет | сверено | FTR-019 | По контексту «мгновенный портрет» и значению оригинала |
 | foundation stone | камень фундамента | приём | основа будущего сюжета | сверено | FTR-019 | По контексту «основа будущего сюжета» и значению оригинала |
-| commoner | простолюдин | положение | потомок королей | сверено | FTR-019, FTR-064 | По контексту «потомок королей» и значению оригинала |
+| commoner | простолюдин | положение | потомок королей | сверено | FTR-019, FTR-064, FTR-069 | По контексту «потомок королей» и значению оригинала |
 | Rod of Seven Parts | Жезл Семи Частей | артефакт | Foundation Stones · артефакт | сверено | FTR-019 | По глоссарию Гринвуда, Rod of Seven Parts в том же значении |
 | Common | Общий | язык | Foundation Stones · язык | сверено | FTR-019, FTR-036, FTR-041, FTR-054, FTR-063 | По глоссарию Гринвуда, Common в том же значении |
 | Horlor's House of Plenty | Дом изобилия Хорлора | название | постоялый двор | сверено | FTR-019 | По контексту «постоялый двор» и значению оригинала |
 | Horlor | Хорлор | имя | хозяин заведения | сверено | FTR-019 | По написанию оригинала и контексту «хозяин заведения» |
 | arcane magic | тайная магия | магия | Foundation Stones · магия | сверено | FTR-019, FTR-028, FTR-055, FTR-056 | По глоссарию Гринвуда, arcane magic в том же значении |
 | subplot | побочная сюжетная линия | приём | применение заготовок | сверено | FTR-019, FTR-034 | По контексту «применение заготовок» и значению оригинала |
-| cabal | тайное общество | объединение | группа со связным | сверено | FTR-019, FTR-041, FTR-044, FTR-047, FTR-048, FTR-049, FTR-062 | По контексту «группа со связным» и значению оригинала |
+| cabal | тайное общество | объединение | группа со связным | сверено | FTR-019, FTR-041, FTR-044, FTR-047, FTR-048, FTR-049, FTR-062, FTR-068 | По контексту «группа со связным» и значению оригинала |
 | Black Feather | Чёрное перо | таверна | порт Сюзейла | сверено | FTR-019 | По контексту «порт Сюзейла» и значению оригинала |
-| patrons | посетитель | роль | Foundation Stones · роль | сверено | FTR-019, FTR-026, FTR-048 | По глоссарию Гринвуда, patrons в том же значении |
+| patrons | посетитель | роль | Foundation Stones · роль | сверено | FTR-019, FTR-026, FTR-048, FTR-068 | По глоссарию Гринвуда, patrons в том же значении |
 | mules | мулы | жаргон | перевозчики контрабанды | сверено | FTR-019 | По контексту «перевозчики контрабанды» и значению оригинала |
-| sailors | моряк | профессия | Foundation Stones · профессия | сверено | FTR-019, FTR-046, FTR-049, FTR-053 | По глоссарию Гринвуда, sailors в том же значении |
+| sailors | моряк | профессия | Foundation Stones · профессия | сверено | FTR-019, FTR-046, FTR-049, FTR-053, FTR-070 | По глоссарию Гринвуда, sailors в том же значении |
 | dockers | докеры | занятие | портовые грузчики | сверено | FTR-019 | По контексту «портовые грузчики» и значению оригинала |
 | Braying Catcher | Ржущий Ловкач | прозвище | ловит предметы, смеётся по-ослиному | сверено | FTR-019 | По контексту «ловит предметы, смеётся по-ослиному» и значению оригинала |
 | Eyepatch | Повязка | прозвище | толстяк, меняющий повязку с глаза на глаз | сверено | FTR-019 | По контексту «толстяк, меняющий повязку с глаза на глаз» и значению оригинала |
 | Esparin | Эспарин | королевство | исчезнувшее государство | сверено | FTR-019 | По контексту «исчезнувшее государство» и значению оригинала |
-| Hullack Forest | лес Халлак | лес | Foundation Stones · лес | сверено | FTR-019, FTR-020 | По глоссарию Гринвуда, Hullack Forest в том же значении |
+| Hullack Forest | лес Халлак | лес | Foundation Stones · лес | сверено | FTR-019, FTR-020, FTR-069 | По глоссарию Гринвуда, Hullack Forest в том же значении |
 | Hook-nose | Крючконос | прозвище | глава отряда Боевых магов | сверено | FTR-019 | По контексту «глава отряда Боевых магов» и значению оригинала |
 | Wizards of War | Боевые маги | организация | Foundation Stones · организация | сверено | FTR-019, FTR-036, FTR-038, FTR-043, FTR-058 | По глоссарию Гринвуда, Wizards of War в том же значении |
 | Lord Crakehall | лорд Крейкхолл | имя с титулом | главный герой | сверено | FTR-020 | По контексту «главный герой» и значению оригинала |
@@ -878,14 +878,14 @@
 | Dickens | Диккенс | автор | рождественская повесть | сверено | FTR-020 | По контексту «рождественская повесть» и значению оригинала |
 | A Christmas Carol | Рождественская песнь в прозе | повесть | портрет Скруджа | сверено | FTR-020 | По контексту «портрет Скруджа» и значению оригинала |
 | DIS-gusting | ОТ-вратительно | реплика | возглас лорда | сверено | FTR-020 | По контексту «возглас лорда» и значению оригинала |
-| Obarskyrs | Обарскиры | династия | Lord Crakehall · династия | сверено | FTR-020, FTR-038, FTR-042, FTR-046, FTR-050 | По глоссарию Гринвуда, Obarskyrs в том же значении |
-| courtiers | придворный | роль | Lord Crakehall · роль | сверено | FTR-020, FTR-040, FTR-049 | По глоссарию Гринвуда, courtiers в том же значении |
-| Dragon Throne | Драконий трон | регалия | Lord Crakehall · регалия | сверено | FTR-020, FTR-032, FTR-038, FTR-043, FTR-046, FTR-050 | По глоссарию Гринвуда, Dragon Throne в том же значении |
-| Forest Kingdom | Лесное Королевство | прозвание | Lord Crakehall · прозвание | сверено | FTR-020, FTR-038, FTR-056 | По глоссарию Гринвуда, Forest Kingdom в том же значении |
-| warriors | воин | занятие | кому вести войну | сверено | FTR-020, FTR-037, FTR-044, FTR-047 | Не класс и не группа подписчиков |
+| Obarskyrs | Обарскиры | династия | Lord Crakehall · династия | сверено | FTR-020, FTR-038, FTR-042, FTR-046, FTR-050, FTR-069 | По глоссарию Гринвуда, Obarskyrs в том же значении |
+| courtiers | придворный | роль | Lord Crakehall · роль | сверено | FTR-020, FTR-040, FTR-049, FTR-070 | По глоссарию Гринвуда, courtiers в том же значении |
+| Dragon Throne | Драконий трон | регалия | Lord Crakehall · регалия | сверено | FTR-020, FTR-032, FTR-038, FTR-043, FTR-046, FTR-050, FTR-069 | По глоссарию Гринвуда, Dragon Throne в том же значении |
+| Forest Kingdom | Лесное Королевство | прозвание | Lord Crakehall · прозвание | сверено | FTR-020, FTR-038, FTR-056, FTR-069 | По глоссарию Гринвуда, Forest Kingdom в том же значении |
+| warriors | воин | занятие | кому вести войну | сверено | FTR-020, FTR-037, FTR-044, FTR-047, FTR-068 | Не класс и не группа подписчиков |
 | mules | мул | животное | вьючное животное | сверено | FTR-020, FTR-025, FTR-030, FTR-031, FTR-032, FTR-053, FTR-060 | В отличие от прозвища контрабандистов в FTR-019 |
-| Red Wizards | Красный Волшебник | организация | Lord Crakehall · организация | сверено | FTR-020, FTR-052 | По глоссарию Гринвуда, Red Wizards в том же значении |
-| Throne | трон | власть | правительство Кормира | сверено | FTR-020, FTR-063 | По контексту «правительство Кормира» и значению оригинала |
+| Red Wizards | Красный Волшебник | организация | Lord Crakehall · организация | сверено | FTR-020, FTR-052, FTR-070 | По глоссарию Гринвуда, Red Wizards в том же значении |
+| Throne | трон | власть | правительство Кормира | сверено | FTR-020, FTR-063, FTR-069 | По контексту «правительство Кормира» и значению оригинала |
 | high treason | государственная измена | преступление | действия против королевства | сверено | FTR-020 | По контексту «действия против королевства» и значению оригинала |
 | Foril | Форил | персонаж | Lord Crakehall · персонаж | сверено | FTR-020, FTR-050 | По глоссарию Гринвуда, Foril в том же значении |
 | old sharptongue | старый Острослов | прозвище | слова Форила | сверено | FTR-020 | По контексту «слова Форила» и значению оригинала |
@@ -944,12 +944,12 @@
 | Underways | подземные пути | дороги | торговые маршруты дварфов | сверено | FTR-022, FTR-023, FTR-024 | По контексту «торговые маршруты дварфов» и значению оригинала |
 | New (Underground) Dwarven Trade Routes and the Clans Rising Because of Them | Новые (подземные) торговые пути дварфов и кланы, которые благодаря им возвышаются | вариант заголовка | длинное название статьи | сверено | FTR-022 | По контексту «длинное название статьи» и значению оригинала |
 | holds | твердыня | поселение | клановые владения | сверено | FTR-022 | По контексту «клановые владения» и значению оригинала |
-| North | Север | регион | The New Underways · регион | сверено | FTR-022, FTR-051, FTR-058, FTR-065, FTR-066 | По глоссарию Гринвуда, North в том же значении |
+| North | Север | регион | The New Underways · регион | сверено | FTR-022, FTR-051, FTR-058, FTR-065, FTR-066, FTR-068 | По глоссарию Гринвуда, North в том же значении |
 | forging rifts | кузнечная расселина | место | защищаемые владения Севера | сверено | FTR-022 | По контексту «защищаемые владения Севера» и значению оригинала |
 | Dwarves Deep | Dwarves Deep | книга | The New Underways · книга | сверено | FTR-022 | По глоссарию Гринвуда, Dwarves Deep в том же значении |
 | sourcebooks | справочник | тип книг | The New Underways · тип книг | сверено | FTR-022 | По глоссарию Гринвуда, sourcebooks в том же значении |
 | Underdark | Подземье | регион | The New Underways · регион | сверено | FTR-022, FTR-023, FTR-032, FTR-036, FTR-054, FTR-060, FTR-065 | По глоссарию Гринвуда, Underdark в том же значении |
-| Sword Coast North | северное Побережье Мечей | регион | The New Underways · регион | сверено | FTR-022, FTR-025, FTR-032, FTR-045, FTR-059, FTR-065, FTR-066 | По глоссарию Гринвуда, Sword Coast North в том же значении |
+| Sword Coast North | северное Побережье Мечей | регион | The New Underways · регион | сверено | FTR-022, FTR-025, FTR-032, FTR-045, FTR-059, FTR-065, FTR-066, FTR-068 | По глоссарию Гринвуда, Sword Coast North в том же значении |
 | Svirfneblin | свирфнеблин | народ | The New Underways · народ | сверено | FTR-022 | По глоссарию Гринвуда, Svirfneblin в том же значении |
 | dark elves | тёмный эльф | народ | The New Underways · народ | сверено | FTR-022 | По глоссарию Гринвуда, dark elves в том же значении |
 | gnomes | гном | народ | Забытый народ | сверено | FTR-022, FTR-023, FTR-030, FTR-060, FTR-065 | По gnome в глоссарии Гринвуда |
@@ -1077,12 +1077,12 @@
 | Arrow of the Skies | Стрела Небес | корабль | баржа | сверено | FTR-024 | По контексту «баржа» и значению оригинала |
 | wyverns | виверна | существо | New Ships of the Air · существо | сверено | FTR-024 | По глоссарию Гринвуда, wyverns в том же значении |
 | Marandur Kalthur | Марандур Калтур | имя | первый из трёх магов | сверено | FTR-024 | По написанию оригинала и контексту «первый из трёх магов» |
-| Chessenta | Чессента | регион | New Ships of the Air · регион | сверено | FTR-024, FTR-036, FTR-040, FTR-047 | По глоссарию Гринвуда, Chessenta в том же значении |
+| Chessenta | Чессента | регион | New Ships of the Air · регион | сверено | FTR-024, FTR-036, FTR-040, FTR-047, FTR-069 | По глоссарию Гринвуда, Chessenta в том же значении |
 | Hamandrar Illuk | Хамандрар Иллук | имя | второй из трёх магов | сверено | FTR-024 | По написанию оригинала и контексту «второй из трёх магов» |
 | Estagund | Эстагунд | страна | New Ships of the Air · страна | сверено | FTR-024 | По глоссарию Гринвуда, Estagund в том же значении |
 | Narlglar Chelith | Нарлглар Челит | имя | третий из трёх магов | сверено | FTR-024 | По написанию оригинала и контексту «третий из трёх магов» |
 | Arrow | Стрела | корабль | сокращённо о барже | сверено | FTR-024 | По контексту «сокращённо о барже» и значению оригинала |
-| Thay | Тэй | регион | New Ships of the Air · регион | сверено | FTR-024 | По глоссарию Гринвуда, Thay в том же значении |
+| Thay | Тэй | регион | New Ships of the Air · регион | сверено | FTR-024, FTR-070 | По глоссарию Гринвуда, Thay в том же значении |
 | Horl | Хорл | имя | предприниматель | сверено | FTR-025 | По написанию оригинала и контексту «предприниматель» |
 | Breeder of Mules | Заводчик Мулов | прозвище | торговец вьючным скотом | сверено | FTR-025 | По контексту «торговец вьючным скотом» и значению оригинала |
 | Adventuring characters | персонаж — искатель приключений | игровая роль | Horl, Breeder of Mules · игровая роль | сверено | FTR-025 | По глоссарию Гринвуда, adventuring Characters в том же значении |
@@ -1113,7 +1113,7 @@
 | Horncastle | Хорнкасл | фамилия | спасатель | сверено | FTR-026, FTR-043 | По контексту «спасатель» и значению оригинала |
 | Adventurer Rescuer | Спасатель искателей приключений | прозвище | подзаголовок и реплика | сверено | FTR-026, FTR-027, FTR-028 | Неловкая рифма для оговорки Мастера |
 | characters | персонаж | игровая роль | действия героев | сверено | FTR-026, FTR-027, FTR-028, FTR-032, FTR-033, FTR-034, FTR-042, FTR-043, FTR-044, FTR-049, FTR-062, FTR-063 | По character |
-| club | клуб | заведение | Elkaskyn Horncastle · заведение | сверено | FTR-026, FTR-043, FTR-054 | По глоссарию Гринвуда, club в том же значении |
+| club | клуб | заведение | Elkaskyn Horncastle · заведение | сверено | FTR-026, FTR-043, FTR-054, FTR-068 | По глоссарию Гринвуда, club в том же значении |
 | The Leaning Dwarf | Покосившийся дварф | заведение | игорный клуб | сверено | FTR-026 | По контексту «игорный клуб» и значению оригинала |
 | Ship Street | Корабельная улица | улица | Elkaskyn Horncastle · улица | сверено | FTR-026 | По глоссарию Гринвуда, Ship Street в том же значении |
 | the Deep | Глубина | прозвище города | Elkaskyn Horncastle · прозвище города | сверено | FTR-026 | По глоссарию Гринвуда, the Deep в том же значении |
@@ -1181,7 +1181,7 @@
 | Zorro | Зорро | персонаж | герой разных версий истории | сверено | FTR-028 | По контексту «герой разных версий истории» и значению оригинала |
 | Chuck | Чак | имя | шутливое имя агента | сверено | FTR-028 | По написанию оригинала и контексту «шутливое имя агента» |
 | sorcerer | Чародей | словарь | The Lone Wizard · словарь | словарь | FTR-028 | По глоссарию Гринвуда, Sorcerer в том же значении |
-| warlock | колдун | игровой класс | The Lone Wizard · игровой класс | сверено | FTR-028 | По глоссарию Гринвуда, warlock в том же значении |
+| warlock | колдун | игровой класс | The Lone Wizard · игровой класс | сверено | FTR-028, FTR-068 | По глоссарию Гринвуда, warlock в том же значении |
 | pacts | договор | магия | The Lone Wizard · магия | сверено | FTR-028 | По глоссарию Гринвуда, pacts в том же значении |
 | magical effects | магический эффект | магия | долговременное действие заклинаний | сверено | FTR-028, FTR-035, FTR-051, FTR-062 | По контексту «долговременное действие заклинаний» и значению оригинала |
 | wards | защитные чары | магия | The Lone Wizard · магия | сверено | FTR-028, FTR-042 | По глоссарию Гринвуда, wards в том же значении |
@@ -1191,7 +1191,7 @@
 | Athkatla | Аткатла | город | The Lone Wizard · город | сверено | FTR-028, FTR-030, FTR-037, FTR-040, FTR-044, FTR-045, FTR-047, FTR-051, FTR-052, FTR-054, FTR-057, FTR-058, FTR-059, FTR-066 | По глоссарию Гринвуда, Athkatla в том же значении |
 | undead | нежить | тип существа | The Lone Wizard · тип существа | сверено | FTR-028, FTR-030, FTR-033, FTR-035, FTR-037, FTR-043, FTR-045, FTR-053, FTR-062 | По глоссарию Гринвуда, undead в том же значении |
 | black dragon | чёрный дракон | существо | The Lone Wizard · существо | сверено | FTR-028 | По глоссарию Гринвуда, Black Dragon в том же значении |
-| monster | чудовище | существо | заточено в книге | сверено | FTR-028, FTR-029, FTR-033, FTR-035, FTR-038, FTR-055, FTR-057, FTR-060, FTR-066 | По monsters |
+| monster | чудовище | существо | заточено в книге | сверено | FTR-028, FTR-029, FTR-033, FTR-035, FTR-038, FTR-055, FTR-057, FTR-060, FTR-066, FTR-068 | По monsters |
 | spellbook | книга заклинаний | магия | вместилище чудовища | сверено | FTR-028 | По контексту «вместилище чудовища» и значению оригинала |
 | quest | поход | сюжет | The Lone Wizard · сюжет | сверено | FTR-028 | По глоссарию Гринвуда, quest в том же значении |
 | mini-dungeons | мини-подземелье | игровое место | гробницы волшебников | сверено | FTR-028 | По контексту «гробницы волшебников» и значению оригинала |
@@ -1204,11 +1204,11 @@
 | badges | эмблемы | геральдика | знаки дворянских семей | сверено | FTR-029 | По контексту «знаки дворянских семей» и значению оригинала |
 | heralds | герольды | занятие | осуждают сдачу знаков внаём | сверено | FTR-029, FTR-032, FTR-064 | По контексту «осуждают сдачу знаков внаём» и значению оригинала |
 | shopkeepers | лавочники | занятие | нехватка денег | сверено | FTR-029, FTR-039, FTR-040, FTR-042, FTR-066 | По контексту «нехватка денег» и значению оригинала |
-| crofters | мелкие земледельцы | занятие | нехватка денег | сверено | FTR-029, FTR-044 | По контексту «нехватка денег» и значению оригинала |
+| crofters | мелкие земледельцы | занятие | нехватка денег | сверено | FTR-029, FTR-044, FTR-069 | По контексту «нехватка денег» и значению оригинала |
 | beggars | нищие | занятие | нехватка денег | сверено | FTR-029 | По контексту «нехватка денег» и значению оригинала |
 | investments | вложения | экономика | доходы дворян | сверено | FTR-029, FTR-039, FTR-046, FTR-049, FTR-059, FTR-064 | По контексту «доходы дворян» и значению оригинала |
 | explorers | первопроходцы | занятие | ищут покровителей | сверено | FTR-029, FTR-045 | По контексту «ищут покровителей» и значению оригинала |
-| prospectors | старатели | занятие | ищут покровителей | сверено | FTR-029, FTR-045, FTR-059 | По контексту «ищут покровителей» и значению оригинала |
+| prospectors | старатели | занятие | ищут покровителей | сверено | FTR-029, FTR-045, FTR-059, FTR-068 | По контексту «ищут покровителей» и значению оригинала |
 | patrons | покровители | роль | долгосрочное покровительство | сверено | FTR-029, FTR-040, FTR-044 | По patron, не посетители |
 | royal warrant | королевская грамота | документ | местная монополия | сверено | FTR-029 | По контексту «местная монополия» и значению оригинала |
 | private wars | частные войны | конфликт | служба у знати | сверено | FTR-029 | По контексту «служба у знати» и значению оригинала |
@@ -1248,10 +1248,10 @@
 | House Downshield | дом Дауншилдов | дворянский дом | заказ на чудовищ | сверено | FTR-029 | По контексту «заказ на чудовищ» и значению оригинала |
 | Losklan of the Three Coins | Лосклан Трёх Монет | имя | знаменитый искатель приключений | сверено | FTR-029 | По написанию оригинала и контексту «знаменитый искатель приключений» |
 | one-shot | разовый | поручение | служба короне | сверено | FTR-029 | Отдельно от формата игры на конвенте |
-| spy on | тайно следить | поручение | второй отряд Индесм | сверено | FTR-029, FTR-044, FTR-046, FTR-047 | По контексту «второй отряд Индесм» и значению оригинала |
+| spy on | тайно следить | поручение | второй отряд Индесм | сверено | FTR-029, FTR-044, FTR-046, FTR-047, FTR-068 | По контексту «второй отряд Индесм» и значению оригинала |
 | Imroad Gaskulyn | Имроуд Гаскулин | имя | гном из Саэрлуна | сверено | FTR-030 | По написанию оригинала и контексту «гном из Саэрлуна» |
 | Gnome Locketmaker | Гном, мастер медальонов | подзаголовок | ремесло Имроуда | сверено | FTR-030 | По контексту «ремесло Имроуда» и значению оригинала |
-| Baldur's Gate | Врата Балдура | город | Imroad Gaskulyn · город | сверено | FTR-030, FTR-040, FTR-051, FTR-059, FTR-064, FTR-065, FTR-066 | По глоссарию Гринвуда, Baldur’s Gate в том же значении |
+| Baldur's Gate | Врата Балдура | город | Imroad Gaskulyn · город | сверено | FTR-030, FTR-040, FTR-051, FTR-059, FTR-064, FTR-065, FTR-066, FTR-070 | По глоссарию Гринвуда, Baldur’s Gate в том же значении |
 | plumbers | водопроводчики | занятие | работа гномов | сверено | FTR-030 | По контексту «работа гномов» и значению оригинала |
 | roofers | кровельщики | занятие | гномы | сверено | FTR-030, FTR-044 | По контексту «гномы» и значению оригинала |
 | stonemasons | каменщики | занятие | гномы | сверено | FTR-030 | По контексту «гномы» и значению оригинала |
@@ -1325,7 +1325,7 @@
 | cp | мм | деньги | The Stench Carts · деньги | сверено | FTR-031 | По глоссарию Гринвуда, cp в том же значении |
 | privies | дворовая уборная | сооружение | The Stench Carts · сооружение | сверено | FTR-031 | По глоссарию Гринвуда, privies в том же значении |
 | nightcarts | ночные телеги | транспорт | возят нечистоты | сверено | FTR-031 | По контексту «возят нечистоты» и значению оригинала |
-| oxen | волы | животные | тягловый скот | сверено | FTR-031, FTR-039, FTR-044, FTR-053, FTR-057, FTR-060 | По контексту «тягловый скот» и значению оригинала |
+| oxen | волы | животные | тягловый скот | сверено | FTR-031, FTR-039, FTR-044, FTR-053, FTR-057, FTR-060, FTR-069 | По контексту «тягловый скот» и значению оригинала |
 | nightcart plodders | ночные тихоходы | выражение | тягловый скот | сверено | FTR-031 | По контексту «тягловый скот» и значению оригинала |
 | dung-and-bone wagoneers | возчики дерьма и костей | занятие | полное обозначение | сверено | FTR-031 | По контексту «полное обозначение» и значению оригинала |
 | dung-carters | золотари | занятие | вывозят нечистоты | сверено | FTR-031, FTR-060 | По 87921923 |
@@ -1413,7 +1413,7 @@
 | Baerruth | Бэррут | имя | Нелланд | сверено | FTR-032 | По написанию оригинала и контексту «Нелланд» |
 | Farljack | Фарлджек | имя | отец Бэррута | сверено | FTR-032 | По написанию оригинала и контексту «отец Бэррута» |
 | Melort | Мелорт | имя | дед Бэррута | сверено | FTR-032 | По написанию оригинала и контексту «дед Бэррута» |
-| lords | лорды | титул | The Talkative Tavernmaster · титул | сверено | FTR-032, FTR-064 | По глоссарию Гринвуда, lords в том же значении |
+| lords | лорды | титул | The Talkative Tavernmaster · титул | сверено | FTR-032, FTR-064, FTR-070 | По глоссарию Гринвуда, lords в том же значении |
 | Nelland Milling | Мельница Нелландов | вывеска | мельница и лесопилка | сверено | FTR-032 | По контексту «мельница и лесопилка» и значению оригинала |
 | Old Jenna | старушка Дженна | прозвище | смотрительница святилища | сверено | FTR-032 | По контексту «смотрительница святилища» и значению оригинала |
 | Jelennara Forthyl | Джеленнара Фортил | имя | Дженна | сверено | FTR-032 | По написанию оригинала и контексту «Дженна» |
@@ -1521,7 +1521,7 @@
 | Red Rackham's Treasure | Сокровища Красного Раккама | комикс | разобранная подлодка | сверено | FTR-033 | По изданию 978-5-00041-506-1 |
 | Dangerous Cargo | опасный груз | тип сюжета | угроза для охраны | сверено | FTR-033 | По контексту «угроза для охраны» и значению оригинала |
 | memorized spells | запомненные заклинания | магия | исчезают из памяти | сверено | FTR-033 | По контексту «исчезают из памяти» и значению оригинала |
-| life force | жизненная сила | понятие | The Cargo that Bites Back · понятие | сверено | FTR-033, FTR-035 | По глоссарию Гринвуда, life force в том же значении |
+| life force | жизненная сила | понятие | The Cargo that Bites Back · понятие | сверено | FTR-033, FTR-035, FTR-070 | По глоссарию Гринвуда, life force в том же значении |
 | Dragon eggs | драконьи яйца | груз | скоро вылупятся драконята | сверено | FTR-033, FTR-042, FTR-062 | По контексту «скоро вылупятся драконята» и значению оригинала |
 | skyship | небесный корабль | транспорт | новая модель | сверено | FTR-033, FTR-045 | По skyships в FTR-024 |
 | artifact | артефакт | магический предмет | создаёт портал | сверено | FTR-033, FTR-047 | По контексту «создаёт портал» и значению оригинала |
@@ -1531,10 +1531,10 @@
 | hold | трюм | часть корабля | перевозка грузов | сверено | FTR-033 | По контексту «перевозка грузов» и значению оригинала |
 | palace | дворец | здание | цель тридцатой доставки | сверено | FTR-033, FTR-043, FTR-053 | По контексту «цель тридцатой доставки» и значению оригинала |
 | home | домашняя | определение | кампания автора | сверено | FTR-033, FTR-034, FTR-039 | По контексту «кампания автора» и значению оригинала |
-| Athalantar | Аталантар | королевство | земля Аумаров | сверено | FTR-034, FTR-035 | По Lost Lore № 14 и 30 |
+| Athalantar | Аталантар | королевство | земля Аумаров | сверено | FTR-034, FTR-035, FTR-070 | По Lost Lore № 14 и 30 |
 | gentles | добрые люди | обращение | The Lost Crown of Athalantar · обращение | сверено | FTR-034 | По глоссарию Гринвуда, gentles в том же значении |
 | Elminster Aumar | Эльминстер Аумар | полное имя | The Lost Crown of Athalantar · полное имя | сверено | FTR-034 | По глоссарию Гринвуда, Elminster Aumar в том же значении |
-| Magelords | маги-владыки | группа | узурпаторы Аталантара | сверено | FTR-034, FTR-035 | По Lost Lore № 14 и 30 |
+| Magelords | маги-владыки | группа | узурпаторы Аталантара | сверено | FTR-034, FTR-035, FTR-070 | По Lost Lore № 14 и 30 |
 | High Forest | Высокий Лес | лес | The Lost Crown of Athalantar · лес | сверено | FTR-034, FTR-057, FTR-059, FTR-065 | По глоссарию Гринвуда, High Forest в том же значении |
 | Delimbiyr | Делимбийр | река | The Lost Crown of Athalantar · река | сверено | FTR-034, FTR-059 | По глоссарию Гринвуда, Delimbiyr в том же значении |
 | Hastarl | Хастарл | город | столица Аталантара | сверено | FTR-034 | По контексту «столица Аталантара» и значению оригинала |
@@ -1554,7 +1554,7 @@
 | invisibility | невидимость | магия | редкое зелье | сверено | FTR-034, FTR-066 | По контексту «редкое зелье» и значению оригинала |
 | Crown of Athalantar | корона Аталантара | регалия | краткое название | сверено | FTR-034 | По контексту «краткое название» и значению оригинала |
 | hidden doors | потайные двери | элемент подземелья | свойства корон дварфов | сверено | FTR-034 | По контексту «свойства корон дварфов» и значению оригинала |
-| sentience | разум | свойство | The Lost Crown of Athalantar · свойство | сверено | FTR-034, FTR-035 | По глоссарию Гринвуда, sentience в том же значении |
+| sentience | разум | свойство | The Lost Crown of Athalantar · свойство | сверено | FTR-034, FTR-035, FTR-070 | По глоссарию Гринвуда, sentience в том же значении |
 | haunted | с привидениями | поверье | о разумных коронах | сверено | FTR-034, FTR-035, FTR-037 | По контексту «о разумных коронах» и значению оригинала |
 | sentient beings | разумное существо | понятие | The Lost Crown of Athalantar · понятие | сверено | FTR-034, FTR-065 | По глоссарию Гринвуда, sentient beings в том же значении |
 | Drace Harandrur | Дрейс Харандрур | имя | волшебник из Саэрлуна | сверено | FTR-034 | Другое лицо, чем Дрейс Аллард из FTR-032 |
@@ -1570,7 +1570,7 @@
 | message spells | заклинания для передачи вестей | магия | предупреждения пирату | сверено | FTR-034 | Без указания конкретного заклинания |
 | Murluth Selkurt | Мурлут Селкурт | имя | соперник Краснорукого | сверено | FTR-034 | По написанию оригинала и контексту «соперник Краснорукого» |
 | liches | лич | существо | The Lost Crown of Athalantar · существо | сверено | FTR-034, FTR-053 | По глоссарию Гринвуда, liches в том же значении |
-| Larloch | Ларлох | персонаж | The Lost Crown of Athalantar · персонаж | сверено | FTR-034 | По глоссарию Гринвуда, Larloch в том же значении |
+| Larloch | Ларлох | персонаж | The Lost Crown of Athalantar · персонаж | сверено | FTR-034, FTR-070 | По глоссарию Гринвуда, Larloch в том же значении |
 | mysterious magic gewgaws | загадочные волшебные побрякушки | выражение | запас автора | сверено | FTR-034 | По контексту «запас автора» и значению оригинала |
 | detect magic | обнаружение магии | заклинание | The Lost Crown of Athalantar · заклинание | сверено | FTR-034 | По глоссарию Гринвуда, detect magic в том же значении |
 | portal key | ключ к порталу | магия | возможная роль короны | сверено | FTR-034 | По контексту «возможная роль короны» и значению оригинала |
@@ -1601,7 +1601,7 @@
 | Jergal | Джергал | божество | The Haunted Armor of Lornalar · божество | сверено | FTR-035 | По глоссарию Гринвуда, Jergal в том же значении |
 | magical barrier | магическая преграда | магия | возможное объяснение | сверено | FTR-035 | По контексту «возможное объяснение» и значению оригинала |
 | loxo | локсо | народ | The Haunted Armor of Lornalar · народ | сверено | FTR-035 | По глоссарию Гринвуда, loxo в том же значении |
-| memories | воспоминания | явление | возможная кража | сверено | FTR-035 | По контексту «возможная кража» и значению оригинала |
+| memories | воспоминания | явление | возможная кража | сверено | FTR-035, FTR-070 | По контексту «возможная кража» и значению оригинала |
 | Yawning Portal | Зияющий портал | таверна | The Haunted Armor of Lornalar · таверна | сверено | FTR-035 | По глоссарию Гринвуда, Yawning Portal в том же значении |
 | Thomdor Ammaeth | Томдор Аммэт | имя | родич королевской семьи | сверено | FTR-035 | По Thomdor и Ammaeth в глоссарии Гринвуда |
 | Thomdor | Томдор | персонаж | The Haunted Armor of Lornalar · персонаж | сверено | FTR-035 | По глоссарию Гринвуда, Thomdor в том же значении |
@@ -1652,7 +1652,7 @@
 | Waterdragon | Водяной Дракон | имя | кратко о Маскаларе | сверено | FTR-036 | По написанию оригинала и контексту «кратко о Маскаларе» |
 | Netherese | незерильский | прилагательное | The Mistnetters of the Swamps · прилагательное | сверено | FTR-036, FTR-047, FTR-062 | По глоссарию Гринвуда, Netherese в том же значении |
 | spires | шпили | архитектура | веретенообразная башня | сверено | FTR-036, FTR-045 | По контексту «веретенообразная башня» и значению оригинала |
-| Vast Swamp | Великое болото | болото | восток Кормира | сверено | FTR-036 | По контексту «восток Кормира» и значению оригинала |
+| Vast Swamp | Великое болото | болото | восток Кормира | сверено | FTR-036, FTR-069 | По контексту «восток Кормира» и значению оригинала |
 | fall of Netheril | падение Незерила | история | затопление башни | сверено | FTR-036 | По контексту «затопление башни» и значению оригинала |
 | lightning bolts | молния | заклинание | The Mistnetters of the Swamps · заклинание | сверено | FTR-036, FTR-055 | По глоссарию Гринвуда, lightning bolts в том же значении |
 | Wizards Reach | Предел Волшебников | местность | The Mistnetters of the Swamps · местность | сверено | FTR-036 | По глоссарию Гринвуда, Wizards Reach в том же значении |
@@ -1665,7 +1665,7 @@
 | reckless fool's mistake | ошибка безрассудного глупца | выражение | слова Рорскорна | сверено | FTR-036 | По контексту «слова Рорскорна» и значению оригинала |
 | Marsembian | марсемберский | прилагательное | крепости | сверено | FTR-036, FTR-042 | По контексту «крепости» и значению оригинала |
 | How to Haunt a Castle | Как завести в замке привидений | название | инсценировка | сверено | FTR-037 | По контексту «инсценировка» и значению оригинала |
-| mansions | особняки | постройки | здания с привидениями | сверено | FTR-037, FTR-045 | По контексту «здания с привидениями» и значению оригинала |
+| mansions | особняки | постройки | здания с привидениями | сверено | FTR-037, FTR-045, FTR-069 | По контексту «здания с привидениями» и значению оригинала |
 | outhouses | отхожие места | постройки | с привидениями | сверено | FTR-037 | По контексту «с привидениями» и значению оригинала |
 | Fake hauntings | поддельные привидения | явление | проделка живых | сверено | FTR-037 | По контексту «проделка живых» и значению оригинала |
 | thieves’ guild | воровская гильдия | организация | How to Haunt a Castle · организация | сверено | FTR-037 | По глоссарию Гринвуда, thieves’ guild в том же значении |
@@ -1785,7 +1785,7 @@
 | canon | канон | термин | Blades of the Unicorn · термин | сверено | FTR-040 | По глоссарию Гринвуда, canon в том же значении |
 | loremasters | знатоки преданий | занятие | противопоставлены новичкам | сверено | FTR-040 | По контексту «противопоставлены новичкам» и значению оригинала |
 | novices | новички | опыт | о читателях | сверено | FTR-040 | По контексту «о читателях» и значению оригинала |
-| human | люди | народ | в основном люди | сверено | FTR-040, FTR-045, FTR-047, FTR-051, FTR-052, FTR-053, FTR-054, FTR-056, FTR-057, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-065, FTR-067 | По контексту «в основном люди» и значению оригинала |
+| human | люди | народ | в основном люди | сверено | FTR-040, FTR-045, FTR-047, FTR-051, FTR-052, FTR-053, FTR-054, FTR-056, FTR-057, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-065, FTR-067, FTR-068, FTR-069, FTR-070 | По контексту «в основном люди» и значению оригинала |
 | Blades | Клинки | объединение | краткое название общества | сверено | FTR-040 | По контексту «краткое название общества» и значению оригинала |
 | class barriers | сословные перегородки | общество | цель Клинков | сверено | FTR-040 | По контексту «цель Клинков» и значению оригинала |
 | privilege | привилегии | общество | закон и обычай | сверено | FTR-040 | По контексту «закон и обычай» и значению оригинала |
@@ -1825,8 +1825,8 @@
 | cronyism | кумовство | практика | Вотердип | сверено | FTR-040 | По контексту «Вотердип» и значению оригинала |
 | scapegoats | козлы отпущения | образ | искатели приключений | сверено | FTR-040 | По контексту «искатели приключений» и значению оригинала |
 | Khelben "Blackstaff" Arunsun | Келбен «Чёрный Посох» Арунсун | полное имя | слова о найме | сверено | FTR-040, FTR-058, FTR-062 | По 85125423, 85610279 и 85816962, прямые кавычки в PDF |
-| Khelben | Келбен | персонаж | Blades of the Unicorn · персонаж | сверено | FTR-040, FTR-052, FTR-058, FTR-062 | По глоссарию Гринвуда, Khelben в том же значении |
-| Blackstaff | Чёрный Посох | прозвание | Blades of the Unicorn · прозвание | сверено | FTR-040, FTR-052, FTR-058, FTR-062 | По глоссарию Гринвуда, Blackstaff в том же значении |
+| Khelben | Келбен | персонаж | Blades of the Unicorn · персонаж | сверено | FTR-040, FTR-052, FTR-058, FTR-062, FTR-070 | По глоссарию Гринвуда, Khelben в том же значении |
+| Blackstaff | Чёрный Посох | прозвание | Blades of the Unicorn · прозвание | сверено | FTR-040, FTR-052, FTR-058, FTR-062, FTR-070 | По глоссарию Гринвуда, Blackstaff в том же значении |
 | contract | договор | документ | совет Эльминстера | сверено | FTR-040 | По контексту «совет Эльминстера» и значению оригинала |
 | Vraunt of the Masked Princess | Враунт Принцессы в маске | название | общество в Вотердипе | сверено | FTR-041 | По контексту «общество в Вотердипе» и значению оригинала |
 | vraunt | враунт | местное слово | тайное объединение | сверено | FTR-041 | Сохранена связь с avraunta, не фамилия Vraunth |
@@ -1890,7 +1890,7 @@
 | Watchful Order of Magists and Protectors | Бдительный орден магистов и защитников | организация | магическая помощь на допросе | словарь | FTR-041 | Основной словарь приоритетнее «магов» при написании с & в 101109369, 109152064 |
 | Thamaskos Wintershadow | Тамаскос Уинтершэдоу | имя | воин | сверено | FTR-041 | По написанию оригинала и контексту «воин» |
 | Teziir | Тезир | город | Vraunt of the Masked Princess · город | сверено | FTR-041, FTR-062 | По глоссарию Гринвуда, Teziir в том же значении |
-| rogue | плутовка | класс | Шансра | сверено | FTR-041 | По контексту «Шансра» и значению оригинала |
+| rogue | плутовка | класс | Шансра | сверено | FTR-041, FTR-068 | По контексту «Шансра» и значению оригинала |
 | Shansra Deltereth | Шансра Делтерет | имя | торговля | сверено | FTR-041 | По написанию оригинала и контексту «торговля» |
 | Nesher | Нешер | род | недвижимость | сверено | FTR-041 | По контексту «недвижимость» и значению оригинала |
 | House Manthar | дом Мантар | род | инспектор | сверено | FTR-041 | По Lost Lore № 43 |
@@ -2129,7 +2129,7 @@
 | Eastpeak | Восточный пик | гора | по соседству с холмом | сверено | FTR-045 | По контексту «по соседству с холмом» и значению оригинала |
 | "Mad" Moondark | Безумный Мундарк | прозвище | Талэрло | сверено | FTR-045 | По контексту «Талэрло» и значению оригинала |
 | hold | твердыня | тип поселения | The Moondark Mystery · тип поселения | сверено | FTR-045 | По глоссарию Гринвуда, hold в том же значении |
-| consort | супруга | родство | Белэррауна | сверено | FTR-045 | По контексту «Белэррауна» и значению оригинала |
+| consort | супруга | родство | Белэррауна | сверено | FTR-045, FTR-070 | По контексту «Белэррауна» и значению оригинала |
 | Belaerrauna Moondark | Белэррауна Мундарк | имя | супруга Талэрло | сверено | FTR-045 | По написанию оригинала и контексту «супруга Талэрло» |
 | Moondarks | Мундарки | семья | Талэрло и Белэррауна, в отличие от названия гор | сверено | FTR-045 | По контексту «Талэрло и Белэррауна, в отличие от названия гор» и значению оригинала |
 | the Taint | Скверна | название | в устах эльфов | сверено | FTR-045 | По контексту «в устах эльфов» и значению оригинала |
@@ -2330,7 +2330,7 @@
 | har har har | хи-хи да ха-ха | авторское выражение | щекотливые слухи | сверено | FTR-049 | По контексту «щекотливые слухи» и значению оригинала |
 | Lavandril | Лавандрил | имя | пропавший | сверено | FTR-049 | По написанию оригинала и контексту «пропавший» |
 | country estates | загородные поместья | место | убежище дворян | сверено | FTR-049, FTR-057 | По контексту «убежище дворян» и значению оригинала |
-| Open Lord | Открытый лорд | титул | Lost Lavandril · титул | сверено | FTR-049 | По глоссарию Гринвуда, Open Lord в том же значении |
+| Open Lord | Открытый лорд | титул | Lost Lavandril · титул | сверено | FTR-049, FTR-068 | По глоссарию Гринвуда, Open Lord в том же значении |
 | Fist of Stars | Кулак Звёзд | организация | одно из трёх тайных обществ | сверено | FTR-049 | По контексту «одно из трёх тайных обществ» и значению оригинала |
 | Night Hand | Ночная Рука | организация | одно из трёх тайных обществ | сверено | FTR-049 | По контексту «одно из трёх тайных обществ» и значению оригинала |
 | Lantern Banner | Знамя Фонаря | организация | одно из трёх тайных обществ | сверено | FTR-049 | По контексту «одно из трёх тайных обществ» и значению оригинала |
@@ -2357,7 +2357,7 @@
 | head honcho | самый главный | выражение | любая высшая власть | сверено | FTR-050 | По контексту «любая высшая власть» и значению оригинала |
 | Sceptanar | сцептанар | титул | пример пышного звания | сверено | FTR-050 | По Grand Sceptanar в FTR-011, в «Преданиях» № 64 «скипетанар» |
 | Crowned Tyrant | венценосный тиран | титул | пример пышного звания | сверено | FTR-050 | По контексту «пример пышного звания» и значению оригинала |
-| city-state | город-государство | политическое устройство | Stealing a Crown · политическое устройство | сверено | FTR-050, FTR-051 | По глоссарию Гринвуда, city-state в том же значении |
+| city-state | город-государство | политическое устройство | Stealing a Crown · политическое устройство | сверено | FTR-050, FTR-051, FTR-070 | По глоссарию Гринвуда, city-state в том же значении |
 | King Horlus | король Хорлус | имя | пример правителя | сверено | FTR-050 | По написанию оригинала и контексту «пример правителя» |
 | NEVAHH! | НИКОГДА-А-А! | восклицание | возглас кормирцев | сверено | FTR-050 | По контексту «возглас кормирцев» и значению оригинала |
 | larders | кладовая | устройство дома | Stealing a Crown · устройство дома | сверено | FTR-050 | По глоссарию Гринвуда, larders в том же значении |
@@ -2379,14 +2379,14 @@
 | King Foril Obarskyr | король Форил Обарскир | имя | правитель Кормира | сверено | FTR-050 | По написанию оригинала и контексту «правитель Кормира» |
 | Tharamralar | Тарамралар | имя | загадочный злодей | сверено | FTR-051 | По написанию оригинала и контексту «загадочный злодей» |
 | Blood of Beholders | Кровь бехолдеров | прозвище | намёк на происхождение | сверено | FTR-051 | По контексту «намёк на происхождение» и значению оригинала |
-| eye tyrant | глазной тиран | прозвание | Tharamralar "Blood of Beholders" · прозвание | сверено | FTR-051, FTR-067 | По глоссарию Гринвуда, eye tyrant в том же значении |
+| eye tyrant | глазной тиран | прозвание | Tharamralar "Blood of Beholders" · прозвание | сверено | FTR-051, FTR-067, FTR-070 | По глоссарию Гринвуда, eye tyrant в том же значении |
 | upper room | горница | выражение | место городских собраний культа | сверено | FTR-051 | По контексту «место городских собраний культа» и значению оригинала |
 | shapechange | менять облик | способность | чудовища | сверено | FTR-051 | По контексту «чудовища» и значению оригинала |
 | The Beholder Man | Человек-бехолдер | подзаголовок | свидетельства о дарах | сверено | FTR-051 | По контексту «свидетельства о дарах» и значению оригинала |
 | antimagic field | область антимагии | заклинание | Tharamralar "Blood of Beholders" · заклинание | сверено | FTR-051 | По глоссарию Гринвуда, antimagic field в том же значении |
 | central eyes | центральные глаза | анатомия | бехолдеры | сверено | FTR-051 | По контексту «бехолдеры» и значению оригинала |
 | eye beams | лучи из глаз | способность | глаза на ладонях | сверено | FTR-051 | По контексту «глаза на ладонях» и значению оригинала |
-| eyestalks | глазной стебелёк | анатомия | Tharamralar "Blood of Beholders" · анатомия | сверено | FTR-051, FTR-067 | По глоссарию Гринвуда, eyestalks в том же значении |
+| eyestalks | глазной стебелёк | анатомия | Tharamralar "Blood of Beholders" · анатомия | сверено | FTR-051, FTR-067, FTR-070 | По глоссарию Гринвуда, eyestalks в том же значении |
 | telekinesis | телекинез | заклинание | Tharamralar "Blood of Beholders" · заклинание | сверено | FTR-051 | По глоссарию Гринвуда, telekinesis в том же значении |
 | slow | замедление | магический эффект | глазные лучи | сверено | FTR-051 | По контексту «глазные лучи» и значению оригинала |
 | resistant | устойчив | свойство | к большинству ядов | сверено | FTR-051 | По контексту «к большинству ядов» и значению оригинала |
@@ -2398,7 +2398,7 @@
 | A Villainous Career | Карьера злодея | подзаголовок | промысел | сверено | FTR-051 | По контексту «промысел» и значению оригинала |
 | crime bosses | главари преступного мира | роль | обладатели богатств | сверено | FTR-051 | По контексту «обладатели богатств» и значению оригинала |
 | dupe | простак | роль | подставное лицо | сверено | FTR-051 | По контексту «подставное лицо» и значению оригинала |
-| puppet | марионетка | роль | заместитель Тарамралара | сверено | FTR-051, FTR-056 | По контексту «заместитель Тарамралара» и значению оригинала |
+| puppet | марионетка | роль | заместитель Тарамралара | сверено | FTR-051, FTR-056, FTR-070 | По контексту «заместитель Тарамралара» и значению оригинала |
 | criminal cabals | преступные сообщества | организации | соперники | сверено | FTR-051 | По контексту «соперники» и значению оригинала |
 | old coin | старые деньги | выражение | Tharamralar "Blood of Beholders" · выражение | сверено | FTR-051 | По глоссарию Гринвуда, old coin в том же значении |
 | Faerûnian North | фаэрунский Север | регион | правители Севера | сверено | FTR-051 | По контексту «правители Севера» и значению оригинала |
@@ -2524,7 +2524,7 @@
 | Sledgehammer Coincidence | Совпадение с кувалдой | авторское выражение | неприятность в худший момент | сверено | FTR-055 | По контексту «неприятность в худший момент» и значению оригинала |
 | player character | персонаж игрока | игровая роль | последствия действий | сверено | FTR-055, FTR-063 | По контексту «последствия действий» и значению оригинала |
 | Building Fun | Как устроить веселье | подзаголовок | нарастание напряжения | сверено | FTR-055 | По контексту «нарастание напряжения» и значению оригинала |
-| races | расы | игровое понятие | отношение к чужакам | сверено | FTR-055, FTR-061, FTR-065, FTR-067 | По контексту «отношение к чужакам» и значению оригинала |
+| races | расы | игровое понятие | отношение к чужакам | сверено | FTR-055, FTR-061, FTR-065, FTR-067, FTR-068 | По контексту «отношение к чужакам» и значению оригинала |
 | gunpowder | порох | общее название | Just in Time · общее название | сверено | FTR-055 | По глоссарию Гринвуда, Gunpowder в том же значении |
 | Western | вестерн | жанр | нагнетание напряжения | сверено | FTR-055 | По контексту «нагнетание напряжения» и значению оригинала |
 | Shane | Шейн | роман | пример вестерна | сверено | FTR-055 | По русскому изданию, [Фантлаб](https://fantlab.ru/edition129385) |
@@ -2567,7 +2567,7 @@
 | illithid | иллитид | существо | под видом человека | сверено | FTR-056 | По Illithids в глоссарии Гринвуда |
 | Wizard of War | Боевой маг | организация | один из троих | сверено | FTR-056 | Вариант War Wizard |
 | decrees | указ | правовой акт | I Gloat in Your General Direction! · правовой акт | сверено | FTR-056 | По глоссарию Гринвуда, decrees в том же значении |
-| alchemists | алхимики | занятие | покупатели | сверено | FTR-057 | По контексту «покупатели» и значению оригинала |
+| alchemists | алхимики | занятие | покупатели | сверено | FTR-057, FTR-070 | По контексту «покупатели» и значению оригинала |
 | beasts of burden | вьючные животные | роль | использование чудовищ | сверено | FTR-057, FTR-059 | По контексту «использование чудовищ» и значению оригинала |
 | Moonsea North | Север Лунного моря | регион | Monster Breeding for Fun and Profit · регион | сверено | FTR-057 | По глоссарию Гринвуда, Moonsea North в том же значении |
 | Bannaeras Thaelok | Баннаэрас Таэлок | имя | кожевник | сверено | FTR-057 | По написанию оригинала и контексту «кожевник» |
@@ -2785,7 +2785,7 @@
 | Tymora | Тимора | божество | The Four Quests of Radiance · божество | сверено | FTR-061 | По глоссарию Гринвуда, Tymora в том же значении |
 | Lady Luck | Госпожа Удача | эпитет | Тимора | сверено | FTR-061 | По ed-greenwood-little-lore-27 |
 | A Night of Visions | Ночь видений | подзаголовок | видения пятерых | сверено | FTR-061 | По контексту «видения пятерых» и значению оригинала |
-| Spellplague | Магическая Чума | событие | The Four Quests of Radiance · событие | сверено | FTR-061, FTR-064 | По глоссарию Гринвуда, Spellplague в том же значении |
+| Spellplague | Магическая Чума | событие | The Four Quests of Radiance · событие | сверено | FTR-061, FTR-064, FTR-069 | По глоссарию Гринвуда, Spellplague в том же значении |
 | Baerleglas Thontal | Баэрлеглас Тонтал | имя | настоятель | сверено | FTR-061 | По написанию оригинала и контексту «настоятель» |
 | Thontal | Тонтал | фамилия | настоятель | сверено | FTR-061 | По контексту «настоятель» и значению оригинала |
 | Mantled Supplicant | Молящий в мантии | титул | настоятель аббатства | сверено | FTR-061 | По контексту «настоятель аббатства» и значению оригинала |
@@ -2912,7 +2912,7 @@
 | Jarasson | Джарассон | фамилия | основатель гильдий | сверено | FTR-064 | По контексту «основатель гильдий» и значению оригинала |
 | Founder of Guilds | основатель гильдий | занятие | дело Рилдута | сверено | FTR-064 | По контексту «дело Рилдута» и значению оригинала |
 | oldcoin | старые деньги | выражение | Jarasson, Founder of Guilds · выражение | сверено | FTR-064 | По глоссарию Гринвуда, oldcoin в том же значении |
-| Ormpur | Ормпур | город | Jarasson, Founder of Guilds · город | сверено | FTR-064 | По глоссарию Гринвуда, Ormpur в том же значении |
+| Ormpur | Ормпур | город | Jarasson, Founder of Guilds · город | сверено | FTR-064, FTR-070 | По глоссарию Гринвуда, Ormpur в том же значении |
 | cults | культы | объединения | покровительство знати | сверено | FTR-064 | По контексту «покровительство знати» и значению оригинала |
 | red tape | бумажная волокита | выражение | регистрация | сверено | FTR-064 | По контексту «регистрация» и значению оригинала |
 | Rilduth Jarasson | Рилдут Джарассон | имя | предприниматель | сверено | FTR-064 | По написанию оригинала и контексту «предприниматель» |
@@ -2932,10 +2932,10 @@
 | Larathin Tarnflask | Ларатин Тарнфласк | имя | участник общества | сверено | FTR-064 | По написанию оригинала и контексту «участник общества» |
 | Imryn Julth | Имрин Джулт | имя | опальный жрец | сверено | FTR-064 | По написанию оригинала и контексту «опальный жрец» |
 | mercenary swordwork | служба наёмником | занятие | прошлое Имрина | сверено | FTR-064 | По контексту «прошлое Имрина» и значению оригинала |
-| beards | бороды | метонимия | родичи | сверено | FTR-065 | По контексту «родичи» и значению оригинала |
+| beards | бороды | метонимия | родичи | сверено | FTR-065, FTR-068 | По контексту «родичи» и значению оригинала |
 | race | раса | понятие | дварфы | сверено | FTR-065 | По контексту «дварфы» и значению оригинала |
 | mixed-race families | семьи со смешанными браками | общество | семьи разных рас | сверено | FTR-065 | По контексту «семьи разных рас» и значению оригинала |
-| outcast dwarves | дварфы-изгои | положение | вне клана | сверено | FTR-065 | По контексту «вне клана» и значению оригинала |
+| outcast dwarves | дварфы-изгои | положение | вне клана | сверено | FTR-065, FTR-068 | По контексту «вне клана» и значению оригинала |
 | elders | старейшины | роль | главы общин | сверено | FTR-065 | По контексту «главы общин» и значению оригинала |
 | Glandruth Kellori | Гландрут Келлори | имя | искатель приключений | сверено | FTR-065 | По написанию оригинала и контексту «искатель приключений» |
 | the bright Realms of today | светлые Королевства наших дней | выражение | слова Гландрута | сверено | FTR-065 | По контексту «слова Гландрута» и значению оригинала |
@@ -2991,7 +2991,7 @@
 | crossed swords | скрещённые мечи | символ | Tales Hanging by Threads · символ | сверено | FTR-066 | По глоссарию Гринвуда, crossed swords в том же значении |
 | What May Be Hidden | Что может таиться внутри | подзаголовок | шифры и магия | сверено | FTR-066 | По контексту «шифры и магия» и значению оригинала |
 | coded messages | шифрованные послания | понятие | второе назначение | сверено | FTR-066 | По контексту «второе назначение» и значению оригинала |
-| Those Who Harp | Те, Кто Играет на Арфе | организация | полное название Арфистов | сверено | FTR-066 | По контексту «полное название Арфистов» и значению оригинала |
+| Those Who Harp | Те, Кто Играет на Арфе | организация | полное название Арфистов | сверено | FTR-066, FTR-069 | По контексту «полное название Арфистов» и значению оригинала |
 | ballad-cords | балладные шнуры | предмет | написание с дефисом | сверено | FTR-066 | По контексту «написание с дефисом» и значению оригинала |
 | protective magic | защитная магия | магия | огонь и сырость | сверено | FTR-066 | По контексту «огонь и сырость» и значению оригинала |
 | enspelled knots | зачарованные узелки | магия | заклинания в шнуре | сверено | FTR-066 | По контексту «заклинания в шнуре» и значению оригинала |
@@ -3054,3 +3054,151 @@
 | shapeshifting creatures | существа, способные менять облик | существа | подражатели | сверено | FTR-067 | По контексту «подражатели» и значению оригинала |
 | ride the tails of our cloaks | прокатиться на полах наших плащей | выражение | поживиться за чужой счёт | сверено | FTR-067 | По контексту «поживиться за чужой счёт» и значению оригинала |
 | false beholders | лжебехолдеры | существа | самозванцы | сверено | FTR-067 | По контексту «самозванцы» и значению оригинала |
+| The House of the Falling Axe | Дом падающего топора | заведение | клуб в Скорнубеле | сверено | FTR-068 | По контексту «клуб в Скорнубеле» и значению оригинала |
+| Andruth "Hardharp" Hardryn | Андрут «Стальная Арфа» Хардрин | имя | ветеран Арфистов | сверено | FTR-068 | По написанию оригинала и контексту «ветеран Арфистов» |
+| Hardharp | Стальная Арфа | прозвище | слова о Скорнубеле | сверено | FTR-068 | По контексту «слова о Скорнубеле» и значению оригинала |
+| monster-human crossbreeds | помеси людей и чудовищ | происхождение | обитатели | сверено | FTR-068 | По контексту «обитатели» и значению оригинала |
+| Durward's Trophies | Трофеи Дурварда | заведение | чучела | сверено | FTR-068 | По контексту «чучела» и значению оригинала |
+| Ibrandul | Ибрандул | божество | бывший храм | сверено | FTR-068 | Ср. русскую статью «Смутное время» о богах |
+| The House of Tentacles | Дом щупалец | заведение | ночной клуб в Скорнубеле | сверено | FTR-068 | Не семья Сил из Невервинтера |
+| The Axefall | Топоропад | подзаголовок | краткое название | сверено | FTR-068 | По контексту «краткое название» и значению оригинала |
+| Axefall | Топоропад | заведение | прозвище клуба | сверено | FTR-068 | По контексту «прозвище клуба» и значению оригинала |
+| adventurers' club | клуб искателей приключений | место | назначение | сверено | FTR-068 | По контексту «назначение» и значению оригинала |
+| Scornubrians | скорнубельцы | жители | знатоки эля | сверено | FTR-068 | По контексту «знатоки эля» и значению оригинала |
+| stouts | стауты | напиток | меню | сверено | FTR-068 | По контексту «меню» и значению оригинала |
+| buttered barley beer | ячменное пиво со сливочным маслом | напиток | меню | сверено | FTR-068 | По контексту «меню» и значению оригинала |
+| sister tankard | кружки-сестрички | меню | пара кружек | сверено | FTR-068 | По контексту «пара кружек» и значению оригинала |
+| silverfin | серебропёрка | рыба | The House of the Falling Axe · рыба | сверено | FTR-068 | По глоссарию Гринвуда, silverfin в том же значении |
+| brown arlung | бурый арлунг | рыба | улов из реки | сверено | FTR-068 | По контексту «улов из реки» и значению оригинала |
+| mystery meat | загадочное мясо | блюдо | слухи о составе | сверено | FTR-068 | По контексту «слухи о составе» и значению оригинала |
+| Common Ground | Нейтральная территория | подзаголовок | встречи в клубе | сверено | FTR-068 | По контексту «встречи в клубе» и значению оригинала |
+| brawlers | буяны | роль | нежеланные гости | сверено | FTR-068 | По контексту «нежеланные гости» и значению оригинала |
+| miners | рудокопы | занятие | гости с Севера | сверено | FTR-068 | По контексту «гости с Севера» и значению оригинала |
+| booths | кабинки | обстановка | встречи | сверено | FTR-068 | По контексту «встречи» и значению оригинала |
+| hooded red lantern | красный фонарь с колпаком | знак | занятая кабинка | сверено | FTR-068 | По контексту «занятая кабинка» и значению оригинала |
+| weaponsmiths | оружейники | занятие | переговоры | сверено | FTR-068 | По контексту «переговоры» и значению оригинала |
+| armorers | бронники | занятие | переговоры | сверено | FTR-068 | По контексту «переговоры» и значению оригинала |
+| outfitters | поставщики снаряжения | занятие | переговоры | сверено | FTR-068 | По контексту «переговоры» и значению оригинала |
+| Regulars | Завсегдатаи | подзаголовок | четыре портрета | сверено | FTR-068 | По контексту «четыре портрета» и значению оригинала |
+| Stout Folk | Крепкий Народ | прозвание | дварфы | сверено | FTR-068 | По ed-greenwood-dwarflore |
+| the Axefall beards | бороды Топоропада | выражение | постоянные гости | сверено | FTR-068 | По контексту «постоянные гости» и значению оригинала |
+| Galgurt Galehammer | Галгурт Гейлхаммер | имя | старый искатель приключений | сверено | FTR-068 | По написанию оригинала и контексту «старый искатель приключений» |
+| Yaelandra Halvar | Яэландра Халвар | имя | танцовщица | сверено | FTR-068 | По написанию оригинала и контексту «танцовщица» |
+| Dorn Forgebar | Дорн Форджбар | имя | посредник | сверено | FTR-068 | По написанию оригинала и контексту «посредник» |
+| Dorn | Дорн | мужское имя | The House of the Falling Axe · мужское имя | сверено | FTR-068 | По глоссарию Гринвуда, Dorn в том же значении |
+| Klardrym Hornhand | Клардрим Хорнхэнд | имя | колдун | сверено | FTR-068 | По написанию оригинала и контексту «колдун» |
+| CG | хаотично-добрый | мировоззрение | The House of the Falling Axe · мировоззрение | сверено | FTR-068 | По глоссарию Гринвуда, CG в том же значении |
+| charms | подвески | украшение | на повязке | сверено | FTR-068 | По контексту «на повязке» и значению оригинала |
+| Fiery Glaive | Огненная глефа | отряд | былые соратники | сверено | FTR-068 | По контексту «былые соратники» и значению оригинала |
+| Haelbustard's Bastards | Бастарды Хэлбастарда | отряд | былые соратники | сверено | FTR-068 | По контексту «былые соратники» и значению оригинала |
+| Galehammer | Гейлхаммер | дом | выдумка | сверено | FTR-068 | По контексту «выдумка» и значению оригинала |
+| silver or gold coins | серебряные или золотые монеты | деньги | плата за сведения | сверено | FTR-068 | По контексту «плата за сведения» и значению оригинала |
+| LN | законно-нейтральный | мировоззрение | The House of the Falling Axe · мировоззрение | сверено | FTR-068 | По глоссарию Гринвуда, LN в том же значении |
+| fighters | бойцы | занятие | подопечные Дорна | сверено | FTR-068 | По контексту «подопечные Дорна» и значению оригинала |
+| NE | нейтрально-злой | мировоззрение | The House of the Falling Axe · мировоззрение | сверено | FTR-068 | По глоссарию Гринвуда, NE в том же значении |
+| evil fighters | злые воины | персонажи | сообщники колдуна | сверено | FTR-068 | По контексту «сообщники колдуна» и значению оригинала |
+| Faces Among the Staff | Кто здесь работает | подзаголовок | служащие | сверено | FTR-068 | По контексту «служащие» и значению оригинала |
+| staff | служащие | сотрудники | ночной клуб | сверено | FTR-068 | По контексту «ночной клуб» и значению оригинала |
+| master of the house | хозяин заведения | должность | двое посменно | сверено | FTR-068 | По контексту «двое посменно» и значению оригинала |
+| Belarbur Alehand | Беларбур Эльхэнд | имя | хозяин заведения | сверено | FTR-068 | По написанию оригинала и контексту «хозяин заведения» |
+| Lhorthin Waelforge | Лортин Уэлфордж | имя | хозяин заведения | сверено | FTR-068 | По написанию оригинала и контексту «хозяин заведения» |
+| servers | подавальщики | занятие | персонал | сверено | FTR-068 | По контексту «персонал» и значению оригинала |
+| enforcers | вышибалы | занятие | трое | сверено | FTR-068 | По контексту «трое» и значению оригинала |
+| Darbittur "Darby" Wolfhammer | Дарбиттур «Дарби» Вулфхаммер | имя | вышибала | сверено | FTR-068 | По написанию оригинала и контексту «вышибала» |
+| Guskur Lodefinder | Гускур Лоудфайндер | имя | вышибала | сверено | FTR-068 | По написанию оригинала и контексту «вышибала» |
+| Braund Goldfist | Браунд Голдфист | имя | вышибала | сверено | FTR-068 | По написанию оригинала и контексту «вышибала» |
+| head cook | главный повар | занятие | кухня | сверено | FTR-068 | По контексту «кухня» и значению оригинала |
+| Lethmoin Ironhand | Летмойн Айронхэнд | имя | повар | сверено | FTR-068 | По написанию оригинала и контексту «повар» |
+| Ironhand | Айронхэнд | фамилия | The House of the Falling Axe · фамилия | сверено | FTR-068 | По глоссарию Гринвуда, Ironhand в том же значении |
+| stablemaster | старшая конюшая | занятие | Дарбетра | сверено | FTR-068 | По контексту «Дарбетра» и значению оригинала |
+| Darbethra Stonescar | Дарбетра Стоунскар | имя | конюшня | сверено | FTR-068 | По написанию оригинала и контексту «конюшня» |
+| Ho, now! | Эй, полегче! | прозвище | привычный окрик | сверено | FTR-068 | По контексту «привычный окрик» и значению оригинала |
+| The Rhauligans | Раулиганы | семья | кормирские строители | сверено | FTR-069 | По FTR-012 |
+| crenellations | зубчатые парапеты | архитектура | изделия Раулиганов | сверено | FTR-069 | Ср. FTR-012 |
+| warehouses | склады | предприятия | условия для торговли | сверено | FTR-069 | По контексту «условия для торговли» и значению оригинала |
+| Early Days | Первые годы | подзаголовок | ранняя история | сверено | FTR-069 | По контексту «ранняя история» и значению оригинала |
+| steading | хутор | земледелие | новое хозяйство | сверено | FTR-069 | По контексту «новое хозяйство» и значению оригинала |
+| Hultail | Хёлтэйл | поселение | у Вивернуотера | сверено | FTR-069 | По «Единому географическому словарю» Долины Теней |
+| Wyvernwater | Вивернуотер | озеро | The Rhauligans · озеро | сверено | FTR-069 | По глоссарию Гринвуда, Wyvernwater в том же значении |
+| sheep | овцы | животные | стада | сверено | FTR-069 | По контексту «стада» и значению оригинала |
+| dry wall | ограда сухой кладки | строительство | границы пастбищ | сверено | FTR-069 | По контексту «границы пастбищ» и значению оригинала |
+| hedgerows | живые изгороди | земледелие | вместо камня | сверено | FTR-069 | По контексту «вместо камня» и значению оригинала |
+| The Rhauligan Frame, and Fame | Рама Раулиганов и их слава | подзаголовок | изобретение | сверено | FTR-069 | По контексту «изобретение» и значению оригинала |
+| Rhauligan Frame | рама Раулиганов | изобретение | разборная площадка | сверено | FTR-069 | По контексту «разборная площадка» и значению оригинала |
+| Brender Rhauligan | Брендер Раулиган | имя | отец Гларастира | сверено | FTR-069 | По написанию оригинала и контексту «отец Гларастира» |
+| Garlyn | Гарлин | имя | брат Брендера | сверено | FTR-069 | По написанию оригинала и контексту «брат Брендера» |
+| winches | лебёдки | строительство | рама | сверено | FTR-069 | По контексту «рама» и значению оригинала |
+| legs | опоры | строительство | восемь опор | сверено | FTR-069 | По контексту «восемь опор» и значению оригинала |
+| platform | помост | строительство | площадка | сверено | FTR-069 | По контексту «площадка» и значению оригинала |
+| scaffolds | леса | строительство | постройка башен | сверено | FTR-069 | По контексту «постройка башен» и значению оригинала |
+| Guy-wires | растяжки | строительство | устойчивость | сверено | FTR-069 | По контексту «устойчивость» и значению оригинала |
+| firing-ports | бойницы | архитектура | проёмы | сверено | FTR-069 | По контексту «проёмы» и значению оригинала |
+| Rhauligan's | Раулиганы | фирма | обиходное название | сверено | FTR-069 | По контексту «обиходное название» и значению оригинала |
+| Rhauligan Fabrications | Строительные конструкции Раулиганов | фирма | полное название | сверено | FTR-069 | По контексту «полное название» и значению оригинала |
+| conical weather tops | конические кровли от непогоды | архитектура | тип покрытия | сверено | FTR-069 | По контексту «тип покрытия» и значению оригинала |
+| elevators | подъёмники | строительство | внутри башни | сверено | FTR-069 | По контексту «внутри башни» и значению оригинала |
+| lift-frames | подъёмные рамы | строительство | поставка блоков | сверено | FTR-069 | По контексту «поставка блоков» и значению оригинала |
+| merlons | зубцы | архитектура | каменный парапет | сверено | FTR-069 | По контексту «каменный парапет» и значению оригинала |
+| outer ring | внешнее кольцо | строительство | второй помост | сверено | FTR-069 | По контексту «второй помост» и значению оригинала |
+| flatbar | поперечина | строительство | горизонтальная балка | сверено | FTR-069 | По контексту «горизонтальная балка» и значению оригинала |
+| outrigger winches | выносные лебёдки | строительство | оснастка | сверено | FTR-069 | По контексту «оснастка» и значению оригинала |
+| pulley | блок | строительство | подъём цепей | сверено | FTR-069 | По контексту «подъём цепей» и значению оригинала |
+| trapdoor | люк | строительство | внутри рамы | сверено | FTR-069 | По контексту «внутри рамы» и значению оригинала |
+| wild sheep | сорвиголова | выражение | инаковость Гларастира | сверено | FTR-069 | Чудак, избравший свой путь в семье, без осуждения родичами |
+| undercover agent | тайный агент | занятие | Гларастир | сверено | FTR-069 | По контексту «Гларастир» и значению оригинала |
+| Flastarl | Фластарл | имя | брат Гларастира | сверено | FTR-069 | По написанию оригинала и контексту «брат Гларастира» |
+| weather-roof | крыша от непогоды | строительство | над стройплощадкой | сверено | FTR-069 | По контексту «над стройплощадкой» и значению оригинала |
+| The Height, and a Swift Fade | Вершина и стремительный закат | подзаголовок | распад дела | сверено | FTR-069 | По контексту «распад дела» и значению оригинала |
+| Vilhon | Вилхон | регион | The Rhauligans · регион | сверено | FTR-069 | По глоссарию Гринвуда, Vilhon в том же значении |
+| cheesemaking | сыроварение | занятие | новое дело | сверено | FTR-069 | По контексту «новое дело» и значению оригинала |
+| a proper Rhauligan warehouse | настоящий раулигановский склад | выражение | репутация | сверено | FTR-069 | По контексту «репутация» и значению оригинала |
+| Jerth Mahastur | Джерт Махастур | имя | шпион | сверено | FTR-069 | По написанию оригинала и контексту «шпион» |
+| Throamlyn | Троамлин | семья | наниматели из Сембии | сверено | FTR-069 | По контексту «наниматели из Сембии» и значению оригинала |
+| Beldegrars | Белдеграры | фамилия | потомки строителей | сверено | FTR-069 | По контексту «потомки строителей» и значению оригинала |
+| Canthens | Кантены | фамилия | потомки строителей | сверено | FTR-069 | По контексту «потомки строителей» и значению оригинала |
+| Daerdrovers | Дэрдроверы | фамилия | потомки строителей | сверено | FTR-069 | По контексту «потомки строителей» и значению оригинала |
+| Sarnsarlyns | Сарнсарлины | фамилия | потомки строителей | сверено | FTR-069 | По контексту «потомки строителей» и значению оригинала |
+| Telrosts | Телросты | фамилия | потомки строителей | сверено | FTR-069 | По контексту «потомки строителей» и значению оригинала |
+| Dread Throne | Трон Ужаса | название | трон южного королевства | сверено | FTR-070 | По контексту «трон южного королевства» и значению оригинала |
+| Throne | трон | предмет | сиденье | сверено | FTR-070 | По контексту «сиденье» и значению оригинала |
+| intellect | разум | понятие | утрата | сверено | FTR-070 | По контексту «утрата» и значению оригинала |
+| Something Is Done About It | С Этим Что-нибудь Делают | поговорка | действия двора | сверено | FTR-070 | По контексту «действия двора» и значению оригинала |
+| Torltaeralyn | Торлтаэралин | королевство | исчезнувшая страна | сверено | FTR-070 | По контексту «исчезнувшая страна» и значению оригинала |
+| House of Aumar | дом Аумаров | династия | Аталантар | сверено | FTR-070 | По FTR-034–035 |
+| Athlantar | Аталантар | королевство | написание без второго a | сверено | FTR-070 | Опечатка, выше Athalantar |
+| regalia | регалии | вещи | вещи королей | сверено | FTR-070 | По контексту «вещи королей» и значению оригинала |
+| tasters | пробовальщики | занятие | осуждённые | сверено | FTR-070 | По контексту «осуждённые» и значению оригинала |
+| Narchel Barammath | Нарчел Бараммат | имя | король | сверено | FTR-070 | По написанию оригинала и контексту «король» |
+| magical curse | магическое проклятие | явление | слух | сверено | FTR-070 | По контексту «слух» и значению оригинала |
+| The Dread Throne | Трон Ужаса | подзаголовок | старый трон | сверено | FTR-070 | По контексту «старый трон» и значению оригинала |
+| mimic | мимик | существо | Curse of the Dread Throne · существо | сверено | FTR-070 | По глоссарию Гринвуда, mimic в том же значении |
+| acid | кислота | эффект | Curse of the Dread Throne · эффект | сверено | FTR-070 | По глоссарию Гринвуда, acid в том же значении |
+| arcane and divine magical examinations | исследования с помощью тайной и божественной магии | магия | изучение костей | сверено | FTR-070 | По контексту «изучение костей» и значению оригинала |
+| preservative spells | заклинания сохранности | магия | догадка | сверено | FTR-070 | По контексту «догадка» и значению оригинала |
+| Master Merchants of Torltaeralyn | купцы-мастера Торлтаэралина | группа | решение об уничтожении трона | сверено | FTR-070 | По контексту «решение об уничтожении трона» и значению оригинала |
+| No Easy Deliverance | От него так просто не избавишься | подзаголовок | море | сверено | FTR-070 | По контексту «море» и значению оригинала |
+| purse nets | кошельковые невода | рыболовство | у поверхности | сверено | FTR-070 | По контексту «у поверхности» и значению оригинала |
+| drag-nets | донные тралы | рыболовство | у дна | сверено | FTR-070 | По контексту «у дна» и значению оригинала |
+| Thralls of the Silent Lurker | Невольники Безмолвного Скрытня | подзаголовок | разгадка | сверено | FTR-070 | По контексту «разгадка» и значению оригинала |
+| Silent Lurker | Безмолвный Скрытень | прозвание | слова Келбена | сверено | FTR-070 | По контексту «слова Келбена» и значению оригинала |
+| Lurker | Скрытень | словарь | Curse of the Dread Throne · словарь | словарь | FTR-070 | По глоссарию Гринвуда, Lurker в том же значении |
+| Khelben Arunsun | Келбен Арунсун | имя | Чёрный Посох | сверено | FTR-070 | По FTR-062 и глоссарию Гринвуда |
+| Laeral | Лаэраль | словарь | Curse of the Dread Throne · словарь | словарь | FTR-070 | По глоссарию Гринвуда, Laeral в том же значении |
+| fallen tyrant | падший тиран | разновидность бехолдера | утративший тело | сверено | FTR-070 | По контексту «утративший тело» и значению оригинала |
+| Xiccarkulgath | Ксиккаркулгат | имя | падший тиран | сверено | FTR-070 | По написанию оригинала и контексту «падший тиран» |
+| Ammarestra of Baldur's Gate | Аммарестра из Врат Балдура | имя | автор термина | сверено | FTR-070 | По написанию оригинала и контексту «автор термина» |
+| transformation spells | заклинания превращения | магия | причины утраты тела | сверено | FTR-070 | По контексту «причины утраты тела» и значению оригинала |
+| undeath | нежизнь | состояние | Curse of the Dread Throne · состояние | сверено | FTR-070 | По глоссарию Гринвуда, undeath в том же значении |
+| central eye | центральный глаз | анатомия | часть бехолдера | сверено | FTR-070 | По контексту «часть бехолдера» и значению оригинала |
+| chitin body-plates | хитиновые пластины панциря | анатомия | части бехолдера | сверено | FTR-070 | По контексту «части бехолдера» и значению оригинала |
+| range | расстояние | предел | удаление частей друг от друга | сверено | FTR-070 | По контексту «удаление частей друг от друга» и значению оригинала |
+| sly tyrants | хитрые тираны | выражение | термин Эльминстера | сверено | FTR-070 | По контексту «термин Эльминстера» и значению оригинала |
+| Uldeeth | Улдит | имя | пример тирана | сверено | FTR-070 | По написанию оригинала и контексту «пример тирана» |
+| Xraunrarr Shall Triumph | Ксраунрарр восторжествует | статья | Dragon 406 | сверено | FTR-070 | По контексту «Dragon 406» и значению оригинала |
+| Eye on the Realms | Взгляд на Королевства | рубрика | Dragon 406 | сверено | FTR-070 | По контексту «Dragon 406» и значению оригинала |
+| Vroarryx | Вроаррикс | имя | возможно, падший тиран | сверено | FTR-070 | По написанию оригинала и контексту «возможно, падший тиран» |
+| Xynx | Ксинкс | имя | возможно, падший тиран | сверено | FTR-070 | По написанию оригинала и контексту «возможно, падший тиран» |
+| Xynxakul | Ксинксакул | имя | другой вариант | сверено | FTR-070 | По написанию оригинала и контексту «другой вариант» |
+| Halortyixlorvarr | Халортикслорварр | имя | седьмой тиран | сверено | FTR-070 | По написанию оригинала и контексту «седьмой тиран» |
+| Red Wizards of Thay | Красные Волшебники Тэя | организация | Curse of the Dread Throne · организация | сверено | FTR-070 | По глоссарию Гринвуда, Red Wizards of Thay в том же значении |
+| magical energy | магическая энергия | понятие | одна из догадок | сверено | FTR-070 | По контексту «одна из догадок» и значению оригинала |

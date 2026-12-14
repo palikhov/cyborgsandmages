@@ -1,10 +1,10 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 68.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 71.
 
-Опубликовано в репозитории — 65. Дублей — 1. Блокировок — 1. Ожидают обработки — 35.
-Перенесено иллюстраций — 23. Обложек — 20.
-Не подтверждено по сети адресов выпусков — 64. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067
+Опубликовано в репозитории — 67. Дублей — 1. Блокировок — 1. Ожидают обработки — 33.
+Перенесено иллюстраций — 24. Обложек — 21.
+Не подтверждено по сети адресов выпусков — 66. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
@@ -79,3 +79,5 @@
 | FTR-065 | [Дом изгоев](results/FTR-065/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827172803/http://dnd.wizards.com/articles/features/outcast-house) |
 | FTR-066 | [Сказания на ниточке](results/FTR-066/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827173330/http://dnd.wizards.com/articles/features/tales-hanging-threads) |
 | FTR-067 | [Дилемма глазного тирана](results/FTR-067/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827173728/http://dnd.wizards.com/articles/features/eye-tyrants-predicament) |
+| FTR-068 | [Дом падающего топора](results/FTR-068/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827195539/http://dnd.wizards.com/articles/features/house-falling-axe) |
+| FTR-069 | [Раулиганы](results/FTR-069/report.md) | опубликован | 0 | [не открыта](http://web.archive.org/web/20170827174140/http://dnd.wizards.com/articles/features/rhauligans) |
