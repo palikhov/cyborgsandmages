@@ -16,7 +16,9 @@ export const readingSeries: SeriesDefinition[] = [
 		chapters: [
 			"forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists",
 			"forgotten-realms/forging-the-realms-ham-acting-across-a-table",
-			"forgotten-realms/forging-the-realms-just-a-typical-night-in-an-inn"
+			"forgotten-realms/forging-the-realms-just-a-typical-night-in-an-inn",
+			"forgotten-realms/forging-the-realms-ends-better-left-loose",
+			"forgotten-realms/forging-the-realms-a-dark-and-stormy-knight"
 		]
 	},
 	{
