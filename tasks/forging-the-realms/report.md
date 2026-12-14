@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 32.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 38.
 
-Опубликовано в репозитории — 31. Дублей — 1. Блокировок — 0. Ожидают обработки — 70.
+Опубликовано в репозитории — 37. Дублей — 1. Блокировок — 0. Ожидают обработки — 64.
 Перенесено иллюстраций — 4. Обложек — 4.
-Не подтверждено по сети адресов выпусков — 32. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032
+Не подтверждено по сети адресов выпусков — 37. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [athalantar](results/reviews/athalantar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -44,3 +44,9 @@
 | FTR-030 | [Имроуд Гаскулин](results/FTR-030/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130508175106/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130418) |
 | FTR-031 | [Смрадные телеги](results/FTR-031/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130509054639/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130425) |
 | FTR-032 | [Разговорчивый хозяин таверны](results/FTR-032/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511013658/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130502) |
+| FTR-033 | [Груз, который кусается](results/FTR-033/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130615231835/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130509) |
+| FTR-034 | [Утраченная корона Аталантара](results/FTR-034/report.md) | опубликован | 0 | [200](http://candlekeep.com/library/articles/forgingtherealms/The%20Lost%20Crown%20of%20Athalantar.pdf) |
+| FTR-035 | [Доспехи Лорналара с привидениями](results/FTR-035/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130823225516/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130523) |
+| FTR-036 | [Болотные птицеловы](results/FTR-036/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130825140934/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130530) |
+| FTR-037 | [Как завести в замке привидений](results/FTR-037/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130609071812/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130606) |
+| FTR-038 | [Крамола и горячий бестселлер Эскрина](results/FTR-038/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20131030180231/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130613) |

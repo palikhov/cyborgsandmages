@@ -87,6 +87,7 @@
 - `Chris Sniezak`
 - `Connor W.`
 - `Creighton Broadhurst`
+- `Dan Cope`
 - `Daniel Maragni`
 - `David Hartlage`
 - `Delta`
@@ -244,6 +245,7 @@
 | `Connor W.` | `Connor W.` |
 | `Courtney Campbell` | `Courtney Campbell` |
 | `Creighton Broadhurst` | `Creighton Broadhurst` |
+| `Dan Cope` | `Dan Cope` |
 | `Daniel Maragni` | `Daniel Maragni` |
 | `David Hartlage` | `David Hartlage` |
 | `DM David` | `David Hartlage` |

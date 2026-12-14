@@ -45,7 +45,13 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-noble-investments",
 			"forgotten-realms/forging-the-realms-imroad-gaskulyn",
 			"forgotten-realms/forging-the-realms-the-stench-carts",
-			"forgotten-realms/forging-the-realms-the-talkative-tavernmaster"
+			"forgotten-realms/forging-the-realms-the-talkative-tavernmaster",
+			"forgotten-realms/forging-the-realms-the-cargo-that-bites-back",
+			"forgotten-realms/forging-the-realms-the-lost-crown-of-athalantar",
+			"forgotten-realms/forging-the-realms-the-haunted-armor-of-lornalar",
+			"forgotten-realms/forging-the-realms-the-mistnetters-of-the-swamps",
+			"forgotten-realms/forging-the-realms-how-to-haunt-a-castle",
+			"forgotten-realms/forging-the-realms-sedition-and-eskryns-hot-bestseller"
 		]
 	},
 	{

@@ -4412,6 +4412,10 @@
 
 - `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
+## <https://bvwgaming.weebly.com/uncle-figgies-guide-to-gming.html>
+
+- `src/content/posts/translations/uncle-figgy-good-gamemastering.mdx`
+
 ## <https://cairnrpg.com/second-edition/wardens-guide/setting-seeds>
 
 - `src/content/posts/translations/faction-procedures-comparative-review.mdx`
