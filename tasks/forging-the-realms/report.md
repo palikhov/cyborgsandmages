@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 76.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 80.
 
-Опубликовано в репозитории — 72. Дублей — 1. Блокировок — 1. Ожидают обработки — 28.
-Перенесено иллюстраций — 29. Обложек — 26.
-Не подтверждено по сети адресов выпусков — 71. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074
+Опубликовано в репозитории — 76. Дублей — 1. Блокировок — 1. Ожидают обработки — 24.
+Перенесено иллюстраций — 33. Обложек — 30.
+Не подтверждено по сети адресов выпусков — 75. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [after-70](results/reviews/after-70.md) · [athalantar](results/reviews/athalantar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [after-70](results/reviews/after-70.md) · [athalantar](results/reviews/athalantar.md) · [kormul](results/reviews/kormul.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -86,3 +86,7 @@
 | FTR-072 | [Скандал Скалантура](results/FTR-072/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160816190545/http://dnd.wizards.com/articles/features/skalantur-scandal) |
 | FTR-073 | [А по дороге потерял](results/FTR-073/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827175032/http://dnd.wizards.com/articles/features/and-way-he-lost-it) |
 | FTR-074 | [Где окровавленные ножи видят солнце](results/FTR-074/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827200459/http://dnd.wizards.com/articles/features/where-bloody-knives-see-sun) |
+| FTR-075 | [Исчезнувшая триархия Скоруна](results/FTR-075/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160503064938/http://dnd.wizards.com:80/articles/features/lost-triarchy-scorune) |
+| FTR-076 | [Мимики Халтера](results/FTR-076/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827190509/http://dnd.wizards.com/articles/features/hulthers-mimics) |
+| FTR-077 | [Зловещие жители Кормула](results/FTR-077/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827175718/http://dnd.wizards.com/articles/features/sinister-citizens-kormul) |
+| FTR-078 | [Тайные твердыни Королевств](results/FTR-078/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20161221102423/http://dnd.wizards.com:80/articles/features/hidden-holds-realms) |

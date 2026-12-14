@@ -86,7 +86,11 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-so-many-reaching-hands",
 			"forgotten-realms/forging-the-realms-the-skalantur-scandal",
 			"forgotten-realms/forging-the-realms-and-on-the-way-he-lost-it",
-			"forgotten-realms/forging-the-realms-where-bloody-knives-see-the-sun"
+			"forgotten-realms/forging-the-realms-where-bloody-knives-see-the-sun",
+			"forgotten-realms/forging-the-realms-the-lost-triarchy-of-scorune",
+			"forgotten-realms/forging-the-realms-hulthers-mimics",
+			"forgotten-realms/forging-the-realms-sinister-citizens-of-kormul",
+			"forgotten-realms/forging-the-realms-hidden-holds-of-the-realms"
 		]
 	},
 	{
