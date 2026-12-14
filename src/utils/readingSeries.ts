@@ -75,7 +75,11 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-lord-of-the-sewers",
 			"forgotten-realms/forging-the-realms-the-four-quests-of-radiance",
 			"forgotten-realms/forging-the-realms-the-gem-in-the-wall",
-			"forgotten-realms/forging-the-realms-the-teleporting-oddity"
+			"forgotten-realms/forging-the-realms-the-teleporting-oddity",
+			"forgotten-realms/forging-the-realms-jarasson-founder-of-guilds",
+			"forgotten-realms/forging-the-realms-outcast-house",
+			"forgotten-realms/forging-the-realms-tales-hanging-by-threads",
+			"forgotten-realms/forging-the-realms-the-eye-tyrants-predicament"
 		]
 	},
 	{

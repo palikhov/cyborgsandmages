@@ -1,10 +1,10 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 63.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 68.
 
-Опубликовано в репозитории — 61. Дублей — 1. Блокировок — 1. Ожидают обработки — 39.
-Перенесено иллюстраций — 19. Обложек — 16.
-Не подтверждено по сети адресов выпусков — 60. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063
+Опубликовано в репозитории — 65. Дублей — 1. Блокировок — 1. Ожидают обработки — 35.
+Перенесено иллюстраций — 23. Обложек — 20.
+Не подтверждено по сети адресов выпусков — 64. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
@@ -75,3 +75,7 @@
 | FTR-061 | [Четыре поручения Сияния](results/FTR-061/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131123221822/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301113) |
 | FTR-062 | [Самоцвет в стене](results/FTR-062/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131215030848/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301126) |
 | FTR-063 | [Телепортирующаяся диковинка](results/FTR-063/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131215030838/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301203) |
+| FTR-064 | [Джарассон, основатель гильдий](results/FTR-064/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131215030832/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301210) |
+| FTR-065 | [Дом изгоев](results/FTR-065/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827172803/http://dnd.wizards.com/articles/features/outcast-house) |
+| FTR-066 | [Сказания на ниточке](results/FTR-066/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827173330/http://dnd.wizards.com/articles/features/tales-hanging-threads) |
+| FTR-067 | [Дилемма глазного тирана](results/FTR-067/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827173728/http://dnd.wizards.com/articles/features/eye-tyrants-predicament) |

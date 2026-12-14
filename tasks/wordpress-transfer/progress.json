@@ -361,10 +361,283 @@
     "missingImages": 0
   },
   "WP-006": {
+    "state": "blocked",
+    "step": "media",
+    "next": "Восстановить 5 иллюстраций и сверить с рукописью",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-006/article-259dcc0ce30584f8bff8c9a63703da3daf57ed60afc1e04897dd1d0118651989.json",
+    "slug": "enrich-your-campaign-with-kingdom-events",
+    "kind": "translation",
+    "reason": "Вложений у записи №4367 нет, пять изображений недоступны. Медиатека требует входа.",
+    "retry": "Повторить поиск 071822_0052_1.jpg — 071822_0052_5.jpg в медиатеке cyborgsandmages.wordpress.com при наличии доступа или в архиве PnPRPG. Подготовленный текст — work/WP-006/draft.md.",
+    "images": 0,
+    "missingImages": 5,
+    "sourceReview": "Все 226 содержательных блоков выгрузки есть на странице. В реестрах обеих копий, статьях и очередях совпадений по существу нет. Архив указал на Roleplaying Tips и PnPRPG. Оба старых адреса возвращают 404, снимки Wayback от 13.02.2015 и 07.06.2023 не ответили вовремя. Английские [таблицы Майкла Гарсии](https://www.roleplayingtips.com/campaigns/kingdom-events-4-seasons/) сверены отдельно.",
+    "metadata": "Ed Larmore, ведущий Eraven и разработчик Scabard, подтверждён [профилем](https://www.scabard.com/pbs/campaign/20460/character/20462). Перевод — Авторство перевода утеряно. Категория translations. MDX и обложка отложены.",
+    "fidelity": "Сохранены семь шагов и две цепочки примеров, включая похищение профессора. Для 178 строк проверены и исправлены названия и диапазоны по английскому тексту. Зимой 49 вместо повторного 48. Осенью 44 в обеих версиях отсутствует.",
+    "proofreading": "Восстановлены авторство из HTML, согласование, пунктуация и единообразные обозначения событий.",
+    "recheck": "Сверены все 178 границ с оригиналом, уточнено согласование слова «рождение», разделены версии местных жителей и причины событий.",
+    "independent": "Повторная сверка подтвердила обе цепочки, 178 строк, отсутствие 44 и зимнее 49. Замечания о виновниках и согласовании учтены.",
+    "formatReview": "Подготовлены четыре таблицы и девять результатов в отдельной сетке. Визуальная проверка MDX отложена.",
+    "tagsReview": "Предварительно — Перевод, Ed Larmore, Руководство, Кампания, Миростроение, Случайные таблицы, Сюжетные зацепки.",
+    "imageReview": "У всех пяти файлов 404 на основном адресе, files.wordpress.com, при w=625 и во втором блоге. Wayback не показал снимков для файлов. Изображения не заменялись.",
+    "linksReview": "В рукописи сохранены два старых адреса и ссылки Scabard. Карточка кампании отвечает 403. Вложения отсутствуют.",
+    "technical": "extract, lookup по обоим деревьям, source-cache save, terms select выполнены. download-images остановился на HTTP 404. Публикация не запускалась.",
+    "media": [
+      [
+        "Вводная",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071822_0052_1.jpg",
+        "404"
+      ],
+      [
+        "Весна",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071822_0052_2.jpg",
+        "404"
+      ],
+      [
+        "Лето",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071822_0052_3.jpg",
+        "404"
+      ],
+      [
+        "Осень",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071822_0052_4.jpg",
+        "404"
+      ],
+      [
+        "Зима",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071822_0052_5.jpg",
+        "404"
+      ]
+    ]
+  },
+  "WP-007": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-007/article-cd5d7ccd602b2abea01b8b53924bff330a57664af479d8895eadf1f675ad6c56.json",
+    "slug": "how-to-love-old-modules",
+    "article": "src/content/posts/articles/how-to-love-old-modules.mdx",
+    "kind": "native",
+    "images": 10,
+    "frontmatter": {
+      "title": "Как перестать бояться и полюбить старые модули",
+      "description": "Зачем Каскетону пустые коридоры и что изменится, если перестать считать факелы? Егор Зырянов разбирает карты B1, Tower of the Stargazer и шести русскоязычных модулей и показывает, как выбор правил влияет на исследование подземелий.",
+      "date": "2026-12-14T13:51:03+02:00",
+      "author": "Егор Зырянов",
+      "tags": [
+        "Мысли вслух",
+        "OSR",
+        "Приключения",
+        "Подземелье",
+        "Исследование",
+        "Карты"
+      ],
+      "cover": "~assets/covers/how-to-love-old-modules.jpg"
+    },
+    "stageChecks": {
+      "native": true
+    },
+    "sourceReview": "Все 61 блока WP совпадают с выгрузкой. В статье «Туманной долины» от 04.11.2022 есть подпись Egor Zyryanov и два дополнительных рисунка галереи. Сверены адреса, заголовок, Каскетон, имя, фрагменты и обе очереди. Дубля нет.",
+    "fidelity": "Сопоставлены 39 блоков оригинала, восемь модулей в предупреждении, пункты 0–2, комната 14, час пути, один факел, две проверки по 16 %, десять минут отдыха и три пары карт. Дату B1 и отнесение к B/X оставил по тексту автора.",
+    "proofreading": "Исправлены опечатки, повторы слов, управление и кавычки при цитировании Рэдрика. Разговорные отступления и шутки на месте. Переведены side-by-side, Sword & Sorcery и Stay tuned.",
+    "independent": "Повторная сверка подтвердила 39 блоков, 10 изображений и обе легенды. Уточнены описание шестого рисунка, связь опыта с сокровищами и регистр слова «как».",
+    "recheck": "По картам проверил север, вход, номер комнаты, масштаб башни, восемь и тридцать обозначений соответственно. После правок перечитал фразы об опыте, подсчётах и подпись DCS.",
+    "formatReview": "Спойлеры до первой иллюстрации, заголовки второго и третьего уровней, подписи курсивом, списки легенды, визуальный просмотр изображений без сборки.",
+    "metadata": "Проверены название, описание, фактическое время в копии, автор по подписи в VK, шесть тегов, обложка, категория articles. Русский оригинал без translator.",
+    "tagsReview": "Эссе о роли карт и процедур исследования в старой школе. Единственная система OSR. Авторский тег отсутствует.",
+    "linksReview": "Прямой оригинал и статья Дмитрия Герасимова отвечают 200, редирект away убран. Кнопки и адрес старого репоста исключены. Обратных ссылок, цикла и вложений нет.",
+    "imageReview": "У восьми ссылок старого CDN ответ 403. Восстановлены все десять авторских JPEG по наибольшему размеру data-sizes. У первой галереи три рисунка. Отдельная обложка 1280 × 683 по og:image. Проверены типы, читаемость и порядок. Аватар и пиксель исключены.",
+    "media": [
+      [
+        "Галерея B2",
+        "https://sun9-50.userapi.com/s/v1/ig2/gHjx-r7SHoWrHx_YXCU-CUMFFJs-aioNpM7OwCW79bLZmO3i7q-MT55JIt5QlK13BkaA5ki1jw0YVSE1kF2G5tsT.jpg?quality=95&as=32x39,48x59,72x88,108x132,160x196,240x294,360x441,447x548&from=bu&cs=447x0",
+        "public/images/how-to-love-old-modules-1.jpg"
+      ],
+      [
+        "Галерея B4",
+        "https://sun9-7.userapi.com/s/v1/ig2/7XolMEuEI8OJKnQchXOGup4RoL8D8TekCZKdpWDo_bS9B_kbJM2FRB63B1Znb2bA5IYIeBV-oeC8wEvEh47kjjTP.jpg?quality=95&as=32x34,48x51,72x77,108x116,160x171,240x257,351x376&from=bu&cs=351x0",
+        "public/images/how-to-love-old-modules-2.jpg"
+      ],
+      [
+        "Галерея B10",
+        "https://sun9-55.userapi.com/s/v1/ig2/gqn46PDiTP-GQSiJRP_2yhGgOG2P2UKlROia7P0PD9bhgNcTB9MS_Kr9mfjuYPK3NQf1KdrYxTfCvs6REk2jl8XBXfM0uQ.jpg?quality=96&as=32x50,48x75,72x112,108x168,160x249,240x373,360x560,445x692&from=bu&cs=445x0",
+        "public/images/how-to-love-old-modules-3.jpg"
+      ],
+      [
+        "Каскетон",
+        "https://sun9-49.userapi.com/s/v1/ig2/bFe0TsSNDzaGI40OQ-Zcf7RuC4M91umwbCRZs8GBluUDpNytSREiAew8a6n2tAAbbc7VvaPh0i3tUnD9kZtSvxOy.jpg?quality=96&as=32x41,48x61,72x92,108x138,160x204,240x307,360x460,480x613,540x690,640x818,720x920,1000x1278&from=bu&cs=1000x0",
+        "public/images/how-to-love-old-modules-4.jpg"
+      ],
+      [
+        "Башня",
+        "https://sun9-52.userapi.com/s/v1/ig2/8CADO9n2jVIltx8TlHmWqW9uSbvx_1nkfyt9BDBjCCCP5GODiBQmtkeIEbXe_cIVwGIbwbXzPwcLh1WFTr9dMMZkUtbDAg.jpg?quality=96&as=32x22,48x34,72x51,108x76,160x112,240x168,360x253,480x337,540x379,640x449,720x506,1044x733&from=bu&cs=1044x0",
+        "public/images/how-to-love-old-modules-5.jpg"
+      ],
+      [
+        "После пункта 2",
+        "https://sun9-83.userapi.com/s/v1/ig2/wb0F_zMyQMrddOCqCKGKWbZopHSZIit8rlydeIU1YpApAdBt1u2vm-S-WT7i0y9qk4p14mcFAyWXdDmBHoDnjLvs.jpg?quality=96&as=32x15,48x22,72x33,108x50,160x73,240x110,360x165,480x220,540x248,627x288&from=bu&cs=627x0",
+        "public/images/how-to-love-old-modules-6.jpg"
+      ],
+      [
+        "Рансвинд",
+        "https://sun9-50.userapi.com/s/v1/ig2/UvcjOVCwgElDUl9oxc7uJPR7DCzCwOyeerHqvxwc81_I_SbA1rpbByihl9GfweMW4600OrIeN1fqMO2KdNih9r5h9L9dwA.jpg?quality=96&as=32x15,48x22,72x33,108x50,160x74,240x110,360x166,480x221,540x249,640x295,720x331,1080x497,1280x589,1440x663,1912x880&from=bu&cs=1912x0",
+        "public/images/how-to-love-old-modules-7.jpg"
+      ],
+      [
+        "Рэдрик",
+        "https://sun9-16.userapi.com/s/v1/ig2/rtMiHzty-H16VsprywkEW5pIpTFwxrDxkOliftLDtzhICa5F6RRtV9ATL49WJunj36Be8qX43zkaYLyRpfGAmwJw2STSvg.jpg?quality=96&as=32x21,48x32,72x48,108x71,160x106,240x159,360x238,480x317,540x357,640x423,720x476,1080x714,1165x770&from=bu&cs=1165x0",
+        "public/images/how-to-love-old-modules-8.jpg"
+      ],
+      [
+        "Зырянов",
+        "https://sun9-8.userapi.com/s/v1/ig2/-3ZhiyXcXYw_jII0pHV00EsvpDGkKHBMSm_vUzDpZmhezaxVmb0C0ZbZBM-w2oNUGqgK1r89rHwbTnz3VXSMETgr.jpg?quality=96&as=32x16,48x24,72x35,108x53,160x79,240x118,360x177,480x236,540x265,640x314,720x353,1080x530,1280x628,1440x707,1536x754&from=bu&cs=1536x0",
+        "public/images/how-to-love-old-modules-9.jpg"
+      ],
+      [
+        "Перед выводом",
+        "https://sun9-77.userapi.com/s/v1/ig2/g5V2rTtti7pHW5LS-suBTxT0EGXm0AhKE5ezMOOkPnLELwV9uNipRabLOK_Y--Ht_vGRNmq6qcDjVEqQhs9mPJ90.jpg?quality=96&as=32x20,48x29,72x44,108x66,160x98,240x147,360x221,480x294,540x331,640x392,718x440&from=bu&cs=718x0",
+        "public/images/how-to-love-old-modules-10.jpg"
+      ],
+      [
+        "Обложка",
+        "https://sun9-64.userapi.com/impg/6YRxxcYyvKcLm5FH-DvbloIDchbxHyIGLYMV_Q/Qp3DcnxgwB8.jpg?size=1280x683&quality=96&sign=88142a5fb8650eea00ad6d4cb8e8d9f2&type=album",
+        "src/assets/covers/how-to-love-old-modules.jpg"
+      ]
+    ],
+    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.",
+    "missingImages": 0
+  },
+  "WP-008": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-008/article-0be24feea8edbfae40881d62a27a790d82e784b49fdaaa88f826fd7f3e6f73c6.json",
+    "slug": "five-kinds-of-plot",
+    "article": "src/content/posts/translations/five-kinds-of-plot.mdx",
+    "kind": "translation",
+    "images": 1,
+    "frontmatter": {
+      "title": "Пять видов сюжета",
+      "description": "ПЕРЕВОД - Чем личная история героя отличается от сюжета о развитии его способностей? Брандес Стоддард разбирает пять видов сюжета на примерах из настольных и полевых ролевых игр, Critical Role, видеоигр и книг.",
+      "date": "2026-12-14T13:54:57+02:00",
+      "author": "Brandes Stoddard",
+      "tags": [
+        "Перевод",
+        "Brandes Stoddard",
+        "Повествование в НРИ",
+        "Кампания",
+        "Отыгрыш",
+        "Миростроение",
+        "Политика и власть"
+      ],
+      "translator": "Авторство перевода утеряно",
+      "cover": "~assets/covers/five-kinds-of-plot.jpg"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "37 блоков WordPress совпали с выгрузкой. В VK от 24.03.2019 исправлены отдельные оговорки. Обе копии сопоставлены с полной редакцией Brandes Stoddard на Tribality от 21.03.2019 по пяти видам сюжета и примерам. В статьях, singles, очередях и реестрах обеих копий дублей нет.",
+    "fidelity": "Сверены 35 непустых блоков английской версии, пять видов сюжета, семь конфликтов, спойлеры до 96-го эпизода и оговорка о Векне. Восстановлены различие ограбления и детектива, мотивы Меллара и шутка о расправе. Сохранены примеры из полевых игр, сериалов, книг, видеоигр и трёх редакций D&D.",
+    "proofreading": "Разведены сюжет персонажа и сюжет о механике персонажа. Проверены ирония о филологии, драматизации и жажде могущества, согласование, кавычки, перевод названий. Имена Талтош и Джарег сверены с [русским изданием](https://www.litres.ru/book/stiven-brast/vlad-taltosh-tom-1-dzhareg-yendi-tekla-71645317/chitat-onlayn/).",
+    "formatReview": "Пять заголовков и вывод одного уровня, авторские акценты и ссылки. Визуально проверена фотография. Таблиц и приложений нет.",
+    "metadata": "Проверены заголовок, префикс, описание, дата со смещением, автор, translator, теги и cover. В VK указан публикатор, подписи переводчика внутри текста нет. Применено прямое указание пользователя.",
+    "tagsReview": "Семь канонических тегов. Обсуждаются несколько систем, общий тег одной редакции не нужен. Автор соответствует справочнику.",
+    "linksReview": "Восстановлена ссылка на Роба Донохью. Восемь авторских ссылок раскрыты напрямую. У семи ответ 200, у IMDb 202 без тела. VK исключён как источник прежней версии, YouTube пропущен реестром автоматически. В плане только два реестра, семь новых внешних URL, замен нет.",
+    "imageReview": "Визуально сопоставлены снимок WP и полное фото Tribality. Использован оригинальный JPEG 4754 × 3188, в тексте одно размещение и отдельная обложка, без аватаров.",
+    "media": [
+      [
+        "После выходных данных",
+        "https://www.tribality.com/wp-content/uploads/2019/03/blur-books-close-up-159866.jpg",
+        "public/images/five-kinds-of-plot-1.jpg"
+      ],
+      [
+        "Обложка",
+        "https://www.tribality.com/wp-content/uploads/2019/03/blur-books-close-up-159866.jpg",
+        "src/assets/covers/five-kinds-of-plot.jpg"
+      ],
+      [
+        "Вариант WP",
+        "https://pp.userapi.com/c849424/v849424350/1540f8/U_x74gM4sgQ.jpg",
+        "Уменьшенная обрезанная копия"
+      ]
+    ],
+    "independent": "Сверены 35 блоков, восемь ссылок, оговорки, пять категорий и примеры. Уточнены получение артефактов и отсылка к прежней статье, отредактированы фразы о награде и тщеславии.",
+    "recheck": "По контексту проверены получение и развитие Отголосков, конкуренция игроков и награда. В исходнике Tribality гиперссылки на раннюю запись нет, её URL на блоге отдал HTTP 500. Сохранено упоминание без добавления недействующей ссылки. Вотердип в названии проверен по словарю.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-009": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-009/article-09fbf537ea12b763ac9fe71288956821b2350e5b28b7aa4c8456225b0e2f0d08.json",
+    "slug": "dmdavid-running-group-roleplaying-scenes",
+    "article": "src/content/posts/translations/dmdavid-running-group-roleplaying-scenes.mdx",
+    "kind": "translation",
+    "images": 1,
+    "frontmatter": {
+      "title": "Групповые ролевые сцены. Как с позволения легенды НРИ я перестал разговаривать сам с собой",
+      "description": "ПЕРЕВОД - Дэвид Хартлейдж рассказывает, как разыграть спор старейшин и заседание королевского совета, дать слово тихим игрокам и вовремя отправить некроманта за печеньем.",
+      "date": "2026-12-14T13:58:13+02:00",
+      "author": "David Hartlage",
+      "tags": [
+        "Перевод",
+        "David Hartlage",
+        "Советы Мастеру",
+        "Отыгрыш",
+        "НИП",
+        "Игровые сцены",
+        "Информация за столом"
+      ],
+      "translator": "Авторство перевода утеряно",
+      "cover": "~assets/covers/dmdavid-running-group-roleplaying-scenes.jpg"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "independent": "Сверены 16 блоков, все четыре ссылки, перевод focus в названии, иллюстрация и атрибуция. Восстановлены курсив, жирный шрифт, уточнены фамилия и шутка о печенье.",
+    "recheck": "По соседним переводам проверено написание Хартлейдж. Перечитаны реплики, порядок появления НИП и совет о разделении партии. Focus в заголовке означает «сосредоточиться», термин о магии здесь не применим.",
+    "sourceReview": "Все 18 блоков WP присутствуют на странице. Русская версия VK от 24.02.2019 сверена с перепечаткой и полной публикацией на DMDavid от 19.02.2019. Три совпадения в поиске относятся к ссылкам, а не к самой статье. Реестры и обе очереди проверены.",
+    "fidelity": "Сопоставлены 16 блоков оригинала. Сохранены стражник, армия, верёвка, портрет говорящего, совет Петерсена, пример набега и тотема, комедия, выпечка некромантов, королевский совет, контраст подземелья и замка. В первом совете речь о сетке.",
+    "proofreading": "Убраны повторы и кальки, восстановлены смешливый тон автора, первая и третья формы рассказа о разговоре и отступления. Вместо «смущения» передана путаница между собеседниками.",
+    "formatReview": "Короткое эссе без вставных заголовков. Два примера списком, цитата и пример пересказа отдельными блоками. Восстановлены авторские выделения. Визуально проверено фото.",
+    "metadata": "Проверены название, описание с префиксом, время, автор по профилю DMDavid, переводчик согласно указанию пользователя, теги и cover. В теле старой русской версии переводчик не подписан.",
+    "tagsReview": "Семь канонических тегов. Основные темы — построение сцен, НИП, отыгрыш и ясность информации. Единой редакции нет.",
+    "imageReview": "В WP и DMDavid один снимок дома с миниатюрами. Выбрана полная версия оригинала JPEG 665 × 870 и сохранена отдельная обложка, без аватаров.",
+    "linksReview": "Проверены страница VK, DMDavid, автор, три ссылки на статьи и видео Сэнди Петерсена. Две статьи переведены и связаны через реестр, ссылка о разделении партии в нём уже есть. YouTube и VK исключены из учёта. Вложений и формального цикла нет.",
+    "media": [
+      [
+        "Перед абзацем о D&D",
+        "https://i0.wp.com/dmdavid.com/wp-content/uploads/2019/02/papercraft.jpg",
+        "public/images/dmdavid-running-group-roleplaying-scenes-1.jpg"
+      ],
+      [
+        "Обложка",
+        "https://i0.wp.com/dmdavid.com/wp-content/uploads/2019/02/papercraft.jpg",
+        "src/assets/covers/dmdavid-running-group-roleplaying-scenes.jpg"
+      ],
+      [
+        "Вариант WP",
+        "https://pp.userapi.com/c847017/v847017507/1adaf1/XYuV7JLVuVw.jpg",
+        "То же фото"
+      ]
+    ],
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-010": {
     "state": "working",
     "step": "edit",
     "next": "Вычитать текст и сверить с оригиналом",
-    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-006/article-259dcc0ce30584f8bff8c9a63703da3daf57ed60afc1e04897dd1d0118651989.json",
-    "slug": "enrich-your-campaign-with-kingdom-events"
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-010/article-04601d64e7ba2958121beb85948a0c1c174103b6485f6867a47f5d4eac9ce1de.json",
+    "slug": "tributes-taxes-and-tolls"
   }
 }
