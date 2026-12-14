@@ -128,6 +128,18 @@ test("Little Lore lists only standalone issues in numerical order", () => {
 	assert.deepEqual(series.chapters.map(c => c.href), [2, 1, 0].map(i => "/posts/" + issues[i].slug));
 });
 
+test("Realmslore episodes have their own numerical order and exclude related articles", () => {
+	const issues = ["realmslore-episode-10", "ed-greenwood-realmslore-episode-2", "realmslore-episode-1",
+		"ed-greenwood-realmslore-nuggets"].map(id => entry("forgotten-realms/" + id));
+	const map = createReadingGuides(issues, {});
+	const series = map.get(issues[1].slug).series;
+	assert.equal(series.name, "Предания Королевств");
+	assert.equal(series.previous.label, "Выпуск № 1");
+	assert.equal(series.next.label, "Выпуск № 10");
+	assert.deepEqual(series.chapters.map(c => c.href), [2, 1, 0].map(i => "/posts/" + issues[i].slug));
+	assert.equal(map.get(issues[3].slug)?.series, undefined);
+});
+
 test("all public articles lead to a relevant existing index or a shared topic", () => {
 	const tags = new Map();
 	for (const { data } of posts) for (const tag of new Set(data.tags)) tags.set(tag, (tags.get(tag) ?? 0) + 1);

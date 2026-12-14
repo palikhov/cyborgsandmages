@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 133. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 39.
+Из 174 материалов опубликовано в репозитории 159. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 13.
 
 ## Сверки
 
@@ -20,8 +20,13 @@
 - [Сверка публикаций 101–110](results/reviews/after-110.md)
 - [Сверка после 120 новых публикаций](results/reviews/after-120.md)
 - [Сверка переводов 121–130](results/reviews/after-130.md)
+- [Сверка публикаций 131–140](results/reviews/after-140.md)
+- [Сверка после 150 публикаций Гринвуда](results/reviews/after-150.md)
+- [Самостоятельные материалы Эда Гринвуда](results/reviews/series-articles.md)
 
-Исправлено расхождений при межстатейной сверке — 7. Нерешённых терминов — 0.
+Исправлено расхождений при межстатейной сверке — 8. Нерешённых терминов — 0.
+
+Повреждения текста, для точного восстановления которых нужна запись, указаны отдельно от терминов. В [выпуске № 1](results/78615782/report.md) это фрагменты 133 и 151.
 
 ## Публикации
 
@@ -160,6 +165,32 @@
 | 133 | [108837129](results/108837129/report.md) | [Гербы, что бросаются в глаза. Геральдика Сембии в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-bold-blazons-to-strike-the-eye-the-heraldry-of-sembia-in-1499-dr.mdx) |
 | 134 | [109152064](results/109152064/report.md) | [Лорды Вотердипа в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-the-lords-of-waterdeep-in-1499-dr.mdx) |
 | 135 | [109153237](results/109153237/report.md) | [«Хочу, чтобы вы сделали это для меня». Покровительство в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-patronage-in-the-realms.mdx) |
+| 136 | [110286829](results/110286829/report.md) | [Блуждающий глаз](../../src/content/posts/forgotten-realms/ed-greenwood-the-wandering-eye.mdx) |
+| 137 | [110767783](results/110767783/report.md) | [Чем заняты фракции, тайные кружки и общества в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-checking-in-with-some-factions-cabals-and-secret-societies-1499-dr.mdx) |
+| 138 | [111026748](results/111026748/report.md) | [Тайны Саэрлуна. Что творится в сембийском «городе роскоши» в 1499 ЛД?](../../src/content/posts/forgotten-realms/ed-greenwood-secrets-of-saerloon-whats-afoot-in-sembias-city-of-luxuries-in-1499-dr.mdx) |
+| 139 | [111681757](results/111681757/report.md) | [Чистые Воды. Достопримечательность Подземья](../../src/content/posts/forgotten-realms/ed-greenwood-purewaters-an-underdark-landmark.mdx) |
+| 140 | [117164311](results/117164311/report.md) | [«Всегда будь героем» (полный текст баллады)](../../src/content/posts/forgotten-realms/ed-greenwood-ever-a-hero-be-full-lyrics.mdx) |
+| 141 | [119183098](results/119183098/report.md) | [Порох, дымный порох и гелигнит в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-gunpowder-smokepowder-gel-ignite-in-the-realms.mdx) |
+| 142 | [119236204](results/119236204/report.md) | [Основы сотворения заклинаний](../../src/content/posts/forgotten-realms/ed-greenwood-spellcasting-101.mdx) |
+| 143 | [119936380](results/119936380/report.md) | [Семь звёзд Селунэ](../../src/content/posts/forgotten-realms/ed-greenwood-the-seven-stars-of-selune.mdx) |
+| 144 | [120482024](results/120482024/report.md) | [Ксамукс](../../src/content/posts/forgotten-realms/ed-greenwood-xammux.mdx) |
+| 145 | [120565518](results/120565518/report.md) | [Дом Белтарн](../../src/content/posts/forgotten-realms/ed-greenwood-house-beltarn.mdx) |
+| 146 | [129550964](results/129550964/report.md) | [Свадьбы последователей Мистры](../../src/content/posts/forgotten-realms/ed-greenwood-mystran-weddings.mdx) |
+| 147 | [136270537](results/136270537/report.md) | [Как я планировал кампании в былые времена](../../src/content/posts/forgotten-realms/ed-greenwood-planning-long-ago-campaigns.mdx) |
+| 148 | [141463870](results/141463870/report.md) | [Невоспетые герои и героини Королевств](../../src/content/posts/forgotten-realms/ed-greenwood-unsung-heroes-and-heroines-of-the-realms.mdx) |
+| 149 | [141464037](results/141464037/report.md) | [Невеста герцога-колдуна](../../src/content/posts/forgotten-realms/ed-greenwood-the-witch-dukes-bride.mdx) |
+| 150 | [141529930](results/141529930/report.md) | [До чего же алая эта ведьма!](../../src/content/posts/forgotten-realms/ed-greenwood-how-scarlet-a-witch.mdx) |
+| 151 | [151734399](results/151734399/report.md) | [Что чувствуешь, когда творишь заклинания тайной магии?](../../src/content/posts/forgotten-realms/ed-greenwood-what-does-casting-arcane-spells-feel-like.mdx) |
+| 152 | [151804069](results/151804069/report.md) | [Идеи на свободе](../../src/content/posts/forgotten-realms/ed-greenwood-ideas-unchained.mdx) |
+| 153 | [151816354](results/151816354/report.md) | [Живые врата](../../src/content/posts/forgotten-realms/ed-greenwood-the-living-gate.mdx) |
+| 154 | [151821131](results/151821131/report.md) | [Небезопасные пристанища](../../src/content/posts/forgotten-realms/ed-greenwood-unsafe-havens.mdx) |
+| 155 | [151893861](results/151893861/report.md) | [Мрачная тайна Гаджа](../../src/content/posts/forgotten-realms/ed-greenwood-the-dark-secret-of-gaj.mdx) |
+| 156 | [163114357](results/163114357/report.md) | [Слишком много баронов](../../src/content/posts/forgotten-realms/ed-greenwood-far-too-many-barons.mdx) |
+| 157 | [174292903](results/174292903/report.md) | [Знакомьтесь с авторами бестселлеров Побережья Мечей](../../src/content/posts/forgotten-realms/ed-greenwood-know-thy-bestselling-sword-coast-creative-folks.mdx) |
+| 158 | [174295004](results/174295004/report.md) | [Галопом навстречу судьбе](../../src/content/posts/forgotten-realms/ed-greenwood-gallop-to-your-destiny.mdx) |
+| 159 | [78615782](results/78615782/report.md) | [Предания Королевств № 1. Тайны Тэя](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-1.mdx) |
+| 160 | [79329740](results/79329740/report.md) | [Предания Королевств № 2. Кормир — Камелот мира D&D?](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-2.mdx) |
+| 161 | [79842695](results/79842695/report.md) | [Предания Королевств № 3. Как работает магия](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-3.mdx) |
 
 ## Дубли
 

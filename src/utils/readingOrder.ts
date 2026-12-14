@@ -203,6 +203,8 @@ export function createReadingGuides(posts: Entry[], sources: Record<string, stri
 	// Some Little Lore issues are included in Lost Lore instead of having separate posts.
 	const littleLore = numberedIssues(posts, /^forgotten-realms\/(?:ed-greenwood-)?little-lore-(\d+)$/);
 	if (littleLore.length > 1) addSeries("Короткие предания Королевств", "", littleLore, true);
+	const realmslore = numberedIssues(posts, /^forgotten-realms\/(?:ed-greenwood-)?realmslore-episode-(\d+)$/);
+	if (realmslore.length > 1) addSeries("Предания Королевств", "", realmslore, true);
 
 	for (const [alt, main] of Object.entries(alternativeChapters)) {
 		const primary = guides.get(main);
