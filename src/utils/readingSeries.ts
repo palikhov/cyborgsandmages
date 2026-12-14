@@ -51,7 +51,24 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-the-haunted-armor-of-lornalar",
 			"forgotten-realms/forging-the-realms-the-mistnetters-of-the-swamps",
 			"forgotten-realms/forging-the-realms-how-to-haunt-a-castle",
-			"forgotten-realms/forging-the-realms-sedition-and-eskryns-hot-bestseller"
+			"forgotten-realms/forging-the-realms-sedition-and-eskryns-hot-bestseller",
+			"forgotten-realms/forging-the-realms-the-feather-guilds",
+			"forgotten-realms/forging-the-realms-blades-of-the-unicorn",
+			"forgotten-realms/forging-the-realms-vraunt-of-the-masked-princess",
+			"forgotten-realms/forging-the-realms-the-halarkenblood-mystery",
+			"forgotten-realms/forging-the-realms-lord-mantlepards-homecoming",
+			"forgotten-realms/forging-the-realms-the-solution",
+			"forgotten-realms/forging-the-realms-the-moondark-mystery",
+			"forgotten-realms/forging-the-realms-the-sly-blade",
+			"forgotten-realms/forging-the-realms-the-dream-of-empire",
+			"forgotten-realms/forging-the-realms-the-library-code",
+			"forgotten-realms/forging-the-realms-lost-lavandril",
+			"forgotten-realms/forging-the-realms-stealing-a-crown",
+			"forgotten-realms/forging-the-realms-tharamralar-blood-of-beholders",
+			"forgotten-realms/forging-the-realms-the-slaying-fever",
+			"forgotten-realms/forging-the-realms-a-handful-of-hauntings",
+			"forgotten-realms/forging-the-realms-the-hunt-for-the-lost-spell",
+			"forgotten-realms/forging-the-realms-just-in-time"
 		]
 	},
 	{

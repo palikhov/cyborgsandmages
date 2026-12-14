@@ -74,6 +74,10 @@
 - `src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx`
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://archive.wizards.com/dnd/Article.aspx?x=dnd/4art/elminster>
+
+- `src/content/posts/forgotten-realms/forging-the-realms-the-library-code.mdx`
+
 ## <http://archive.wizards.com/dnd/Product.aspx?x=dnd/products/dndacc/398880000>
 
 - `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
@@ -2996,6 +3000,10 @@
 ## <http://www.emacswiki.org/alex/2008-08-07_Hard_Core_M20>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
+
+## <http://www.ennie-awards.com/blog/announcing-the-2013-ennie-awards-winners>
+
+- `src/content/posts/forgotten-realms/forging-the-realms-the-library-code.mdx`
 
 ## <http://www.enworld.org/Inzeladun/conan/conan25.htm>
 

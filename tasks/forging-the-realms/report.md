@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 38.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 55.
 
-Опубликовано в репозитории — 37. Дублей — 1. Блокировок — 0. Ожидают обработки — 64.
-Перенесено иллюстраций — 4. Обложек — 4.
-Не подтверждено по сети адресов выпусков — 37. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038
+Опубликовано в репозитории — 54. Дублей — 1. Блокировок — 0. Ожидают обработки — 47.
+Перенесено иллюстраций — 12. Обложек — 9.
+Не подтверждено по сети адресов выпусков — 52. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [athalantar](results/reviews/athalantar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [athalantar](results/reviews/athalantar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -50,3 +50,20 @@
 | FTR-036 | [Болотные птицеловы](results/FTR-036/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130825140934/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130530) |
 | FTR-037 | [Как завести в замке привидений](results/FTR-037/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130609071812/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130606) |
 | FTR-038 | [Крамола и горячий бестселлер Эскрина](results/FTR-038/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20131030180231/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130613) |
+| FTR-039 | [Перьевые гильдии](results/FTR-039/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130706091120/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130620) |
+| FTR-040 | [Клинки Единорога](results/FTR-040/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130705231258/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130627) |
+| FTR-041 | [Враунт Принцессы в маске](results/FTR-041/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130705231550/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130704) |
+| FTR-042 | [Тайна Халаркенбладов](results/FTR-042/report.md) | опубликован | 0 | [200](http://candlekeep.com/library/articles/forgingtherealms/The%20Halarkenblood%20Mystery.pdf) |
+| FTR-043 | [Возвращение лорда Мантлпарда домой](results/FTR-043/report.md) | опубликован | 0 | [не открыта](https://web.archive.org/web/20131209033030/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130718) |
+| FTR-044 | [Решение](results/FTR-044/report.md) | опубликован | 0 | [не открыта](https://web.archive.org/web/20130727144708/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130725) |
+| FTR-045 | [Тайна гор Мундарк](results/FTR-045/report.md) | опубликован | 0 | [не открыта](https://web.archive.org/web/20130907033936/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130801) |
+| FTR-046 | [Лукавый Клинок](results/FTR-046/report.md) | опубликован | 0 | [200](http://candlekeep.com/library/articles/forgingtherealms/The%20Sly%20Blade.pdf) |
+| FTR-047 | [Мечта об империи](results/FTR-047/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130826221031/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130815) |
+| FTR-048 | [Библиотечный шифр](results/FTR-048/report.md) | опубликован | 1 | [429](https://web.archive.org/web/20130909090354/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130822) |
+| FTR-049 | [Пропавший Лавандрил](results/FTR-049/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130913094619/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130829) |
+| FTR-050 | [Украсть корону](results/FTR-050/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130913113128/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130905) |
+| FTR-051 | [Тарамралар «Кровь бехолдеров»](results/FTR-051/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130923135504/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130912) |
+| FTR-052 | [Лихорадка убийств](results/FTR-052/report.md) | опубликован | 2 | [не открыта](https://web.archive.org/web/20130923145054/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130919) |
+| FTR-053 | [Пять явлений призраков](results/FTR-053/report.md) | опубликован | 2 | [не открыта](http://web.archive.org/web/20170827170801/http://dnd.wizards.com/articles/features/handful-hauntings) |
+| FTR-054 | [Охота за Утраченным заклинанием](results/FTR-054/report.md) | опубликован | 2 | [не открыта](https://web.archive.org/web/20131021043511/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301003) |
+| FTR-055 | [Как раз вовремя](results/FTR-055/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131021043516/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301010) |

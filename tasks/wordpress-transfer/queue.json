@@ -1,0 +1,950 @@
+{
+  "items": [
+    {
+      "id": "WP-001",
+      "title": "Подземелье как экосистема",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-5.json",
+        "id": 3644,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/11/dungeon-as-ecosystem/",
+        "date": "2022-06-11T06:15:28+03:00",
+        "sha256": "6d7ce421b39b98842012b6e7e9e97e65f71291248543543067fcf6d922968445"
+      },
+      "alternates": [],
+      "note": "Восстановить вопросы и варианты ответов. Проверить первоисточник Gundobad Games и авторство перевода Long Story Short."
+    },
+    {
+      "id": "WP-002",
+      "title": "Уплотнение в действии: от 600-страничного AP до 3-страничного hexcrawl !",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5809,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl/",
+        "date": "2022-08-07T06:53:22+03:00",
+        "sha256": "d93914258c16d8820dc6db9a7db0d8e1631d04cf7cf5425fe776d90e200cda08"
+      },
+      "alternates": [],
+      "note": "Сохранить карту Kingmaker в полном разрешении, легенду, координаты и звёздочки. Сверить каждую ссылку между гексами."
+    },
+    {
+      "id": "WP-003",
+      "title": "Что делает исследование исследованием?",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4019,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/05/%d1%87%d1%82%d0%be-%d0%b4%d0%b5%d0%bb%d0%b0%d0%b5%d1%82-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8/",
+        "date": "2022-07-05T07:38:19+03:00",
+        "sha256": "980174bee4d5b09a4b3f50f43762c64aede849a11e4584d5205fabf442382e22"
+      },
+      "alternates": [],
+      "note": "Сверить с The Angry GM, what-makes-exploration. Сохранить авторский тон и примеры выбора маршрута."
+    },
+    {
+      "id": "WP-004",
+      "title": "Система опасностей, перевод",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-15.json",
+        "id": 6412,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/sistema-opasnostej-perevod/",
+        "date": "2022-12-18T01:53:14+02:00",
+        "sha256": "b0ab8328f3a51bb1e61c4f9b1542206acb6d0e091ab9f725154324232641967f"
+      },
+      "alternates": [],
+      "note": "Сохранить версию Hazard System 0.2, раздельные таблицы ходов, проверить PDF. Не подменять версией 0.3."
+    },
+    {
+      "id": "WP-005",
+      "title": "«Ну кто так рисует!» — про Живую карту и заселение нехоженых земель",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 13,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5301,
+        "url": "https://cyborgsandmages.wordpress.com/2020/02/17/nu-kto-tak-risuet-pro-zhivuyu-kartu-i/",
+        "date": "2020-02-17T13:15:35+02:00",
+        "sha256": "213b1103bdde1ed0ddac02f5dde212ec271237406c6e8e793e1f1a544bc8187b"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+          "id": 5302,
+          "url": "https://cyborgsandmages.wordpress.com/2020/02/17/nu-kto-tak-risuet-pro-zhivuyu-kartu-i-2/",
+          "date": "2020-02-17T13:15:35+02:00",
+          "sha256": "7cec2c2acfb784cd155f26c29c274c0012dfce4a6a4c70432a7012cdf81e26bd"
+        }
+      ],
+      "note": "Проверить источник Stormtower, все этапы на картах, легенду и летопись. Сравнить два экземпляра."
+    },
+    {
+      "id": "WP-006",
+      "title": "#ВсякаяВсячина — События для королевства (случайная генерация и сюжетные структуры)",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 5,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4367,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury/",
+        "date": "2022-07-18T03:53:10+03:00",
+        "sha256": "e249483cd46dff45fa21d825850c009349ee574ce4c179bd018f982556ae4f6b"
+      },
+      "alternates": [],
+      "note": "Раскодировать HTML, сверить диапазоны бросков и продолжение примера с извержением вулкана."
+    },
+    {
+      "id": "WP-007",
+      "title": "Как перестать бояться и полюбить старые модули",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 8,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-15.json",
+        "id": 6408,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/17/kak-perestat-boyatsya-i-polyubit-starye-moduli/",
+        "date": "2022-12-17T21:53:21+02:00",
+        "sha256": "089db7c63203091413ca19a2499cb163465725dba508a6ba03488711669faf67"
+      },
+      "alternates": [],
+      "note": "Сохранить предупреждение о спойлерах и сопоставить каждую карту с разбором соответствующего модуля."
+    },
+    {
+      "id": "WP-008",
+      "title": "Пять видов сюжета",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2556,
+        "url": "https://adventurersleague.wordpress.com/2019/03/25/%d0%bf%d1%8f%d1%82%d1%8c-%d0%b2%d0%b8%d0%b4%d0%be%d0%b2-%d1%81%d1%8e%d0%b6%d0%b5%d1%82%d0%b0/",
+        "date": "2019-03-25T21:38:58+02:00",
+        "sha256": "fdc70f8cf0f2340ee8da36e619a63368b0b3618bb3f06408fcb6713409d12cb2"
+      },
+      "alternates": [],
+      "note": "Проверить пять типов сюжета и атрибуцию Brandes Stoddard."
+    },
+    {
+      "id": "WP-009",
+      "title": "Проведение групповых сцен отыгрыша – Как разрешение от легенды НРИ заставило меня перестать разговаривать с самим собой",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2254,
+        "url": "https://adventurersleague.wordpress.com/2019/02/26/%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b3%d1%80%d1%83%d0%bf%d0%bf%d0%be%d0%b2%d1%8b%d1%85-%d1%81%d1%86%d0%b5%d0%bd-%d0%be%d1%82%d1%8b%d0%b3%d1%80%d1%8b%d1%88%d0%b0/",
+        "date": "2019-02-26T05:16:45+02:00",
+        "sha256": "30626b22a08aa0e53b0d6c56582b1f50c4b0b9c90642bba99f32db24125bdffb"
+      },
+      "alternates": [],
+      "note": "Сохранить примеры диалогов, уточнить русский заголовок и источник David Hartlage."
+    },
+    {
+      "id": "WP-010",
+      "title": "Налоги, дань и пошлины",
+      "group": "Инструменты мастера",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6215,
+        "url": "https://cyborgsandmages.wordpress.com/2022/10/11/nalogi-dan-i-poshliny/",
+        "date": "2022-10-11T17:12:37+03:00",
+        "sha256": "e68e848d620171a8c6f474647b0c05ad0d11e3076bdb508c65263efeda28b642"
+      },
+      "alternates": [],
+      "note": "Сохранить исторические примеры и имя переводчика Евгения Вислоухова."
+    },
+    {
+      "id": "WP-011",
+      "title": "Импилтур, Забытое Королевство",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 9,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5229,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/09/impiltur/",
+        "date": "2019-06-09T04:22:01+03:00",
+        "sha256": "7328573d96078f6f1d7753b83dab19a602194b6f976c77e08bed0963e08440eb"
+      },
+      "alternates": [],
+      "note": "Dragon №346. Сверить карту, подписи, хронологию и все авторские кредиты. Связать с WP-012."
+    },
+    {
+      "id": "WP-012",
+      "title": "Мечи Импилтура",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5226,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/17/swords-of-impiltur/",
+        "date": "2019-06-17T23:52:36+03:00",
+        "sha256": "25f7b175c3c0d507c152b8db1990ff907fb107833f71a50aeed0b90f1cfa7695"
+      },
+      "alternates": [],
+      "note": "Сверить легенды и имена пяти реликвий по WP-011. Сохранить редакцию игровых параметров."
+    },
+    {
+      "id": "WP-013",
+      "title": "Небесные тела и созвездия «Забытых Королевств»",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 17,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2170,
+        "url": "https://adventurersleague.wordpress.com/2018/12/01/%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d0%b5-%d1%82%d0%b5%d0%bb%d0%b0-%d0%b8-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d1%8f-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be/",
+        "date": "2018-12-01T09:19:51+02:00",
+        "sha256": "1fd3d669b38d38713f4be3fed6f6710bd2103f14f339f81afc842e243dac241b"
+      },
+      "alternates": [],
+      "note": "Убрать задвоенные буквы заголовков, сверить схемы с названиями созвездий. Проверить все внешние картинки."
+    },
+    {
+      "id": "WP-014",
+      "title": "Закон и Порядок в Глубоководье",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6216,
+        "url": "https://cyborgsandmages.wordpress.com/2022/10/11/zakon-i-poryadok-v-glubokovode/",
+        "date": "2022-10-11T17:21:04+03:00",
+        "sha256": "1f18004979607b2ac2299b52419deae6406baca690282652662be04677d87869"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+          "id": 5232,
+          "url": "https://cyborgsandmages.wordpress.com/2019/06/09/law-and-order-in-waterdeep/",
+          "date": "2019-06-09T04:11:11+03:00",
+          "sha256": "e1da6b41a20c536d2832130979fe5dd9f1afb7d33afd6ff4eb9a0365d5c78b8f"
+        }
+      ],
+      "note": "Сохранить эпоху AD&D, коды наказаний и легенду. Отличать от более поздних реформ стражи. Сравнить две копии."
+    },
+    {
+      "id": "WP-015",
+      "title": "Бытие дварфа",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4059,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%b1%d1%8b%d1%82%d0%b8%d0%b5-%d0%b4%d0%b2%d0%b0%d1%80%d1%84%d0%b0/",
+        "date": "2022-07-08T00:33:49+03:00",
+        "sha256": "b41d237a18fc923ed951b616d31051b142cbf983291aebed600be9d41eab0210"
+      },
+      "alternates": [],
+      "note": "Проверить источник, авторство и культуру дварфов в контексте Королевств. Сверить названия кланов."
+    },
+    {
+      "id": "WP-016",
+      "title": "[Перевод] Эд Гринвуд: Как вернуть благоговение перед магией",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3974,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d1%8d%d0%b4-%d0%b3%d1%80%d0%b8%d0%bd%d0%b2%d1%83%d0%b4-%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%80%d0%bd%d1%83%d1%82%d1%8c-%d0%b1%d0%bb%d0%b0%d0%b3%d0%be%d0%b3/",
+        "date": "2022-07-03T15:18:13+03:00",
+        "sha256": "99dd889e2c9368bd781497201971e5f62c56fa2d0f740d5ce19ddd73f815f21c"
+      },
+      "alternates": [],
+      "note": "Проверить, нет ли нового перевода Эда Гринвуда. Сохранить кредит Станислава Иванова. Уточнить категорию по содержанию."
+    },
+    {
+      "id": "WP-017",
+      "title": "Как выглядит рабочая неделя в «Забытых Королевствах»?",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-2.json",
+        "id": 2074,
+        "url": "https://adventurersleague.wordpress.com/2018/10/30/%d0%ba%d0%b0%d0%ba-%d0%b2%d1%8b%d0%b3%d0%bb%d1%8f%d0%b4%d0%b8%d1%82-%d1%80%d0%b0%d0%b1%d0%be%d1%87%d0%b0%d1%8f-%d0%bd%d0%b5%d0%b4%d0%b5%d0%bb%d1%8f-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b/",
+        "date": "2018-10-30T05:40:05+02:00",
+        "sha256": "2421a1d3a82c9fc92a007eb39df3d85130e2b396266f5649472036e391bd9797"
+      },
+      "alternates": [],
+      "note": "Сверить продолжительность недели, рабочие дни и исключения. Связать с WP-018."
+    },
+    {
+      "id": "WP-018",
+      "title": "Часы в «Забытых Королевствах»",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2147,
+        "url": "https://adventurersleague.wordpress.com/2018/11/24/%d1%87%d0%b0%d1%81%d1%8b-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2%d0%b0%d1%85/",
+        "date": "2018-11-24T16:21:48+02:00",
+        "sha256": "5087771a109bdac36f283f55d08322928b16e13b3c4cb931132829b058f00667"
+      },
+      "alternates": [],
+      "note": "Различать обозначения времени и устройства. Проверить и сохранить иллюстрацию."
+    },
+    {
+      "id": "WP-019",
+      "title": "Разборки благородных семейств в Глубоководье",
+      "group": "Забытые Королевства",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5336,
+        "url": "https://cyborgsandmages.wordpress.com/2020/02/04/razborki-blagorodnyh-semejstv-v-glub/",
+        "date": "2020-02-04T05:03:24+02:00",
+        "sha256": "0b2b8d1cff5c8ea1b60929f92866a25371f055969c0737d2dd8767935970efdb"
+      },
+      "alternates": [],
+      "note": "Проверить имена семей и героев, связь с другими материалами о Глубоководье."
+    },
+    {
+      "id": "WP-020",
+      "title": "Системный разбор: WORLDS WITHOUT NUMBER и пятая редакция D&D",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-5.json",
+        "id": 3572,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/10/worlds-without-number-and-dnd-5e/",
+        "date": "2022-06-10T20:23:25+03:00",
+        "sha256": "39a3ccfa89b01be1bf05d1c10f5219515bb2bf6536cecb5a8d4c49c452124c94"
+      },
+      "alternates": [],
+      "note": "Обзор Aaron Marks, перевод Станислава Иванова. Отделить обзор от собственно правил WWN. Проверить английские вставки."
+    },
+    {
+      "id": "WP-021",
+      "title": "WWN – Использование тегов",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4893,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-ispolzovanie-tegov/",
+        "date": "2022-07-24T20:07:30+03:00",
+        "sha256": "7a7c50b709ee99b595ecc9345cf15bc5171359a8a799006e915f648467810d51"
+      },
+      "alternates": [],
+      "note": "Введение в метод тегов WWN. Согласовать наименования пяти элементов во всех таблицах."
+    },
+    {
+      "id": "WP-022",
+      "title": "WWN — Сообщества",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4892,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-soobshhestva/",
+        "date": "2022-07-24T20:05:52+03:00",
+        "sha256": "a383e8e4db856df5f7ed07711c133d2db12e37b08cbe9c80901c7b5ac166d1d9"
+      },
+      "alternates": [],
+      "note": "Восстановить таблицы поселений, проверить границы строк и соответствие броскам."
+    },
+    {
+      "id": "WP-023",
+      "title": "WWN – Теги сообществ",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4894,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-tegi-soobshhestv/",
+        "date": "2022-07-24T20:09:17+03:00",
+        "sha256": "0c011cc580e703ea1ffba241e2e56a13ab3735b2c8033ecef79736dfb20cda31"
+      },
+      "alternates": [],
+      "note": "Сохранить полный набор тегов сообществ, все примеры и расшифровки."
+    },
+    {
+      "id": "WP-024",
+      "title": "WWN — Дикая природа",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4895,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-dikaya-priroda/",
+        "date": "2022-07-24T20:14:21+03:00",
+        "sha256": "425fbe56ba78df2e25d2d44e82bf4eac61c9feefe667f8fe00c7d4e4de0c90a4"
+      },
+      "alternates": [],
+      "note": "Проверить логику таблиц дикой местности и числа на костях."
+    },
+    {
+      "id": "WP-025",
+      "title": "WWN — Размещение руин и точек интереса",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4891,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-razmeshhenie-ruin-i-tochek-interesa/",
+        "date": "2022-07-24T17:11:47+03:00",
+        "sha256": "a31668956895424ccf800c123929432b8b89ea68ffe4dfb06231da81c39251be"
+      },
+      "alternates": [],
+      "note": "Сверить размещение точек интереса и инструкции для повторных бросков."
+    },
+    {
+      "id": "WP-026",
+      "title": "WWN — Руины",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4901,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-ruiny/",
+        "date": "2022-07-24T20:29:18+03:00",
+        "sha256": "1dd55fc2ddeca01582867efdec69854bc99af8d90e885524bd1a62fb81c4e60e"
+      },
+      "alternates": [],
+      "note": "Сохранить типы руин, таблицы и содержательное изображение при наличии."
+    },
+    {
+      "id": "WP-027",
+      "title": "WWN — Теги руин",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4896,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-tegi-ruin/",
+        "date": "2022-07-24T20:15:09+03:00",
+        "sha256": "565fa14c81708d60995c5225fdb0666ecdbfc29622c41c2b9b34669c56bd7928"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+          "id": 4897,
+          "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-tegi-ruin-2/",
+          "date": "2022-07-24T20:15:19+03:00",
+          "sha256": "870195f9c16507e25e1f972fd7b21d3cf1b785ef4a2a8fed6146d814473067a2"
+        }
+      ],
+      "note": "Сравнить оба экземпляра. Сохранить все варианты тегов и примеры в одной публикации."
+    },
+    {
+      "id": "WP-028",
+      "title": "WWN — Элиты",
+      "group": "Worlds Without Number",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4898,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/wwn-elity/",
+        "date": "2022-07-24T20:19:32+03:00",
+        "sha256": "63c8d7ad4aec95def275402e5a93bd646d18624e9af1a3ef0b8e1d0cb26af67f"
+      },
+      "alternates": [],
+      "note": "Сверить придворные группы, таблицы и примеры. Проверить изображение."
+    },
+    {
+      "id": "WP-029",
+      "title": "Медицина на Фаэруне",
+      "group": "Фаэрун",
+      "language": "mixed",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5472,
+        "url": "https://cyborgsandmages.wordpress.com/2018/03/13/mediczina-na-faerune/",
+        "date": "2018-03-13T18:35:46+02:00",
+        "sha256": "037fe706a1f9a9ef0036eb55ba614a7d9023fc21fce9677efdd0e46ed5d49f94"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 897,
+          "url": "https://adventurersleague.wordpress.com/2018/03/13/%d0%bc%d0%b5%d0%b4%d0%b8%d1%86%d0%b8%d0%bd%d0%b0-%d0%bd%d0%b0-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd%d0%b5/",
+          "date": "2018-03-13T18:35:46+02:00",
+          "sha256": "6daa08d3f0ad842ebb05a09cc69d3bacffabb5f66acf885f08abe0ab755a426d"
+        }
+      ],
+      "note": "Русское начало и английское продолжение. Установить границу перевода, не повторять абзацы, сверить исходные названия."
+    },
+    {
+      "id": "WP-030",
+      "title": "Храмы в Забытых Королевствах",
+      "group": "Фаэрун",
+      "language": "en",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5177,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/19/hramy-v-zabytyh-korolevstvah/",
+        "date": "2018-07-19T22:14:16+03:00",
+        "sha256": "1b0aadd92a48c3306aafe6358e2920999c1e63b8ba8d02a840717a45bef0272f"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1549,
+          "url": "https://adventurersleague.wordpress.com/2018/07/19/%d1%85%d1%80%d0%b0%d0%bc%d1%8b-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2%d0%b0%d1%85/",
+          "date": "2018-07-19T22:14:16+03:00",
+          "sha256": "2d59e867f25f6b602e4679383f33b118252edf20b19674bfd15ab1479de96ce6"
+        }
+      ],
+      "note": "Английский перечень. Сохранить группировку по божествам и места храмов. Проверить каждое имя и количество строк."
+    },
+    {
+      "id": "WP-031",
+      "title": "Элдрет Велуутра",
+      "group": "Фаэрун",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/page-1.json",
+        "id": 4117,
+        "url": "https://cyborgsandmages.wordpress.com/eldret-veluutra/",
+        "date": "2016-04-06T06:07:26+03:00",
+        "sha256": "a6fa6f2f181c51806564ce1b19c2e92b6a48ebf003ee1b918fc74d326df13a52"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/page-1.json",
+          "id": 379,
+          "url": "https://adventurersleague.wordpress.com/%d1%8d%d0%bb%d0%b4%d1%80%d0%b5%d1%82-%d0%b2%d0%b5%d0%bb%d1%83%d1%83%d1%82%d1%80%d0%b0/",
+          "date": "2016-04-06T05:07:26+03:00",
+          "sha256": "c4aaac92e77de639fad46db033489985d27bc69a5d4568073c2541b86514c0bb"
+        }
+      ],
+      "note": "Сопоставить страницу с копией Лиги. Проверить название организации, ранги и примеры персонажей."
+    },
+    {
+      "id": "WP-032",
+      "title": "Обзор Врат Балдура",
+      "group": "Врата Балдура",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 6,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5234,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/31/obzor-vrat-baldura/",
+        "date": "2019-05-31T03:19:58+03:00",
+        "sha256": "cf7dc88de03fc494625388b4255493ea2e0c52d5d2d2478498a5f20914d77612"
+      },
+      "alternates": [],
+      "note": "Вводный обзор города. Отличать от хронологии и описаний районов, сверить карты."
+    },
+    {
+      "id": "WP-033",
+      "title": "История Врат Балдура",
+      "group": "Врата Балдура",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 6,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5236,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/31/history-of-baldurs-gate/",
+        "date": "2019-05-31T01:35:41+03:00",
+        "sha256": "8e21aff448166da91f7800a1affcdeb809d19d3146a508d3cae1faa0f2ad28f6"
+      },
+      "alternates": [],
+      "note": "Сверить хронологию и исторические названия с WP-032 и WP-034."
+    },
+    {
+      "id": "WP-034",
+      "title": "Верхний и Нижний Города Балдура",
+      "group": "Врата Балдура",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 14,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5228,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/09/upper-and-lower-city-of-baldurs-gate/",
+        "date": "2019-06-09T05:09:10+03:00",
+        "sha256": "b94ae9d8924dfa6444054e3c735c3556e06dfb4a96b28f22395437cdf5b0012c"
+      },
+      "alternates": [],
+      "note": "Проверить черновые пометы, найти атрибуцию переводчиков, проверить обе части города и все подписи."
+    },
+    {
+      "id": "WP-035",
+      "title": "Внешний Город Врат Балдура",
+      "group": "Врата Балдура",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 9,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5235,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/31/baldurs-gate-outer-city/",
+        "date": "2019-05-31T02:51:06+03:00",
+        "sha256": "cba8aad07a06db27d6e5824555fad71dd2f2e64312de8028003a2a8850a4c66b"
+      },
+      "alternates": [],
+      "note": "Сопоставить названия кварталов и карт с WP-034. Сохранить отдельную статью о Внешнем городе."
+    },
+    {
+      "id": "WP-036",
+      "title": "Врата Балдура в Путеводителе Воло по Побережью Меча",
+      "group": "Врата Балдура",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5233,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/09/baldurs-gate-in-volo-guide-to-sword-coast/",
+        "date": "2019-06-09T04:06:34+03:00",
+        "sha256": "bda9759ad5e8c63cc9c1290145ae5f5e0e8cb5d1e23273726aea25220597d2fa"
+      },
+      "alternates": [],
+      "note": "Сохранить голос Воло, комментарии и оценки. Разграничить эпоху путеводителя и более поздние материалы."
+    },
+    {
+      "id": "WP-037",
+      "title": "THE CITY OF DANGER: RECONSTRUCTION",
+      "group": "Лунное море и Тэй",
+      "language": "en",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5034,
+        "url": "https://cyborgsandmages.wordpress.com/2018/04/01/the-city-of-danger-reconstruction/",
+        "date": "2018-04-01T12:08:44+03:00",
+        "sha256": "19942ec7a833d59c508053a2873b365800a1fb9bdc860c720cf96bb15b8824cf"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 979,
+          "url": "https://adventurersleague.wordpress.com/2018/04/01/the-city-of-danger-reconstruction/",
+          "date": "2018-04-01T12:08:44+03:00",
+          "sha256": "b8f82870a32b1f8ece72688e8ca2682b2436e0f7a43b39f938efe040fe40660f"
+        }
+      ],
+      "note": "Восстановление Мулмастера после катастрофы. Сверить карту и не дублировать имеющуюся статью о городе."
+    },
+    {
+      "id": "WP-038",
+      "title": "PERSONALITIES: WHO YOU NEED TO KNOW, AND WHO YOU HAVE TO KNOW",
+      "group": "Лунное море и Тэй",
+      "language": "en",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5033,
+        "url": "https://cyborgsandmages.wordpress.com/2018/04/01/personalities-who-you-need-to-know-and-who-you-have-to-know/",
+        "date": "2018-04-01T12:11:09+03:00",
+        "sha256": "6be8a6bb436cf20aeb3e78ed4606bea03160a5e97dfead5fc2a95e99f8ddace0"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 981,
+          "url": "https://adventurersleague.wordpress.com/2018/04/01/personalities-who-you-need-to-know-and-who-you-have-to-know/",
+          "date": "2018-04-01T12:11:09+03:00",
+          "sha256": "f523fadf17aa4adba772ccff709a2ab945773e4d82cc94b0bc8cfdc2c669214a"
+        }
+      ],
+      "note": "Сверить городские фракции, должности и имена с WP-037. Выделить письмо администрации, если это часть материала."
+    },
+    {
+      "id": "WP-039",
+      "title": "The Arcane Edict in Mulmaster",
+      "group": "Лунное море и Тэй",
+      "language": "en",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5038,
+        "url": "https://cyborgsandmages.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster/",
+        "date": "2018-04-01T11:56:17+03:00",
+        "sha256": "ba8325daac37d082b9b3b1f7342de86b26aaeb6dd1b14c29214e74168037c9cb"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 962,
+          "url": "https://adventurersleague.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster/",
+          "date": "2018-04-01T11:56:17+03:00",
+          "sha256": "30f877e7a6ed26c1034fe9f65ad6eeb13b8e109489697d7f0212e802de7ee47d"
+        }
+      ],
+      "note": "Сопоставить указ с уже опубликованными правилами Братства Плащей. Сохранить различия между лором и правилами Лиги."
+    },
+    {
+      "id": "WP-040",
+      "title": "Mulmaster and the East (13xx DR)",
+      "group": "Лунное море и Тэй",
+      "language": "en",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5036,
+        "url": "https://cyborgsandmages.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr/",
+        "date": "2018-04-01T12:01:31+03:00",
+        "sha256": "2adaf2b5729f2846b3ae850b6680df34fd2fb2a6246d82f39d56ad6a111b43ed"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 967,
+          "url": "https://adventurersleague.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr/",
+          "date": "2018-04-01T12:01:31+03:00",
+          "sha256": "e670a4634148cf19fac57f1861775f448906e9aadea1ccf82f5a2340db01e634"
+        }
+      ],
+      "note": "Сохранить исторический период 13xx DR и карты, отделить от более позднего Мулмастера."
+    },
+    {
+      "id": "WP-041",
+      "title": "Текущее Состояние Хиллсфара",
+      "group": "Лунное море и Тэй",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5418,
+        "url": "https://cyborgsandmages.wordpress.com/2018/08/18/tekushhee-sostoyanie-hillsfara/",
+        "date": "2018-08-18T18:20:57+03:00",
+        "sha256": "feff7594c2a866399ed9f3d43dbd90bbf26c6b88dfb50caed20cb28df28d55f5"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 2017,
+          "url": "https://adventurersleague.wordpress.com/2018/08/18/%d1%82%d0%b5%d0%ba%d1%83%d1%89%d0%b5%d0%b5-%d1%81%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%b8%d0%b5-%d1%85%d0%b8%d0%bb%d0%bb%d1%81%d1%84%d0%b0%d1%80%d0%b0/",
+          "date": "2018-08-18T18:20:57+03:00",
+          "sha256": "3e0c22f8344ed29f168b4c2d2693eabffc8dd9b6389aa10ae09d2932bb6db1cd"
+        }
+      ],
+      "note": "Сравнить с существующим hillsfar.mdx, установить период и самостоятельность текста."
+    },
+    {
+      "id": "WP-042",
+      "title": "Thayan Resurrection (eng)",
+      "group": "Лунное море и Тэй",
+      "language": "en",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5515,
+        "url": "https://cyborgsandmages.wordpress.com/2018/04/23/thayan-resurrection-eng/",
+        "date": "2018-04-23T01:53:46+03:00",
+        "sha256": "8da5b57f77d9d29108ac40eb6372500b5d9d49447ab694b59e4f70e71b47df0f"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 1040,
+          "url": "https://adventurersleague.wordpress.com/2018/04/23/thayan-resurrection-eng/",
+          "date": "2018-04-23T01:53:46+03:00",
+          "sha256": "6db10a40949202d7f097f290a13018fc28611b8613d125c8a118872f4ef59652"
+        }
+      ],
+      "note": "Проверить источник Thayan Resurrection и имена собственные, отделить сюжет от служебного текста Лиги."
+    },
+    {
+      "id": "WP-043",
+      "title": "Обычный средневековый город",
+      "group": "Мир и персонажи",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4063,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%be%d0%b1%d1%8b%d1%87%d0%bd%d1%8b%d0%b9-%d1%81%d1%80%d0%b5%d0%b4%d0%bd%d0%b5%d0%b2%d0%b5%d0%ba%d0%be%d0%b2%d1%8b%d0%b9-%d0%b3%d0%be%d1%80%d0%be%d0%b4/",
+        "date": "2022-07-08T01:58:59+03:00",
+        "sha256": "7527eb93ef025edfc8d097061047f895495d182eb647451e021aba4e4aafaed8"
+      },
+      "alternates": [],
+      "note": "Найти первоисточник, сохранить конкретные примеры городского быта."
+    },
+    {
+      "id": "WP-044",
+      "title": "Заметки о рационах: сколько ест авантюрист?",
+      "group": "Мир и персонажи",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 4,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3934,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/24/%d0%97%d0%b0%d0%bc%d0%b5%d1%82%d0%ba%d0%b8-%d0%be-%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%b0%d1%85-%d1%81%d0%ba%d0%be%d0%bb%d1%8c%d0%ba%d0%be-%d0%b5%d1%81%d1%82-%d0%b0%d0%b2%d0%b0%d0%bd%d1%82%d1%8e/",
+        "date": "2022-06-24T09:33:14+03:00",
+        "sha256": "7a17d27e15be8cbcb4b77d971b6da0e0304cfc051e0cbf002ba8c996bb56a051"
+      },
+      "alternates": [],
+      "note": "Сохранить цитаты, единицы измерения и расчёты, проверить таблицы и иллюстрации."
+    },
+    {
+      "id": "WP-045",
+      "title": "Что нужно знать о ловушках",
+      "group": "Мир и персонажи",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4072,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d1%87%d1%82%d0%be-%d0%bd%d1%83%d0%b6%d0%bd%d0%be-%d0%b7%d0%bd%d0%b0%d1%82%d1%8c-%d0%be-%d0%bb%d0%be%d0%b2%d1%83%d1%88%d0%ba%d0%b0%d1%85/",
+        "date": "2022-07-08T05:28:08+03:00",
+        "sha256": "c3fdff8cc02a0a18995572c2695b3a404855ffe9f9d80898871f83a6cd66cd47"
+      },
+      "alternates": [],
+      "note": "Сохранить структуру разбора и ссылки на источники. Уточнить авторство и характер публикации."
+    },
+    {
+      "id": "WP-046",
+      "title": "Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов",
+      "group": "Мир и персонажи",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4934,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/17/kak-sozdat-i-otygrat-zhivogo-i-zapomi/",
+        "date": "2019-05-17T14:05:44+03:00",
+        "sha256": "e63ff9fb240712b7309c328821c08f118c5dc7781bfeee8ac0b440338181a37b"
+      },
+      "alternates": [],
+      "note": "Сохранить авторскую интонацию, все десять принципов и примеры, сверить первичную публикацию."
+    },
+    {
+      "id": "WP-047",
+      "title": "Монстры. Подлые тактики.",
+      "group": "Мир и персонажи",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2510,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%bc%d0%be%d0%bd%d1%81%d1%82%d1%80%d1%8b-%d0%bf%d0%be%d0%b4%d0%bb%d1%8b%d0%b5-%d1%82%d0%b0%d0%ba%d1%82%d0%b8%d0%ba%d0%b8/",
+        "date": "2019-03-21T23:35:11+02:00",
+        "sha256": "28c3f281ad67cb04bc5f842e424667de4449b6b0735a7fa628d9288e534140f3"
+      },
+      "alternates": [],
+      "note": "Проверить авторство и исходный язык, сохранить примеры поведения существ и редакцию правил."
+    },
+    {
+      "id": "WP-048",
+      "title": "Горящий Поток (Flowfire) — Девять интригующих столкновений для странствующих в Потоке",
+      "group": "Spelljammer",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4918,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/goryashhij-potok-flowfire-devyat-intriguyushhih-stolknovenij-dlya-stranstvuyushhih-v-potoke/",
+        "date": "2022-07-25T04:59:40+03:00",
+        "sha256": "39d88e7eab32781c0c7d5a1494ddf9d3ec57defa480d968911ccc77557f3ddc6"
+      },
+      "alternates": [],
+      "note": "Spelljammer, Dungeon №39. Проверить атрибуцию, все девять сцен, карты и таблицы по первоисточнику."
+    },
+    {
+      "id": "WP-049",
+      "title": "Экология: Ксиксчил",
+      "group": "Spelljammer",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5831,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/ekologiya-ksikschil/",
+        "date": "2022-08-07T19:24:37+03:00",
+        "sha256": "aecf4afd9e5637ea00b844bb43cdd5aef8cfbc1471541173949e681ccba22bcd"
+      },
+      "alternates": [],
+      "note": "Сопоставить название вида и термины Spelljammer с WP-048 и WP-050, проверить первоисточник."
+    },
+    {
+      "id": "WP-050",
+      "title": "Экология неоги",
+      "group": "Spelljammer",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5890,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/22/ekologiya-neogi/",
+        "date": "2022-08-22T09:42:27+03:00",
+        "sha256": "c0fba75866f07d68995e41a1b41195e3124f5cb63fe22d386a8167d27a0e79c7"
+      },
+      "alternates": [],
+      "note": "Сопоставить лор неоги с источником своей редакции, сохранить структуру описания и переводческие кредиты."
+    }
+  ]
+}
