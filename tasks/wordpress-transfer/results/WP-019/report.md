@@ -1,13 +1,13 @@
 # WP-019 · Вражда знатных домов Вотердипа
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5336](https://cyborgsandmages.wordpress.com/2020/02/04/razborki-blagorodnyh-semejstv-v-glub/) от 2020-02-04T05:03:24+02:00. SHA-256 HTML проверен.
 - [While there are doubtless many petty rivalries and grudges between noble houses in Waterdeep, are there any that are truly epic?](https://www.sageadvice.eu/while-there-are-doubtless-many-petty-rivalries-and-grudges-between-noble-houses-in-waterdeep-are-there-any-that-are-truly-epic) — Ed Greenwood.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/waterdeep-noble-feuds) · src/content/posts/forgotten-realms/waterdeep-noble-feuds.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/waterdeep-noble-feuds) · src/content/posts/forgotten-realms/waterdeep-noble-feuds.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Забытые Королевства, Глубоководье, D&D 5e, Политика и власть, Организации, История сеттингов, Культура и обычаи.
-- Дата в MDX 2026-12-14T15:01:07+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:41:52+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Эпоха пятой редакции указана в самом вопросе. Выбраны город, мир, история, обычаи и отношения знатных домов. Отдельных тегов семей нет.
 - **Ссылки и приложения** — [Старый адрес](https://cyborgsandmages.com/2020/02/razborki-blagorodnyh-semejstv-v-glub/) вернул 404, оболочка репоста исключена. Внутренняя ссылка на № 43 проверена. Вложений нет.
 - **Иллюстрации** — В выгрузке, обеих копиях и беседе нет содержательных изображений и обложки. На Sage Advice в тексте только кнопка Pinterest.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -30,3 +30,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

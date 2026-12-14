@@ -1,13 +1,13 @@
 # WP-035 · Внешний город Врат Балдура
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5235](https://cyborgsandmages.wordpress.com/2019/05/31/baldurs-gate-outer-city/) от 2019-05-31T02:51:06+03:00. SHA-256 HTML проверен.
 - [Outer City · Little Calimshan · Wyrm’s Crossing and Wyrm’s Rock](https://cyborgsandmages.wordpress.com/2019/05/31/baldurs-gate-outer-city) — Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-outer-city) · src/content/posts/forgotten-realms/baldurs-gate-outer-city.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-outer-city) · src/content/posts/forgotten-realms/baldurs-gate-outer-city.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Забытые Королевства, Врата Балдура, Город, Карты, Культура и обычаи, Торговля и ремесло, Организации, Политика и власть.
-- Дата в MDX 2026-12-14T16:56:34+02:00. Обложка — ~assets/covers/baldurs-gate-outer-city.jpg.
+- Дата в MDX 2026-12-14T18:45:48+02:00. Обложка — ~assets/covers/baldurs-gate-outer-city.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Устройство города, его общины, Гильдия и власть, ремёсла и карты. Без системного и авторского тегов.
 - **Ссылки и приложения** — Сверены адреса поста, книги и обратная ссылка. Переходы к Верхнему и Нижнему городу и истории Врат ведут к WP-034 и WP-033. Приложений нет. Только запись в реестр переводов.
 - **Иллюстрации** — Старые адреса и альтернативные размеры недоступны, 404, веб-архив не ответил. Сетевая копия подтверждает девять рисунков, пустой img не содержит адреса. Использованы изображения из местного собрания и книги, совпадение байтов исчезнувших файлов не установлено. Проверены места, размеры, подписи и отдельная обложка с видом переправы.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -40,3 +40,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

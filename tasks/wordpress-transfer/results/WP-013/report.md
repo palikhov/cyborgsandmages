@@ -1,13 +1,13 @@
 # WP-013 · Небесные тела и созвездия «Забытых Королевств»
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №2170](https://adventurersleague.wordpress.com/2018/12/01/%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d0%b5-%d1%82%d0%b5%d0%bb%d0%b0-%d0%b8-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d1%8f-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be/) от 2018-12-01T09:19:51+02:00. SHA-256 HTML проверен.
 - [Forgotten Realms Style Guide. Celestial Bodies, Important Stars, Constellations](https://adventurersleague.wordpress.com/wp-content/uploads/2018/10/1765690-forgotten_realms_style_guide.pdf) — Wizards of the Coast.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/celestial-bodies-and-constellations) · src/content/posts/forgotten-realms/celestial-bodies-and-constellations.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/celestial-bodies-and-constellations) · src/content/posts/forgotten-realms/celestial-bodies-and-constellations.mdx
 - Категория forgotten-realms. Автор — Wizards of the Coast. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Забытые Королевства, Космология, Культура и обычаи, Культы и религия, Селунэ, Ориль, Миростроение.
-- Дата в MDX 2026-12-14T14:31:02+02:00. Обложка — ~assets/covers/celestial-bodies-and-constellations.jpg.
+- Дата в MDX 2026-12-14T18:40:42+02:00. Обложка — ~assets/covers/celestial-bodies-and-constellations.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Восемь канонических тегов. Лунная богиня и Ориль подробно раскрыты в легендах. Единичные упоминания божеств и мест не размечены. Правил конкретной редакции в тексте нет.
 - **Ссылки и приложения** — Исходный PDF служит первоисточником, вложений нет. Локальный реестр получил две содержательные ссылки. Декодированы два перенаправления VK в Windows-1251, обе конечные страницы Википедии ответили 200. Русская архивная копия исключена как источник перевода. Обратных замен нет.
 - **Иллюстрации** — Визуально сверены три иллюстрации и 14 неофициальных схем, 17 JPEG ответили 200, размеры 807 × 470, два по 807 × 454 и 14 по 400 × 400. Проверено равенство исходных байтов с локальными. Сигнатуры на рисунках сохранены без догадок о художниках. У Фонаря четыре яркие звезды по углам, у Глаз дуги на схеме направлены иначе, чем в описании. Подписи передают названия. Оговорка автора предупреждает, что это его интерпретации.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -47,3 +47,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 2. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 2. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 2. Внутренних замен — 0. Старые статьи с заменами — нет.

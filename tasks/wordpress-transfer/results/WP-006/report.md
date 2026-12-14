@@ -1,13 +1,13 @@
 # WP-006 · События в королевстве. От случайных бросков к сюжетным зацепкам
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №4367](https://cyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury/) от 2022-07-18T03:53:10+03:00. SHA-256 HTML проверен.
 - [События для королевства (случайная генерация и сюжетные структуры)](https://cyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury) — Ed Larmore.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/enrich-your-campaign-with-kingdom-events) · src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/enrich-your-campaign-with-kingdom-events) · src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx
 - Категория translations. Автор — Ed Larmore. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Ed Larmore, Руководство, Кампания, Миростроение, Случайные таблицы, Сюжетные зацепки.
-- Дата в MDX 2026-12-14T15:36:17+02:00. Обложка — ~assets/covers/enrich-your-campaign-with-kingdom-events.jpg.
+- Дата в MDX 2026-12-14T18:39:27+02:00. Обложка — ~assets/covers/enrich-your-campaign-with-kingdom-events.jpg.
 
 ## Сверка
 
@@ -18,10 +18,10 @@
 - **Повторная проверка** — Сверены все 178 границ с оригиналом, уточнено согласование слова «рождение», разделены версии местных жителей и причины событий.
 - **Оформление** — Просмотрены 4 страницы локальной отрисовки сезонных таблиц (48, 46, 46, 38 строк) и сетка 3 × 3. После 43 осенью оставлен явный комментарий о пропуске. Сообщение Fontconfig о кэше на результат не повлияло.
 - **Атрибуты** — Ed Larmore, ведущий Eraven и разработчик Scabard, подтверждён [профилем](https://www.scabard.com/pbs/campaign/20460/character/20462). Перевод — Авторство перевода утеряно. Категория translations. Заголовок, описание, дата, подпись, категория, переводчик, обложка и адрес доступного текста проверены.
-- **Теги** — Эд Лармор зарегистрирован в копии как Ed Larmore. Руководство по созданию сюжетных зацепок для кампании с сезонными таблицами. Система не задана.
+- **Теги** — Эд Лармор зарегистрирован в копии как Ed Larmore. Руководство по созданию сюжетных зацепок для кампании с сезонными таблицами. Система не задана. В текущем справочнике добавлено соответствие Ed Larmore → Ed Larmore.
 - **Ссылки и приложения** — В рукописи сохранены два старых адреса и ссылки Scabard. Карточка кампании отвечает 403. Вложения отсутствуют.
 - **Иллюстрации** — У старых адресов 404. При повторном поиске в [зеркале](https://archivecyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury/) найдены пять JPEG. Визуально сверены замок (600 × 388, также обложка) и четыре разных сезонных изображения (600 × 188), все размещены по порядку. Вход в медиатеку больше не требуется.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -40,3 +40,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 5. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 5. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 5. Внутренних замен — 0. Старые статьи с заменами — нет.

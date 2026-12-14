@@ -1,13 +1,13 @@
 # WP-003 · Что делает исследование исследованием?
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №4019](https://cyborgsandmages.wordpress.com/2022/07/05/%d1%87%d1%82%d0%be-%d0%b4%d0%b5%d0%bb%d0%b0%d0%b5%d1%82-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8/) от 2022-07-05T07:38:19+03:00. SHA-256 HTML проверен.
 - [What Makes Exploration Exploration?](https://theangrygm.com/what-makes-exploration) — The Angry GM.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/angrygm-what-makes-exploration) · src/content/posts/translations/angrygm-what-makes-exploration.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/angrygm-what-makes-exploration) · src/content/posts/translations/angrygm-what-makes-exploration.mdx
 - Категория translations. Автор — The Angry GM. Перевод — Авторство перевода утеряно. Доперевод вступления — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, Angry GM, Советы Мастеру, Исследование, Решения игроков, Отыгрыш, Проектирование подземелий, Информация за столом, Дизайн НРИ.
-- Дата в MDX 2026-12-14T12:52:35+02:00. Обложка — ~assets/covers/angrygm-what-makes-exploration.png.
+- Дата в MDX 2026-12-14T18:38:51+02:00. Обложка — ~assets/covers/angrygm-what-makes-exploration.png.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Angry GM зарегистрирован за The Angry GM. Открытие и Самовыражение согласованы со статьёй о видах удовольствия. Темы — цена выбора, информация от Мастера и устройство локации. Нет привязки к одной системе.
 - **Ссылки и приложения** — В копии отдельно добавлена ссылка в src/content/posts/translations/angrygm-index.mdx на месте существующего заголовка. При интеграции сверить актуальную строку. Внешние ссылки на The Power of Editing и Eight Kinds of Fun заменяются внутренними. Ссылка на перевод в VK сохранена как указание происхождения и исключена из реестра соцсетей, переадресация удалена. Приложений нет.
 - **Иллюстрации** — В архивном тексте 0 рисунков. В оригинале найдена схема святилища PNG 800 × 800. Проверены направления, завалы, источник, вход и фонтан. Добавлена русская легенда.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. Точечно обновлено оглавление Злого ГМа.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — src/content/posts/translations/angrygm-what-makes-exploration.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 2. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — src/content/posts/translations/angrygm-what-makes-exploration.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 2. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.

@@ -1,13 +1,13 @@
 # WP-001 · Подземелье как экосистема
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №3644](https://cyborgsandmages.wordpress.com/2022/06/11/dungeon-as-ecosystem/) от 2022-06-11T06:15:28+03:00. SHA-256 HTML проверен.
 - [A Checklist for Designing a Faction's BASE or LAIR - Infrastructure for Goals, Needs, Conflicts.](https://gundobadgames.blogspot.com/2021/12/a-checklist-for-designing-factions-base.html) — Gundobad.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/dungeon-as-ecosystem) · src/content/posts/translations/dungeon-as-ecosystem.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/dungeon-as-ecosystem) · src/content/posts/translations/dungeon-as-ecosystem.mdx
 - Категория translations. Автор — Gundobad. Перевод — Евгений Вислоухов.
 - Теги — Перевод, Gundobad, Советы Мастеру, Проектирование подземелий, Подземелье, Организации, Миростроение, Сюжетные зацепки.
-- Дата в MDX 2026-12-14T12:41:59+02:00. Обложка — ~assets/covers/dungeon-as-ecosystem.jpg.
+- Дата в MDX 2026-12-14T18:36:45+02:00. Обложка — ~assets/covers/dungeon-as-ecosystem.jpg.
 
 ## Сверка
 
@@ -18,10 +18,10 @@
 - **Повторная проверка** — Сверены most disrupt, could и might с вопросом о трёх НИП и вариантами водоснабжения. Проверены пунктуация у сферы аннигиляции, порядок шести вариантов и оговорка о ремонте.
 - **Оформление** — Восстановлены цитата, пропуски в шаблоне, заголовки двух уровней, нумерованные списки и акценты. Таблиц и цикла нет. Разметка проверена по MDX, без браузерного предпросмотра.
 - **Атрибуты** — Проверены title, описание с префиксом и длиной до 400, date со смещением, author, translator, tags и cover. Необязательные поля без источника опущены.
-- **Теги** — В копии добавлено соответствие Gundobad. Основные темы — устройство подземелий, фракции и поводы для конфликтов. Привязки к редакции нет.
+- **Теги** — В копии добавлено соответствие Gundobad. Основные темы — устройство подземелий, фракции и поводы для конфликтов. Привязки к редакции нет. В текущем справочнике добавлено соответствие Gundobad → Gundobad.
 - **Ссылки и приложения** — Ссылки The Wandering Gamist и Order of Battle восстановлены из оригинала. Сохранён адрес русского перевода https://longstoryshort.app/long/dungeon-ecosystem/ . Проверен по поисковой копии, прямой запрос завершался тайм-аутом. Приложений нет. Обратных замен нет.
 - **Иллюстрации** — В тексте иллюстраций нет. Просмотрена карта Epic Isometric из Long Story Short. JPEG 619 × 1100 получен через CDN WordPress. Логотип блога исключён.
-- **Технические проверки** — Пустая подборка select, terms one без замечаний. Оба verify stage, validate, preview, apply и check прошли без ошибок и предупреждений. sourceChecked подтверждён, повторных изменений нет.
+- **Технические проверки** — Пустая подборка select, terms one без замечаний. Оба verify stage, validate, preview, apply и check прошли без ошибок и предупреждений. sourceChecked подтверждён, повторных изменений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -30,3 +30,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 3. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 3. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 3. Внутренних замен — 0. Старые статьи с заменами — нет.

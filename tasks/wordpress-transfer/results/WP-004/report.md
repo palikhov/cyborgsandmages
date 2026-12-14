@@ -1,13 +1,13 @@
 # WP-004 · Система опасностей, версия 0.2
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №6412](https://cyborgsandmages.wordpress.com/2022/12/18/sistema-opasnostej-perevod/) от 2022-12-18T01:53:14+02:00. SHA-256 HTML проверен.
 - [Hazard System v0.2](https://necropraxis.com/2014/12/23/hazard-system-v0-2) — Necropraxis.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/hazard-system-v02) · src/content/posts/translations/hazard-system-v02.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/hazard-system-v02) · src/content/posts/translations/hazard-system-v02.mdx
 - Категория translations. Автор — Necropraxis. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Necropraxis, OSR, Правила, Игровые процедуры, Случайные встречи, Случайные таблицы, Дикая местность, Подземелье, Исследование.
-- Дата в MDX 2026-12-14T13:06:38+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:39:10+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Метод отслеживания времени и ресурсов для OSR. Авторский тег соответствует записи Necropraxis. К версии 0.3 текст не относится.
 - **Ссылки и приложения** — Подтверждены алиасы двух URL. Есть обратная ссылка из papers-pencils-investments-citadels-and-domains.mdx. PDF недоступен. Исходная страница https://necropraxis.com/downloads/ и прямой адрес https://www.necropraxis.com/local/Necropraxis%20Hazard%20System%20v0.2%202014-12-23.pdf дают 404. Dropbox сообщает File Deleted, у Wayback Machine тайм-аут, в том числе при повторе. Ссылка сохранена вместе с указанием релиза на странице версий. Файла и компонента File нет.
 - **Иллюстрации** — В статье, архиве и живой перепечатке нет содержательных иллюстраций. Обложка отсутствует. На странице версий только миниатюры разных документов, в статью не входят.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -30,3 +30,5 @@
 **План в копии** — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx.
 
 **Регистрация в копии** — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx.
+
+**Регистрация в основном дереве** — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx.

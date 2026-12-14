@@ -1,14 +1,14 @@
 # WP-029 · Медицина на Фаэруне
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5472](https://cyborgsandmages.wordpress.com/2018/03/13/mediczina-na-faerune/) от 2018-03-13T18:35:46+02:00. SHA-256 HTML проверен.
 - [WordPress №897](https://adventurersleague.wordpress.com/2018/03/13/%d0%bc%d0%b5%d0%b4%d0%b8%d1%86%d0%b8%d0%bd%d0%b0-%d0%bd%d0%b0-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd%d0%b5/) от 2018-03-13T18:35:46+02:00. SHA-256 HTML проверен.
 - [Medicine in Faerûn, Medical Herbalism · Medicine, Illness and Hygiene, Drugs](https://cyborgsandmages.wordpress.com/2018/03/13/mediczina-na-faerune) — Ed Greenwood, Eric L. Boyd.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/medicine-in-faerun) · src/content/posts/forgotten-realms/medicine-in-faerun.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/medicine-in-faerun) · src/content/posts/forgotten-realms/medicine-in-faerun.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood, Eric L. Boyd. Перевод — Авторство перевода утеряно. Доперевод с английского — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, Забытые Королевства, D&D 3.x, Здоровье и травмы, Алхимия и травничество, Культура и обычаи, Глубоководье, Торговля и ремесло.
-- Дата в MDX 2026-12-14T15:54:36+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:44:39+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — Раздел мира, механика D&D 3.x, здоровье и травничество. Законы Вотердипа рассмотрены подробно, тег Глубоководье. Авторский тег отсутствует.
 - **Ссылки и приложения** — Вместо устаревшей ссылки на сайт в строке оригинала адрес архивной подборки. Вторая версия подтверждена как алиас. Ссылки на оба выпуска «Утраченных преданий» проверены. Вложений у перепечатки нет.
 - **Иллюстрации** — В обеих записях изображений нет. В Power of Faerûn иллюстрация Кева Уокера посвящена другому эпизоду. В текстовой копии второй книги есть подпись к иллюстрации Рэнди Гальегоса. Отдельный подтверждённый файл в открытых материалах найти не удалось, в архивную подборку рисунок не входил.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

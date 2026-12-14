@@ -1,8 +1,8 @@
 {
   "WP-001": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-001/article-54565ecbd5a17a4d7ff15980d1d55ad9ca7992f05c56ea26026ee630aa2ffe5c.json",
     "slug": "dungeon-as-ecosystem",
     "article": "src/content/posts/translations/dungeon-as-ecosystem.mdx",
@@ -11,7 +11,7 @@
     "frontmatter": {
       "title": "Подземелье как экосистема",
       "description": "ПЕРЕВОД - Как продумать базу фракции сверху вниз. Вопросы о воде, продовольствии, верованиях и власти помогут найти поводы для вражды и сотрудничества между обитателями соседних логов.",
-      "date": "2026-12-14T12:41:59+02:00",
+      "date": "2026-12-14T18:36:45+02:00",
       "author": "Gundobad",
       "tags": [
         "Перевод",
@@ -40,7 +40,7 @@
     "recheck": "Сверены most disrupt, could и might с вопросом о трёх НИП и вариантами водоснабжения. Проверены пунктуация у сферы аннигиляции, порядок шести вариантов и оговорка о ремонте.",
     "formatReview": "Восстановлены цитата, пропуски в шаблоне, заголовки двух уровней, нумерованные списки и акценты. Таблиц и цикла нет. Разметка проверена по MDX, без браузерного предпросмотра.",
     "metadata": "Проверены title, описание с префиксом и длиной до 400, date со смещением, author, translator, tags и cover. Необязательные поля без источника опущены.",
-    "tagsReview": "В копии добавлено соответствие Gundobad. Основные темы — устройство подземелий, фракции и поводы для конфликтов. Привязки к редакции нет.",
+    "tagsReview": "В копии добавлено соответствие Gundobad. Основные темы — устройство подземелий, фракции и поводы для конфликтов. Привязки к редакции нет. В текущем справочнике добавлено соответствие Gundobad → Gundobad.",
     "linksReview": "Ссылки The Wandering Gamist и Order of Battle восстановлены из оригинала. Сохранён адрес русского перевода https://longstoryshort.app/long/dungeon-ecosystem/ . Проверен по поисковой копии, прямой запрос завершался тайм-аутом. Приложений нет. Обратных замен нет.",
     "imageReview": "В тексте иллюстраций нет. Просмотрена карта Epic Isometric из Long Story Short. JPEG 619 × 1100 получен через CDN WordPress. Логотип блога исключён.",
     "media": [
@@ -50,13 +50,22 @@
         "src/assets/covers/dungeon-as-ecosystem.jpg (копия загрузчика в public/images/dungeon-as-ecosystem-1.jpg)"
       ]
     ],
-    "technical": "Пустая подборка select, terms one без замечаний. Оба verify stage, validate, preview, apply и check прошли без ошибок и предупреждений. sourceChecked подтверждён, повторных изменений нет.",
-    "missingImages": 0
+    "technical": "Пустая подборка select, terms one без замечаний. Оба verify stage, validate, preview, apply и check прошли без ошибок и предупреждений. sourceChecked подтверждён, повторных изменений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:36:45+02:00",
+    "deferred": []
   },
   "WP-002": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-002/article-b2fec0c385da7d9d195c600c58c13c1cd14fc532b7879b529371b3d32fb47787.json",
     "slug": "kingmaker-condensed",
     "article": "src/content/posts/translations/kingmaker-condensed.mdx",
@@ -65,7 +74,7 @@
     "frontmatter": {
       "title": "Как уместить 600 страниц «Короледела» в трёхстраничный гекскраул",
       "description": "ПЕРЕВОД - Джозеф Манола сокращает кампанию Kingmaker для Pathfinder до одного леса. Карта и ключ к 41 гексу связывают разбойников, ведьм, отшельников и чудовищ общими тайнами и старыми счётами.",
-      "date": "2026-12-14T12:46:53+02:00",
+      "date": "2026-12-14T18:37:02+02:00",
       "author": "Joseph Manola",
       "tags": [
         "Перевод",
@@ -115,13 +124,22 @@
         "src/assets/covers/kingmaker-condensed.png"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:37:02+02:00",
+    "deferred": []
   },
   "WP-003": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-003/article-2dfaae317ff5e608e570d458d23591ca35bcbc5b43e5b3a35736c3bf90c48b80.json",
     "slug": "angrygm-what-makes-exploration",
     "article": "src/content/posts/translations/angrygm-what-makes-exploration.mdx",
@@ -130,7 +148,7 @@
     "frontmatter": {
       "title": "Что делает исследование исследованием?",
       "description": "ПЕРЕВОД - Почему игроки, которые прочесали всё подземелье, могли так ничего и не исследовать? Злой ГМ показывает на примере древнего святилища, как любопытство, ясная цель и риск превращают поворот в боковой проход в настоящий выбор.",
-      "date": "2026-12-14T12:52:35+02:00",
+      "date": "2026-12-14T18:38:51+02:00",
       "author": "The Angry GM",
       "tags": [
         "Перевод",
@@ -178,15 +196,24 @@
         "Пожертвования, исключено вместе с подписью"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. Точечно обновлено оглавление Злого ГМа.",
     "independent": "Сверены части о святилище и повествовании, затем весь готовый текст по английскому снимку. Приняты замечания к объяснению Открытия, обращению на «вы», цитате и термину Expression.",
     "recheck": "Перечитаны исправленные абзацы. Сверены подсказка о простое, два условия выбора, цитата о цели, родство исследования с Открытием и Самовыражением. В исходнике focus — обычный глагол, совпадение не относится к магии.",
-    "missingImages": 0
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:38:51+02:00",
+    "deferred": []
   },
   "WP-004": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-004/article-f69fb869506cd364f9e300023747150e9ddf252cd39649d5bb6daebaf256f46f.json",
     "slug": "hazard-system-v02",
     "article": "src/content/posts/translations/hazard-system-v02.mdx",
@@ -195,7 +222,7 @@
     "frontmatter": {
       "title": "Система опасностей, версия 0.2",
       "description": "ПЕРЕВОД - Как одной шестигранной костью отслеживать время, встречи, освещение и расход припасов. Порядок хода и отдельные таблицы для убежища, дикой местности и подземелья.",
-      "date": "2026-12-14T13:06:38+02:00",
+      "date": "2026-12-14T18:39:10+02:00",
       "author": "Necropraxis",
       "tags": [
         "Перевод",
@@ -228,13 +255,22 @@
     "tagsReview": "Метод отслеживания времени и ресурсов для OSR. Авторский тег соответствует записи Necropraxis. К версии 0.3 текст не относится.",
     "linksReview": "Подтверждены алиасы двух URL. Есть обратная ссылка из papers-pencils-investments-citadels-and-domains.mdx. PDF недоступен. Исходная страница https://necropraxis.com/downloads/ и прямой адрес https://www.necropraxis.com/local/Necropraxis%20Hazard%20System%20v0.2%202014-12-23.pdf дают 404. Dropbox сообщает File Deleted, у Wayback Machine тайм-аут, в том числе при повторе. Ссылка сохранена вместе с указанием релиза на странице версий. Файла и компонента File нет.",
     "imageReview": "В статье, архиве и живой перепечатке нет содержательных иллюстраций. Обложка отсутствует. На странице версий только миниатюры разных документов, в статью не входят.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:39:10+02:00",
+    "deferred": []
   },
   "WP-005": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-005/article-c2a04eb59eb8a409083ce3c296c2af904420d57755d3e8022e25a27f579deefd.json",
     "slug": "living-map",
     "plan": [
@@ -332,7 +368,7 @@
     "frontmatter": {
       "title": "«Ну кто так рисует!» — про Живую карту и заселение нехоженых земель",
       "description": "Александр Фролов шаг за шагом рисует фэнтезийную карту целой страны. Броски костей задают рельеф и расселение народов, а походы, союзы и бедствия превращаются в летопись за 492 года.",
-      "date": "2026-12-14T13:12:32+02:00",
+      "date": "2026-12-14T18:39:25+02:00",
       "author": "Александр «Мэлфис К.» Фролов",
       "tags": [
         "Руководство",
@@ -357,13 +393,18 @@
     "tagsReview": "Русское руководство по рисованию карты, генерации поселений и истории страны. Тег конкретной системы не требуется. Гексосетка сама по себе не означает гекскраул.",
     "imageReview": "Визуально проверены все 13 JPEG от первого тайла до готового плана. На правой границе авторской карты частично обрезана подпись восточной равнины. Рисунок сохранён без правки. Обложкой выбрана последняя карта.",
     "linksReview": "Проверены 11 исходящих адресов. У 9 ответ 200. Третий урок о береговой линии вернул 404, добавлена ссылка на снимок Wayback от 23.11.2016, существование подтверждено API, сам снимок не проверен. Дайсомёт не ответил по HTTP и HTTPS. Исходные адреса сохранены. Файлов для загрузки и обратных замен нет. В реестры переводов изменений нет.",
-    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.",
-    "missingImages": 0
+    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройден verify live без регистрации перевода.",
+    "missingImages": 0,
+    "checks": {
+      "native": true
+    },
+    "liveDate": "2026-12-14T18:39:25+02:00",
+    "deferred": []
   },
   "WP-006": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-006/article-259dcc0ce30584f8bff8c9a63703da3daf57ed60afc1e04897dd1d0118651989.json",
     "slug": "enrich-your-campaign-with-kingdom-events",
     "kind": "translation",
@@ -376,10 +417,10 @@
     "recheck": "Сверены все 178 границ с оригиналом, уточнено согласование слова «рождение», разделены версии местных жителей и причины событий.",
     "independent": "Повторная сверка подтвердила обе цепочки, 178 строк, отсутствие 44 и зимнее 49. Замечания о виновниках и согласовании учтены.",
     "formatReview": "Просмотрены 4 страницы локальной отрисовки сезонных таблиц (48, 46, 46, 38 строк) и сетка 3 × 3. После 43 осенью оставлен явный комментарий о пропуске. Сообщение Fontconfig о кэше на результат не повлияло.",
-    "tagsReview": "Эд Лармор зарегистрирован в копии как Ed Larmore. Руководство по созданию сюжетных зацепок для кампании с сезонными таблицами. Система не задана.",
+    "tagsReview": "Эд Лармор зарегистрирован в копии как Ed Larmore. Руководство по созданию сюжетных зацепок для кампании с сезонными таблицами. Система не задана. В текущем справочнике добавлено соответствие Ed Larmore → Ed Larmore.",
     "imageReview": "У старых адресов 404. При повторном поиске в [зеркале](https://archivecyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury/) найдены пять JPEG. Визуально сверены замок (600 × 388, также обложка) и четыре разных сезонных изображения (600 × 188), все размещены по порядку. Вход в медиатеку больше не требуется.",
     "linksReview": "В рукописи сохранены два старых адреса и ссылки Scabard. Карточка кампании отвечает 403. Вложения отсутствуют.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
     "media": [
       [
         "Вводная",
@@ -441,7 +482,7 @@
     "frontmatter": {
       "title": "События в королевстве. От случайных бросков к сюжетным зацепкам",
       "description": "ПЕРЕВОД - Как связать события в соседних королевствах с приключениями героев. Семь шагов, две цепочки примеров и четыре таблицы событий по временам года.",
-      "date": "2026-12-14T15:36:17+02:00",
+      "date": "2026-12-14T18:39:27+02:00",
       "author": "Ed Larmore",
       "tags": [
         "Перевод",
@@ -461,12 +502,21 @@
       "preview": true,
       "apply": true,
       "check": true
-    }
+    },
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:39:27+02:00",
+    "deferred": []
   },
   "WP-007": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-007/article-cd5d7ccd602b2abea01b8b53924bff330a57664af479d8895eadf1f675ad6c56.json",
     "slug": "how-to-love-old-modules",
     "article": "src/content/posts/articles/how-to-love-old-modules.mdx",
@@ -475,7 +525,7 @@
     "frontmatter": {
       "title": "Как перестать бояться и полюбить старые модули",
       "description": "Зачем Каскетону пустые коридоры и что изменится, если перестать считать факелы? Егор Зырянов разбирает карты B1, Tower of the Stargazer и шести русскоязычных модулей и показывает, как выбор правил влияет на исследование подземелий.",
-      "date": "2026-12-14T13:51:03+02:00",
+      "date": "2026-12-14T18:39:38+02:00",
       "author": "Егор Зырянов",
       "tags": [
         "Мысли вслух",
@@ -557,13 +607,18 @@
         "src/assets/covers/how-to-love-old-modules.jpg"
       ]
     ],
-    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.",
-    "missingImages": 0
+    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройден verify live без регистрации перевода.",
+    "missingImages": 0,
+    "checks": {
+      "native": true
+    },
+    "liveDate": "2026-12-14T18:39:38+02:00",
+    "deferred": []
   },
   "WP-008": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-008/article-0be24feea8edbfae40881d62a27a790d82e784b49fdaaa88f826fd7f3e6f73c6.json",
     "slug": "five-kinds-of-plot",
     "article": "src/content/posts/translations/five-kinds-of-plot.mdx",
@@ -572,7 +627,7 @@
     "frontmatter": {
       "title": "Пять видов сюжета",
       "description": "ПЕРЕВОД - Чем личная история героя отличается от сюжета о развитии его способностей? Брандес Стоддард разбирает пять видов сюжета на примерах из настольных и полевых ролевых игр, Critical Role, видеоигр и книг.",
-      "date": "2026-12-14T13:54:57+02:00",
+      "date": "2026-12-14T18:39:41+02:00",
       "author": "Brandes Stoddard",
       "tags": [
         "Перевод",
@@ -620,13 +675,22 @@
     ],
     "independent": "Сверены 35 блоков, восемь ссылок, оговорки, пять категорий и примеры. Уточнены получение артефактов и отсылка к прежней статье, отредактированы фразы о награде и тщеславии.",
     "recheck": "По контексту проверены получение и развитие Отголосков, конкуренция игроков и награда. В исходнике Tribality гиперссылки на раннюю запись нет, её URL на блоге отдал HTTP 500. Сохранено упоминание без добавления недействующей ссылки. Вотердип в названии проверен по словарю.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:39:41+02:00",
+    "deferred": []
   },
   "WP-009": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-009/article-09fbf537ea12b763ac9fe71288956821b2350e5b28b7aa4c8456225b0e2f0d08.json",
     "slug": "dmdavid-running-group-roleplaying-scenes",
     "article": "src/content/posts/translations/dmdavid-running-group-roleplaying-scenes.mdx",
@@ -635,7 +699,7 @@
     "frontmatter": {
       "title": "Групповые ролевые сцены. Как с позволения легенды НРИ я перестал разговаривать сам с собой",
       "description": "ПЕРЕВОД - Дэвид Хартлейдж рассказывает, как разыграть спор старейшин и заседание королевского совета, дать слово тихим игрокам и вовремя отправить некроманта за печеньем.",
-      "date": "2026-12-14T13:58:13+02:00",
+      "date": "2026-12-14T18:39:51+02:00",
       "author": "David Hartlage",
       "tags": [
         "Перевод",
@@ -683,13 +747,22 @@
         "То же фото"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:39:51+02:00",
+    "deferred": []
   },
   "WP-010": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-010/article-04601d64e7ba2958121beb85948a0c1c174103b6485f6867a47f5d4eac9ce1de.json",
     "slug": "tributes-taxes-and-tolls",
     "article": "src/content/posts/translations/tributes-taxes-and-tolls.mdx",
@@ -698,7 +771,7 @@
     "frontmatter": {
       "title": "Налоги, дань и пошлины. Тотально тривиальный трактат",
       "description": "ПЕРЕВОД - Как поставить таможенника у круга телепортации, устроить торги за право называться покровителем героев и намекнуть на упадок империи весом старой монеты. Десять способов вплести налоги и сборы в жизнь фэнтезийного мира.",
-      "date": "2026-12-14T14:02:48+02:00",
+      "date": "2026-12-14T18:40:01+02:00",
       "author": "Isphus",
       "tags": [
         "Перевод",
@@ -727,7 +800,7 @@
     "recheck": "По исходнику повторно сверены высказывание о странах Ближнего Востока и Мизинце, собственная гипотеза о выборах, формула X работников на Y дней и заключение о фэнтезийной налоговой службе.",
     "formatReview": "Разделы второго уровня, нумерация 1–10, две цитаты и зачёркивание. Визуально проверены два кадрирования обложки.",
     "metadata": "Проверены название, префикс, описание, дата, автор, подпись переводчика, восемь тегов, обложка, категория translations.",
-    "tagsReview": "Добавлено точное соответствие Isphus в рабочую копию. Нет привязки к редакции 5e, хештег репоста исключён.",
+    "tagsReview": "Добавлено точное соответствие Isphus в рабочую копию. Нет привязки к редакции 5e, хештег репоста исключён. В текущем справочнике добавлено соответствие Isphus → Isphus.",
     "linksReview": "Старые адреса /library/ со стороны прямого клиента вернули 403. Веб-проверка подтвердила страницы расшифровки и аудиолекции в разделах Mises Daily и Podcasts. Исходные ссылки ведут на страницы, прямых файлов нет. ArtStation отвечает 403, ссылка и кредит сохранены по Long Story Short. Профиль и сообщество Reddit исключены. Обратных ссылок нет.",
     "imageReview": "В WP и Reddit нет иллюстраций в теле. Для обложки выбран полный пейзажный JPEG 1920 × 960 вместо узкой обрезки. Это таможенник художника Peng Lu. Счётчик исключён.",
     "media": [
@@ -742,13 +815,22 @@
         "Кадр того же изображения"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:40:01+02:00",
+    "deferred": []
   },
   "WP-011": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-011/article-189e62e80720c68aa00dfc238b851396af9bda6d3779052fd4c33e271fdb3f39.json",
     "slug": "impiltur-the-forgotten-kingdom",
     "article": "src/content/posts/forgotten-realms/impiltur-the-forgotten-kingdom.mdx",
@@ -757,7 +839,7 @@
     "frontmatter": {
       "title": "Импилтур, Забытое Королевство",
       "description": "ПЕРЕВОД - Кто правит Импилтуром в 1374 DR, что скрывают курганы у Саршела и почему на дорогах всё ещё ищут извергов? Джордж Крашос описывает земли и обычаи королевства, его правителей, законы и магию. С картой Роба Лаззаретти и хроникой от первого призыва Эльтаба.",
-      "date": "2026-12-14T14:14:54+02:00",
+      "date": "2026-12-14T18:40:11+02:00",
       "author": "George Krashos",
       "tags": [
         "Перевод",
@@ -790,7 +872,7 @@
     "metadata": "Проверены название, описание с префиксом, актуальное время в копии, автор George Krashos, прежний перевод LE_Ranger и доперевод врезок, художник Cyril Van Der Haegen и картограф Rob Lazzaretti. Адрес электронной почты не перенесён. Категория forgotten-realms.",
     "tagsReview": "Десять тегов. Регион Импилтур и Забытые Королевства раскрыты целиком. D&D 3.x подтверждают механики черт и престиж-классов. Отдельных тегов автору и вскользь названным божествам не назначено.",
     "imageReview": "У всех девяти непустых адресов WP ответ 404, два пустых src. Иллюстрации извлечены из скана без перерисовки. Заставка собрана из разворота, обрезаны соседний текст и реклама. Загрузчик получил извлечённые PNG по временному локальному HTTP. Сверены сигнатуры, размеры, хеши и вид всех рисунков. Условные обозначения и основные топонимы карты пояснены по-русски.",
-    "linksReview": "Исходная ссылка ведёт к проверенному скану номера, страницы статьи указаны в тексте. Сам номер служит источником, приложений к статье нет. Внутренних замен в предварительном плане нет. Взаимную тематическую ссылку с WP-012 проверить при готовности второй статьи. В завязке о Борнате поставлена ссылка на WP-012. Тельфламм приведён к форме из глоссариев Гринвуда. Имя Soargar в обеих завязках приведено к форме Соргар. При интеграции ссылку добавлять после появления WP-012. При сверке WP-030 приведены к глоссарию Гринвуда текст, подпись и alt для храма Огмы в Сонгале — Дом Многих Фолиантов. Соответствие подтверждает статья «Идеи на свободе» (ed-greenwood-ideas-unchained).",
+    "linksReview": "Исходная ссылка ведёт к проверенному скану номера, страницы статьи указаны в тексте. Сам номер служит источником, приложений к статье нет. Внутренних замен в предварительном плане нет. Взаимную тематическую ссылку с WP-012 проверить при готовности второй статьи. В завязке о Борнате поставлена ссылка на WP-012. Тельфламм приведён к форме из глоссариев Гринвуда. Имя Soargar в обеих завязках приведено к форме Соргар. При интеграции ссылку добавлять после появления WP-012. При сверке WP-030 приведены к глоссарию Гринвуда текст, подпись и alt для храма Огмы в Сонгале — Дом Многих Фолиантов. Соответствие подтверждает статья «Идеи на свободе» (ed-greenwood-ideas-unchained). В основном дереве восстановлены ссылки на WP-012. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
     "media": [
       [
         "Заставка, с. 56–57",
@@ -893,13 +975,22 @@
         "Не отдельные рисунки. Полный состав проверен по 15 страницам журнала."
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. Все проверки повторены после правки. Протоколы в revision-3.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. Все проверки повторены после правки. Протоколы в revision-3. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-012.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:40:11+02:00",
+    "deferred": []
   },
   "WP-012": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-012/article-d928384224a9c149b81fd8e04259885205bb587caf8495f365dd774226180ae0.json",
     "slug": "swords-of-impiltur",
     "article": "src/content/posts/forgotten-realms/swords-of-impiltur.mdx",
@@ -908,7 +999,7 @@
     "frontmatter": {
       "title": "Мечи Импилтура. Наследие Соргара",
       "description": "ПЕРЕВОД - Куда пропали мечи Королевской гвардии Имбрара? Джордж Крашос прослеживает судьбу шести клинков от Ашрама до Тендара и описывает их свойства для пятой редакции D&D.",
-      "date": "2026-12-14T14:23:57+02:00",
+      "date": "2026-12-14T18:40:22+02:00",
       "author": "George Krashos",
       "tags": [
         "Перевод",
@@ -952,13 +1043,22 @@
         "Фон и декоративная полоса, в статью не перенесены"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:40:22+02:00",
+    "deferred": []
   },
   "WP-013": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-013/article-42729587b7970260879ab45373ec0d0042f276f2d496e5f14d92361372b6f4bc.json",
     "slug": "celestial-bodies-and-constellations",
     "article": "src/content/posts/forgotten-realms/celestial-bodies-and-constellations.mdx",
@@ -967,7 +1067,7 @@
     "frontmatter": {
       "title": "Небесные тела и созвездия «Забытых Королевств»",
       "description": "ПЕРЕВОД - Какие звёзды укажут путнику север, когда взойдут Слёзы Селунэ и что сулят новорождённому Бессонные Рыцари? Лунный календарь Торила, Пять Странников и четырнадцать созвездий со схемами.",
-      "date": "2026-12-14T14:31:02+02:00",
+      "date": "2026-12-14T18:40:42+02:00",
       "author": "Wizards of the Coast",
       "tags": [
         "Перевод",
@@ -1091,13 +1191,22 @@
     "imageReview": "Визуально сверены три иллюстрации и 14 неофициальных схем, 17 JPEG ответили 200, размеры 807 × 470, два по 807 × 454 и 14 по 400 × 400. Проверено равенство исходных байтов с локальными. Сигнатуры на рисунках сохранены без догадок о художниках. У Фонаря четыре яркие звезды по углам, у Глаз дуги на схеме направлены иначе, чем в описании. Подписи передают названия. Оговорка автора предупреждает, что это его интерпретации.",
     "independent": "Две поабзацные сверки семи созвездий каждая и отдельная проверка полного текста с PDF и WordPress. Подтверждены сезонность, все числа и 17 позиций. Выявлены два расхождения схем с описанием, регистр месяца и лишняя запятая.",
     "recheck": "По увеличенным схемам Фонаря и Глаз и по PDF на с. 24 проверены положение звёзд и направление дуг. В подписях отмечены отличия, оригинальные рисунки сохранены. Повторно проверены формулировки об Ауроте и дата 1 Хаммера.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:40:42+02:00",
+    "deferred": []
   },
   "WP-014": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-014/article-6635d1b9d3b3b3fc800d736ff7f9cef74f6946481ecab7ba8459aff5bd3831d2.json",
     "slug": "law-and-order-in-waterdeep",
     "article": "src/content/posts/forgotten-realms/law-and-order-in-waterdeep.mdx",
@@ -1106,7 +1215,7 @@
     "frontmatter": {
       "title": "Закон и порядок в Вотердипе",
       "description": "ПЕРЕВОД - Как в Вотердипе времён Пиргерона работали городская стража, гвардия и суды. В четырёх разделах Свода законов приведены 54 преступления с наказаниями по правилам AD&D 2-й редакции.",
-      "date": "2026-12-14T14:36:25+02:00",
+      "date": "2026-12-14T18:40:52+02:00",
       "author": "Steven Schend with Ed Greenwood",
       "tags": [
         "Перевод",
@@ -1149,13 +1258,22 @@
         "Декоративные полосы, обложка комплекта исключены"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:40:52+02:00",
+    "deferred": []
   },
   "WP-015": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-015/article-dcae6de0e856551d76287a164454fc8f3a0199fd66bdd7dc1a91d5808bf94ce2.json",
     "slug": "what-it-is-to-be-a-dwarf",
     "article": "src/content/posts/forgotten-realms/what-it-is-to-be-a-dwarf.mdx",
@@ -1164,7 +1282,7 @@
     "frontmatter": {
       "title": "Что значит быть дварфом",
       "description": "ПЕРЕВОД - Эд Гринвуд рассказывает о поверьях, сватовстве, клановых законах и братствах дварфов Фаэруна. Чем отличаются щитовые дварфы от золотых и почему комплимент бороде важнее роста?",
-      "date": "2026-12-14T14:43:45+02:00",
+      "date": "2026-12-14T18:41:04+02:00",
       "author": "Ed Greenwood",
       "tags": [
         "Перевод",
@@ -1203,13 +1321,22 @@
     ],
     "independent": "Сверены блоки 0–53 и 101–136 и отдельно сопоставлен весь MDX с пятью отрывками и оригиналом. Подтверждены сроки, возраст, условия спасбросков и брака, клановое право и состав братств.",
     "recheck": "По с. 6 уточнены три варианта помощи при беременности, общее значение слова «странники» и условия присяги. По с. 8 указано, что «Глубины» — отдельная глава книги. Сверены Ironstar, Ghalkin, Battlehammer, Земное Сердце, Файршир и dur Authalar. В WP-012 использованы те же вечный блеск и Драконий сход, её проверки пройдены повторно.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:41:04+02:00",
+    "deferred": []
   },
   "WP-016": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-016/article-ae0d52ebbc4da2548ee590489ed4d0625d1891c3b3c628598e4fd3c31f739d25.json",
     "slug": "putting-the-awe-back-in-magic",
     "article": "src/content/posts/translations/putting-the-awe-back-in-magic.mdx",
@@ -1218,7 +1345,7 @@
     "frontmatter": {
       "title": "Как вернуть благоговение перед магией",
       "description": "ПЕРЕВОД - Почему заклинание, знакомое каждому за столом, вдруг сотрясает целую долину? Эд Гринвуд рассказывает, как сохранить тайну колдовства, и вспоминает королеву, за чары которой расплачивался весь её двор.",
-      "date": "2026-12-14T14:49:26+02:00",
+      "date": "2026-12-14T18:41:14+02:00",
       "author": "Ed Greenwood",
       "tags": [
         "Перевод",
@@ -1267,13 +1394,22 @@
         "Тот же рисунок, исключён повтор"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:41:14+02:00",
+    "deferred": []
   },
   "WP-017": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-017/article-cdf9222b89a671269b54d76b8a831cb17b7bc89c4a68ed25bac8c177a4f7c160.json",
     "slug": "workweek-in-the-forgotten-realms",
     "article": "src/content/posts/forgotten-realms/workweek-in-the-forgotten-realms.mdx",
@@ -1282,7 +1418,7 @@
     "frontmatter": {
       "title": "Как выглядит рабочая неделя в Забытых Королевствах?",
       "description": "ПЕРЕВОД - В какие дни декады отдыхают горожане, сколько длится смена в таверне Вотердипа и как договориться с хозяином о нескольких выходных подряд? Эд Гринвуд отвечает на вопросы Джоны Шеттлера.",
-      "date": "2026-12-14T14:54:47+02:00",
+      "date": "2026-12-14T18:41:23+02:00",
       "author": "Ed Greenwood",
       "tags": [
         "Перевод",
@@ -1312,7 +1448,7 @@
     "metadata": "Сверены название, описание, дата со смещением, автор ответов, утерянная подпись перевода, отдельный кредит дополнений, категория, теги и источник.",
     "tagsReview": "Календарь, обычаи и экономика города, найм во время простоя в 5e. Вотердип в тексте и Глубоководье в тегах. В разделе мира без тега автора.",
     "imageReview": "Вручную проверены обе JPEG (807 × 454, 763 × 1080), отдельно прочитаны названия праздников на схеме. Файлы побайтно совпадают с источниками. В записи нет обложки, в беседе нет собственных рисунков. Кнопка Pinterest исключена.",
-    "linksReview": "Sage Advice доступен. Вложений нет. Предусмотрена тематическая связь с WP-018 после её подготовки. Добавлена ответная тематическая ссылка на WP-018, при интеграции последнюю строку перенести после появления WP-018.",
+    "linksReview": "Sage Advice доступен. Вложений нет. Предусмотрена тематическая связь с WP-018 после её подготовки. Добавлена ответная тематическая ссылка на WP-018, при интеграции последнюю строку перенести после появления WP-018. В основном дереве восстановлены ссылки на WP-018. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
     "media": [
       [
         "Вступление, кузница",
@@ -1325,13 +1461,22 @@
         "public/images/workweek-in-the-forgotten-realms-2.jpg"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-018.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:41:23+02:00",
+    "deferred": []
   },
   "WP-018": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-018/article-27dfb96e982f1c3efb8a25a4251362329b0f74322a00ace7119672d644963b17.json",
     "slug": "clocks-in-the-forgotten-realms",
     "article": "src/content/posts/forgotten-realms/clocks-in-the-forgotten-realms.mdx",
@@ -1340,7 +1485,7 @@
     "frontmatter": {
       "title": "Часы в Забытых Королевствах",
       "description": "ПЕРЕВОД - Как звонари Вотердипа сверяли время, во сколько обойдутся водяные часы и почему карманные часы в Королевствах носят на шее? Эд Гринвуд рассказывает о работе часовщиков и привычках их заказчиков.",
-      "date": "2026-12-14T14:58:00+02:00",
+      "date": "2026-12-14T18:41:33+02:00",
       "author": "Ed Greenwood",
       "tags": [
         "Перевод",
@@ -1381,13 +1526,22 @@
         "Меньшее разрешение"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:41:33+02:00",
+    "deferred": []
   },
   "WP-019": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-019/article-21252b403c2e8886ec35689266ea1e4cdd7df1a1dcee037cbb956f5f8397e808.json",
     "slug": "waterdeep-noble-feuds",
     "article": "src/content/posts/forgotten-realms/waterdeep-noble-feuds.mdx",
@@ -1396,7 +1550,7 @@
     "frontmatter": {
       "title": "Вражда знатных домов Вотердипа",
       "description": "ПЕРЕВОД - Два столетия вражды Массаланов и Салтлу, ночной штурм виллы и не менее семнадцати неудачных покушений. Эд Гринвуд рассказывает, почему лорды Вотердипа предпочли остаться в стороне.",
-      "date": "2026-12-14T15:01:07+02:00",
+      "date": "2026-12-14T18:41:52+02:00",
       "author": "Ed Greenwood",
       "tags": [
         "Перевод",
@@ -1427,13 +1581,22 @@
     "tagsReview": "Эпоха пятой редакции указана в самом вопросе. Выбраны город, мир, история, обычаи и отношения знатных домов. Отдельных тегов семей нет.",
     "imageReview": "В выгрузке, обеих копиях и беседе нет содержательных изображений и обложки. На Sage Advice в тексте только кнопка Pinterest.",
     "linksReview": "[Старый адрес](https://cyborgsandmages.com/2020/02/razborki-blagorodnyh-semejstv-v-glub/) вернул 404, оболочка репоста исключена. Внутренняя ссылка на № 43 проверена. Вложений нет.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:41:52+02:00",
+    "deferred": []
   },
   "WP-020": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-020/article-e0d05bc04717270a9b7a39f015435dce7a9ecc2b8cf7ea3c6a4c912d8aca0c53.json",
     "slug": "worlds-without-number-and-dnd-5e",
     "article": "src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx",
@@ -1442,7 +1605,7 @@
     "frontmatter": {
       "title": "Системный разбор. Worlds Without Number и пятая редакция D&D",
       "description": "ПЕРЕВОД - Аарон Маркс сравнивает классы, шансы пережить первый бой и инструменты Мастера в двух играх. Чем Worlds Without Number привлекает любителей песочниц и насколько легко перейти на неё с пятой редакции D&D?",
-      "date": "2026-12-14T15:06:10+02:00",
+      "date": "2026-12-14T18:42:01+02:00",
       "author": "Aaron Marks",
       "tags": [
         "Перевод",
@@ -1472,7 +1635,7 @@
     "recheck": "По английской версии повторно проверены выживаемость, фокусы как специализации, сравнение правил и финальная оговорка о продажах. Сверена оговорка про переброс. Перечитаны исправленные предложения.",
     "formatReview": "Три раздела второго уровня, исходная отбивка перед выводами, курсив промаха и заключительной строки. Числа описывают таблицы в книгах, в обзоре таблиц нет.",
     "metadata": "Проверены русские заголовок и описание, имя Aaron Marks, Станислав Иванов, дата со смещением, обложка, категория, первоисточник и теги.",
-    "tagsReview": "Обзор сопоставляет именно пятую редакцию D&D с WWN. Выбран один системный тег, без добавления OSR. Для Aaron Marks добавлено точное соответствие «Аарон Маркс» в копии. Это самостоятельный обзор, вне глав Кроуфорда.",
+    "tagsReview": "Обзор сопоставляет именно пятую редакцию D&D с WWN. Выбран один системный тег, без добавления OSR. Для Aaron Marks добавлено точное соответствие «Аарон Маркс» в копии. Это самостоятельный обзор, вне глав Кроуфорда. В текущем справочнике добавлено соответствие Aaron Marks → Аарон Маркс.",
     "imageReview": "Вручную сопоставлены две версии коллажа. PNG 959 × 502 совпадает побайтно с оригиналом и заменяет обрезанный JPEG из VK. Внутренних иллюстраций нет.",
     "linksReview": "Исправлен хвост &gt у ссылки VK. Семь обзоров доступны, заголовки проверены. DriveThruRPG для 348791 и 348809 возвращает 403 в старом и новом форматах. Ссылки автора оставлены без партнёрского параметра. Это страницы магазина, прямых приложений нет. Старый /translations/translations-other/worlds-without-number-and-dnd-5e/ вернул 404. Приглашения и реквизиты исключены.",
     "media": [
@@ -1487,13 +1650,22 @@
         "Меньшая копия 768 × 425"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:42:01+02:00",
+    "deferred": []
   },
   "WP-021": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-021/article-1f941dbcb498d873848cfa83c9929406348856f70d86e9dfa27f40b9932659eb.json",
     "slug": "wwn-location-tags",
     "pages": "147",
@@ -1503,7 +1675,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Как пользоваться тегами локаций",
       "description": "ПЕРЕВОД - Кевин Кроуфорд показывает, как из пары случайных тегов придумать противника, его жертву и завязку приключения. Пять элементов тега и четыре набора для сообществ, элит, руин и дикой природы.",
-      "date": "2026-12-14T15:10:48+02:00",
+      "date": "2026-12-14T18:42:11+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1532,16 +1704,25 @@
     "recheck": "По тексту заново проверены уточнения о жителях, местах обитания, смысл Lawless Class и значения двух тегов. Имена тегов для последующих глав зафиксированы. Термин Workings приведён к форме Структуры из Книги игрока. В конце добавлена ссылка на следующий материал подборки WP-022. При интеграции отложить последнюю строку до проверки обеих статей.",
     "formatReview": "Три раздела второго уровня. Названия элементов и наборов выделены, отделены выходные данные и разрешение. Таблиц в отрывке нет.",
     "metadata": "Сверены заголовок, описание, дата и смещение, автор по титулу, строка трёх подписавших перевод, атрибуция разрешения, адрес, теги и категория.",
-    "tagsReview": "Добавлена только в копии пара Kevin Crawford и Кевин Кроуфорд. OSR и подготовка песочницы, методы случайной генерации. Игровые названия тегов не превращены в теги сайта.",
+    "tagsReview": "Добавлена только в копии пара Kevin Crawford и Кевин Кроуфорд. OSR и подготовка песочницы, методы случайной генерации. Игровые названия тегов не превращены в теги сайта. В текущем справочнике добавлено соответствие Kevin Crawford → Кевин Кроуфорд.",
     "imageReview": "В двух HTML и архивной записи нет рисунков, вложений или обложки. Доступная текстовая версия не содержит указаний на схемы. Скан на AnyFlip не открылся (403), графика печатного оформления не проверена.",
-    "linksReview": "Обратная ссылка /2022/07/wwn-ispolzovanie-tegov/ вернула 404. Страница отрывка доступна. Вложений нет. Начало подборки, не продолжение обзора. Термин Workings приведён к форме Структуры из Книги игрока. В конце добавлена ссылка на следующий материал подборки WP-022. При интеграции отложить последнюю строку до проверки обеих статей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Обратная ссылка /2022/07/wwn-ispolzovanie-tegov/ вернула 404. Страница отрывка доступна. Вложений нет. Начало подборки, не продолжение обзора. Термин Workings приведён к форме Структуры из Книги игрока. В конце добавлена ссылка на следующий материал подборки WP-022. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-022. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-022.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:42:11+02:00",
+    "deferred": []
   },
   "WP-022": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-022/article-ee35a7d16aeafc46055ec308c06ad18d6a2a5aa792f4ee698b01b5c872f1c069.json",
     "slug": "wwn-communities",
     "pages": "148–151",
@@ -1551,7 +1732,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Сообщества",
       "description": "ПЕРЕВОД - Как придумать деревню, большой город или племя для песочницы. Таблицы на к12 помогут определить, кто здесь правит, какие беды грозят местным жителям, кто попросит героев о помощи и что предложит взамен.",
-      "date": "2026-12-14T15:15:39+02:00",
+      "date": "2026-12-14T18:42:20+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1583,14 +1764,23 @@
     "metadata": "Проверены название, описание, дата и смещение, автор по книге, три переводчика по подписи, сведения о разрешении, категория и ссылка.",
     "tagsReview": "Метод создания поселений, случайные таблицы, НИП и зацепки в песочнице. Кевин Кроуфорд и OSR единообразно с вводной.",
     "imageReview": "В обеих веб-версиях и выгрузке нет содержательных иллюстраций и обложки, таблицы восстановлены текстом. Сопоставлялся доступный текстовый слой книги.",
-    "linksReview": "Обратный адрес /2022/07/wwn-soobshhestva/ вернул 404 и исключён. Проверена ссылка на WP-021, вложений нет. В конце добавлена ссылка на следующий материал подборки WP-023. При интеграции отложить последнюю строку до проверки обеих статей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Обратный адрес /2022/07/wwn-soobshhestva/ вернул 404 и исключён. Проверена ссылка на WP-021, вложений нет. В конце добавлена ссылка на следующий материал подборки WP-023. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-023. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-023.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:42:20+02:00",
+    "deferred": []
   },
   "WP-023": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-023/article-40bb7ccc099702730bd589bb79585c5d117cf851c325150502ece92f143237fd.json",
     "slug": "wwn-community-tags",
     "pages": "152–165",
@@ -1600,7 +1790,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Теги сообществ",
       "description": "ПЕРЕВОД - Пятьдесят тегов для деревень, городов, монастырей и других сообществ. К каждому тегу Кевин Кроуфорд предлагает по три примера врагов, друзей, усложнений, предметов и мест для приключения.",
-      "date": "2026-12-14T15:22:06+02:00",
+      "date": "2026-12-14T18:42:40+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1632,14 +1822,23 @@
     "metadata": "Сверены название, описание, дата со смещением, автор по книге, все три подписи и отдельный доперевод, сведения о разрешении, категория и источник.",
     "tagsReview": "Метод создания поселений и зацепок. Игровые теги вынесены в текст, в метаданных выбран один системный тег OSR и авторский тег Кроуфорда.",
     "imageReview": "В двух HTML, архивной записи и доступном текстовом слое нет самостоятельных иллюстраций или обложки статьи. Таблица сохранена как текст.",
-    "linksReview": "Обратный адрес /2022/07/wwn-tegi-soobshhestv/ недоступен (404), исключён. Ссылка на WP-022 проверена. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-024. При интеграции отложить последнюю строку до проверки обеих статей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Обратный адрес /2022/07/wwn-tegi-soobshhestv/ недоступен (404), исключён. Ссылка на WP-022 проверена. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-024. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-024. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-024.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:42:40+02:00",
+    "deferred": []
   },
   "WP-024": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-024/article-1db7738bb9557b00b9ab0104d4ae696d83cb4f7965dd6789afcb492cd0526198.json",
     "slug": "wwn-wilderness",
     "pages": "204–205",
@@ -1649,7 +1848,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Дикая природа",
       "description": "ПЕРЕВОД - Как заполнить карту с гексами по шесть миль и решить, какие места заслуживают отдельного приключения. Пять таблиц на к12 для встреч с людьми, другими разумными существами, зверями и чудовищами.",
-      "date": "2026-12-14T15:25:05+02:00",
+      "date": "2026-12-14T18:43:00+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1681,14 +1880,23 @@
     "metadata": "Проверены название, описание, дата со смещением, автор, три подписи, сведения о разрешении, категория и адрес отрывка.",
     "tagsReview": "Гекскраул, встречи, исследование и подготовка песочницы. Одна система OSR. Теги внутри игры в метаданные не вошли.",
     "imageReview": "В проверенных версиях нет обложки и иллюстраций. Пять таблиц восстановлены в тексте. Для книги использовался текстовый слой.",
-    "linksReview": "Обратная ссылка /2022/07/wwn-dikaya-priroda/ недоступна (404), исключена. WP-023 доступна в копии. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-025. При интеграции отложить последнюю строку до проверки обеих статей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Обратная ссылка /2022/07/wwn-dikaya-priroda/ недоступна (404), исключена. WP-023 доступна в копии. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-025. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-025. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-025.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:43:00+02:00",
+    "deferred": []
   },
   "WP-025": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-025/article-69b120807f4cf95b4bf9b6e4b6ca68ff8d82d155f4ec95cbd71141af5f19f1fa.json",
     "slug": "wwn-placing-ruins-and-points-of-interest",
     "pages": "146",
@@ -1698,7 +1906,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Размещение руин и точек интереса",
       "description": "ПЕРЕВОД - Как выбрать шесть знаменитых руин королевства и нанести их на карту с учётом торговых путей и рельефа. Таблица на к12 для Поздней Земли и таблица на к20 для других фэнтезийных миров.",
-      "date": "2026-12-14T15:27:06+02:00",
+      "date": "2026-12-14T18:43:20+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1729,14 +1937,23 @@
     "metadata": "Сверены название, описание, дата со смещением, автор и три переводчика, сведения о разрешении, страница, адрес и раздел.",
     "tagsReview": "Размещение подземелий на карте, генерация мест, песочница. Один системный тег OSR и автор Кевин Кроуфорд.",
     "imageReview": "В локальной выгрузке нет вложений, иллюстраций и обложки, в тексте главы обе таблицы на месте. Печатный оригинал проверен по тексту.",
-    "linksReview": "Обратный адрес /2022/07/wwn-razmeshhenie-ruin-i-tochek-interesa/ проверен по реестрам без повторного сетевого запроса. WP-024 доступна в копии. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-026. При интеграции отложить последнюю строку до проверки обеих статей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Обратный адрес /2022/07/wwn-razmeshhenie-ruin-i-tochek-interesa/ проверен по реестрам без повторного сетевого запроса. WP-024 доступна в копии. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-026. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-026. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-026.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:43:20+02:00",
+    "deferred": []
   },
   "WP-026": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-026/article-1b16730b4a50cb3383098f51fb011bd69464fc002f0370fb7290f40ec49e3e36.json",
     "slug": "wwn-ruins",
     "pages": "186–189",
@@ -1746,7 +1963,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Руины",
       "description": "ПЕРЕВОД - Как определить, кто построил руины, зачем их покинули и кто обитает там теперь. Двенадцать таблиц для Мастера и примеры из истории Поздней Земли.",
-      "date": "2026-12-14T15:34:55+02:00",
+      "date": "2026-12-14T18:43:39+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1777,7 +1994,7 @@
     "metadata": "Проверены заголовок, описание, дата, автор, три подписи, сведения о разрешении, категория и ссылка на публикацию.",
     "tagsReview": "Таблицы, создание мира и подготовка подземелья в песочнице. Система OSR. Названия игровых тегов в шапку не включены.",
     "imageReview": "Вместо недоступного файла получен одноимённый PNG с префиксом из второй записи, 574 × 385. Визуально проверена статуя среди руин. Отдельной обложки нет.",
-    "linksReview": "Обратный адрес старого сайта исключён. Ссылка на WP-025 проверена в копии. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-027. При интеграции отложить последнюю строку до проверки обеих статей.",
+    "linksReview": "Обратный адрес старого сайта исключён. Ссылка на WP-025 проверена в копии. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-027. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-027. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
     "media": [
       [
         "После шести костей",
@@ -1790,13 +2007,22 @@
         "404, найден в зеркале"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-027.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:43:39+02:00",
+    "deferred": []
   },
   "WP-027": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-027/article-ab11978bb5e2d40702768ca85465b4906d41a8e3599b315dbad888d3e774cb7e.json",
     "slug": "wwn-ruin-tags",
     "pages": "190–203",
@@ -1806,7 +2032,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Теги руин",
       "description": "ПЕРЕВОД - Как соединить два тега, чтобы придумать историю руин и населить их. Таблица на к100 и по пятнадцать примеров врагов, друзей, усложнений, предметов и мест для каждого из пятидесяти тегов.",
-      "date": "2026-12-14T15:42:28+02:00",
+      "date": "2026-12-14T18:43:57+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1838,14 +2064,23 @@
     "metadata": "Проверены заголовок, описание, дата, автор, три подписи, сведения о разрешении, категория и ссылка на публикацию.",
     "tagsReview": "Система OSR, места, подготовка кампании, зацепки, таблицы и НИП. Внутриигровые теги не включались в шапку.",
     "imageReview": "В обоих архивах иллюстраций и обложки нет. Использован текстовый слой книги.",
-    "linksReview": "Устаревшие ссылки на перепечатки исключены. Обе архивные версии учтены в поиске, одна публикация. Проверена ссылка на WP-026. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-028. При интеграции отложить последнюю строку до проверки обеих статей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Устаревшие ссылки на перепечатки исключены. Обе архивные версии учтены в поиске, одна публикация. Проверена ссылка на WP-026. Вложений нет. В конце добавлена ссылка на следующий материал подборки WP-028. При интеграции отложить последнюю строку до проверки обеих статей. В основном дереве восстановлены ссылки на WP-028. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-028.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:43:57+02:00",
+    "deferred": []
   },
   "WP-028": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-028/article-bcbaca307f8811524eb62d6fe8054aae63df39069eb63ded97d153a8a58f524e.json",
     "slug": "wwn-courts",
     "pages": "166–171",
@@ -1855,7 +2090,7 @@
     "frontmatter": {
       "title": "Worlds Without Number. Элиты",
       "description": "ПЕРЕВОД - Как придумать интригу при дворе, в торговом доме, преступной группировке, семейном клане или религиозной общине. Таблицы к12 помогут выбрать участников, источники их влияния и причины конфликтов.",
-      "date": "2026-12-14T15:47:25+02:00",
+      "date": "2026-12-14T18:44:17+02:00",
       "author": "Kevin Crawford",
       "tags": [
         "Перевод",
@@ -1900,13 +2135,22 @@
         "404, восстановлено из зеркала"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:44:17+02:00",
+    "deferred": []
   },
   "WP-029": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-029/article-44ca80c8d3df7547ce25e5b870f7b57f41096121e8158302810c981c9872edc7.json",
     "slug": "medicine-in-faerun",
     "article": "src/content/posts/forgotten-realms/medicine-in-faerun.mdx",
@@ -1915,7 +2159,7 @@
     "frontmatter": {
       "title": "Медицина на Фаэруне",
       "description": "ПЕРЕВОД - Как живут лекари и травники Фаэруна, чем различаются три поветрия и за что в Вотердипе судят торговцев снадобьями. Включены правила D&D 3.5 для четырёх целебных средств.",
-      "date": "2026-12-14T15:54:36+02:00",
+      "date": "2026-12-14T18:44:39+02:00",
       "author": "Ed Greenwood, Eric L. Boyd",
       "tags": [
         "Перевод",
@@ -1958,13 +2202,22 @@
         "Randy Gallegos, только в книге. В доступной текстовой версии есть подпись, она переведена."
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:44:39+02:00",
+    "deferred": []
   },
   "WP-030": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-030/article-d7af042a64ecdf25d177b21e5201bd34af0cdc29c986881eb5bcad5330cdd505.json",
     "slug": "named-temples-of-the-realms",
     "article": "src/content/posts/forgotten-realms/named-temples-of-the-realms.mdx",
@@ -1973,7 +2226,7 @@
     "frontmatter": {
       "title": "Храмы Забытых Королевств",
       "description": "ПЕРЕВОД - Где найти святилище нужного божества? Адам Бланшар собрал 610 записей о местах поклонения 113 богам, от Акади до Тиамат. Рядом с русскими названиями даны английские для поиска по картам и книгам.",
-      "date": "2026-12-14T16:05:42+02:00",
+      "date": "2026-12-14T18:44:49+02:00",
       "author": "Adam Blanchard",
       "tags": [
         "Перевод",
@@ -2028,13 +2281,22 @@
       ]
     ],
     "linksReview": "В тексте источника нет предметных ссылок и приложений. Исключены кнопки возврата в библиотеку и обратный адрес старого сайта. Ссылка на оригинал проверена.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:44:49+02:00",
+    "deferred": []
   },
   "WP-031": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-031/article-8da8650be806c3e40e167a0270b41a2092134731eb7ed48f220990651703127f.json",
     "slug": "eldreth-veluuthra",
     "article": "src/content/posts/forgotten-realms/eldreth-veluuthra.mdx",
@@ -2043,7 +2305,7 @@
     "frontmatter": {
       "title": "Элдрет Велуутра. Победный Клинок Народа",
       "description": "ПЕРЕВОД - Как пять эльфийских домов основали тайное общество, где действуют его ячейки и кто входит в совет Лордов Клинка. Два описания Элдрет Велуутра, характеристики Талиндры Амалит и три примера столкновений.",
-      "date": "2026-12-14T16:18:09+02:00",
+      "date": "2026-12-14T18:45:01+02:00",
       "author": "Jeff Crook, Wil Upchurch, Eric L. Boyd, Jason Carl, Sean K Reynolds",
       "tags": [
         "Перевод",
@@ -2087,13 +2349,22 @@
         "public/images/eldreth-veluuthra-2.png"
       ]
     ],
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:45:01+02:00",
+    "deferred": []
   },
   "WP-032": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "slug": "baldurs-gate-overview",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-032/article-9151cf4697d657a3ade9c1b051b8abf4c37983fc5389fe6ac46f57ab912887b4.json",
     "media": [
@@ -2139,7 +2410,7 @@
     "frontmatter": {
       "title": "Обзор Врат Балдура",
       "description": "ПЕРЕВОД - Как из потайной гавани вырос город трёх общин, что означают шутки горожан о гербе и кто следит за порядком по обе стороны стен. На картах отмечены 19 достопримечательностей и 20 районов.",
-      "date": "2026-12-14T16:33:28+02:00",
+      "date": "2026-12-14T18:45:10+02:00",
       "author": "Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter",
       "tags": [
         "Перевод",
@@ -2171,14 +2442,23 @@
     "metadata": "Строгая схема. Авторская четвёрка, разработчики, редакторы, иллюстраторы и картограф по с. 2. Нет подписи старого перевода, авторство доперевода выделено. Архивная дата в отчёте. Префикс, обложка, дата с зоной и категория проверены.",
     "tagsReview": "Город, политика, торговля и повседневность, история, карты. Издание 2013 года, материал без механики конкретной редакции, системный и авторский теги не нужны.",
     "imageReview": "Архив и зеркало, исходные и уменьшенные URL 404/403. Медиатека требует входа. Веб-архив дважды не ответил. Найдены исходники в местной подборке. Сверены глазами панорама A–S, план западной части mibg_excerpt1, обе цветовые карты и обе легенды. Вместо недоступного файла герба взят рисунок со с. 5 книги. Последний план — полная версия тех же районов 5250×3488 с английскими подписями. Побайтовое совпадение с исчезнувшими вложениями подтвердить нельзя. Локальные файлы проверены по сигнатурам и SHA-256, панорама отдельно служит обложкой.",
-    "linksReview": "Архивная ссылка и адреса книги, старой страницы и ролика проверены в обоих реестрах. Видео Forgotten Realms History доступно, подтверждено oEmbed. Вместо iframe используется ссылка. PDF не был приложением. В плане только реестр переводов. Добавлена отсылка к статье «Верхний и Нижний город Врат Балдура». При интеграции отложить до появления цели.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Архивная ссылка и адреса книги, старой страницы и ролика проверены в обоих реестрах. Видео Forgotten Realms History доступно, подтверждено oEmbed. Вместо iframe используется ссылка. PDF не был приложением. В плане только реестр переводов. Добавлена отсылка к статье «Верхний и Нижний город Врат Балдура». При интеграции отложить до появления цели. В основном дереве восстановлены ссылки на WP-034. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-034.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:45:10+02:00",
+    "deferred": []
   },
   "WP-033": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-033/article-7808235c1f13d3ac65afd84348abc5bead7c0d2405d314e1bdd709056322dfd4.json",
     "slug": "history-of-baldurs-gate",
     "media": [
@@ -2224,7 +2504,7 @@
     "frontmatter": {
       "title": "История Врат Балдура",
       "description": "ПЕРЕВОД - От налогового бунта и избрания четырёх капитанов до заговора Валаркена. Как возник Пламенеющий Кулак, зачем Саревоку понадобилась война с Амном и кто теперь распоряжается голосами герцогов.",
-      "date": "2026-12-14T16:38:05+02:00",
+      "date": "2026-12-14T18:45:20+02:00",
       "author": "Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter",
       "tags": [
         "Перевод",
@@ -2256,13 +2536,22 @@
     "tagsReview": "Город, политика и история сеттинга, организации и сюжетная роль Баала. Без привязки к редакции и без авторского тега.",
     "imageReview": "Сеть из-за пропажи изображений. Исходные адреса, полноразмерный вариант и зеркало 404/403. Веб-архив не ответил. data-orig-file указывает на постороннюю иллюстрацию 2022 года, она исключена после просмотра. В местной подборке найдены исходные гербы, для панорамы собраны обе половины иллюстрации с. 4–5. Символ Баала и Высокий зал извлечены из того же издания (с. 33 и 11). Полный план совпадает с последней картой WP-032. Это восстановление по книге, байтовая идентичность утраченным вложениям не подтверждена. Проверены визуально, хеши в local-media.json.",
     "linksReview": "Сверены адреса WordPress, старого сайта и книги в двух реестрах. Отсылка с общего плана на легенду WP-032, приложений нет. В плане только строка перевода.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:45:20+02:00",
+    "deferred": []
   },
   "WP-034": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-034/article-5e0812f07b1c5969d811cd1959fa8b398691800401057bca10124510e0185479.json",
     "slug": "baldurs-gate-upper-and-lower-city",
     "media": [
@@ -2363,7 +2652,7 @@
     "frontmatter": {
       "title": "Верхний и Нижний город Врат Балдура",
       "description": "ПЕРЕВОД - От ворот Старой стены через рынок на Шири до причалов Серой Гавани. Планы районов и Погребов, легенда карты с 90 отметками, время переходов и городские пошлины.",
-      "date": "2026-12-14T16:49:02+02:00",
+      "date": "2026-12-14T18:45:29+02:00",
       "author": "Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter",
       "tags": [
         "Перевод",
@@ -2396,14 +2685,23 @@
     "metadata": "Строгая схема. «Переводчики» — подпись к предупреждению, имён нет. В отдельном русском издании руководства 1.03 на титуле указаны Всеволод Важов, Антон Палихов и команда shadowdale.ru, редакторы Всеволод Важов и Виталий Уколов. В приключении 1.01 указан Всеволод Важов. Это другие версии и не доказательство авторства фрагментов поста. По указанию пользователя у неподписанного текста «Авторство перевода утеряно». Доперевод отмечен. Выходные данные книги, обложка, дата, префикс проверены.",
     "tagsReview": "Городское исследование, карта, город, торговля и экономика, политика, роль Гонда в порту. Системы нет, авторские теги не используются.",
     "imageReview": "Проверены исходные адреса, полноразмерные версии, альтернативный архив и локальная подборка. 404 по большинству исходных URL, веб-архив не ответил. Неподходящие data-orig-file от 2022 года исключены. Два JPEG LiveJournal через wordpress-media, остальные непосредственно из местных материалов. Для пропавших изображений использованы версии из книги и с ширмы. Побайтовое совпадение с исчезнувшими файлами установить нельзя. 16 архивных размещений, включая повтор панорамы, два варианта схемы Нижнего города, два изображения статуи и районы с нумерацией и без. Добавлена общая карта, которую поясняет легенда. Мелкие номера и легенды просмотрены. 17 размещений и обложка.",
-    "linksReview": "Сверены URL старого домена, архивной записи, книги и изображений LiveJournal. Объект B виден на карте WP-032. Восстановлены отсылки на печатные страницы и ширму. Вложений нет. План меняет только реестр перевода. Добавлена отсылка к статье «Внешний город Врат Балдура». При интеграции отложить до появления цели.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "linksReview": "Сверены URL старого домена, архивной записи, книги и изображений LiveJournal. Объект B виден на карте WP-032. Восстановлены отсылки на печатные страницы и ширму. Вложений нет. План меняет только реестр перевода. Добавлена отсылка к статье «Внешний город Врат Балдура». При интеграции отложить до появления цели. В основном дереве восстановлены ссылки на WP-035. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-035.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:45:29+02:00",
+    "deferred": []
   },
   "WP-035": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-035/article-1d5f4a5c41bd2f608f07ffa4931c990210becb892c6e7676b363f80b74b7ff7d.json",
     "slug": "baldurs-gate-outer-city",
     "media": [
@@ -2469,7 +2767,7 @@
     "frontmatter": {
       "title": "Внешний город Врат Балдура",
       "description": "ПЕРЕВОД - Кто заправляет торговлей за городскими стенами, как живут беженцы в Малом Калимшане и сколько стоит пройти через Вирмову скалу на другой берег Чионтара.",
-      "date": "2026-12-14T16:56:34+02:00",
+      "date": "2026-12-14T18:45:48+02:00",
       "author": "Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter",
       "tags": [
         "Перевод",
@@ -2502,13 +2800,22 @@
     "tagsReview": "Устройство города, его общины, Гильдия и власть, ремёсла и карты. Без системного и авторского тегов.",
     "imageReview": "Старые адреса и альтернативные размеры недоступны, 404, веб-архив не ответил. Сетевая копия подтверждает девять рисунков, пустой img не содержит адреса. Использованы изображения из местного собрания и книги, совпадение байтов исчезнувших файлов не установлено. Проверены места, размеры, подписи и отдельная обложка с видом переправы.",
     "linksReview": "Сверены адреса поста, книги и обратная ссылка. Переходы к Верхнему и Нижнему городу и истории Врат ведут к WP-034 и WP-033. Приложений нет. Только запись в реестр переводов.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:45:48+02:00",
+    "deferred": []
   },
   "WP-036": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-036/article-ef881f02dbb4c660725157f339ca48992b1a9939306e25453c8f591e6d6f4d0c.json",
     "slug": "baldurs-gate-in-volos-guide-to-the-sword-coast",
     "media": [
@@ -2579,7 +2886,7 @@
     "frontmatter": {
       "title": "Врата Балдура в «Путеводителе Воло по Побережью Мечей»",
       "description": "ПЕРЕВОД - Воло проводит читателя по Шири и Залу чудес, ставит оценки тавернам и гостиницам, сравнивает цены и делится слухами. Две карты, рецепт из «Зардевшейся русалки» и замечания Эльминстера.",
-      "date": "2026-12-14T17:05:39+02:00",
+      "date": "2026-12-14T18:46:08+02:00",
       "author": "Ed Greenwood",
       "tags": [
         "Перевод",
@@ -2613,13 +2920,22 @@
     "tagsReview": "AD&D 2-й редакции, цены и торговля, обычаи, город и его карты. Гонд раскрыт в разделе о Зале чудес. Без авторского тега.",
     "imageReview": "Ни одной картинки в выгрузке. Из локального PDF извлечены все 11 содержательных иллюстраций к выбранным главам, включая две карты, рецепт, вывеску и портрет. Просмотрены все, обложка со с. 23. На плане с. 12 мелкие цифры частично сливаются с силуэтами зданий, о чём читатель предупреждён. Ключ дан целиком по с. 13. Служебные украшения исключены.",
     "linksReview": "Сверены адрес архивной записи, обратная ссылка и отсылка к более поздним Вратам в WP-032. Нет приложений и выделенного URL раздела книги. В плане только реестр перевода.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:46:08+02:00",
+    "deferred": []
   },
   "WP-037": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "done",
+    "step": "live",
+    "next": "Итоговая проверка",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-037/article-840f02140c09b1962b9e69d378523798d4e02ca8fcf9b9cc0b65c3968edcc598.json",
     "slug": "mulmaster-rebuilding-the-city-of-danger",
     "article": "src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx",
@@ -2628,7 +2944,7 @@
     "frontmatter": {
       "title": "Мулмастер. Восстановление Города Опасностей",
       "description": "ПЕРЕВОД - Что осталось от гавани и храмов после нападения культов стихий, кто распоряжается в уцелевших кварталах и зачем Красные Волшебники помогают городу. Карта Мулмастера после Разорения и сведения для Мастера по итогам второго сезона Лиги авантюристов.",
-      "date": "2026-12-14T17:12:36+02:00",
+      "date": "2026-12-14T18:46:19+02:00",
       "author": "Alan Patrick",
       "tags": [
         "Перевод",
@@ -2674,13 +2990,25 @@
       ]
     ],
     "linksReview": "Архивы, кросспост и старый домен сверены. Оба Wikia перешли на Fandom, конечные страницы и DMsGuild отвечают 403 на автоматическую проверку, ссылки оставлены. Aerie Wiki отвечает 200. Четыре URL в плане внешних ссылок. Проверены местные ссылки на Флан, Лунное море, Плащей, ранний рассказ и карту. PDF как вложение к посту отсутствует. Добавлена отсылка к Эдикту в WP-039 и продолжению в WP-038. При интеграции отложить эти ссылки до появления целей.",
-    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-038, WP-039.",
+    "missingImages": 0,
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "liveDate": "2026-12-14T18:46:19+02:00",
+    "deferred": [
+      "WP-038",
+      "WP-039"
+    ]
   },
   "WP-038": {
-    "state": "ready",
-    "step": "stage",
-    "next": "Дождаться допуска к интеграции",
+    "state": "integrating",
+    "step": "validate",
+    "next": "Сверить основной проект и предварительный просмотр",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-038/article-74a5b624a2550a67c9a94329c5bbe998cc3374449d37e9bb108eceaa1504dec0.json",
     "slug": "mulmaster-personalities-and-adventures",
     "files": [
@@ -2692,7 +3020,7 @@
     "frontmatter": {
       "title": "Мулмастер. С кем стоит познакомиться и без знакомства с кем не обойтись",
       "description": "ПЕРЕВОД - Кто управляет Городом Опасностей после Разорения, на чьей стороне фракции и за что герои могут получить гражданство. Правила общественных работ, приключения и письмо администрации Лиги.",
-      "date": "2026-12-14T17:17:44+02:00",
+      "date": "2026-12-14T18:46:30+02:00",
       "author": "Alan Patrick",
       "tags": [
         "Перевод",
@@ -2738,7 +3066,12 @@
     ],
     "linksReview": "URL двух архивов, старого домена, издания (автоматическая проверка 403 в WP-037) и документа проверены по реестрам. Ссылки на WP-037, Мулмастер и «Утраченные предания» проверены. Упомянутый Greg Marks, State of Mulmaster с листом учёта на с. 7 найден локально по названию и адресу из mulmaster.mdx. Проверены все 7 страниц, 701495 байт, ссылка и один File. Имя автора приложения и расширение в заголовке. Новых внешних URL в плане нет, существующий получит ещё одну ссылку. Добавлена отсылка к Эдикту в WP-039. При интеграции отложить эти ссылки до появления целей.",
     "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.",
-    "missingImages": 0
+    "missingImages": 0,
+    "checks": {},
+    "liveDate": "2026-12-14T18:46:30+02:00",
+    "deferred": [
+      "WP-039"
+    ]
   },
   "WP-039": {
     "state": "ready",
@@ -2788,10 +3121,850 @@
     "missingImages": 0
   },
   "WP-040": {
-    "state": "working",
-    "step": "edit",
-    "next": "Вычитать текст и сверить с оригиналом",
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
     "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-040/article-bc98b335b66391b678b9cccf19791167dc8722f0d83ad3b7d0698bb9d26153a6.json",
-    "slug": "mulmaster-and-the-east"
+    "slug": "mulmaster-and-the-east",
+    "media": [
+      [
+        "План города, с. 93",
+        "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Mysteries%20of%20the%20Moonsea.pdf",
+        "public/images/mulmaster-and-the-east-1.png · map.png"
+      ],
+      [
+        "Обложка",
+        "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Mysteries%20of%20the%20Moonsea.pdf",
+        "src/assets/covers/mulmaster-and-the-east.png · map.png"
+      ],
+      [
+        "Дороги",
+        "https://adventurersleague.wordpress.com/wp-content/uploads/2018/04/thevastnorth2er.jpg",
+        "public/images/mulmaster-and-the-east-2.jpg · mulmaster-and-the-east-2.jpg"
+      ],
+      [
+        "Панорама, с. 89",
+        "https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Mysteries%20of%20the%20Moonsea.pdf",
+        "public/images/mulmaster-and-the-east-3.png · panorama.png"
+      ],
+      [
+        "Миниатюра плана",
+        "https://adventurersleague.wordpress.com/wp-content/uploads/2018/04/phoca_thumb_l_06_mulmaster.jpg",
+        "640 × 380, заменена полной картой из книги"
+      ]
+    ],
+    "article": "src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx",
+    "kind": "translation",
+    "images": 3,
+    "frontmatter": {
+      "title": "Мулмастер и восток Лунного моря в 1300-х годах ЛД",
+      "description": "ПЕРЕВОД - Что открывается за стенами города, похожего с моря на жемчужину, и как вовлечь героев с 9-го по 15-й уровень в борьбу Красных Волшебников с Зентаримом. План Мулмастера и карта дорог на севере Простора.",
+      "date": "2026-12-14T17:35:48+02:00",
+      "author": "Darrin Drader",
+      "tags": [
+        "Перевод",
+        "D&D 3.x",
+        "Забытые Королевства",
+        "Лунное море",
+        "Мулмастер",
+        "Город",
+        "Карты",
+        "Кампания",
+        "Советы Мастеру",
+        "Политика и власть"
+      ],
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/mulmaster-and-the-east.png"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "Две локальные записи тождественны по содержанию. Все 1028 слов эпиграфа, обзора и советов совпали с [Mysteries of the Moonsea](https://housegriffon.com/RPG/Games/DnD/dd3.x/ForgottenRealms/Mysteries%20of%20the%20Moonsea.pdf) на с. 88–89 после снятия переносов и лигатур. Издание Wizards of the Coast, июнь 2006. Страницы WP заново не скачивались. В реестрах и статьях пересекаются лишь справочные ссылки и тематика, более поздние события WP-037–039 относятся к иной эпохе и редакции.",
+    "fidelity": "Сохранены речь Рассандилла под именем Сельфарила, морской и наземный ракурсы одного города, направление Белой реки по книге, уровни 9–15, примеры с храмом, дворянином и убийцей, конфликт Тэя с Зентаримом до последней оговорки. Различены Towers of the Blade в тексте и Tower of the Blades на плане.",
+    "proofreading": "Вычитаны диалог с Мастером, контраст между кварталами, топонимы, перечисления и подписи. Уточнены переход к шпилям и условия помощи героев обеим сторонам.",
+    "independent": "Повторная сверка оригинала и двух частей перевода выявила пять уточнений. Восстановлены панорама моря и круг влиятельных горожан, исправлены падеж у уровней, категоричность never и условность might. Второй рецензент проверил все 29 названий на дорожной карте и нашёл точное совпадение на листе 353 [комплекта TSR 1993 года](https://housegriffon.com/RPG/Games/DnD/add2/ForgottenRealms/Campaign%20Setting%20Box%20Set%20Revised.pdf#page=353).",
+    "recheck": "Изменённые предложения перечитаны в обоих разделах. Сверены названия по WP-011 и глоссариям. Даты на картах помечены как архивные, эпоха не смешана с восстановлением города.",
+    "formatReview": "Эпиграф с подписью, три основных раздела и внешние ссылки, список из 18 номеров и четыре группы подписей, панорама с именем художника. Иллюстрации и мелкие подписи просмотрены визуально, MDX проверен разбором. Таблиц нет.",
+    "metadata": "С выходных данных проверены автор именно этой главы Darrin Drader, редакторы, картографы и художник. Новый перевод, точный URL английской перепечатки. Проверены заголовок, описание, ISO-дата, категория, переводчик, теги и обложка.",
+    "tagsReview": "D&D 3.x для 3.5. Город и регион раскрыты и в тексте, и на картах. Советы по кампании и политические интриги занимают второй раздел. Десять канонических тегов.",
+    "linksReview": "Архивные URL и книга проверены по реестрам. Ссылки на три энциклопедии общие с WP-037. Wikia ведёт на Fandom с ответом 403, Aerie доступна. Проверена цель ссылки на WP-037. Приложений нет.",
+    "imageReview": "В WP две карты, получены JPEG с проверкой размеров. Вместо уменьшенного плана взят оригинал 1007 × 600, с. 93, он же обложка. Цветной фрагмент карты дорог 361 × 477 из WP чётче соответствующей части полного листа. Возвращена книжная панорама Рона Лемена, с. 89. Для обеих карт даны русские легенды.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-041": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-041/article-f91c2651be9ea49d53d6ef514ca258bc964696fcd95a91fee4e72bf567762d9e.json",
+    "slug": "the-current-state-of-hillsfar",
+    "article": "src/content/posts/forgotten-realms/the-current-state-of-hillsfar.mdx",
+    "kind": "translation",
+    "images": 1,
+    "frontmatter": {
+      "title": "Хиллсфар после Ярости демонов",
+      "description": "ПЕРЕВОД - Как пал режим Торина Номертала и почему новый Первый Лорд Хиллсфара ищет союза с эльфами Миф Драннора. Два Великих закона, храмы, окрестные селения и услуги заклинателей в приключениях Лиги.",
+      "date": "2026-12-14T17:42:20+02:00",
+      "author": "Greg Marks, Robert Adducci, Bill Benham, Travis Woodall, Claire Hoffman, Alan Patrick",
+      "tags": [
+        "Перевод",
+        "D&D 5e",
+        "Adventurers League",
+        "Забытые Королевства",
+        "Лунное море",
+        "Хиллсфар",
+        "Город",
+        "История сеттингов",
+        "Политика и власть",
+        "Культы и религия"
+      ],
+      "translator": "Авторство перевода утеряно. Доперевод перечня святилищ и врезки — Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/the-current-state-of-hillsfar.png"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "Две локальные выгрузки отличаются только испорченным HTML подписи и оформлением. Сверены [полный текст сборника](https://pdfcoffee.com/ddal00-02-lost-tales-of-myth-drannorpdf-pdf-free.html) и издательское превью с главой 2 на с. 3–6. Ранняя The State of Hillsfar и существующий [Хиллсфар](/posts/forgotten-realms/hillsfar) относятся к иным этапам истории. На сайте Маалтир всё ещё у власти, здесь он уже погиб, Торин свергнут и правит Йистрал. Реестры, оба дерева и очереди проверены. Пересказа этих событий там нет.",
+    "fidelity": "Сверены 35 текстовых блоков, два закона, даты, причинность переворота, фракции, все селения и храмы. Восстановлены малые святилища и врезка со с. 6. В 1383 году незерильцы разрушили твердыню, игры длились месяц. «Два десятилетия» при 1354–1372 оставлено как авторское округление. Сохранены беженцы из Флана, чьи семьи остались в Мулмастере.",
+    "proofreading": "Исправлены кальки, рассыпавшаяся подпись, «Миф ЛДаннор», ошибочные «античеловеческая риторика» и «Городская Стража», согласование, смена времён, имена Эланил и Торина. Восстановлены голос Истханы и противопоставление двух законов.",
+    "independent": "Три редакторские сверки, включая полную по en.txt. Проверены восемь дат, пять фракций и общий дневной предел. По оригиналу исправлены мотив Йистрала, местонахождение Первого Лорда и контроль доступа к Спуску. По титрам и отрисованным страницам подтверждены коллектив авторов и отсутствие единоличной подписи.",
+    "recheck": "Перечитаны исправленные абзацы, свободы зентов, изгнание, полномочия коменданта и выбор преемника, жреческие услуги. Сохранено единое Номертал для Nomerthal и Nomenthal. Бард и волшебник снабжены оригиналами.",
+    "formatReview": "Эпиграф с подписью, пять разделов, два выделенных закона, врезка, карта с легендой и отдельная ссылка на ранний период. Визуально проверены страницы книги и карта с мелкими подписями. Таблиц нет.",
+    "metadata": "Указаны шесть разработчиков книги, первым Greg Marks. Сохранены сведения о редактуре, художниках и вёрстке. Глава без персональной подписи. Старый перевод без авторства, отдельно указан доперевод. Проверены все поля, дата и описание периода.",
+    "tagsReview": "Хиллсфар раскрыт в деталях. D&D 5e, события после третьего сезона Лиги. История сеттингов, управление и религия обоснованы разделами, единичные упоминания фракций отдельных тегов не получили.",
+    "linksReview": "Исправлена ссылка из WordPress от 20.03.2018 на существующий hillsfar.mdx, городской очерк сверён по содержанию. Указана исходная русская запись, исключена из очереди внешних ссылок как этот же перевод. Издательский PDF — источник главы, самостоятельных приложений нет. Страницы WP повторно не загружались.",
+    "imageReview": "У обеих копий в теле ноль рисунков. У второй в featured_image карта Лунного моря 5239 × 3936, получена через загрузчик и визуально сверена, вынесена также в текст с русскими обозначениями. В книге только декоративный фон с деревом.",
+    "media": [
+      [
+        "Карта Лунного моря",
+        "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/moonsea2.png",
+        "public/images/the-current-state-of-hillsfar-1.png"
+      ],
+      [
+        "Обложка",
+        "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/moonsea2.png",
+        "src/assets/covers/the-current-state-of-hillsfar.png"
+      ],
+      [
+        "С. 6",
+        "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/247140-sample.pdf",
+        "Фоновое дерево без подписи, декор врезки исключён"
+      ]
+    ],
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-042": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-042/article-ad14f955ce99ccbb7fb7f66bf6655f9a761eaadbafe27692eaceba61d9714ed4.json",
+    "slug": "thayan-resurrection",
+    "media": [
+      [
+        "Иллюстрация на с. 13",
+        "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/211385-sample.pdf",
+        "public/images/thayan-resurrection-1.jpg · castle.jpeg"
+      ],
+      [
+        "Обложка",
+        "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/211385-sample.pdf",
+        "src/assets/covers/thayan-resurrection.jpg · castle.jpeg"
+      ]
+    ],
+    "article": "src/content/posts/forgotten-realms/thayan-resurrection.mdx",
+    "kind": "translation",
+    "images": 1,
+    "frontmatter": {
+      "title": "Тэйское возрождение",
+      "description": "ПЕРЕВОД - Кто в Тэе и за его пределами пытается свергнуть Сзасса Тэма, зачем изгнанники пошли на союз с Культом Дракона и почему агенты Тэя охотятся за носителями огня заклинаний. С врезкой о магических шрамах.",
+      "date": "2026-12-14T17:51:54+02:00",
+      "author": "Jeremy Forbing with David Pakirdjian",
+      "tags": [
+        "Перевод",
+        "D&D 5e",
+        "Забытые Королевства",
+        "Тэй",
+        "Красные Волшебники Тэя",
+        "Сзасс Тэм",
+        "Организации",
+        "История сеттингов",
+        "Политика и власть",
+        "Нежить"
+      ],
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/thayan-resurrection.jpg"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "Все 1545 слов обеих локальных копий после нормализации совпали с Forgotten Realms Archetypes II: Champions of Mystery, Dungeon Masters Guild, 2017, глава Factions of Faerûn, с. 13–15. Пословно проверены местный PDF и издательский образец. Вариант Elminster’s Guide to Magic, с. 159–162, имеет иное вступление, концовку и расположение абзацев. По нему уточнены только три явных опечатки. Исключены вступление и союзники из той редакции. Дублей нет, в последнем поиске совпала собственная рабочая версия. Материал об истории Красных Волшебников на сайте самостоятельный.",
+    "fidelity": "Сохранены устройство движения, восемь зулкиров и школы, мнимое вторжение из Рашемена, политический расчёт изгнанников, пять фракций, неопределённость судьбы Рата Модара и слуха о Тэме. Восстановлены can link, slave class, they seek. Дополнено отмеченной в оглавлении врезкой со с. 15, без текста следующего ордена и служебной навигации Лиги.",
+    "proofreading": "Вычитаны параллельные эпизоды, терминология магии, неблагозвучные повторы и порядок действий. Уточнено различие между людьми, не принадлежащими к числу волшебников, и теми, кто вовсе не владеет магией.",
+    "independent": "Независимая сверка установила точную редакцию. Два предварительных расхождения сетевого извлечения (undeath, stricture) сняты проверкой местного издания и PDF издателя. Другие редакторы сверили первые две части и обе колонки врезки. Убрано добавленное условие о воле заклинателя, уточнены управление шрамом и два типа урона.",
+    "recheck": "По уточнённому снимку повторены подбор терминов, обе сверки и все предварительные проверки. Прочитаны правки в контексте. В тексте нет перенесённых из другой книги друидов или Атар. По глоссариям проверены Шандрил Шессэйр, Симбул, Хаймун, огонь заклинаний, Тэйламбар, Сзасс Тэм. Огонь и силовой урон делятся пополам.",
+    "formatReview": "Три подраздела в исходном порядке и пояснительная врезка с отдельной пометкой. Проверены обе колонки с. 13–15, порядок и заголовки, позиция рисунка, акценты и разбор MDX. Таблиц нет.",
+    "metadata": "Сверены титульные сведения с. 1–2. Автор Jeremy Forbing при участии David Pakirdjian. Указаны общие сведения об иллюстраторах, подписи к отдельной работе нет. Описание и атрибуты, дата, новый перевод, категория и обложка проверены.",
+    "tagsReview": "D&D 5e, Тэй и его магократия, организация и Сзасс Тэм подробно раскрыты. Не присвоен тег Лиги по домену репоста. Не добавлены теги за перечисление фракций.",
+    "linksReview": "PDF издателя включает все нужные страницы и служит оригиналом, это не отдельное приложение. Реестры и старые адреса проверены. Выбрана связанная публикация о Красных Волшебниках. WP сверены локально, сетевой поиск использован для атрибуции.",
+    "imageReview": "В WP картинок нет. В первоисточнике над началом раздела расположена крепость на вулкане, с. 13. Сверена визуально с полным оригиналом, извлечён JPEG 1731 × 1164, он же обложка. Иллюстрация на с. 162 иной книги с другой обрезкой не использована.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-043": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-043/article-8eacc1ff2d2bec889245c94d07cd48538cd2e440e8149362a45e044dd772cd6a.json",
+    "slug": "an-ordinary-medieval-town",
+    "plan": [
+      "src/content/posts/articles/an-ordinary-medieval-town.mdx"
+    ],
+    "article": "src/content/posts/articles/an-ordinary-medieval-town.mdx",
+    "kind": "native",
+    "images": 0,
+    "frontmatter": {
+      "title": "Обычный средневековый город",
+      "description": "Какой город увидит путник в XII–XIV веках? Gremlin разбирает, кто собирает налоги, зачем цеху собственное знамя, кого знает в лицо городская стража и почему чужакам трудно затеряться в толпе.",
+      "date": "2026-12-14T17:55:47+02:00",
+      "author": "Gremlin",
+      "tags": [
+        "Город",
+        "Исторические реалии",
+        "Миростроение",
+        "Экономика",
+        "Политика и власть",
+        "Советы Мастеру"
+      ]
+    },
+    "stageChecks": {
+      "native": true
+    },
+    "sourceReview": "Русскоязычный первоисточник Rolemancer от 02.07.2002, Gremlin. Получен по прямой ссылке Gameforums, HTTP 200. Основной текст из локального WP совпал со всеми 3639 словами после нормализации, без единого отличия. Исключены отзывы, служебные ссылки и подписи комментаторов. Прочие зеркала не ответили, для атрибуции они не потребовались. Реестры и текстовый поиск, обе копии сайта, singles и очереди не выявили дублей.",
+    "fidelity": "Сохранены вводные оговорки автора о различиях регионов и условности игрового города, население и расстояния, описания кварталов, судебные и цеховые привилегии, городская стража, ярмарки, монетный двор и просьба о двух поручителях. Авторские исторические обобщения оставлены в контексте модели для игры.",
+    "proofreading": "Вычитаны все 72 блока. Исправлены «на самом деде», «улоочках», «взымался», «курфюста», согласования и границы длинных фраз. Сохранены «ночной король», шутка о донжоне, Джим и Том, «коммонеры», странствующий подмастерье и латинское название университета.",
+    "independent": "Повторная сверка всех блоков показала совпадение чисел, отсутствие пропусков. Уточнены навыки горожан, условие отсутствия стражи и два оборота про членство в цехе.",
+    "recheck": "Сопоставлены все числа и века в порядке появления, 1–2 или 5–7 мастеров, 10–30 помощников, 30–50 км. Перечитаны исправленные абзацы, восстановлен нейтральный тон автора.",
+    "formatReview": "Восемь основных заголовков, подзаголовок о монетном дворе и редакционный подзаголовок «Цеховая иерархия» для возврата к остальным ремёслам. Таблиц нет, внешний вид исходной миниатюры проверен. Схема и MDX разобраны verify.",
+    "metadata": "Русский оригинал автора Gremlin, название и подпись по Rolemancer. Указано происхождение перепечатки. Проверены описание, дата с часовым поясом, теги и отсутствие переводческих полей, черновика и обложки.",
+    "tagsReview": "Шесть тематических тегов статьи о городской жизни для настольной игры, без системы, автора и переводческих признаков.",
+    "linksReview": "Ссылка в конце WP проверена и перенесена в строку оригинала. Профиль, отзывы и обратный адрес не включены. Внутренних ссылок и приложений у материала нет. В реестры запись не требуется.",
+    "imageReview": "В WP изображений нет. У оригинала одна восстановленная кнопка навигации с заголовком, 122 × 84 GIF. Скачана и просмотрена. Это служебная миниатюра, смысловых картинок и подходящей обложки нет.",
+    "media": [
+      [
+        "«Ушко» Rolemancer",
+        "http://gameforums.ru/figures/ushki/rol1636.gif",
+        "Кнопка с заголовком статьи исключена"
+      ]
+    ],
+    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.",
+    "missingImages": 0
+  },
+  "WP-044": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-044/article-d8eef5610433ddb0f103597b2bd096a22bf73e1dc533029ea83b2232aa74c1b7.json",
+    "slug": "how-much-does-an-adventurer-eat",
+    "plan": [
+      "src/content/posts/articles/how-much-does-an-adventurer-eat.mdx",
+      "public/images/how-much-does-an-adventurer-eat-1.jpg",
+      "public/images/how-much-does-an-adventurer-eat-2.jpg",
+      "public/images/how-much-does-an-adventurer-eat-3.jpg",
+      "public/images/how-much-does-an-adventurer-eat-4.jpg",
+      "src/assets/covers/how-much-does-an-adventurer-eat.jpg"
+    ],
+    "article": "src/content/posts/articles/how-much-does-an-adventurer-eat.mdx",
+    "kind": "native",
+    "images": 4,
+    "frontmatter": {
+      "title": "Заметки о рационах: сколько ест авантюрист?",
+      "description": "Senexal Goderic сравнивает правила еды и питья в D&D 5e с походными пайками разных эпох и предлагает свой расчёт для искателей приключений. Таблица продуктов, веса и калорийности на день.",
+      "date": "2026-12-14T17:59:43+02:00",
+      "author": "Senexal Goderic",
+      "tags": [
+        "D&D 5e",
+        "Выживание",
+        "Снаряжение",
+        "Исторические реалии",
+        "Правила",
+        "Путешествия"
+      ],
+      "cover": "~assets/covers/how-much-does-an-adventurer-eat.jpg"
+    },
+    "stageChecks": {
+      "native": true
+    },
+    "sourceReview": "VK, «Шато Сенешаля», 19.09.2020. В подписи под заголовком стоит Senexal Goderic. Основная запись и зеркало ответили 200. Все 2098 слов русской публикации и локального архива после нормализации совпадают. Сайт, singles, реестры и очереди проверены, дублей не найдено.",
+    "fidelity": "Сохранены речь автора, Вегеций с подписью, сопоставления исторических пайков, язвительные реплики и ограничения модели. Проверены главы и страницы согласно автору, значения по скриншоту правил, единицы, масса и энергетическая ценность. На снимке 01.01.1942 сумма 300 + 140 + 30 + 43 + 75 = 588 г, разность 138 г использует округление до 450 г.",
+    "proofreading": "Вычитаны все абзацы, шутки и три библиографические записи. Исправлены опечатки, граммы, диапазоны лет и килокалорий. Домашнее правило отделено от текста книги 2014 года, редакционные пояснения помечены. Суждение о падении эффективности вдвое не подтверждено источником и оставлено как авторская оценка для игры.",
+    "independent": "Два редактора сверили оригинал с перепечаткой вплоть до дневного рациона. Проверены числа, полфунта как половина дня голода, слагаемые 3201 ккал, ошибка 3,19 фунта вместо 3,2223 и ошибка единицы унции в подписи. Третий редактор проверил все 41 блок, цитату, подписи и расчёты. В примечании уточнён результат провала спасброска, у сравнения пайков пояснено округление.",
+    "recheck": "По таблице 6 продуктов и итог, сыр округлён автором до 0,142. По [таблицам NIST](https://www.nist.gov/pml/owm/metric-si/unit-conversion/approximate-conversions-us-customary-measures-metric) унция около 28,35 г, половина галлона США около 1893 мл. 192 фунта ≈ 87,1 кг, автор считает от 86. Проверены 2580, 3440, 3010, 1806 мл, 0,48 галлона и дальнейшее округление до 1850 мл, 3201 + 1295 = 4496 ккал. Потребности в жидкости индивидуальны, см. [CDC](https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/). Статья не предлагается как медицинская рекомендация.",
+    "formatReview": "Заголовки, цитата, курсив, жирные выводы, четыре подписи, библиография и доступная копия таблицы в MDX. Визуально проверены рисунки и отрисовка всех 4 столбцов и 7 строк данных из дерева MDX. Fontconfig предупреждал о недоступной записи кеша, текст и значения отображаются.",
+    "metadata": "Сверены имя автора по подписи и канал публикации, заголовок, русское описание, дата ISO со смещением, теги, локальная обложка, отсутствие переводчика и признаков черновика.",
+    "tagsReview": "Русская авторская статья, D&D 5e редакции 2014 года. Шесть тегов по темам путешествий, выживания, снаряжения, истории и правил.",
+    "linksReview": "Исходная ссылка проверена и вынесена наверх. Для редакционных примечаний сверены [глава об угрозах в пути](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/adventuring) и [вес походного рациона](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment). В статье нет приложений и других URL, библиография сохранена, записи реестров не нужны.",
+    "imageReview": "В WP четыре PNG с ответом 404. VK отдал наибольшие варианты 1370 × 614, 1600 × 900, 990 × 432 и 1301 × 443. Визуально сверены правила, портрет, документ и таблица. Картинка застолья из og:image 1280 × 752 только на обложке.",
+    "media": [
+      [
+        "Правила, с. 185",
+        "https://sun9-66.userapi.com/s/v1/ig2/T2fhOLIByowOsx8CzvuqfUh9UjhVVdXbNxXfaPwvdebVg9dEgmvqPtyAor7LPS8FGe3JpArqampxwMjGVYxKv-kr.jpg?quality=96&as=32x14,48x22,72x32,108x48,160x72,240x108,360x161,480x215,540x242,640x287,720x323,1080x484,1280x574,1370x614&from=bu&cs=1370x0",
+        "public/images/how-much-does-an-adventurer-eat-1.jpg"
+      ],
+      [
+        "Станислав Дробышевский",
+        "https://sun9-48.userapi.com/s/v1/ig2/n4ZfebDdVJyAH7lPkRUbnUHaBHo6gsGlJwKRjynWj5iif8fINMPAH06uUhER8QzkgXRZ-GJFs1Dldu4XuePz-o0x.jpg?quality=96&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,1600x900&from=bu&cs=1600x0",
+        "public/images/how-much-does-an-adventurer-eat-2.jpg"
+      ],
+      [
+        "Документ 01.01.1942",
+        "https://sun9-49.userapi.com/s/v1/ig2/Fhp-J-lQEDj9xc1GAbBB58ZQjw68f4Lb8BZluNVfj1xjxF3ymcssUfbzZn1s2yZBu2lfFo73glPu7NdY_ZXg0T5h.jpg?quality=96&as=32x14,48x21,72x31,108x47,160x70,240x105,360x157,480x209,540x236,640x279,720x314,990x432&from=bu&cs=990x0",
+        "public/images/how-much-does-an-adventurer-eat-3.jpg"
+      ],
+      [
+        "Таблица",
+        "https://sun9-67.userapi.com/s/v1/ig2/FqeSJEUUN_CIgA4_6QwZ4X3Q8QpYRIawIKRGel5Kqe9-fP-0jNDSHIQrxVpgPtaD0xsqoGD5kvABpl5MjLmn3UpNQVCd9Q.jpg?quality=96&as=32x11,48x16,72x25,108x37,160x54,240x82,360x123,480x163,540x184,640x218,720x245,1080x368,1280x436,1301x443&from=bu&cs=1301x0",
+        "public/images/how-much-does-an-adventurer-eat-4.jpg"
+      ],
+      [
+        "Обложка",
+        "https://sun9-48.userapi.com/impg/k-gNmbLtX4wbRfVesZTsWe6qw-QQ00JE_c1cRA/WMkh0zTl8RM.jpg?size=1280x752&quality=96&sign=196dffaf58cb284808d3bd9752292121&type=album",
+        "src/assets/covers/how-much-does-an-adventurer-eat.jpg"
+      ],
+      [
+        "Правила, с. 185 (архив)",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062422_0632_1.png",
+        "HTTP 404, вместо него оригинал VK"
+      ],
+      [
+        "Станислав Дробышевский (архив)",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062422_0632_2.png",
+        "HTTP 404, вместо него оригинал VK"
+      ],
+      [
+        "Документ 01.01.1942 (архив)",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062422_0632_3.png",
+        "HTTP 404, вместо него оригинал VK"
+      ],
+      [
+        "Таблица (архив)",
+        "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062422_0632_4.png",
+        "HTTP 404, вместо него оригинал VK"
+      ]
+    ],
+    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.",
+    "missingImages": 0
+  },
+  "WP-045": {
+    "state": "blocked",
+    "step": "editorial",
+    "next": "Вычитать текст и сверить с оригиналом",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-045/article-778ef3779d206572da72dff640f403cb423df22457042718aa9ca3a8c06bb3af.json",
+    "slug": "what-to-know-about-traps",
+    "kind": "native",
+    "images": 0,
+    "missingImages": 0,
+    "media": [
+      [
+        "Обложка «Шато Сенешаля»",
+        "https://sun9-37.userapi.com/impg/Wj3emZ9QI2I7Q5YYAjLTUSU-JZ71s9a72Z-w7A/Qpkt_H6htwo.jpg?size=1280x800&quality=96&sign=746bbbd61e8fdabde16a6bb352d32bcb&type=album",
+        "src/assets/covers/what-to-know-about-traps.jpg · 1280 × 800"
+      ],
+      [
+        "StopGame, вставка 1",
+        "https://images.stopgame.ru/uploads/users/2020/456715/00003.sfr17Oe.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 2",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/x3jqyFqBSoIgqJFcvWwtlg/00004.ZFAvq1B.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 3",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/fU_haFMN5RQIRLhr73Yztg/00006.SC9XkO5.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 4",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/SLLgsVCkiJaIQcgB_6EUbQ/00007.0gC8n_p.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 5",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/doIMGHkECjsw6Gg6RdioBA/00008.ywOhb7s.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 6",
+        "https://www.youtube.com/watch?v=db5rRtOExbA",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 7",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/mjcwpMjNagRMfkWIKfv9Vw/00010.YEiPwDz.gif",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 8",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/KwtHlc5u-qwwCv4hh1paww/00009.49mV9VG.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 9",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/1MapeIZXdJ2OrRUSqUS_8A/00027.SoeBtHg.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 10",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/FKX2XycHPvT6J79-F-83kQ/00015.zs9tUng.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 11",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/oAtfj7aDoMTgY1cmoySmbw/00024.Z35rlDG.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 12",
+        "https://www.youtube.com/watch?v=qwq3bAtPi9U",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 13",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/vGXnRS0iPvgb--6OhlMlvQ/00017.UWwTlm9.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 14",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/gYqHWzh6BzEXBgYBQMmzRQ/00020.2O_hMB0.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 15",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/acLjcBGMNytVr7XpLrzfIg/00019.uVslmls.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 16",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/jGKh62qsKrJ9NYJsLbsV2Q/00022.ktc6i5y.png",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 17",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/evO8aRuqq9GUxsFMNu-Q8A/00023.IZk7z54.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 18",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/cmw75ARhIXzTHAqq6D9e1g/00029.0OG0e9C.png",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 19",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/OCDr11ITn3RAikILtBck3Q/00021.7uoifqN.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 20",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/J7MzFt7C155WdSw4CYA7Og/00025.-mM3Nny.png",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 21",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/uHX8kpDYh27_jxJ8BNvg5g/00026.mQr69RY.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 22",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/braJ4sntga1PxhkHs7ZrDg/00016.ZaoSCQn.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 23",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/M5UdMNN2weleC4brfz1WpQ/00028.pjflzak.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 24",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/9Iocelr4n2wlTEIsgwrPHg/00012.CASA1zr.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 25",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/3Ht8ykG1Vo0foXrc5BS3gQ/00013.R6YQQDu.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 26",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/Ve-sm2Rfz5H7vnZG3_dlrw/00011.oiCkV_w.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 27",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/5EC2mbAQbtyYUjskGdzkzQ/00014.b5kpzQX.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ],
+      [
+        "StopGame, вставка 28",
+        "https://images.stopgame.ru/uploads/users/2020/456715/c912x500/HSYvJYrAutkKERfSmdqpOw/00031.6cweKFK.jpg",
+        "Добавление отдельной редакции, отсутствует в авторском тексте и WordPress"
+      ]
+    ],
+    "sourceReview": "В авторской статье VK от 30 мая 2020 года указаны Senexal Goderic и «Шато Сенешаля». Локальная выгрузка совпадает с ней, отличие в одном токене — нумерация первого заголовка в ol. В реестрах, обоих деревьях, singles и очередях совпадений нет. Две статьи Aki Halme и перевод Finitumus были источниками, автор развил их в самостоятельный русский разбор. В [версии StopGame](https://stopgame.ru/blogs/topic/103530/chto_nuzhno_znat_o_lovushkah) изменён финал, в неё добавлены примеры из кино и видеоигр. В публикации есть прямая ссылка на исходную VK.",
+    "linksReview": "Исходная публикация VK ответила 200. Обе статьи Aki Halme открылись по прямым адресам без обёрток VK. Старый link.ac/5BTw10 ведёт на посторонний домен с ответом 403. По списку источников StopGame восстановлена и проверена [публикация svolod на Имажинарии](https://imaginaria.ru/gmadvice/10-sposobov-kak-ustraivat-lovushki.html) от 19.02.2014 с явной подписью переводчика Finitumus. [Часть I](https://www.roleplayingtips.com/rptn/10-ways-to-use-traps-to-enhance-an-adventure-part-i/), [часть II](https://www.roleplayingtips.com/rptn/10-ways-to-use-traps-to-enhance-an-adventure-part-ii/). Приложений у оригинала нет.",
+    "imageReview": "В VK и WP нет иллюстраций в теле. Отдельная обложка VK получена, просмотрена и проверена в копии. Вариант StopGame содержит 26 иллюстраций под спойлерами, просмотрены миниатюры, и две ссылки на видео, которых нет в авторской версии. Материалы разных редакций не объединялись.",
+    "technical": "Название, авторство и первичный текст установлены. Снимок сохранён, select без совпадений, реестры проверены. Для русского оригинала не нужна регистрация перевода.",
+    "reason": "Повторная сверка после разрешения заменить людей на нелюдей. Такая замена оставляет практические инструкции по применению оружия неизменными. Пользователь исключил содержательную переработку. Для статьи о ловушках требовалось бы изменить само описание действия ловушек в блоках 70, 81–88, 94, 97–100. Архив оставлен целиком, без правок.",
+    "retry": "Исходник, снимок и атрибуция сохранены. Возможен повтор с версией без указанных практических инструкций. Публикация и регистрация не выполнялись.",
+    "proposedTags": [
+      "Советы Мастеру",
+      "Ловушки",
+      "Подземелье",
+      "Приключения",
+      "Дизайн НРИ"
+    ],
+    "tagsReview": "Предварительно — Советы Мастеру, Ловушки, Подземелье, Приключения, Дизайн НРИ. Четвёртая редакция упоминается как один из источников, статья применима к разным системам. Без опубликованного MDX теги не назначены.",
+    "metadata": "Автор Senexal Goderic. Русский оригинал, предполагаемая категория articles, без переводчика. Файл публикации пока не записан.",
+    "independent": "Повторно сверены восемь разделов и происхождение статьи, авторство Senexal Goderic и ссылки на Aki Halme. При проверке атрибуции установлена подпись переводчика третьего источника. Статья не применялась."
+  },
+  "WP-046": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-046/article-c824787fe66c519abccc82cb2637c27738b4cc29db568a2eb52c0174209b801b.json",
+    "slug": "ten-principles-for-memorable-characters",
+    "plan": [
+      "src/content/posts/articles/ten-principles-for-memorable-characters.mdx",
+      "public/images/ten-principles-for-memorable-characters-1.jpg",
+      "src/assets/covers/ten-principles-for-memorable-characters.jpg",
+      "public/images/ten-principles-for-memorable-characters-2.png",
+      "public/images/ten-principles-for-memorable-characters-3.png",
+      "public/images/ten-principles-for-memorable-characters-4.png",
+      "public/images/ten-principles-for-memorable-characters-5.png"
+    ],
+    "media": [
+      [
+        "Заставка, в журнале с. 10",
+        "https://cs10.pikabu.ru/post_img/big/2019/02/25/0/155104449814754327.jpg",
+        "public/images/ten-principles-for-memorable-characters-1.jpg · ten-principles-for-memorable-characters-1.jpg"
+      ],
+      [
+        "Обложка",
+        "https://cs10.pikabu.ru/post_img/big/2019/02/25/0/155104449814754327.jpg",
+        "src/assets/covers/ten-principles-for-memorable-characters.jpg · ten-principles-for-memorable-characters-1.jpg"
+      ],
+      [
+        "Принцип 2",
+        "https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 12)",
+        "public/images/ten-principles-for-memorable-characters-2.png · pic2.png"
+      ],
+      [
+        "Принцип 5",
+        "https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 15)",
+        "public/images/ten-principles-for-memorable-characters-3.png · pic3.png"
+      ],
+      [
+        "Принцип 7",
+        "https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 16)",
+        "public/images/ten-principles-for-memorable-characters-4.png · art4.png"
+      ],
+      [
+        "Принцип 11",
+        "https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 18)",
+        "public/images/ten-principles-for-memorable-characters-5.png · art5.png"
+      ]
+    ],
+    "article": "src/content/posts/articles/ten-principles-for-memorable-characters.mdx",
+    "kind": "native",
+    "images": 5,
+    "frontmatter": {
+      "title": "Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов",
+      "description": "Как отличить друг от друга пятерых морпехов в одинаковой форме, чем полезен тролль, мечтающий о цирке, и зачем после бурной ночи в таверне заправлять постель. Десять принципов отыгрыша, один бонусный и шесть золотых правил.",
+      "date": "2026-12-14T18:12:56+02:00",
+      "author": "Ниэль Ноябрёва (Rahsy)",
+      "tags": [
+        "Советы игроку",
+        "Создание персонажа",
+        "Отыгрыш",
+        "Предыстории персонажей"
+      ],
+      "cover": "~assets/covers/ten-principles-for-memorable-characters.jpg"
+    },
+    "stageChecks": {
+      "native": true
+    },
+    "sourceReview": "По журналу Dragon Hour № 1 (10) за март 2019 г., с. 10–19, в локальном PDF и [сетевой копии](https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart) подтверждены автор, редакторы и оформление. Дата авторского текста на «Пикабу» — 16 мая 2019 г. Нормализованные 4550 слов архива совпадают до «Удачи!». Оба постскриптума взяты с «Пикабу». По реестрам, имени Rahsy, заголовку, фрагментам, старому адресу и проектным файлам дублей нет.",
+    "fidelity": "Сопоставлены 75 блоков и журнальные страницы. Сохранены Ден Вайлхорн, Critical Role, все 10 принципов, психологический бонус, 1 и 99 %, 5–6 сессий, единица на к4, к100, 8–10 игроков и первые десять минут. По печатному финалу исправлено «три» на «шесть». Другая концовка приведена отдельно.",
+    "proofreading": "Восстановлены шутки и разговорные реплики по веб-версии, в том числе о сериалах. Исправлены синтаксис, ошибки в местоимениях, НПС, переходы между сценами, речь дракона и список.",
+    "independent": "Три независимые сверки. Два редактора проверили блоки 0–25 и 26–53 по двум редакциям. Третий сопоставил все 75 блоков с журналом и авторским текстом, указал на несовпадение числа правил, отрицание в шутке и две спорные формулировки правил.",
+    "recheck": "По [гл. 4 D&D 2014](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/personality-and-background) пояснена разница между слабостью и чертами. По [«Дневнику авантюриста»](https://ru.scribd.com/document/545792052) «Беспощадный» даёт переброс. Уточнено, чьё лицо на карте, перепроверены авторские дополнения и число правил.",
+    "formatReview": "Эпиграф с подписью, одиннадцать заголовков и нумерованный список из шести правил, два постскриптума. Таблиц нет. Изображения и страницы просмотрены визуально, MDX проверен без сборки.",
+    "metadata": "Русская авторская статья, категория articles. Сверены имя по подписи на с. 19, псевдоним, заголовок, описание, дата со смещением, обложка, ссылка, отсутствие полей перевода и черновика.",
+    "tagsReview": "Четыре тега об игре за персонажа, его создании и предыстории. Примеры из разных систем, единственная система не выделена.",
+    "linksReview": "Авторский оригинал открывается. Ссылка на выпуск дана отдельно. Обратная ссылка WordPress служебная. Самостоятельная статья, без приложений и цикла. Реестры перевода не меняются.",
+    "imageReview": "В WordPress нет картинок. На «Пикабу» заставка 869×490 доступна как JPEG без уменьшения, сохранена также обложкой. Сверены все страницы журнала, заставка совпадает, четыре другие работы извлечены из PDF с учётом масок. Фон страниц исключён. Проверены пять иллюстраций и обложка.",
+    "technical": "Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.",
+    "missingImages": 0
+  },
+  "WP-047": {
+    "state": "blocked",
+    "step": "fidelity",
+    "next": "Вычитать текст и сверить с оригиналом",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-047/article-fa58e173e3ff3c233c044e6864d1cd48daa70f61d6e9077e3b364b237b89e550.json",
+    "slug": "sneaky-tactics-for-weak-monsters",
+    "kind": "translation",
+    "images": 0,
+    "missingImages": 0,
+    "proposedTags": [
+      "Перевод",
+      "Джонн Фур",
+      "D&D 3.x",
+      "Советы Мастеру",
+      "Тактика монстров",
+      "Столкновения",
+      "Баланс столкновений"
+    ],
+    "media": [
+      [
+        "Разделитель разделов",
+        "https://www.roleplayingtips.com/wpcms/wp-content/uploads/rpt-divider-minor.png",
+        "Повторяется как орнамент, исключён"
+      ],
+      [
+        "og:image",
+        "https://www.roleplayingtips.com/wpcms/wp-content/uploads/rpt-divider-major.png",
+        "Разделитель, не обложка"
+      ]
+    ],
+    "sourceReview": "Локальный WordPress от 22.03.2019 сопоставлен с [выпуском 348](https://www.roleplayingtips.com/readissue.php?number=348) и повторной публикацией того же выпуска на сайте автора, а не с другими сборниками. Каноническая публикация датирована позже русской версии. У обеих английских версий совпали все 22 заголовка и подписи. Первая попытка чтения старой страницы вернула 403, повторная — 200. Среди публикаций, singles, соседних очередей и в реестрах дубля нет. Статьи о пяти комнатах и моральном выборе лишь упоминают автора.",
+    "fidelity": "Старый текст — сокращённая русская версия. Советы 1–14 идут по порядку, 16–20 сведены к пяти абзацам, затем идёт заключение. В архиве отсутствуют 15, 21, 22 и часть вступления. В исходнике выделены комментарий Telas, благодарность GMMastery и подписи к советам 15–22 — bobby.catdragon, John Blair (дважды), Tim H. (дважды), Steve, Trav, Telas. Текст не изменялся по указанию пользователя.",
+    "metadata": "Составитель Johnn Four. По указанию пользователя для старого перевода без подписи — «Авторство перевода утеряно». Публикация и регистрация нового авторского тега отложены.",
+    "tagsReview": "Предложены Перевод, Джонн Фур, D&D 3.x, Советы Мастеру, Тактика монстров, Столкновения, Баланс столкновений. В действующих статьях есть два написания имени (Джон Фор, Джонн Фур), зарегистрированного тега нет. Набор черт и подтверждение критического попадания указывают на правила 3.5.",
+    "linksReview": "Архивная ссылка [VK](https://vk.com/@316251277-gmtips05) возвращает HTTP 200 с сообщением об отсутствии страницы, также проверены vk.ru и вариант id. Выпуски [53](https://www.roleplayingtips.com/rptn/rpt53-8-deadly-combat-tips/) и [113](https://www.roleplayingtips.com/rptn/rpt113-6-tips-making-monsters-meaner/) открылись с переадресацией. Вложения не найдены.",
+    "imageReview": "В локальном архиве нет иллюстраций, в обеих версиях Roleplaying Tips нет содержательных рисунков. У веб-версии og:image и вставки в статье — разделители.",
+    "technical": "Сохранены снимок и сведения об эквивалентности адресов выпуска 348. select нашёл КЗ, рейнджера, клерика, чародея, дварфа и контекстное focus. Проверены реестры. Действия публикации не запускались.",
+    "reason": "Повторная сверка после разрешения заменить людей на нелюдей. Такая замена оставляет практические инструкции по применению оружия неизменными. Пользователь исключил содержательную переработку. Для статьи о монстрах пришлось бы изменить практические примеры в блоках 62, 64, 76–80. Дословная русская версия также отличается от выпуска № 348 по числу разделов. Архив оставлен целиком, без правок.",
+    "retry": "Исходник, снимок и атрибуция сохранены. Возможен повтор с версией без указанных практических инструкций. Публикация и регистрация не выполнялись.",
+    "independent": "Повторная сверка подтверждает соответствие разделам 1–14 и 16–20, отличия финала и состав участников. В § 12 прямо указана D&D 3.x, в переводе вместо обычно одной внеочередной атаки за раунд упоминается реакция. В § 3 восемь-девять часов и отдельное время для клериков сведены к восьми часам."
+  },
+  "WP-048": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-048/article-5e1ed3d121a8b21303e3cc4b569c6e4d5c8a1c53ff6415d945f355ac0bb005ee.json",
+    "slug": "flowfire",
+    "media": [
+      [
+        "Заставка",
+        "https://dungeon.nightmare.org/DungeonMagazine039.pdf (с. 18)",
+        "public/images/flowfire-1.png · art1.png"
+      ],
+      [
+        "Обложка",
+        "https://dungeon.nightmare.org/DungeonMagazine039.pdf (с. 18)",
+        "src/assets/covers/flowfire.png · art1.png"
+      ],
+      [
+        "Мини-приключения",
+        "https://dungeon.nightmare.org/DungeonMagazine039.pdf (с. 19)",
+        "public/images/flowfire-2.png · art2.png"
+      ],
+      [
+        "Китобои",
+        "https://dungeon.nightmare.org/DungeonMagazine039.pdf (с. 22)",
+        "public/images/flowfire-3.png · art3.png"
+      ]
+    ],
+    "article": "src/content/posts/translations/flowfire.mdx",
+    "kind": "translation",
+    "images": 3,
+    "frontmatter": {
+      "title": "Горящий Поток. Девять интригующих столкновений для странствующих в Потоке",
+      "description": "ПЕРЕВОД - Девять мини-приключений для Spelljammer из журнала Dungeon № 39. В Потоке герои могут встретить человека, пропавшего три века назад, наткнуться на пиратов Томигана Рекса или подобрать загадочный сундук. Для персонажей 5–9-го уровней AD&D 2-й редакции.",
+      "date": "2026-12-14T18:23:59+02:00",
+      "author": "Steven Kurtz",
+      "tags": [
+        "Перевод",
+        "Стивен Куртц",
+        "AD&D и BECMI",
+        "Приключения",
+        "Случайные встречи",
+        "Случайные таблицы",
+        "Путешествия",
+        "НИП"
+      ],
+      "translator": "Скорее всего Дрого",
+      "cover": "~assets/covers/flowfire.png"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "Сверены локальная выгрузка и скачанный [Dungeon № 39](https://dungeon.nightmare.org/DungeonMagazine039.pdf), январь–февраль 1993, с. 18–23. Есть и [запись Internet Archive](https://archive.org/details/dungeon-magazine-039). Для ссылки использован выпуск с печатным оригиналом. На с. 18 подпись Steven Kurtz, в архиве Steve. Сохранены печатное имя и оговорка о переводчике. Дублей по URL, названию, фрагментам, авторам и slug в реестрах, проекте и очередях нет.",
+    "fidelity": "Сопоставлены с шестью сканами вводка, биография и девять мини-приключений. Один шанс из двадцати за неделю. Два ряда проверок — к100 (01–00 без пробелов и пересечений) и к12 (8 строк). Сверены THAC0, КЗ, хиты, SR, атаки, спасброски, магия и награды. Расхождения самого источника не выровнены. У киндори 3 мили соответствуют 10 гексам, у крайена 12. При 16 людоедах в списке напечатаны только 15 значений хитов с повторами. Сохранены характеристики и последовательность раундов Шмяка.",
+    "proofreading": "Восстановлены абзацы из pre, исправлены сущности, склонение имён и названия кораблей. Проверены голоса персонажей, анекдот о хомячках, примечания, названия заклинаний и надпись на сундуке. Самостоятельных сюжетных дополнений нет.",
+    "independent": "Три редактора сверили со сканами и архивом блоки 4–28, 29–34 и 35–46. Исправлены условия найма Смока, срок службы Грифтера, C8 Недилин и баклер, условие распознавания крайена и штраф при вскрытии сундука.",
+    "recheck": "По страницам уточнены ошибки текстового слоя. Снимок обновлён, исходная версия до исправления OCR сохранена, select повторён. Проверены жемчужины по 100 зм, 30° вместо 300, 8к8, −20 %, 481 пм, 23 камня, 23 заклинания с повторами, десять способностей и 30 членов экипажа. Уточнено сокращение ЗТ.",
+    "formatReview": "Уровни разделов ## и ###. Проверены цитата, два вида звёздочек у заклинаний и списки добычи. Визуально проверена локальная отрисовка восьми строк таблицы, несмотря на уведомление Fontconfig об отсутствии доступного для записи кеша. Сборку не запускали.",
+    "metadata": "Сверены заголовок, описание и его префикс, дата, author по скану, translator без превращения предположения в факт, категория, slug, строка оригинала и обложка.",
+    "tagsReview": "Перевод, новый автор Стивен Куртц, AD&D и BECMI (2-я редакция), приключения, путешествия, НИП, случайные встречи и таблицы. Отдельного тега Spelljammer нет.",
+    "linksReview": "В журнале ссылки на планы палуб относятся к отдельному коробочному набору, в этом выпуске их нет. Есть номера помещений и ссылки на книги, журнал Dragon № 159. Сохранены. Обратная ссылка WP служебная. Вложений и оглавления цикла нет. Предпросмотр добавляет только translated-articles.md.",
+    "imageReview": "В архиве изображений нет. Из кэшированного PDF извлечены все три иллюстрации Steve Schwartz со с. 18, 19, 22. Заставка служит обложкой. Визуально проверены страницы, границы рисунков, содержание и подписи. Карты отсутствуют.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-049": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-049/article-8af2e381691e9731123124e4b8912299c252589e6fad5480c82423021d458342.json",
+    "slug": "the-ecology-of-the-xixchil",
+    "media": [
+      [
+        "Передняя конечность",
+        "https://dragon.nightmare.org/DragonMagazine266.pdf (с. 82)",
+        "public/images/the-ecology-of-the-xixchil-1.png · art1.png"
+      ],
+      [
+        "Лавка Дротик",
+        "https://dragon.nightmare.org/DragonMagazine266.pdf (с. 83)",
+        "public/images/the-ecology-of-the-xixchil-2.png · art2.png"
+      ],
+      [
+        "Обложка",
+        "https://dragon.nightmare.org/DragonMagazine266.pdf (с. 83)",
+        "src/assets/covers/the-ecology-of-the-xixchil.png · art2.png"
+      ],
+      [
+        "Приложение",
+        "https://dragon.nightmare.org/DragonMagazine266.pdf (с. 87)",
+        "public/images/the-ecology-of-the-xixchil-3.png · art3.png"
+      ],
+      [
+        "Знак рубрики с. 82",
+        "https://dragon.nightmare.org/DragonMagazine266.pdf",
+        "Элемент журнальной шапки, не иллюстрация к рассказу"
+      ]
+    ],
+    "article": "src/content/posts/translations/the-ecology-of-the-xixchil.mdx",
+    "kind": "translation",
+    "images": 3,
+    "frontmatter": {
+      "title": "Передельщики. Экология ксиксчила",
+      "description": "ПЕРЕВОД - В «Телесной лавочке Дротик» можно заказать новый облик. Главное — объяснить хозяйке, что вы имеете в виду. Рассказ о ксиксчилах из мира Spelljammer, 24 примечания и расценки на телесные изменения для AD&D 2-й редакции.",
+      "date": "2026-12-14T18:30:07+02:00",
+      "author": "Johnathan M. Richards",
+      "tags": [
+        "Перевод",
+        "Джонатан М. Ричардз",
+        "AD&D и BECMI",
+        "Бестиарий",
+        "Расы",
+        "Культура и обычаи",
+        "Торговля и ремесло",
+        "Правила"
+      ],
+      "translator": "Дрого",
+      "cover": "~assets/covers/the-ecology-of-the-xixchil.png"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "Сверены локальный WordPress и [Dragon № 266](https://dragon.nightmare.org/DragonMagazine266.pdf), декабрь 1999, с. 82–89. Прочитаны сканы, распознавание использовано как вспомогательный снимок. Исходная подпись Дрого и ссылка на его профиль сохранены. Обнаружено приложение с с. 87–89, отсутствовавшее в WP. Перевод приложения подписан отдельно. Дублей по автору, тексту, именам, адресам, названию и slug не найдено.",
+    "fidelity": "Сверены рассказ, 24 примечания, 17 подразделов приложения и две таблицы. Сохранены шутка о MM-93, развязка с сильфом и заметка о Годе Жука. В описаниях фантастических имплантатов с. 89 переданы их игровые свойства, цены и ограничения без технических подробностей устройства оружия. Единица 1 800 принята за золотые монеты по контексту. Все суммы игрового мира относятся к AD&D 2-й редакции.",
+    "proofreading": "Восстановлены тире в диалогах, согласование, сноски, разграничены автор и переводчик, согласованы Дротик, Шип, Дикий Цветок, Спираль и Моргенштерн. В переводе Дрого для Refuge оставлено «Пристанище», в WP-048 то же название переведено как «Убежище».",
+    "independent": "Три исполнителя независимо проверили по изображениям журнальных страниц блоки 8–79, 24 примечания и приложение. Восстановлены знак 12, цвет глаз в примечании 8 и отсылка к странице 40 в примечании 21. Редактор таблиц подтвердил сроки и цены.",
+    "recheck": "По алфавиту терминов проверены дварф, Класс Защиты и КЗ. Слово focus в данном контексте не предмет. Повторно подсчитаны 24 ссылки и 24 определения сносок, Сила 18/00, шаги КЗ до −9, 10к10 яиц, скорость 12 (D), надбавка 3. Сверена развязка и цена дополнительных изменений.",
+    "formatReview": "Рассказ, приложение с заголовками ## и ###, две таблицы, 24 сноски. Визуально проверена локальная отрисовка всех строк 6 + 9 и границ столбцов, несмотря на уведомление Fontconfig о кеше шрифтов. Сайт не собирался.",
+    "metadata": "Сверены автор Johnathan M. Richards и художник Dave Dorman по подписи на с. 82, переводчик по архиву, доперевод по объёму. Категория translations, префикс, заголовок, описание, дата, теги и cover проверены.",
+    "tagsReview": "Перевод, новый автор Джонатан М. Ричардз, AD&D и BECMI, Бестиарий, Расы, Культура и обычаи, Торговля и ремесло, Правила. Современная редакция D&D не приписана.",
+    "linksReview": "Выпуск получен из сети. Ссылку на профиль [Дрого](https://drogo-of-athas.livejournal.com/) сохранили как авторскую атрибуцию и исключили из внешнего реестра, при повторных попытках истекало время ожидания. Это не доказательство удаления. Упомянутая статья Эда Гринвуда относится к Dragon № 159. Вложений нет. Нет основания считать обзор ксиксчилов продолжением приключения WP-048.",
+    "imageReview": "В архиве иллюстраций нет. Из PDF извлечены и проверены три работы со с. 82, 83 и 87. На первой исключён текст подписи из поля рисунка, выходные данные перенесены в статью. Вторая использована и как обложка. Значок рубрики в шапке исключён.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
+  },
+  "WP-050": {
+    "state": "ready",
+    "step": "stage",
+    "next": "Дождаться допуска к интеграции",
+    "snapshot": "D:/Palant/DOCS/GITHUB/cyborgsandmages/tasks/wordpress-transfer/work/WP-050/article-c2f84914b8144d50b3ce6e87f433d5218f9d0e3638a114362fc0b5ff596fe4d6.json",
+    "slug": "the-ecology-of-the-neogi",
+    "media": [
+      [
+        "Разворот, неоги",
+        "https://dragon.nightmare.org/DragonMagazine214.pdf (с. 54–55)",
+        "public/images/the-ecology-of-the-neogi-1.png · art1.png"
+      ],
+      [
+        "Обложка",
+        "https://dragon.nightmare.org/DragonMagazine214.pdf (с. 54–55)",
+        "src/assets/covers/the-ecology-of-the-neogi.png · art1.png"
+      ],
+      [
+        "Заглавие с. 53",
+        "https://dragon.nightmare.org/DragonMagazine214.pdf",
+        "Заголовок передан текстом"
+      ]
+    ],
+    "article": "src/content/posts/translations/the-ecology-of-the-neogi.mdx",
+    "kind": "translation",
+    "images": 1,
+    "frontmatter": {
+      "title": "Экология неоги. Демоны Потока",
+      "description": "ПЕРЕВОД - Капитан Орландо встречает в Потоке корабль неоги. Рассказ для Spelljammer, примечания об обществе и богах неоги, их миф о сотворении мира и три таблицы для AD&D 2-й редакции.",
+      "date": "2026-12-14T18:35:06+02:00",
+      "author": "Jon Winter",
+      "tags": [
+        "Перевод",
+        "Йон Винтер",
+        "AD&D и BECMI",
+        "Бестиарий",
+        "Расы",
+        "Культура и обычаи",
+        "Пантеоны и божества",
+        "Правила"
+      ],
+      "translator": "Дрого",
+      "cover": "~assets/covers/the-ecology-of-the-neogi.png"
+    },
+    "stageChecks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "sourceReview": "Проверены локальная выгрузка и полученный из сети [Dragon № 214](https://dragon.nightmare.org/DragonMagazine214.pdf), февраль 1995, с. 53–56, 58. С. 57 — реклама. На с. 53 подпись Jon Winter, а в оглавлении напечатано Jon Winters и ошибочный старт 52. Принята подпись на статье. Дублей в обоих деревьях, справочниках, singles и очередях нет.",
+    "fidelity": "Сопоставлены 51 архивный блок рассказа, вводка к примечаниям, 11 примечаний, имена пяти божеств и миф о происхождении. Восстановлены отсутствовавшие в архиве три таблицы с. 54. Возраст зрелости 2 месяца, старость в 15 лет, почтенный возраст 30 лет, естественная продолжительность жизни около 45 лет. Пределы уровней — по 12.",
+    "proofreading": "Исправлены опечатки в имени Орландо, согласованы Альвират и Фельдар, сохранены нарушенный порядок слов в речи неоги, голоса пленных, мысленные реплики иллитида, непереводимые имена и использованные Дрого названия существ.",
+    "independent": "Три исполнителя проверили рассказ и две части примечаний. Сверены телепатические реплики, проверка Телосложения, доступ к сфере Исцеления в обратном виде, заключительный ритуал, божества и сроки жизни.",
+    "recheck": "Проверены пары ссылок на 11 сносок, −15 к Харизме для гуманоидов, модификаторы трёх возрастов, инфразрение, один волшебник из десяти и жрец из двадцати, шесть-семь из сорока выживших. Focus — зрительное восприятие. Все данные проверены по страницам.",
+    "formatReview": "Разделены рассказ, таблицы и материал о неоги. Три таблицы визуально сверены со сканом и локальной отрисовкой, предупреждение Fontconfig о кеше шрифтов отрисовке не помешало. Проверены переносы в длинных сносках. Сборку не запускали.",
+    "metadata": "Сверены имя автора и художника David O. Miller по с. 53, имя Дрого по архиву, подпись перевода таблиц, описание с префиксом, категория, slug, cover и дата.",
+    "tagsReview": "Перевод, новый автор Йон Винтер, AD&D и BECMI, Бестиарий, Расы, Культура и обычаи, Пантеоны и божества, Правила. Подробно описан пантеон, отдельные божества тегами не отмечаются.",
+    "linksReview": "Номер журнала доступен. Текстом указаны ссылки на публикацию о магии в Dragon № 184 и справочники. В архиве лишь служебный адрес кросспоста. Отдельных вложений нет, самостоятельная статья. В preview меняется только реестр переводов.",
+    "imageReview": "В архиве иллюстраций нет. Обе половины гравюры Дэвида О. Миллера на с. 54–55 объединены с удалением поля переплёта. Визуально проверена стыковка, обложка повторяет рисунок. Декоративные буквы заглавия и реклама исключены.",
+    "technical": "Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.",
+    "missingImages": 0
   }
 }

@@ -1,14 +1,14 @@
 # WP-014 · Закон и порядок в Вотердипе
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №6216](https://cyborgsandmages.wordpress.com/2022/10/11/zakon-i-poryadok-v-glubokovode/) от 2022-10-11T17:21:04+03:00. SHA-256 HTML проверен.
 - [WordPress №5232](https://cyborgsandmages.wordpress.com/2019/06/09/law-and-order-in-waterdeep/) от 2019-06-09T04:11:11+03:00. SHA-256 HTML проверен.
 - [City of Splendors. Campaign Guide. Law & Order (excerpts)](https://manuals.plus/m/eadc5897951e92e03b7af97fb9d7987527a2c43d1556755a522b6fd864f8eafb) — Steven Schend with Ed Greenwood.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/law-and-order-in-waterdeep) · src/content/posts/forgotten-realms/law-and-order-in-waterdeep.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/law-and-order-in-waterdeep) · src/content/posts/forgotten-realms/law-and-order-in-waterdeep.mdx
 - Категория forgotten-realms. Автор — Steven Schend with Ed Greenwood. Перевод — Авторство перевода утеряно. Доперевод пропущенного пункта и уточнений — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, AD&D и BECMI, Забытые Королевства, Глубоководье, Город, Политика и власть, Организации, Правила.
-- Дата в MDX 2026-12-14T14:36:25+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:40:52+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — Эпоха и механика AD&D 2-й редакции, соответствующий единый тег AD&D и BECMI. Глубоководье канонично в тегах. Использованы восемь тегов с темами городского управления, организаций и правил.
 - **Ссылки и приложения** — Адрес оригинала ведёт к тексту книги. Старая обратная ссылка снята. По смыслу добавлена только проверенная ссылка на послереформенную стражу после 1491 DR. В реестрах замен нет. Вложений ни в одной копии нет.
 - **Иллюстрации** — В обеих выгрузках и на живых страницах нет изображений, вложений и обложки. В проверенных фрагментах книги нет содержательных схем. Орнаменты и общая обложка комплекта не относятся к выборке.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

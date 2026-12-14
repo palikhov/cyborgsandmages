@@ -1,13 +1,13 @@
 # WP-010 · Налоги, дань и пошлины. Тотально тривиальный трактат
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №6215](https://cyborgsandmages.wordpress.com/2022/10/11/nalogi-dan-i-poshliny/) от 2022-10-11T17:12:37+03:00. SHA-256 HTML проверен.
 - [The Totally Trivial Treatise on Tributes, Taxes and Tolls.](https://www.reddit.com/r/DnDBehindTheScreen/comments/iw16ib/the_totally_trivial_treatise_on_tributes_taxes) — Isphus.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/tributes-taxes-and-tolls) · src/content/posts/translations/tributes-taxes-and-tolls.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/tributes-taxes-and-tolls) · src/content/posts/translations/tributes-taxes-and-tolls.mdx
 - Категория translations. Автор — Isphus. Перевод — Евгений Вислоухов.
 - Теги — Перевод, Isphus, Миростроение, Экономика, Исторические реалии, Деньги и цены, Торговля и ремесло, Сюжетные зацепки.
-- Дата в MDX 2026-12-14T14:02:48+02:00. Обложка — ~assets/covers/tributes-taxes-and-tolls.jpg.
+- Дата в MDX 2026-12-14T18:40:01+02:00. Обложка — ~assets/covers/tributes-taxes-and-tolls.jpg.
 
 ## Сверка
 
@@ -18,10 +18,10 @@
 - **Повторная проверка** — По исходнику повторно сверены высказывание о странах Ближнего Востока и Мизинце, собственная гипотеза о выборах, формула X работников на Y дней и заключение о фэнтезийной налоговой службе.
 - **Оформление** — Разделы второго уровня, нумерация 1–10, две цитаты и зачёркивание. Визуально проверены два кадрирования обложки.
 - **Атрибуты** — Проверены название, префикс, описание, дата, автор, подпись переводчика, восемь тегов, обложка, категория translations.
-- **Теги** — Добавлено точное соответствие Isphus в рабочую копию. Нет привязки к редакции 5e, хештег репоста исключён.
+- **Теги** — Добавлено точное соответствие Isphus в рабочую копию. Нет привязки к редакции 5e, хештег репоста исключён. В текущем справочнике добавлено соответствие Isphus → Isphus.
 - **Ссылки и приложения** — Старые адреса /library/ со стороны прямого клиента вернули 403. Веб-проверка подтвердила страницы расшифровки и аудиолекции в разделах Mises Daily и Podcasts. Исходные ссылки ведут на страницы, прямых файлов нет. ArtStation отвечает 403, ссылка и кредит сохранены по Long Story Short. Профиль и сообщество Reddit исключены. Обратных ссылок нет.
 - **Иллюстрации** — В WP и Reddit нет иллюстраций в теле. Для обложки выбран полный пейзажный JPEG 1920 × 960 вместо узкой обрезки. Это таможенник художника Peng Lu. Счётчик исключён.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -31,3 +31,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.

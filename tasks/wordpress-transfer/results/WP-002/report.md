@@ -1,13 +1,13 @@
 # WP-002 · Как уместить 600 страниц «Короледела» в трёхстраничный гекскраул
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5809](https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl/) от 2022-08-07T06:53:22+03:00. SHA-256 HTML проверен.
 - [Condensation in action: from 600-page AP to 3-page hexcrawl!](http://udan-adan.blogspot.com/2016/03/condensation-in-action-from-600-page-ap.html) — Joseph Manola.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/kingmaker-condensed) · src/content/posts/translations/kingmaker-condensed.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/kingmaker-condensed) · src/content/posts/translations/kingmaker-condensed.mdx
 - Категория translations. Автор — Joseph Manola. Перевод — Антон "Палант" Палихов.
 - Теги — Перевод, Joseph Manola, Гекскраул, Песочница, Адаптация приключений, Карты, Ключи локаций, Дикая местность, Сюжетные зацепки.
-- Дата в MDX 2026-12-14T12:46:53+02:00. Обложка — ~assets/covers/kingmaker-condensed.png.
+- Дата в MDX 2026-12-14T18:37:02+02:00. Обложка — ~assets/covers/kingmaker-condensed.png.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Joseph Manola соответствует таблице авторов. Ключи и карта относятся к переработке кампании в песочницу. Для Pathfinder системного тега нет.
 - **Ссылки и приложения** — Архив перевода связан с примечанием. У оригинала HTTP canonical подтверждён на странице HTTPS. Внешних ссылок на изображения в MDX нет. Нет приложений и старых ссылок на замену.
 - **Иллюстрации** — Визуально сопоставлены авторский PNG и карта WordPress. Обе версии 435 × 410, SHA-256 декодированных RGBA совпадает. На карте видны координаты. Обложка — авторская карта.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.

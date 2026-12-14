@@ -1,14 +1,14 @@
 # WP-031 · Элдрет Велуутра. Победный Клинок Народа
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №4117](https://cyborgsandmages.wordpress.com/eldret-veluutra/) от 2016-04-06T06:07:26+03:00. SHA-256 HTML проверен.
 - [WordPress №379](https://adventurersleague.wordpress.com/%d1%8d%d0%bb%d0%b4%d1%80%d0%b5%d1%82-%d0%b2%d0%b5%d0%bb%d1%83%d1%83%d1%82%d1%80%d0%b0/) от 2016-04-06T05:07:26+03:00. SHA-256 HTML проверен.
 - [The Eldreth Veluuthra · Champions of Ruin and Lords of Darkness](https://cyborgsandmages.wordpress.com/eldret-veluutra) — Jeff Crook, Wil Upchurch, Eric L. Boyd, Jason Carl, Sean K Reynolds.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/eldreth-veluuthra) · src/content/posts/forgotten-realms/eldreth-veluuthra.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/eldreth-veluuthra) · src/content/posts/forgotten-realms/eldreth-veluuthra.mdx
 - Категория forgotten-realms. Автор — Jeff Crook, Wil Upchurch, Eric L. Boyd, Jason Carl, Sean K Reynolds. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Забытые Королевства, D&D 3.x, Организации, Расы, Статблоки, Столкновения, Тактика, Арфисты.
-- Дата в MDX 2026-12-14T16:18:09+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:45:01+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — D&D 3.x для двух изданий, расы и организация, характеристики и тактика встреч. Арфисты — основные противники в обеих книгах с отдельным описанием их роли. Авторского тега нет.
 - **Ссылки и приложения** — Сверены реестры в обоих деревьях для двух WP, старого /2016/04/eldret-veluutra/, книг и расшифровок, совпадений нет. Ссылка на Мечи Импилтура соответствует эпизоду с Раластером. Книги не были вложениями. В плане только строка перевода.
 - **Иллюстрации** — Архивы без изображений. Из сетевых PDF из общего кеша восстановлены и визуально сверены обе иллюстрации, отброшены колонтитулы и фон страницы. Подписи и имена художников под рисунками, обложка не назначалась.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

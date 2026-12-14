@@ -1,13 +1,13 @@
 # WP-018 · Часы в Забытых Королевствах
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №2147](https://adventurersleague.wordpress.com/2018/11/24/%d1%87%d0%b0%d1%81%d1%8b-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2%d0%b0%d1%85/) от 2018-11-24T16:21:48+02:00. SHA-256 HTML проверен.
 - [Do watches or clocks of any sort exist in the Forgotten Realms?](https://www.sageadvice.eu/do-watches-or-clocks-of-any-sort-exist-in-the-forgotten-realms) — Ed Greenwood.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/clocks-in-the-forgotten-realms) · src/content/posts/forgotten-realms/clocks-in-the-forgotten-realms.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/clocks-in-the-forgotten-realms) · src/content/posts/forgotten-realms/clocks-in-the-forgotten-realms.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Забытые Королевства, Культура и обычаи, Снаряжение, Торговля и ремесло, Экономика.
-- Дата в MDX 2026-12-14T14:58:00+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:41:33+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Часы как предмет снаряжения, ремесло, цена и обычаи. Нет привязки к редакции и отдельного разбора города.
 - **Ссылки и приложения** — Sage Advice и VK доступны. Социальная сеть исключена из реестра исходящих ссылок. Ссылка на WP-017 проверена, вложений нет.
 - **Иллюстрации** — В VK версия 960 × 427 того же рисунка крупнее архивной 807 × 359. Сохранена без изменений. Отдельной обложки, схем и дополнительных иллюстраций нет.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -31,3 +31,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

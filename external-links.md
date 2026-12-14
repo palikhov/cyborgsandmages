@@ -1842,6 +1842,10 @@
 
 - `src/content/posts/translations/fistsofcinderandstone-designing-settlements.mdx`
 
+## <http://wiki.aerie.ru/wiki/%D0%9C%D1%83%D0%BB%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80>
+
+- `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
+
 ## <http://wizards.com/dnd/Article.aspx?x=dnd/4ll/20140428>
 
 - `src/content/posts/translations/delta-dnd-next-battlesystem.mdx`
@@ -3398,10 +3402,6 @@
 
 - `src/content/posts/translations/alexandrian-art-of-the-key-2-essential-key.mdx`
 
-## <http://www.necropraxis.com/2014/12/23/hazard-system-v0-2>
-
-- `src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx`
-
 ## <http://www.nj-pbem.com/data/Places/PlaceoftheUnicorn.htm>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
@@ -3588,6 +3588,10 @@
 
 - `src/content/posts/translations/alexandrian-does-format-matter.mdx`
 
+## <http://www.roleplayingtips.com/enrich-campaign-kingdom-events>
+
+- `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
+
 ## <http://www.roleplayingtips.com/gm-techniques/weapons-permits>
 
 - `src/content/posts/translations/welsh-piper-feudalism-101.mdx`
@@ -3655,6 +3659,14 @@
 ## <http://www.sasquatchgamestudio.com/products/primeval-thule>
 
 - `src/content/posts/translations/gnomestew-factions-as-characters.mdx`
+
+## <http://www.scabard.com>
+
+- `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
+
+## <http://www.scabard.com/campaign/121>
+
+- `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
 
 ## <http://www.shamusyoung.com/twentysidedtale?p=1010>
 
@@ -4051,6 +4063,10 @@
 
 - `src/content/posts/translations/total-generalship-part-iiib-officers.mdx`
 
+## <https://adventurersleague.wikia.com/wiki/Mulmaster>
+
+- `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
+
 ## <https://aeonsnaugauries.blogspot.com/2010/11/splintering-shields-by-material.html>
 
 - `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
@@ -4436,6 +4452,34 @@
 
 - `src/content/posts/translations/faction-procedures-comparative-review.mdx`
 
+## <https://cannibalhalflinggaming.com/2017/10/25/system-split-basic-dd-and-basic-dd-retroclones>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://cannibalhalflinggaming.com/2018/01/31/level-one-wonk-stars-without-number>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://cannibalhalflinggaming.com/2019/02/27/troika-review>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://cannibalhalflinggaming.com/2020/03/25/around-the-osr-in-five-games>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://cannibalhalflinggaming.com/2020/04/15/mork-borg-review>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://cannibalhalflinggaming.com/2020/11/13/cyberpunk-red-review>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://cannibalhalflinggaming.com/2020/12/09/electric-bastionland-review>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
 ## <https://cavalrygames.com/ten-candles>
 
 - `src/content/posts/translations/alexandrian-rpg-essential-reading-list.mdx`
@@ -4601,6 +4645,10 @@
 
 - `src/content/posts/translations/alexandrian-eclipse-phase-ego-hunter-prep-notes.mdx`
 
+## <https://creativecommons.org/licenses/by/3.0>
+
+- `src/content/posts/translations/hazard-system-v02.mdx`
+
 ## <https://critical-hits.com/blog/2008/05/20/session-report-keep-on-the-shadowfell>
 
 - `src/content/posts/translations/critical-hits-youve-decided-to-run-a-dd-campaign.mdx`
@@ -4628,6 +4676,18 @@
 ## <https://cropwatch.unl.edu/determining-seeding-rate-your-winter-wheat>
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/07/05/%d1%87%d1%82%d0%be-%d0%b4%d0%b5%d0%bb%d0%b0%d0%b5%d1%82-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8>
+
+- `src/content/posts/translations/angrygm-what-makes-exploration.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl>
+
+- `src/content/posts/translations/kingmaker-condensed.mdx`
+
+## <https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/176199-sample.pdf>
+
+- `src/content/posts/forgotten-realms/swords-of-impiltur.mdx`
 
 ## <https://d4caltrops.com>
 
@@ -4841,6 +4901,7 @@
 ## <https://dmdavid.com/tag/never-split-the-party-except-when-it-adds-fun>
 
 - `src/content/posts/translations/dmdavid-11-dm-tips-winter-fantasy-2020.mdx`
+- `src/content/posts/translations/dmdavid-running-group-roleplaying-scenes.mdx`
 
 ## <https://dmdavid.com/tag/nights-dark-terror-1986-greatest-dd-adventures-since-1985-number-1>
 
@@ -5267,6 +5328,10 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/Bildungsroman>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
+
 ## <https://en.wikipedia.org/wiki/Bombing_of_Warsaw_in_World_War_II>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -5302,6 +5367,10 @@
 ## <https://en.wikipedia.org/wiki/Colonies_in_antiquity>
 
 - `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
+
+## <https://en.wikipedia.org/wiki/Conflict_%28narrative%29>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
 
 ## <https://en.wikipedia.org/wiki/Constitution_of_the_Athenians_(Aristotle)>
 
@@ -5479,6 +5548,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
+## <https://en.wikipedia.org/wiki/Order_of_battle>
+
+- `src/content/posts/translations/dungeon-as-ecosystem.mdx`
+
 ## <https://en.wikipedia.org/wiki/Ottawa_Treaty>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -5583,6 +5656,10 @@
 ## <https://en.wikipedia.org/wiki/Theodorus_of_Samos>
 
 - `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://en.wikipedia.org/wiki/Three_Laws_of_Robotics>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
 
 ## <https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack>
 
@@ -5827,6 +5904,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Weave>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://forgottenrealms.wikia.com/wiki/Mulmaster>
+
+- `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 
 ## <https://forlornencystment.blogspot.com/2024/01/character-progression-and-tiers-of-play.html>
 
@@ -6134,6 +6215,14 @@
 
 - `src/content/posts/translations/what-is-a-dungeon-crawl.mdx`
 
+## <https://longstoryshort.app/long/dungeon-ecosystem>
+
+- `src/content/posts/translations/dungeon-as-ecosystem.mdx`
+
+## <https://longstoryshort.app/long/taxes>
+
+- `src/content/posts/translations/tributes-taxes-and-tolls.mdx`
+
 ## <https://lovecraftianscience.wordpress.com/tag/ghouls>
 
 - `src/content/posts/translations/delta-ghouls-through-literature.mdx`
@@ -6242,6 +6331,14 @@
 
 - `src/content/posts/translations/dmdavid-find-fun-in-traps.mdx`
 
+## <https://mises.org/mises-daily/inflation-and-fall-roman-empire>
+
+- `src/content/posts/translations/tributes-taxes-and-tolls.mdx`
+
+## <https://mises.org/podcasts/seminar-money-and-government/inflation-and-fall-roman-empire>
+
+- `src/content/posts/translations/tributes-taxes-and-tolls.mdx`
+
 ## <https://monstersandmanuals.blogspot.com/2011/10/dynamicnested-encounter-tables.html>
 
 - `src/content/posts/translations/welsh-piper-dynamic-encounter-tables.mdx`
@@ -6255,6 +6352,23 @@
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-x.mdx`
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-xix.mdx`
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-xxi.mdx`
+
+## <https://necropraxis.com/2014/02/03/overloading-the-encounter-die>
+
+- `src/content/posts/translations/hazard-system-v02.mdx`
+- `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
+
+## <https://necropraxis.com/downloads>
+
+- `src/content/posts/translations/hazard-system-v02.mdx`
+
+## <https://necropraxis.com/hazard-system>
+
+- `src/content/posts/translations/hazard-system-v02.mdx`
+
+## <https://necropraxis.com/tag/the-final-castle>
+
+- `src/content/posts/translations/hazard-system-v02.mdx`
 
 ## <https://newbiedm.com/2008/11/22/newbiedm-tutorial-counters-tokens-or-pogs>
 
@@ -6504,6 +6618,10 @@
 
 - `src/content/posts/translations/alexandrian-game-structures-7.mdx`
 
+## <https://pnprpg.ru/blog/2015/03/02/kingdom-events>
+
+- `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
+
 ## <https://podcasts.apple.com/us/podcast/bastionland-podcast-tabletop-roleplaying-game-design/id1506416713>
 
 - `src/content/posts/translations/prismatic-wasteland-secret-to-realism-in-games.mdx`
@@ -6633,6 +6751,10 @@
 
 - `src/content/posts/translations/ship-movement-rates.mdx`
 
+## <https://rdonoghue.blogspot.com/2011/05/opinions-of-locke-lamora.html>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
+
 ## <https://replit.com/join/botfhoeixo-arnoldkemp>
 
 - `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
@@ -6708,6 +6830,14 @@
 ## <https://rpgcharacters.wordpress.com/2016/12/13/the-hall-of-daniau-the-defender>
 
 - `src/content/posts/translations/coinsandscrolls-building-castles.mdx`
+
+## <https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%8F%29>
+
+- `src/content/posts/forgotten-realms/celestial-bodies-and-constellations.mdx`
+
+## <https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D1%8F%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B8%D0%B4%D1%8B>
+
+- `src/content/posts/forgotten-realms/celestial-bodies-and-constellations.mdx`
 
 ## <https://saint-aelfric-customary.org/2019/02/18/martin-luther-the-baptismal-liturgy>
 
@@ -11518,6 +11648,10 @@
 
 - `src/content/posts/translations/acoup-battle-of-helms-deep-part-vi-is-this-a-good-sword.mdx`
 
+## <https://wanderinggamist.blogspot.com/2021/12/boss-monster-and-budget-dungeons.html>
+
+- `src/content/posts/translations/dungeon-as-ecosystem.mdx`
+
 ## <https://warontherocks.com/2020/02/who-needs-landmines>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -11829,6 +11963,14 @@
 
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 
+## <https://www.amazon.com/Taltos-Vlad-Steven-Brust/dp/0441182003>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
+
+## <https://www.amazon.com/Time-Travelers-Wife-Audrey-Niffenegger/dp/015602943X>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
+
 ## <https://www.amazon.com/exec/obidos/ASIN/0312862075/digitalcomics>
 
 - `src/content/posts/translations/alexandrian-ptolus-roleplaying-ability-damage.mdx`
@@ -12014,6 +12156,10 @@
 ## <https://www.artstation.com/artwork/wDWyg>
 
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <https://www.artstation.com/artwork/ykKryx>
+
+- `src/content/posts/translations/tributes-taxes-and-tolls.mdx`
 
 ## <https://www.atlas-games.com/magicalkitties>
 
@@ -12644,6 +12790,10 @@
 ## <https://www.dmsguild.com/product/192379/Wrath-of-the-Minotaur-2e>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/202483/City-Guide-Mulmaster>
+
+- `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 
 ## <https://www.dmsguild.com/product/240322/Rats-of-Waterdeep?affiliate_id=301495>
 
@@ -13552,6 +13702,14 @@
 
 - `src/content/posts/translations/batintheattic-how-to-make-fantasy-sandbox.mdx`
 
+## <https://www.drivethrurpg.com/product/348791/Worlds-Without-Number>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
+## <https://www.drivethrurpg.com/product/348809/Worlds-Without-Number-Free-Edition>
+
+- `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
+
 ## <https://www.drivethrurpg.com/product/357417/The-Book-of-Fiends-A-Malefic-Bestiary-for-5E?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-inserting-bangs.mdx`
@@ -13820,6 +13978,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://www.imdb.com/title/tt0105946>
+
+- `src/content/posts/translations/five-kinds-of-plot.mdx`
+
 ## <https://www.instagram.com/dumpstatadventures>
 
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
@@ -13979,10 +14141,6 @@
 ## <https://www.necromancergames.com>
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
-
-## <https://www.necropraxis.com/2014/02/03/overloading-the-encounter-die>
-
-- `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
 
 ## <https://www.necropraxis.com/2017/11/22/hazard-system-v0-3>
 
@@ -14347,6 +14505,10 @@
 ## <https://www.rjd20.com/search/label/The%20Worldforge>
 
 - `src/content/posts/translations/rjd20-major-powers-in-your-dd-setting.mdx`
+
+## <https://www.roleplayingtips.com/campaigns/kingdom-events-4-seasons>
+
+- `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
 
 ## <https://www.roleplayingtips.com/rptn/rpt619-5-tips-design-diabolical-dilemmas>
 

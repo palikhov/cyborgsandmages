@@ -1,13 +1,13 @@
 # WP-015 · Что значит быть дварфом
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №4059](https://cyborgsandmages.wordpress.com/2022/07/08/%d0%b1%d1%8b%d1%82%d0%b8%d0%b5-%d0%b4%d0%b2%d0%b0%d1%80%d1%84%d0%b0/) от 2022-07-08T00:33:49+03:00. SHA-256 HTML проверен.
 - [Dwarves Deep. What It Is to Be a Dwarf, Love and Marriage, Dwarven Races, Dwarven Clans and Brotherhoods](https://housegriffon.com/RPG/Games/DnD/add2/ForgottenRealms/FR11%20-%20Dwarves%20Deep.pdf) — Ed Greenwood.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/what-it-is-to-be-a-dwarf) · src/content/posts/forgotten-realms/what-it-is-to-be-a-dwarf.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/what-it-is-to-be-a-dwarf) · src/content/posts/forgotten-realms/what-it-is-to-be-a-dwarf.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood. Перевод — Yuri Kukuts. Доперевод эпиграфа и пропущенных фрагментов — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, AD&D и BECMI, Забытые Королевства, Расы, Культура и обычаи, Торговля и ремесло, Организации, Отыгрыш, Культы и религия.
-- Дата в MDX 2026-12-14T14:43:45+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:41:04+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Девять канонических тегов. AD&D и BECMI по явным отсылкам к AD&D 2e. Расы, культура, ремёсла, организация клана, культы и отыгрыш. Разовые упоминания городов не получили тегов.
 - **Ссылки и приложения** — PDF служит оригиналом, приложений нет. Проверена ссылка на иной взгляд автора на бороды и металл в Dwarflore. Замены в обе стороны не нужны. Старый обратный адрес исключён.
 - **Иллюстрации** — В архивах и на странице рисунков и вложений нет. Визуально проверены все восемь страниц английской подборки. Повторяется только орнаментальная полоса. Обложка книги к отдельной подборке не добавлена.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -30,3 +30,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

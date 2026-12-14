@@ -1,13 +1,13 @@
 # WP-028 · Worlds Without Number. Элиты
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №4898](https://cyborgsandmages.wordpress.com/2022/07/24/wwn-elity/) от 2022-07-24T20:19:32+03:00. SHA-256 HTML проверен.
 - [Worlds Without Number. Courts (166–171)](https://cyborgsandmages.wordpress.com/2022/07/24/wwn-elity) — Kevin Crawford.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/wwn-courts) · src/content/posts/translations/wwn-courts.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/wwn-courts) · src/content/posts/translations/wwn-courts.mdx
 - Категория translations. Автор — Kevin Crawford. Перевод — Александр Козбан, Игорь Филимоненко и Елена Андреева.
 - Теги — Перевод, Кевин Кроуфорд, OSR, Социальные взаимодействия, Политика и власть, Организации, НИП, Случайные таблицы, Инструменты Мастера, Сюжетные зацепки.
-- Дата в MDX 2026-12-14T15:47:25+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:44:17+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Система OSR, создание организаций, власть и взаимодействие с НИП. Игровые теги не добавлялись в метаданные.
 - **Ссылки и приложения** — Обратная ссылка старого сайта вернула 404. Проверена ссылка на WP-027 и пары в предыдущих семи фрагментах. Вложений нет.
 - **Иллюстрации** — Восстановлен PNG из зеркала, на первом адресе 404. На рисунке в конце текста трон и фигуры в масках. Размер 624 × 470. Обложка отсутствует.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -31,3 +31,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

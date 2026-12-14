@@ -1,13 +1,13 @@
 # WP-008 · Пять видов сюжета
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №2556](https://adventurersleague.wordpress.com/2019/03/25/%d0%bf%d1%8f%d1%82%d1%8c-%d0%b2%d0%b8%d0%b4%d0%be%d0%b2-%d1%81%d1%8e%d0%b6%d0%b5%d1%82%d0%b0/) от 2019-03-25T21:38:58+02:00. SHA-256 HTML проверен.
 - [Five Kinds of Plot](https://www.tribality.com/2019/03/21/five-kinds-of-plot) — Brandes Stoddard.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/five-kinds-of-plot) · src/content/posts/translations/five-kinds-of-plot.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/five-kinds-of-plot) · src/content/posts/translations/five-kinds-of-plot.mdx
 - Категория translations. Автор — Brandes Stoddard. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Brandes Stoddard, Повествование в НРИ, Кампания, Отыгрыш, Миростроение, Политика и власть.
-- Дата в MDX 2026-12-14T13:54:57+02:00. Обложка — ~assets/covers/five-kinds-of-plot.jpg.
+- Дата в MDX 2026-12-14T18:39:41+02:00. Обложка — ~assets/covers/five-kinds-of-plot.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Семь канонических тегов. Обсуждаются несколько систем, общий тег одной редакции не нужен. Автор соответствует справочнику.
 - **Ссылки и приложения** — Восстановлена ссылка на Роба Донохью. Восемь авторских ссылок раскрыты напрямую. У семи ответ 200, у IMDb 202 без тела. VK исключён как источник прежней версии, YouTube пропущен реестром автоматически. В плане только два реестра, семь новых внешних URL, замен нет.
 - **Иллюстрации** — Визуально сопоставлены снимок WP и полное фото Tribality. Использован оригинальный JPEG 4754 × 3188, в тексте одно размещение и отдельная обложка, без аватаров.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 7. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 7. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 7. Внутренних замен — 0. Старые статьи с заменами — нет.

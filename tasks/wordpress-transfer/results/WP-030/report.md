@@ -1,14 +1,14 @@
 # WP-030 · Храмы Забытых Королевств
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5177](https://cyborgsandmages.wordpress.com/2018/07/19/hramy-v-zabytyh-korolevstvah/) от 2018-07-19T22:14:16+03:00. SHA-256 HTML проверен.
 - [WordPress №1549](https://adventurersleague.wordpress.com/2018/07/19/%d1%85%d1%80%d0%b0%d0%bc%d1%8b-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2%d0%b0%d1%85/) от 2018-07-19T22:14:16+03:00. SHA-256 HTML проверен.
 - [Named Temples of the Realms](http://www.candlekeep.com/library/articles/temples.htm) — Adam Blanchard.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/named-temples-of-the-realms) · src/content/posts/forgotten-realms/named-temples-of-the-realms.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/named-temples-of-the-realms) · src/content/posts/forgotten-realms/named-temples-of-the-realms.mdx
 - Категория forgotten-realms. Автор — Adam Blanchard. Перевод — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, Забытые Королевства, Культы и религия, Пантеоны и божества, Латандер, Илматер, Тимора, Темпус, Чонти, Селунэ.
-- Дата в MDX 2026-12-14T16:05:42+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:44:49+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — Список мест поклонения, без правил отдельной редакции. Помимо сеттинга и двух тем выбраны шесть самых подробных перечней (по 22–34 позиции). Ильматер в тексте по глоссарию, канонический тег Илматер.
 - **Ссылки и приложения** — В тексте источника нет предметных ссылок и приложений. Исключены кнопки возврата в библиотеку и обратный адрес старого сайта. Ссылка на оригинал проверена.
 - **Иллюстрации** — В теле обеих архивных копий изображений нет. Просмотрен GIF 450 × 90 из поля featured_image, это общий логотип. У Candlekeep дважды использована графика оформления и две шапки библиотеки.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -34,3 +34,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

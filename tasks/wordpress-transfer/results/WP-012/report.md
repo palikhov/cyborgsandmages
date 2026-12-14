@@ -1,13 +1,13 @@
 # WP-012 · Мечи Импилтура. Наследие Соргара
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5226](https://cyborgsandmages.wordpress.com/2019/06/17/swords-of-impiltur/) от 2019-06-17T23:52:36+03:00. SHA-256 HTML проверен.
 - [Swords of Impiltur. Soargar's Legacy](https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/173636-sample.pdf) — George Krashos.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/swords-of-impiltur) · src/content/posts/forgotten-realms/swords-of-impiltur.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/swords-of-impiltur) · src/content/posts/forgotten-realms/swords-of-impiltur.mdx
 - Категория forgotten-realms. Автор — George Krashos. Перевод — Авторство перевода утеряно. Доперевод главы о Тендаре и послесловия — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, D&D 5e, Забытые Королевства, Импилтур, Магические предметы, История сеттингов, Сюжетные зацепки, Правила.
-- Дата в MDX 2026-12-14T14:23:57+02:00. Обложка — ~assets/covers/swords-of-impiltur.png.
+- Дата в MDX 2026-12-14T18:40:22+02:00. Обложка — ~assets/covers/swords-of-impiltur.png.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Восемь канонических тегов. Настройка, действия и КС соответствуют D&D 5e. Выбраны Импилтур и темы магических предметов, истории, правил и завязок. Разовые упоминания не размечены.
 - **Ссылки и приложения** — Образец издания прочитан целиком. Восстановлена ссылка автора на главную DMs Guild (служебная, исключена из реестра), продолжение Imbrar’s Inheritance проверено по отдельному титулу № 176199. Страница продукта ответила 403, PDF и обложка доступны. Это библиографические источники, приложений нет. Указана тематическая ссылка на WP-011. При сверке WP-015 унифицированы вечный блеск и Драконий сход. Ссылка на WP-011 сохранена.
 - **Иллюстрации** — В WordPress изображений и вложений нет. В образце на с. 1–4 только оформление. Сравнены титул и издательская обложка. Проверена полная PNG 899 × 1164 с CDN. В каталоге сайта оставлена только обложка.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -31,3 +31,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.

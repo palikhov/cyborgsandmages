@@ -1,13 +1,13 @@
 # WP-016 · Как вернуть благоговение перед магией
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №3974](https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d1%8d%d0%b4-%d0%b3%d1%80%d0%b8%d0%bd%d0%b2%d1%83%d0%b4-%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%80%d0%bd%d1%83%d1%82%d1%8c-%d0%b1%d0%bb%d0%b0%d0%b3%d0%be%d0%b3/) от 2022-07-03T15:18:13+03:00. SHA-256 HTML проверен.
 - [Putting The Awe Back In Magic](https://www.enworld.org/threads/putting-the-awe-back-in-magic.667200) — Ed Greenwood.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/putting-the-awe-back-in-magic) · src/content/posts/translations/putting-the-awe-back-in-magic.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/putting-the-awe-back-in-magic) · src/content/posts/translations/putting-the-awe-back-in-magic.mdx
 - Категория translations. Автор — Ed Greenwood. Перевод — Станислав Иванов.
 - Теги — Перевод, Эд Гринвуд, Советы Мастеру, Заклинания, Повествование в НРИ, Информация за столом, Миростроение, Эпизоды кампаний.
-- Дата в MDX 2026-12-14T14:49:26+02:00. Обложка — ~assets/covers/putting-the-awe-back-in-magic.jpg.
+- Дата в MDX 2026-12-14T18:41:14+02:00. Обложка — ~assets/covers/putting-the-awe-back-in-magic.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Эд Гринвуд зарегистрирован. Восемь тегов. D&D приведена как пример, конкретная редакция не задана. Географической привязки к Фаэруну нет.
 - **Ссылки и приложения** — Прямые ссылки EN World и VK открылись. Ссылку на профиль проверили, имя автора перенесли в метаданные. Служебная ссылка VK на перевод исключена из реестра. Старый обратный адрес снят. Вложение EN World является иллюстрацией, отдельных скачиваемых материалов нет.
 - **Иллюстрации** — В WP изображение отсутствовало, EN World и полная версия VK содержат одну и ту же иллюстрацию 540 × 660. Визуально сверены обе версии. Выбран исходный JPEG автора, совпадающий с превью EN World по байтам. Фотографии профиля и пиксели исключены.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

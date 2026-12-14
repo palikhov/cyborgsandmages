@@ -1,13 +1,13 @@
 # WP-020 · Системный разбор. Worlds Without Number и пятая редакция D&D
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №3572](https://cyborgsandmages.wordpress.com/2022/06/10/worlds-without-number-and-dnd-5e/) от 2022-06-10T20:23:25+03:00. SHA-256 HTML проверен.
 - [System Split: Worlds Without Number and D&D Fifth Edition](https://cannibalhalflinggaming.com/2021/03/31/system-split-worlds-without-number-and-dd-fifth-edition) — Aaron Marks.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/translations/worlds-without-number-and-dnd-5e) · src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx
+- [Адрес](https://cyborgsandmages.com/posts/translations/worlds-without-number-and-dnd-5e) · src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx
 - Категория translations. Автор — Aaron Marks. Перевод — Станислав Иванов.
 - Теги — Перевод, Аарон Маркс, Обзор, D&D 5e, Правила, Классы, Песочница, Инструменты Мастера, Миростроение.
-- Дата в MDX 2026-12-14T15:06:10+02:00. Обложка — ~assets/covers/worlds-without-number-and-dnd-5e.png.
+- Дата в MDX 2026-12-14T18:42:01+02:00. Обложка — ~assets/covers/worlds-without-number-and-dnd-5e.png.
 
 ## Сверка
 
@@ -18,10 +18,10 @@
 - **Повторная проверка** — По английской версии повторно проверены выживаемость, фокусы как специализации, сравнение правил и финальная оговорка о продажах. Сверена оговорка про переброс. Перечитаны исправленные предложения.
 - **Оформление** — Три раздела второго уровня, исходная отбивка перед выводами, курсив промаха и заключительной строки. Числа описывают таблицы в книгах, в обзоре таблиц нет.
 - **Атрибуты** — Проверены русские заголовок и описание, имя Aaron Marks, Станислав Иванов, дата со смещением, обложка, категория, первоисточник и теги.
-- **Теги** — Обзор сопоставляет именно пятую редакцию D&D с WWN. Выбран один системный тег, без добавления OSR. Для Aaron Marks добавлено точное соответствие «Аарон Маркс» в копии. Это самостоятельный обзор, вне глав Кроуфорда.
+- **Теги** — Обзор сопоставляет именно пятую редакцию D&D с WWN. Выбран один системный тег, без добавления OSR. Для Aaron Marks добавлено точное соответствие «Аарон Маркс» в копии. Это самостоятельный обзор, вне глав Кроуфорда. В текущем справочнике добавлено соответствие Aaron Marks → Аарон Маркс.
 - **Ссылки и приложения** — Исправлен хвост &gt у ссылки VK. Семь обзоров доступны, заголовки проверены. DriveThruRPG для 348791 и 348809 возвращает 403 в старом и новом форматах. Ссылки автора оставлены без партнёрского параметра. Это страницы магазина, прямых приложений нет. Старый /translations/translations-other/worlds-without-number-and-dnd-5e/ вернул 404. Приглашения и реквизиты исключены.
 - **Иллюстрации** — Вручную сопоставлены две версии коллажа. PNG 959 × 502 совпадает побайтно с оригиналом и заменяет обрезанный JPEG из VK. Внутренних иллюстраций нет.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -31,3 +31,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 9. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 9. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 9. Внутренних замен — 0. Старые статьи с заменами — нет.

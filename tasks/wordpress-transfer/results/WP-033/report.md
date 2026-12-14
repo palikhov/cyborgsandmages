@@ -1,13 +1,13 @@
 # WP-033 · История Врат Балдура
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5236](https://cyborgsandmages.wordpress.com/2019/05/31/history-of-baldurs-gate/) от 2019-05-31T01:35:41+03:00. SHA-256 HTML проверен.
 - [History of the City · Baldur’s Gate Today · Government · Murder in Baldur’s Gate](https://cyborgsandmages.wordpress.com/2019/05/31/history-of-baldurs-gate) — Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/history-of-baldurs-gate) · src/content/posts/forgotten-realms/history-of-baldurs-gate.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/history-of-baldurs-gate) · src/content/posts/forgotten-realms/history-of-baldurs-gate.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter. Перевод — Авторство перевода утеряно.
 - Теги — Перевод, Забытые Королевства, Врата Балдура, История сеттингов, Политика и власть, Организации, Баал, Город.
-- Дата в MDX 2026-12-14T16:38:05+02:00. Обложка — ~assets/covers/history-of-baldurs-gate.jpg.
+- Дата в MDX 2026-12-14T18:45:20+02:00. Обложка — ~assets/covers/history-of-baldurs-gate.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Город, политика и история сеттинга, организации и сюжетная роль Баала. Без привязки к редакции и без авторского тега.
 - **Ссылки и приложения** — Сверены адреса WordPress, старого сайта и книги в двух реестрах. Отсылка с общего плана на легенду WP-032, приложений нет. В плане только строка перевода.
 - **Иллюстрации** — Сеть из-за пропажи изображений. Исходные адреса, полноразмерный вариант и зеркало 404/403. Веб-архив не ответил. data-orig-file указывает на постороннюю иллюстрацию 2022 года, она исключена после просмотра. В местной подборке найдены исходные гербы, для панорамы собраны обе половины иллюстрации с. 4–5. Символ Баала и Высокий зал извлечены из того же издания (с. 33 и 11). Полный план совпадает с последней картой WP-032. Это восстановление по книге, байтовая идентичность утраченным вложениям не подтверждена. Проверены визуально, хеши в local-media.json.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -36,3 +36,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
