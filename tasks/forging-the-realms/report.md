@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 30.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 32.
 
-Опубликовано в репозитории — 29. Дублей — 1. Блокировок — 0. Ожидают обработки — 72.
+Опубликовано в репозитории — 31. Дублей — 1. Блокировок — 0. Ожидают обработки — 70.
 Перенесено иллюстраций — 4. Обложек — 4.
-Не подтверждено по сети адресов выпусков — 30. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030
+Не подтверждено по сети адресов выпусков — 32. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -42,3 +42,5 @@
 | FTR-028 | [Волшебник-одиночка](results/FTR-028/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601173011/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130404) |
 | FTR-029 | [Во что вкладывает деньги знать](results/FTR-029/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130508131112/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130411) |
 | FTR-030 | [Имроуд Гаскулин](results/FTR-030/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130508175106/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130418) |
+| FTR-031 | [Смрадные телеги](results/FTR-031/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130509054639/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130425) |
+| FTR-032 | [Разговорчивый хозяин таверны](results/FTR-032/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511013658/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130502) |

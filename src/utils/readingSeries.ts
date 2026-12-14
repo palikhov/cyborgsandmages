@@ -43,7 +43,9 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-the-wizards-did-it",
 			"forgotten-realms/forging-the-realms-the-lone-wizard",
 			"forgotten-realms/forging-the-realms-noble-investments",
-			"forgotten-realms/forging-the-realms-imroad-gaskulyn"
+			"forgotten-realms/forging-the-realms-imroad-gaskulyn",
+			"forgotten-realms/forging-the-realms-the-stench-carts",
+			"forgotten-realms/forging-the-realms-the-talkative-tavernmaster"
 		]
 	},
 	{
