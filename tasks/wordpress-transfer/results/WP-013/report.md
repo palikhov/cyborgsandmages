@@ -1,6 +1,6 @@
 # WP-013 · Небесные тела и созвездия «Забытых Королевств»
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №2170](https://adventurersleague.wordpress.com/2018/12/01/%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d0%b5-%d1%82%d0%b5%d0%bb%d0%b0-%d0%b8-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d1%8f-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be/) от 2018-12-01T09:19:51+02:00. SHA-256 HTML проверен.
 - [Forgotten Realms Style Guide. Celestial Bodies, Important Stars, Constellations](https://adventurersleague.wordpress.com/wp-content/uploads/2018/10/1765690-forgotten_realms_style_guide.pdf) — Wizards of the Coast.
@@ -49,3 +49,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 2. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 2. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (19), актуальная дата, соответствие исходного адреса и изображений.

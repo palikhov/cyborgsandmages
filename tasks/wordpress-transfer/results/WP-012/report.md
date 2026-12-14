@@ -1,6 +1,6 @@
 # WP-012 · Мечи Импилтура. Наследие Соргара
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5226](https://cyborgsandmages.wordpress.com/2019/06/17/swords-of-impiltur/) от 2019-06-17T23:52:36+03:00. SHA-256 HTML проверен.
 - [Swords of Impiltur. Soargar's Legacy](https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/173636-sample.pdf) — George Krashos.
@@ -33,3 +33,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (2), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/impiltur-the-forgotten-kingdom.

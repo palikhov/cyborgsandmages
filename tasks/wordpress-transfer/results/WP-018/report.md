@@ -1,6 +1,6 @@
 # WP-018 · Часы в Забытых Королевствах
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №2147](https://adventurersleague.wordpress.com/2018/11/24/%d1%87%d0%b0%d1%81%d1%8b-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2%d0%b0%d1%85/) от 2018-11-24T16:21:48+02:00. SHA-256 HTML проверен.
 - [Do watches or clocks of any sort exist in the Forgotten Realms?](https://www.sageadvice.eu/do-watches-or-clocks-of-any-sort-exist-in-the-forgotten-realms) — Ed Greenwood.
@@ -33,3 +33,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (2), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/workweek-in-the-forgotten-realms.

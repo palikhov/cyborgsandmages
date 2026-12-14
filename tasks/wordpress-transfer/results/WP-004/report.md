@@ -1,6 +1,6 @@
 # WP-004 · Система опасностей, версия 0.2
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №6412](https://cyborgsandmages.wordpress.com/2022/12/18/sistema-opasnostej-perevod/) от 2022-12-18T01:53:14+02:00. SHA-256 HTML проверен.
 - [Hazard System v0.2](https://necropraxis.com/2014/12/23/hazard-system-v0-2) — Necropraxis.
@@ -32,3 +32,7 @@
 **Регистрация в копии** — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx.
 
 **Регистрация в основном дереве** — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (1), актуальная дата, соответствие исходного адреса и изображений.

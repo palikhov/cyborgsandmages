@@ -1,6 +1,6 @@
 # WP-019 · Вражда знатных домов Вотердипа
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5336](https://cyborgsandmages.wordpress.com/2020/02/04/razborki-blagorodnyh-semejstv-v-glub/) от 2020-02-04T05:03:24+02:00. SHA-256 HTML проверен.
 - [While there are doubtless many petty rivalries and grudges between noble houses in Waterdeep, are there any that are truly epic?](https://www.sageadvice.eu/while-there-are-doubtless-many-petty-rivalries-and-grudges-between-noble-houses-in-waterdeep-are-there-any-that-are-truly-epic) — Ed Greenwood.
@@ -32,3 +32,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (1), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/lost-lore-of-the-realms-43.

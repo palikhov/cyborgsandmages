@@ -1,6 +1,6 @@
 # WP-020 · Системный разбор. Worlds Without Number и пятая редакция D&D
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №3572](https://cyborgsandmages.wordpress.com/2022/06/10/worlds-without-number-and-dnd-5e/) от 2022-06-10T20:23:25+03:00. SHA-256 HTML проверен.
 - [System Split: Worlds Without Number and D&D Fifth Edition](https://cannibalhalflinggaming.com/2021/03/31/system-split-worlds-without-number-and-dd-fifth-edition) — Aaron Marks.
@@ -33,3 +33,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 9. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 9. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (2), актуальная дата, соответствие исходного адреса и изображений.

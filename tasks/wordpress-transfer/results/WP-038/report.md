@@ -1,6 +1,6 @@
 # WP-038 · Мулмастер. С кем стоит познакомиться и без знакомства с кем не обойтись
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5033](https://cyborgsandmages.wordpress.com/2018/04/01/personalities-who-you-need-to-know-and-who-you-have-to-know/) от 2018-04-01T12:11:09+03:00. SHA-256 HTML проверен.
 - [WordPress №981](https://adventurersleague.wordpress.com/2018/04/01/personalities-who-you-need-to-know-and-who-you-have-to-know/) от 2018-04-01T12:11:09+03:00. SHA-256 HTML проверен.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (2), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger, /posts/forgotten-realms/the-arcane-edict-in-mulmaster, /posts/forgotten-realms/mulmaster, /posts/forgotten-realms/lost-lore-of-the-realms-16. Отложенные ссылки восстановлены, повторное применение не потребовало замены ссылок в реестрах.

@@ -1,6 +1,6 @@
 # WP-034 · Верхний и Нижний город Врат Балдура
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5228](https://cyborgsandmages.wordpress.com/2019/06/09/upper-and-lower-city-of-baldurs-gate/) от 2019-06-09T05:09:10+03:00. SHA-256 HTML проверен.
 - [Upper City · The Wide · Lower City · Getting Around · Funding the City](https://cyborgsandmages.wordpress.com/2019/06/09/upper-and-lower-city-of-baldurs-gate) — Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter.
@@ -49,3 +49,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (19), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/baldurs-gate-overview, /posts/forgotten-realms/baldurs-gate-outer-city. Отложенные ссылки восстановлены, повторное применение не потребовало замены ссылок в реестрах.

@@ -1,6 +1,6 @@
 # WP-031 · Элдрет Велуутра. Победный Клинок Народа
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №4117](https://cyborgsandmages.wordpress.com/eldret-veluutra/) от 2016-04-06T06:07:26+03:00. SHA-256 HTML проверен.
 - [WordPress №379](https://adventurersleague.wordpress.com/%d1%8d%d0%bb%d0%b4%d1%80%d0%b5%d1%82-%d0%b2%d0%b5%d0%bb%d1%83%d1%83%d1%82%d1%80%d0%b0/) от 2016-04-06T05:07:26+03:00. SHA-256 HTML проверен.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/swords-of-impiltur.

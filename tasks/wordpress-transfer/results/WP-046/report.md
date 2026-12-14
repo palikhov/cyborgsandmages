@@ -1,6 +1,6 @@
 # WP-046 · Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №4934](https://cyborgsandmages.wordpress.com/2019/05/17/kak-sozdat-i-otygrat-zhivogo-i-zapomi/) от 2019-05-17T14:05:44+03:00. SHA-256 HTML проверен.
 - [Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов](https://pikabu.ru/story/kak_sozdat_i_otyigrat_zhivogo_i_zapominayushchegosya_personazha_10_nepsikhologicheskikh_printsipov_6706350) — Ниэль Ноябрёва (Rahsy).
@@ -31,3 +31,7 @@
 | Принцип 5 | https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 15) | public/images/ten-principles-for-memorable-characters-3.png · pic3.png |
 | Принцип 7 | https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 16) | public/images/ten-principles-for-memorable-characters-4.png · art4.png |
 | Принцип 11 | https://ru.scribd.com/document/491489763/Dragon-Hour-1-10-Mart (с. 18) | public/images/ten-principles-for-memorable-characters-5.png · art5.png |
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверены все файлы по SHA-256 (7), актуальная дата, соответствие исходного адреса и изображений.

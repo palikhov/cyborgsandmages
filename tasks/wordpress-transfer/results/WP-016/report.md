@@ -1,6 +1,6 @@
 # WP-016 · Как вернуть благоговение перед магией
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №3974](https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d1%8d%d0%b4-%d0%b3%d1%80%d0%b8%d0%bd%d0%b2%d1%83%d0%b4-%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%80%d0%bd%d1%83%d1%82%d1%8c-%d0%b1%d0%bb%d0%b0%d0%b3%d0%be%d0%b3/) от 2022-07-03T15:18:13+03:00. SHA-256 HTML проверен.
 - [Putting The Awe Back In Magic](https://www.enworld.org/threads/putting-the-awe-back-in-magic.667200) — Ed Greenwood.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений.

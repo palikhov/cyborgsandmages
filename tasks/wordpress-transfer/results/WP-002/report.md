@@ -1,6 +1,6 @@
 # WP-002 · Как уместить 600 страниц «Короледела» в трёхстраничный гекскраул
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5809](https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl/) от 2022-08-07T06:53:22+03:00. SHA-256 HTML проверен.
 - [Condensation in action: from 600-page AP to 3-page hexcrawl!](http://udan-adan.blogspot.com/2016/03/condensation-in-action-from-600-page-ap.html) — Joseph Manola.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений.

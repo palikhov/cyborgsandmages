@@ -1,6 +1,6 @@
 # WP-003 · Что делает исследование исследованием?
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №4019](https://cyborgsandmages.wordpress.com/2022/07/05/%d1%87%d1%82%d0%be-%d0%b4%d0%b5%d0%bb%d0%b0%d0%b5%d1%82-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8/) от 2022-07-05T07:38:19+03:00. SHA-256 HTML проверен.
 - [What Makes Exploration Exploration?](https://theangrygm.com/what-makes-exploration) — The Angry GM.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — src/content/posts/translations/angrygm-what-makes-exploration.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 2. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 1. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/translations/angrygm-the-power-of-editing, /posts/translations/angrygm-gaming-for-fun-eight-kinds.

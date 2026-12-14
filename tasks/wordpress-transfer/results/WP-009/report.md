@@ -1,6 +1,6 @@
 # WP-009 · Групповые ролевые сцены. Как с позволения легенды НРИ я перестал разговаривать сам с собой
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №2254](https://adventurersleague.wordpress.com/2019/02/26/%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b3%d1%80%d1%83%d0%bf%d0%bf%d0%be%d0%b2%d1%8b%d1%85-%d1%81%d1%86%d0%b5%d0%bd-%d0%be%d1%82%d1%8b%d0%b3%d1%80%d1%8b%d1%88%d0%b0/) от 2019-02-26T05:16:45+02:00. SHA-256 HTML проверен.
 - [Running Group Roleplaying Scenes—How Permission From an RPG Legend Made Me Stop Talking to Myself](https://dmdavid.com/tag/running-group-roleplaying-scenes-how-permission-from-an-rpg-legend-made-me-stop-talking-to-myself) — David Hartlage.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — src/content/posts/translations/dmdavid-running-group-roleplaying-scenes.mdx, external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 2. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/translations/dmdavid-scenes-and-summaries-focus-best-parts, /posts/translations/dmdavid-encouraging-role-playing.

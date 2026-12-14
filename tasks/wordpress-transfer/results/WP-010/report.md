@@ -1,6 +1,6 @@
 # WP-010 · Налоги, дань и пошлины. Тотально тривиальный трактат
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №6215](https://cyborgsandmages.wordpress.com/2022/10/11/nalogi-dan-i-poshliny/) от 2022-10-11T17:12:37+03:00. SHA-256 HTML проверен.
 - [The Totally Trivial Treatise on Tributes, Taxes and Tolls.](https://www.reddit.com/r/DnDBehindTheScreen/comments/iw16ib/the_totally_trivial_treatise_on_tributes_taxes) — Isphus.
@@ -33,3 +33,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (2), актуальная дата, соответствие исходного адреса и изображений.

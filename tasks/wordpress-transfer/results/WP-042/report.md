@@ -1,6 +1,6 @@
 # WP-042 · Тэйское возрождение
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5515](https://cyborgsandmages.wordpress.com/2018/04/23/thayan-resurrection-eng/) от 2018-04-23T01:53:46+03:00. SHA-256 HTML проверен.
 - [WordPress №1040](https://adventurersleague.wordpress.com/2018/04/23/thayan-resurrection-eng/) от 2018-04-23T01:53:46+03:00. SHA-256 HTML проверен.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/translations/deep-dive-red-wizards-of-thay.

@@ -1,6 +1,6 @@
 # WP-008 · Пять видов сюжета
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №2556](https://adventurersleague.wordpress.com/2019/03/25/%d0%bf%d1%8f%d1%82%d1%8c-%d0%b2%d0%b8%d0%b4%d0%be%d0%b2-%d1%81%d1%8e%d0%b6%d0%b5%d1%82%d0%b0/) от 2019-03-25T21:38:58+02:00. SHA-256 HTML проверен.
 - [Five Kinds of Plot](https://www.tribality.com/2019/03/21/five-kinds-of-plot) — Brandes Stoddard.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 7. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 7. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений.

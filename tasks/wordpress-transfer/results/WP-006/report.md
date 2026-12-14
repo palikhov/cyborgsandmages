@@ -1,6 +1,6 @@
 # WP-006 · События в королевстве. От случайных бросков к сюжетным зацепкам
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №4367](https://cyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury/) от 2022-07-18T03:53:10+03:00. SHA-256 HTML проверен.
 - [События для королевства (случайная генерация и сюжетные структуры)](https://cyborgsandmages.wordpress.com/2022/07/18/vsyakayavsyachina-sobytiya-dlya-korolevstva-sluchajnaya-generacziya-i-syuzhetnye-struktury) — Ed Larmore.
@@ -42,3 +42,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 5. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 5. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (7), актуальная дата, соответствие исходного адреса и изображений.

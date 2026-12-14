@@ -1,6 +1,6 @@
 # WP-001 · Подземелье как экосистема
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №3644](https://cyborgsandmages.wordpress.com/2022/06/11/dungeon-as-ecosystem/) от 2022-06-11T06:15:28+03:00. SHA-256 HTML проверен.
 - [A Checklist for Designing a Faction's BASE or LAIR - Infrastructure for Goals, Needs, Conflicts.](https://gundobadgames.blogspot.com/2021/12/a-checklist-for-designing-factions-base.html) — Gundobad.
@@ -32,3 +32,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 3. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 3. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (2), актуальная дата, соответствие исходного адреса и изображений.

@@ -1,6 +1,6 @@
 # WP-017 · Как выглядит рабочая неделя в Забытых Королевствах?
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №2074](https://adventurersleague.wordpress.com/2018/10/30/%d0%ba%d0%b0%d0%ba-%d0%b2%d1%8b%d0%b3%d0%bb%d1%8f%d0%b4%d0%b8%d1%82-%d1%80%d0%b0%d0%b1%d0%be%d1%87%d0%b0%d1%8f-%d0%bd%d0%b5%d0%b4%d0%b5%d0%bb%d1%8f-%d0%b2-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b/) от 2018-10-30T05:40:05+02:00. SHA-256 HTML проверен.
 - [In the Forgotten Realms, what is a normal work week like, time-wise?](https://www.sageadvice.eu/in-the-forgotten-realms-what-is-a-normal-work-week-like-time-wise) — Ed Greenwood.
@@ -33,3 +33,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/clocks-in-the-forgotten-realms. Отложенные ссылки восстановлены, повторное применение не потребовало замены ссылок в реестрах.

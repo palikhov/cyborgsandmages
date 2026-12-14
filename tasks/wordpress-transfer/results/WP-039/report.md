@@ -1,6 +1,6 @@
 # WP-039 · Эдикт о запрете магии в Мулмастере
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5038](https://cyborgsandmages.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster/) от 2018-04-01T11:56:17+03:00. SHA-256 HTML проверен.
 - [WordPress №962](https://adventurersleague.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster/) от 2018-04-01T11:56:17+03:00. SHA-256 HTML проверен.
@@ -33,3 +33,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (1), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/mulmaster, /posts/forgotten-realms/mulmaster, /posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd.

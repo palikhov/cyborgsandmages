@@ -1,56 +1,91 @@
-# Перенос WordPress
+# Перенос статей WordPress
 
-Из 50 обработано 50. Готово в копии — 0. В основном дереве — 48. Дубли — 0. Заблокировано — 2.
+## Результат
 
-| ID | Статья | Состояние | Рисунков в тексте |
-|---|---|---|---|
-| [WP-001](results/WP-001/report.md) | Подземелье как экосистема | done | 0 |
-| [WP-002](results/WP-002/report.md) | Как уместить 600 страниц «Короледела» в трёхстраничный гекскраул | done | 1 |
-| [WP-003](results/WP-003/report.md) | Что делает исследование исследованием? | done | 1 |
-| [WP-004](results/WP-004/report.md) | Система опасностей, версия 0.2 | done | 0 |
-| [WP-005](results/WP-005/report.md) | «Ну кто так рисует!» — про Живую карту и заселение нехоженых земель | done | 13 |
-| [WP-006](results/WP-006/report.md) | События в королевстве. От случайных бросков к сюжетным зацепкам | done | 5 |
-| [WP-007](results/WP-007/report.md) | Как перестать бояться и полюбить старые модули | done | 10 |
-| [WP-008](results/WP-008/report.md) | Пять видов сюжета | done | 1 |
-| [WP-009](results/WP-009/report.md) | Групповые ролевые сцены. Как с позволения легенды НРИ я перестал разговаривать сам с собой | done | 1 |
-| [WP-010](results/WP-010/report.md) | Налоги, дань и пошлины. Тотально тривиальный трактат | done | 0 |
-| [WP-011](results/WP-011/report.md) | Импилтур, Забытое Королевство | done | 9 |
-| [WP-012](results/WP-012/report.md) | Мечи Импилтура. Наследие Соргара | done | 0 |
-| [WP-013](results/WP-013/report.md) | Небесные тела и созвездия «Забытых Королевств» | done | 17 |
-| [WP-014](results/WP-014/report.md) | Закон и порядок в Вотердипе | done | 0 |
-| [WP-015](results/WP-015/report.md) | Что значит быть дварфом | done | 0 |
-| [WP-016](results/WP-016/report.md) | Как вернуть благоговение перед магией | done | 1 |
-| [WP-017](results/WP-017/report.md) | Как выглядит рабочая неделя в Забытых Королевствах? | done | 2 |
-| [WP-018](results/WP-018/report.md) | Часы в Забытых Королевствах | done | 1 |
-| [WP-019](results/WP-019/report.md) | Вражда знатных домов Вотердипа | done | 0 |
-| [WP-020](results/WP-020/report.md) | Системный разбор. Worlds Without Number и пятая редакция D&D | done | 0 |
-| [WP-021](results/WP-021/report.md) | Worlds Without Number. Как пользоваться тегами локаций | done | 0 |
-| [WP-022](results/WP-022/report.md) | Worlds Without Number. Сообщества | done | 0 |
-| [WP-023](results/WP-023/report.md) | Worlds Without Number. Теги сообществ | done | 0 |
-| [WP-024](results/WP-024/report.md) | Worlds Without Number. Дикая природа | done | 0 |
-| [WP-025](results/WP-025/report.md) | Worlds Without Number. Размещение руин и точек интереса | done | 0 |
-| [WP-026](results/WP-026/report.md) | Worlds Without Number. Руины | done | 1 |
-| [WP-027](results/WP-027/report.md) | Worlds Without Number. Теги руин | done | 0 |
-| [WP-028](results/WP-028/report.md) | Worlds Without Number. Элиты | done | 1 |
-| [WP-029](results/WP-029/report.md) | Медицина на Фаэруне | done | 0 |
-| [WP-030](results/WP-030/report.md) | Храмы Забытых Королевств | done | 0 |
-| [WP-031](results/WP-031/report.md) | Элдрет Велуутра. Победный Клинок Народа | done | 2 |
-| [WP-032](results/WP-032/report.md) | Обзор Врат Балдура | done | 6 |
-| [WP-033](results/WP-033/report.md) | История Врат Балдура | done | 6 |
-| [WP-034](results/WP-034/report.md) | Верхний и Нижний город Врат Балдура | done | 17 |
-| [WP-035](results/WP-035/report.md) | Внешний город Врат Балдура | done | 9 |
-| [WP-036](results/WP-036/report.md) | Врата Балдура в «Путеводителе Воло по Побережью Мечей» | done | 11 |
-| [WP-037](results/WP-037/report.md) | Мулмастер. Восстановление Города Опасностей | done | 1 |
-| [WP-038](results/WP-038/report.md) | Мулмастер. С кем стоит познакомиться и без знакомства с кем не обойтись | done | 0 |
-| [WP-039](results/WP-039/report.md) | Эдикт о запрете магии в Мулмастере | done | 0 |
-| [WP-040](results/WP-040/report.md) | Мулмастер и восток Лунного моря в 1300-х годах ЛД | done | 3 |
-| [WP-041](results/WP-041/report.md) | Хиллсфар после Ярости демонов | done | 1 |
-| [WP-042](results/WP-042/report.md) | Тэйское возрождение | done | 1 |
-| [WP-043](results/WP-043/report.md) | Обычный средневековый город | done | 0 |
-| [WP-044](results/WP-044/report.md) | Заметки о рационах: сколько ест авантюрист? | done | 4 |
-| [WP-045](results/WP-045/report.md) | Что нужно знать о ловушках | blocked | 0 |
-| [WP-046](results/WP-046/report.md) | Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов | done | 5 |
-| [WP-047](results/WP-047/report.md) | Монстры. Подлые тактики. | blocked | 0 |
-| [WP-048](results/WP-048/report.md) | Горящий Поток. Девять интригующих столкновений для странствующих в Потоке | done | 3 |
-| [WP-049](results/WP-049/report.md) | Передельщики. Экология ксиксчила | done | 3 |
-| [WP-050](results/WP-050/report.md) | Экология неоги. Демоны Потока | done | 1 |
+В исходниках сайта проверены **48 из 50 статей**. Из них переводов — 43, русских оригиналов — 5. В тексте 137 иллюстраций, отдельно 28 обложек. Вложений — 1. Дублей — 0, готовы к интеграции — 0, в работе — 0, заблокированы — 2.
+
+Материалы добавлены в основной проект. В рамках переноса я не запускал сборку, не создавал коммитов и не выполнял отправку или деплой. В ходе работы в репозитории появились сторонние коммиты `f071e816` и `2e63e9a4`. После этого я повторно сверил файлы по описям. Адреса в отчёте указывают на страницы сайта после публикации сборки. Доступность новых страниц в интернете не проверялась.
+
+Очередь остаётся незавершённой (`complete: false`). Повторной обработки ожидают WP-045 и WP-047.
+
+- Полный перевод с английского — 6. [WP-030](results/WP-030/report.md), [WP-037](results/WP-037/report.md), [WP-038](results/WP-038/report.md), [WP-039](results/WP-039/report.md), [WP-040](results/WP-040/report.md), [WP-042](results/WP-042/report.md)
+- Архивный перевод с допереводом — 16. [WP-003](results/WP-003/report.md), [WP-011](results/WP-011/report.md), [WP-012](results/WP-012/report.md), [WP-014](results/WP-014/report.md), [WP-015](results/WP-015/report.md), [WP-017](results/WP-017/report.md), [WP-018](results/WP-018/report.md), [WP-019](results/WP-019/report.md), [WP-023](results/WP-023/report.md), [WP-029](results/WP-029/report.md), [WP-032](results/WP-032/report.md), [WP-034](results/WP-034/report.md), [WP-036](results/WP-036/report.md), [WP-041](results/WP-041/report.md), [WP-049](results/WP-049/report.md), [WP-050](results/WP-050/report.md)
+- Архивный перевод — 21. [WP-001](results/WP-001/report.md), [WP-002](results/WP-002/report.md), [WP-004](results/WP-004/report.md), [WP-006](results/WP-006/report.md), [WP-008](results/WP-008/report.md), [WP-009](results/WP-009/report.md), [WP-010](results/WP-010/report.md), [WP-013](results/WP-013/report.md), [WP-016](results/WP-016/report.md), [WP-020](results/WP-020/report.md), [WP-021](results/WP-021/report.md), [WP-022](results/WP-022/report.md), [WP-024](results/WP-024/report.md), [WP-025](results/WP-025/report.md), [WP-026](results/WP-026/report.md), [WP-027](results/WP-027/report.md), [WP-028](results/WP-028/report.md), [WP-031](results/WP-031/report.md), [WP-033](results/WP-033/report.md), [WP-035](results/WP-035/report.md), [WP-048](results/WP-048/report.md)
+- Русский оригинал — 5. [WP-005](results/WP-005/report.md), [WP-007](results/WP-007/report.md), [WP-043](results/WP-043/report.md), [WP-044](results/WP-044/report.md), [WP-046](results/WP-046/report.md)
+
+[Итоговая проверка](results/reviews/final.md) · [Термины](results/terms.md) · [Журнал](progress.json)
+
+## Что осталось и где есть ограничения
+
+- WP-045 «Что нужно знать о ловушках» и WP-047 «Монстры. Подлые тактики» остались в архиве. Замена людей на нелюдей оставляет практические инструкции по применению оружия неизменными. По последнему указанию пользователя смысл менять нельзя. Исходные тексты сохранены без исправлений. В реестры и каталог статей эти две записи не добавлены. В WP-047 выявлен сокращённый перевод выпуска № 348 Roleplaying Tips.
+- WP-004. У приложения к версии 0.2 исходный адрес возвращал 404, Dropbox сообщил об удалении, архив не ответил. Ссылка и пояснение оставлены в тексте. Для WP-005, WP-020, WP-039 и WP-049 в индивидуальных отчётах указаны недоступные адреса и ограничения сетевой проверки. Тайм-аут не означает удаление. У WP-039 текст подтверждён локальными архивами и отдельным изданием.
+- В WP-006 и WP-032–036 проверены альтернативные источники рисунков. Для WP-032–035 при восстановлении по изданиям и локальным материалам побайтовое совпадение с исчезнувшими файлами WordPress не подтверждено. На карте Воло в WP-036 часть мелких надписей трудно разобрать.
+- У WP-048 оставлена оговорка «Скорее всего Дрого». Для WP-049 и WP-050 сохранена прямая подпись Дрого, отдельно обозначен перевод приложения и таблиц. В приложении WP-049 сохранены игровые цены, эффекты и ограничения без технических подробностей устройства оружия.
+- Перевод WP-002 подписан по прямому указанию пользователя. Для неподписанных старых переводов использована формулировка «Авторство перевода утеряно». Допереводы подписаны отдельно. Там, где у главы нет собственного адреса, в отчётах указана доступная версия текста и библиография, включая границы сверки.
+
+## Все 50 записей
+
+| Запись и отчёт | Статья | Вид работы | Рисунков | Обложка | Теги |
+|---|---|---|---:|---|---|
+| [WP-001](results/WP-001/report.md) | [Подземелье как экосистема](https://cyborgsandmages.com/posts/translations/dungeon-as-ecosystem) | done · Архивный перевод | 0 | Есть | Перевод, Gundobad, Советы Мастеру, Проектирование подземелий, Подземелье, Организации, Миростроение, Сюжетные зацепки |
+| [WP-002](results/WP-002/report.md) | [Как уместить 600 страниц «Короледела» в трёхстраничный гекскраул](https://cyborgsandmages.com/posts/translations/kingmaker-condensed) | done · Архивный перевод | 1 | Есть | Перевод, Joseph Manola, Гекскраул, Песочница, Адаптация приключений, Карты, Ключи локаций, Дикая местность, Сюжетные зацепки |
+| [WP-003](results/WP-003/report.md) | [Что делает исследование исследованием?](https://cyborgsandmages.com/posts/translations/angrygm-what-makes-exploration) | done · Архивный перевод с допереводом | 1 | Есть | Перевод, Angry GM, Советы Мастеру, Исследование, Решения игроков, Отыгрыш, Проектирование подземелий, Информация за столом, Дизайн НРИ |
+| [WP-004](results/WP-004/report.md) | [Система опасностей, версия 0.2](https://cyborgsandmages.com/posts/translations/hazard-system-v02) | done · Архивный перевод | 0 | — | Перевод, Necropraxis, OSR, Правила, Игровые процедуры, Случайные встречи, Случайные таблицы, Дикая местность, Подземелье, Исследование |
+| [WP-005](results/WP-005/report.md) | [«Ну кто так рисует!» — про Живую карту и заселение нехоженых земель](https://cyborgsandmages.com/posts/articles/living-map) | done · Русский оригинал | 13 | Есть | Руководство, Карты, Миростроение, Случайные таблицы, Поселения, История сеттингов |
+| [WP-006](results/WP-006/report.md) | [События в королевстве. От случайных бросков к сюжетным зацепкам](https://cyborgsandmages.com/posts/translations/enrich-your-campaign-with-kingdom-events) | done · Архивный перевод | 5 | Есть | Перевод, Ed Larmore, Руководство, Кампания, Миростроение, Случайные таблицы, Сюжетные зацепки |
+| [WP-007](results/WP-007/report.md) | [Как перестать бояться и полюбить старые модули](https://cyborgsandmages.com/posts/articles/how-to-love-old-modules) | done · Русский оригинал | 10 | Есть | Мысли вслух, OSR, Приключения, Подземелье, Исследование, Карты |
+| [WP-008](results/WP-008/report.md) | [Пять видов сюжета](https://cyborgsandmages.com/posts/translations/five-kinds-of-plot) | done · Архивный перевод | 1 | Есть | Перевод, Brandes Stoddard, Повествование в НРИ, Кампания, Отыгрыш, Миростроение, Политика и власть |
+| [WP-009](results/WP-009/report.md) | [Групповые ролевые сцены. Как с позволения легенды НРИ я перестал разговаривать сам с собой](https://cyborgsandmages.com/posts/translations/dmdavid-running-group-roleplaying-scenes) | done · Архивный перевод | 1 | Есть | Перевод, David Hartlage, Советы Мастеру, Отыгрыш, НИП, Игровые сцены, Информация за столом |
+| [WP-010](results/WP-010/report.md) | [Налоги, дань и пошлины. Тотально тривиальный трактат](https://cyborgsandmages.com/posts/translations/tributes-taxes-and-tolls) | done · Архивный перевод | 0 | Есть | Перевод, Isphus, Миростроение, Экономика, Исторические реалии, Деньги и цены, Торговля и ремесло, Сюжетные зацепки |
+| [WP-011](results/WP-011/report.md) | [Импилтур, Забытое Королевство](https://cyborgsandmages.com/posts/forgotten-realms/impiltur-the-forgotten-kingdom) | done · Архивный перевод с допереводом | 9 | Есть | Перевод, D&D 3.x, Забытые Королевства, Импилтур, Карты, История сеттингов, Поселения, Политика и власть, Культы и религия, Сюжетные зацепки |
+| [WP-012](results/WP-012/report.md) | [Мечи Импилтура. Наследие Соргара](https://cyborgsandmages.com/posts/forgotten-realms/swords-of-impiltur) | done · Архивный перевод с допереводом | 0 | Есть | Перевод, D&D 5e, Забытые Королевства, Импилтур, Магические предметы, История сеттингов, Сюжетные зацепки, Правила |
+| [WP-013](results/WP-013/report.md) | [Небесные тела и созвездия «Забытых Королевств»](https://cyborgsandmages.com/posts/forgotten-realms/celestial-bodies-and-constellations) | done · Архивный перевод | 17 | Есть | Перевод, Забытые Королевства, Космология, Культура и обычаи, Культы и религия, Селунэ, Ориль, Миростроение |
+| [WP-014](results/WP-014/report.md) | [Закон и порядок в Вотердипе](https://cyborgsandmages.com/posts/forgotten-realms/law-and-order-in-waterdeep) | done · Архивный перевод с допереводом | 0 | — | Перевод, AD&D и BECMI, Забытые Королевства, Глубоководье, Город, Политика и власть, Организации, Правила |
+| [WP-015](results/WP-015/report.md) | [Что значит быть дварфом](https://cyborgsandmages.com/posts/forgotten-realms/what-it-is-to-be-a-dwarf) | done · Архивный перевод с допереводом | 0 | — | Перевод, AD&D и BECMI, Забытые Королевства, Расы, Культура и обычаи, Торговля и ремесло, Организации, Отыгрыш, Культы и религия |
+| [WP-016](results/WP-016/report.md) | [Как вернуть благоговение перед магией](https://cyborgsandmages.com/posts/translations/putting-the-awe-back-in-magic) | done · Архивный перевод | 1 | Есть | Перевод, Эд Гринвуд, Советы Мастеру, Заклинания, Повествование в НРИ, Информация за столом, Миростроение, Эпизоды кампаний |
+| [WP-017](results/WP-017/report.md) | [Как выглядит рабочая неделя в Забытых Королевствах?](https://cyborgsandmages.com/posts/forgotten-realms/workweek-in-the-forgotten-realms) | done · Архивный перевод с допереводом | 2 | — | Перевод, Забытые Королевства, D&D 5e, Глубоководье, Простой, Культура и обычаи, Экономика, Город |
+| [WP-018](results/WP-018/report.md) | [Часы в Забытых Королевствах](https://cyborgsandmages.com/posts/forgotten-realms/clocks-in-the-forgotten-realms) | done · Архивный перевод с допереводом | 1 | — | Перевод, Забытые Королевства, Культура и обычаи, Снаряжение, Торговля и ремесло, Экономика |
+| [WP-019](results/WP-019/report.md) | [Вражда знатных домов Вотердипа](https://cyborgsandmages.com/posts/forgotten-realms/waterdeep-noble-feuds) | done · Архивный перевод с допереводом | 0 | — | Перевод, Забытые Королевства, Глубоководье, D&D 5e, Политика и власть, Организации, История сеттингов, Культура и обычаи |
+| [WP-020](results/WP-020/report.md) | [Системный разбор. Worlds Without Number и пятая редакция D&D](https://cyborgsandmages.com/posts/translations/worlds-without-number-and-dnd-5e) | done · Архивный перевод | 0 | Есть | Перевод, Аарон Маркс, Обзор, D&D 5e, Правила, Классы, Песочница, Инструменты Мастера, Миростроение |
+| [WP-021](results/WP-021/report.md) | [Worlds Without Number. Как пользоваться тегами локаций](https://cyborgsandmages.com/posts/translations/wwn-location-tags) | done · Архивный перевод | 0 | — | Перевод, Кевин Кроуфорд, OSR, Инструменты Мастера, Случайные таблицы, Миростроение, Песочница, Сюжетные зацепки, Подготовка к игре |
+| [WP-022](results/WP-022/report.md) | [Worlds Without Number. Сообщества](https://cyborgsandmages.com/posts/translations/wwn-communities) | done · Архивный перевод | 0 | — | Перевод, Кевин Кроуфорд, OSR, Поселения, Город, Песочница, Случайные таблицы, Инструменты Мастера, Сюжетные зацепки, НИП |
+| [WP-023](results/WP-023/report.md) | [Worlds Without Number. Теги сообществ](https://cyborgsandmages.com/posts/translations/wwn-community-tags) | done · Архивный перевод с допереводом | 0 | — | Перевод, Кевин Кроуфорд, OSR, Поселения, Песочница, Случайные таблицы, Инструменты Мастера, Сюжетные зацепки, НИП, Миростроение |
+| [WP-024](results/WP-024/report.md) | [Worlds Without Number. Дикая природа](https://cyborgsandmages.com/posts/translations/wwn-wilderness) | done · Архивный перевод | 0 | — | Перевод, Кевин Кроуфорд, OSR, Дикая местность, Гекскраул, Исследование, Случайные таблицы, Инструменты Мастера, Песочница, Столкновения |
+| [WP-025](results/WP-025/report.md) | [Worlds Without Number. Размещение руин и точек интереса](https://cyborgsandmages.com/posts/translations/wwn-placing-ruins-and-points-of-interest) | done · Архивный перевод | 0 | — | Перевод, Кевин Кроуфорд, OSR, Миростроение, Карты, Песочница, Случайные таблицы, Инструменты Мастера, Подземелье |
+| [WP-026](results/WP-026/report.md) | [Worlds Without Number. Руины](https://cyborgsandmages.com/posts/translations/wwn-ruins) | done · Архивный перевод | 1 | — | Перевод, Кевин Кроуфорд, OSR, Подземелье, Случайные таблицы, Инструменты Мастера, Миростроение, Песочница, Подготовка к игре |
+| [WP-027](results/WP-027/report.md) | [Worlds Without Number. Теги руин](https://cyborgsandmages.com/posts/translations/wwn-ruin-tags) | done · Архивный перевод | 0 | — | Перевод, Кевин Кроуфорд, OSR, Подземелье, Случайные таблицы, Инструменты Мастера, Миростроение, Песочница, Сюжетные зацепки, НИП |
+| [WP-028](results/WP-028/report.md) | [Worlds Without Number. Элиты](https://cyborgsandmages.com/posts/translations/wwn-courts) | done · Архивный перевод | 1 | — | Перевод, Кевин Кроуфорд, OSR, Социальные взаимодействия, Политика и власть, Организации, НИП, Случайные таблицы, Инструменты Мастера, Сюжетные зацепки |
+| [WP-029](results/WP-029/report.md) | [Медицина на Фаэруне](https://cyborgsandmages.com/posts/forgotten-realms/medicine-in-faerun) | done · Архивный перевод с допереводом | 0 | — | Перевод, Забытые Королевства, D&D 3.x, Здоровье и травмы, Алхимия и травничество, Культура и обычаи, Глубоководье, Торговля и ремесло |
+| [WP-030](results/WP-030/report.md) | [Храмы Забытых Королевств](https://cyborgsandmages.com/posts/forgotten-realms/named-temples-of-the-realms) | done · Полный перевод с английского | 0 | — | Перевод, Забытые Королевства, Культы и религия, Пантеоны и божества, Латандер, Илматер, Тимора, Темпус, Чонти, Селунэ |
+| [WP-031](results/WP-031/report.md) | [Элдрет Велуутра. Победный Клинок Народа](https://cyborgsandmages.com/posts/forgotten-realms/eldreth-veluuthra) | done · Архивный перевод | 2 | — | Перевод, Забытые Королевства, D&D 3.x, Организации, Расы, Статблоки, Столкновения, Тактика, Арфисты |
+| [WP-032](results/WP-032/report.md) | [Обзор Врат Балдура](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-overview) | done · Архивный перевод с допереводом | 6 | Есть | Перевод, Забытые Королевства, Врата Балдура, Город, Карты, История сеттингов, Культура и обычаи, Политика и власть, Торговля и ремесло |
+| [WP-033](results/WP-033/report.md) | [История Врат Балдура](https://cyborgsandmages.com/posts/forgotten-realms/history-of-baldurs-gate) | done · Архивный перевод | 6 | Есть | Перевод, Забытые Королевства, Врата Балдура, История сеттингов, Политика и власть, Организации, Баал, Город |
+| [WP-034](results/WP-034/report.md) | [Верхний и Нижний город Врат Балдура](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-upper-and-lower-city) | done · Архивный перевод с допереводом | 17 | Есть | Перевод, Забытые Королевства, Врата Балдура, Город, Карты, Городское исследование, Торговля и ремесло, Экономика, Политика и власть, Гонд |
+| [WP-035](results/WP-035/report.md) | [Внешний город Врат Балдура](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-outer-city) | done · Архивный перевод | 9 | Есть | Перевод, Забытые Королевства, Врата Балдура, Город, Карты, Культура и обычаи, Торговля и ремесло, Организации, Политика и власть |
+| [WP-036](results/WP-036/report.md) | [Врата Балдура в «Путеводителе Воло по Побережью Мечей»](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-in-volos-guide-to-the-sword-coast) | done · Архивный перевод с допереводом | 11 | Есть | Перевод, AD&D и BECMI, Забытые Королевства, Врата Балдура, Город, Карты, Деньги и цены, Торговля и ремесло, Культура и обычаи, Гонд |
+| [WP-037](results/WP-037/report.md) | [Мулмастер. Восстановление Города Опасностей](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger) | done · Полный перевод с английского | 1 | Есть | Перевод, D&D 5e, Adventurers League, Забытые Королевства, Мулмастер, Город, Карты, Культы и религия, Красные Волшебники Тэя, Зентарим |
+| [WP-038](results/WP-038/report.md) | [Мулмастер. С кем стоит познакомиться и без знакомства с кем не обойтись](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-personalities-and-adventures) | done · Полный перевод с английского | 0 | — | Перевод, D&D 5e, Adventurers League, Забытые Королевства, Мулмастер, Политика и власть, Организации, Простой, Красные Волшебники Тэя, Зентарим |
+| [WP-039](results/WP-039/report.md) | [Эдикт о запрете магии в Мулмастере](https://cyborgsandmages.com/posts/forgotten-realms/the-arcane-edict-in-mulmaster) | done · Полный перевод с английского | 0 | — | Перевод, D&D 5e, Adventurers League, Забытые Королевства, Мулмастер, Советы Мастеру, Решения Мастера, Организованная игра, Социальные взаимодействия |
+| [WP-040](results/WP-040/report.md) | [Мулмастер и восток Лунного моря в 1300-х годах ЛД](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-and-the-east) | done · Полный перевод с английского | 3 | Есть | Перевод, D&D 3.x, Забытые Королевства, Лунное море, Мулмастер, Город, Карты, Кампания, Советы Мастеру, Политика и власть |
+| [WP-041](results/WP-041/report.md) | [Хиллсфар после Ярости демонов](https://cyborgsandmages.com/posts/forgotten-realms/the-current-state-of-hillsfar) | done · Архивный перевод с допереводом | 1 | Есть | Перевод, D&D 5e, Adventurers League, Забытые Королевства, Лунное море, Хиллсфар, Город, История сеттингов, Политика и власть, Культы и религия |
+| [WP-042](results/WP-042/report.md) | [Тэйское возрождение](https://cyborgsandmages.com/posts/forgotten-realms/thayan-resurrection) | done · Полный перевод с английского | 1 | Есть | Перевод, D&D 5e, Забытые Королевства, Тэй, Красные Волшебники Тэя, Сзасс Тэм, Организации, История сеттингов, Политика и власть, Нежить |
+| [WP-043](results/WP-043/report.md) | [Обычный средневековый город](https://cyborgsandmages.com/posts/articles/an-ordinary-medieval-town) | done · Русский оригинал | 0 | — | Город, Исторические реалии, Миростроение, Экономика, Политика и власть, Советы Мастеру |
+| [WP-044](results/WP-044/report.md) | [Заметки о рационах: сколько ест авантюрист?](https://cyborgsandmages.com/posts/articles/how-much-does-an-adventurer-eat) | done · Русский оригинал | 4 | Есть | D&D 5e, Выживание, Снаряжение, Исторические реалии, Правила, Путешествия |
+| [WP-045](results/WP-045/report.md) | Что нужно знать о ловушках | blocked | — | — | Советы Мастеру, Ловушки, Подземелье, Приключения, Дизайн НРИ (предварительно) |
+| [WP-046](results/WP-046/report.md) | [Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов](https://cyborgsandmages.com/posts/articles/ten-principles-for-memorable-characters) | done · Русский оригинал | 5 | Есть | Советы игроку, Создание персонажа, Отыгрыш, Предыстории персонажей |
+| [WP-047](results/WP-047/report.md) | Монстры. Подлые тактики. | blocked | — | — | Перевод, Джонн Фур, D&D 3.x, Советы Мастеру, Тактика монстров, Столкновения, Баланс столкновений (предварительно) |
+| [WP-048](results/WP-048/report.md) | [Горящий Поток. Девять интригующих столкновений для странствующих в Потоке](https://cyborgsandmages.com/posts/translations/flowfire) | done · Архивный перевод | 3 | Есть | Перевод, Стивен Куртц, AD&D и BECMI, Приключения, Случайные встречи, Случайные таблицы, Путешествия, НИП |
+| [WP-049](results/WP-049/report.md) | [Передельщики. Экология ксиксчила](https://cyborgsandmages.com/posts/translations/the-ecology-of-the-xixchil) | done · Архивный перевод с допереводом | 3 | Есть | Перевод, Джонатан М. Ричардз, AD&D и BECMI, Бестиарий, Расы, Культура и обычаи, Торговля и ремесло, Правила |
+| [WP-050](results/WP-050/report.md) | [Экология неоги. Демоны Потока](https://cyborgsandmages.com/posts/translations/the-ecology-of-the-neogi) | done · Архивный перевод с допереводом | 1 | Есть | Перевод, Йон Винтер, AD&D и BECMI, Бестиарий, Расы, Культура и обычаи, Пантеоны и божества, Правила |
+
+## Контроль в основном проекте
+
+- Из 62 записей двух архивов составлена очередь из 50 материалов. После завершения Forging the Realms допуск проверен до начала записи и перед применением изменений. Повторно проверены реестры и 2898 файлов статей, singles и очередей, включая черновики. Совпадения в WP-003, WP-004, WP-029, WP-031, WP-039 и WP-040 проверены. Черновики medicina-na-faerune и eldret-veluutra не изменялись. Они остаются потенциальными пересечениями при будущем снятии признака draft.
+- Каталоги — articles (5), translations (21), forgotten-realms (22). По описям проверено 214 новых файлов. Для каждого ID зафиксирована фактическая дата переноса с часовым поясом, обновлён манифест. Сверены SHA-256, число изображений и размещений, обложки, приложение с листом учёта WP-038 и соответствие каждого MDX проверенной версии с новой датой.
+- Для всех 43 переводов пройдены terms one, validate, preview, apply и check в основном проекте. После переноса последнего материала проверка check повторена. У всех sourceChecked подтверждён, остаточных замен, ошибок и предупреждений нет. Проверка verify live повторена для всех 48 публикаций. Служебные сообщения Fontconfig при локальном рендеринге таблиц и Git о преобразовании LF в CRLF не являются предупреждениями команд публикации.
+- В переводческий реестр внесено 43 статей. Для переводов проверен и внешний реестр. Для версии 0.2 Necropraxis учтены доказанные варианты URL, в прежней статье о владениях заменена ссылка на перевод. В оглавлении Злого ГМа исправлена ссылка на исследование. По описи существующих материалов изменились только эти два файла. Новые соответствия авторов в tag-system.md — Gundobad → Gundobad, Ed Larmore → Ed Larmore, Isphus → Isphus, Aaron Marks → Аарон Маркс, Kevin Crawford → Кевин Кроуфорд, Steven Kurtz → Стивен Куртц, Johnathan M. Richards → Джонатан М. Ричардз, Jon Winter → Йон Винтер.
+- Проверено 52 внутренних ссылок на статьи из новых материалов. Отложенных ссылок не осталось. Сверены обе стороны навигации по Импилтуру, неделе и часам, Worlds Without Number, Вратам Балдура и Мулмастеру. Проверен якорь районов на карте. Визуальный контроль охватил сами изображения, сканы и локальную отрисовку таблиц. Полной браузерной проверки собранного сайта не проводилось.
+
+### Возобновление
+
+Для проверки актуального состояния из корня проекта выполните `node tasks/wordpress-transfer/batch.mjs next`. Команда укажет на повтор для заблокированных материалов. Незавершённых переносов в основном дереве нет.

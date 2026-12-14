@@ -1,6 +1,6 @@
 # WP-022 · Worlds Without Number. Сообщества
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №4892](https://cyborgsandmages.wordpress.com/2022/07/24/wwn-soobshhestva/) от 2022-07-24T20:05:52+03:00. SHA-256 HTML проверен.
 - [Worlds Without Number. Communities (148–151)](https://cyborgsandmages.wordpress.com/2022/07/24/wwn-soobshhestva) — Kevin Crawford.
@@ -32,3 +32,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (1), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/translations/wwn-location-tags, /posts/translations/wwn-community-tags. Отложенные ссылки восстановлены, повторное применение не потребовало замены ссылок в реестрах.

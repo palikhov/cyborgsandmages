@@ -1,6 +1,6 @@
 # WP-029 · Медицина на Фаэруне
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5472](https://cyborgsandmages.wordpress.com/2018/03/13/mediczina-na-faerune/) от 2018-03-13T18:35:46+02:00. SHA-256 HTML проверен.
 - [WordPress №897](https://adventurersleague.wordpress.com/2018/03/13/%d0%bc%d0%b5%d0%b4%d0%b8%d1%86%d0%b8%d0%bd%d0%b0-%d0%bd%d0%b0-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd%d0%b5/) от 2018-03-13T18:35:46+02:00. SHA-256 HTML проверен.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (1), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/lost-lore-of-the-realms-6, /posts/forgotten-realms/lost-lore-of-the-realms-25.

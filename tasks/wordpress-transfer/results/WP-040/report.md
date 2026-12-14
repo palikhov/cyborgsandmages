@@ -1,6 +1,6 @@
 # WP-040 · Мулмастер и восток Лунного моря в 1300-х годах ЛД
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5036](https://cyborgsandmages.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr/) от 2018-04-01T12:01:31+03:00. SHA-256 HTML проверен.
 - [WordPress №967](https://adventurersleague.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr/) от 2018-04-01T12:01:31+03:00. SHA-256 HTML проверен.
@@ -37,3 +37,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (5), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.

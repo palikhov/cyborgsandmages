@@ -1,6 +1,6 @@
 # WP-037 · Мулмастер. Восстановление Города Опасностей
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5034](https://cyborgsandmages.wordpress.com/2018/04/01/the-city-of-danger-reconstruction/) от 2018-04-01T12:08:44+03:00. SHA-256 HTML проверен.
 - [WordPress №979](https://adventurersleague.wordpress.com/2018/04/01/the-city-of-danger-reconstruction/) от 2018-04-01T12:08:44+03:00. SHA-256 HTML проверен.
@@ -34,3 +34,7 @@
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (3), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/adventurers-league/season-2-narrative-mulmaster, /posts/forgotten-realms/flan, /posts/forgotten-realms/the-arcane-edict-in-mulmaster, /posts/forgotten-realms/mulmaster, /posts/forgotten-realms/lunnoe-more-moonsea, /posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd, /posts/forgotten-realms/mulmaster-personalities-and-adventures. Отложенные ссылки восстановлены, повторное применение не потребовало замены ссылок в реестрах.

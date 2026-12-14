@@ -1,6 +1,6 @@
 # WP-005 · «Ну кто так рисует!» — про Живую карту и заселение нехоженых земель
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5301](https://cyborgsandmages.wordpress.com/2020/02/17/nu-kto-tak-risuet-pro-zhivuyu-kartu-i/) от 2020-02-17T13:15:35+02:00. SHA-256 HTML проверен.
 - [WordPress №5302](https://cyborgsandmages.wordpress.com/2020/02/17/nu-kto-tak-risuet-pro-zhivuyu-kartu-i-2/) от 2020-02-17T13:15:35+02:00. SHA-256 HTML проверен.
@@ -40,3 +40,7 @@
 | Рис. 12, 1224 × 827 | https://stormtower.ru/wp-content/uploads/2015/04/lim0012.jpg | public/images/living-map-12.jpg |
 | Рис. 13, 1134 × 838 | https://stormtower.ru/wp-content/uploads/2015/04/lim0013.jpg | public/images/living-map-13.jpg |
 | Обложка | Рис. 13 | src/assets/covers/living-map.jpg |
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверены все файлы по SHA-256 (15), актуальная дата, соответствие исходного адреса и изображений.

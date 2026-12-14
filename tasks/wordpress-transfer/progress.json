@@ -60,7 +60,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:36:45+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 2
+    }
   },
   "WP-002": {
     "state": "done",
@@ -134,7 +141,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:37:02+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 3
+    }
   },
   "WP-003": {
     "state": "done",
@@ -208,7 +222,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:38:51+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/angrygm-the-power-of-editing",
+        "/posts/translations/angrygm-gaming-for-fun-eight-kinds"
+      ],
+      "files": 3
+    }
   },
   "WP-004": {
     "state": "done",
@@ -265,7 +289,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:39:10+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 1
+    }
   },
   "WP-005": {
     "state": "done",
@@ -399,7 +430,12 @@
       "native": true
     },
     "liveDate": "2026-12-14T18:39:25+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "outgoing": [],
+      "files": 15
+    }
   },
   "WP-006": {
     "state": "done",
@@ -511,7 +547,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:39:27+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 7
+    }
   },
   "WP-007": {
     "state": "done",
@@ -613,7 +656,12 @@
       "native": true
     },
     "liveDate": "2026-12-14T18:39:38+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "outgoing": [],
+      "files": 12
+    }
   },
   "WP-008": {
     "state": "done",
@@ -685,7 +733,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:39:41+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 3
+    }
   },
   "WP-009": {
     "state": "done",
@@ -757,7 +812,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:39:51+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/dmdavid-scenes-and-summaries-focus-best-parts",
+        "/posts/translations/dmdavid-encouraging-role-playing"
+      ],
+      "files": 3
+    }
   },
   "WP-010": {
     "state": "done",
@@ -825,7 +890,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:40:01+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 2
+    }
   },
   "WP-011": {
     "state": "done",
@@ -985,7 +1057,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:40:11+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/swords-of-impiltur"
+      ],
+      "files": 11
+    }
   },
   "WP-012": {
     "state": "done",
@@ -1053,7 +1134,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:40:22+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/impiltur-the-forgotten-kingdom"
+      ],
+      "files": 2
+    }
   },
   "WP-013": {
     "state": "done",
@@ -1201,7 +1291,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:40:42+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 19
+    }
   },
   "WP-014": {
     "state": "done",
@@ -1268,7 +1365,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:40:52+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/ed-greenwood-city-watch-of-waterdeep"
+      ],
+      "files": 1
+    }
   },
   "WP-015": {
     "state": "done",
@@ -1331,7 +1437,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:41:04+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/ed-greenwood-dwarflore"
+      ],
+      "files": 1
+    }
   },
   "WP-016": {
     "state": "done",
@@ -1404,7 +1519,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:41:14+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 3
+    }
   },
   "WP-017": {
     "state": "done",
@@ -1471,7 +1593,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:41:23+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/clocks-in-the-forgotten-realms"
+      ],
+      "files": 3
+    }
   },
   "WP-018": {
     "state": "done",
@@ -1536,7 +1667,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:41:33+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/workweek-in-the-forgotten-realms"
+      ],
+      "files": 2
+    }
   },
   "WP-019": {
     "state": "done",
@@ -1591,7 +1731,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:41:52+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/lost-lore-of-the-realms-43"
+      ],
+      "files": 1
+    }
   },
   "WP-020": {
     "state": "done",
@@ -1660,7 +1809,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:42:01+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 2
+    }
   },
   "WP-021": {
     "state": "done",
@@ -1717,7 +1873,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:42:11+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-communities"
+      ],
+      "files": 1
+    }
   },
   "WP-022": {
     "state": "done",
@@ -1775,7 +1940,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:42:20+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-location-tags",
+        "/posts/translations/wwn-community-tags"
+      ],
+      "files": 1
+    }
   },
   "WP-023": {
     "state": "done",
@@ -1833,7 +2008,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:42:40+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-communities",
+        "/posts/translations/wwn-wilderness"
+      ],
+      "files": 1
+    }
   },
   "WP-024": {
     "state": "done",
@@ -1891,7 +2076,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:43:00+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-community-tags",
+        "/posts/translations/wwn-placing-ruins-and-points-of-interest"
+      ],
+      "files": 1
+    }
   },
   "WP-025": {
     "state": "done",
@@ -1948,7 +2143,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:43:20+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-wilderness",
+        "/posts/translations/wwn-ruins"
+      ],
+      "files": 1
+    }
   },
   "WP-026": {
     "state": "done",
@@ -2017,7 +2222,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:43:39+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-placing-ruins-and-points-of-interest",
+        "/posts/translations/wwn-ruin-tags"
+      ],
+      "files": 2
+    }
   },
   "WP-027": {
     "state": "done",
@@ -2075,7 +2290,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:43:57+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-ruins",
+        "/posts/translations/wwn-courts"
+      ],
+      "files": 1
+    }
   },
   "WP-028": {
     "state": "done",
@@ -2145,7 +2370,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:44:17+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/wwn-ruin-tags"
+      ],
+      "files": 2
+    }
   },
   "WP-029": {
     "state": "done",
@@ -2212,7 +2446,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:44:39+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/lost-lore-of-the-realms-6",
+        "/posts/forgotten-realms/lost-lore-of-the-realms-25"
+      ],
+      "files": 1
+    }
   },
   "WP-030": {
     "state": "done",
@@ -2291,7 +2535,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:44:49+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 1
+    }
   },
   "WP-031": {
     "state": "done",
@@ -2359,7 +2610,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:45:01+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/swords-of-impiltur"
+      ],
+      "files": 3
+    }
   },
   "WP-032": {
     "state": "done",
@@ -2453,7 +2713,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:45:10+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/baldurs-gate-upper-and-lower-city"
+      ],
+      "files": 8
+    }
   },
   "WP-033": {
     "state": "done",
@@ -2546,7 +2815,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:45:20+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/baldurs-gate-overview#районы-на-карте"
+      ],
+      "files": 8
+    }
   },
   "WP-034": {
     "state": "done",
@@ -2696,7 +2974,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:45:29+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/baldurs-gate-overview",
+        "/posts/forgotten-realms/baldurs-gate-outer-city"
+      ],
+      "files": 19
+    }
   },
   "WP-035": {
     "state": "done",
@@ -2810,7 +3098,17 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:45:48+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/baldurs-gate-upper-and-lower-city",
+        "/posts/forgotten-realms/history-of-baldurs-gate"
+      ],
+      "files": 11
+    }
   },
   "WP-036": {
     "state": "done",
@@ -2930,7 +3228,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:46:08+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/baldurs-gate-overview"
+      ],
+      "files": 13
+    }
   },
   "WP-037": {
     "state": "done",
@@ -3000,7 +3307,22 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:46:19+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/adventurers-league/season-2-narrative-mulmaster",
+        "/posts/forgotten-realms/flan",
+        "/posts/forgotten-realms/the-arcane-edict-in-mulmaster",
+        "/posts/forgotten-realms/mulmaster",
+        "/posts/forgotten-realms/lunnoe-more-moonsea",
+        "/posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd",
+        "/posts/forgotten-realms/mulmaster-personalities-and-adventures"
+      ],
+      "files": 3
+    }
   },
   "WP-038": {
     "state": "done",
@@ -3072,7 +3394,19 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:46:30+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger",
+        "/posts/forgotten-realms/the-arcane-edict-in-mulmaster",
+        "/posts/forgotten-realms/mulmaster",
+        "/posts/forgotten-realms/lost-lore-of-the-realms-16"
+      ],
+      "files": 2
+    }
   },
   "WP-039": {
     "state": "done",
@@ -3128,7 +3462,18 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:46:48+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/mulmaster",
+        "/posts/forgotten-realms/mulmaster",
+        "/posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd"
+      ],
+      "files": 1
+    }
   },
   "WP-040": {
     "state": "done",
@@ -3213,7 +3558,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:47:37+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger"
+      ],
+      "files": 5
+    }
   },
   "WP-041": {
     "state": "done",
@@ -3288,7 +3642,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:47:48+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/forgotten-realms/hillsfar"
+      ],
+      "files": 3
+    }
   },
   "WP-042": {
     "state": "done",
@@ -3358,7 +3721,16 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:47:58+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [
+        "/posts/translations/deep-dive-red-wizards-of-thay"
+      ],
+      "files": 3
+    }
   },
   "WP-043": {
     "state": "done",
@@ -3412,7 +3784,12 @@
       "native": true
     },
     "liveDate": "2026-12-14T18:48:09+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "outgoing": [],
+      "files": 1
+    }
   },
   "WP-044": {
     "state": "done",
@@ -3512,7 +3889,12 @@
       "native": true
     },
     "liveDate": "2026-12-14T18:48:11+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "outgoing": [],
+      "files": 6
+    }
   },
   "WP-045": {
     "state": "blocked",
@@ -3769,7 +4151,12 @@
       "native": true
     },
     "liveDate": "2026-12-14T18:48:13+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "outgoing": [],
+      "files": 7
+    }
   },
   "WP-047": {
     "state": "blocked",
@@ -3888,7 +4275,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:48:16+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 5
+    }
   },
   "WP-049": {
     "state": "done",
@@ -3971,7 +4365,14 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:48:27+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 5
+    }
   },
   "WP-050": {
     "state": "done",
@@ -4044,6 +4445,13 @@
       "check": true
     },
     "liveDate": "2026-12-14T18:48:38+02:00",
-    "deferred": []
+    "deferred": [],
+    "finalChecks": {
+      "verify": true,
+      "check": true,
+      "sourceChecked": true,
+      "outgoing": [],
+      "files": 3
+    }
   }
 }

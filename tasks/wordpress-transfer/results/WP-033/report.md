@@ -1,6 +1,6 @@
 # WP-033 · История Врат Балдура
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №5236](https://cyborgsandmages.wordpress.com/2019/05/31/history-of-baldurs-gate/) от 2019-05-31T01:35:41+03:00. SHA-256 HTML проверен.
 - [History of the City · Baldur’s Gate Today · Government · Murder in Baldur’s Gate](https://cyborgsandmages.wordpress.com/2019/05/31/history-of-baldurs-gate) — Ed Greenwood, Matt Sernett, Alexander Winter, Steve Winter.
@@ -38,3 +38,7 @@
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверка манифеста check повторно прошла с sourceChecked, остаточных замен и предупреждений нет. Проверены все файлы по SHA-256 (8), актуальная дата, соответствие исходного адреса и изображений. Внутренние ссылки на статьи проверены — /posts/forgotten-realms/baldurs-gate-overview#районы-на-карте.

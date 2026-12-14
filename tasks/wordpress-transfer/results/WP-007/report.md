@@ -1,6 +1,6 @@
 # WP-007 · Как перестать бояться и полюбить старые модули
 
-Состояние **done**. 
+Состояние **done**.
 
 - [WordPress №6408](https://cyborgsandmages.wordpress.com/2022/12/17/kak-perestat-boyatsya-i-polyubit-starye-moduli/) от 2022-12-17T21:53:21+02:00. SHA-256 HTML проверен.
 - [Как перестать бояться и полюбить старые модули](https://vk.com/@osrtd-kak-perestat-boyatsya-i-polubit-starye-moduli) — Егор Зырянов.
@@ -36,3 +36,7 @@
 | Зырянов | https://sun9-8.userapi.com/s/v1/ig2/-3ZhiyXcXYw_jII0pHV00EsvpDGkKHBMSm_vUzDpZmhezaxVmb0C0ZbZBM-w2oNUGqgK1r89rHwbTnz3VXSMETgr.jpg?quality=96&as=32x16,48x24,72x35,108x53,160x79,240x118,360x177,480x236,540x265,640x314,720x353,1080x530,1280x628,1440x707,1536x754&from=bu&cs=1536x0 | public/images/how-to-love-old-modules-9.jpg |
 | Перед выводом | https://sun9-77.userapi.com/s/v1/ig2/g5V2rTtti7pHW5LS-suBTxT0EGXm0AhKE5ezMOOkPnLELwV9uNipRabLOK_Y--Ht_vGRNmq6qcDjVEqQhs9mPJ90.jpg?quality=96&as=32x20,48x29,72x44,108x66,160x98,240x147,360x221,480x294,540x331,640x392,718x440&from=bu&cs=718x0 | public/images/how-to-love-old-modules-10.jpg |
 | Обложка | https://sun9-64.userapi.com/impg/6YRxxcYyvKcLm5FH-DvbloIDchbxHyIGLYMV_Q/Qp3DcnxgwB8.jpg?size=1280x683&quality=96&sign=88142a5fb8650eea00ad6d4cb8e8d9f2&type=album | src/assets/covers/how-to-love-old-modules.jpg |
+
+## Финальная сверка
+
+Повторный verify live прошёл. Проверены все файлы по SHA-256 (12), актуальная дата, соответствие исходного адреса и изображений.
