@@ -1,0 +1,2028 @@
+{
+  "selectionOnly": true,
+  "previous": "tasks/wordpress-transfer/queue.json",
+  "items": [
+    {
+      "id": "WP-051",
+      "title": "Голод: Кампейн с гноллами от первого до двадцатого уровня",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2403,
+        "url": "https://adventurersleague.wordpress.com/2019/03/19/%d0%b3%d0%be%d0%bb%d0%be%d0%b4-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b5%d0%b9%d0%bd-%d1%81-%d0%b3%d0%bd%d0%be%d0%bb%d0%bb%d0%b0%d0%bc%d0%b8-%d0%be%d1%82-%d0%bf%d0%b5%d1%80%d0%b2%d0%be%d0%b3%d0%be-%d0%b4%d0%be/",
+        "date": "2019-03-19T00:22:55+02:00",
+        "sha256": "0a01787840c41c0e4e1346e95e298988e511a5e2d66cc0d577f7bb36e7f1dcba"
+      },
+      "alternates": [],
+      "note": "Майк Ши строит целую кампанию вокруг голода гноллов. Связать с «Глубоким погружением» и двумя статьями о тактике гноллов. Это план кампании."
+    },
+    {
+      "id": "WP-052",
+      "title": "Ретмар, крысиная дыра Шаара",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5269,
+        "url": "https://cyborgsandmages.wordpress.com/2019/11/05/retmar-krysinaya-dyra-shaara/",
+        "date": "2019-11-05T08:12:28+02:00",
+        "sha256": "3cbc9abb45d9d0e1b58ff036ce5008bf56081a5cc2601ea4785a0ccb57fa2abd"
+      },
+      "alternates": [],
+      "note": "Гринвуд берёт точку на карте и придумывает, кто там правит, чем живёт город и как его защищают. Выпускать вместе со следующей статьёй."
+    },
+    {
+      "id": "WP-053",
+      "title": "Наполняем Ретмар жизнью",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5267,
+        "url": "https://cyborgsandmages.wordpress.com/2019/12/07/napolnyaem-retmar-zhiznyu/",
+        "date": "2019-12-07T07:40:04+02:00",
+        "sha256": "643e7baec4138f1126094ae5dc94832c7c4e82150aa2f504ba873b72ffc26b64"
+      },
+      "alternates": [],
+      "note": "На том же примере появляются местные обманы, слухи и люди с тайными целями. Согласовать имена и должности с первой частью."
+    },
+    {
+      "id": "WP-054",
+      "title": "Создание и ведение кампании по Королевствам",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3927,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/23/%d0%a1%d0%be%d0%b7%d0%b4%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8-%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d0%b8-%d0%bf%d0%be-%d0%9a%d0%be%d1%80%d0%be%d0%bb%d0%b5/",
+        "date": "2022-06-23T07:17:45+03:00",
+        "sha256": "6d268284a63209cc239dfa3815b7ac66f9f6cdc4f00ed2a5b0348c300e0f21d3"
+      },
+      "alternates": [],
+      "note": "Как Гринвуд поддерживает многолетнюю кампанию, вводит запасных персонажей и даёт игрокам решать судьбу отряда на военных советах."
+    },
+    {
+      "id": "WP-055",
+      "title": "Основание Серого ястреба (сеттинг Greyhawk)",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4040,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d1%81%d0%b5%d1%80%d0%be%d0%b3%d0%be-%d1%8f%d1%81%d1%82%d1%80%d0%b5%d0%b1%d0%b0-%d1%81%d0%b5%d1%82%d1%82%d0%b8%d0%bd%d0%b3-greyhawk/",
+        "date": "2022-07-07T21:28:30+03:00",
+        "sha256": "0a90f977fcdf7c11778761228cf438c8656d420ee618d9991e6715b3520f0bcf"
+      },
+      "alternates": [],
+      "note": "Воспоминания Гайгэкса о первых сессиях 1972–1975 годов. Видно, как действия игроков меняли подземелье между встречами. Сохранить сведения о переводчиках."
+    },
+    {
+      "id": "WP-056",
+      "title": "Джек Вэнс и D&D",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 4,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5887,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/21/dzhek-vens-i-dd/",
+        "date": "2022-08-21T02:14:10+03:00",
+        "sha256": "8559e9d1939332b81965470c7a183f161771fd4950232ba7cb8fe340eca12525"
+      },
+      "alternates": [],
+      "note": "Гайгэкс вспоминает чтение Вэнса и происхождение магии с запоминанием заклинаний. Связать с опубликованным разбором вэнсианской магии."
+    },
+    {
+      "id": "WP-057",
+      "title": "Автоматический мастер подземелий",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 8,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5295,
+        "url": "https://cyborgsandmages.wordpress.com/2020/03/09/avtomaticheskij-master-podzemelij/",
+        "date": "2020-03-09T03:10:59+02:00",
+        "sha256": "d794500aeab7d328fa9d0a40ddda7ffd3beb1c4497670350cacbe3906d66e575"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+          "id": 5296,
+          "url": "https://cyborgsandmages.wordpress.com/2020/03/09/avtomaticheskij-master-podzemelij-2/",
+          "date": "2020-03-09T03:10:59+02:00",
+          "sha256": "de8edf7de9790f8eb39960383271381f6e5b9a6b6844b80dd5a2f1f0f774397a"
+        }
+      ],
+      "note": "Большое эссе о том, что компьютерные ролевые игры смогли перенять у настольного ведущего и где осталась разница. Восстановить иллюстрации и библиографию."
+    },
+    {
+      "id": "WP-058",
+      "title": "Действенные монстры",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4355,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/dejstvennye-monstry/",
+        "date": "2022-07-18T03:16:32+03:00",
+        "sha256": "7b59fdbcb9a6f9e87c5aaf8ddd6da4c538b3bbc64e172d839788c33caf21e173"
+      },
+      "alternates": [],
+      "note": "Как сделать одиночного противника интересным на протяжении нескольких раундов. В статье есть разбор анхега и босса гоблинов, проверить ссылки на игровые параметры."
+    },
+    {
+      "id": "WP-059",
+      "title": "Самое время для случайного столкновения",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4947,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/samoe-vremya-dlya-sluchajnogo-stolknoveniya/",
+        "date": "2022-07-25T06:06:59+03:00",
+        "sha256": "0ac47698f9e04b1c790c023335519783b1f82086413cb28ac87f356ee55421ff"
+      },
+      "alternates": [],
+      "note": "Практическая процедура распределения событий между днём и ночью в пути. Особенно полезны разобранные броски, которые можно повторить за столом."
+    },
+    {
+      "id": "WP-060",
+      "title": "Как вести политическую кампанию?",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-2.json",
+        "id": 2066,
+        "url": "https://adventurersleague.wordpress.com/2018/10/27/%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%81%d1%82%d0%b8-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d1%83%d1%8e-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8e/",
+        "date": "2018-10-27T07:42:35+03:00",
+        "sha256": "25cca5b098df8f8d24d575051b20ba825c56383ac265125dcfbd8cfb9c7a0ff5"
+      },
+      "alternates": [],
+      "note": "Как задать фракциям интересы, выбрать масштаб конфликта и дать игрокам влиять на политику. Хорошее введение перед статьями о городских интригах."
+    },
+    {
+      "id": "WP-061",
+      "title": "Лояльность",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 12,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5882,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/20/loyalnost/",
+        "date": "2022-08-20T21:08:05+03:00",
+        "sha256": "84b07d70e7c0d08f436dbe6999ffd81accad0f4c8ef221c8226a91e69e1d872b"
+      },
+      "alternates": [],
+      "note": "Как отыгрывать наёмников, у которых есть собственные интересы и причины остаться с отрядом. Разобрать роль каждой из двенадцати картинок."
+    },
+    {
+      "id": "WP-062",
+      "title": "[Перевод] Dragonshards: «Драконье пророчество»",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-4.json",
+        "id": 3111,
+        "url": "https://cyborgsandmages.wordpress.com/2022/02/22/translate-dragonshards-draconic-prophecy/",
+        "date": "2022-02-22T08:41:18+02:00",
+        "sha256": "88854fc75ff830cbcc1300787242e8659e8e03d4364a5f4fccde0cee6f88f679"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-18.json",
+          "id": 9536,
+          "url": "https://cyborgsandmages.wordpress.com/2022/02/22/translate-dragonshards-draconic-prophecy-2-2-2-2-2/",
+          "date": "2022-02-22T08:41:18+02:00",
+          "sha256": "ca2c1d92d8300748c7e1a03aeb31f6864b42e5964613863829d4692986b1606a"
+        }
+      ],
+      "note": "Кит Бейкер объясняет, как строить приключения вокруг Драконьего пророчества. Уточнить ссылку на Dragonshards 2004 года и проверить утраченные иллюстрации."
+    },
+    {
+      "id": "WP-063",
+      "title": "Четыре Сиятельных Миссии",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4945,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/16/chetyre-siyatelnyh-missii/",
+        "date": "2019-05-16T12:59:33+03:00",
+        "sha256": "c545c1e6f8688e9f4498d6d8f5a7754bc567f6d8d1da6e3670e48c67719e736b"
+      },
+      "alternates": [],
+      "note": "Четыре истории Гринвуда о том, как меняется влияние жречества. Из каждой можно сделать поручение для группы, которая служит храму."
+    },
+    {
+      "id": "WP-064",
+      "title": "Единственно верного способа делать проверки на Восприятие не существует. Но вот вам инструментарий",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6131,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/27/edinstvenno-vernogo-sposoba-delat-proverki-na-vospriyatie-ne-sushhestvuet-no-vot-vam-instrumentarij/",
+        "date": "2022-08-27T01:49:37+03:00",
+        "sha256": "59d462a379fb9b514bd8891fc8d603c13f3bc076677d78ae93cacdcecb90bb4d"
+      },
+      "alternates": [],
+      "note": "Что делать, когда результат броска выдаёт игрокам само наличие тайны. Полезно сопоставить с опубликованными статьями Александриана о Восприятии."
+    },
+    {
+      "id": "WP-065",
+      "title": "Давайте разделимся!",
+      "group": "Перенести первыми",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 3,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5378,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/28/davajte-razdelimsya/",
+        "date": "2022-07-28T20:24:58+03:00",
+        "sha256": "6b3dd4fe240d22cdd4f30c806db06a322ff6bc2997eddaf0c5738e6d45b6b1d2"
+      },
+      "alternates": [],
+      "note": "Как переключаться между частями разделившегося отряда и удерживать внимание игроков. Опубликованная заметка о разделении группы в Толусе даёт пример для сравнения."
+    },
+    {
+      "id": "WP-066",
+      "title": "Как написать приключение. Часть 1. Общие понятия.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2525,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-1-%d0%be%d0%b1%d1%89%d0%b8%d0%b5/",
+        "date": "2019-03-22T00:38:14+02:00",
+        "sha256": "db08368ccc25a80ae42bea8bff1d9e54b52e4a6ead91264a86f86f31353e43ed"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+          "id": 5346,
+          "url": "https://cyborgsandmages.wordpress.com/2019/03/22/how-to-write-adventure-1/",
+          "date": "2019-03-22T00:38:14+02:00",
+          "sha256": "47858b1d3839d5e776291f7099067d73c3fe3ed54e23b12d85383e98f9408708"
+        }
+      ],
+      "note": "Отправная точка цикла. Автор строит завязку вокруг проблемы и объясняет, как связать её с желаниями персонажей."
+    },
+    {
+      "id": "WP-067",
+      "title": "Как написать приключение. Часть 2. Общие понятия.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 6,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2531,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-2-%d0%be%d0%b1%d1%89%d0%b8%d0%b5/",
+        "date": "2019-03-22T00:42:18+02:00",
+        "sha256": "9fab4820dac9726fa02080119b72f5bfd89b0a5ebe23d4c8e4b2d94f1abae015"
+      },
+      "alternates": [],
+      "note": "Квест, проблемная ситуация и внутренний конфликт. Восстановить шесть иллюстраций и исправить повторяющиеся первые буквы заголовков."
+    },
+    {
+      "id": "WP-068",
+      "title": "Как написать приключение. Часть 3. Общие понятия.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2534,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-3-%d0%be%d0%b1%d1%89%d0%b8%d0%b5/",
+        "date": "2019-03-22T00:43:18+02:00",
+        "sha256": "270c9d54365ec8249f42fad8156f92a5f58f22228ec7185bb0a664b124fa6abe"
+      },
+      "alternates": [],
+      "note": "Как добавить сцене срочности и дать проявиться разным способностям героев. Хороший пример с преследованием."
+    },
+    {
+      "id": "WP-069",
+      "title": "Как написать приключение. Часть 4. Общие понятия.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2537,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-4-%d0%be%d0%b1%d1%89%d0%b8%d0%b5/",
+        "date": "2019-03-22T00:44:18+02:00",
+        "sha256": "66955610944a1d4c5101e4b3623a96cd16a96e6a4c4b0fa5f9c1bdf2f8d1ddba"
+      },
+      "alternates": [],
+      "note": "Перечень 36 драматических ситуаций с участниками и вариантами. Сверить нумерацию и границы пунктов."
+    },
+    {
+      "id": "WP-070",
+      "title": "Как написать приключение. Часть 5. Многоликое зло.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2540,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-5-%d0%bc%d0%bd%d0%be%d0%b3%d0%be/",
+        "date": "2019-03-22T00:46:13+02:00",
+        "sha256": "15f1e97fc7a62e599c44164cb4fb2371f0b75ad426d69a38917deb1b96fde4b7"
+      },
+      "alternates": [],
+      "note": "Типы злодеев с разными мотивами и степенью осведомлённости. Работает как отдельная памятка при подготовке антагониста."
+    },
+    {
+      "id": "WP-071",
+      "title": "Как написать приключение. Часть 6. PC & NPC тоже Личности.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2543,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-6-pc-npc-%d1%82%d0%be/",
+        "date": "2019-03-22T00:48:20+02:00",
+        "sha256": "efcabfaf6e6c00b65b2c6386e3024d18ee9434fa60e9619b37bd2ba7f9735898"
+      },
+      "alternates": [],
+      "note": "От мотивов и намерений к поведению персонажа. Согласовать обозначения игровых и неигровых персонажей в частях 6–8."
+    },
+    {
+      "id": "WP-072",
+      "title": "Как написать приключение. Часть 7. Причудливые PC & NPC",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2546,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-7-%d0%bf%d1%80%d0%b8%d1%87%d1%83/",
+        "date": "2019-03-22T00:49:24+02:00",
+        "sha256": "41253d2811ccd0e4052ca844b5e66c660d93477319f9aaf660721907012da4a5"
+      },
+      "alternates": [],
+      "note": "Таблицы привычек, страхов и причуд. Проверить интервалы бросков и восстановить колонки, разделённые в архиве вертикальными чертами."
+    },
+    {
+      "id": "WP-073",
+      "title": "Как написать приключение. Часть 8. PC & NPC в прошлом.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2549,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-8-pc-npc-%d0%b2-%d0%bf/",
+        "date": "2019-03-22T00:51:45+02:00",
+        "sha256": "ab3276c7c17ca214c32cf290facf47080e2c1529399391b5177ab1fc7299b984"
+      },
+      "alternates": [],
+      "note": "Как превратить прошлое персонажа и прежние связи в события кампании. Сохранить вопросы и ссылку на источник таблиц."
+    },
+    {
+      "id": "WP-074",
+      "title": "Как написать приключение. Часть 9. Всё и сразу.",
+      "group": "Как написать приключение",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2552,
+        "url": "https://adventurersleague.wordpress.com/2019/03/22/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%87%d0%b0%d1%81%d1%82%d1%8c-9-%d0%b2%d1%81%d1%91-%d0%b8/",
+        "date": "2019-03-22T00:52:47+02:00",
+        "sha256": "c89f3f9b578bf74a4dbd6aac5ac21ca325ff5b6a2489d5633bae505a8b4635fd"
+      },
+      "alternates": [],
+      "note": "Завершение цикла. Как выдавать подробности о второстепенных персонажах и реагировать на неожиданные решения игроков."
+    },
+    {
+      "id": "WP-075",
+      "title": "Пишем приключения — руководство от Криса Перкинса и Грега Билсланда",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5009,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/28/pishem-priklyucheniya-rukovodstvo-ot-kri/",
+        "date": "2019-05-28T03:26:09+03:00",
+        "sha256": "54a6f4f451b4680903d0f6ee6b8d2c52f774931e563f710e3315019333c12e5e"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 2064,
+          "url": "https://adventurersleague.wordpress.com/2018/10/27/%d0%ba%d0%b0%d0%ba-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d1%82%d1%8c-%d1%81%d0%b2%d0%be%d0%b5-%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b5-%d1%81%d0%be%d0%b2%d0%b5%d1%82%d1%8b/",
+          "date": "2018-10-27T07:39:56+03:00",
+          "sha256": "9155ee06e3ac3f02cd55b702e92a41b2980291b36b582693274519b41ea0d6d2"
+        }
+      ],
+      "note": "Сжатая памятка Перкинса и Билсланда по типам приключений и устройству сцен. Сравнить расширенную версию с копией Лиги."
+    },
+    {
+      "id": "WP-076",
+      "title": "Что ещё за «Мегаподземелья»?",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2150,
+        "url": "https://adventurersleague.wordpress.com/2018/11/24/%d1%87%d1%82%d0%be-%d0%b5%d1%89%d1%91-%d0%b7%d0%b0-%d0%bc%d0%b5%d0%b3%d0%b0%d0%bf%d0%be%d0%b4%d0%b7%d0%b5%d0%bc%d0%b5%d0%bb%d1%8c%d1%8f/",
+        "date": "2018-11-24T16:46:22+02:00",
+        "sha256": "9914ca2be2b6733bf91512ed4dfcf4fea2426a3d21570af4b3b5efe995e17024"
+      },
+      "alternates": [],
+      "note": "Что меняется, когда подземелье становится местом действия целой кампании. Сохранить примеры Джеймса Хейка и авторство перевода."
+    },
+    {
+      "id": "WP-077",
+      "title": "Пиратские кодексы в основе сеттинга",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6203,
+        "url": "https://cyborgsandmages.wordpress.com/2022/09/21/piratskie-kodeksy-v-osnove-settinga/",
+        "date": "2022-09-21T17:44:37+03:00",
+        "sha256": "bd202110abed319ed9361e03cf2960541b068e508434e18b4aa506eaa74aeaf0"
+      },
+      "alternates": [],
+      "note": "Пиратский кодекс как способ познакомить игроков с обычаями и конфликтами вымышленного общества. Полезно для разработки собственных фракций."
+    },
+    {
+      "id": "WP-078",
+      "title": "Поиск и поддержание игровой группы в D&D",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5553,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/29/poisk-i-podderzhanie-igrovoj-gruppy-v-dd/",
+        "date": "2022-07-29T08:45:04+03:00",
+        "sha256": "66cf871f5bbcdf441a36ab22307bbcd283fd15f9e262c3ac115aed14dfd6e57a"
+      },
+      "alternates": [],
+      "note": "Как найти совместимых игроков и сохранить группу на протяжении кампании. Отделить общие рекомендации Майка Ши от устаревших адресов площадок."
+    },
+    {
+      "id": "WP-079",
+      "title": "Пропущенная нулевая сессия",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5601,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/06/propushhennaya-nulevaya-sessiya/",
+        "date": "2022-08-06T01:04:25+03:00",
+        "sha256": "b989fe632e6471fe495130f8968dc7403e19d32d4ee2bea6823d135159c6cd80"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-3.json",
+          "id": 2280,
+          "url": "https://adventurersleague.wordpress.com/2019/02/26/%d0%bf%d1%80%d0%be%d0%bf%d1%83%d1%89%d0%b5%d0%bd%d0%bd%d0%b0%d1%8f-%d0%bd%d1%83%d0%bb%d0%b5%d0%b2%d0%b0%d1%8f-%d1%81%d0%b5%d1%81%d1%81%d0%b8%d1%8f/",
+          "date": "2019-02-26T05:30:17+02:00",
+          "sha256": "6159511c9f6a518448ef4b8b04f9202dd6a4abfd84b9ab1583e0f7e159da7870"
+        }
+      ],
+      "note": "Что делать, когда один из игроков пропустил установочную встречу. Конкретный сценарий, которого обычно нет в общих руководствах."
+    },
+    {
+      "id": "WP-080",
+      "title": "Опросник для игроков для написания предыстории",
+      "group": "Повседневные задачи мастера",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2732,
+        "url": "https://adventurersleague.wordpress.com/2019/04/06/%d0%be%d0%bf%d1%80%d0%be%d1%81%d0%bd%d0%b8%d0%ba-%d0%b4%d0%bb%d1%8f-%d0%b8%d0%b3%d1%80%d0%be%d0%ba%d0%be%d0%b2-%d0%b4%d0%bb%d1%8f-%d0%bd%d0%b0%d0%bf%d0%b8%d1%81%d0%b0%d0%bd%d0%b8%d1%8f-%d0%bf%d1%80/",
+        "date": "2019-04-06T02:25:38+03:00",
+        "sha256": "0cfe67c32edcda07948cbe10fe8357d43dc51e8d6d6d7f88406fee3cb75628c7"
+      },
+      "alternates": [],
+      "note": "Опросник с примером развёрнутой предыстории. Найти приложения и проверить, какие файлы нужны именно для этой статьи."
+    },
+    {
+      "id": "WP-081",
+      "title": "Дальняя сторона стола: Смерть за игровым столом – как подготовиться к ней?",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 4,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-4.json",
+        "id": 2920,
+        "url": "https://adventurersleague.wordpress.com/2019/04/10/%d0%b4%d0%b0%d0%bb%d1%8c%d0%bd%d1%8f%d1%8f-%d1%81%d1%82%d0%be%d1%80%d0%be%d0%bd%d0%b0-%d1%81%d1%82%d0%be%d0%bb%d0%b0-%d1%81%d0%bc%d0%b5%d1%80%d1%82%d1%8c-%d0%b7%d0%b0-%d0%b8%d0%b3%d1%80%d0%be%d0%b2/",
+        "date": "2019-04-10T02:32:28+03:00",
+        "sha256": "6e6840f0e3c2b74b96fa0a4408cfdd90d4f40f2a41aae6a0316a9d5ab34dce7f"
+      },
+      "alternates": [],
+      "note": "Как договориться об отношении к гибели персонажей до первой потери в партии. Хорошая пара к материалу о нулевой сессии."
+    },
+    {
+      "id": "WP-082",
+      "title": "Применение персонажей-попутчиков",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-2.json",
+        "id": 2107,
+        "url": "https://adventurersleague.wordpress.com/2018/11/12/%d0%bf%d1%80%d0%b8%d0%bc%d0%b5%d0%bd%d0%b5%d0%bd%d0%b8%d0%b5-%d0%bf%d0%b5%d1%80%d1%81%d0%be%d0%bd%d0%b0%d0%b6%d0%b5%d0%b9-%d0%bf%d0%be%d0%bf%d1%83%d1%82%d1%87%d0%b8%d0%ba%d0%be%d0%b2/",
+        "date": "2018-11-12T21:41:43+02:00",
+        "sha256": "e93929624ea040178353172b0ff67fc554ea0604a07f0c7733570de00388a300"
+      },
+      "alternates": [],
+      "note": "Как вести отряд с несколькими сопровождающими, сохраняя внимание на героях. Особенно ценен способ упростить их участие в сценах."
+    },
+    {
+      "id": "WP-083",
+      "title": "Правильные вопросы",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 4990,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/25/pravilnye-voprosy/",
+        "date": "2019-05-25T12:18:59+03:00",
+        "sha256": "140c62e81204fd3d114079673691f934f2a1b1688ee24715a6d212cbd3ac86a2"
+      },
+      "alternates": [],
+      "note": "Как с помощью точного вопроса дать игроку право придумать часть мира. Короткий текст с репликами, которые можно сразу опробовать."
+    },
+    {
+      "id": "WP-084",
+      "title": "Две истории — лучше, чем одна?",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2256,
+        "url": "https://adventurersleague.wordpress.com/2019/02/26/%d0%b4%d0%b2%d0%b5-%d0%b8%d1%81%d1%82%d0%be%d1%80%d0%b8%d0%b8-%d0%bb%d1%83%d1%87%d1%88%d0%b5-%d1%87%d0%b5%d0%bc-%d0%be%d0%b4%d0%bd%d0%b0/",
+        "date": "2019-02-26T05:18:07+02:00",
+        "sha256": "b3f660d2dff19bd4a4d3c390f13d0f94b6e11e955813cdd9813d0e87d6e7e733"
+      },
+      "alternates": [],
+      "note": "Опыт ведения двух связанных историй в Kult. Ценность в разборе переключений между прошлым и настоящим и их влияния на отыгрыш."
+    },
+    {
+      "id": "WP-085",
+      "title": "Сталкиваясь с непобедимыми врагами",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2272,
+        "url": "https://adventurersleague.wordpress.com/2019/02/26/%d1%81%d1%82%d0%b0%d0%bb%d0%ba%d0%b8%d0%b2%d0%b0%d1%8f%d1%81%d1%8c-%d1%81-%d0%bd%d0%b5%d0%bf%d0%be%d0%b1%d0%b5%d0%b4%d0%b8%d0%bc%d1%8b%d0%bc%d0%b8-%d0%b2%d1%80%d0%b0%d0%b3%d0%b0%d0%bc%d0%b8/",
+        "date": "2019-02-26T05:26:45+02:00",
+        "sha256": "754c62a009399e903ea0c65bdac925dcd9d0bfbbf19f0163080d81e6d949b28d"
+      },
+      "alternates": [],
+      "note": "Как оставить партии содержательный выбор при встрече с заведомо более сильным противником. Подходит для песочницы."
+    },
+    {
+      "id": "WP-086",
+      "title": "Fate зоны в D&D 5e",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 4973,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/25/fate-zony-v-dd-5e/",
+        "date": "2019-05-25T12:21:27+03:00",
+        "sha256": "bab6b4a643aed87d875382b7a587413bb31baa94198c664a0ef9446afecdec19"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+          "id": 4989,
+          "url": "https://cyborgsandmages.wordpress.com/2019/05/25/fate-zony-v-dd-5e-2/",
+          "date": "2019-05-25T12:21:27+03:00",
+          "sha256": "bab6b4a643aed87d875382b7a587413bb31baa94198c664a0ef9446afecdec19"
+        }
+      ],
+      "note": "Как перенести зоны и аспекты Fate в D&D 5e. Сохранить обе иллюстрации и пояснить обозначения в подписях."
+    },
+    {
+      "id": "WP-087",
+      "title": "Создание боевых сцен для первого уровня",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5271,
+        "url": "https://cyborgsandmages.wordpress.com/2019/11/05/sozdanie-boevyh-sczen-dlya-pervogo-urov/",
+        "date": "2019-11-05T04:50:12+02:00",
+        "sha256": "d8f3c8188e4dbcca85c41fb9c595bb0f912487b93e5c346fa6bd675b2e72efbc"
+      },
+      "alternates": [],
+      "note": "Отдельный разбор хрупкости персонажей первого уровня. Сохранить исходную редакцию правил и примеры сцен Майка Ши."
+    },
+    {
+      "id": "WP-088",
+      "title": "Как бросить вызов персонажам высокого уровня, не сломав Мастера Подземелий",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6127,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/27/kak-brosit-vyzov-personazham-vysokogo-urovnya-ne-slomav-mastera-podzemelij/",
+        "date": "2022-08-27T01:16:23+03:00",
+        "sha256": "c9d4f4550e48ecfaff1499239676797e6f397487ca62def30a0bdea4c72c9f64"
+      },
+      "alternates": [],
+      "note": "Как бросить вызов опытным героям, когда они могут быстро решить одну большую проблему. Связать с двумя авторскими статьями сайта о высоких уровнях."
+    },
+    {
+      "id": "WP-089",
+      "title": "Как играть за иллитида-злодея: Советы и подсказки",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 4978,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/09/kak-igrat-za-illitida-zlodeya-sovety-i/",
+        "date": "2019-06-09T03:01:39+03:00",
+        "sha256": "0118cdb04687e51b0eb2e226d0c4cc03cf2c9bba5386f81ea51977004a2d8647"
+      },
+      "alternates": [],
+      "note": "Иллитид как повторяющийся антагонист со своими целями и подчинёнными. Согласовать лексику с уже вышедшим разбором свежевателя разума."
+    },
+    {
+      "id": "WP-090",
+      "title": "Как играть за красного дракона-злодея: Советы и подсказки",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 4980,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/09/kak-igrat-za-krasnogo-drakona-zlodeya/",
+        "date": "2019-06-09T02:57:57+03:00",
+        "sha256": "9f64a86ae0ea15e9c9b219691497da7f5b4e682138e46f3771c1aa90615a8f2f"
+      },
+      "alternates": [],
+      "note": "Как характер и самолюбие красного дракона влияют на решения в сцене. Уточнить редакцию правил и сохранить парную подачу с иллитидом."
+    },
+    {
+      "id": "WP-091",
+      "title": "Знамения и предсказания в Dungeons and Dragons",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6120,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/27/znameniya-i-predskazaniya-v-dungeons-and-dragons/",
+        "date": "2022-08-27T00:37:55+03:00",
+        "sha256": "b9e36d5bcaaf3e21c449603939725788b792a07a018ad2fe47e5e421c5efd605"
+      },
+      "alternates": [],
+      "note": "Способы подать пророчество через событие, встречу или слух. Хорошее дополнение к материалам об игре с предзнаменованиями."
+    },
+    {
+      "id": "WP-092",
+      "title": "4 совета для случая, когда один игрок разведывает подземелье",
+      "group": "Повседневные задачи мастера",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4914,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/4-soveta-dlya-sluchaya-kogda-odin-igrok-razvedyvaet-podzemele/",
+        "date": "2022-07-25T04:28:16+03:00",
+        "sha256": "2f4ddee585f0910c920e80288e8975859294ad3ed89a67d1218eead167834a1e"
+      },
+      "alternates": [],
+      "note": "Как провести вылазку одного разведчика, пока остальные ждут. Связать с WP-065 и убедиться, что сохранены все четыре совета."
+    },
+    {
+      "id": "WP-093",
+      "title": "Как время простоя может произвести революцию в ваших D&D-играх",
+      "group": "Простой между приключениями",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4082,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%ba%d0%b0%d0%ba-%d0%b2%d1%80%d0%b5%d0%bc%d1%8f-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d1%8f-%d0%bc%d0%be%d0%b6%d0%b5%d1%82-%d0%bf%d1%80%d0%be%d0%b8%d0%b7%d0%b2%d0%b5%d1%81%d1%82%d0%b8-%d1%80%d0%b5-2/",
+        "date": "2022-07-08T07:31:55+03:00",
+        "sha256": "f059f5b7afc8111548bd213765cb8c08ca47af58889ff71b504547ed21f10c22"
+      },
+      "alternates": [],
+      "note": "Введение Alphastream в игру между приключениями. Объясняет, зачем давать героям самостоятельные занятия и как приучить группу к такому формату."
+    },
+    {
+      "id": "WP-094",
+      "title": "Как изменились правила простоя, оставив Книгу Игрока и Руководство Мастера позади",
+      "group": "Простой между приключениями",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4083,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%ba%d0%b0%d0%ba-%d0%b8%d0%b7%d0%bc%d0%b5%d0%bd%d0%b8%d0%bb%d0%b8%d1%81%d1%8c-%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d0%b0-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d1%8f-%d0%be%d1%81%d1%82%d0%b0%d0%b2/",
+        "date": "2022-07-08T07:34:31+03:00",
+        "sha256": "0e0429590a788ac9713a84a1d0bd8153341309049e1e1e6801d20c745816635d"
+      },
+      "alternates": [],
+      "note": "Как менялись правила простоя в пятой редакции. Указать, какие именно книги сравнивает автор, сохранить исторический контекст 2019 года."
+    },
+    {
+      "id": "WP-095",
+      "title": "Как создать увлекательное повествование при помощи времени простоя",
+      "group": "Простой между приключениями",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5268,
+        "url": "https://cyborgsandmages.wordpress.com/2019/12/07/kak-sozdat-uvlekatelnoe-povestvov/",
+        "date": "2019-12-07T07:38:19+02:00",
+        "sha256": "aa6938ad0554565f57323a0cfd2d0bbd52fc3bb51ebc27dd2331f9148089d523"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+          "id": 4093,
+          "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%ba%d0%b0%d0%ba-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d1%82%d1%8c-%d1%83%d0%b2%d0%bb%d0%b5%d0%ba%d0%b0%d1%82%d0%b5%d0%bb%d1%8c%d0%bd%d0%be%d0%b5-%d0%bf%d0%be%d0%b2%d0%b5%d1%81%d1%82%d0%b2%d0%be%d0%b2-2/",
+          "date": "2022-07-08T08:27:17+03:00",
+          "sha256": "1a19a17c7b575ddf5292b0b0bce8ea9fe0aa827ec3f97e6b9d36be2d6443474d"
+        }
+      ],
+      "note": "Как превратить библиотечное исследование или другое личное занятие в полноценную сцену. Два почти одинаковых репоста, выбрать полную редакцию."
+    },
+    {
+      "id": "WP-096",
+      "title": "Три причины, по которым Acquisitions Incorporated полностью изменит вашу кампанию (и время простоя)",
+      "group": "Простой между приключениями",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 6,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4084,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d1%82%d1%80%d0%b8-%d0%bf%d1%80%d0%b8%d1%87%d0%b8%d0%bd%d1%8b-%d0%bf%d0%be-%d0%ba%d0%be%d1%82%d0%be%d1%80%d1%8b%d0%bc-acquisitions-incorporated-%d0%bf%d0%be%d0%bb%d0%bd%d0%be%d1%81%d1%82%d1%8c%d1%8e/",
+        "date": "2022-07-08T07:45:44+03:00",
+        "sha256": "eb5c18ffd8dc97f47623c2d0c2ff3930487c2d37ac3a7a48f0c0a0131c6a87c1"
+      },
+      "alternates": [],
+      "note": "Как использовать организацию, её сотрудников и поручения во время простоя. Полезно для кампаний о владениях и гильдиях."
+    },
+    {
+      "id": "WP-097",
+      "title": "Как создавать действия во время простоя буквально на лету",
+      "group": "Простой между приключениями",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4099,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%ba%d0%b0%d0%ba-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%b2%d0%b0%d1%82%d1%8c-%d0%b4%d0%b5%d0%b9%d1%81%d1%82%d0%b2%d0%b8%d1%8f-%d0%b2%d0%be-%d0%b2%d1%80%d0%b5%d0%bc%d1%8f-%d0%bf%d1%80%d0%be%d1%81%d1%82-2/",
+        "date": "2022-07-08T08:51:13+03:00",
+        "sha256": "ceaa65034a64d1199b50bfc5cc581f58b292c905af2ecfb6f9703a53fd0fecc1"
+      },
+      "alternates": [],
+      "note": "Как на ходу придумать новое занятие и определить последствия. Сделать доступным из существующего указателя о простое."
+    },
+    {
+      "id": "WP-098",
+      "title": "«Букварь по старым традициям», М. Финч",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-15.json",
+        "id": 6399,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/17/bukvar-po-starym-tradicziyam-m-finch/",
+        "date": "2022-12-17T20:49:18+02:00",
+        "sha256": "b4b2a91d0a048c91b593012b24def46362d2a60de8bf987ae10e0aba64a69669"
+      },
+      "alternates": [],
+      "note": "Классическое введение Мэттью Финча в старую школу. Особенно полезны параллельные примеры ведения одной и той же ситуации."
+    },
+    {
+      "id": "WP-099",
+      "title": "За пределами “Букваря по старым традициям”",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4057,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%b7%d0%b0-%d0%bf%d1%80%d0%b5%d0%b4%d0%b5%d0%bb%d0%b0%d0%bc%d0%b8-%d0%b1%d1%83%d0%ba%d0%b2%d0%b0%d1%80%d1%8f-%d0%bf%d0%be-%d1%81%d1%82%d0%b0%d1%80%d1%8b%d0%bc-%d1%82%d1%80%d0%b0%d0%b4%d0%b8/",
+        "date": "2022-07-08T00:02:10+03:00",
+        "sha256": "7b313ef448e01156f16e04c5896607eab5749b99bb043ea9024944ea77ac12f7"
+      },
+      "alternates": [],
+      "note": "Разбор и уточнение тезисов Финча на конкретных судейских решениях. Переносить вслед за «Букварём», сохраняя различие позиций авторов."
+    },
+    {
+      "id": "WP-100",
+      "title": "#Теория — Principia Apocrypha",
+      "group": "Старая школа и история НРИ",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4045,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/%d1%82%d0%b5%d0%be%d1%80%d0%b8%d1%8f-principia-apocrypha/",
+        "date": "2022-07-07T21:46:55+03:00",
+        "sha256": "e13c52ebe200c1fa730a200b50a622f7199bbb227be2c987b4ec4f0fdd165027"
+      },
+      "alternates": [],
+      "note": "Свод принципов старой школы для обеих сторон стола. В начале архивной копии потеряна буква, заявленные иллюстрации отсутствуют в разметке. Сверить с изданием."
+    },
+    {
+      "id": "WP-101",
+      "title": "#Теория — Аспекты приключенческих игр",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5335,
+        "url": "https://cyborgsandmages.wordpress.com/2020/02/09/teoriya-aspekty-priklyuchencheskih-igr/",
+        "date": "2020-02-09T03:36:22+02:00",
+        "sha256": "a39a50cd1d5f42681286576037d643776ba9862612b0d39bd534a6b345899182"
+      },
+      "alternates": [],
+      "note": "Гленн Блэкоу о четырёх способах получать удовольствие от ролевой игры. Исторический контекст для споров о стилях игры и мотивации."
+    },
+    {
+      "id": "WP-102",
+      "title": "Искусство рулинга: бой",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4348,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/iskusstvo-rulinga-boj/",
+        "date": "2022-07-18T03:03:28+03:00",
+        "sha256": "3c3117f8cab1c7d60e146fe000cdb030de92baf367e1e559fd0c9d93063bfbae"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-5.json",
+          "id": 3666,
+          "url": "https://cyborgsandmages.wordpress.com/2022/06/11/osr-%d0%98%d1%81%d0%ba%d1%83%d1%81%d1%81%d1%82%d0%b2%d0%be-%d1%80%d1%83%d0%bb%d0%b8%d0%bd%d0%b3%d0%b0-%d0%b1%d0%be%d0%b9/",
+          "date": "2022-06-11T10:15:49+03:00",
+          "sha256": "301e6bdf6197bfc96b4677b1500af36de6e7b468dea246c67d6513ecf083f91d"
+        }
+      ],
+      "note": "Как ведущий принимает решения о нестандартных боевых заявках. Полезно читать вместе с критикой отдельных формулировок в следующей заметке."
+    },
+    {
+      "id": "WP-103",
+      "title": "Два типа проблемных заявок",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4356,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/dva-tipa-problemnyh-zayavok/",
+        "date": "2022-07-18T03:17:43+03:00",
+        "sha256": "0583ab577ca10f5ffd599041c2f88139bbb522fd69ce29acbb3f13fa5292b987"
+      },
+      "alternates": [],
+      "note": "Короткий разбор границы между находчивостью игрока и попыткой выторговать бонус одной формулировкой. Сохранить примеры и авторскую позицию."
+    },
+    {
+      "id": "WP-104",
+      "title": "От лёгкой зачистки подземелий к тяжёлым рельсам",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-16.json",
+        "id": 6414,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/ot-lyogkoj-zachistki-podzemelij-k-tyazhyolym-relsam/",
+        "date": "2022-12-18T02:09:41+02:00",
+        "sha256": "f7ff5d9806d203b031ff1dc6b3a47aecaf938e189bd8afd92e57daba7c3563f8"
+      },
+      "alternates": [],
+      "note": "Почему и как исследование подземелий уступает место заранее расписанным сценам. Подать как авторскую интерпретацию истории игры."
+    },
+    {
+      "id": "WP-105",
+      "title": "Такие разные Подземелья",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4837,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/27/takie-raznye-podzemelya/",
+        "date": "2022-07-27T09:13:00+03:00",
+        "sha256": "efff7019e198af69b74a5eb1864ac6b1c8eaa72450e4a8ff1a8bcd7bb27e93bb"
+      },
+      "alternates": [],
+      "note": "Сравнение подземелья как логистической задачи, полосы препятствий, истории и моделируемой среды. Хороший текст перед выбором структуры приключения."
+    },
+    {
+      "id": "WP-106",
+      "title": "Истинная история о том, как Ктулху и Элрик были изъяты из Deities & Demigods",
+      "group": "Старая школа и история НРИ",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2284,
+        "url": "https://adventurersleague.wordpress.com/2019/02/26/%d0%b8%d1%81%d1%82%d0%b8%d0%bd%d0%bd%d0%b0%d1%8f-%d0%b8%d1%81%d1%82%d0%be%d1%80%d0%b8%d1%8f-%d0%be-%d1%82%d0%be%d0%bc-%d0%ba%d0%b0%d0%ba-%d0%ba%d1%82%d1%83%d0%bb%d1%85%d1%83-%d0%b8-%d1%8d%d0%bb%d1%80/",
+        "date": "2019-02-26T05:32:22+02:00",
+        "sha256": "dbc0ab9bbec57e5b5cd31eba510a0f268a8ef7e7f2c17b31106e2fe617f02d05"
+      },
+      "alternates": [],
+      "note": "История исчезновения двух пантеонов из Deities & Demigods. Сохранить ссылки на свидетельства участников, иллюстрации и оговорки автора."
+    },
+    {
+      "id": "WP-107",
+      "title": "Впечатления от OD&D: Масштаб игры",
+      "group": "Старая школа и история НРИ",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6218,
+        "url": "https://cyborgsandmages.wordpress.com/2022/10/12/vpechatleniya-ot-odd-masshtab-igry/",
+        "date": "2022-10-12T04:31:03+03:00",
+        "sha256": "0d431ef07e22190a85eb2a19fcff33b488d4eb5600e002449371e62bb2ccf2b2"
+      },
+      "alternates": [],
+      "note": "На странице цикла Александриана сейчас стоит внешняя ссылка на эту часть. В архиве переводчик сам отмечает непонятное место. Разрешить его по английскому тексту."
+    },
+    {
+      "id": "WP-108",
+      "title": "Календарь в Забытых Королевствах",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5056,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/calendar-forgotten-realms/",
+        "date": "2018-07-20T03:36:13+03:00",
+        "sha256": "97ee8fa1d7b5294b0544eca4d51af82cbc8d923806a84560e34d12fb75a370cb"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1637,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/calendar-forgotten-realms/",
+          "date": "2018-07-20T03:36:13+03:00",
+          "sha256": "099445fe664d3a4f595fde2a96b7c4db0c63a5f3368382470cfaeab4195863f1"
+        },
+        {
+          "file": "reports/wordpress-archive/raw/page-1.json",
+          "id": 440,
+          "url": "https://adventurersleague.wordpress.com/calendar-forgotten-realms/",
+          "date": "2016-04-21T03:09:13+03:00",
+          "sha256": "c5ba7d609b1d7e2e104c7114f4c8ff44d23c432f25baed627ce3dde400f49441"
+        }
+      ],
+      "note": "Настольный справочник по календарю Харптоса, праздникам и високосным дням. Сверить три экземпляра, связать с материалами о рабочей неделе и часах."
+    },
+    {
+      "id": "WP-109",
+      "title": "Флора «Забытых Королевств»",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-2.json",
+        "id": 2099,
+        "url": "https://adventurersleague.wordpress.com/2018/11/12/%d1%84%d0%bb%d0%be%d1%80%d0%b0-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2/",
+        "date": "2018-11-12T06:18:14+02:00",
+        "sha256": "a834206105feef9e18c641acb1f37c1a7eb299bd19af5b6f233454f811e719da"
+      },
+      "alternates": [],
+      "note": "Растения Фаэруна с внешними признаками и средой обитания. Можно сверяться прямо при описании дороги и лагеря. Исправить повреждённые ссылки."
+    },
+    {
+      "id": "WP-110",
+      "title": "Замученные Земли",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4942,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/%d0%b7%d0%b0%d0%bc%d1%83%d1%87%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d0%b7%d0%b5%d0%bc%d0%bb%d0%b8/",
+        "date": "2022-07-25T06:14:57+03:00",
+        "sha256": "90b62d0f43bdec1384d864321465a6ad14cbd917564c70291b89951d2e066ec8"
+      },
+      "alternates": [],
+      "note": "Большое региональное описание The Tortured Lands со сведениями о климате, кочевниках и природе. Согласовать русский топоним и названия месяцев."
+    },
+    {
+      "id": "WP-111",
+      "title": "Стагвик",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5461,
+        "url": "https://cyborgsandmages.wordpress.com/2018/04/24/stagvik/",
+        "date": "2018-04-24T05:52:03+03:00",
+        "sha256": "04ed1c202c30b398a1ee19d9f4cbbfa78d0be4ebf6dbd66b9832f685b9b53d29"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 1098,
+          "url": "https://adventurersleague.wordpress.com/2018/04/24/%d1%81%d1%82%d0%b0%d0%b3%d0%b2%d0%b8%d0%ba/",
+          "date": "2018-04-24T05:52:03+03:00",
+          "sha256": "275f7e0cac0e10fec7f8730bc69a2ccad4ac59f9016e28e0752ef5f9eb813506"
+        }
+      ],
+      "note": "Готовое для игры поселение с местными организациями, постоялыми дворами и жителями. Уточнить границу между авторскими дополнениями и каноном."
+    },
+    {
+      "id": "WP-112",
+      "title": "Клерики дварфов",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4058,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%ba%d0%bb%d0%b5%d1%80%d0%b8%d0%ba%d0%b8-%d0%b4%d0%b2%d0%b0%d1%80%d1%84%d0%be%d0%b2/",
+        "date": "2022-07-08T00:30:36+03:00",
+        "sha256": "eee145f8a36b35aed2b02c509e6daaadb8bc21653043faf6b229514e869e1286"
+      },
+      "alternates": [],
+      "note": "Как устроено жречество дварфов и чем отличаются служители разных культов. Связать с «Бытием дварфа» из первой очереди."
+    },
+    {
+      "id": "WP-113",
+      "title": "Морндинсамман – дварфийский пантеон",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 17,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4062,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%bc%d0%be%d1%80%d0%bd%d0%b4%d0%b8%d0%bd%d1%81%d0%b0%d0%bc%d0%bc%d0%b0%d0%bd-%d0%b4%d0%b2%d0%b0%d1%80%d1%84%d0%b8%d0%b9%d1%81%d0%ba%d0%b8%d0%b9-%d0%bf%d0%b0%d0%bd%d1%82%d0%b5%d0%be%d0%bd/",
+        "date": "2022-07-08T00:44:26+03:00",
+        "sha256": "0759fb6579298d5bbcf8171914ff6c73b14dae4aa6661775ffeadc07c54f39e0"
+      },
+      "alternates": [],
+      "note": "Справочник по божествам, символам и догматам. Проверить все 17 иллюстраций и не принять фразу «Присоединяйтесь к друзьям» внутри догмата за служебную вставку."
+    },
+    {
+      "id": "WP-114",
+      "title": "ОРГАНИЗАЦИИ ВО ФЛАНЕ",
+      "group": "Забытые Королевства",
+      "priority": "conditional",
+      "language": "mixed",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5541,
+        "url": "https://cyborgsandmages.wordpress.com/2018/03/13/organizaczii-vo-flane/",
+        "date": "2018-03-13T13:27:08+02:00",
+        "sha256": "2b935a873cbe7838453e194ceb8b9741532c1441550df27cd6f998fe2fbe7368"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 827,
+          "url": "https://adventurersleague.wordpress.com/2018/03/13/%d0%be%d1%80%d0%b3%d0%b0%d0%bd%d0%b8%d0%b7%d0%b0%d1%86%d0%b8%d0%b8-%d0%b2%d0%be-%d1%84%d0%bb%d0%b0%d0%bd%d0%b5/",
+          "date": "2018-03-13T13:27:08+02:00",
+          "sha256": "33e4e811b03d69dbe2007246f5ea781dc237130ae4e35f4c5596ca88b105c4e8"
+        }
+      ],
+      "note": "Группы влияния во Флане, их расположение и интересы. Перевести английские фрагменты, согласовать имена с опубликованными «Ключевыми NPCs в Флане»."
+    },
+    {
+      "id": "WP-115",
+      "title": "Загадочный Фаэрун: Таверна «Разрушенная башня»",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5170,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/zagadochnyj-faerun-taverna-razrushen/",
+        "date": "2018-07-20T00:50:19+03:00",
+        "sha256": "ebe062e994910d389c4a81b5b93c47958273cb635fbb3831747a485fca6a950a"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1580,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%b7%d0%b0%d0%b3%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd-%d1%82%d0%b0%d0%b2%d0%b5%d1%80%d0%bd%d0%b0-%d1%80%d0%b0%d0%b7%d1%80%d1%83%d1%88%d0%b5%d0%bd/",
+          "date": "2018-07-20T00:50:19+03:00",
+          "sha256": "7daa0e7e10e88c914b487ab7be134d5ecf4429fcc62732b47b03f2078add4d49"
+        }
+      ],
+      "note": "Таверна Невервинтера с необычным зрелищем и собственной историей. Короткая локация, которую можно ввести в следующую сессию."
+    },
+    {
+      "id": "WP-116",
+      "title": "Измененные Чумой: Кто они и что с ними стало?",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2352,
+        "url": "https://adventurersleague.wordpress.com/2019/03/10/%d0%b8%d0%b7%d0%bc%d0%b5%d0%bd%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d1%87%d1%83%d0%bc%d0%be%d0%b9-%d0%ba%d1%82%d0%be-%d0%be%d0%bd%d0%b8-%d0%b8-%d1%87%d1%82%d0%be-%d1%81-%d0%bd%d0%b8%d0%bc%d0%b8-%d1%81/",
+        "date": "2019-03-10T02:27:27+02:00",
+        "sha256": "a5d7efbceb72ce2e678f719de81a654d540df6e239452bcf977ecad6eb98457b"
+      },
+      "alternates": [],
+      "note": "Последствия Магической Чумы для людей и мира. Сверить терминологию разных редакций и обозначить период, к которому относится текст."
+    },
+    {
+      "id": "WP-117",
+      "title": "Добро и зло на Фаэруне",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5471,
+        "url": "https://cyborgsandmages.wordpress.com/2018/03/13/dobro-i-zlo-na-faerune/",
+        "date": "2018-03-13T18:37:06+02:00",
+        "sha256": "faf59db2a9b9fe54e2282e1c7502377bd610e5231e7e288907dd2d20d85a72d6"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 899,
+          "url": "https://adventurersleague.wordpress.com/2018/03/13/%d0%b4%d0%be%d0%b1%d1%80%d0%be-%d0%b8-%d0%b7%d0%bb%d0%be-%d0%bd%d0%b0-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd%d0%b5/",
+          "date": "2018-03-13T18:37:06+02:00",
+          "sha256": "28bcf5fe8ade5fb6d5b4eb4cea64fd81a9dff1b4a0aead7fbab55304c9115cd3"
+        }
+      ],
+      "note": "О религии, нравственности и мотивах последователей богов. Сохранить нюансы авторского взгляда и отличить его от правил мировоззрения."
+    },
+    {
+      "id": "WP-118",
+      "title": "Краткая история мира Торил",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 13,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4946,
+        "url": "https://cyborgsandmages.wordpress.com/2019/05/15/kratkaya-istoriya-mira-toril/",
+        "date": "2019-05-15T20:10:33+03:00",
+        "sha256": "370a1f1a17906fb75ca4a8c2a5efbcd5276c184a04e0b8987915e5439c544bb1"
+      },
+      "alternates": [],
+      "note": "Рассказ о ранних эпохах Торила от лица учёного. Уточнить охват заголовка, сверить даты и 13 картинок. Это не полная хронология до наших дней."
+    },
+    {
+      "id": "WP-119",
+      "title": "Загадочный Фаэрун: Фестивали Глубоководья",
+      "group": "Забытые Королевства",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 5,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5172,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/zagadochnyj-faerun-festivali-gluboko/",
+        "date": "2018-07-20T00:46:28+03:00",
+        "sha256": "5059b3349fc1621538debebfbcaa25ff9314c30ea998aede228c9065d753ad27"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1571,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%b7%d0%b0%d0%b3%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd-%d1%84%d0%b5%d1%81%d1%82%d0%b8%d0%b2%d0%b0%d0%bb%d0%b8-%d0%b3%d0%bb%d1%83%d0%b1%d0%be%d0%ba%d0%be/",
+          "date": "2018-07-20T00:46:28+03:00",
+          "sha256": "64d0d4bc3fd46eee6f39ebcbcecd0e7f8167fe15e05df1bc471afd1bb3870c11"
+        }
+      ],
+      "note": "Связь праздников города с сезонами «Драконьего куша». Предупредить ведущего о спойлерах, уточнить даты и вернуть иллюстрации."
+    },
+    {
+      "id": "WP-120",
+      "title": "ХАРТИЯ АВАНТЮРИСТОВ",
+      "group": "Забытые Королевства",
+      "priority": "conditional",
+      "language": "mixed",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-3.json",
+        "id": 2556,
+        "url": "https://cyborgsandmages.wordpress.com/2021/05/04/%d1%85%d0%b0%d1%80%d1%82%d0%b8%d1%8f-%d0%b0%d0%b2%d0%b0%d0%bd%d1%82%d1%8e%d1%80%d0%b8%d1%81%d1%82%d0%be%d0%b2/",
+        "date": "2021-05-04T04:18:41+03:00",
+        "sha256": "427304f5ddccbfac411f2ea6789cc00bfe26fffa40e3d50f232af7a39573e18b"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+          "id": 9699,
+          "url": "https://cyborgsandmages.wordpress.com/2021/05/04/hartiya-avantyuristov-2/",
+          "date": "2021-05-04T04:18:41+03:00",
+          "sha256": "440d5dd981d748a560a6d16962bb44f5ea0adea5a560fb42b27099daddd105fe"
+        }
+      ],
+      "note": "Королевская хартия «Лунных Псов» как раздаточный материал. Английский отрывок начинается с середины фразы. Найти контекст, перевести и отделить пояснения от грамоты."
+    },
+    {
+      "id": "WP-121",
+      "title": "Документы для группы авантюристов – творчество игроков",
+      "group": "Забытые Королевства",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-3.json",
+        "id": 2504,
+        "url": "https://cyborgsandmages.wordpress.com/2021/04/28/%d0%b4%d0%be%d0%ba%d1%83%d0%bc%d0%b5%d0%bd%d1%82%d1%8b-%d0%b4%d0%bb%d1%8f-%d0%b3%d1%80%d1%83%d0%bf%d0%bf%d1%8b-%d0%b0%d0%b2%d0%b0%d0%bd%d1%82%d1%8e%d1%80%d0%b8%d1%81%d1%82%d0%be%d0%b2-%d1%82%d0%b2/",
+        "date": "2021-04-28T11:15:11+03:00",
+        "sha256": "d711f434a0e45dd9c6dbfbe24b9f547a1ecd4bec15cca0cecb28900d4132a8da"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+          "id": 9692,
+          "url": "https://cyborgsandmages.wordpress.com/2021/04/28/dokumenty-dlya-gruppy-avantyuristov-tv/",
+          "date": "2021-04-28T11:15:11+03:00",
+          "sha256": "9c2158bc95b129a99521e9196e47f6cc7263de4b9ed38ad56ed8b5c837ab14fa"
+        }
+      ],
+      "note": "Два документа от игроков о том, кто принимает решения и как делить средства. Сохранить оба DOCX и связать с хартией отряда."
+    },
+    {
+      "id": "WP-122",
+      "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть первая",
+      "group": "Кровавая война",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5167,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/mordenkajnen-po-chastyam-zaczepki-krov/",
+        "date": "2018-07-20T00:59:52+03:00",
+        "sha256": "2a32b2ac710e646fceacddcc12259c05243fb16a1cf61ede8f4ee6a0140a66db"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1595,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%bc%d0%be%d1%80%d0%b4%d0%b5%d0%bd%d0%ba%d0%b0%d0%b9%d0%bd%d0%b5%d0%bd-%d0%bf%d0%be-%d1%87%d0%b0%d1%81%d1%82%d1%8f%d0%bc-%d0%b7%d0%b0%d1%86%d0%b5%d0%bf%d0%ba%d0%b8-%d0%ba%d1%80%d0%be%d0%b2/",
+          "date": "2018-07-20T00:59:52+03:00",
+          "sha256": "85a54a1e83b01c5c6e01b14fed3b1b5f04bbaa5a3a505a864a11c7b29aa9e5e5"
+        }
+      ],
+      "note": "Как сделать противостояние Бездны и Девяти Преисподних источником проблем в мире смертных. Начало подборки сюжетных зацепок."
+    },
+    {
+      "id": "WP-123",
+      "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть вторая",
+      "group": "Кровавая война",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5166,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/mordenkajnen-po-chastyam-zaczepki-krov-2/",
+        "date": "2018-07-20T01:01:31+03:00",
+        "sha256": "ba935f13f48a2b6b7ab2d61a9a4020487fe1cd980d5c82269cff5a2c0585144f"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1597,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%bc%d0%be%d1%80%d0%b4%d0%b5%d0%bd%d0%ba%d0%b0%d0%b9%d0%bd%d0%b5%d0%bd-%d0%bf%d0%be-%d1%87%d0%b0%d1%81%d1%82%d1%8f%d0%bc-%d0%b7%d0%b0%d1%86%d0%b5%d0%bf%d0%ba%d0%b8-%d0%ba%d1%80%d0%be%d0%b2-2/",
+          "date": "2018-07-20T01:01:31+03:00",
+          "sha256": "376af5d0101aa417fc51a134791e6aa406b0e971019dce7801e92793000f7e1b"
+        }
+      ],
+      "note": "Почему дьяволы заинтересованы в судьбе смертных и что из этого следует для культов Асмодея. Сохранить связь с первым выпуском."
+    },
+    {
+      "id": "WP-124",
+      "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть третья",
+      "group": "Кровавая война",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5165,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/mordenkajnen-po-chastyam-zaczepki-krov-3/",
+        "date": "2018-07-20T01:05:01+03:00",
+        "sha256": "faa0b727d379069b6faa4f8c29dc0ce5deaa936942b890714cdf92adce5fa958"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1599,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%bc%d0%be%d1%80%d0%b4%d0%b5%d0%bd%d0%ba%d0%b0%d0%b9%d0%bd%d0%b5%d0%bd-%d0%bf%d0%be-%d1%87%d0%b0%d1%81%d1%82%d1%8f%d0%bc-%d0%b7%d0%b0%d1%86%d0%b5%d0%bf%d0%ba%d0%b8-%d0%ba%d1%80%d0%be%d0%b2-3/",
+          "date": "2018-07-20T01:05:01+03:00",
+          "sha256": "a1f916833bd63692f80137c0e9b30d38cefcdc3b3c0f46ef405bf1939b919273"
+        }
+      ],
+      "note": "Как использовать мотивы Зариэль, Маммона и других архидьяволов для договоров и отдельных приключений."
+    },
+    {
+      "id": "WP-125",
+      "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть четвертая",
+      "group": "Кровавая война",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5164,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/mordenkajnen-po-chastyam-zaczepki-krov-4/",
+        "date": "2018-07-20T01:07:50+03:00",
+        "sha256": "8251ea14440df16a39b6e3d9d035c60634cf08d78a4232bf176ef4818458c668"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1601,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%bc%d0%be%d1%80%d0%b4%d0%b5%d0%bd%d0%ba%d0%b0%d0%b9%d0%bd%d0%b5%d0%bd-%d0%bf%d0%be-%d1%87%d0%b0%d1%81%d1%82%d1%8f%d0%bc-%d0%b7%d0%b0%d1%86%d0%b5%d0%bf%d0%ba%d0%b8-%d0%ba%d1%80%d0%be%d0%b2-4/",
+          "date": "2018-07-20T01:07:50+03:00",
+          "sha256": "e7f8149865f86522185c3c707bf43a8479467c7cc6a7413742f44ff53520d45a"
+        }
+      ],
+      "note": "Левистус, Гласия и другие покровители с предложениями для тех, кому больше некуда обратиться. Связать с предыдущей частью."
+    },
+    {
+      "id": "WP-126",
+      "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть пятая",
+      "group": "Кровавая война",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-11.json",
+        "id": 5163,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/mordenkajnen-po-chastyam-zaczepki-krov-5/",
+        "date": "2018-07-20T01:10:57+03:00",
+        "sha256": "23ecb989cd6c97224b2184bf6537613ef617a08049ee8375c876101a9d7f4912"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1603,
+          "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%bc%d0%be%d1%80%d0%b4%d0%b5%d0%bd%d0%ba%d0%b0%d0%b9%d0%bd%d0%b5%d0%bd-%d0%bf%d0%be-%d1%87%d0%b0%d1%81%d1%82%d1%8f%d0%bc-%d0%b7%d0%b0%d1%86%d0%b5%d0%bf%d0%ba%d0%b8-%d0%ba%d1%80%d0%be%d0%b2-5/",
+          "date": "2018-07-20T01:10:57+03:00",
+          "sha256": "a3eca0722c932ab8414f03c5e0908bb5fb8cfafe0bc639fd4761402972c703da"
+        }
+      ],
+      "note": "Как устроена иерархия дьяволов и как распространяется демоническое влияние. Восстановить ссылки на четыре предыдущие части."
+    },
+    {
+      "id": "WP-127",
+      "title": "Добро пожаловать в Эберрон!: Введение в мир Авантюристского Фентези",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5144,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/26/dobro-pozhalovat-v-eberron-vvedenie-v/",
+        "date": "2018-07-26T21:21:49+03:00",
+        "sha256": "1b5830d610d607f0e4761be01e62b7484cbea29b645d67b9d0601819bd78b17c"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1793,
+          "url": "https://adventurersleague.wordpress.com/2018/07/26/%d0%b4%d0%be%d0%b1%d1%80%d0%be-%d0%bf%d0%be%d0%b6%d0%b0%d0%bb%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d1%8d%d0%b1%d0%b5%d1%80%d1%80%d0%be%d0%bd-%d0%b2%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b2/",
+          "date": "2018-07-26T21:21:49+03:00",
+          "sha256": "1593e423d1d45099d132296cb030209a46cfca6b71316464a77d1583a8ad042b"
+        }
+      ],
+      "note": "Введение Джеймса Хейка в приключенческий тон Эберрона. Хорошая отправная точка для игрока перед созданием персонажа."
+    },
+    {
+      "id": "WP-128",
+      "title": "Последняя Война в Эберроне",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5142,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/26/poslednyaya-vojna-v-eberrone/",
+        "date": "2018-07-26T21:24:09+03:00",
+        "sha256": "5bd0fea2be4ee25c93f461d289d877870c8f50c3624d29dfe1e1d927dcabcf3d"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1797,
+          "url": "https://adventurersleague.wordpress.com/2018/07/26/%d0%bf%d0%be%d1%81%d0%bb%d0%b5%d0%b4%d0%bd%d1%8f%d1%8f-%d0%b2%d0%be%d0%b9%d0%bd%d0%b0-%d0%b2-%d1%8d%d0%b1%d0%b5%d1%80%d1%80%d0%be%d0%bd%d0%b5/",
+          "date": "2018-07-26T21:24:09+03:00",
+          "sha256": "590b6ff346881708775bceca55b287e4673acd135a64d2f46d7717547d850165"
+        }
+      ],
+      "note": "Как опыт Последней войны отражается в прошлом героя. Небольшое дополнение к введению в сеттинг."
+    },
+    {
+      "id": "WP-129",
+      "title": "Игра за кованных: Советы от Кита Бэйкера",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 5141,
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/26/igra-za-kovannyh-sovety-ot-kita-bejker/",
+        "date": "2018-07-26T21:24:50+03:00",
+        "sha256": "48d4fad01186cc82b03b269e6fc652b7f8efd9795d4091606ae4e8b3e032c70b"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-2.json",
+          "id": 1799,
+          "url": "https://adventurersleague.wordpress.com/2018/07/26/%d0%b8%d0%b3%d1%80%d0%b0-%d0%b7%d0%b0-%d0%ba%d0%be%d0%b2%d0%b0%d0%bd%d0%bd%d1%8b%d1%85-%d1%81%d0%be%d0%b2%d0%b5%d1%82%d1%8b-%d0%be%d1%82-%d0%ba%d0%b8%d1%82%d0%b0-%d0%b1%d1%8d%d0%b9%d0%ba%d0%b5%d1%80/",
+          "date": "2018-07-26T21:24:50+03:00",
+          "sha256": "5fb053f8f9475ed2182cf905fa6d4acb0ab6573294b160379ac210db4e0f7f80"
+        }
+      ],
+      "note": "Кит Бейкер о самоопределении, вере и личном прошлом кованых. Согласовать перевод названия народа с глоссарием."
+    },
+    {
+      "id": "WP-130",
+      "title": "Обзор Greyhawk, базового сеттинга Третьей редакции D&D",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4066,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%be%d0%b1%d0%b7%d0%be%d1%80-greyhawk-%d0%b1%d0%b0%d0%b7%d0%be%d0%b2%d0%be%d0%b3%d0%be-%d1%81%d0%b5%d1%82%d1%82%d0%b8%d0%bd%d0%b3%d0%b0-%d1%82%d1%80%d0%b5%d1%82%d1%8c%d0%b5%d0%b9-%d1%80%d0%b5%d0%b4/",
+        "date": "2022-07-08T02:05:36+03:00",
+        "sha256": "5fabe81c3618b3e697e7a323cf470d7a5aa6b0119ccc719577f77afb1a9bc486"
+      },
+      "alternates": [],
+      "note": "Обзор мира Серого Ястреба с точки зрения третьей редакции. Связать с воспоминаниями Гайгэкса, не смешивая эпохи публикаций."
+    },
+    {
+      "id": "WP-131",
+      "title": "[Перевод] Почему Dark Sun был самым успешным сеттингом четвертой редакции (Часть 1)",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3983,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%bf%d0%be%d1%87%d0%b5%d0%bc%d1%83-dark-sun-%d0%b1%d1%8b%d0%bb-%d1%81%d0%b0%d0%bc%d1%8b%d0%bc-%d1%83%d1%81%d0%bf%d0%b5%d1%88%d0%bd%d1%8b%d0%bc-%d1%81/",
+        "date": "2022-07-03T15:59:11+03:00",
+        "sha256": "3f008edf58bb9b1db4deae125ab53f88fe5bc3249f3e28ed10c52f498794d8aa"
+      },
+      "alternates": [],
+      "note": "Почему выход Dark Sun в четвёртой редакции оказался удачным. Полезен разбор издательских условий и конкуренции между линейками."
+    },
+    {
+      "id": "WP-132",
+      "title": "[Перевод] Почему Dark Sun был самым успешным сеттингом четвертой редакции (Часть 2)",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3984,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%bf%d0%be%d1%87%d0%b5%d0%bc%d1%83-dark-sun-%d0%b1%d1%8b%d0%bb-%d1%81%d0%b0%d0%bc%d1%8b%d0%bc-%d1%83%d1%81%d0%bf%d0%b5%d1%88%d0%bd%d1%8b%d0%bc-%d1%81-2/",
+        "date": "2022-07-03T16:02:13+03:00",
+        "sha256": "baa80c755d440a810f997569adf83eb41c5eecd22dd731eea7ab5b1e77e2dd46"
+      },
+      "alternates": [],
+      "note": "Продолжение с примерами продвижения сеттинга и работы с игроками. Восстановить связь с первой частью и атрибуцию Alphastream."
+    },
+    {
+      "id": "WP-133",
+      "title": "Обзор Dark Sun для OSE, Часть 1: Genre Rules",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 7,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5886,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/21/obzor-dark-sun-dlya-ose-chast-1-genre-rules/",
+        "date": "2022-08-21T02:11:33+03:00",
+        "sha256": "d4d5bb23650e97fee8a77fb95aeb5efda05d710ec7aee9312eb4e97d18bceb26"
+      },
+      "alternates": [],
+      "note": "Как адаптация Dark Sun для Old-School Essentials передаёт особенности Атаса через правила. Отделить фанатскую версию от официальных книг."
+    },
+    {
+      "id": "WP-134",
+      "title": "Обзор Dark Sun для OSE, Часть 2: Dungeon Master’s Guide",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 19,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6166,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/27/obzor-dark-sun-dlya-ose-chast-2-dungeon-masters-guide/",
+        "date": "2022-08-27T13:34:17+03:00",
+        "sha256": "47083958531988dbb03fe8cd7f2e9a3d2764d641b76702997c1ca8c5afaea164"
+      },
+      "alternates": [],
+      "note": "Что даёт ведущему вторая книга адаптации. Восстановить иллюстрации и сноски, оставить замечания автора к спорным правилам."
+    },
+    {
+      "id": "WP-135",
+      "title": "Сеттинг мира Мидгард от компании Kobold Pres",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 5,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 4977,
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/17/setting-mira-midgard-ot-kompanii-kobold-pres-2/",
+        "date": "2019-06-17T22:56:04+03:00",
+        "sha256": "5de888fcd1e7339287cc5695abdfd3e0748b1c50e8c243676850442c3df43dbd"
+      },
+      "alternates": [],
+      "note": "Мифы Восточной Европы, торговые маршруты и регионы Мидгарда. Убрать устаревшие анонсы, проверить источники иллюстраций."
+    },
+    {
+      "id": "WP-136",
+      "title": "ВОЛЬНЫЙ ГОРОД ЗОБЕК: ПРАВИТЕЛЬСТВО",
+      "group": "Эберрон, Серый Ястреб, Тёмное Солнце и Мидгард",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3928,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/23/%d0%92%d0%9e%d0%9b%d0%ac%d0%9d%d0%ab%d0%99-%d0%93%d0%9e%d0%a0%d0%9e%d0%94-%d0%97%d0%9e%d0%91%d0%95%d0%9a-%d0%9f%d0%a0%d0%90%d0%92%d0%98%d0%a2%d0%95%d0%9b%d0%ac%d0%a1%d0%a2%d0%92%d0%9e/",
+        "date": "2022-06-23T07:48:36+03:00",
+        "sha256": "018324b443603ba5c8299789eb4fc0d7d912718fff35e118ccb69cb94fd77dc9"
+      },
+      "alternates": [],
+      "note": "Как устроено управление Зобеком и кто распоряжается городскими доходами. Пример для собственной политической кампании."
+    },
+    {
+      "id": "WP-137",
+      "title": "Космические путешествия в AD&D",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 2,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4919,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/kosmicheskie-puteshestviya-v-add/",
+        "date": "2022-07-25T05:02:43+03:00",
+        "sha256": "ed404df9524664b7278372416925305513edcb5e0531cda21ead6eb3923fb213"
+      },
+      "alternates": [],
+      "note": "Ранний вариант космических путешествий в AD&D. Сохранить имя Маркуса Роуланда и отличия от более позднего Spelljammer."
+    },
+    {
+      "id": "WP-138",
+      "title": "Случайно создаваемые системы",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4926,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/sluchajno-sozdavaemye-sistemy/",
+        "date": "2022-07-25T05:23:28+03:00",
+        "sha256": "4545cc36f46115e724c20f6c65ab71089f0dfb9d79ff91d83de091cff06b23c9"
+      },
+      "alternates": [],
+      "note": "Генератор звёздных систем с таблицами необычных планет и природных явлений. Проверить все диапазоны и порядок бросков."
+    },
+    {
+      "id": "WP-139",
+      "title": "Скала Брол",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4921,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/skala-brol/",
+        "date": "2022-07-25T05:07:29+03:00",
+        "sha256": "f95f9224da08dd94b9e2019b6e3cff921685544667f041a44ad17904d39168f1"
+      },
+      "alternates": [],
+      "note": "Небольшой путеводитель по космическому городу. Согласовать написание Брала и имён правителей с источником конкретной редакции."
+    },
+    {
+      "id": "WP-140",
+      "title": "Приключения в сеттинге «Летучий Корабль»",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4928,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/priklyucheniya-v-settinge-letuchij-korabl/",
+        "date": "2022-07-25T05:29:28+03:00",
+        "sha256": "c47655fc1d49be91a3d5bc7f173b9d098dd8f710b50735757f3e7ce1989c803c"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+          "id": 5833,
+          "url": "https://cyborgsandmages.wordpress.com/2022/08/07/priklyucheniya-v-settinge-letuchij-korabl-2/",
+          "date": "2022-08-07T19:33:37+03:00",
+          "sha256": "10e9ef0e14c7e3ef4640d675956be20bc41e25f4e392a14d9790ebad8b2b92e8"
+        },
+        {
+          "file": "reports/wordpress-archive/raw/post-3.json",
+          "id": 2319,
+          "url": "https://adventurersleague.wordpress.com/2019/03/09/%d0%bf%d1%80%d0%b8%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b2-%d1%81%d0%b5%d1%82%d1%82%d0%b8%d0%bd%d0%b3%d0%b5-%d0%bb%d0%b5%d1%82%d1%83%d1%87%d0%b8%d0%b9-%d0%ba%d0%be%d1%80%d0%b0/",
+          "date": "2019-03-09T15:26:43+02:00",
+          "sha256": "25aea49830ee602a5ad7347a1e7bc32bc01b47976482a499436f9ee05a775c0f"
+        }
+      ],
+      "note": "Гринвуд о космическом порте с храмами, доками и секретами. Сопоставить все три версии и сохранить вступление Эльминстера, если оно относится к оригиналу."
+    },
+    {
+      "id": "WP-141",
+      "title": "Магия со звезд",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5832,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/magiya-so-zvezd-2/",
+        "date": "2022-08-07T19:31:16+03:00",
+        "sha256": "85677b9917442c73e0efcfd1d1ffbd5320a8ba5cc3ff1275c83b452042a1cc5a"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+          "id": 4920,
+          "url": "https://cyborgsandmages.wordpress.com/2022/07/25/magiya-so-zvezd/",
+          "date": "2022-07-25T05:05:05+03:00",
+          "sha256": "abb810af91558eb97f5507c1ceb59639a2fc0da530309212e9c7eee07badb29e"
+        }
+      ],
+      "note": "Волшебные диковинки Стивена Шенда с игровыми эффектами. Два экземпляра одного текста, выбрать наиболее полную атрибуцию."
+    },
+    {
+      "id": "WP-142",
+      "title": "“Йо-хо-хо и бутылка рома!”",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2316,
+        "url": "https://adventurersleague.wordpress.com/2019/03/09/%d0%b9%d0%be-%d1%85%d0%be-%d1%85%d0%be-%d0%b8-%d0%b1%d1%83%d1%82%d1%8b%d0%bb%d0%ba%d0%b0-%d1%80%d0%be%d0%bc%d0%b0%ef%bb%bf/",
+        "date": "2019-03-09T15:25:07+02:00",
+        "sha256": "f56467e7811022ac65629fda749bd8149f7d8522b9044c8ae68727a18b0df41c"
+      },
+      "alternates": [],
+      "note": "Пиратство и каперство в Spelljammer. Проверить морские термины и не потерять примечания переводчика о расхождениях в правилах."
+    },
+    {
+      "id": "WP-143",
+      "title": "Воины ветра",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5880,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/19/voiny-vetra/",
+        "date": "2022-08-19T19:45:49+03:00",
+        "sha256": "ae45ae0205ef27f20a437e12fcc2ae87edf58f025300af29339035e81277c76c"
+      },
+      "alternates": [],
+      "note": "Материал из Dragon №244 о разумных летающих существах, их поселениях и обществе. Подходит и для обычной фэнтезийной кампании."
+    },
+    {
+      "id": "WP-144",
+      "title": "Гости сверху",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 5,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4936,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/gosti-sverhu/",
+        "date": "2022-07-25T05:46:13+03:00",
+        "sha256": "0b417d92dd07355fed86c41bd7e2ef7a261da50b8003f6d7865cbe863dd4e7e6"
+      },
+      "alternates": [],
+      "note": "Большое вводное приключение из Dungeon №28. Сопоставить пять изображений с планом наутилоида, картой окрестностей Невервинтера и обозначениями зон."
+    },
+    {
+      "id": "WP-145",
+      "title": "Гномопад (Gnome Droppings)",
+      "group": "Spelljammer и другие миры AD&D",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-10.json",
+        "id": 4953,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/gnomopad-gnome-droppings/",
+        "date": "2022-07-25T06:13:57+03:00",
+        "sha256": "da85f2a5c4448f80e6fe40c5e0bc7cc222b18cb3fb741431626339c38ed6222d"
+      },
+      "alternates": [],
+      "note": "Приключение для персонажей 2–4-го уровней с автогномом и возможностью договориться. Убедиться, что единственная картинка содержит нужный план."
+    },
+    {
+      "id": "WP-146",
+      "title": "КРАТКИЙ ЭКСКУРС В ИСТОРИЮ ВИКИНГОВ",
+      "group": "Кампания викингов",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-16.json",
+        "id": 6423,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/kratkij-ekskurs-v-istoriyu-vikingov/",
+        "date": "2022-12-18T18:54:31+02:00",
+        "sha256": "b4e9047b7aff0aba9226f24d213e740b00ddbb8707c31cb39ad89dd717b73d5b"
+      },
+      "alternates": [],
+      "note": "Часть 2. Хронология для выбора места и времени кампании. Сохранить исходную нумерацию и отличать сведения из игрового пособия от современной историографии."
+    },
+    {
+      "id": "WP-147",
+      "title": "КАМПАНИИ ВИКИНГОВ — ГЕРОИ И СРАЖЕНИЯ",
+      "group": "Кампания викингов",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-16.json",
+        "id": 6426,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/kampanii-vikingov-geroi-i-srazheniya/",
+        "date": "2022-12-18T19:02:58+02:00",
+        "sha256": "e967949cf4cc47ba473bda2f4ee03360eab6241a6b5dacac09153e2e3d4a5723"
+      },
+      "alternates": [],
+      "note": "Глава 3. Архетипы персонажей и правила исторической кампании в AD&D 2e. Согласовать термины с опубликованными главами 5–6."
+    },
+    {
+      "id": "WP-148",
+      "title": "КАМПАНИЯ ВИКИНГОВ — МАГИЯ РУН",
+      "group": "Кампания викингов",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-16.json",
+        "id": 6427,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/kampaniya-vikingov-magiya-run/",
+        "date": "2022-12-18T19:18:28+02:00",
+        "sha256": "69f679015e3c8ea49b1112416214fbd60c15f51ea77b6967bf4bf13819266df1"
+      },
+      "alternates": [],
+      "note": "Глава 4. Самостоятельная игровая система рунической магии. Проверить длительности эффектов и названия рун, связать с главой 5."
+    },
+    {
+      "id": "WP-149",
+      "title": "КАМПАНИИ ВИКИНГОВ — КУЛЬТУРА ВИКИНГОВ",
+      "group": "Кампания викингов",
+      "priority": "main",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-16.json",
+        "id": 6431,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/kampanii-vikingov-kultura-vikingov/",
+        "date": "2022-12-18T19:33:29+02:00",
+        "sha256": "1ae5620379ee70eae97f58630300f7a35a5ce7c6e92025c465f5c3721fe63eda"
+      },
+      "alternates": [],
+      "note": "Часть 7. Быт, общество и устройство поселений. Полезна для подготовки северных кампаний и как продолжение существующей шестой главы."
+    },
+    {
+      "id": "WP-150",
+      "title": "КАМПАНИЯ ВИКИНГОВ — АТЛАС ТЕМНЫХ ВЕКОВ",
+      "group": "Кампания викингов",
+      "priority": "conditional",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-16.json",
+        "id": 6430,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/kampaniya-vikingov-atlas-temnyh-vekov/",
+        "date": "2022-12-18T19:30:44+02:00",
+        "sha256": "bbd6befaaa9d0490f68fc9ba4911c48b60fc938a0040413d2624bd84f127ff98"
+      },
+      "alternates": [],
+      "note": "Часть 8. Регионы за пределами Скандинавии и поводы для дальних путешествий. Текст отсылает к цветной карте-вкладке, в выгрузке её нет."
+    }
+  ]
+}

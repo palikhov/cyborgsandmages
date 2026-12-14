@@ -90,7 +90,14 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-the-lost-triarchy-of-scorune",
 			"forgotten-realms/forging-the-realms-hulthers-mimics",
 			"forgotten-realms/forging-the-realms-sinister-citizens-of-kormul",
-			"forgotten-realms/forging-the-realms-hidden-holds-of-the-realms"
+			"forgotten-realms/forging-the-realms-hidden-holds-of-the-realms",
+			"forgotten-realms/forging-the-realms-the-lost-tharkul-of-thar",
+			"forgotten-realms/forging-the-realms-the-cauldron-of-monsters",
+			"forgotten-realms/forging-the-realms-ommurks-sly-disaster",
+			"forgotten-realms/forging-the-realms-the-thralls-of-xaerogleth",
+			"forgotten-realms/forging-the-realms-the-cleft-coin",
+			"forgotten-realms/forging-the-realms-the-horned-skull",
+			"forgotten-realms/masks-of-the-dragons"
 		]
 	},
 	{

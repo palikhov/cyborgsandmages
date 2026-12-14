@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
+import { queueChecker, readRecord } from '../../tools/wordpress-archive.mjs';
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync, renameSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,15 +14,6 @@ const { items } = json(base + '/queue.json'), progress = json(base + '/progress.
 const [cmd = 'check', id, target = 'stage'] = process.argv.slice(2);
 const item = items.find(r => r.id === id);
 const state = r => progress[r.id]?.state ?? 'pending';
-const pages = new Map();
-function source(s) {
-  assert.match(s.file, /^reports\/(?:cyborgsandmages-)?wordpress-archive\/raw\/(?:page|post)-\d+\.json$/);
-  if (!pages.has(s.file)) pages.set(s.file, json(s.file).posts);
-  const p = pages.get(s.file).find(x => x.ID === s.id);
-  assert.ok(p && p.URL === s.url && p.date === s.date, 'Изменился источник ' + s.url);
-  assert.equal(createHash('sha256').update(p.content).digest('hex'), s.sha256, 'Изменился HTML ' + s.url);
-  return p;
-}
 
 // Read only the other batch's journal. No shared lock is assumed.
 function gate() {
@@ -36,6 +27,7 @@ function gate() {
 }
 
 function check() {
+  const source = queueChecker();
   assert.equal(items.length, 50);
   const ids = new Set(items.map(x => x.id)), urls = new Set(), hashes = new Set(), paths = new Set();
   assert.ok(Object.keys(progress).every(key => ids.has(key)), 'Неизвестный ID в журнале');
@@ -157,11 +149,11 @@ else if (cmd === 'gate') {
   mkdirSync(dir,{recursive:true});
   const files = [item.source,...item.alternates].map((s,i)=>{
     const file = dir + '/archive-' + (i+1) + '.json';
-    const body = JSON.stringify(source(s),null,2);
+    const body = JSON.stringify(readRecord(s),null,2);
     if (!existsSync(file)) writeFileSync(file,body,{flag:'wx'});
     else assert.equal(read(file),body,'Локальная копия изменилась: '+file);
     return file;
   });
-  output({id,files});
+  output({id,files,sourceMode:'local',hint:'Не загружай WordPress и зеркала повторно без конкретного пробела. См. tools/wordpress-archive.md.'});
 } else if (cmd === 'verify') await verify();
 else throw Error('check | next | gate | stage | extract WP-001 | verify WP-001 stage|live');

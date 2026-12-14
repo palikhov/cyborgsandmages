@@ -10,6 +10,7 @@ node_modules/
 
 # Local article originals
 /originals/
+/.wp-cache/
 
 # logs
 npm-debug.log*

@@ -2,16 +2,48 @@
 param(
     [ValidatePattern('^[a-z0-9-]+\.wordpress\.com$')]
     [string]$Site = 'adventurersleague.wordpress.com',
-    [string]$ReportDirectory = 'reports/wordpress-archive',
-    [switch]$Resume
+    [string]$ReportDirectory,
+    [switch]$Resume,
+    [switch]$Refresh
 )
 $ErrorActionPreference = 'Stop'
+if ($Refresh -and $Resume) { throw 'Choose either -Refresh or -Resume.' }
+if (-not $ReportDirectory) {
+    $ReportDirectory = switch ($Site) {
+        'adventurersleague.wordpress.com' { 'reports/wordpress-archive' }
+        'cyborgsandmages.wordpress.com' { 'reports/cyborgsandmages-wordpress-archive' }
+        default { 'reports/' + $Site + '-archive' }
+    }
+}
 $archiveRoot = Join-Path (Join-Path $PSScriptRoot "../$ReportDirectory") 'raw'
+$manifestFile = Join-Path $archiveRoot 'manifest.json'
+$previous = $null
+if (Test-Path -LiteralPath $manifestFile) {
+    $previous = Get-Content -LiteralPath $manifestFile -Raw -Encoding utf8 | ConvertFrom-Json
+    if ($previous.site -ne $Site) { throw 'This directory belongs to another WordPress site.' }
+    if (-not $Refresh) {
+        $missing = foreach ($part in $previous.collections) {
+            foreach ($number in 1..$part.pages) {
+                if (-not (Test-Path -LiteralPath (Join-Path $archiveRoot "$($part.type)-$number.json"))) { $number }
+            }
+        }
+        if (-not $missing) {
+            node (Join-Path $PSScriptRoot 'wordpress-archive.mjs') verify (Split-Path -Parent $archiveRoot) $Site
+            if ($LASTEXITCODE -ne 0) { throw 'Local archive failed verification. Check the files before refreshing.' }
+            return
+        }
+        $Resume = $true
+    }
+}
 New-Item -ItemType Directory -Force -Path $archiveRoot | Out-Null
 $archiveManifest = @()
 $archiveJobs = @()
 foreach ($archiveType in @('post', 'page')) {
-    $archiveMetadata = Invoke-RestMethod -Uri "https://public-api.wordpress.com/rest/v1.1/sites/$Site/posts/?number=1&type=$archiveType&status=publish&fields=ID" -TimeoutSec 90 -MaximumRetryCount 2 -RetryIntervalSec 3
+    $archiveMetadata = if ($Resume -and $previous) {
+        $previous.collections | Where-Object { $_.type -eq $archiveType }
+    } else {
+        Invoke-RestMethod -Uri "https://public-api.wordpress.com/rest/v1.1/sites/$Site/posts/?number=1&type=$archiveType&status=publish&fields=ID" -TimeoutSec 90 -MaximumRetryCount 2 -RetryIntervalSec 3
+    }
     $archiveExpected = $archiveMetadata.found
     $archivePages = [Math]::Max(1, [Math]::Ceiling($archiveExpected / 100))
     for ($archivePage = 1; $archivePage -le $archivePages; $archivePage++) {
@@ -31,6 +63,12 @@ $archiveJobs | ForEach-Object -Parallel {
     $response | ConvertTo-Json -Depth 100 | Set-Content -LiteralPath $job.file -Encoding utf8
     Write-Output "$($job.type) page $($job.page): $(@($response.posts).Count) records"
 } -ThrottleLimit 4
+if ($Resume -and $previous) {
+    # A repaired snapshot still has its original capture date.
+    node (Join-Path $PSScriptRoot 'wordpress-archive.mjs') verify (Split-Path -Parent $archiveRoot) $Site
+    if ($LASTEXITCODE -ne 0) { throw 'Restored pages do not match the archive. Check the original snapshot.' }
+    return
+}
 # Only publish a manifest when every page and every unique ID has been verified.
 foreach ($archiveCollection in $archiveManifest) {
     $archiveIds = [System.Collections.Generic.HashSet[long]]::new()

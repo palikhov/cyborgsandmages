@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 80.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 92.
 
-Опубликовано в репозитории — 76. Дублей — 1. Блокировок — 1. Ожидают обработки — 24.
-Перенесено иллюстраций — 33. Обложек — 30.
-Не подтверждено по сети адресов выпусков — 75. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078
+Опубликовано в репозитории — 82. Дублей — 5. Блокировок — 3. Ожидают обработки — 12.
+Перенесено иллюстраций — 39. Обложек — 36.
+Не подтверждено по сети адресов выпусков — 87. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-087, FTR-088, FTR-089, FTR-090
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [after-70](results/reviews/after-70.md) · [athalantar](results/reviews/athalantar.md) · [kormul](results/reviews/kormul.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [after-70](results/reviews/after-70.md) · [after-80](results/reviews/after-80.md) · [athalantar](results/reviews/athalantar.md) · [eyes-of-the-dragon](results/reviews/eyes-of-the-dragon.md) · [kormul](results/reviews/kormul.md) · [thar](results/reviews/thar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -90,3 +90,15 @@
 | FTR-076 | [Мимики Халтера](results/FTR-076/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827190509/http://dnd.wizards.com/articles/features/hulthers-mimics) |
 | FTR-077 | [Зловещие жители Кормула](results/FTR-077/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827175718/http://dnd.wizards.com/articles/features/sinister-citizens-kormul) |
 | FTR-078 | [Тайные твердыни Королевств](results/FTR-078/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20161221102423/http://dnd.wizards.com:80/articles/features/hidden-holds-realms) |
+| FTR-079 | [Бесподобный клинок Пранчэрла](results/FTR-079/report.md) | отложен | 1 | [не открыта](http://web.archive.org/web/20170827191057/http://dnd.wizards.com/articles/features/prunchaerls-matchless-blade) |
+| FTR-080 | [Пропавший таркул Тара](results/FTR-080/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827200834/http://dnd.wizards.com/articles/features/lost-tharkul-thar) |
+| FTR-081 | [Котёл чудовищ](results/FTR-081/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827181926/http://dnd.wizards.com/articles/features/cauldron-monsters) |
+| FTR-082 | [Коварная напасть Оммурка](results/FTR-082/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160613181440/http://dnd.wizards.com:80/articles/features/ommurks-sly-disaster) |
+| FTR-083 | [Невольники Зэроглета](results/FTR-083/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827191744/http://dnd.wizards.com/articles/features/thralls-xaerogleth) |
+| FTR-084 | [Надколотая монета](results/FTR-084/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160606131331/http://dnd.wizards.com:80/articles/features/cleft-coin) |
+| FTR-085 | [Мельница предателей](results/FTR-085/report.md) | отложен | 1 | [не открыта](http://web.archive.org/web/20170827201616/http://dnd.wizards.com/articles/features/traitors-mill) |
+| FTR-086 | [Рогатый Череп](results/FTR-086/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160610122907/http://dnd.wizards.com:80/articles/features/horned-skull) |
+| FTR-087 | [Глаза дракона, часть 1](results/FTR-087/report.md) | дубль | 0 | [не открыта](http://web.archive.org/web/20170519043546/http://dnd.wizards.com/articles/features/eyes-dragon-part-1) |
+| FTR-088 | [Глаза дракона, часть 2](results/FTR-088/report.md) | дубль | 0 | [не открыта](http://web.archive.org/web/20170519043619/http://dnd.wizards.com/articles/features/eyes-dragon-part-2) |
+| FTR-089 | [Глаза дракона, часть 3](results/FTR-089/report.md) | дубль | 0 | [не открыта](http://web.archive.org/web/20170519043600/http://dnd.wizards.com/articles/features/eyes-dragon-part-3) |
+| FTR-090 | [Маски драконов](results/FTR-090/report.md) | дубль | 0 | [не открыта](http://web.archive.org/web/20170519043557/http://dnd.wizards.com/articles/features/masks-dragons) |
