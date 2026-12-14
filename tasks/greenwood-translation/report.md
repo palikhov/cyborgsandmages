@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 72. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 100.
+Из 174 материалов опубликовано в репозитории 131. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 41.
 
 ## Сверки
 
@@ -14,8 +14,14 @@
 - [Шестая десятка](results/reviews/after-60.md)
 - [Короткие предания Королевств](results/reviews/series-little.md)
 - [Сверка публикаций 61–70](results/reviews/after-70.md)
+- [Сверка публикаций 71–80](results/reviews/after-80.md)
+- [Сверка публикаций 81–90](results/reviews/after-90.md)
+- [Сверка публикаций 91–100](results/reviews/after-100.md)
+- [Сверка публикаций 101–110](results/reviews/after-110.md)
+- [Сверка после 120 новых публикаций](results/reviews/after-120.md)
+- [Сверка переводов 121–130](results/reviews/after-130.md)
 
-Исправлено расхождений при межстатейной сверке — 6. Нерешённых терминов — 0.
+Исправлено расхождений при межстатейной сверке — 7. Нерешённых терминов — 0.
 
 ## Публикации
 
@@ -93,6 +99,65 @@
 | 71 | [79276925](results/79276925/report.md) | [Что и где искать в Сюзейле](../../src/content/posts/forgotten-realms/ed-greenwood-some-of-whats-where-in-suzail.mdx) |
 | 73 | [79623530](results/79623530/report.md) | [Каково это — придумывать чудовищ](../../src/content/posts/forgotten-realms/ed-greenwood-being-the-monster-man.mdx) |
 | 74 | [79943948](results/79943948/report.md) | [Дом Меча с Крюком](../../src/content/posts/forgotten-realms/ed-greenwood-the-house-of-the-hook-sword.mdx) |
+| 75 | [80271754](results/80271754/report.md) | [Советы Эльминстера гостям Вотердипа](../../src/content/posts/forgotten-realms/ed-greenwood-elminster-gives-advice-to-visitors-to-waterdeep.mdx) |
+| 76 | [80636877](results/80636877/report.md) | [Эльфийские предания](../../src/content/posts/forgotten-realms/ed-greenwood-elven-lore.mdx) |
+| 77 | [80993576](results/80993576/report.md) | [Светлые острова](../../src/content/posts/forgotten-realms/ed-greenwood-the-bright-isles.mdx) |
+| 78 | [81297226](results/81297226/report.md) | [Несколько мыслей об игре в Подгорье](../../src/content/posts/forgotten-realms/ed-greenwood-some-thoughts-on-playing-in-undermountain.mdx) |
+| 79 | [81664332](results/81664332/report.md) | [Равенлофт и Королевства](../../src/content/posts/forgotten-realms/ed-greenwood-ravenloft-and-the-realms.mdx) |
+| 80 | [82007616](results/82007616/report.md) | [Легендарные персонажи Королевств](../../src/content/posts/forgotten-realms/ed-greenwood-legendary-characters-of-the-realms.mdx) |
+| 81 | [82365308](results/82365308/report.md) | [Заметки о монетах Королевств](../../src/content/posts/forgotten-realms/ed-greenwood-some-notes-about-coinage-in-the-realms.mdx) |
+| 82 | [82538698](results/82538698/report.md) | [Заклинания и заговоры Воло № 1](../../src/content/posts/forgotten-realms/ed-greenwood-volos-spells-cantrips-1.mdx) |
+| 83 | [82710373](results/82710373/report.md) | [Игра в Подгорье. Часть 2](../../src/content/posts/forgotten-realms/ed-greenwood-playing-in-undermountain-2.mdx) |
+| 84 | [82716185](results/82716185/report.md) | [Путешествие в Десять Городов](../../src/content/posts/forgotten-realms/ed-greenwood-traveling-to-ten-towns.mdx) |
+| 85 | [82878148](results/82878148/report.md) | [Морское заклинание Сарфуна](../../src/content/posts/forgotten-realms/ed-greenwood-sarphoons-seaspell.mdx) |
+| 86 | [83066906](results/83066906/report.md) | [Откуда взялись именно эти древние руины?](../../src/content/posts/forgotten-realms/ed-greenwood-where-did-these-particular-ancient-ruins-come-from.mdx) |
+| 87 | [83396924](results/83396924/report.md) | [Юань-ти в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-yuan-ti-in-the-realms.mdx) |
+| 88 | [83754888](results/83754888/report.md) | [Великаны в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-giants-in-the-realms.mdx) |
+| 89 | [84135784](results/84135784/report.md) | [Миростроение. Как вести счёт времени](../../src/content/posts/forgotten-realms/ed-greenwood-worldbuilding-keeping-time.mdx) |
+| 90 | [84492552](results/84492552/report.md) | [Что стоит знать о дварфах. Пособие Хуралта Каменное Плечо](../../src/content/posts/forgotten-realms/ed-greenwood-huralt-stoneshoulders-handy-guide-to-dwarves.mdx) |
+| 91 | [84699632](results/84699632/report.md) | [Аферы в Вотердипе и несколько слов о правосудии](../../src/content/posts/forgotten-realms/ed-greenwood-swindles-of-waterdeep-with-notes-on-justice.mdx) |
+| 92 | [84836825](results/84836825/report.md) | [Лучшие из малоизвестных клубов Невервинтера](../../src/content/posts/forgotten-realms/ed-greenwood-the-best-lesser-known-clubs-in-neverwinter.mdx) |
+| 93 | [85125423](results/85125423/report.md) | [Филфаэрил Селазайр Обарскир, королева Фи](../../src/content/posts/forgotten-realms/ed-greenwood-filfaeril-selazair-obarskyr-queen-fee.mdx) |
+| 94 | [85610279](results/85610279/report.md) | [Лаэраль Сильверхэнд. Очерк и беседа с Эдом Гринвудом](../../src/content/posts/forgotten-realms/ed-greenwood-lore-look-laeral-silverhand-video.mdx) |
+| 95 | [85815342](results/85815342/report.md) | [Мурдейн](../../src/content/posts/forgotten-realms/ed-greenwood-murdane.mdx) |
+| 96 | [85816962](results/85816962/report.md) | [Загадочная ученица Эльминстера из народа дроу](../../src/content/posts/forgotten-realms/ed-greenwood-elminsters-mysterious-drow-apprentice.mdx) |
+| 97 | [86727842](results/86727842/report.md) | [Скорнубел](../../src/content/posts/forgotten-realms/ed-greenwood-scornubel.mdx) |
+| 98 | [86995475](results/86995475/report.md) | [Тайные лорды Вотердипа](../../src/content/posts/forgotten-realms/ed-greenwood-the-masked-lords-of-waterdeep.mdx) |
+| 99 | [87400285](results/87400285/report.md) | [Клыкастые воспоминания. Самые интересные вампиры Королевств](../../src/content/posts/forgotten-realms/ed-greenwood-fangs-for-the-memories-the-most-interesting-vampires-in-the-realms-video.mdx) |
+| 100 | [87522638](results/87522638/report.md) | [«Как кого зовут» в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-people-names-in-the-realms.mdx) |
+| 101 | [87921923](results/87921923/report.md) | [Санитария в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-sanitation-in-the-realms.mdx) |
+| 102 | [89290683](results/89290683/report.md) | [Свежуем разум!](../../src/content/posts/forgotten-realms/ed-greenwood-flay-that-mind.mdx) |
+| 103 | [89790390](results/89790390/report.md) | [Безумие палача](../../src/content/posts/forgotten-realms/ed-greenwood-the-madness-of-the-executioner.mdx) |
+| 104 | [89958399](results/89958399/report.md) | [Аэраэра Розарр из Тэя](../../src/content/posts/forgotten-realms/ed-greenwood-aeraera-roszarre-of-thay.mdx) |
+| 105 | [91196225](results/91196225/report.md) | [Вельдорн, Земля чудовищ](../../src/content/posts/forgotten-realms/ed-greenwood-veldorn-land-of-monsters.mdx) |
+| 106 | [91198110](results/91198110/report.md) | [Леди Надежда](../../src/content/posts/forgotten-realms/ed-greenwood-lady-hope.mdx) |
+| 107 | [91859072](results/91859072/report.md) | [Взгляд на Агларонд](../../src/content/posts/forgotten-realms/ed-greenwood-a-look-at-aglarond.mdx) |
+| 108 | [92551615](results/92551615/report.md) | [Беседа с Эльминстером об Абейре](../../src/content/posts/forgotten-realms/ed-greenwood-a-conversation-with-elminster-about-abeir.mdx) |
+| 109 | [93095231](results/93095231/report.md) | [Бог-хранитель полуросликов](../../src/content/posts/forgotten-realms/ed-greenwood-the-guardian-god-of-halflings.mdx) |
+| 110 | [93372455](results/93372455/report.md) | [Как отстояли мост](../../src/content/posts/forgotten-realms/ed-greenwood-how-the-bridge-was-held.mdx) |
+| 111 | [93919319](results/93919319/report.md) | [Не только любовница Мэншуна, или Что значит «Шэдоусил»?](../../src/content/posts/forgotten-realms/ed-greenwood-more-than-manshoons-lover-what-is-a-shadowsil.mdx) |
+| 112 | [94476766](results/94476766/report.md) | [Волотамп, Город Самоцветов](../../src/content/posts/forgotten-realms/ed-greenwood-volothamp-the-gem-city.mdx) |
+| 113 | [94536293](results/94536293/report.md) | [Северный район Вотердипа](../../src/content/posts/forgotten-realms/ed-greenwood-waterdeeps-north-ward.mdx) |
+| 114 | [95734342](results/95734342/report.md) | [Эпизод из жизни Доув. Прислушаться к Брейвену](../../src/content/posts/forgotten-realms/ed-greenwood-a-dove-glimpse-listening-to-braeven.mdx) |
+| 115 | [95736617](results/95736617/report.md) | [Доув Фальконхэнд, Тихоня](../../src/content/posts/forgotten-realms/ed-greenwood-dove-falconhand-the-quiet-one.mdx) |
+| 116 | [97050794](results/97050794/report.md) | [Застольные разговоры в Вотердипе](../../src/content/posts/forgotten-realms/ed-greenwood-table-talk-of-waterdeep.mdx) |
+| 117 | [98370508](results/98370508/report.md) | [Хокстоун. Жизнь Рейнджера](../../src/content/posts/forgotten-realms/ed-greenwood-hawkstone-a-rangers-life.mdx) |
+| 118 | [98979486](results/98979486/report.md) | [Эпизод из жизни Мирта. Один старый лорд здесь лишний](../../src/content/posts/forgotten-realms/ed-greenwood-a-mirt-glimpse-one-old-lord-too-many.mdx) |
+| 119 | [99394551](results/99394551/report.md) | [Тенистая Долина сегодня](../../src/content/posts/forgotten-realms/ed-greenwood-shadowdale-today.mdx) |
+| 120 | [100058610](results/100058610/report.md) | [Краунруды. Дворянский дом Кормира, который можно сразу ввести в игру](../../src/content/posts/forgotten-realms/ed-greenwood-crownrood-a-readily-deployable-noble-house-of-cormyr.mdx) |
+| 121 | [100062868](results/100062868/report.md) | [Как самостоятельно освоить магию и псионику в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-self-training-in-spellcraft-and-psionics-in-the-realms.mdx) |
+| 122 | [101109369](results/101109369/report.md) | [Эти загадочные парящие шары (железные сферы)](../../src/content/posts/forgotten-realms/ed-greenwood-those-mysterious-hovering-balls-iron-spheres.mdx) |
+| 123 | [101959856](results/101959856/report.md) | [Леди Тёмный Коготь](../../src/content/posts/forgotten-realms/ed-greenwood-the-lady-darktalon.mdx) |
+| 124 | [102237244](results/102237244/report.md) | [Двор Эйлистри](../../src/content/posts/forgotten-realms/ed-greenwood-the-court-of-eilistraee.mdx) |
+| 125 | [103098399](results/103098399/report.md) | [Как нары связывают демонов](../../src/content/posts/forgotten-realms/ed-greenwood-nar-demon-binding.mdx) |
+| 126 | [103498379](results/103498379/report.md) | [Имберлур, город дроу](../../src/content/posts/forgotten-realms/ed-greenwood-imberlur-the-drow-city.mdx) |
+| 127 | [103937876](results/103937876/report.md) | [Ночь, когда волшебников оказалось слишком много](../../src/content/posts/forgotten-realms/ed-greenwood-the-night-of-too-many-wizards.mdx) |
+| 128 | [105561935](results/105561935/report.md) | [Крупицы преданий Королевств](../../src/content/posts/forgotten-realms/ed-greenwood-realmslore-nuggets.mdx) |
+| 129 | [106198669](results/106198669/report.md) | [Кругом одна знать! Знакомьтесь с дворянами Сембии в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-nobles-nobles-everywhere-know-thy-sembian-nobles-in-1499-dr.mdx) |
+| 130 | [106439878](results/106439878/report.md) | [За чужими лицами. Доппельгангеры повсюду](../../src/content/posts/forgotten-realms/ed-greenwood-behind-false-faces-doppelgangers-everywhere.mdx) |
+| 131 | [107205199](results/107205199/report.md) | [Сияющая жемчужина. Что творится в Бердуске в 1499 ЛД?](../../src/content/posts/forgotten-realms/ed-greenwood-jewel-gleaming-bright-whats-afoot-in-the-city-of-berdusk-in-1499-dr.mdx) |
+| 132 | [107906470](results/107906470/report.md) | [Долой деревянную ногу! Отт Стилтоз и протезы жрецов Гонда](../../src/content/posts/forgotten-realms/ed-greenwood-pegleg-no-more-of-ott-steeltoes-and-gondan-prosthetics.mdx) |
+| 133 | [108837129](results/108837129/report.md) | [Гербы, что бросаются в глаза. Геральдика Сембии в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-bold-blazons-to-strike-the-eye-the-heraldry-of-sembia-in-1499-dr.mdx) |
 
 ## Дубли
 
