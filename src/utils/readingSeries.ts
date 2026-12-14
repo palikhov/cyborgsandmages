@@ -81,7 +81,12 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-tales-hanging-by-threads",
 			"forgotten-realms/forging-the-realms-the-eye-tyrants-predicament",
 			"forgotten-realms/forging-the-realms-the-house-of-the-falling-axe",
-			"forgotten-realms/forging-the-realms-the-rhauligans"
+			"forgotten-realms/forging-the-realms-the-rhauligans",
+			"forgotten-realms/forging-the-realms-curse-of-the-dread-throne",
+			"forgotten-realms/forging-the-realms-so-many-reaching-hands",
+			"forgotten-realms/forging-the-realms-the-skalantur-scandal",
+			"forgotten-realms/forging-the-realms-and-on-the-way-he-lost-it",
+			"forgotten-realms/forging-the-realms-where-bloody-knives-see-the-sun"
 		]
 	},
 	{
