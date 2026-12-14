@@ -14085,6 +14085,11 @@
 
 - `src/content/posts/translations/ludusludorum-low-prep-3-sandbox-campaign.mdx`
 
+## <https://www.patreon.com/EdGreenwood>
+
+- `src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-10.mdx`
+- `src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-6.mdx`
+
 ## <https://www.patreon.com/EdGreenwood/posts/little-lore-7-147784497>
 
 - `src/content/posts/forgotten-realms/lost-lore-of-the-realms-1.mdx`

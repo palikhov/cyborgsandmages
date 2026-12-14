@@ -1,0 +1,1556 @@
+{
+  "skill": "$translate-publish-article",
+  "category": "forgotten-realms",
+  "author": "Ed Greenwood",
+  "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+  "series": "Forging the Realms",
+  "index": "https://forgottenrealms.fandom.com/wiki/Forging_the_Realms",
+  "items": [
+    {
+      "id": "FTR-001",
+      "position": 1,
+      "title": "Mirt Strides out of the Mists",
+      "wikiDate": "2012-09-07",
+      "url": "https://web.archive.org/web/20130622211417/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20120907",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Mirt Strides out of the Mists.pdf",
+          "sha256": "a54afe781361869f965b61c0ca779b09f616e4300d90d5592e70127456228648",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx"
+    },
+    {
+      "id": "FTR-002",
+      "position": 2,
+      "title": "Ham Acting Across a Table",
+      "wikiDate": "2012-09-14",
+      "url": "https://web.archive.org/web/20130622175251/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20120914",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Ham Acting Across a Table.pdf",
+          "sha256": "31640cdd301949f4a8d1785874c44db4ecb193df48448943cb565d31f6e8d76e",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-ham-acting-across-a-table.mdx"
+    },
+    {
+      "id": "FTR-003",
+      "position": 3,
+      "title": "Just a Typical Night in an Inn",
+      "wikiDate": "2012-09-21",
+      "url": "https://web.archive.org/web/20130622174716/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20120921",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Just a Typical Night in an Inn.pdf",
+          "sha256": "488ad6d7b1b527e737e135d06ba1350ccecb46f6c89a2401bcd556b74cb0f5a9",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-just-a-typical-night-in-an-inn.mdx"
+    },
+    {
+      "id": "FTR-004",
+      "position": 4,
+      "title": "Ends Better Left Loose",
+      "wikiDate": "2012-09-28",
+      "url": "https://web.archive.org/web/20130622193132/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20120928",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Ends Better Left Loose.pdf",
+          "sha256": "e4e2e4b44c7e183120a08211e856c51d8b014b3b93ce2c47e0c2618eab998f42",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-ends-better-left-loose.mdx"
+    },
+    {
+      "id": "FTR-005",
+      "position": 5,
+      "title": "A Dark and Stormy Knight",
+      "wikiDate": "2012-10-05",
+      "url": "https://web.archive.org/web/20130531160230/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20121005",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/A Dark and Stormy Knight.pdf",
+          "sha256": "cd003da48946658789d1381aefff1fb0720ec5a83305b261437f9164d3c2ba06",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-a-dark-and-stormy-knight.mdx"
+    },
+    {
+      "id": "FTR-006",
+      "position": 6,
+      "title": "Only My...",
+      "wikiDate": "2012-10-12",
+      "url": "https://web.archive.org/web/20130622172238/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20121012",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Only My....pdf",
+          "sha256": "d50401722af38a6cbc21982345dcb461f1f10ab5d410988d4a899369c4f2b84a",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-only-my.mdx"
+    },
+    {
+      "id": "FTR-007",
+      "position": 7,
+      "title": "Bringing a City to Life",
+      "wikiDate": "2012-10-19",
+      "url": "https://web.archive.org/web/20130622213500/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20121019",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Bringing a City to Life.pdf",
+          "sha256": "ba8551d87322307eee57230e8b24dfeff55b3b1a4b0479f2c6996589dd95d1aa",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-bringing-a-city-to-life.mdx"
+    },
+    {
+      "id": "FTR-008",
+      "position": 8,
+      "title": "The Player Pack",
+      "wikiDate": "2012-10-26",
+      "url": "https://web.archive.org/web/20130601165934/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121026",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Player Pack.pdf",
+          "sha256": "5c64e902141e23079565c2319e40b88877e12da8f57e7413a16f71dbf12226b9",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-player-pack.mdx"
+    },
+    {
+      "id": "FTR-009",
+      "position": 9,
+      "title": "The Surprise Adventure",
+      "wikiDate": "2012-11-02",
+      "url": "https://web.archive.org/web/20130601170728/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121102",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Surprise Adventure.pdf",
+          "sha256": "dbf4b36d421b21db04b0f946074b5e8b72ed844a6a227c0209359df83d74c188",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-surprise-adventure.mdx"
+    },
+    {
+      "id": "FTR-010",
+      "position": 10,
+      "title": "The Friendly Monster",
+      "wikiDate": "2012-11-09",
+      "url": "https://web.archive.org/web/20130601165452/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121109",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Friendly Monster.pdf",
+          "sha256": "4879649ac855efff7150448e730fbb46894918253cffcecd6e2a517b3bf127d6",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-friendly-monster.mdx"
+    },
+    {
+      "id": "FTR-011",
+      "position": 11,
+      "title": "Making the Trains Run on Time",
+      "wikiDate": "2012-11-16",
+      "url": "https://web.archive.org/web/20130601155313/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121116",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Making the Trains Run on Time.pdf",
+          "sha256": "3051f62b259232e7ae044eb3bcb16ac9ad3faa239b568166b14dd3b313b01f19",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-making-the-trains-run-on-time.mdx"
+    },
+    {
+      "id": "FTR-012",
+      "position": 12,
+      "title": "So What Do Ye Do for a Living?",
+      "wikiDate": "2012-11-30",
+      "url": "https://web.archive.org/web/20130601173810/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121130",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/So What Do Ye Do for a Living_.pdf",
+          "sha256": "2d38dbd17aaafed898bcb744ce90b0dd99377908be047982790bfbb352605c86",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-so-what-do-ye-do-for-a-living.mdx"
+    },
+    {
+      "id": "FTR-013",
+      "position": 13,
+      "title": "All the News, and Then Some",
+      "wikiDate": "2012-12-07",
+      "url": "https://web.archive.org/web/20130601155516/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121207",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/All the News, and Then Some.pdf",
+          "sha256": "c08773123c3d0692c9d40f79ec49934c9cb0a7fa3a96b76574e55c7078617a8a",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-all-the-news-and-then-some.mdx"
+    },
+    {
+      "id": "FTR-014",
+      "position": 14,
+      "title": "The Mushroom Man",
+      "wikiDate": "2012-12-14",
+      "url": "https://web.archive.org/web/20130601172631/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121214",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Mushroom Man.pdf",
+          "sha256": "0984123e818ad9f449a9f8ec4d2a3152d1dd031d11c39f06a86f7a98f75217e6",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-mushroom-man.mdx"
+    },
+    {
+      "id": "FTR-015",
+      "position": 15,
+      "title": "What's He Got in His Wagons?",
+      "wikiDate": "2012-12-21",
+      "url": "https://web.archive.org/web/20130511013116/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20121221",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/What’s He Got in His Wagons_.pdf",
+          "sha256": "79e2b1b3470a0a56abd6f0cd62e193e9f2d840bf69ac79027a31db64188ce36d",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-whats-he-got-in-his-wagons.mdx"
+    },
+    {
+      "id": "FTR-016",
+      "position": 16,
+      "title": "Quelzard, Patron of Adventurers",
+      "wikiDate": "2013-01-04",
+      "url": "https://web.archive.org/web/20130511014438/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130104",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Quelzard, Patron of Adventurers.pdf",
+          "sha256": "6832bc5ff3bd1f1b90c583c626f09cb266e1477d2461530acc75166c657400ee",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-quelzard-patron-of-adventurers.mdx"
+    },
+    {
+      "id": "FTR-017",
+      "position": 17,
+      "title": "When Stuff Happens, What's a DM to do?",
+      "wikiDate": "2013-01-11",
+      "url": "https://web.archive.org/web/20130511031316/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130111",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/When Stuff Happens, What’s a DM to Do_.pdf",
+          "sha256": "fe992e9a9ba3c592efbebacaee29db36ba89ce3fb28f3c94fdaac681c9ec1d6e",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-when-stuff-happens-whats-a-dm-to-do.mdx"
+    },
+    {
+      "id": "FTR-018",
+      "position": 18,
+      "title": "When Stuff Happens, Leaving a Legacy",
+      "wikiDate": "2013-01-18",
+      "url": "https://web.archive.org/web/20130511025451/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130118",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/When Stuff Happens, Leaving a Legacy.pdf",
+          "sha256": "c91a9b971ea26d418ce1e69119e6babed216fdad6b31a1d6f0a5c90345a43f48",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-when-stuff-happens-leaving-a-legacy.mdx"
+    },
+    {
+      "id": "FTR-019",
+      "position": 19,
+      "title": "Foundation Stones",
+      "wikiDate": "2013-01-25",
+      "url": "https://web.archive.org/web/20130511030406/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130125",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Foundation Stones.pdf",
+          "sha256": "eda96f440df020845a614a92164bf1215ea65f8904e54e3c1372e358c41c9236",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-foundation-stones.mdx"
+    },
+    {
+      "id": "FTR-020",
+      "position": 20,
+      "title": "Lord Crakehall",
+      "wikiDate": "2013-02-01",
+      "url": "https://web.archive.org/web/20130511013257/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130201",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Lord Crakehall.pdf",
+          "sha256": "9ddaaa275423407371f03b1eda5022d0b49c28313366df41a3bbd262aa2bb5f2",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-lord-crakehall.mdx"
+    },
+    {
+      "id": "FTR-021",
+      "position": 21,
+      "title": "How Many Hidden Cults Is Too Many?",
+      "wikiDate": "2013-02-08",
+      "url": "https://web.archive.org/web/20130606212108/http://www.wizards.com/DnD/Article.aspx?x=dnd%2Fftr%2F20130208",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/How Many Hidden Cults Is Too Many_.pdf",
+          "sha256": "886f1989b7c04fa86404cfeed3724b6c503457f3f6179f43a90db6c6e2d160db",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-how-many-hidden-cults-is-too-many.mdx"
+    },
+    {
+      "id": "FTR-022",
+      "position": 22,
+      "title": "The New Underways",
+      "wikiDate": "2013-02-15",
+      "url": "https://web.archive.org/web/20130511002539/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130215",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The New Underways.pdf",
+          "sha256": "4f0e9539a6f8305badd6a913b8425e8baa38f872a5647bb72e650f7778e49fda",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-new-underways.mdx"
+    },
+    {
+      "id": "FTR-023",
+      "position": 23,
+      "title": "Melve's Plan",
+      "wikiDate": "2013-02-22",
+      "url": "https://web.archive.org/web/20130511002430/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130222",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Melve’s Plan.pdf",
+          "sha256": "41021da1a3b9328b6a36987d6b18eb637214fb70ee79eab39cf854bbbe934e12",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-melves-plan.mdx"
+    },
+    {
+      "id": "FTR-024",
+      "position": 24,
+      "title": "New Ships of the Air",
+      "wikiDate": "2013-03-08",
+      "url": "https://web.archive.org/web/20130601171951/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130301",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/New Ships of the Air.pdf",
+          "sha256": "987dd4274789e0b5607941ef1c35989b27141387b3660f883d98031f837bce18",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-new-ships-of-the-air.mdx"
+    },
+    {
+      "id": "FTR-025",
+      "position": 25,
+      "title": "Horl, Breeder of Mules",
+      "wikiDate": "2013-03-15",
+      "url": "https://web.archive.org/web/20130601162315/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130315",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Horl, Breeder of Mules.pdf",
+          "sha256": "8b7395ca35d3cd68ef9b77123efb0d67804b3b5b19b682411ebffc3626ea97c4",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-horl-breeder-of-mules.mdx"
+    },
+    {
+      "id": "FTR-026",
+      "position": 26,
+      "title": "Elkaskyn Horncastle",
+      "wikiDate": "2013-03-22",
+      "url": "https://web.archive.org/web/20130601180042/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130322",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Elkaskyn Horncastle.pdf",
+          "sha256": "661fdde3d3d5c36ad9d4c31951d7a991f5a94bc0d9e099c1d0722ed40c5f6535",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-elkaskyn-horncastle.mdx"
+    },
+    {
+      "id": "FTR-027",
+      "position": 27,
+      "title": "The Wizards Did It",
+      "wikiDate": "2013-03-29",
+      "url": "https://web.archive.org/web/20130601160221/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130329",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Wizards Did It.pdf",
+          "sha256": "daabec666738c5131412bd5bfb5251483743a394b7d18765a78dc626cd142fe7",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-wizards-did-it.mdx"
+    },
+    {
+      "id": "FTR-028",
+      "position": 28,
+      "title": "The Lone Wizard",
+      "wikiDate": "2013-04-04",
+      "url": "https://web.archive.org/web/20130601173011/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130404",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Lone Wizard.pdf",
+          "sha256": "f9e9ce9b94b6f792b8c600caf9ddbef6ccc32c6bcf7335fbfa89d3bccceb35eb",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-lone-wizard.mdx"
+    },
+    {
+      "id": "FTR-029",
+      "position": 29,
+      "title": "Noble Investments",
+      "wikiDate": "2013-04-11",
+      "url": "https://web.archive.org/web/20130508131112/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130411",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Noble Investments.pdf",
+          "sha256": "c43a79e96110b0022ca0b9eb55860ddb06530215a53045c5245252c36608502c",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-noble-investments.mdx"
+    },
+    {
+      "id": "FTR-030",
+      "position": 30,
+      "title": "Imroad Gaskulyn",
+      "wikiDate": "2013-04-18",
+      "url": "https://web.archive.org/web/20130508175106/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130418",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Imroad Gaskulyn.pdf",
+          "sha256": "7d1ca8f8ccfc9196434bf5ecb71fae0135b4ee6b484d6caf335e5f49daa24c09",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-imroad-gaskulyn.mdx"
+    },
+    {
+      "id": "FTR-031",
+      "position": 31,
+      "title": "The Stench Carts",
+      "wikiDate": "2013-04-25",
+      "url": "https://web.archive.org/web/20130509054639/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130425",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Stench Carts.pdf",
+          "sha256": "8aa62068c452a90fc4693b8c774f8350869e459d93be1019fbaacd81cbc2b4f4",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-stench-carts.mdx"
+    },
+    {
+      "id": "FTR-032",
+      "position": 32,
+      "title": "The Talkative Tavernmaster",
+      "wikiDate": "2013-05-02",
+      "url": "https://web.archive.org/web/20130511013658/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130502",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Talkative Tavernmaster.pdf",
+          "sha256": "3fb7d77d6f7bac1713348a518743462114b44e16509ac25c37f965efeb8504fb",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-talkative-tavernmaster.mdx"
+    },
+    {
+      "id": "FTR-033",
+      "position": 33,
+      "title": "The Cargo that Bites Back",
+      "wikiDate": "2013-05-09",
+      "url": "https://web.archive.org/web/20130615231835/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130509",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Cargo that Bites Back.pdf",
+          "sha256": "21c61d533124a917d776b59d6afaa7ae1aba802310511267eac9dff3a87f007b",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-cargo-that-bites-back.mdx"
+    },
+    {
+      "id": "FTR-034",
+      "position": 34,
+      "title": "The Lost Crown of Athalantar",
+      "wikiDate": "2013-05-16",
+      "url": "http://candlekeep.com/library/articles/forgingtherealms/The%20Lost%20Crown%20of%20Athalantar.pdf",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Lost Crown of Athalantar.pdf",
+          "sha256": "4c67667bd0b27ca7b27d3c612bc1f706d8e76a9abf22d1f29f926ff5668ee810",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-lost-crown-of-athalantar.mdx"
+    },
+    {
+      "id": "FTR-035",
+      "position": 35,
+      "title": "The Haunted Armor of Lornalar",
+      "wikiDate": "2013-05-23",
+      "url": "https://web.archive.org/web/20130823225516/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130523",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Haunted Armor of Lornalar.pdf",
+          "sha256": "166450dd44bf1d1bca9a2b9c260dfbcd0cf5c6c4c789b0a43ab800196e084016",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-haunted-armor-of-lornalar.mdx"
+    },
+    {
+      "id": "FTR-036",
+      "position": 36,
+      "title": "The Mistnetters of the Swamps",
+      "wikiDate": "2013-05-30",
+      "url": "https://web.archive.org/web/20130825140934/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130530",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Mistnetters of the Swamps.pdf",
+          "sha256": "09e0e90ab27549aa1efc85843397c9523f694fdb0b6c74952d2e3797949c4e00",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-mistnetters-of-the-swamps.mdx"
+    },
+    {
+      "id": "FTR-037",
+      "position": 37,
+      "title": "How to Haunt a Castle",
+      "wikiDate": "2013-06-06",
+      "url": "https://web.archive.org/web/20130609071812/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130606",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/How to Haunt a Castle.pdf",
+          "sha256": "ef13dd1c8e5bd677398e4762b67a87b3a2cc410bde95ec9aa513670b7abb41c9",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-how-to-haunt-a-castle.mdx"
+    },
+    {
+      "id": "FTR-038",
+      "position": 38,
+      "title": "Sedition and Eskryn's Hot Bestseller",
+      "wikiDate": "2013-06-13",
+      "url": "https://web.archive.org/web/20131030180231/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130613",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Sedition and Eskryn’s Hot Bestseller.pdf",
+          "sha256": "3480d2a2b1f8da27ea11e4c41aef518db95d8cf52fbe65120cee1e3276eebb3a",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-sedition-and-eskryns-hot-bestseller.mdx"
+    },
+    {
+      "id": "FTR-039",
+      "position": 39,
+      "title": "The Feather Guilds",
+      "wikiDate": "2013-06-20",
+      "url": "https://web.archive.org/web/20130706091120/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130620",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Feather Guilds.pdf",
+          "sha256": "9ed928367758f6b9ebc8c658933852a9850d96e348925ca604076249750f9c0e",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-feather-guilds.mdx"
+    },
+    {
+      "id": "FTR-040",
+      "position": 40,
+      "title": "Blades of the Unicorn",
+      "wikiDate": "2013-06-27",
+      "url": "https://web.archive.org/web/20130705231258/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130627",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Blades of the Unicorn.pdf",
+          "sha256": "71f5cde036ca40b4051dcd8fad8376e0331ba643ab111e843b8b98330853f787",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-blades-of-the-unicorn.mdx"
+    },
+    {
+      "id": "FTR-041",
+      "position": 41,
+      "title": "Vraunt of the Masked Princess",
+      "wikiDate": "2013-07-04",
+      "url": "https://web.archive.org/web/20130705231550/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130704",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Vraunt of the Masked Princess.pdf",
+          "sha256": "8589b889a20b9a87e3cb75ed96b298780347009cbc6149a66bfa0839e35177f9",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-vraunt-of-the-masked-princess.mdx"
+    },
+    {
+      "id": "FTR-042",
+      "position": 42,
+      "title": "The Halarkenblood Mystery",
+      "wikiDate": "2013-07-11",
+      "url": "http://candlekeep.com/library/articles/forgingtherealms/The%20Halarkenblood%20Mystery.pdf",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Halarkenblood Mystery.pdf",
+          "sha256": "4ecbbd6ce039af915293468c14ee6eea9d633b704fc2a5a6557aab3fab276a71",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-halarkenblood-mystery.mdx"
+    },
+    {
+      "id": "FTR-043",
+      "position": 43,
+      "title": "Lord Mantlepard's Homecoming",
+      "wikiDate": "2013-07-18",
+      "url": "https://web.archive.org/web/20131209033030/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130718",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Lord Mantlepard’s Homecoming.pdf",
+          "sha256": "a599f67e2db9bc2ee9be575deb4c0c7d60af6c26c614dedfd2a2ae2007cd75d2",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-lord-mantlepards-homecoming.mdx"
+    },
+    {
+      "id": "FTR-044",
+      "position": 44,
+      "title": "The Solution",
+      "wikiDate": "2013-07-25",
+      "url": "https://web.archive.org/web/20130727144708/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130725",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Solution.pdf",
+          "sha256": "75aedb60d9d6945797224e10e060ead392d677dc46721a7d9f82f93fed9b277c",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-solution.mdx"
+    },
+    {
+      "id": "FTR-045",
+      "position": 45,
+      "title": "The Moondark Mystery",
+      "wikiDate": "2013-08-01",
+      "url": "https://web.archive.org/web/20130907033936/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130801",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Moondark Mystery.pdf",
+          "sha256": "52b05520d14db400ee9153c419d0a82f047327e75bba13f26194dac24e1d4784",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-moondark-mystery.mdx"
+    },
+    {
+      "id": "FTR-046",
+      "position": 46,
+      "title": "The Sly Blade",
+      "wikiDate": "2013-08-08",
+      "url": "http://candlekeep.com/library/articles/forgingtherealms/The%20Sly%20Blade.pdf",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Sly Blade.pdf",
+          "sha256": "c36c53224339dcef3ab4963efaab0487991d77c8ab13f3b46818cf34b39305a9",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-sly-blade.mdx"
+    },
+    {
+      "id": "FTR-047",
+      "position": 47,
+      "title": "The Dream of Empire",
+      "wikiDate": "2013-08-15",
+      "url": "https://web.archive.org/web/20130826221031/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130815",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Dream of Empire.pdf",
+          "sha256": "877080ba40d20409220a20baf65ff8f154381359cd36933b4cde16282557d981",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-dream-of-empire.mdx"
+    },
+    {
+      "id": "FTR-048",
+      "position": 48,
+      "title": "The Library Code",
+      "wikiDate": "2013-08-22",
+      "url": "https://web.archive.org/web/20130909090354/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130822",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Library Code.pdf",
+          "sha256": "3437d738c352aa97ea1c1e1890c273d1bc68de4e854c5d66b17d6b5ddee55fd2",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-library-code.mdx"
+    },
+    {
+      "id": "FTR-049",
+      "position": 49,
+      "title": "Lost Lavandril",
+      "wikiDate": "2013-08-29",
+      "url": "https://web.archive.org/web/20130913094619/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130829",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Lost Lavandril.pdf",
+          "sha256": "f93eb308bf4ce4e97b2c157cfd3902b6c24f195c4ef34d6bdeff163b10597c45",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-lost-lavandril.mdx"
+    },
+    {
+      "id": "FTR-050",
+      "position": 50,
+      "title": "Stealing a Crown",
+      "wikiDate": "2013-09-05",
+      "url": "https://web.archive.org/web/20130913113128/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130905",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Stealing a Crown.pdf",
+          "sha256": "baae8c3882ecd9ddbe3b63872793b87efca63ad8cbbf91cb28f335e53d1ea89f",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-stealing-a-crown.mdx"
+    },
+    {
+      "id": "FTR-051",
+      "position": 51,
+      "title": "Tharamralar \"Blood of Beholders\"",
+      "wikiDate": "2013-09-12",
+      "url": "https://web.archive.org/web/20130923135504/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130912",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Tharamralar “Blood of Beholders”.pdf",
+          "sha256": "d79e4b98df0ba8fe4aabe911faf49b2cdde88d5ae796947b5fdbc3f69e629179",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-tharamralar-blood-of-beholders.mdx"
+    },
+    {
+      "id": "FTR-052",
+      "position": 52,
+      "title": "The Slaying Fever",
+      "wikiDate": "2013-09-19",
+      "url": "https://web.archive.org/web/20130923145054/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130919",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Slaying Fever.pdf",
+          "sha256": "44f08211fa4beb49937a00df46f1b49c1da4d13e5f0f3683c623e54e654be106",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-slaying-fever.mdx"
+    },
+    {
+      "id": "FTR-053",
+      "position": 53,
+      "title": "A Handful of Hauntings",
+      "wikiDate": "2013-09-26",
+      "url": "http://web.archive.org/web/20170827170801/http://dnd.wizards.com/articles/features/handful-hauntings",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/A Handful of Hauntings.pdf",
+          "sha256": "d39f31b5bd3a3f1de8e7a13d594329e50ca97a2351fd509020b34a0bb20e6b1b",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-a-handful-of-hauntings.mdx"
+    },
+    {
+      "id": "FTR-054",
+      "position": 54,
+      "title": "The Hunt for the Lost Spell",
+      "wikiDate": "2013-10-03",
+      "url": "https://web.archive.org/web/20131021043511/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301003",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Hunt for the Lost Spell.pdf",
+          "sha256": "ee9871cc24dedf864c40f6fbc3678e05395dd12f3577e10ab7f1a10399ef9094",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-hunt-for-the-lost-spell.mdx"
+    },
+    {
+      "id": "FTR-055",
+      "position": 55,
+      "title": "Just in Time",
+      "wikiDate": "2013-10-09",
+      "url": "https://web.archive.org/web/20131021043516/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301010",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Just in Time.pdf",
+          "sha256": "f9066bf846fcae120743c266cb34f8a1370720986cd827bd5ad475a02f62ac46",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-just-in-time.mdx"
+    },
+    {
+      "id": "FTR-056",
+      "position": 56,
+      "title": "I Gloat in Your General Direction!",
+      "wikiDate": "2013-10-15",
+      "url": "https://web.archive.org/web/20131021043521/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301015",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/I Gloat in Your General Direction!.pdf",
+          "sha256": "ceb87eb1b928210e981a593a2d8658bee60671706efd3647732311cacb28da89",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-i-gloat-in-your-general-direction.mdx"
+    },
+    {
+      "id": "FTR-057",
+      "position": 57,
+      "title": "Monster Breeding for Fun and Profit",
+      "wikiDate": "2013-10-22",
+      "url": "https://web.archive.org/web/20131026075824/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301022",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Monster Breeding for Fun and Profit.pdf",
+          "sha256": "2babc332f0380a8dcfe851073fa96cf2b50bda54f28b4fc1c4805af66d4b040a",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-monster-breeding-for-fun-and-profit.mdx"
+    },
+    {
+      "id": "FTR-058",
+      "position": 58,
+      "title": "Flask of Dreams",
+      "wikiDate": "2013-10-29",
+      "url": "http://web.archive.org/web/20160505094051/http://dnd.wizards.com:80/articles/features/flask-dreams",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Flask of Dreams.pdf",
+          "sha256": "92094439628e3f0e831b5d07e0d324bc357144d86883271433400c27c77b8530",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-flask-of-dreams.mdx"
+    },
+    {
+      "id": "FTR-059",
+      "position": 59,
+      "title": "Thaelon Morgyr's Map",
+      "wikiDate": "2013-11-05",
+      "url": "https://web.archive.org/web/20131212223923/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301105",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Thaelon Morgyr’s Map.pdf",
+          "sha256": "e0b1c38ed5d3b97243c8907d4c0c50c945acfe7147f654bf14223066319e743a",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-thaelon-morgyrs-map.mdx"
+    },
+    {
+      "id": "FTR-060",
+      "position": 60,
+      "title": "Lord of the Sewers",
+      "wikiDate": "2013-11-12",
+      "url": "https://web.archive.org/web/20131123221817/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301112",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Lord of the Sewers.pdf",
+          "sha256": "892d6750ab55fe720a12179c3b916d66afdb0ac83d745ffccde7b0066c33f521",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-lord-of-the-sewers.mdx"
+    },
+    {
+      "id": "FTR-061",
+      "position": 61,
+      "title": "The Four Quests of Radiance",
+      "wikiDate": "2013-11-19",
+      "url": "https://web.archive.org/web/20131123221822/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301113",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Four Quests of Radiance.pdf",
+          "sha256": "8c36c19e486a83ebb8490c958104cec3e085e3322bf3a83eff3e775aa9ba552e",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-four-quests-of-radiance.mdx"
+    },
+    {
+      "id": "FTR-062",
+      "position": 62,
+      "title": "The Gem in the Wall",
+      "wikiDate": "2013-11-26",
+      "url": "https://web.archive.org/web/20131215030848/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301126",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Gem in the Wall.pdf",
+          "sha256": "410c98a317e1ad0f723e91d2cb6290ce65add7b532d155793be8c7aa1bd70b6f",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-gem-in-the-wall.mdx"
+    },
+    {
+      "id": "FTR-063",
+      "position": 63,
+      "title": "The Teleporting Oddity",
+      "wikiDate": "2013-12-04",
+      "url": "https://web.archive.org/web/20131215030838/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301203",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Teleporting Oddity.pdf",
+          "sha256": "2485d309a3538aec9a06b336554991a5424285ebb01d9c15070f0e12e0b05a2d",
+          "pages": 2
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-teleporting-oddity.mdx"
+    },
+    {
+      "id": "FTR-064",
+      "position": 64,
+      "title": "Jarasson, Founder of Guilds",
+      "wikiDate": "2013-12-10",
+      "url": "https://web.archive.org/web/20131215030832/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301210",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Jarasson, Founder of Guilds .pdf",
+          "sha256": "f2ac2c99b5be5a3519c3baa09293cfe6c5f9aff6fb033b337f659cd3197aef2f",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-jarasson-founder-of-guilds.mdx"
+    },
+    {
+      "id": "FTR-065",
+      "position": 65,
+      "title": "Outcast House",
+      "wikiDate": "2013-12-17",
+      "url": "http://web.archive.org/web/20170827172803/http://dnd.wizards.com/articles/features/outcast-house",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Outcast House.pdf",
+          "sha256": "2c807f05acf05ce0432bca438ed5dd91ede960e459e00a4edf59dd5608881d11",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-outcast-house.mdx"
+    },
+    {
+      "id": "FTR-066",
+      "position": 66,
+      "title": "Tales Hanging by Threads",
+      "wikiDate": "2013-12-24",
+      "url": "http://web.archive.org/web/20170827173330/http://dnd.wizards.com/articles/features/tales-hanging-threads",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Tales Hanging by Threads.pdf",
+          "sha256": "21acdb5d2647b13250d22be673acb9a137f35eadc7c6089b975490a0b6f46800",
+          "pages": 3
+        },
+        {
+          "source": "originals/Forging the Realms/Tales Hanging by Threads .pdf",
+          "sha256": "e23d3c6dfe24f8a05b79d7c06b29b8424fefd9fec5baa58471f0ef9d5e6cb08f",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-tales-hanging-by-threads.mdx"
+    },
+    {
+      "id": "FTR-067",
+      "position": 67,
+      "title": "The Eye Tyrant's Predicament",
+      "wikiDate": "2014-01-07",
+      "url": "http://web.archive.org/web/20170827173728/http://dnd.wizards.com/articles/features/eye-tyrants-predicament",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Eye Tyrant’s Predicament .pdf",
+          "sha256": "00af50c99d44e6a4e1ed8044afd97bcbf965620ecc6928b3ac1df2feff1c3a37",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-eye-tyrants-predicament.mdx"
+    },
+    {
+      "id": "FTR-068",
+      "position": 68,
+      "title": "The House of the Falling Axe",
+      "wikiDate": "2014-01-14",
+      "url": "http://web.archive.org/web/20170827195539/http://dnd.wizards.com/articles/features/house-falling-axe",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The House of the Falling Axe.pdf",
+          "sha256": "9a2731f7980b5e6621ef3bc240f8fa5a06484e34c8d454d179390cd5b706cfb1",
+          "pages": 4
+        },
+        {
+          "source": "originals/Forging the Realms/The House of the Falling Axe .pdf",
+          "sha256": "ecd333d881b08620edbeccf2b8cbc71554005c80c318d49f1fa4adcd2723b171",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-house-of-the-falling-axe.mdx"
+    },
+    {
+      "id": "FTR-069",
+      "position": 69,
+      "title": "The Rhauligans",
+      "wikiDate": "2014-01-21",
+      "url": "http://web.archive.org/web/20170827174140/http://dnd.wizards.com/articles/features/rhauligans",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Rhauligans .pdf",
+          "sha256": "58f4227874d3b4f4c10405c674d66fb846aca72b91e099c17ea63b759b2d6956",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-rhauligans.mdx"
+    },
+    {
+      "id": "FTR-070",
+      "position": 70,
+      "title": "Curse of the Dread Throne",
+      "wikiDate": "2014-01-28",
+      "url": "http://web.archive.org/web/20160815022259/http://dnd.wizards.com:80/articles/features/curse-dread-throne",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Curse of the Dread Throne .pdf",
+          "sha256": "5a2e6c412583c052916f7c5a7c8e87ee28c1c1ec1b40443e42a095bbf0094233",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-curse-of-the-dread-throne.mdx"
+    },
+    {
+      "id": "FTR-071",
+      "position": 71,
+      "title": "So Many Reaching Hands",
+      "wikiDate": "2014-02-04",
+      "url": "http://web.archive.org/web/20170827174526/http://dnd.wizards.com/articles/features/so-many-reaching-hands",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/So Many Reaching Hands .pdf",
+          "sha256": "28c2ccba6233e20639cd27fb606554abf61518dacf6040bde4d92f1d2f72feaa",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-so-many-reaching-hands.mdx"
+    },
+    {
+      "id": "FTR-072",
+      "position": 72,
+      "title": "The Skalantur Scandal",
+      "wikiDate": "2014-02-11",
+      "url": "http://web.archive.org/web/20160816190545/http://dnd.wizards.com/articles/features/skalantur-scandal",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Skalantur Scandal .pdf",
+          "sha256": "a312166266029318e6885a9e729d4a01e5a30430e7c22eb4ef6584ad46956bf9",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-skalantur-scandal.mdx"
+    },
+    {
+      "id": "FTR-073",
+      "position": 73,
+      "title": "And On the Way He Lost It",
+      "wikiDate": "2014-02-13",
+      "url": "http://web.archive.org/web/20170827175032/http://dnd.wizards.com/articles/features/and-way-he-lost-it",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/And On the Way He Lost It .pdf",
+          "sha256": "328df7c7f8783cae111ab602ca64fbe5b5337e7b027ca30df66f7b0e84a32d54",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-and-on-the-way-he-lost-it.mdx"
+    },
+    {
+      "id": "FTR-074",
+      "position": 74,
+      "title": "Where Bloody Knives See the Sun",
+      "wikiDate": "2014-02-18",
+      "url": "http://web.archive.org/web/20170827200459/http://dnd.wizards.com/articles/features/where-bloody-knives-see-sun",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Where Bloody Knives See the Sun .pdf",
+          "sha256": "e565ca212a114bcfaffdd2512866d73dbdf8afc1082ff275a7817f010fc008c2",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-where-bloody-knives-see-the-sun.mdx"
+    },
+    {
+      "id": "FTR-075",
+      "position": 75,
+      "title": "The Lost Triarchy of Scorune",
+      "wikiDate": "2014-02-25",
+      "url": "http://web.archive.org/web/20160503064938/http://dnd.wizards.com:80/articles/features/lost-triarchy-scorune",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Lost Triarchy of Scorune .pdf",
+          "sha256": "37bc13905ea45625a84e22079f46b1f60ac261fbca7bd22a786c84e4da1533c7",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-lost-triarchy-of-scorune.mdx"
+    },
+    {
+      "id": "FTR-076",
+      "position": 76,
+      "title": "Hulther's Mimics",
+      "wikiDate": "2014-03-04",
+      "url": "http://web.archive.org/web/20170827190509/http://dnd.wizards.com/articles/features/hulthers-mimics",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Hulther’s Mimics.pdf",
+          "sha256": "a8a7fb709f7c20f7665365d79054b639c8e862bd64a9c655bdde4f9924a55087",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-hulthers-mimics.mdx"
+    },
+    {
+      "id": "FTR-077",
+      "position": 77,
+      "title": "Sinister Citizens of Kormul",
+      "wikiDate": "2014-03-11",
+      "url": "http://web.archive.org/web/20170827175718/http://dnd.wizards.com/articles/features/sinister-citizens-kormul",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Sinister Citizens of Kormul .pdf",
+          "sha256": "f44eafefbfec42b50bca4cb2fac643261b40af4e38ecaed59e005b6c776b97a7",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-sinister-citizens-of-kormul.mdx"
+    },
+    {
+      "id": "FTR-078",
+      "position": 78,
+      "title": "Hidden Holds of the Realms",
+      "wikiDate": "2014-03-18",
+      "url": "http://web.archive.org/web/20161221102423/http://dnd.wizards.com:80/articles/features/hidden-holds-realms",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Hidden Holds of the Realms .pdf",
+          "sha256": "1ed2f6fc5c10c4bb5d1c61d78ba08969ac8d82ac705d75dbdefcfb542e316242",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-hidden-holds-of-the-realms.mdx"
+    },
+    {
+      "id": "FTR-079",
+      "position": 79,
+      "title": "Prunchaerl's Matchless Blade",
+      "wikiDate": "2014-03-25",
+      "url": "http://web.archive.org/web/20170827191057/http://dnd.wizards.com/articles/features/prunchaerls-matchless-blade",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Prunchaeril's Matchless blade.pdf",
+          "sha256": "ea8fec800adaca57cd719dff65e8ab4c526df6d0a254c14e6dee9e8c88f0b70e",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-prunchaerls-matchless-blade.mdx"
+    },
+    {
+      "id": "FTR-080",
+      "position": 80,
+      "title": "The Lost Tharkul of Thar",
+      "wikiDate": "2014-04-01",
+      "url": "http://web.archive.org/web/20170827200834/http://dnd.wizards.com/articles/features/lost-tharkul-thar",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Lost Tharkul of Thar .pdf",
+          "sha256": "26f8bb8bf2cbcd4b00f524a16b603d1a6b40b11545a6bd39f9dc2c1fac9d5a80",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-lost-tharkul-of-thar.mdx"
+    },
+    {
+      "id": "FTR-081",
+      "position": 81,
+      "title": "The Cauldron of Monsters",
+      "wikiDate": "2014-04-08",
+      "url": "http://web.archive.org/web/20170827181926/http://dnd.wizards.com/articles/features/cauldron-monsters",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Cauldron of Monsters .pdf",
+          "sha256": "7b4b2ec43d1c1272198635461df7f7d8abf28d4514faff262d073b960d7f0e9b",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-cauldron-of-monsters.mdx"
+    },
+    {
+      "id": "FTR-082",
+      "position": 82,
+      "title": "Ommurk's Sly Disaster",
+      "wikiDate": "2014-04-16",
+      "url": "http://web.archive.org/web/20160613181440/http://dnd.wizards.com:80/articles/features/ommurks-sly-disaster",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Ommurk's Sly Disaster .pdf",
+          "sha256": "817acab9df8f3104f3eb4262fc4f563a28ed975bc4a3818225d0af0cd468f684",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-ommurks-sly-disaster.mdx"
+    },
+    {
+      "id": "FTR-083",
+      "position": 83,
+      "title": "The Thralls of Xaerogleth",
+      "wikiDate": "2014-04-23",
+      "url": "http://web.archive.org/web/20170827191744/http://dnd.wizards.com/articles/features/thralls-xaerogleth",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Thralls of Xaerogleth .pdf",
+          "sha256": "c410bc131f3a1a8d02e1a2deff955feb0ce0f0cb9d5136da2668848e7696009e",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-thralls-of-xaerogleth.mdx"
+    },
+    {
+      "id": "FTR-084",
+      "position": 84,
+      "title": "The Cleft Coin",
+      "wikiDate": "2014-04-30",
+      "url": "http://web.archive.org/web/20160606131331/http://dnd.wizards.com:80/articles/features/cleft-coin",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Cleft Coin .pdf",
+          "sha256": "82b7a0d62dc1a57f7b24e933b0f37c9c831e9f005f5988d562b5609f3a756b94",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-cleft-coin.mdx"
+    },
+    {
+      "id": "FTR-085",
+      "position": 85,
+      "title": "The Traitors' Mill",
+      "wikiDate": "2014-05-07",
+      "url": "http://web.archive.org/web/20170827201616/http://dnd.wizards.com/articles/features/traitors-mill",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Traitors' Mill .pdf",
+          "sha256": "d4ea9b355c8915f7d509e5edc74b911372dfd27fea92bf84152cd9d0d84ff37f",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-traitors-mill.mdx"
+    },
+    {
+      "id": "FTR-086",
+      "position": 86,
+      "title": "The Horned Skull",
+      "wikiDate": "2014-05-14",
+      "url": "http://web.archive.org/web/20160610122907/http://dnd.wizards.com:80/articles/features/horned-skull",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Horned Skull.pdf",
+          "sha256": "9fca98393660a712f689c318b30a6b4c551788d1f0535773b0f37484ec43c0e0",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-horned-skull.mdx"
+    },
+    {
+      "id": "FTR-087",
+      "position": 87,
+      "title": "The Eyes of the Dragon, Part 1",
+      "wikiDate": "2014-05-31",
+      "url": "http://web.archive.org/web/20170519043546/http://dnd.wizards.com/articles/features/eyes-dragon-part-1",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Eyes of the Dragon, Part 1.pdf",
+          "sha256": "be7853aff140f27e45e6228a8532f4d36345b7a9bca9dbb0c3e975fde4dc9062",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-eyes-of-the-dragon-part-1.mdx",
+      "existingCandidate": "https://cyborgsandmages.com/posts/forgotten-realms/eyes-of-the-dragon-part-1"
+    },
+    {
+      "id": "FTR-088",
+      "position": 88,
+      "title": "The Eyes of the Dragon, Part 2",
+      "wikiDate": "2014-06-04",
+      "url": "http://web.archive.org/web/20170519043619/http://dnd.wizards.com/articles/features/eyes-dragon-part-2",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Eyes of the Dragon, Part 2.pdf",
+          "sha256": "d38af7b46965199fd547a42f6bc903749ac112ddd565b1a80c7c3bcb25fa1673",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-eyes-of-the-dragon-part-2.mdx",
+      "existingCandidate": "https://cyborgsandmages.com/posts/forgotten-realms/eyes-of-the-dragon-part-2"
+    },
+    {
+      "id": "FTR-089",
+      "position": 89,
+      "title": "The Eyes of the Dragon, Part 3",
+      "wikiDate": "2014-06-11",
+      "url": "http://web.archive.org/web/20170519043600/http://dnd.wizards.com/articles/features/eyes-dragon-part-3",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Eyes of the Dragon, Part 3.pdf",
+          "sha256": "f73c20f9a160dfbeecb5bd71da7d116bfbb0ea30a17ea8f058f4497193626876",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-eyes-of-the-dragon-part-3.mdx",
+      "existingCandidate": "https://cyborgsandmages.com/posts/forgotten-realms/eyes-of-the-dragon-part-3"
+    },
+    {
+      "id": "FTR-090",
+      "position": 90,
+      "title": "Masks of the Dragons",
+      "wikiDate": "2014-06-18",
+      "url": "http://web.archive.org/web/20170519043557/http://dnd.wizards.com/articles/features/masks-dragons",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Masks of the Dragons.pdf",
+          "sha256": "f3948b2995705cd1ab63e381d7f0d7e76a469cec8b234736dd15aeea3e7cacdd",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-masks-of-the-dragons.mdx",
+      "existingCandidate": "https://cyborgsandmages.com/posts/forgotten-realms/masks-of-the-dragons"
+    },
+    {
+      "id": "FTR-091",
+      "position": 91,
+      "title": "Cult Maraudings",
+      "wikiDate": "2014-06-25",
+      "url": "https://web.archive.org/web/20210224111818/https://dnd.wizards.com/articles/features/cult-marauding",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Cult Maraudings.pdf",
+          "sha256": "825a554ce9fe014b481b0468169c8989162939d5f31a76465881da8fe574370c",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-cult-maraudings.mdx",
+      "existingCandidate": "https://cyborgsandmages.com/posts/forgotten-realms/cult-marauding"
+    },
+    {
+      "id": "FTR-092",
+      "position": 92,
+      "title": "The Sardolphyn Gambit",
+      "wikiDate": "2014-07-02",
+      "url": "http://web.archive.org/web/20161211100403/http://dnd.wizards.com:80/articles/features/sardolphyn-gambit",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Sardolphyn Gambit.pdf",
+          "sha256": "fd2cbe802782b0bb427d32c94e9aafad40f038d0006dedd4f6020511e8367f96",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-sardolphyn-gambit.mdx",
+      "existingCandidate": "https://cyborgsandmages.com/posts/forgotten-realms/the-sardolphyn-gambit"
+    },
+    {
+      "id": "FTR-093",
+      "position": 93,
+      "title": "Firebraces of Selgaunt",
+      "wikiDate": "2014-07-16",
+      "url": "http://web.archive.org/web/20160514151758/http://dnd.wizards.com:80/articles/features/firebraces-selgaunt",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Firebraces of Selgaunt.pdf",
+          "sha256": "5d7dcc727007d2d13b0884f72146537718a4c8342256e4882038d97fde048075",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-firebraces-of-selgaunt.mdx"
+    },
+    {
+      "id": "FTR-094",
+      "position": 94,
+      "title": "The Spellwyrm's Search",
+      "wikiDate": "2014-07-23",
+      "url": "http://web.archive.org/web/20140802143353/http://dnd.wizards.com:80/articles/features/spellwyrms-search",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Spellwyrm's Search.pdf",
+          "sha256": "1afd8c96fa752e27f9e0f1ec5da11f1778f33ea3f1303a59dcdcf72a81b79aad",
+          "pages": 3
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-spellwyrms-search.mdx"
+    },
+    {
+      "id": "FTR-095",
+      "position": 95,
+      "title": "The Wooden Nose War",
+      "wikiDate": "2014-07-30",
+      "url": "http://web.archive.org/web/20140802124721/http://dnd.wizards.com:80/articles/features/wooden-nose-war",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Wooden Nose War.pdf",
+          "sha256": "b4782f1f7691b017f5b7186579a3efbc17f2300672ccb01eb741ec8d8ac0b414",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-wooden-nose-war.mdx"
+    },
+    {
+      "id": "FTR-096",
+      "position": 96,
+      "title": "A Statuesque Affair",
+      "wikiDate": "2014-08-13",
+      "url": "http://web.archive.org/web/20170827163937/http://dnd.wizards.com/articles/features/statuesque-affair",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/A Statuesque Affair.pdf",
+          "sha256": "1683fedb42c68c7eeaefedd528a2f82eb9eb65c775f88cff50c59603a8053a35",
+          "pages": 6
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-a-statuesque-affair.mdx"
+    },
+    {
+      "id": "FTR-097",
+      "position": 97,
+      "title": "The Vellurith, Part One",
+      "wikiDate": "2014-08-27",
+      "url": "https://web.archive.org/web/20160614102939/http://dnd.wizards.com:80/articles/features/vellurith-part-one",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Vellurith, Part One.pdf",
+          "sha256": "c7124bacd97ad91ebfdf40e6b8c84517bdc117f99784df5b01a0e33de887a412",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-vellurith-part-one.mdx"
+    },
+    {
+      "id": "FTR-098",
+      "position": 98,
+      "title": "The Vellurith, Part Two",
+      "wikiDate": "2014-09-03",
+      "url": "https://web.archive.org/web/20160612202420/http://dnd.wizards.com:80/articles/features/vellurith-part-two",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Vellurith, Part Two.pdf",
+          "sha256": "95da73cc2a716b7cf2ebfd78bd86a7bb90ec541edb41814d65b1f4a8bbe2a0d9",
+          "pages": 7
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-vellurith-part-two.mdx"
+    },
+    {
+      "id": "FTR-099",
+      "position": 99,
+      "title": "The Subterfuge of Art",
+      "wikiDate": "2014-10-09",
+      "url": "https://web.archive.org/web/20160613170230/http://dnd.wizards.com:80/articles/features/subterfuge-art",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/The Subterfuge of Art.pdf",
+          "sha256": "2836230f3a5dc54e745148abd21b70a6d75a04df1dc1ce24ab7c3b85ba12dfe1",
+          "pages": 5
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-the-subterfuge-of-art.mdx"
+    },
+    {
+      "id": "FTR-100",
+      "position": 100,
+      "title": "After the Fall",
+      "wikiDate": "2014-09-17",
+      "url": "https://web.archive.org/web/20160816160331/http://dnd.wizards.com/articles/features/after-fall",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/After the Fall.pdf",
+          "sha256": "ce7a48f6b7da49fca9c0a3ae875d79307252eeb0387b52972599030415a1042b",
+          "pages": 5
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-after-the-fall.mdx"
+    },
+    {
+      "id": "FTR-101",
+      "position": 101,
+      "title": "Newly Fashionable Curses of the Realms",
+      "wikiDate": "2014-10-01",
+      "url": "https://web.archive.org/web/20161012042410/http://dnd.wizards.com:80/articles/features/newly-fashionable-curses-realms",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Newly Fashionable Curses of the Realms.pdf",
+          "sha256": "347ee497ff04301d60b44db83678d7fbff454389ee15d5c3bee60eb8ed91446a",
+          "pages": 4
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-newly-fashionable-curses-of-the-realms.mdx"
+    },
+    {
+      "id": "FTR-102",
+      "position": 102,
+      "title": "Manshoon the Manyfaced",
+      "wikiDate": "2014-10-29",
+      "url": "https://web.archive.org/web/20161228105728/http://dnd.wizards.com:80/articles/features/manshoon-manyfaced",
+      "files": [
+        {
+          "source": "originals/Forging the Realms/Manshoon the Manyfaced.pdf",
+          "sha256": "43e013692f028ff75f9bc6da0f3a88d23f6b8dc64601a3dd550dfd24f8f9c226",
+          "pages": 5
+        }
+      ],
+      "article": "src/content/posts/forgotten-realms/forging-the-realms-manshoon-the-manyfaced.mdx"
+    }
+  ]
+}
