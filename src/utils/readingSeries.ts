@@ -21,7 +21,13 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-a-dark-and-stormy-knight",
 			"forgotten-realms/forging-the-realms-only-my",
 			"translations/greenwood-ozhivlenie-goroda",
-			"forgotten-realms/forging-the-realms-the-player-pack"
+			"forgotten-realms/forging-the-realms-the-player-pack",
+			"forgotten-realms/forging-the-realms-the-surprise-adventure",
+			"forgotten-realms/forging-the-realms-the-friendly-monster",
+			"forgotten-realms/forging-the-realms-making-the-trains-run-on-time",
+			"forgotten-realms/forging-the-realms-so-what-do-ye-do-for-a-living",
+			"forgotten-realms/forging-the-realms-all-the-news-and-then-some",
+			"forgotten-realms/forging-the-realms-the-mushroom-man"
 		]
 	},
 	{
