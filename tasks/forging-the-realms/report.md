@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 15.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 30.
 
-Опубликовано в репозитории — 14. Дублей — 1. Блокировок — 0. Ожидают обработки — 87.
+Опубликовано в репозитории — 29. Дублей — 1. Блокировок — 0. Ожидают обработки — 72.
 Перенесено иллюстраций — 4. Обложек — 4.
-Не подтверждено по сети адресов выпусков — 15. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015
+Не подтверждено по сети адресов выпусков — 30. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[after-10](results/reviews/after-10.md) · [after-3](results/reviews/after-3.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -27,3 +27,18 @@
 | FTR-013 | [Все новости и кое-что ещё](results/FTR-013/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601155516/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121207) |
 | FTR-014 | [Человек-гриб](results/FTR-014/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601172631/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20121214) |
 | FTR-015 | [Что у него в повозках?](results/FTR-015/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511013116/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20121221) |
+| FTR-016 | [Квелзард, покровитель искателей приключений](results/FTR-016/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511014438/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130104) |
+| FTR-017 | [Когда всё идёт не по плану. Что делать Мастеру?](results/FTR-017/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511031316/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130111) |
+| FTR-018 | [Когда всё идёт не по плану. Что оставить после себя](results/FTR-018/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511025451/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130118) |
+| FTR-019 | [Камни фундамента](results/FTR-019/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511030406/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130125) |
+| FTR-020 | [Лорд Крейкхолл](results/FTR-020/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511013257/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20130201) |
+| FTR-021 | [Сколько тайных культов — это уже слишком?](results/FTR-021/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130606212108/http://www.wizards.com/DnD/Article.aspx?x=dnd%2Fftr%2F20130208) |
+| FTR-022 | [Новые подземные пути](results/FTR-022/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511002539/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130215) |
+| FTR-023 | [План Мелва](results/FTR-023/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130511002430/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130222) |
+| FTR-024 | [Новые воздушные корабли](results/FTR-024/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601171951/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130301) |
+| FTR-025 | [Хорл, Заводчик Мулов](results/FTR-025/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601162315/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130315) |
+| FTR-026 | [Элкаскин Хорнкасл](results/FTR-026/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601180042/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130322) |
+| FTR-027 | [Это всё волшебники](results/FTR-027/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601160221/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130329) |
+| FTR-028 | [Волшебник-одиночка](results/FTR-028/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130601173011/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130404) |
+| FTR-029 | [Во что вкладывает деньги знать](results/FTR-029/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130508131112/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/20130411) |
+| FTR-030 | [Имроуд Гаскулин](results/FTR-030/report.md) | опубликован | 0 | [429](https://web.archive.org/web/20130508175106/http://wizards.com/DnD/Article.aspx?x=dnd/ftr/20130418) |

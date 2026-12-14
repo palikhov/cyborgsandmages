@@ -28,7 +28,22 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-so-what-do-ye-do-for-a-living",
 			"forgotten-realms/forging-the-realms-all-the-news-and-then-some",
 			"forgotten-realms/forging-the-realms-the-mushroom-man",
-			"forgotten-realms/forging-the-realms-whats-he-got-in-his-wagons"
+			"forgotten-realms/forging-the-realms-whats-he-got-in-his-wagons",
+			"forgotten-realms/forging-the-realms-quelzard-patron-of-adventurers",
+			"forgotten-realms/forging-the-realms-when-stuff-happens-whats-a-dm-to-do",
+			"forgotten-realms/forging-the-realms-when-stuff-happens-leaving-a-legacy",
+			"forgotten-realms/forging-the-realms-foundation-stones",
+			"forgotten-realms/forging-the-realms-lord-crakehall",
+			"forgotten-realms/forging-the-realms-how-many-hidden-cults-is-too-many",
+			"forgotten-realms/forging-the-realms-the-new-underways",
+			"forgotten-realms/forging-the-realms-melves-plan",
+			"forgotten-realms/forging-the-realms-new-ships-of-the-air",
+			"forgotten-realms/forging-the-realms-horl-breeder-of-mules",
+			"forgotten-realms/forging-the-realms-elkaskyn-horncastle",
+			"forgotten-realms/forging-the-realms-the-wizards-did-it",
+			"forgotten-realms/forging-the-realms-the-lone-wizard",
+			"forgotten-realms/forging-the-realms-noble-investments",
+			"forgotten-realms/forging-the-realms-imroad-gaskulyn"
 		]
 	},
 	{
