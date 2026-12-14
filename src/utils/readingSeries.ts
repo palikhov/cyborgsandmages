@@ -68,7 +68,14 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-the-slaying-fever",
 			"forgotten-realms/forging-the-realms-a-handful-of-hauntings",
 			"forgotten-realms/forging-the-realms-the-hunt-for-the-lost-spell",
-			"forgotten-realms/forging-the-realms-just-in-time"
+			"forgotten-realms/forging-the-realms-just-in-time",
+			"forgotten-realms/forging-the-realms-i-gloat-in-your-general-direction",
+			"forgotten-realms/forging-the-realms-monster-breeding-for-fun-and-profit",
+			"forgotten-realms/forging-the-realms-flask-of-dreams",
+			"forgotten-realms/forging-the-realms-lord-of-the-sewers",
+			"forgotten-realms/forging-the-realms-the-four-quests-of-radiance",
+			"forgotten-realms/forging-the-realms-the-gem-in-the-wall",
+			"forgotten-realms/forging-the-realms-the-teleporting-oddity"
 		]
 	},
 	{

@@ -1,14 +1,14 @@
 # Как ковались Королевства
 
-В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 55.
+В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 63.
 
-Опубликовано в репозитории — 54. Дублей — 1. Блокировок — 0. Ожидают обработки — 47.
-Перенесено иллюстраций — 12. Обложек — 9.
-Не подтверждено по сети адресов выпусков — 52. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055
+Опубликовано в репозитории — 61. Дублей — 1. Блокировок — 1. Ожидают обработки — 39.
+Перенесено иллюстраций — 19. Обложек — 16.
+Не подтверждено по сети адресов выпусков — 60. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
 
-[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [athalantar](results/reviews/athalantar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
+[adventurer-rescuer](results/reviews/adventurer-rescuer.md) · [after-10](results/reviews/after-10.md) · [after-20](results/reviews/after-20.md) · [after-3](results/reviews/after-3.md) · [after-30](results/reviews/after-30.md) · [after-40](results/reviews/after-40.md) · [after-50](results/reviews/after-50.md) · [after-60](results/reviews/after-60.md) · [athalantar](results/reviews/athalantar.md) · [underways-and-melve](results/reviews/underways-and-melve.md) · [underways-and-skyships](results/reviews/underways-and-skyships.md) · [when-stuff-happens](results/reviews/when-stuff-happens.md)
 
 | Выпуск | Название и отчёт | Статус | Рисунки | Страница |
 | --- | --- | --- | --- | --- |
@@ -67,3 +67,11 @@
 | FTR-053 | [Пять явлений призраков](results/FTR-053/report.md) | опубликован | 2 | [не открыта](http://web.archive.org/web/20170827170801/http://dnd.wizards.com/articles/features/handful-hauntings) |
 | FTR-054 | [Охота за Утраченным заклинанием](results/FTR-054/report.md) | опубликован | 2 | [не открыта](https://web.archive.org/web/20131021043511/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301003) |
 | FTR-055 | [Как раз вовремя](results/FTR-055/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131021043516/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301010) |
+| FTR-056 | [Я злорадствую в вашем общем направлении!](results/FTR-056/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131021043521/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301015) |
+| FTR-057 | [Разведение чудовищ для удовольствия и прибыли](results/FTR-057/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131026075824/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301022) |
+| FTR-058 | [Фляга сновидений](results/FTR-058/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160505094051/http://dnd.wizards.com:80/articles/features/flask-dreams) |
+| FTR-059 | [Карта Таэлона Моргира](results/FTR-059/report.md) | отложен | 1 | [не открыта](https://web.archive.org/web/20131212223923/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301105) |
+| FTR-060 | [Лорд канализации](results/FTR-060/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131123221817/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301112) |
+| FTR-061 | [Четыре поручения Сияния](results/FTR-061/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131123221822/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301113) |
+| FTR-062 | [Самоцвет в стене](results/FTR-062/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131215030848/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301126) |
+| FTR-063 | [Телепортирующаяся диковинка](results/FTR-063/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131215030838/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301203) |
