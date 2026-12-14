@@ -97,7 +97,19 @@ export const readingSeries: SeriesDefinition[] = [
 			"forgotten-realms/forging-the-realms-the-thralls-of-xaerogleth",
 			"forgotten-realms/forging-the-realms-the-cleft-coin",
 			"forgotten-realms/forging-the-realms-the-horned-skull",
-			"forgotten-realms/masks-of-the-dragons"
+			"forgotten-realms/masks-of-the-dragons",
+			"forgotten-realms/cult-marauding",
+			"forgotten-realms/the-sardolphyn-gambit",
+			"forgotten-realms/forging-the-realms-firebraces-of-selgaunt",
+			"forgotten-realms/forging-the-realms-the-spellwyrms-search",
+			"forgotten-realms/forging-the-realms-the-wooden-nose-war",
+			"forgotten-realms/forging-the-realms-a-statuesque-affair",
+			"forgotten-realms/forging-the-realms-the-vellurith-part-one",
+			"forgotten-realms/forging-the-realms-the-vellurith-part-two",
+			"forgotten-realms/forging-the-realms-the-subterfuge-of-art",
+			"forgotten-realms/forging-the-realms-after-the-fall",
+			"forgotten-realms/forging-the-realms-newly-fashionable-curses-of-the-realms",
+			"forgotten-realms/forging-the-realms-manshoon-the-manyfaced"
 		]
 	},
 	{

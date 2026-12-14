@@ -548,6 +548,14 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://dnd.wizards.com/node/261>
+
+- `src/content/posts/forgotten-realms/forging-the-realms-a-statuesque-affair.mdx`
+
+## <http://dnd.wizards.com/products/fiction/novels/herald>
+
+- `src/content/posts/forgotten-realms/forging-the-realms-after-the-fall.mdx`
+
 ## <http://dnd.wizards.com/products/tabletop-games/rpg-products/hoard-dragon-queen>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`

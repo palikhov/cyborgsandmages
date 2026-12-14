@@ -1,6 +1,6 @@
 # Перенос WordPress
 
-Из 50 обработано 27. Готово в копии — 27. В основном дереве — 0. Дубли — 0. Заблокировано — 0.
+Из 50 обработано 33. Готово в копии — 33. В основном дереве — 0. Дубли — 0. Заблокировано — 0.
 
 | ID | Статья | Состояние | Рисунков в тексте |
 |---|---|---|---|
@@ -31,12 +31,12 @@
 | [WP-025](results/WP-025/report.md) | Worlds Without Number. Размещение руин и точек интереса | ready | 0 |
 | [WP-026](results/WP-026/report.md) | Worlds Without Number. Руины | ready | 1 |
 | [WP-027](results/WP-027/report.md) | Worlds Without Number. Теги руин | ready | 0 |
-| WP-028 | WWN — Элиты | pending | — |
-| WP-029 | Медицина на Фаэруне | pending | — |
-| WP-030 | Храмы в Забытых Королевствах | pending | — |
-| WP-031 | Элдрет Велуутра | pending | — |
-| WP-032 | Обзор Врат Балдура | pending | — |
-| WP-033 | История Врат Балдура | pending | — |
+| [WP-028](results/WP-028/report.md) | Worlds Without Number. Элиты | ready | 1 |
+| [WP-029](results/WP-029/report.md) | Медицина на Фаэруне | ready | 0 |
+| [WP-030](results/WP-030/report.md) | Храмы Забытых Королевств | ready | 0 |
+| [WP-031](results/WP-031/report.md) | Элдрет Велуутра. Победный Клинок Народа | ready | 2 |
+| [WP-032](results/WP-032/report.md) | Обзор Врат Балдура | ready | 6 |
+| [WP-033](results/WP-033/report.md) | История Врат Балдура | ready | 6 |
 | WP-034 | Верхний и Нижний Города Балдура | pending | — |
 | WP-035 | Внешний Город Врат Балдура | pending | — |
 | WP-036 | Врата Балдура в Путеводителе Воло по Побережью Меча | pending | — |
