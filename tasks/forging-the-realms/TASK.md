@@ -24,7 +24,7 @@ $item
 Сначала разбери ошибки проверки. Сверь изменения состава папки и SHA-256, не подменяй оригиналы. При проблеме с отдельным PDF проверь вторую копию, если она есть, и продолжай независимые материалы. Новые PDF сверх очереди перечисли отдельно. Если отсутствует весь архив, сообщи об этом. При `reviewsDue` выполни указанные сверки и повтори команды. При `blocked` без ID перейди к повторным попыткам и итогу. Иначе возьми `$id = $item.id`, возобнови активную статью или начни новую. Обновляй [progress.json](progress.json) после каждого шага. Пример записи внутри объекта журнала
 
 ```json
-"FTR-001": {"state":"working","step":"pdf","next":"Сверить границы текста и рисунки по страницам"}
+{"FTR-001": {"state":"working","step":"pdf","next":"Сверить границы текста и рисунки по страницам"}}
 ```
 
 Отсутствие ключа означает `pending`. Допустима одна активная запись. Сохрани путь к кешу и снимку локально для возобновления. После перерыва повтори проверку состояния и продолжай с зафиксированного шага. Если кеш утрачен, восстанови его из того же PDF с учётом записанных редакторских решений.
@@ -45,7 +45,15 @@ $item
 
 ```powershell
 $id = $item.id
-$work = uv run --no-project "$dir/extract.py" $id | ConvertFrom-Json
+$runtime = Get-Command pdftoppm.exe -ErrorAction SilentlyContinue
+$py = if ($runtime -and $runtime.Source -like '*\OpenAI.CodexPrimaryRuntime.*\dependencies\native\poppler\Library\bin\pdftoppm.exe') {
+    Join-Path (Split-Path $runtime.Source) '../../../../python/python.exe'
+}
+if ($py -and (Test-Path -LiteralPath $py)) {
+    $work = & $py "$dir/extract.py" $id | ConvertFrom-Json
+} else {
+    $work = uv run --no-project "$dir/extract.py" $id | ConvertFrom-Json
+}
 if ($LASTEXITCODE -ne 0) { throw 'Проверь извлечение текущей статьи' }
 $cache = $work.cacheDir
 $config = Join-Path $cache 'source-input.json'

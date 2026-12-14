@@ -5171,6 +5171,10 @@
 
 - `src/content/posts/translations/ludusludorum-introducing-the-vault.mdx`
 
+## <https://edgreenwood.net>
+
+- `src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-11.mdx`
+
 ## <https://effectiviology.com/benjamin-franklin-effect>
 
 - `src/content/posts/translations/dmdavid-loveable-npcs.mdx`
@@ -14088,6 +14092,7 @@
 ## <https://www.patreon.com/EdGreenwood>
 
 - `src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-10.mdx`
+- `src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-11.mdx`
 - `src/content/posts/forgotten-realms/ed-greenwood-realmslore-episode-6.mdx`
 
 ## <https://www.patreon.com/EdGreenwood/posts/little-lore-7-147784497>
