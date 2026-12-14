@@ -2,8 +2,8 @@
 
 В очереди 102 выпуска и 104 PDF, две дополнительные версии у FTR-066 и FTR-068. Обработано файлов — 104.
 
-Опубликовано в репозитории — 92. Дублей — 7. Блокировок — 3. Ожидают обработки — 0.
-Перенесено иллюстраций — 52. Обложек — 46.
+Опубликовано в репозитории — 95. Дублей — 7. Блокировок — 0. Ожидают обработки — 0.
+Перенесено иллюстраций — 55. Обложек — 49.
 Не подтверждено по сети адресов выпусков — 99. FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-007, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-043, FTR-044, FTR-045, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-087, FTR-088, FTR-089, FTR-090, FTR-091, FTR-092, FTR-093, FTR-094, FTR-095, FTR-096, FTR-097, FTR-098, FTR-099, FTR-100, FTR-101, FTR-102
 
 [Глоссарий](glossary.md) · [Журнал](progress.json) · [Очередь](queue.json)
@@ -70,7 +70,7 @@
 | FTR-056 | [Я злорадствую в вашем общем направлении!](results/FTR-056/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131021043521/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301015) |
 | FTR-057 | [Разведение чудовищ для удовольствия и прибыли](results/FTR-057/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131026075824/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301022) |
 | FTR-058 | [Фляга сновидений](results/FTR-058/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160505094051/http://dnd.wizards.com:80/articles/features/flask-dreams) |
-| FTR-059 | [Карта Таэлона Моргира](results/FTR-059/report.md) | отложен | 1 | [не открыта](https://web.archive.org/web/20131212223923/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301105) |
+| FTR-059 | [Карта Таэлона Моргира](results/FTR-059/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131212223923/http://www.wizards.com/dnd/Article.aspx?x=dnd/ftr/201301105) |
 | FTR-060 | [Лорд канализации](results/FTR-060/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131123221817/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301112) |
 | FTR-061 | [Четыре поручения Сияния](results/FTR-061/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131123221822/http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/201301113) |
 | FTR-062 | [Самоцвет в стене](results/FTR-062/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20131215030848/http://www.wizards.com/dnd/Article.aspx?x=dnd%2Fftr%2F201301126) |
@@ -90,13 +90,13 @@
 | FTR-076 | [Мимики Халтера](results/FTR-076/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827190509/http://dnd.wizards.com/articles/features/hulthers-mimics) |
 | FTR-077 | [Зловещие жители Кормула](results/FTR-077/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827175718/http://dnd.wizards.com/articles/features/sinister-citizens-kormul) |
 | FTR-078 | [Тайные твердыни Королевств](results/FTR-078/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20161221102423/http://dnd.wizards.com:80/articles/features/hidden-holds-realms) |
-| FTR-079 | [Бесподобный клинок Пранчэрла](results/FTR-079/report.md) | отложен | 1 | [не открыта](http://web.archive.org/web/20170827191057/http://dnd.wizards.com/articles/features/prunchaerls-matchless-blade) |
+| FTR-079 | [Бесподобный клинок Пранчэрла](results/FTR-079/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827191057/http://dnd.wizards.com/articles/features/prunchaerls-matchless-blade) |
 | FTR-080 | [Пропавший таркул Тара](results/FTR-080/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827200834/http://dnd.wizards.com/articles/features/lost-tharkul-thar) |
 | FTR-081 | [Котёл чудовищ](results/FTR-081/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827181926/http://dnd.wizards.com/articles/features/cauldron-monsters) |
 | FTR-082 | [Коварная напасть Оммурка](results/FTR-082/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160613181440/http://dnd.wizards.com:80/articles/features/ommurks-sly-disaster) |
 | FTR-083 | [Невольники Зэроглета](results/FTR-083/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827191744/http://dnd.wizards.com/articles/features/thralls-xaerogleth) |
 | FTR-084 | [Надколотая монета](results/FTR-084/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160606131331/http://dnd.wizards.com:80/articles/features/cleft-coin) |
-| FTR-085 | [Мельница предателей](results/FTR-085/report.md) | отложен | 1 | [не открыта](http://web.archive.org/web/20170827201616/http://dnd.wizards.com/articles/features/traitors-mill) |
+| FTR-085 | [Мельница предателей](results/FTR-085/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20170827201616/http://dnd.wizards.com/articles/features/traitors-mill) |
 | FTR-086 | [Рогатый Череп](results/FTR-086/report.md) | опубликован | 1 | [не открыта](http://web.archive.org/web/20160610122907/http://dnd.wizards.com:80/articles/features/horned-skull) |
 | FTR-087 | [Глаза дракона, часть 1](results/FTR-087/report.md) | дубль | 0 | [не открыта](http://web.archive.org/web/20170519043546/http://dnd.wizards.com/articles/features/eyes-dragon-part-1) |
 | FTR-088 | [Глаза дракона, часть 2](results/FTR-088/report.md) | дубль | 0 | [не открыта](http://web.archive.org/web/20170519043619/http://dnd.wizards.com/articles/features/eyes-dragon-part-2) |
@@ -115,24 +115,8 @@
 | FTR-101 | [Новомодные проклятия Королевств](results/FTR-101/report.md) | опубликован | 1 | [не открыта](https://web.archive.org/web/20161012042410/http://dnd.wizards.com:80/articles/features/newly-fashionable-curses-realms) |
 | FTR-102 | [Многоликий Мэншун](results/FTR-102/report.md) | опубликован | 2 | [не открыта](https://web.archive.org/web/20161228105728/http://dnd.wizards.com:80/articles/features/manshoon-manyfaced) |
 
-## Итог после повторных проверок
+## Итог
 
-14 декабря 2026 года. [Итоговая сверка](results/reviews/final.md) охватывает все 327 страниц и 102 выпуска, включая оба варианта каждого из FTR-066 и FTR-068. На 92 опубликованных MDX приходятся 52 иллюстрации и 46 обложек. Проверены все четыре этапа регистрации и отдельный подбор терминов для каждой статьи, 11 тестов навигации и подборок. Все 102 названия и 4151 значение учтены в глоссарии. В индивидуальных отчётах указаны редакторские решения, в том числе места, где технические подробности обобщены.
+[Итоговая сверка](results/reviews/final.md) подтвердила 102/102 обработанных выпуска. Опубликовано 95 новых переводов и проверено 7 прежних. Блокировок нет. В цикл перенесены 55 иллюстраций и 49 обложек. Полный текст FTR-059, FTR-079 и FTR-085 зарегистрирован после независимой проверки. Из 102 адресов источников по сети подтверждены три PDF Candlekeep, для остальных основой служат локальные PDF и точные ссылки из очереди.
 
-Семь прежних переводов подтверждены по содержанию. FTR-007 и FTR-090–092 включены в оглавление вместе с новыми публикациями. FTR-087–089 остаются в собственной серии. Всего 99 доступных в репозитории выпусков. У трёх оставшихся есть сокращённые черновики, к которым отдельно подготовлены 3 иллюстрации и 3 обложки. Они не входят в число публикаций. Повторно проверены все три. Для регистрации необходим полный текст.
-
-| Выпуск | Черновик | Что осталось сокращённым |
-| --- | --- | --- |
-| [FTR-059](results/FTR-059/report.md) | [Карта Таэлона Моргира](results/FTR-059/draft.mdx) | Изготовление и обслуживание оружия в последнем примере |
-| [FTR-079](results/FTR-079/report.md) | [Бесподобный клинок Пранчэрла](results/FTR-079/draft.mdx) | Устройство, сокрытие и применение оружия |
-| [FTR-085](results/FTR-085/report.md) | [Мельница предателей](results/FTR-085/draft.mdx) | Оружейная мастерская и боевые сцены |
-
-Адреса выпусков FTR-034, FTR-042 и FTR-046 на Candlekeep подтверждены по SHA-256. У 99 адресов Wayback проверка по сети не удалась. Основными источниками послужили локальные PDF. Для [FTR-021](results/FTR-021/report.md) не удалось опознать отсутствующий в PDF объект. В [FTR-045](results/FTR-045/report.md) конец совпадает с доступной второй копией. Проверка очереди не выявила ошибок, новых PDF, пропущенных сверок или незавершённых операций. Из-за трёх блокировок итоговый флаг `complete` остаётся `false`.
-
-Публикация означает добавление в репозиторий. Сборка и выкладка сайта в задачу не входили.
-
-## Предыдущие этапы
-
-- [Первая сотня](../translation-100/report.md) — 100 новых публикаций, 0 дублей и 0 блокировок.
-- [Эд Гринвуд](../greenwood-translation/report.md) — 172 новые публикации, 2 дубля и 0 блокировок.
-- Всего за три этапа рассмотрено 376 записей, опубликовано 364 новых перевода, подтверждено 9 дублей, отложено 3 статьи.
+Предыдущие этапы — [100 статей](../translation-100/report.md), [174 материала Эда Гринвуда](../greenwood-translation/report.md). За три этапа рассмотрено 376 записей, опубликовано 367 новых переводов, выявлено 9 дублей. Сборка и выкладка сайта не запускались.
