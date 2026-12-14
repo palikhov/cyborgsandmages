@@ -1,14 +1,14 @@
 # WP-037 · Мулмастер. Восстановление Города Опасностей
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5034](https://cyborgsandmages.wordpress.com/2018/04/01/the-city-of-danger-reconstruction/) от 2018-04-01T12:08:44+03:00. SHA-256 HTML проверен.
 - [WordPress №979](https://adventurersleague.wordpress.com/2018/04/01/the-city-of-danger-reconstruction/) от 2018-04-01T12:08:44+03:00. SHA-256 HTML проверен.
 - [The City of Danger: Reconstruction — Danger at Every Turn, After the Devastation](https://adventurersleague.wordpress.com/2018/04/01/the-city-of-danger-reconstruction) — Alan Patrick.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger) · src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger) · src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx
 - Категория forgotten-realms. Автор — Alan Patrick. Перевод — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, D&D 5e, Adventurers League, Забытые Королевства, Мулмастер, Город, Карты, Культы и религия, Красные Волшебники Тэя, Зентарим.
-- Дата в MDX 2026-12-14T17:12:36+02:00. Обложка — ~assets/covers/mulmaster-rebuilding-the-city-of-danger.png.
+- Дата в MDX 2026-12-14T18:46:19+02:00. Обложка — ~assets/covers/mulmaster-rebuilding-the-city-of-danger.png.
 
 ## Сверка
 
@@ -20,9 +20,9 @@
 - **Оформление** — Уровни ##–####, отдельная цитата, ключ и пояснение к карте, примечание об обеих ценах. Визуально проверена карта в цвете и отдельно № 15. Таблиц нет.
 - **Атрибуты** — Выходные данные по с. 1 книги. Автор, редакторы, команда и администраторы приведены, автор карты отдельно не указан. Новый перевод, дата, префикс, описание и обложка соответствуют схеме.
 - **Теги** — Материал Лиги для D&D 5e. Помимо города, карты и религии раскрыты роль Красных Волшебников и деятельность Зентарима. Категория сеттинга, без тега автора.
-- **Ссылки и приложения** — Архивы, кросспост и старый домен сверены. Оба Wikia перешли на Fandom, конечные страницы и DMsGuild отвечают 403 на автоматическую проверку, ссылки оставлены. Aerie Wiki отвечает 200. Четыре URL в плане внешних ссылок. Проверены местные ссылки на Флан, Лунное море, Плащей, ранний рассказ и карту. PDF как вложение к посту отсутствует. Добавлена отсылка к Эдикту в WP-039 и продолжению в WP-038. При интеграции отложить эти ссылки до появления целей.
+- **Ссылки и приложения** — Архивы, кросспост и старый домен сверены. Оба Wikia перешли на Fandom, конечные страницы и DMsGuild отвечают 403 на автоматическую проверку, ссылки оставлены. Aerie Wiki отвечает 200. Четыре URL в плане внешних ссылок. Проверены местные ссылки на Флан, Лунное море, Плащей, ранний рассказ и карту. PDF как вложение к посту отсутствует. Добавлена отсылка к Эдикту в WP-039 и продолжению в WP-038. При интеграции отложить эти ссылки до появления целей. В основном дереве восстановлены ссылки на WP-038, WP-039. Цели проверены, повторены terms one, validate, preview, gate, apply, check и verify live.
 - **Иллюстрации** — Проверены теги двух экземпляров и обложка второй записи. Загружен полноразмерный PNG 6000 × 3664, версия v1.02 post-Devastation. С локальным файлом того же выпуска отличается упаковка, все пиксели RGB одинаковы. Карта проверена визуально. Легенда и масштаб на русском.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. Все проверки повторены после правки. Протоколы в revision-1. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет. До появления адресатов отложены ссылки на WP-038, WP-039.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 4. Внутренних замен — 0. Старые статьи с заменами — нет.

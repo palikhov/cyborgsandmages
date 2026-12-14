@@ -1,13 +1,13 @@
 # WP-036 · Врата Балдура в «Путеводителе Воло по Побережью Мечей»
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5233](https://cyborgsandmages.wordpress.com/2019/06/09/baldurs-gate-in-volo-guide-to-sword-coast/) от 2019-06-09T04:06:34+03:00. SHA-256 HTML проверен.
 - [Volo’s Guide to the Sword Coast — The Coast, Baldur’s Gate](https://cyborgsandmages.wordpress.com/2019/06/09/baldurs-gate-in-volo-guide-to-sword-coast) — Ed Greenwood.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-in-volos-guide-to-the-sword-coast) · src/content/posts/forgotten-realms/baldurs-gate-in-volos-guide-to-the-sword-coast.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/baldurs-gate-in-volos-guide-to-the-sword-coast) · src/content/posts/forgotten-realms/baldurs-gate-in-volos-guide-to-the-sword-coast.mdx
 - Категория forgotten-realms. Автор — Ed Greenwood. Перевод — Авторство перевода утеряно. Доперевод с английского — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, AD&D и BECMI, Забытые Королевства, Врата Балдура, Город, Карты, Деньги и цены, Торговля и ремесло, Культура и обычаи, Гонд.
-- Дата в MDX 2026-12-14T17:05:39+02:00. Обложка — ~assets/covers/baldurs-gate-in-volos-guide-to-the-sword-coast.png.
+- Дата в MDX 2026-12-14T18:46:08+02:00. Обложка — ~assets/covers/baldurs-gate-in-volos-guide-to-the-sword-coast.png.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — AD&D 2-й редакции, цены и торговля, обычаи, город и его карты. Гонд раскрыт в разделе о Зале чудес. Без авторского тега.
 - **Ссылки и приложения** — Сверены адрес архивной записи, обратная ссылка и отсылка к более поздним Вратам в WP-032. Нет приложений и выделенного URL раздела книги. В плане только реестр перевода.
 - **Иллюстрации** — Ни одной картинки в выгрузке. Из локального PDF извлечены все 11 содержательных иллюстраций к выбранным главам, включая две карты, рецепт, вывеску и портрет. Просмотрены все, обложка со с. 23. На плане с. 12 мелкие цифры частично сливаются с силуэтами зданий, о чём читатель предупреждён. Ключ дан целиком по с. 13. Служебные украшения исключены.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -41,3 +41,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

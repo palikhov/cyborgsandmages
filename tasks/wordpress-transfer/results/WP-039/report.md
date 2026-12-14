@@ -1,14 +1,14 @@
 # WP-039 · Эдикт о запрете магии в Мулмастере
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5038](https://cyborgsandmages.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster/) от 2018-04-01T11:56:17+03:00. SHA-256 HTML проверен.
 - [WordPress №962](https://adventurersleague.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster/) от 2018-04-01T11:56:17+03:00. SHA-256 HTML проверен.
 - [The Arcane Edict in Mulmaster](https://adventurersleague.wordpress.com/2018/04/01/the-arcane-edict-in-mulmaster) — D&D Adventurers League.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/the-arcane-edict-in-mulmaster) · src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/the-arcane-edict-in-mulmaster) · src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx
 - Категория forgotten-realms. Автор — D&D Adventurers League. Перевод — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, D&D 5e, Adventurers League, Забытые Королевства, Мулмастер, Советы Мастеру, Решения Мастера, Организованная игра, Социальные взаимодействия.
-- Дата в MDX 2026-12-14T17:26:00+02:00. Обложка — нет.
+- Дата в MDX 2026-12-14T18:46:48+02:00. Обложка — нет.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — Материал Лиги второго сезона D&D 5e о проведении игры в Мулмастере. Рекомендации и решения Мастера, организованная игра, общение. Без авторского тега.
 - **Ссылки и приложения** — Ссылки на правила Братства и описание Мулмастера ведут к опубликованным материалам. В конце те же три адреса, что в WP-037, без повторного скачивания (Wikiа перенаправляют на Fandom, конечные 403, Aerie 200). Новых внешних ссылок в плане нет, обновлены связи с этой страницей. Проверены реестры по старым URL, публикациям, снимку и ссылкам двух архивов.
 - **Иллюстрации** — Обе выгрузки и текстовое воспроизведение не содержат рисунков, схем и приложений к этой статье. Обложки в архивах нет.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -31,3 +31,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

@@ -1,13 +1,13 @@
 # WP-044 · Заметки о рационах: сколько ест авантюрист?
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №3934](https://cyborgsandmages.wordpress.com/2022/06/24/%d0%97%d0%b0%d0%bc%d0%b5%d1%82%d0%ba%d0%b8-%d0%be-%d1%80%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%b0%d1%85-%d1%81%d0%ba%d0%be%d0%bb%d1%8c%d0%ba%d0%be-%d0%b5%d1%81%d1%82-%d0%b0%d0%b2%d0%b0%d0%bd%d1%82%d1%8e/) от 2022-06-24T09:33:14+03:00. SHA-256 HTML проверен.
 - [Заметки о рационах: сколько ест авантюрист?](https://vk.com/@sgschateau-zametki-o-racionah-skolko-est-avanturist) — Senexal Goderic.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/articles/how-much-does-an-adventurer-eat) · src/content/posts/articles/how-much-does-an-adventurer-eat.mdx
+- [Адрес](https://cyborgsandmages.com/posts/articles/how-much-does-an-adventurer-eat) · src/content/posts/articles/how-much-does-an-adventurer-eat.mdx
 - Категория articles. Автор — Senexal Goderic. Перевод — не требуется.
 - Теги — D&D 5e, Выживание, Снаряжение, Исторические реалии, Правила, Путешествия.
-- Дата в MDX 2026-12-14T17:59:43+02:00. Обложка — ~assets/covers/how-much-does-an-adventurer-eat.jpg.
+- Дата в MDX 2026-12-14T18:48:11+02:00. Обложка — ~assets/covers/how-much-does-an-adventurer-eat.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Русская авторская статья, D&D 5e редакции 2014 года. Шесть тегов по темам путешествий, выживания, снаряжения, истории и правил.
 - **Ссылки и приложения** — Исходная ссылка проверена и вынесена наверх. Для редакционных примечаний сверены [глава об угрозах в пути](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/adventuring) и [вес походного рациона](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/equipment). В статье нет приложений и других URL, библиография сохранена, записи реестров не нужны.
 - **Иллюстрации** — В WP четыре PNG с ответом 404. VK отдал наибольшие варианты 1370 × 614, 1600 × 900, 990 × 432 и 1301 × 443. Визуально сверены правила, портрет, документ и таблица. Картинка застолья из og:image 1280 × 752 только на обложке.
-- **Технические проверки** — Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.
+- **Технические проверки** — Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройден verify live без регистрации перевода.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|

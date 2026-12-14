@@ -1,14 +1,14 @@
 # WP-042 · Тэйское возрождение
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5515](https://cyborgsandmages.wordpress.com/2018/04/23/thayan-resurrection-eng/) от 2018-04-23T01:53:46+03:00. SHA-256 HTML проверен.
 - [WordPress №1040](https://adventurersleague.wordpress.com/2018/04/23/thayan-resurrection-eng/) от 2018-04-23T01:53:46+03:00. SHA-256 HTML проверен.
 - [Forgotten Realms Archetypes II: Champions of Mystery — Thayan Resurrection](https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/211385-sample.pdf) — Jeremy Forbing with David Pakirdjian.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/thayan-resurrection) · src/content/posts/forgotten-realms/thayan-resurrection.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/thayan-resurrection) · src/content/posts/forgotten-realms/thayan-resurrection.mdx
 - Категория forgotten-realms. Автор — Jeremy Forbing with David Pakirdjian. Перевод — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, D&D 5e, Забытые Королевства, Тэй, Красные Волшебники Тэя, Сзасс Тэм, Организации, История сеттингов, Политика и власть, Нежить.
-- Дата в MDX 2026-12-14T17:51:54+02:00. Обложка — ~assets/covers/thayan-resurrection.jpg.
+- Дата в MDX 2026-12-14T18:47:58+02:00. Обложка — ~assets/covers/thayan-resurrection.jpg.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — D&D 5e, Тэй и его магократия, организация и Сзасс Тэм подробно раскрыты. Не присвоен тег Лиги по домену репоста. Не добавлены теги за перечисление фракций.
 - **Ссылки и приложения** — PDF издателя включает все нужные страницы и служит оригиналом, это не отдельное приложение. Реестры и старые адреса проверены. Выбрана связанная публикация о Красных Волшебниках. WP сверены локально, сетевой поиск использован для атрибуции.
 - **Иллюстрации** — В WP картинок нет. В первоисточнике над началом раздела расположена крепость на вулкане, с. 13. Сверена визуально с полным оригиналом, извлечён JPEG 1731 × 1164, он же обложка. Иллюстрация на с. 162 иной книги с другой обрезкой не использована.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -32,3 +32,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

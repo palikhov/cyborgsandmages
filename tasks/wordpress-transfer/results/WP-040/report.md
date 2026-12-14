@@ -1,14 +1,14 @@
 # WP-040 · Мулмастер и восток Лунного моря в 1300-х годах ЛД
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5036](https://cyborgsandmages.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr/) от 2018-04-01T12:01:31+03:00. SHA-256 HTML проверен.
 - [WordPress №967](https://adventurersleague.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr/) от 2018-04-01T12:01:31+03:00. SHA-256 HTML проверен.
 - [Mysteries of the Moonsea — Mulmaster and the East (13xx DR)](https://adventurersleague.wordpress.com/2018/04/01/mulmaster-and-the-east-13xx-dr) — Darrin Drader.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-and-the-east) · src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/mulmaster-and-the-east) · src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx
 - Категория forgotten-realms. Автор — Darrin Drader. Перевод — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, D&D 3.x, Забытые Королевства, Лунное море, Мулмастер, Город, Карты, Кампания, Советы Мастеру, Политика и власть.
-- Дата в MDX 2026-12-14T17:35:48+02:00. Обложка — ~assets/covers/mulmaster-and-the-east.png.
+- Дата в MDX 2026-12-14T18:47:37+02:00. Обложка — ~assets/covers/mulmaster-and-the-east.png.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — D&D 3.x для 3.5. Город и регион раскрыты и в тексте, и на картах. Советы по кампании и политические интриги занимают второй раздел. Десять канонических тегов.
 - **Ссылки и приложения** — Архивные URL и книга проверены по реестрам. Ссылки на три энциклопедии общие с WP-037. Wikia ведёт на Fandom с ответом 403, Aerie доступна. Проверена цель ссылки на WP-037. Приложений нет.
 - **Иллюстрации** — В WP две карты, получены JPEG с проверкой размеров. Вместо уменьшенного плана взят оригинал 1007 × 600, с. 93, он же обложка. Цветной фрагмент карты дорог 361 × 477 из WP чётче соответствующей части полного листа. Возвращена книжная панорама Рона Лемена, с. 89. Для обеих карт даны русские легенды.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -35,3 +35,5 @@
 **План в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — external-links.md, translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

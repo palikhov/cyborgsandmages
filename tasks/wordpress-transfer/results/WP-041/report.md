@@ -1,14 +1,14 @@
 # WP-041 · Хиллсфар после Ярости демонов
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №5418](https://cyborgsandmages.wordpress.com/2018/08/18/tekushhee-sostoyanie-hillsfara/) от 2018-08-18T18:20:57+03:00. SHA-256 HTML проверен.
 - [WordPress №2017](https://adventurersleague.wordpress.com/2018/08/18/%d1%82%d0%b5%d0%ba%d1%83%d1%89%d0%b5%d0%b5-%d1%81%d0%be%d1%81%d1%82%d0%be%d1%8f%d0%bd%d0%b8%d0%b5-%d1%85%d0%b8%d0%bb%d0%bb%d1%81%d1%84%d0%b0%d1%80%d0%b0/) от 2018-08-18T18:20:57+03:00. SHA-256 HTML проверен.
 - [Lost Tales of Myth Drannor — The Current State of Hillsfar](https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/247140-sample.pdf) — Greg Marks, Robert Adducci, Bill Benham, Travis Woodall, Claire Hoffman, Alan Patrick.
-- [Планируемый адрес](https://cyborgsandmages.com/posts/forgotten-realms/the-current-state-of-hillsfar) · src/content/posts/forgotten-realms/the-current-state-of-hillsfar.mdx
+- [Адрес](https://cyborgsandmages.com/posts/forgotten-realms/the-current-state-of-hillsfar) · src/content/posts/forgotten-realms/the-current-state-of-hillsfar.mdx
 - Категория forgotten-realms. Автор — Greg Marks, Robert Adducci, Bill Benham, Travis Woodall, Claire Hoffman, Alan Patrick. Перевод — Авторство перевода утеряно. Доперевод перечня святилищ и врезки — Codex по инструкциям Антона "Palant" Палихова.
 - Теги — Перевод, D&D 5e, Adventurers League, Забытые Королевства, Лунное море, Хиллсфар, Город, История сеттингов, Политика и власть, Культы и религия.
-- Дата в MDX 2026-12-14T17:42:20+02:00. Обложка — ~assets/covers/the-current-state-of-hillsfar.png.
+- Дата в MDX 2026-12-14T18:47:48+02:00. Обложка — ~assets/covers/the-current-state-of-hillsfar.png.
 
 ## Сверка
 
@@ -22,7 +22,7 @@
 - **Теги** — Хиллсфар раскрыт в деталях. D&D 5e, события после третьего сезона Лиги. История сеттингов, управление и религия обоснованы разделами, единичные упоминания фракций отдельных тегов не получили.
 - **Ссылки и приложения** — Исправлена ссылка из WordPress от 20.03.2018 на существующий hillsfar.mdx, городской очерк сверён по содержанию. Указана исходная русская запись, исключена из очереди внешних ссылок как этот же перевод. Издательский PDF — источник главы, самостоятельных приложений нет. Страницы WP повторно не загружались.
 - **Иллюстрации** — У обеих копий в теле ноль рисунков. У второй в featured_image карта Лунного моря 5239 × 3936, получена через загрузчик и визуально сверена, вынесена также в текст с русскими обозначениями. В книге только декоративный фон с деревом.
-- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет.
+- **Технические проверки** — Проверены select, terms one, verify stage до и после регистрации. validate, preview, apply и check прошли с sourceChecked. Остаточных замен и ошибок нет. Предупреждений нет. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройдены terms one, validate, preview, gate, apply, check и verify live. sourceChecked подтверждён, предупреждений и остаточных замен нет.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|
@@ -33,3 +33,5 @@
 **План в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
 
 **Регистрация в копии** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.
+
+**Регистрация в основном дереве** — translated-articles.md. Новых URL в external-links.md — 0. Внутренних замен — 0. Старые статьи с заменами — нет.

@@ -1,13 +1,13 @@
 # WP-046 · Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов
 
-Состояние **ready**. 
+Состояние **done**. 
 
 - [WordPress №4934](https://cyborgsandmages.wordpress.com/2019/05/17/kak-sozdat-i-otygrat-zhivogo-i-zapomi/) от 2019-05-17T14:05:44+03:00. SHA-256 HTML проверен.
 - [Как создать и отыграть живого и запоминающегося персонажа: 10 непсихологических принципов](https://pikabu.ru/story/kak_sozdat_i_otyigrat_zhivogo_i_zapominayushchegosya_personazha_10_nepsikhologicheskikh_printsipov_6706350) — Ниэль Ноябрёва (Rahsy).
-- [Планируемый адрес](https://cyborgsandmages.com/posts/articles/ten-principles-for-memorable-characters) · src/content/posts/articles/ten-principles-for-memorable-characters.mdx
+- [Адрес](https://cyborgsandmages.com/posts/articles/ten-principles-for-memorable-characters) · src/content/posts/articles/ten-principles-for-memorable-characters.mdx
 - Категория articles. Автор — Ниэль Ноябрёва (Rahsy). Перевод — не требуется.
 - Теги — Советы игроку, Создание персонажа, Отыгрыш, Предыстории персонажей.
-- Дата в MDX 2026-12-14T18:12:56+02:00. Обложка — ~assets/covers/ten-principles-for-memorable-characters.jpg.
+- Дата в MDX 2026-12-14T18:48:13+02:00. Обложка — ~assets/covers/ten-principles-for-memorable-characters.jpg.
 
 ## Сверка
 
@@ -21,7 +21,7 @@
 - **Теги** — Четыре тега об игре за персонажа, его создании и предыстории. Примеры из разных систем, единственная система не выделена.
 - **Ссылки и приложения** — Авторский оригинал открывается. Ссылка на выпуск дана отдельно. Обратная ссылка WordPress служебная. Самостоятельная статья, без приложений и цикла. Реестры перевода не меняются.
 - **Иллюстрации** — В WordPress нет картинок. На «Пикабу» заставка 869×490 доступна как JPEG без уменьшения, сохранена также обложкой. Сверены все страницы журнала, заставка совпадает, четыре другие работы извлечены из PDF с учётом масок. Фон страниц исключён. Проверены пять иллюстраций и обложка.
-- **Технические проверки** — Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась.
+- **Технические проверки** — Подбор терминов и verify stage пройдены. В реестры переводов запись не вносилась. В основном дереве проверены свежие публикации и черновики, реестры и опись. Пройден verify live без регистрации перевода.
 
 | Место | Источник | Локальный путь или исключение |
 |---|---|---|

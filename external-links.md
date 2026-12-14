@@ -1844,7 +1844,9 @@
 
 ## <http://wiki.aerie.ru/wiki/%D0%9C%D1%83%D0%BB%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80>
 
+- `src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
+- `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
 
 ## <http://wizards.com/dnd/Article.aspx?x=dnd/4ll/20140428>
 
@@ -4065,7 +4067,9 @@
 
 ## <https://adventurersleague.wikia.com/wiki/Mulmaster>
 
+- `src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
+- `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
 
 ## <https://aeonsnaugauries.blogspot.com/2010/11/splintering-shields-by-material.html>
 
@@ -5907,7 +5911,9 @@
 
 ## <https://forgottenrealms.wikia.com/wiki/Mulmaster>
 
+- `src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
+- `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
 
 ## <https://forlornencystment.blogspot.com/2024/01/character-progression-and-tiers-of-play.html>
 
@@ -12793,6 +12799,7 @@
 
 ## <https://www.dmsguild.com/product/202483/City-Guide-Mulmaster>
 
+- `src/content/posts/forgotten-realms/mulmaster-personalities-and-adventures.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 
 ## <https://www.dmsguild.com/product/240322/Rats-of-Waterdeep?affiliate_id=301495>
