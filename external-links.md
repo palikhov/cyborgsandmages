@@ -74,6 +74,10 @@
 - `src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx`
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://archive.wizards.com/dnd/Product.aspx?x=dnd/products/dndacc/398880000>
+
+- `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
+
 ## <http://arsludi.lamemage.com/index.php/94/west-marches-running-your-own>
 
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
@@ -664,6 +668,10 @@
 ## <http://en.wikipedia.org/wiki/Split-brain>
 
 - `src/content/posts/translations/goblinpunch-false-hydra.mdx`
+
+## <http://en.wikipedia.org/wiki/The_Wood_Beyond_the_World>
+
+- `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
 
 ## <http://en.wiktionary.org/wiki/moot_point>
 

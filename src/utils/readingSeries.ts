@@ -11,6 +11,15 @@ export type SeriesDefinition = {
 
 export const readingSeries: SeriesDefinition[] = [
 	{
+		name: "Как ковались Королевства",
+		unnumbered: true,
+		chapters: [
+			"forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists",
+			"forgotten-realms/forging-the-realms-ham-acting-across-a-table",
+			"forgotten-realms/forging-the-realms-just-a-typical-night-in-an-inn"
+		]
+	},
+	{
 		name: "Создание магических предметов",
 		chapters: [
 			"articles/about-permanency-spell-and-crafting-magic-items",
