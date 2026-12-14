@@ -1,6 +1,6 @@
 # Переводы Эда Гринвуда
 
-Из 174 материалов опубликовано в репозитории 131. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 41.
+Из 174 материалов опубликовано в репозитории 133. Дубли — 2, блокировки — 0, в работе — 0, ждут перевода — 39.
 
 ## Сверки
 
@@ -158,6 +158,8 @@
 | 131 | [107205199](results/107205199/report.md) | [Сияющая жемчужина. Что творится в Бердуске в 1499 ЛД?](../../src/content/posts/forgotten-realms/ed-greenwood-jewel-gleaming-bright-whats-afoot-in-the-city-of-berdusk-in-1499-dr.mdx) |
 | 132 | [107906470](results/107906470/report.md) | [Долой деревянную ногу! Отт Стилтоз и протезы жрецов Гонда](../../src/content/posts/forgotten-realms/ed-greenwood-pegleg-no-more-of-ott-steeltoes-and-gondan-prosthetics.mdx) |
 | 133 | [108837129](results/108837129/report.md) | [Гербы, что бросаются в глаза. Геральдика Сембии в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-bold-blazons-to-strike-the-eye-the-heraldry-of-sembia-in-1499-dr.mdx) |
+| 134 | [109152064](results/109152064/report.md) | [Лорды Вотердипа в 1499 ЛД](../../src/content/posts/forgotten-realms/ed-greenwood-the-lords-of-waterdeep-in-1499-dr.mdx) |
+| 135 | [109153237](results/109153237/report.md) | [«Хочу, чтобы вы сделали это для меня». Покровительство в Королевствах](../../src/content/posts/forgotten-realms/ed-greenwood-patronage-in-the-realms.mdx) |
 
 ## Дубли
 
