@@ -3,13 +3,15 @@
     "state": "blocked",
     "title": "Голод: Кампейн с гноллами от первого до двадцатого уровня",
     "verifiedArchiveCopies": 1,
-    "note": "Текст Майка Ши найден на Sly Flourish, сверено содержание и подтверждена подпись Дмитрия Нелюбова в архиве. Прямая загрузка оригинального рисунка не прошла из-за DNS. Два изображения архивной версии ещё нужно сопоставить с оригиналом и локализовать."
+    "note": "Текст Майка Ши найден на Sly Flourish, сверено содержание и подтверждена подпись Дмитрия Нелюбова в архиве. Прямая загрузка оригинального рисунка не прошла из-за DNS. Два изображения архивной версии ещё нужно сопоставить с оригиналом и локализовать.",
+    "archiveMediaUrls": 2
   },
   "WP-052": {
     "state": "working",
     "title": "Ретмар, крысиная дыра Шаара",
     "verifiedArchiveCopies": 1,
-    "note": "Подтверждён оригинал на EN World. Для основной части доступна англоязычная копия в World Anvil, для вступления и концовки — полный итальянский перевод. Независимая сверка выявила ошибку с расой членов совета и пропуски в описании Ретмара. Нужны правки текста и локализация карты."
+    "note": "Подтверждён оригинал на EN World. Для основной части доступна англоязычная копия в World Anvil, для вступления и концовки — полный итальянский перевод. Независимая сверка выявила ошибку с расой членов совета и пропуски в описании Ретмара. Нужны правки текста и локализация карты.",
+    "archiveMediaUrls": 1
   },
   "WP-053": {
     "state": "working",
@@ -18,10 +20,18 @@
     "note": "Подтверждён канонический адрес на EN World. В современном итальянском переводе есть карта Шаара, отсутствующая в русском архиве. Выявлены смысловые расхождения. Нужен английский текст для проверки спорных деталей."
   },
   "WP-054": {
-    "state": "working",
+    "state": "done",
     "title": "Создание и ведение кампании по Королевствам",
     "verifiedArchiveCopies": 1,
-    "note": "Подтверждены оригинал на EN World и архивная подпись переводчика Станислава Иванова. Нужна полная сверка текста."
+    "note": "Эд Гринвуд, перевод Станислава Иванова. Английский текст на EN World не открылся. Сверено с архивом и [итальянской версией](https://www.dragonslair.it/index.html/articles/mettere-in-piedi-una-campagna-nei-reami-r1416/). Восстановлено «вдвое». В финале сохранён смысл Иванова. Карта встречается лишь в итальянской версии. Реестры и терминология проверены.",
+    "article": "src/content/posts/forgotten-realms/getting-a-realms-campaign-up-and-running.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "2050f1008ddd729f524cd85cc9114823f663a61be2a8316e026c0af73cfd6a1a"
   },
   "WP-055": {
     "state": "archive-checked",
@@ -33,13 +43,15 @@
     "state": "archive-checked",
     "title": "Джек Вэнс и D&D",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 4
   },
   "WP-057": {
     "state": "archive-checked",
     "title": "Автоматический мастер подземелий",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 8
   },
   "WP-058": {
     "state": "done",
@@ -50,13 +62,19 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "ac35355838f9b93e786271136fabbbe7e6708aa9eaaedf3d545cd428b3102b8f"
+    "fileSha256": "ac35355838f9b93e786271136fabbbe7e6708aa9eaaedf3d545cd428b3102b8f",
+    "archiveMediaUrls": 2
   },
   "WP-059": {
-    "state": "working",
+    "state": "done",
     "title": "Самое время для случайного столкновения",
     "verifiedArchiveCopies": 1,
-    "note": "Первоисточник подтверждён. В самом источнике второй пример называет 5–5 чётным дублем, а бросок бегства указан как 1d20 в тексте и 2d10 в таблице с порогами до 23. Правила нужно сверить до переноса."
+    "note": "Александр Фролов. Сверено со Stormtower, проверены обе таблицы. В примере чётного дубля исправлено 5 + 5 на 4 + 4. Расхождение к20 и 2к10 и отсутствие группы из четырёх человек в таблице отмечены в статье.",
+    "article": "src/content/posts/articles/time-for-a-random-encounter.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "465cd3a7326a252323dea5672128bf58b9fda4b23fb5dafebbcf2f5435366494"
   },
   "WP-060": {
     "state": "archive-checked",
@@ -68,7 +86,8 @@
     "state": "archive-checked",
     "title": "Лояльность",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 12
   },
   "WP-062": {
     "state": "archive-checked",
@@ -83,16 +102,25 @@
     "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
   },
   "WP-064": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Единственно верного способа делать проверки на Восприятие не существует. Но вот вам инструментарий",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Дэвид Хартлейдж, перевод Станислава Иванова. Исправлены чужая дата и ссылка в архиве. Сверены примеры и варианты бросков по DMDavid от 07.12.2021. Два перевода связаны внутренними ссылками.",
+    "article": "src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "fa7e41cb6591f56cd3cc20fa31905cc904fc000312dfafe7aa1ea82a857e03e6"
   },
   "WP-065": {
     "state": "archive-checked",
     "title": "Давайте разделимся!",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 3
   },
   "WP-066": {
     "state": "working",
@@ -104,67 +132,82 @@
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 2. Общие понятия.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 6
   },
   "WP-068": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 3. Общие понятия.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-069": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 4. Общие понятия.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-070": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 5. Многоликое зло.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 2
   },
   "WP-071": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 6. PC & NPC тоже Личности.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-072": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 7. Причудливые PC & NPC",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-073": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 8. PC & NPC в прошлом.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-074": {
     "state": "archive-checked",
     "title": "Как написать приключение. Часть 9. Всё и сразу.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 2
   },
   "WP-075": {
     "state": "archive-checked",
     "title": "Пишем приключения — руководство от Криса Перкинса и Грега Билсланда",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-076": {
     "state": "archive-checked",
     "title": "Что ещё за «Мегаподземелья»?",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 3
   },
   "WP-077": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Пиратские кодексы в основе сеттинга",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Михаил Лапиков. Все 63 абзаца и заголовка сверены с Dicelords. Исправлена атрибуция байки о Коллингвуде, убрана спорная деталь о возрасте Чжэн И Сао. Сохранены авторская интонация и примеры выплат.",
+    "article": "src/content/posts/articles/pirate-codes-as-a-setting.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "c627c85869f81a4623806fe31273e57b951858385e4307a3fcd39315191719c3"
   },
   "WP-078": {
     "state": "archive-checked",
@@ -176,19 +219,27 @@
     "state": "archive-checked",
     "title": "Пропущенная нулевая сессия",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-080": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Опросник для игроков для написания предыстории",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Алексей (Hellfell). Сохранены вопросы и история Кастора. Обе версии анкеты Лиги проверены по тексту местных PDF. Ссылка на Dragon № 422 сохранена, загрузить выпуск не удалось.",
+    "archiveMediaUrls": 3,
+    "article": "src/content/posts/articles/character-background-questionnaire.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "d2ef31af212a770e3629e787e02b28f36050a4418157f4215a5a56cc737c3643"
   },
   "WP-081": {
     "state": "archive-checked",
     "title": "Дальняя сторона стола: Смерть за игровым столом – как подготовиться к ней?",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 4
   },
   "WP-082": {
     "state": "archive-checked",
@@ -208,46 +259,74 @@
     "fileSha256": "51a723689c76cd467672d0ec19af035b85dfafe9b22dc34bee5d7934ff1a610e"
   },
   "WP-084": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Две истории — лучше, чем одна?",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Крэйг Дедрик. Все шесть разделов сверены с Gnome Stew. Восстановлены смысл переходов между эпохами и три варианта финала. Личная подпись переводчика отсутствует.",
+    "article": "src/content/posts/translations/gnomestew-are-two-stories-better-than-one.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "d3f3a5d8fcb2323f78822f623e6b75e39fc56428783b81f08baa53f38107d575"
   },
   "WP-085": {
     "state": "archive-checked",
     "title": "Сталкиваясь с непобедимыми врагами",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-086": {
     "state": "archive-checked",
     "title": "Fate зоны в D&D 5e",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 2
   },
   "WP-087": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Создание боевых сцен для первого уровня",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Майкл Ши, перевод Станислава Иванова. По Sly Flourish восстановлен пропущенный раздел «Подмога». Проверены числа и ПО. Для иллюстрации и обложки использована локальная работа Ларри Элмора с водяным знаком, осмотрена визуально. В двух старых статьях вручную заменены три ссылки.",
+    "article": "src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "0d98e04769054853077e3fbebe07e78088d7fbe492fdacc124453cfbc700bfb8"
   },
   "WP-088": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как бросить вызов персонажам высокого уровня, не сломав Мастера Подземелий",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Дэвид Хартлейдж. В архиве нет подписи переводчика. Проверены четыре варианта усложнения боя, шесть советов Мастеру и пример Алана Патрика по оригиналу DMDavid. Восстановлены ссылки.",
+    "article": "src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "ef32485a2c18cfd0f99bb836677709563f44b40ef5c278da556b89b6782fb903"
   },
   "WP-089": {
     "state": "archive-checked",
     "title": "Как играть за иллитида-злодея: Советы и подсказки",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 3
   },
   "WP-090": {
     "state": "archive-checked",
     "title": "Как играть за красного дракона-злодея: Советы и подсказки",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 3
   },
   "WP-091": {
     "state": "archive-checked",
@@ -256,10 +335,18 @@
     "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
   },
   "WP-092": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "4 совета для случая, когда один игрок разведывает подземелье",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Дэвид Хартлейдж, перевод Станислава Иванова. Сверены весь текст и четыре совета на DMDavid. Исправлен эпизод с «Магическим глазом», возвращена ссылка о разделении отряда. В оригинале нет иллюстраций.",
+    "article": "src/content/posts/translations/dmdavid-4-tips-for-when-one-player-scouts-the-dungeon.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "993b35bdb1919fe5e8ef5863a903680c121564f24d9a882992ab95e8b62f3ec5"
   },
   "WP-093": {
     "state": "archive-checked",
@@ -271,7 +358,8 @@
     "state": "archive-checked",
     "title": "Как изменились правила простоя, оставив Книгу Игрока и Руководство Мастера позади",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-095": {
     "state": "archive-checked",
@@ -283,7 +371,8 @@
     "state": "archive-checked",
     "title": "Три причины, по которым Acquisitions Incorporated полностью изменит вашу кампанию (и время простоя)",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 6
   },
   "WP-097": {
     "state": "archive-checked",
@@ -343,25 +432,36 @@
     "state": "archive-checked",
     "title": "Истинная история о том, как Ктулху и Элрик были изъяты из Deities & Demigods",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 3
   },
   "WP-107": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Впечатления от OD&D: Масштаб игры",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Джастин Александер, перевод Dmitry Gerasimov. Три цитаты, таблица и примечания сверены. Неясная фраза о третьей редакции пояснена отдельно без домыслов о перечне правил. Обновлено оглавление «Впечатлений от OD&D».",
+    "article": "src/content/posts/translations/alexandrian-reactions-to-odd-the-scope-of-the-game.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "3c63b3a57b0d330b39de29ca5c4b905b65705c40bd2845e804c9ff605418f00b"
   },
   "WP-108": {
     "state": "archive-checked",
     "title": "Календарь в Забытых Королевствах",
     "verifiedArchiveCopies": 3,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 9
   },
   "WP-109": {
     "state": "archive-checked",
     "title": "Флора «Забытых Королевств»",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-110": {
     "state": "archive-checked",
@@ -373,7 +473,8 @@
     "state": "archive-checked",
     "title": "Стагвик",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 2
   },
   "WP-112": {
     "state": "archive-checked",
@@ -385,26 +486,34 @@
     "state": "archive-checked",
     "title": "Морндинсамман – дварфийский пантеон",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 17
   },
   "WP-114": {
     "state": "existing-draft",
     "title": "ОРГАНИЗАЦИИ ВО ФЛАНЕ",
     "verifiedArchiveCopies": 2,
     "note": "В репозитории есть черновик factions-phlan.mdx. Совпадает 94,4% уникальных семисловных фрагментов архивной записи. Требуется свести версии и закончить существующий черновик.",
-    "article": "src/content/posts/forgotten-realms/factions-phlan.mdx"
+    "article": "src/content/posts/forgotten-realms/factions-phlan.mdx",
+    "archiveMediaUrls": 2
   },
   "WP-115": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Загадочный Фаэрун: Таверна «Разрушенная башня»",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две копии обзора «D&D для всех». Отделены версии истории из двух книг. Цены статьи и путеводителя Воло сопоставлены в 11 строках. Уточнены название Братства и описание ззара.",
+    "article": "src/content/posts/forgotten-realms/neverwinter-the-fallen-tower.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "c9227f457ff6a3efff5f780c53fbe574ea9c62b8cb25d0e2670fe89815e3faa6"
   },
   "WP-116": {
     "state": "archive-checked",
     "title": "Измененные Чумой: Кто они и что с ними стало?",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 2
   },
   "WP-117": {
     "state": "existing-draft",
@@ -417,55 +526,96 @@
     "state": "archive-checked",
     "title": "Краткая история мира Торил",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 27
   },
   "WP-119": {
     "state": "archive-checked",
     "title": "Загадочный Фаэрун: Фестивали Глубоководья",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 10
   },
   "WP-120": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "ХАРТИЯ АВАНТЮРИСТОВ",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Грамота отделена от пояснений. По рабочему PDF и Cormyr (с. 61) восстановлен обрывок о Гондегале, по путеводителю Воло (с. 7) — сноска и условие для приезжих. Сверены 16 имён, 27 мест и подписи. Старый переводчик не указан. PDF открывался в сети, в статье оставлена внешняя ссылка.",
+    "article": "src/content/posts/forgotten-realms/cormyr-moon-dogs-adventuring-charter.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "7888d0867451c5a8ee1e23352d50e826d529c930607c5db2169b55dd59d66a15"
   },
   "WP-121": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Документы для группы авантюристов – творчество игроков",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две копии. По их тексту восстановлены два DOCX, что указано в статье. Оригинальные вложения недоступны. Сверены номера и текст 50 и 20 пунктов в MDX и XML, без визуальной проверки страниц.",
+    "archiveMediaUrls": 2,
+    "article": "src/content/posts/forgotten-realms/hallak-moon-dogs-statutes.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "d2935a2fdf02832b1c6d99ccb58f9ce48edde9dda5d2a884ca8794299b61cc8b"
   },
   "WP-122": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть первая",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две архивные копии, серия «D&D для всех». Проверены оглавление и переходы по циклу. Иерархия дьяволов и пополнение армий.",
+    "article": "src/content/posts/articles/mordenkainen-blood-war-1.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "c2d606280d81fbf16fbfebad48d12b433fcd178d105f77a82666de75a0a8adf1"
   },
   "WP-123": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть вторая",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две архивные копии, серия «D&D для всех». Проверены оглавление и переходы по циклу. Роль Примуса и Рубинового жезла.",
+    "article": "src/content/posts/articles/mordenkainen-blood-war-2.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "9a937bbf42bb800741b8dceefc3db2454cc887582a190761115dc59b521f122c"
   },
   "WP-124": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть третья",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две архивные копии, серия «D&D для всех». Проверены оглавление и переходы по циклу. Цена души и сделки с дьяволами. Ссылка на третью часть найдена по перепечатке.",
+    "article": "src/content/posts/articles/mordenkainen-blood-war-3.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "1d02c6dcf0b8e4b7c53cf990e582d012a27b4cced6491f681573edbc31bdeae7"
   },
   "WP-125": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть четвертая",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две архивные копии, серия «D&D для всех». Проверены оглавление и переходы по циклу. Глазья и условия договоров.",
+    "article": "src/content/posts/articles/mordenkainen-blood-war-4.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "2fc79aa255efd2947b348b9e41bbe336f661167a6fed4f7bf0a607900bf537d7"
   },
   "WP-126": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Морденкайнен по частям: Зацепки «Кровавой войны». Часть пятая",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Две архивные копии, серия «D&D для всех». Проверены оглавление и переходы по циклу. Четыре этапа вторжения и порог перехода.",
+    "article": "src/content/posts/articles/mordenkainen-blood-war-5.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "0784876047373d0f56485ab5a86abcdcaaa2be074e5a68470bdb883378c4fac9"
   },
   "WP-127": {
     "state": "archive-checked",
@@ -474,16 +624,32 @@
     "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
   },
   "WP-128": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Последняя Война в Эберроне",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Кит Бейкер. Сверены обе копии. Уточнена хронология войны, катастрофы в Сайре и Тронхолдского договора. Ссылка на выпуск D&D Beyond. С аудио построчно не сверялось.",
+    "article": "src/content/posts/translations/keith-baker-eberron-last-war.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "860b149ec09a5f5f97d96f8382d9d8565bf0fb68421b87e77879de479fb724bf"
   },
   "WP-129": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Игра за кованных: Советы от Кита Бэйкера",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Кит Бейкер. Сверены две копии и варианты кованых 2018 года. Подпись о плакатах без изображения исключена. Ссылка на выпуск D&D Beyond. С аудио построчно не сверялось.",
+    "article": "src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "25d28aa265b44e2b8fa47776166a717ef553112c2480d19fd3f2fc9cecd679e4"
   },
   "WP-130": {
     "state": "archive-checked",
@@ -507,31 +673,36 @@
     "state": "archive-checked",
     "title": "Обзор Dark Sun для OSE, Часть 1: Genre Rules",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 7
   },
   "WP-134": {
     "state": "archive-checked",
     "title": "Обзор Dark Sun для OSE, Часть 2: Dungeon Master’s Guide",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 19
   },
   "WP-135": {
     "state": "archive-checked",
     "title": "Сеттинг мира Мидгард от компании Kobold Pres",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 5
   },
   "WP-136": {
     "state": "archive-checked",
     "title": "ВОЛЬНЫЙ ГОРОД ЗОБЕК: ПРАВИТЕЛЬСТВО",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 3
   },
   "WP-137": {
     "state": "archive-checked",
     "title": "Космические путешествия в AD&D",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 2
   },
   "WP-138": {
     "state": "archive-checked",
@@ -573,13 +744,15 @@
     "state": "archive-checked",
     "title": "Гости сверху",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 5
   },
   "WP-145": {
     "state": "archive-checked",
     "title": "Гномопад (Gnome Droppings)",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
+    "archiveMediaUrls": 1
   },
   "WP-146": {
     "state": "archive-checked",

@@ -101,6 +101,7 @@
 - `Chris Harrison`
 - `Chris Kutalik`
 - `Chris Sniezak`
+- `Craig Dedrick`
 - `Connor W.`
 - `Creighton Broadhurst`
 - `Dan Cope`
@@ -149,6 +150,7 @@
 - `Joshua Macy`
 - `Katrine Wind`
 - `Keith Ammann`
+- `Keith Baker`
 - `Kelly Pawlik`
 - `Kenneth Hodges`
 - `KibblesTasty`
@@ -266,6 +268,7 @@
 | `Chris Harrison` | `Chris Harrison` |
 | `Chris Kutalik` | `Chris Kutalik` |
 | `Chris Sniezak` | `Chris Sniezak` |
+| `Craig Dedrick` | `Craig Dedrick` |
 | `Connor W.` | `Connor W.` |
 | `Courtney Campbell` | `Courtney Campbell` |
 | `Creighton Broadhurst` | `Creighton Broadhurst` |
@@ -322,6 +325,7 @@
 | `Justin Alexander` | `Alexandrian` |
 | `Roger Moore` | `Роджер Мур` |
 | `Keith Ammann` | `Keith Ammann` |
+| `Keith Baker` | `Keith Baker` |
 | `Kelly Pawlik` | `Kelly Pawlik` |
 | `Kenneth Hodges` | `Kenneth Hodges` |
 | `KibblesTasty` | `KibblesTasty` |

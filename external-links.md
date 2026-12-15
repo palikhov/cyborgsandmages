@@ -4071,6 +4071,10 @@
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 - `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
 
+## <https://adventurersleague.wordpress.com/2018/07/26/%d0%b4%d0%be%d0%b1%d1%80%d0%be-%d0%bf%d0%be%d0%b6%d0%b0%d0%bb%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d1%8d%d0%b1%d0%b5%d1%80%d1%80%d0%be%d0%bd-%d0%b2%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b2>
+
+- `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
+
 ## <https://aeonsnaugauries.blogspot.com/2010/11/splintering-shields-by-material.html>
 
 - `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
@@ -4689,6 +4693,10 @@
 
 - `src/content/posts/translations/kingmaker-condensed.mdx`
 
+## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/04/adventuring-charter.pdf>
+
+- `src/content/posts/forgotten-realms/cormyr-moon-dogs-adventuring-charter.mdx`
+
 ## <https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/176199-sample.pdf>
 
 - `src/content/posts/forgotten-realms/swords-of-impiltur.mdx`
@@ -4821,6 +4829,10 @@
 
 - `src/content/posts/translations/dmdavid-loveable-npcs.mdx`
 
+## <https://dmdavid.com/tag/all-the-troubles-that-can-make-high-level-dd-a-bitch-to-run-and-how-to-solve-them>
+
+- `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
+
 ## <https://dmdavid.com/tag/basic-and-advanced-dave-arneson-takes-a-job-at-tsr-part-4>
 
 - `src/content/posts/translations/dmdavid-most-important-gamer-after-gary.mdx`
@@ -4874,6 +4886,18 @@
 
 - `src/content/posts/translations/dmdavid-sharpshooters-worst-thing-in-dd.mdx`
 
+## <https://dmdavid.com/tag/how-to-run-an-ambush-so-sneaky-monsters-bring-more-than-claw-claw-bite>
+
+- `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
+
+## <https://dmdavid.com/tag/how-to-run-better-dd-games-by-doing-less>
+
+- `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
+
+## <https://dmdavid.com/tag/how-to-wring-maximum-drama-from-a-roll-of-the-dice>
+
+- `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
+
 ## <https://dmdavid.com/tag/if-a-mind-flayer-fed-on-dd-pcs-brains-it-would-go-hungry-should-pc-intelligence-matter>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
@@ -4886,6 +4910,10 @@
 
 - `src/content/posts/translations/dmdavid-descent-into-avernus-flawed-hooks.mdx`
 
+## <https://dmdavid.com/tag/insight-played-wrong-can-become-the-most-unrealistic-thing-in-dd-a-game-with-djinns-in-bottles-who-grant-wishes>
+
+- `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
+
 ## <https://dmdavid.com/tag/little-known-dd-classics-fez>
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
@@ -4893,6 +4921,10 @@
 ## <https://dmdavid.com/tag/lost-mine-of-phandelver-2014-greatest-dd-adventures-since-1985-number-3>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://dmdavid.com/tag/making-high-level-dd-click-advice-from-alan-patrick-who-has-run-more-tier-4-than-anyone>
+
+- `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
 
 ## <https://dmdavid.com/tag/mapping-half-of-dd-to-forgotten>
 
@@ -4905,6 +4937,7 @@
 ## <https://dmdavid.com/tag/never-split-the-party-except-when-it-adds-fun>
 
 - `src/content/posts/translations/dmdavid-11-dm-tips-winter-fantasy-2020.mdx`
+- `src/content/posts/translations/dmdavid-4-tips-for-when-one-player-scouts-the-dungeon.mdx`
 - `src/content/posts/translations/dmdavid-running-group-roleplaying-scenes.mdx`
 
 ## <https://dmdavid.com/tag/nights-dark-terror-1986-greatest-dd-adventures-since-1985-number-1>
@@ -4946,6 +4979,10 @@
 ## <https://dmdavid.com/tag/the-stories-and-3-mysteries-behind-dds-iconic-monsters>
 
 - `src/content/posts/translations/dmdavid-astral-ethereal-overcomplicated.mdx`
+
+## <https://dmdavid.com/tag/two-totally-fair-ways-to-foil-metagaming-that-i-lack-the-nerve-to-try>
+
+- `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
 
 ## <https://dmdavid.com/tag/using-the-small-world-principle-to-build-a-better-game>
 
@@ -6942,11 +6979,6 @@
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
-## <https://slyflourish.com/building_1st_level_encounters.html>
-
-- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
-- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
-
 ## <https://slyflourish.com/choose_monsters_based_on_the_story.html>
 
 - `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
@@ -7018,6 +7050,10 @@
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 
+## <https://slyflourish.com/iymrith.html>
+
+- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
+
 ## <https://slyflourish.com/lazy_5e_magic_item_prices.html>
 
 - `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
@@ -7068,6 +7104,10 @@
 
 - `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
+## <https://slyflourish.com/new_dms_guide_to_encounters.html>
+
+- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
+
 ## <https://slyflourish.com/quests_for_villains.html>
 
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
@@ -7086,6 +7126,7 @@
 
 ## <https://slyflourish.com/relics.html>
 
+- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
@@ -7115,6 +7156,18 @@
 ## <https://slyflourish.com/run_easy_battles.html>
 
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
+
+## <https://slyflourish.com/running_rise_of_tiamat.html>
+
+- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
+
+## <https://slyflourish.com/running_strahd.html>
+
+- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
+
+## <https://slyflourish.com/scaling_the_story.html>
+
+- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
 
 ## <https://slyflourish.com/seven_samurai_dnd.html>
 
@@ -8236,16 +8289,13 @@
 
 - `src/content/posts/translations/alexandrian-secret-life-of-nodes-part-1.mdx`
 
-## <https://thealexandrian.net/wordpress/3891/roleplaying-games/reactions-to-odd-the-scope-of-the-game>
-
-- `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
-
 ## <https://thealexandrian.net/wordpress/3898/roleplaying-games/gary-gygaxs-house-rules-for-odd>
 
 - `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
 
 ## <https://thealexandrian.net/wordpress/3903/roleplaying-games/reactions-to-odd-character-sheets>
 
+- `src/content/posts/translations/alexandrian-reactions-to-odd-the-scope-of-the-game.mdx`
 - `src/content/posts/translations/alexandrian-reactions-to-odd.mdx`
 
 ## <https://thealexandrian.net/wordpress/391/reviews/what-im-reading-grades>
@@ -11565,6 +11615,10 @@
 
 - `src/content/posts/translations/how-much-combat-is-in-dd.mdx`
 
+## <https://twitter.com/alyssavisscher>
+
+- `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
+
 ## <https://twitter.com/hexcrawl/status/1309700143567056896>
 
 - `src/content/posts/translations/delta-damn-you-gygax-part-4.mdx`
@@ -11629,6 +11683,34 @@
 ## <https://vimeo.com/13634653>
 
 - `src/content/posts/translations/delta-swimming-in-armor-videos.mdx`
+
+## <https://vk.com/@dnd_for_all-igra-za-kovannyh-sovety-ot-kita-beikera>
+
+- `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
+
+## <https://vk.com/@dnd_for_all-poslednyaya-voina-v-eberrone>
+
+- `src/content/posts/translations/keith-baker-eberron-last-war.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-4-soveta-dlya-sluchaya-kogda-odin-igrok-razvedyvaet-podzemel>
+
+- `src/content/posts/translations/dmdavid-4-tips-for-when-one-player-scouts-the-dungeon.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-dve-istorii-luchshe-chem-odna>
+
+- `src/content/posts/translations/gnomestew-are-two-stories-better-than-one.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-edinstvenno-vernogo-sposoba-delat-proverki-na-vospriyatie-ne>
+
+- `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-kak-brosit-vyzov-personazham-vysokogo-urovnya-ne-slomav-mast>
+
+- `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-sozdanie-i-vedenie-kampanii-po-korolevstvam>
+
+- `src/content/posts/forgotten-realms/getting-a-realms-campaign-up-and-running.mdx`
 
 ## <https://vk.com/@trpgkingdom-poteryannye-navyki-igroka-koller>
 
@@ -12801,6 +12883,10 @@
 
 - `src/content/posts/forgotten-realms/mulmaster-personalities-and-adventures.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
+
+## <https://www.dmsguild.com/product/230030/DDAL0003-Those-That-Came-Before>
+
+- `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
 
 ## <https://www.dmsguild.com/product/240322/Rats-of-Waterdeep?affiliate_id=301495>
 
