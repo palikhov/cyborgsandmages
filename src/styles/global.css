@@ -11,7 +11,7 @@
 	@apply font-serif;
 }
 
-.prose h3 {
+.prose h3:not(:where(.not-prose, .not-prose *)) {
 	@apply text-brand-gold;
 }
 
@@ -36,6 +36,14 @@ li:has(input[type="checkbox"]) {
 }
 
 /* ANCHORS */
+
+.site-card {
+	@apply rounded-md bg-brand-mist text-brand-ivory ring-1 ring-transparent hover:ring-brand-gold;
+}
+
+.site-card:focus-visible {
+	@apply outline outline-2 outline-offset-4 outline-brand-gold;
+}
 
 article.prose a:where(:not(.not-prose, .not-prose *, h2 > a, h3 > a, .tag)) {
 	font-weight: 500;

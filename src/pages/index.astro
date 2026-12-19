@@ -169,7 +169,7 @@ const projects = [
 			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 				{
 					collections.map((item) => (
-						<a href={item.href} class="home-card block p-4">
+						<a href={item.href} class="site-card block p-4">
 							<h2 class="font-serif text-2xl font-bold">{item.title}</h2>
 							<p class="mt-2 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
 						</a>
@@ -190,7 +190,7 @@ const projects = [
 			<div class="flex flex-wrap gap-2 sm:gap-2.5">
 				{
 					primaryTags.map(({ tag, count }) => (
-						<a href={tagPath(tag)} class="home-card topic">
+						<a href={tagPath(tag)} class="site-card topic">
 							<span>{tag}</span>
 							<span class="shrink-0 border-l border-brand-gold/40 pl-2.5 text-[13px] tabular-nums text-brand-gold">
 								<span class="sr-only">Статей: </span>{count.toLocaleString("ru-RU")}
@@ -210,7 +210,7 @@ const projects = [
 				<div class="grid gap-2 sm:grid-cols-2 sm:gap-2.5">
 					{
 						startingPoints.map(({ href, label, description, icon: Icon }) => (
-							<a href={href} class="home-card flex items-center gap-2.5 p-3">
+							<a href={href} class="site-card flex items-center gap-2.5 p-3">
 								<Icon class="h-5 w-5 shrink-0 text-brand-gold" aria-hidden="true" />
 								<span>
 									<span class="block font-serif text-base font-bold leading-5">{label}</span>
@@ -227,7 +227,7 @@ const projects = [
 				<div class="space-y-3">
 					{
 						projects.map((item) => (
-							<a href={item.href} class="home-card block p-4">
+							<a href={item.href} class="site-card block p-4">
 								<h3 class="font-serif text-xl font-bold">{item.title}</h3>
 								<p class="mt-1 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
 							</a>
@@ -257,10 +257,6 @@ const projects = [
 </BaseLayout>
 
 <style>
-	.home-card {
-		@apply rounded-md bg-brand-mist text-brand-ivory ring-1 ring-transparent hover:ring-brand-gold;
-	}
-
 	.topic {
 		@apply flex min-h-[42px] max-w-full items-center gap-2 px-2.5 py-2 text-sm font-medium sm:gap-3 sm:px-3 sm:text-[15px];
 	}
@@ -269,7 +265,6 @@ const projects = [
 		@apply text-sm font-semibold text-brand-wave underline-offset-4 hover:text-brand-gold hover:underline;
 	}
 
-	.home-card:focus-visible,
 	.section-link:focus-visible {
 		@apply outline outline-2 outline-offset-4 outline-brand-gold;
 	}
