@@ -2260,28 +2260,21 @@
     "fileSha256": "b6ca810a0424f73a229d4d61a1830f14097e57988899e7e9376e6259141dfc9d"
   },
   "WP-140": {
-    "state": "staged",
+    "state": "done",
     "title": "Приключения в сеттинге «Летучий Корабль»",
     "verifiedArchiveCopies": 3,
-    "note": "Во второй копии сохранилось вступление Эльминстера. Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/spelljammer-adventures.mdx",
-    "draftSha256": "352fe2a4f21f55e73486d5a02b67474a9d32ddb2267a0383645bf299d08ca0e0",
+    "note": "Эд Гринвуд, Dragon № 159. Из трёх версий выбрана вторая, с репликой Эльминстера. Урон от захвата исправлен по журналу. Переводчик в архиве не назван.",
     "sourceCopy": 2,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/07/priklyucheniya-v-settinge-letuchij-korabl-2/",
     "sourceSha256": "10e9ef0e14c7e3ef4640d675956be20bc41e25f4e392a14d9790ebad8b2b92e8",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 13,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/spelljammer-adventures.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "e1d70c3c09e85fa626a7bbb5f827e70a79893ba66b02567358d8f84a58702ef3"
   },
   "WP-141": {
     "state": "staged",
