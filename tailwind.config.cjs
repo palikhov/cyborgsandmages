@@ -16,6 +16,7 @@ module.exports = {
 					gold: "rgb(var(--brand-gold) / <alpha-value>)",
 					crimson: "#b91c1c",
 					wave: "rgb(var(--brand-wave) / <alpha-value>)",
+					link: "rgb(var(--brand-link) / <alpha-value>)",
 					mist: "rgb(var(--brand-mist) / <alpha-value>)",
 					night: "rgb(var(--brand-night) / <alpha-value>)"
 				}
@@ -26,7 +27,7 @@ module.exports = {
 						"--tw-prose-body": theme("colors.brand[ivory]"),
 						"--tw-prose-headings": theme("colors.brand.heading"),
 						"--tw-prose-lead": theme("colors.brand[gold]"),
-						"--tw-prose-links": theme("colors.brand[wave]"),
+						"--tw-prose-links": theme("colors.brand.link / 1"),
 						"--tw-prose-bold": theme("colors.brand.heading"),
 						"--tw-prose-counters": theme("colors.brand[gold]"),
 						"--tw-prose-bullets": theme("colors.brand[gold]"),

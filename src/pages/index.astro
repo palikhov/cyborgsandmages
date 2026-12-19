@@ -129,24 +129,26 @@ const projects = [
 			</div>
 		</section>
 
-		<section class="py-8">
-			<div class="mb-4 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-				<div>
-					<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">Навигация</p>
-					<h2 class="font-serif text-3xl font-bold text-brand-ivory">Быстрый вход по темам</h2>
-				</div>
-				<a href="/tags" class="text-sm font-semibold text-brand-wave hover:text-brand-gold">Все теги</a>
+		<nav aria-labelledby="topics-heading" class="topics py-8">
+			<div class="mb-5 flex flex-wrap items-center justify-between gap-2">
+				<h2 id="topics-heading" class="font-serif text-2xl font-bold sm:text-3xl">Статьи по темам</h2>
+				<a href="/tags" class="py-2 font-semibold text-brand-link underline-offset-4 hover:underline">
+					Все теги <span aria-hidden="true">→</span>
+				</a>
 			</div>
-			<div class="flex flex-wrap gap-2">
+			<div class="flex flex-wrap gap-2 sm:gap-2.5">
 				{
 					primaryTags.map(({ tag, count }) => (
-						<a href={tagPath(tag)} class="tag">
-							{tag} <span class="text-brand-wave">{count}</span>
+						<a href={tagPath(tag)} class="topic">
+							<span>{tag}</span>
+							<span class="shrink-0 border-l border-inherit pl-2.5 text-[13px] tabular-nums text-brand-wave">
+								<span class="sr-only">Статей: </span>{count.toLocaleString("ru-RU")}
+							</span>
 						</a>
 					))
 				}
 			</div>
-		</section>
+		</nav>
 
 		<section class="grid gap-8 py-8 lg:grid-cols-[1fr_1fr]">
 			<div>
@@ -194,3 +196,29 @@ const projects = [
 		</section>
 	</div>
 </BaseLayout>
+
+<style>
+	.topics {
+		color: #f4e9cf;
+		--topic-border: #373943;
+	}
+
+	:global([data-theme="light"]) .topics {
+		color: rgb(var(--brand-heading));
+		--topic-border: #cfc5b4;
+	}
+
+	.topic {
+		@apply flex min-h-[42px] max-w-full items-center gap-2 rounded-md border bg-brand-mist px-2.5 py-2 text-sm font-medium sm:gap-3 sm:px-3 sm:text-[15px];
+		border-color: var(--topic-border);
+	}
+
+	.topic:is(:hover, :focus-visible) {
+		@apply border-brand-wave text-brand-link;
+		background-color: var(--link-highlight);
+	}
+
+	.topics a:focus-visible {
+		@apply outline outline-2 outline-offset-4 outline-brand-link;
+	}
+</style>

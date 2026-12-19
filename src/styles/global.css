@@ -37,6 +37,24 @@ li:has(input[type="checkbox"]) {
 
 /* ANCHORS */
 
+article.prose a:where(:not(.not-prose, .not-prose *, h2 > a, h3 > a, .tag)) {
+	font-weight: 600;
+	text-decoration-line: underline;
+	text-decoration-thickness: 0.08em;
+	text-underline-offset: 0.18em;
+	overflow-wrap: anywhere;
+}
+
+article.prose a:where(:not(.not-prose, .not-prose *, h2 > a, h3 > a, .tag)):is(:hover, :focus-visible) {
+	color: rgb(var(--brand-heading));
+	background-color: var(--link-highlight);
+	text-decoration-thickness: 0.14em;
+}
+
+article.prose a:focus-visible:not(:where(.not-prose, .not-prose *)) {
+	@apply outline outline-2 outline-offset-2 outline-brand-link;
+}
+
 .prose h2 > a,
 .prose h3 > a {
 	@apply no-underline hover:underline;
@@ -67,6 +85,8 @@ a.tag {
 	--brand-ivory: 196 185 152;
 	--brand-gold: 149 122 79;
 	--brand-wave: 162 205 194;
+	--brand-link: 118 225 208;
+	--link-highlight: #193438;
 	--brand-mist: 29 31 40;
 	--brand-night: 16 18 23;
 	--brand-heading: 255 255 255;
@@ -77,6 +97,8 @@ a.tag {
 	--brand-ivory: 52 47 40;
 	--brand-gold: 117 85 40;
 	--brand-wave: 35 105 91;
+	--brand-link: 0 105 94;
+	--link-highlight: #d7ece4;
 	--brand-mist: 237 231 219;
 	--brand-night: 250 247 240;
 	--brand-heading: 34 30 25;
