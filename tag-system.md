@@ -100,6 +100,7 @@
 - `Chris Curran`
 - `Chris Harrison`
 - `Chris Kutalik`
+- `Chris Sampson`
 - `Chris Sniezak`
 - `Craig Dedrick`
 - `Connor W.`
@@ -107,6 +108,7 @@
 - `Dan Cope`
 - `Daniel Maragni`
 - `David Hartlage`
+- `David J Prokopetz`
 - `Delta`
 - `DragnaCarta`
 - `Dump Stat`
@@ -119,6 +121,8 @@
 - `Flutes`
 - `Forlorn Encystment`
 - `Gareth Ryder-Hanrahan`
+- `Gary Gygax`
+- `Glenn Blacow`
 - `Graham Robert Scott`
 - `Gus L`
 - `Harry Menear`
@@ -165,9 +169,11 @@
 - `Lori Caskey-Sigety`
 - `M.T.Black`
 - `Magician`
+- `Malcon the Firebringer`
 - `Mark A. Hart`
 - `Mark Kernow`
 - `Martin Ralya`
+- `Matthew Finch`
 - `Melan`
 - `Michael Prescott`
 - `Michael "Chgowiz" Shorten`
@@ -184,6 +190,7 @@
 - `Patchwork Paladin`
 - `Phenomen`
 - `Phil Vecchione`
+- `Randall Stukey`
 - `Raven Crowking`
 - `Ravenswing`
 - `Riley Silverman`
@@ -208,6 +215,7 @@
 - `steamtunnel.blogspot.com`
 - `Stephen Bandstra`
 - `Steve D`
+- `The Dragon’s Flagon`
 - `The Robgoblin`
 - `The Usual Tongues`
 - `Tiffany Reynolds`
@@ -267,6 +275,7 @@
 | `Chris Curran` | `Chris Curran` |
 | `Chris Harrison` | `Chris Harrison` |
 | `Chris Kutalik` | `Chris Kutalik` |
+| `Chris Sampson` | `Chris Sampson` |
 | `Chris Sniezak` | `Chris Sniezak` |
 | `Craig Dedrick` | `Craig Dedrick` |
 | `Connor W.` | `Connor W.` |
@@ -275,6 +284,7 @@
 | `Dan Cope` | `Dan Cope` |
 | `Daniel Maragni` | `Daniel Maragni` |
 | `David Hartlage` | `David Hartlage` |
+| `David J Prokopetz` | `David J Prokopetz` |
 | `DM David` | `David Hartlage` |
 | `Delta` | `Delta` |
 | `Dan Collins` | `Delta` |
@@ -290,6 +300,8 @@
 | `Flutes` | `Flutes` |
 | `Forlorn Encystment` | `Forlorn Encystment` |
 | `Gareth Ryder-Hanrahan` | `Gareth Ryder-Hanrahan` |
+| `Gary Gygax` | `Gary Gygax` |
+| `Glenn Blacow` | `Glenn Blacow` |
 | `Graham Robert Scott` | `Graham Robert Scott` |
 | `Gus L` | `Gus L` |
 | `hackandslash` | `Courtney Campbell` |
@@ -340,10 +352,12 @@
 | `Lori Caskey-Sigety` | `Lori Caskey-Sigety` |
 | `M.T.Black` | `M.T.Black` |
 | `Magician` | `Magician` |
+| `Malcon the Firebringer` | `Malcon the Firebringer` |
 | `Mark A. Hart` | `Mark A. Hart` |
 | `Mark Kernow` | `Mark Kernow` |
 | `Martin Ralya` | `Martin Ralya` |
 | `Martin-TT` | `Martin Ralya` |
+| `Matthew Finch` | `Matthew Finch` |
 | `Melan` | `Melan` |
 | `Michael Prescott` | `Michael Prescott` |
 | `Michael "Chgowiz" Shorten` | `Michael "Chgowiz" Shorten` |
@@ -363,6 +377,7 @@
 | `Patchwork Paladin` | `Patchwork Paladin` |
 | `Phenomen` | `Phenomen` |
 | `Phil Vecchione` | `Phil Vecchione` |
+| `Randall Stukey` | `Randall Stukey` |
 | `Raven Crowking` | `Raven Crowking` |
 | `Ravenswing` | `Ravenswing` |
 | `Riley Silverman` | `Riley Silverman` |
@@ -388,6 +403,7 @@
 | `Stephen Bandstra` | `Stephen Bandstra` |
 | `Steve D` | `Steve D` |
 | `The Angry GM` | `Angry GM` |
+| `The Dragon’s Flagon` | `The Dragon’s Flagon` |
 | `The Robgoblin` | `The Robgoblin` |
 | `The Usual Tongues` | `The Usual Tongues` |
 | `Tiffany Reynolds` | `Tiffany Reynolds` |

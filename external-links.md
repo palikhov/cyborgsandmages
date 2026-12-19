@@ -4075,6 +4075,18 @@
 
 - `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
 
+## <https://adventurersleague.wordpress.com/2018/10/27/%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%81%d1%82%d0%b8-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d1%83%d1%8e-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8e>
+
+- `src/content/posts/translations/plus-one-hat-how-to-run-a-political-campaign.mdx`
+
+## <https://adventurersleague.wordpress.com/2019/03/19/%d0%b3%d0%be%d0%bb%d0%be%d0%b4-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b5%d0%b9%d0%bd-%d1%81-%d0%b3%d0%bd%d0%be%d0%bb%d0%bb%d0%b0%d0%bc%d0%b8-%d0%be%d1%82-%d0%bf%d0%b5%d1%80%d0%b2%d0%be%d0%b3%d0%be-%d0%b4%d0%be>
+
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
+## <https://adventurersleague.wordpress.com/wp-content/uploads/2019/04/d0a1d0bbd183d187d0b0d0b9d0bdd18bd0b5-d0bfd180d0b5d0b4d18bd181d182d0bed180d0b8d0b8-dragon-422.pdf>
+
+- `src/content/posts/articles/how-to-write-an-adventure-8.mdx`
+
 ## <https://aeonsnaugauries.blogspot.com/2010/11/splintering-shields-by-material.html>
 
 - `src/content/posts/translations/alexandrian-justins-house-rules-for-odd.mdx`
@@ -4653,6 +4665,10 @@
 
 - `src/content/posts/translations/alexandrian-eclipse-phase-ego-hunter-prep-notes.mdx`
 
+## <https://creativecommons.org/licenses/by-nc/4.0>
+
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
 ## <https://creativecommons.org/licenses/by/3.0>
 
 - `src/content/posts/translations/hazard-system-v02.mdx`
@@ -4685,9 +4701,29 @@
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
 
+## <https://cyborgsandmages.wordpress.com/2019/11/05/retmar-krysinaya-dyra-shaara>
+
+- `src/content/posts/forgotten-realms/rethmar-rathole-of-the-shaar.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2019/12/07/napolnyaem-retmar-zhiznyu>
+
+- `src/content/posts/forgotten-realms/making-rethmar-come-alive.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2020/02/09/teoriya-aspekty-priklyuchencheskih-igr>
+
+- `src/content/posts/translations/glenn-blacow-aspects-of-adventure-gaming.mdx`
+
 ## <https://cyborgsandmages.wordpress.com/2022/07/05/%d1%87%d1%82%d0%be-%d0%b4%d0%b5%d0%bb%d0%b0%d0%b5%d1%82-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8>
 
 - `src/content/posts/translations/angrygm-what-makes-exploration.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/07/08/%d0%b7%d0%b0-%d0%bf%d1%80%d0%b5%d0%b4%d0%b5%d0%bb%d0%b0%d0%bc%d0%b8-%d0%b1%d1%83%d0%ba%d0%b2%d0%b0%d1%80%d1%8f-%d0%bf%d0%be-%d1%81%d1%82%d0%b0%d1%80%d1%8b%d0%bc-%d1%82%d1%80%d0%b0%d0%b4%d0%b8>
+
+- `src/content/posts/translations/randall-stukey-beyond-the-quick-primer.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/07/27/takie-raznye-podzemelya>
+
+- `src/content/posts/translations/prokopetz-five-kinds-of-dungeons.mdx`
 
 ## <https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl>
 
@@ -5293,6 +5329,14 @@
 
 - `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 
+## <https://dungeonsanddragons.ru/%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%B2%D0%BE%D0%BB%D0%BE-%D0%BF%D0%BE-%D0%BC%D0%BE%D0%BD%D1%81%D1%82%D1%80%D0%B0%D0%BC-volos-guide-to-monsters>
+
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
+## <https://dungeonsanddragons.ru/5e-monster-manual-%D0%B1%D0%B5%D1%81%D1%82%D0%B8%D0%B0%D1%80%D0%B8%D0%B9>
+
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
 ## <https://dysonlogos.blog/2016/08/05/the-grand-library-of-coruvon>
 
 - `src/content/posts/translations/alexandrian-visualizing-combat.mdx`
@@ -5300,6 +5344,10 @@
 ## <https://earthsky.org/space/what-is-a-dyson-sphere>
 
 - `src/content/posts/translations/ludusludorum-introducing-the-vault.mdx`
+
+## <https://eastern-lands.blogspot.com/2017/08/blog-post_42.html>
+
+- `src/content/posts/translations/matthew-finch-quick-primer-for-old-school-gaming.mdx`
 
 ## <https://edgreenwood.net>
 
@@ -5876,6 +5924,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Maw_demon>
+
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Mielikki>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -6149,6 +6201,10 @@
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
 
+## <https://imaginaria.ru/p/ot-legkoy-zachistki-podzemeliy-k-tyazhelym-relsam.html>
+
+- `src/content/posts/translations/the-dragons-flagon-rules-lite-dungeon-crawl.mdx`
+
 ## <https://imagonem.org/2016/02/15/white-wolfs-lead-storyteller-there-will-be-a-release-in-2016>
 
 - `src/content/posts/translations/dmdavid-threat-nearly-killed-dnd-twice.mdx`
@@ -6369,6 +6425,10 @@
 ## <https://methodsetmadness.blogspot.com/2024/04/how-big-is-6-mile-hex.html>
 
 - `src/content/posts/translations/it-takes-a-village-to-stock-a-hex.mdx`
+
+## <https://mikeshea.net/About_Mike_Shea.html>
+
+- `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 
 ## <https://misdirectedmark.com/2020/07/23/dwdd-traps-with-new-co-host-teos-abadia>
 
@@ -6657,6 +6717,10 @@
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-3-part-1.mdx`
 
+## <https://plusonehat.wordpress.com/2018/09/28/how-to-run-a-political-campaign>
+
+- `src/content/posts/translations/plus-one-hat-how-to-run-a-political-campaign.mdx`
+
 ## <https://pnprpg.ru/blog/2014/09/04/thealexandrian-game-structures-p7>
 
 - `src/content/posts/translations/alexandrian-game-structures-7.mdx`
@@ -6692,6 +6756,10 @@
 ## <https://preview.drivethrurpg.com/en/publisher/11431/disoriented-ranger-publishing>
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
+
+## <https://prokopetz.tumblr.com/post/155003914987/prokopetz-greyguardian64-prokopetz-its>
+
+- `src/content/posts/translations/prokopetz-five-kinds-of-dungeons.mdx`
 
 ## <https://psycnet.apa.org/doiLanding?doi=10.1037%2F0021-9010.88.6.989>
 
@@ -6941,6 +7009,7 @@
 ## <https://slyflourish.com>
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
 ## <https://slyflourish.com/2024_dmg_encounter_building_versus_the_lazy_benchmark.html>
 
@@ -7139,6 +7208,8 @@
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+- `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
 ## <https://slyflourish.com/returnofthelazydm/index.html>
 
@@ -7634,6 +7705,10 @@
 ## <https://store.steampowered.com/app/871530/Radio_Commander>
 
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
+
+## <https://stormtower.ru/roleplay/osnovanie-serogo-yastreba-setting-greyhawk.html>
+
+- `src/content/posts/translations/gary-gygax-founding-greyhawk.mdx`
 
 ## <https://support.drivethrurpg.com/hc/en-us/articles/360038227712-GUMSHOE-Community-Content-Guidelines>
 
@@ -11607,6 +11682,10 @@
 
 - `src/content/posts/translations/acoup-fortification-part-i-besiegers-playbook.mdx`
 
+## <https://twitter.com/SlyFlourish/status/1044363466818097153>
+
+- `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
+
 ## <https://twitter.com/TheEdVerse/status/1232757800142622722>
 
 - `src/content/posts/translations/deep-dive-the-named-spells.mdx`
@@ -11707,6 +11786,10 @@
 ## <https://vk.com/@dungeonsandsuffering-kak-brosit-vyzov-personazham-vysokogo-urovnya-ne-slomav-mast>
 
 - `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-primenenie-personazhei-poputchikov>
+
+- `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-sozdanie-i-vedenie-kampanii-po-korolevstvam>
 
@@ -11964,6 +12047,18 @@
 ## <https://welshpiper.com/who-builds-a-world>
 
 - `src/content/posts/translations/top-down-worldbuilding.mdx`
+
+## <https://wp.me/p7jgaA-F1>
+
+- `src/content/posts/articles/how-to-write-an-adventure-6.mdx`
+
+## <https://wp.me/p7jgaA-F4>
+
+- `src/content/posts/articles/how-to-write-an-adventure-7.mdx`
+
+## <https://wp.me/p7jgaA-F7>
+
+- `src/content/posts/articles/how-to-write-an-adventure-8.mdx`
 
 ## <https://www-cs-students.stanford.edu/~amitp/game-programming/polygon-map-generation/mapgen2.swf>
 
@@ -12248,6 +12343,18 @@
 ## <https://www.artstation.com/artwork/ykKryx>
 
 - `src/content/posts/translations/tributes-taxes-and-tolls.mdx`
+
+## <https://www.ashami.com/rpg>
+
+- `src/content/posts/articles/how-to-write-an-adventure-6.mdx`
+
+## <https://www.ashami.com/rpg/background>
+
+- `src/content/posts/articles/how-to-write-an-adventure-8.mdx`
+
+## <https://www.ashami.com/rpg/personality-part-2>
+
+- `src/content/posts/articles/how-to-write-an-adventure-7.mdx`
 
 ## <https://www.atlas-games.com/magicalkitties>
 
@@ -13580,6 +13687,10 @@
 ## <https://www.drivethrurpg.com/en/publisher/5606/necrotic-gnome/category/32434/old-school-essentials?affiliate_id=345498>
 
 - `src/content/posts/translations/garys-appendix-10-hells.mdx`
+
+## <https://www.drivethrurpg.com/product/108028/Dungeon-World>
+
+- `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
 ## <https://www.drivethrurpg.com/product/11900/Ptolus-Deluxe-City-Map?affiliate_id=81207>
 

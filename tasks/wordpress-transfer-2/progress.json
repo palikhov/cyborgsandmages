@@ -1,29 +1,53 @@
 {
   "WP-051": {
-    "state": "blocked",
+    "state": "done",
     "title": "Голод: Кампейн с гноллами от первого до двадцатого уровня",
     "verifiedArchiveCopies": 1,
-    "note": "Текст Майка Ши найден на Sly Flourish, сверено содержание и подтверждена подпись Дмитрия Нелюбова в архиве. Прямая загрузка оригинального рисунка не прошла из-за DNS. Два изображения архивной версии ещё нужно сопоставить с оригиналом и локализовать.",
-    "archiveMediaUrls": 2
+    "note": "Майк Ши, перевод Дмитрия Нелюбова. Проверены все 20 уровней и девять знамений. Оба рисунка восстановлены. Добавлены переходы к статьям о фронтах и гноллах.",
+    "archiveMediaUrls": 2,
+    "article": "src/content/posts/translations/slyflourish-the-hunger.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "b702a0d91c56fb48ac249e339b2ae87395d9fbe93d920ff7ab562e960757b3d5"
   },
   "WP-052": {
-    "state": "working",
+    "state": "done",
     "title": "Ретмар, крысиная дыра Шаара",
     "verifiedArchiveCopies": 1,
-    "note": "Подтверждён оригинал на EN World. Для основной части доступна англоязычная копия в World Anvil, для вступления и концовки — полный итальянский перевод. Независимая сверка выявила ошибку с расой членов совета и пропуски в описании Ретмара. Нужны правки текста и локализация карты.",
-    "archiveMediaUrls": 1
+    "note": "Эд Гринвуд. Два состава совета, все 14 купцов, население, гарнизон и торговый тракт сверены по EN World. Карта и переход ко второй части добавлены.",
+    "archiveMediaUrls": 1,
+    "article": "src/content/posts/forgotten-realms/rethmar-rathole-of-the-shaar.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "df5a8e84cb5e41f658f8acee38ca13012d0e6c80942079f63c602a47d646a5fd"
   },
   "WP-053": {
-    "state": "working",
+    "state": "done",
     "title": "Наполняем Ретмар жизнью",
     "verifiedArchiveCopies": 1,
-    "note": "Подтверждён канонический адрес на EN World. В современном итальянском переводе есть карта Шаара, отсутствующая в русском архиве. Выявлены смысловые расхождения. Нужен английский текст для проверки спорных деталей."
+    "note": "Эд Гринвуд. Исправлены история торгового товарищества и слухи. Имя переводчика в архиве не указано. Оригинальная карта и переход к первой статье проверены.",
+    "article": "src/content/posts/forgotten-realms/making-rethmar-come-alive.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "674d6799114bc0e2455cc17e7c1a75164d60fda0cfd7cbb1c59bfecc6f3dde81"
   },
   "WP-054": {
     "state": "done",
     "title": "Создание и ведение кампании по Королевствам",
     "verifiedArchiveCopies": 1,
-    "note": "Эд Гринвуд, перевод Станислава Иванова. Английский текст на EN World не открылся. Сверено с архивом и [итальянской версией](https://www.dragonslair.it/index.html/articles/mettere-in-piedi-una-campagna-nei-reami-r1416/). Восстановлено «вдвое». В финале сохранён смысл Иванова. Карта встречается лишь в итальянской версии. Реестры и терминология проверены.",
+    "note": "Эд Гринвуд, перевод Станислава Иванова. Повторно сверено с EN World. Восстановлена карта, уточнены смысл финала и условия хартии. Повторены все четыре проверки.",
     "article": "src/content/posts/forgotten-realms/getting-a-realms-campaign-up-and-running.mdx",
     "checks": {
       "validate": true,
@@ -31,13 +55,21 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "2050f1008ddd729f524cd85cc9114823f663a61be2a8316e026c0af73cfd6a1a"
+    "fileSha256": "052988eb3b2b0842cadd502b70b7e0d9f38f5e4ee23071e4461e3638aed6ddd5"
   },
   "WP-055": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Основание Серого ястреба (сеттинг Greyhawk)",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Гэри Гайгэкс. Перевод Дрого и Хиджири сопоставлен с Dragon Annual № 2. Исправлены сцены с драконами, жёлобом и городскими картами. Взаимные ссылки с обзором Грейхока проверены.",
+    "article": "src/content/posts/translations/gary-gygax-founding-greyhawk.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "94633fd9e3445bfd90fce04fe426f44477160cd79558b606c4a599446f90b8ee"
   },
   "WP-056": {
     "state": "archive-checked",
@@ -77,10 +109,18 @@
     "fileSha256": "465cd3a7326a252323dea5672128bf58b9fda4b23fb5dafebbcf2f5435366494"
   },
   "WP-060": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как вести политическую кампанию?",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Крис Сэмпсон (PlusOneHat). Переводчик не подписан. Полностью сверены версии на Reddit и в блоге, шкала из 15 баллов и три ступени в гильдии.",
+    "article": "src/content/posts/translations/plus-one-hat-how-to-run-a-political-campaign.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "5994abaf069ac3524a5086d53d827b2f8c80c72277745e6b90ca19e90d14ea99"
   },
   "WP-061": {
     "state": "archive-checked",
@@ -96,10 +136,11 @@
     "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
   },
   "WP-063": {
-    "state": "archive-checked",
+    "state": "duplicate",
     "title": "Четыре Сиятельных Миссии",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Уже есть другой перевод того же текста Эда Гринвуда «The Four Quests of Radiance» — [FTR-061](../forging-the-realms/results/FTR-061/report.md). Совпадают ночь видений, четыре поручения Тиморы, имена и развязка. У Amethyst Bard переставлены абзацы о четвёртой миссии. Отдельно не публиковалось.",
+    "article": "src/content/posts/forgotten-realms/forging-the-realms-the-four-quests-of-radiance.mdx"
   },
   "WP-064": {
     "state": "done",
@@ -123,66 +164,128 @@
     "archiveMediaUrls": 3
   },
   "WP-066": {
-    "state": "working",
+    "state": "done",
     "title": "Как написать приключение. Часть 1. Общие понятия.",
     "verifiedArchiveCopies": 2,
-    "note": "В выгрузке присутствует полный русский текст первой части, есть ссылка на исходную публикацию ВКонтакте. Веб-проверка этой ссылки не удалась. Нужны сверка атрибуции и вычитка цикла."
+    "note": "Обе архивные копии без подписи. Проверено оглавление и переходы ко всем восьми продолжениям в проекте. Страницу автора во ВКонтакте не удалось открыть.",
+    "article": "src/content/posts/articles/how-to-write-an-adventure-1.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "1c92b129e906e7b143305bee332460021d522e8005226e9e24ff62210920ca6c"
   },
   "WP-067": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 2. Общие понятия.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 6
+    "note": "Проверены три типа завязки и две схемы. Текст перенесён полностью. Шесть изображений с pp.userapi.com восстановить не удалось.",
+    "archiveMediaUrls": 6,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-2.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "677f35f8c85ba395f406176f8aff56d9e397ceee47760b2c0cf7fa013caf6367",
+    "unavailableImages": 6
   },
   "WP-068": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 3. Общие понятия.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 1
+    "note": "Восстановлены десять советов и все примеры. Недоступна одна иллюстрация перед первым пунктом.",
+    "archiveMediaUrls": 1,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-3.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "16717a1f52b96ebf729bf90d76e4544dbdf88aa506240f73e8b573bc30664a1b",
+    "unavailableImages": 1
   },
   "WP-069": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 4. Общие понятия.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 1
+    "note": "Восстановлены 36 ситуаций Польти, проверены 105 элементов. Одна иллюстрация недоступна.",
+    "archiveMediaUrls": 1,
+    "unavailableImages": 1,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-4.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "9bdfce8862d025a94edc211cc4aa011a47681d85f5530b0af54faa66dea05026"
   },
   "WP-070": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 5. Многоликое зло.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 2
+    "note": "Сверены восемь типов злодеев и практическая часть. Две иллюстрации недоступны.",
+    "archiveMediaUrls": 2,
+    "unavailableImages": 2,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-5.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "4af3ce77829df1f203232387c96accb47015c5ede696f5182c95f2b4546ea026"
   },
   "WP-071": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 6. PC & NPC тоже Личности.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 1
+    "note": "Русская адаптация Дж. Эша Боуи. Проверены 33 мотива, шкалы настроения и возбудимости, семь пар черт. Иллюстрация недоступна.",
+    "archiveMediaUrls": 1,
+    "unavailableImages": 1,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-6.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "be63fb5d1a7e00055583732bdd8c74b0f1c1509966d039c3f87a2ef7ffa32e53"
   },
   "WP-072": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 7. Причудливые PC & NPC",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 1
+    "note": "Проверены девять таблиц. Результат 101–102 вынесен из к100 в редакционное примечание. Иллюстрация недоступна.",
+    "archiveMediaUrls": 1,
+    "unavailableImages": 1,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-7.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "61b29cd705af8c5982690f19d0d3091eb9966cfb6a1c8107e99f2df1bc968f77"
   },
   "WP-073": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 8. PC & NPC в прошлом.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 1
+    "note": "Сверены все вопросы и 12 тайн. Восстановлена ссылка на статью Мэтта Сернетта из Dragon № 422. Фото и PDF получить не удалось.",
+    "archiveMediaUrls": 1,
+    "unavailableImages": 1,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-8.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "0ba3d3b3525595690875e10e1d4b772cc1ac04e0dfcc708fbc320e54e873913c"
   },
   "WP-074": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Как написать приключение. Часть 9. Всё и сразу.",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди.",
-    "archiveMediaUrls": 2
+    "note": "Проверены рекомендации и примеры, восстановлен финал цикла и навигация. Два изображения недоступны.",
+    "archiveMediaUrls": 2,
+    "unavailableImages": 2,
+    "article": "src/content/posts/articles/how-to-write-an-adventure-9.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "eae0c8fe484f03515b9dd71911afb6eb04742af3fe37b67e439dc93f8d041cd1"
   },
   "WP-075": {
     "state": "archive-checked",
@@ -242,10 +345,18 @@
     "archiveMediaUrls": 4
   },
   "WP-082": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Применение персонажей-попутчиков",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Майк Ши, перевод Станислава Иванова. Восстановлены смысл примера с Эку, ссылки на книги и иллюстрация Харшнага из оригинала. Все четыре этапа без замечаний.",
+    "article": "src/content/posts/translations/slyflourish-tag-along-npcs.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "8afbc0a728638547818ee5ecf8db48efd61010564ff6ace981e898e002260d14"
   },
   "WP-083": {
     "state": "done",
@@ -329,10 +440,18 @@
     "archiveMediaUrls": 3
   },
   "WP-091": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Знамения и предсказания в Dungeons and Dragons",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Malcon the Firebringer, перевод Станислава Иванова. Перечни и сюжетные примеры сверены по архиву. В ссылке на источник использована архивная страница перевода из-за смены содержимого авторского домена. Файлов иллюстраций в архиве нет.",
+    "article": "src/content/posts/translations/malcon-omens-and-prophecies-in-dungeons-and-dragons.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "24623f90e68c18ade593845250f519e6f1d786417c701bd667e4799a5d517850"
   },
   "WP-092": {
     "state": "done",
@@ -381,16 +500,32 @@
     "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
   },
   "WP-098": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "«Букварь по старым традициям», М. Финч",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Мэттью Финч. Сокращённый перевод Ивана Девятко из «Восточных Земель» сверен с изданием 2008 года. Проверены условия срабатывания ловушки и девять советов. Добавлена взаимная ссылка с WP-099.",
+    "article": "src/content/posts/translations/matthew-finch-quick-primer-for-old-school-gaming.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "04c3af800c4c506187a6d44292ee7a42b52f0cd0e3a86963a4752c59ec217ee6"
   },
   "WP-099": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "За пределами “Букваря по старым традициям”",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Рэндалл Стаки. Десять особенностей и четыре стиля сверены с переводом PnPRPG из WordPress. Страницы блога и PnPRPG недоступны. Добавлены ссылки на Финча и Блэкоу.",
+    "article": "src/content/posts/translations/randall-stukey-beyond-the-quick-primer.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "5a625fb104afeba5b236b186e824f50abe2385b263de5913aebda12e394b4ada"
   },
   "WP-100": {
     "state": "archive-checked",
@@ -399,34 +534,68 @@
     "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
   },
   "WP-101": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "#Теория — Аспекты приключенческих игр",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Гленн Блэкоу. Сверено с английским текстом на Darkshire. Отделено предисловие переводчика, восстановлено расписание трёх игр и добавлена обратная ссылка на Стаки.",
+    "article": "src/content/posts/translations/glenn-blacow-aspects-of-adventure-gaming.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "ab18413b268e4539b8aa0d6575e5e5a136329e09a2bba03af31f31c6bf0d5d3c"
   },
   "WP-102": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Искусство рулинга: бой",
     "verifiedArchiveCopies": 2,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Редрик. Сверены обе копии. Обрывок «…крайне мала!» сохранён с пояснением. Восстановлены подпись и ссылка на статью Герасимова.",
+    "article": "src/content/posts/articles/osr-art-of-rulings-combat.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "895c35a809c2ad0192d4b929a22f9d0465f2af14eb48480c2547d161f26e83a4"
   },
   "WP-103": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Два типа проблемных заявок",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Авторство Редрика установлено по самоотсылке к WP-102. В самой записи подписи нет. Проверены все примеры и числовые условия.",
+    "article": "src/content/posts/articles/osr-two-types-of-problematic-actions.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "d35cb6e6b4a4c73c3d3f386def361fe5af3462e4e7b88a6a399fc88a3e32e1d4"
   },
   "WP-104": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "От лёгкой зачистки подземелий к тяжёлым рельсам",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Перевод Дмитрия Герасимова проверен по публикации на «Имажинарии». Англоязычный блог недоступен. Вместо непроверенного английского заголовка в реестре сохранён русский.",
+    "article": "src/content/posts/translations/the-dragons-flagon-rules-lite-dungeon-crawl.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "48226e7ba8915e49e740bfb65ab850f1b956fa9fea77bad19b252da2f82e635f"
   },
   "WP-105": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Такие разные Подземелья",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Дэвид Дж. Прокопец. Сверены пять разделов Tumblr и восстановлен исходный вопрос. Послесловие о 5e из архива отделено от основной статьи, его автор неизвестен.",
+    "article": "src/content/posts/translations/prokopetz-five-kinds-of-dungeons.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "fileSha256": "e7218f669b04b2dbeb1a729873bb44ec93c797412109b05318a330a7f38694e1"
   },
   "WP-106": {
     "state": "archive-checked",
@@ -652,10 +821,15 @@
     "fileSha256": "25d28aa265b44e2b8fa47776166a717ef553112c2480d19fd3f2fc9cecd679e4"
   },
   "WP-130": {
-    "state": "archive-checked",
+    "state": "done",
     "title": "Обзор Greyhawk, базового сеттинга Третьей редакции D&D",
     "verifiedArchiveCopies": 1,
-    "note": "Проверена архивная запись. Редакторская сверка и перенос впереди."
+    "note": "Архивный обзор с диска «Навигатора игрового мира». Проверены семь разделов. Добавлена ссылка на воспоминания Гайгэкса. Исправлены география и опечатки, к судьбе Ивида добавлено уточнение. Ссылки на GameForums и Greyhawk.net не открылись.",
+    "article": "src/content/posts/articles/greyhawk-third-edition-setting.mdx",
+    "checks": {
+      "native": true
+    },
+    "fileSha256": "2c8ea81ca5b0feb3f2e620b2f977406b3b5f5ca1e4dabf04b54baa0055bc72f2"
   },
   "WP-131": {
     "state": "archive-checked",
