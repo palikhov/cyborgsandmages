@@ -4550,6 +4550,10 @@
 
 - `src/content/posts/translations/acoup-journey-of-the-roman-gladius.mdx`
 
+## <https://chaudronchromatique.blogspot.com>
+
+- `src/content/posts/translations/principia-apocrypha.mdx`
+
 ## <https://chiquitafajita.blogspot.com/2022/04/combined-encounter-checks-tables-using-d.html>
 
 - `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
@@ -4706,6 +4710,10 @@
 ## <https://creativecommons.org/licenses/by-nc-sa/3.0>
 
 - `src/content/posts/translations/alexandrian-eclipse-phase-ego-hunter-prep-notes.mdx`
+
+## <https://creativecommons.org/licenses/by-nc-sa/4.0>
+
+- `src/content/posts/translations/principia-apocrypha.mdx`
 
 ## <https://creativecommons.org/licenses/by-nc/4.0>
 
@@ -6028,6 +6036,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Stagwick>
+
+- `src/content/posts/forgotten-realms/stagwick.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Sune>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
@@ -6082,6 +6094,10 @@
 ## <https://forum.rpg.net/showthread.php?724379>
 
 - `src/content/posts/translations/forgotten-realms-the-north-and-the-importance-of-art.mdx`
+
+## <https://forums.cormyrdalelands.com/index.php?topic=20994.0>
+
+- `src/content/posts/forgotten-realms/dwarven-priesthood.mdx`
 
 ## <https://fractalfoundation.org/resources/what-are-fractals>
 
@@ -6304,6 +6320,14 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://indigogames.ru/product/fae-pdf>
+
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
+## <https://indigogames.ru/product/fate-core-pdf>
+
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
 ## <https://inkwellideas.com/free-tools/random-city-map-generator>
 
 - `src/content/posts/translations/ludusludorum-low-prep-2-tarterian-highway.mdx`
@@ -6397,9 +6421,9 @@
 
 - `src/content/posts/translations/practical-polytheism-part-ii-practice.mdx`
 
-## <https://lithyscaphe.blogspot.com/p/principia-apocrypha.html>
+## <https://lithyscaphe.blogspot.com>
 
-- `src/content/posts/translations/what-is-a-dungeon-crawl.mdx`
+- `src/content/posts/translations/principia-apocrypha.mdx`
 
 ## <https://longstoryshort.app/long/dungeon-ecosystem>
 
@@ -6832,6 +6856,10 @@
 
 - `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
 
+## <https://pnprpg.ru/blog/2018/10/15/principia-apocrypha>
+
+- `src/content/posts/translations/principia-apocrypha.mdx`
+
 ## <https://podcasts.apple.com/us/podcast/bastionland-podcast-tabletop-roleplaying-game-design/id1506416713>
 
 - `src/content/posts/translations/prismatic-wasteland-secret-to-realism-in-games.mdx`
@@ -7013,6 +7041,10 @@
 
 - `src/content/posts/translations/writing-your-gms-guide.mdx`
 
+## <https://roll1d100.blogspot.com>
+
+- `src/content/posts/translations/principia-apocrypha.mdx`
+
 ## <https://roll20.net>
 
 - `src/content/posts/translations/slyflourish-finding-players.mdx`
@@ -7048,6 +7080,10 @@
 ## <https://rpgcharacters.wordpress.com/2016/12/13/the-hall-of-daniau-the-defender>
 
 - `src/content/posts/translations/coinsandscrolls-building-castles.mdx`
+
+## <https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BA%D0%BE%D1%80%D0%B8>
+
+- `src/content/posts/forgotten-realms/flora-of-the-forgotten-realms.mdx`
 
 ## <https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%8F%29>
 
@@ -7206,6 +7242,7 @@
 
 ## <https://slyflourish.com/guide_to_narrative_combat.html>
 
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
 ## <https://slyflourish.com/guide_to_published_adventures.html>
@@ -7262,6 +7299,7 @@
 
 ## <https://slyflourish.com/lazydm>
 
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
 - `src/content/posts/translations/ludusludorum-low-prep-6-blending-scenarios.mdx`
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
 
@@ -12215,6 +12253,10 @@
 
 - `src/content/posts/translations/tribality-fighter-class-part-thirteenth-age.mdx`
 
+## <https://www.abeir-toril.ru/adventures/gosti-sverhu.html>
+
+- `src/content/posts/translations/visitors-from-above.mdx`
+
 ## <https://www.academia.edu/59945427/A_Numbers_Game_The_Size_of_the_Slave_Population_in_Classical_Athens_Journal_of_Classical_Studies_Matica_Srpska_23_2021_pp_87_112>
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
@@ -12304,6 +12346,18 @@
 ## <https://www.amazon.com/Time-Travelers-Wife-Audrey-Niffenegger/dp/015602943X>
 
 - `src/content/posts/translations/five-kinds-of-plot.mdx`
+
+## <https://www.amazon.com/dp/0786965606>
+
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
+## <https://www.amazon.com/dp/0786965622>
+
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
+## <https://www.amazon.com/dp/190898340X>
+
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/0312862075/digitalcomics>
 
@@ -13815,6 +13869,10 @@
 
 - `src/content/posts/translations/dump-stat-deep-dive-fireball-spell.mdx`
 
+## <https://www.dndbeyond.com/posts/360-using-abstract-maps>
+
+- `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
 ## <https://www.dndbeyond.com/search?q=Robe%20of%20Scintillating%20Colors>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
@@ -14181,6 +14239,10 @@
 ## <https://www.drivethrurpg.com/product/194344/Apocalypse-World-2nd-Ed?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-standoffs-surprise.mdx`
+
+## <https://www.drivethrurpg.com/product/197158>
+
+- `src/content/posts/translations/principia-apocrypha.mdx`
 
 ## <https://www.drivethrurpg.com/product/197158/Maze-Rats?affiliate_id=81207>
 
@@ -15038,6 +15100,10 @@
 
 - `src/content/posts/translations/acoup-siege-of-gondor-part-v-flails.mdx`
 
+## <https://www.questingblog.com>
+
+- `src/content/posts/translations/principia-apocrypha.mdx`
+
 ## <https://www.quora.com/How-fast-did-ancient-ships-travel>
 
 - `src/content/posts/translations/ship-movement-rates.mdx`
@@ -15177,6 +15243,10 @@
 ## <https://www.scribd.com/doc/271962069/Godfathom>
 
 - `src/content/posts/translations/ludusludorum-low-prep-6-blending-scenarios.mdx`
+
+## <https://www.scribd.com/doc/314234107/AD-D-Forgotten-Realms-Dwarves-Deep>
+
+- `src/content/posts/forgotten-realms/dwarven-priesthood.mdx`
 
 ## <https://www.skullsplitterdice.com/blogs/andrars-rumblings/ultimate-necromancers-guide>
 
@@ -15473,6 +15543,10 @@
 ## <https://www.wolframalpha.com/input?i=line+through+%2820,+0.28%29+and+%2840,+0.73%29>
 
 - `src/content/posts/translations/delta-more-missile-modeling.mdx`
+
+## <https://www.worldanvil.com/w/not-forgotten-realms-palant/a/D0A1D182D0B0D0B3D0B2D0B8D0BA-article>
+
+- `src/content/posts/forgotten-realms/stagwick.mdx`
 
 ## <https://www.worldcraftclub.com/podcast/44-rjd20-trusting-your-visitant-with-your-world>
 

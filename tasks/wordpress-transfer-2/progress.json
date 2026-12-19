@@ -610,43 +610,22 @@
     "fileSha256": "4b7c4bb5e5abe564241fcc7695b5a75d3cd4fa8ab7ac6ef989c3d8959ed3813a"
   },
   "WP-086": {
-    "state": "staged",
+    "state": "done",
     "title": "Fate зоны в D&D 5e",
     "verifiedArchiveCopies": 2,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 0 из 2.",
+    "note": "Майк Ши, редакция 2019 года. Сохранены ранние примеры. Взамен отсутствующего снимка PAX East добавлена ссылка на фотографию в другой статье автора.",
     "archiveMediaUrls": 2,
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/fate-style-zones-in-5e.mdx",
-    "draftSha256": "d55ac43603000aa494fc75b4bfb3cc6f809a70a164bc367e9c7ccfd9615941a8",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/05/25/fate-zony-v-dd-5e/",
     "sourceSha256": "bab6b4a643aed87d875382b7a587413bb31baa94198c664a0ef9446afecdec19",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 2,
-      "link": 10,
-      "heading": 5,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 2,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/fate-style-zones-in-5e.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftImages": [
-      {
-        "image": "https://pp.userapi.com/c846321/v846321927/202063/fqHwqbrZE8Q.jpg",
-        "link": "https://pp.userapi.com/c846321/v846321927/202063/fqHwqbrZE8Q.jpg",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://pp.userapi.com/c846321/v846321108/1f9192/QGXvnXuDPJE.jpg",
-        "link": "https://pp.userapi.com/c846321/v846321108/1f9192/QGXvnXuDPJE.jpg",
-        "alt": "",
-        "order": 2
-      }
-    ],
-    "draftMedia": []
+    "fileSha256": "9bd2d5cab5ef5b9ff83acfc0456cbffd55c8e93afd8fddb8a8352d1333494938"
   },
   "WP-087": {
     "state": "done",
@@ -887,28 +866,21 @@
     "fileSha256": "5a625fb104afeba5b236b186e824f50abe2385b263de5913aebda12e394b4ada"
   },
   "WP-100": {
-    "state": "staged",
+    "state": "done",
     "title": "#Теория — Principia Apocrypha",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/principia-apocrypha.mdx",
-    "draftSha256": "78a4cfd0bee4f6e9fcb0a7f08a438cfa09bc3bd17fd66a33c714ab19f0d6e749",
+    "note": "Бен Милтон, Стивен Лампкин и Дэвид Перри. Перевод Zoid ZZX. Сохранены авторские обозначения, лицензия и ссылка на русский перевод.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/07/%d1%82%d0%b5%d0%be%d1%80%d0%b8%d1%8f-principia-apocrypha/",
     "sourceSha256": "e13c52ebe200c1fa730a200b50a622f7199bbb227be2c987b4ec4f0fdd165027",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 9,
-      "heading": 48,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/principia-apocrypha.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "22055768e19dea8e8e7e768fef0517dbeebb78084bdfaeaf0cde24e355366f36"
   },
   "WP-101": {
     "state": "done",
@@ -1007,143 +979,89 @@
     "fileSha256": "3c63b3a57b0d330b39de29ca5c4b905b65705c40bd2845e804c9ff605418f00b"
   },
   "WP-108": {
-    "state": "staged",
+    "state": "done",
     "title": "Календарь в Забытых Королевствах",
     "verifiedArchiveCopies": 3,
-    "note": "Взята третья копия с четырьмя таблицами и семью иллюстрациями. Требуется сверка и вычитка. Изображения в проекте — 6 из 7.",
+    "note": "Компиляция Антона Палихова по трём архивным копиям и его странице на World Anvil. Восстановлены шесть разных календарей. Две ссылки вели на один рисунок, второй вариант lowres2 не найден.",
     "archiveMediaUrls": 9,
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/calendar-of-harptos.mdx",
-    "draftSha256": "c3866d555ac2c5760e8854d724aab3e086d308c6ef80ff392d3d68afbfd41376",
     "sourceCopy": 3,
     "sourceUrl": "https://adventurersleague.wordpress.com/calendar-forgotten-realms/",
     "sourceSha256": "c5ba7d609b1d7e2e104c7114f4c8ff44d23c432f25baed627ce3dde400f49441",
-    "draftChecks": {
-      "mdx": true,
-      "table": 4,
-      "image": 7,
-      "link": 15,
-      "heading": 15,
-      "tableRow": 59,
-      "localImages": 6,
-      "externalImages": 1,
-      "selectedTerms": 2,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/calendar-of-harptos.mdx",
+    "checks": {
+      "native": true
     },
-    "draftImages": [
-      {
-        "image": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_of_harptos_lowres.jpg?w=123&h=174&ssl=1",
-        "link": "https://adventurersleague.wordpress.com/2018/07/20/calendar-forgotten-realms/calendar_of_harptos_lowres/",
-        "alt": "calendar_of_harptos_lowres",
-        "order": 1
-      },
-      {
-        "image": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_of_harptos_lowres2.jpg?w=123&h=174&ssl=1",
-        "link": "https://adventurersleague.wordpress.com/2018/07/20/calendar-forgotten-realms/calendar_of_harptos_lowres2/",
-        "alt": "calendar_of_harptos_lowres2",
-        "order": 2
-      },
-      {
-        "image": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_harptos3.jpg?w=123&h=174&ssl=1",
-        "link": "https://adventurersleague.wordpress.com/2018/07/20/calendar-forgotten-realms/calendar_harptos3/",
-        "alt": "calendar_harptos3",
-        "order": 3
-      },
-      {
-        "image": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar1.jpg?w=115&h=174&ssl=1",
-        "link": "https://adventurersleague.wordpress.com/2018/07/20/%d0%b0-%d1%87%d1%82%d0%be-%d0%b5%d1%81%d1%82%d1%8c-%d0%b2%d0%ba%d1%83%d1%81%d0%bd%d0%be%d0%b3%d0%be-%d0%bd%d0%b0-candlekeep-com-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b0-%d0%bf%d1%83%d1%82%d0%b5%d1%88%d0%b5/calendar1/",
-        "alt": "calendar1",
-        "order": 4
-      },
-      {
-        "image": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_harptos.jpg?w=215&h=279&ssl=1",
-        "link": "https://adventurersleague.wordpress.com/2018/07/20/%d0%b0-%d1%87%d1%82%d0%be-%d0%b5%d1%81%d1%82%d1%8c-%d0%b2%d0%ba%d1%83%d1%81%d0%bd%d0%be%d0%b3%d0%be-%d0%bd%d0%b0-candlekeep-com-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b0-%d0%bf%d1%83%d1%82%d0%b5%d1%88%d0%b5/calendar_harptos/",
-        "alt": "calendar_harptos",
-        "order": 5
-      },
-      {
-        "image": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg?w=277&h=279&ssl=1",
-        "link": "https://adventurersleague.wordpress.com/2018/07/20/%d0%b7%d0%b0%d0%b3%d0%b0%d0%b4%d0%be%d1%87%d0%bd%d1%8b%d0%b9-%d1%84%d0%b0%d1%8d%d1%80%d1%83%d0%bd-%d1%84%d0%b5%d1%81%d1%82%d0%b8%d0%b2%d0%b0%d0%bb%d0%b8-%d0%b3%d0%bb%d1%83%d0%b1%d0%be%d0%ba%d0%be/calendar_fr_hraptos_rus/",
-        "alt": "Это календарь Харптоса, официальная система летоисчисления в Забытых Королевствах.",
-        "order": 6
-      },
-      {
-        "image": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg",
-        "link": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg",
-        "alt": "calendar_fr_hraptos_rus",
-        "order": 7
-      }
-    ],
-    "draftMedia": [
+    "fileSha256": "ca3da869adb9cfa958e84dd144d074696b65a410c9ba4f29e98f191f0e497ae5",
+    "restoredFiles": [
       {
         "url": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_of_harptos_lowres.jpg?w=123&h=174&ssl=1",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-108-01.jpg",
+        "file": "public/images/calendar-of-harptos-1.jpg",
         "blob": "b945522de02cc159d5d63af1d5d8b2d529dd44b0",
         "sha256": "8b582a4c88cadcb38d5333980d250d936ff230a459cc129da5313cbc441d7ffd"
       },
       {
         "url": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_harptos3.jpg?w=123&h=174&ssl=1",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-108-03.jpg",
+        "file": "public/images/calendar-of-harptos-3.jpg",
         "blob": "63d3cef0cb282333e72ae0b59d4474977abd0a54",
         "sha256": "d1a3723c44939b076b19664eb89c91861f0b4757231d4676b96f3bee723e69a3"
       },
       {
         "url": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar1.jpg?w=115&h=174&ssl=1",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-108-04.jpg",
+        "file": "public/images/calendar-of-harptos-4.jpg",
         "blob": "239a11d964d724a34bbeeb34fbe213e39f762ff6",
         "sha256": "5497823b16787d5cc59fddd22733f5ea1d267fe3f8d929577d5aedcf9e68c9d3"
       },
       {
         "url": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_harptos.jpg?w=215&h=279&ssl=1",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-108-05.jpg",
+        "file": "public/images/calendar-of-harptos-5.jpg",
         "blob": "3703129298e984b7ae25aebe646e288f67e6b295",
         "sha256": "6e494ef3925b80c71103dcdab591292fde19d8ddc19f1e2d4f99a20bb12cf1d0"
       },
       {
         "url": "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg?w=277&h=279&ssl=1",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-108-06.jpg",
+        "file": "public/images/calendar-of-harptos-6.jpg",
         "blob": "62d0b1e2454521f7e073ed5a44f8dccc245b3435",
         "sha256": "a24a864794bc8787e6a3e3950f71f10231380509cf1925fd066872258c21f436"
       },
       {
         "url": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-108-07.jpg",
+        "file": "public/images/calendar-of-harptos-6.jpg",
         "blob": "62d0b1e2454521f7e073ed5a44f8dccc245b3435",
         "sha256": "a24a864794bc8787e6a3e3950f71f10231380509cf1925fd066872258c21f436"
+      },
+      {
+        "url": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus_full.jpg?w=763&h=1080",
+        "file": "public/images/calendar-of-harptos-full.webp",
+        "blob": "3f324def9b3dcd5316e8bd833cfae61d0b9b70ea",
+        "sha256": "0f5e08d985fc5e134ca1f0977490af316e3291a25b4b71cb482667c265f04c3c"
       }
     ]
   },
   "WP-109": {
-    "state": "staged",
+    "state": "done",
     "title": "Флора «Забытых Королевств»",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 0 из 1.",
+    "note": "Девять растений по разделу Flora, с. 11–13. Русские карточки и ссылка на World Anvil сохранены. Иллюстрация восстановлена в формате WebP.",
     "archiveMediaUrls": 1,
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/flora-of-the-forgotten-realms.mdx",
-    "draftSha256": "3fd2175b835d84992d1106d22ee1780f1ff9593148221c5747c281d83b0d399a",
     "sourceCopy": 1,
     "sourceUrl": "https://adventurersleague.wordpress.com/2018/11/12/%d1%84%d0%bb%d0%be%d1%80%d0%b0-%d0%b7%d0%b0%d0%b1%d1%8b%d1%82%d1%8b%d1%85-%d0%ba%d0%be%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%81%d1%82%d0%b2/",
     "sourceSha256": "a834206105feef9e18c641acb1f37c1a7eb299bd19af5b6f233454f811e719da",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 1,
-      "link": 1,
-      "heading": 9,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 1,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/flora-of-the-forgotten-realms.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftImages": [
+    "fileSha256": "ede92a3309936584bd5b7ff5b60f710bc94d3410eb1c8bb353d1093ae56de7b1",
+    "restoredFiles": [
       {
-        "image": "https://pp.userapi.com/c851428/v851428210/4033e/fk0ng69oTFY.jpg",
-        "link": "https://pp.userapi.com/c851428/v851428210/4033e/fk0ng69oTFY.jpg",
-        "alt": "",
-        "order": 1
+        "url": "https://pp.userapi.com/c851428/v851428210/4033e/fk0ng69oTFY.jpg",
+        "file": "public/images/flora-of-the-forgotten-realms-1.webp",
+        "blob": "ccec2f246c316e048504b8cefbc4678297d20649",
+        "sha256": "2948275464f143fb962ec6f3df0cdcebb3dfa9651e24684095b9a15fb52cbb43"
       }
-    ],
-    "draftMedia": []
+    ]
   },
   "WP-110": {
     "state": "staged",
@@ -1170,296 +1088,165 @@
     "draftMedia": []
   },
   "WP-111": {
-    "state": "staged",
+    "state": "done",
     "title": "Стагвик",
     "verifiedArchiveCopies": 2,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 1 из 1.",
+    "note": "Две копии и Storm King’s Thunder. Parnast, Stagwick, and Beregost, с. 7–11. Восстановлена карта. Ответственный за содержание — Трэвис Вудолл. Переводчик не указан.",
     "archiveMediaUrls": 2,
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/stagwick.mdx",
-    "draftSha256": "62ee73d321336516aab84838b6d3f084f0b5eada2c2f5469f559db9dbbbe37c2",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2018/04/24/stagvik/",
     "sourceSha256": "04ed1c202c30b398a1ee19d9f4cbbfa78d0be4ebf6dbd66b9832f685b9b53d29",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 1,
-      "link": 3,
-      "heading": 4,
-      "tableRow": 0,
-      "localImages": 1,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/stagwick.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftImages": [
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2018/07/stagwick.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2018/07/stagwick.png",
-        "alt": "stagwick.png",
-        "order": 1
-      }
-    ],
-    "draftMedia": [
+    "fileSha256": "b175cf2d2653f379eb964c4a51818f9cd1de1e5c28a45934d4671051149312be",
+    "restoredFiles": [
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2018/07/stagwick.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-111-01.png",
+        "file": "public/images/stagwick-1.png",
         "blob": "c15f2341dc4039f5da95b7cb38927b987737d63a",
         "sha256": "088aa55a2d262cee9e86e2db9abae0cbf4775aba8c26392c1ede2b5a5abcf9de"
       }
     ]
   },
   "WP-112": {
-    "state": "staged",
+    "state": "done",
     "title": "Клерики дварфов",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/dwarven-priesthood.mdx",
-    "draftSha256": "9509127ee7019300562959e7fecb97e8399987151fade250352e8329305afe6e",
+    "note": "Перевод Yuri Kukuts из двух книг. Дана ссылка на публикацию подборки, источники указаны по разделам. В архиве нет рисунков.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%ba%d0%bb%d0%b5%d1%80%d0%b8%d0%ba%d0%b8-%d0%b4%d0%b2%d0%b0%d1%80%d1%84%d0%be%d0%b2/",
     "sourceSha256": "eee145f8a36b35aed2b02c509e6daaadb8bc21653043faf6b229514e869e1286",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 15,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 1,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/dwarven-priesthood.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "0fe58713d760f88ab167e993ff0b8f95fe17c9a5cdb65e1006576484e220cab0"
   },
   "WP-113": {
-    "state": "staged",
+    "state": "done",
     "title": "Морндинсамман – дварфийский пантеон",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 17 из 17.",
+    "note": "Составной перевод Yuri Kukuts из шести изданий. Проверены 14 таблиц и 12 догматов, восстановлены 17 иллюстраций.",
     "archiveMediaUrls": 17,
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/morndinsamman.mdx",
-    "draftSha256": "6fdc340ba7df84485c913eb9bb4052efec85882343bc30d19ea765485c88c36f",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%bc%d0%be%d1%80%d0%bd%d0%b4%d0%b8%d0%bd%d1%81%d0%b0%d0%bc%d0%bc%d0%b0%d0%bd-%d0%b4%d0%b2%d0%b0%d1%80%d1%84%d0%b8%d0%b9%d1%81%d0%ba%d0%b8%d0%b9-%d0%bf%d0%b0%d0%bd%d1%82%d0%b5%d0%be%d0%bd/",
     "sourceSha256": "0759fb6579298d5bbcf8171914ff6c73b14dae4aa6661775ffeadc07c54f39e0",
-    "draftChecks": {
-      "mdx": true,
-      "table": 14,
-      "image": 17,
-      "link": 1,
-      "heading": 14,
-      "tableRow": 110,
-      "localImages": 17,
-      "externalImages": 0,
-      "selectedTerms": 2,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/morndinsamman.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftImages": [
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_1.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_1.png",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_2.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_2.png",
-        "alt": "",
-        "order": 2
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_3.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_3.png",
-        "alt": "",
-        "order": 3
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_4.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_4.png",
-        "alt": "",
-        "order": 4
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_5.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_5.png",
-        "alt": "",
-        "order": 5
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_6.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_6.png",
-        "alt": "",
-        "order": 6
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_7.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_7.png",
-        "alt": "",
-        "order": 7
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_8.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_8.png",
-        "alt": "",
-        "order": 8
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_9.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_9.png",
-        "alt": "",
-        "order": 9
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_10.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_10.png",
-        "alt": "",
-        "order": 10
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_11.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_11.png",
-        "alt": "",
-        "order": 11
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_12.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_12.png",
-        "alt": "",
-        "order": 12
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_13.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_13.png",
-        "alt": "",
-        "order": 13
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_14.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_14.png",
-        "alt": "",
-        "order": 14
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_15.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_15.png",
-        "alt": "",
-        "order": 15
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_16.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_16.png",
-        "alt": "",
-        "order": 16
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_17.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_17.png",
-        "alt": "",
-        "order": 17
-      }
-    ],
-    "draftMedia": [
+    "fileSha256": "a1b2afa2de60fe62b4dda6818ee7f651f1a608e1099e8f34a527c75fdc862bb8",
+    "restoredFiles": [
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_1.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-01.png",
+        "file": "public/images/morndinsamman-1.png",
         "blob": "2efe01cf770a5ec8182008160178f88515951890",
         "sha256": "4025317c97f678651bb201eb9887b1ba8f88b2bbe6d157770c2a926921f95936"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_2.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-02.png",
+        "file": "public/images/morndinsamman-2.png",
         "blob": "16f5d17ed2e31b2c122c9d812c3421fa30b2db91",
         "sha256": "df6fbfa8226cb591df40804d2bcc009e362194f0ab6f982a05b766c8898b8fe9"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_3.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-03.png",
+        "file": "public/images/morndinsamman-3.png",
         "blob": "2c334e42ab17dd6f44123a9dcdad1cd0834fcaa3",
         "sha256": "05509ecc7f2de39d67f2bdeb996cf8219b34a67221efcb206c7428bf7d844c00"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_4.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-04.png",
+        "file": "public/images/morndinsamman-4.png",
         "blob": "1011b0eaafb353de51842e994a29dd3c520d65cb",
         "sha256": "2f785c2bfd42b7af19379cc8feec7e7924fa3fbb107166371caa85ae43ba633d"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_5.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-05.png",
+        "file": "public/images/morndinsamman-5.png",
         "blob": "a17fda67adfb7de000e2d828ccb5eeae3c695466",
         "sha256": "63d37f1f2ff2bfd32422907c1d1ae37df209101a88a7909f397c8d5e23f7f0bc"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_6.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-06.png",
+        "file": "public/images/morndinsamman-6.png",
         "blob": "a581bad4356b6ed8e35c67129c283184716dd785",
         "sha256": "3b42547c33b3c5646efe69d81e934e2d1089187c370fe8adbe97870b627f00df"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_7.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-07.png",
+        "file": "public/images/morndinsamman-7.png",
         "blob": "d2db2a8b6f9fa335f8a33c04fc9f93298146f571",
         "sha256": "61c528d6d90e4d5102d3f0c4750f6fee7c9b5c58cfbc99c5f9b62abeae0674a5"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_8.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-08.png",
+        "file": "public/images/morndinsamman-8.png",
         "blob": "cf794a0c43c988811679a03a74bda1188f4f2bab",
         "sha256": "1b55b5374b295acde6776434a1a91592458d6bee9ae08833906a796f64caef08"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_9.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-09.png",
+        "file": "public/images/morndinsamman-9.png",
         "blob": "175a09d32358caa60c4d900cba43c6e6c6191709",
         "sha256": "93af44d00c9a2730ed4f402898e4be1803dc159cd065f431bbc6bc9edddefc85"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_10.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-10.png",
+        "file": "public/images/morndinsamman-10.png",
         "blob": "2f39520c26d0d3ff9f778e9a23f73b0d90788f17",
         "sha256": "7ef184211e71285aeb221e961b6a1a04b42b6758665e093bfc1e346f8aa659c8"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_11.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-11.png",
+        "file": "public/images/morndinsamman-11.png",
         "blob": "865bb11fa8ad86e61ae5786474e97aaf306f4a60",
         "sha256": "24637538812bcbfa75222ba0f86b8c2d94abe5db0d17f1ac389195e44859cff1"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_12.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-12.png",
+        "file": "public/images/morndinsamman-12.png",
         "blob": "395e653ab72d045777210fb4da355f16fa2a7aa7",
         "sha256": "0109011e43b0cb797310dc98376a757690fe7cd638ac10c78a954a2f91610e49"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_13.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-13.png",
+        "file": "public/images/morndinsamman-13.png",
         "blob": "64a10b89b546befa21b0a6b5c538bb57b3f576df",
         "sha256": "2246aa8b1a496c8197e176a9c8ffdcd592c8b64215018adbc44816e995f25f1e"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_14.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-14.png",
+        "file": "public/images/morndinsamman-14.png",
         "blob": "52ece28f61963becea319a1c2edb68a2daf7824c",
         "sha256": "63fdc5038537978cf52822a39a5ee9d12587d899926d9e7d888676dab44bfd77"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_15.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-15.png",
+        "file": "public/images/morndinsamman-15.png",
         "blob": "7b0865b274893401bdb954412606c599326b7f66",
         "sha256": "a6f117996f9c86dfd9418fc213e4c493614aae04778042032c0a68ef3a3cb1c9"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_16.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-16.png",
+        "file": "public/images/morndinsamman-16.png",
         "blob": "547534a70db7862572bd09388e3b31c43fb18cdd",
         "sha256": "9115ccb19bb7eb94c1b17d4a519104987f46d13ed036490a536b312b36032c12"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_17.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-113-17.png",
+        "file": "public/images/morndinsamman-17.png",
         "blob": "f7ba1abfa8ec86354b01964b55de7175173208d5",
         "sha256": "6b10c0e4099a656fe51d9d0ce0dbd4293e599b732377dc2928aa21c0e5f1eb54"
       }
@@ -1518,134 +1305,36 @@
     "fileSha256": "56ca3262bf6ae707be88dbba887a223f029b59d0439a82a4571b1862badca0de"
   },
   "WP-117": {
-    "state": "staged",
+    "state": "done",
     "title": "Добро и зло на Фаэруне",
     "verifiedArchiveCopies": 2,
-    "note": "В репозитории есть черновик dobro-i-zlo-na-faerune.mdx. Совпадает 97,9% уникальных семисловных фрагментов архивной записи. Требуется вычитать и оформить существующий черновик.",
+    "note": "Снят признак черновика по прежнему адресу. Томас Рид и Шон Рейнольдс, Champions of Valor, с. 6–12. У переводчика нет подписи.",
     "article": "src/content/posts/forgotten-realms/dobro-i-zlo-na-faerune.mdx",
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/dobro-i-zlo-na-faerune.mdx",
-    "draftSha256": "c5d161d9124ae7d9dc9f779c67d7a217dc295c2778746ce911588cb4618ea7bd",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2018/03/13/dobro-i-zlo-na-faerune/",
     "sourceSha256": "faf59db2a9b9fe54e2282e1c7502377bd610e5231e7e288907dd2d20d85a72d6",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 25,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "cb9ba7540ca75500a3db4e1f0f9d0234906277e6638ef627afb7286ffeea709f"
   },
   "WP-118": {
-    "state": "staged",
+    "state": "done",
     "title": "Краткая история мира Торил",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 0 из 13.",
+    "note": "Архивный материал AP Journal. Сохранены подпись рассказчика и ссылка на видео. Не получены 13 изображений и две иллюстрации, на которые вели пустые ссылки.",
     "archiveMediaUrls": 27,
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/a-brief-history-of-toril.mdx",
-    "draftSha256": "c5d5b261a2792fb4407ede7f96a113efcc1c2ec5493bbb9074aa9b065d078140",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/05/15/kratkaya-istoriya-mira-toril/",
     "sourceSha256": "370a1f1a17906fb75ca4a8c2a5efbcd5276c184a04e0b8987915e5439c544bb1",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 13,
-      "link": 5,
-      "heading": 9,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 13,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/a-brief-history-of-toril.mdx",
+    "checks": {
+      "native": true
     },
-    "draftImages": [
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/800px-Toril_space.jpg.pagespeed.ce.hbjxsvFlF6.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/800px-Toril_space.jpg",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/X_5697bef4.jpg.pagespeed.ce.9NBHs_WR_4.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/X_5697bef4.jpg",
-        "alt": "",
-        "order": 2
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/selune_and_shar_by_ladysiryna-da3cye1.jpg.pagespeed.ce.ejnW1vZ2Rg.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/selune_and_shar_by_ladysiryna-da3cye1.jpg",
-        "alt": "",
-        "order": 3
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/Sarrukh.jpg.pagespeed.ce.iU-FtKpkzQ.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/Sarrukh.jpg",
-        "alt": "",
-        "order": 4
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/Slaad.jpg.pagespeed.ce.Evqt0B-xJg.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/Slaad.jpg",
-        "alt": "",
-        "order": 5
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/185.gif.pagespeed.ce.oJKlrUQ7vu.gif",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/185.gif",
-        "alt": "",
-        "order": 6
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/merrouroboros-300x271.png.pagespeed.ce.RW4YqdmU7v.png",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/merrouroboros-300x271.png",
-        "alt": "",
-        "order": 7
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/sarrukh_empire-1.png.pagespeed.ce.edGS_PGGw4.png",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/sarrukh_empire-1.png",
-        "alt": "",
-        "order": 8
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/primative-batrachi.png.pagespeed.ce.0GfNZdjlSd.png",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/primative-batrachi.png",
-        "alt": "",
-        "order": 9
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/batrachi-empire.png.pagespeed.ce.X609YMP44E.png",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/batrachi-empire.png",
-        "alt": "",
-        "order": 10
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/EuSAabUZvY.jpeg.pagespeed.ce.UyX9DXGLGV.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/EuSAabUZvY.jpeg",
-        "alt": "",
-        "order": 11
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/faerun-24000-300x266.png.pagespeed.ce.2V7NkzfyJL.png",
-        "link": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/faerun-24000-300x266.png.pagespeed.ce.2V7NkzfyJL.png",
-        "alt": "",
-        "order": 12
-      },
-      {
-        "image": "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/Evermeet.jpg.pagespeed.ce.RLQ6zPxW-3.jpg",
-        "link": "http://apjournal.ru/wp-content/uploads/2017/12/Evermeet.jpg",
-        "alt": "",
-        "order": 13
-      }
-    ],
-    "draftMedia": []
+    "fileSha256": "070a3a15cd8dc2afb88988c710156bb46696bdacd648305309c8bec2981ba33d"
   },
   "WP-119": {
     "state": "done",
@@ -1889,271 +1578,49 @@
     "fileSha256": "8f3ba8106e621b9f298425261aed1cf2f95ce5776509d8b72f6802199634ca9a"
   },
   "WP-133": {
-    "state": "staged",
+    "state": "done",
     "title": "Обзор Dark Sun для OSE, Часть 1: Genre Rules",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 0 из 7.",
+    "note": "Сергей Померанцев. Фанатская адаптация Lixu. Сверены 18 классов и три способа определения характеристик. Семь иллюстраций не получены.",
     "archiveMediaUrls": 7,
-    "draft": "tasks/wordpress-transfer-2/drafts/articles/dark-sun-ose-genre-rules.mdx",
-    "draftSha256": "2e4a5a4cb4d7ca75de0b9c3c58ce1b0f7a2d4989952873466afd710e8b6a6523",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/21/obzor-dark-sun-dlya-ose-chast-1-genre-rules/",
     "sourceSha256": "d4d5bb23650e97fee8a77fb95aeb5efda05d710ec7aee9312eb4e97d18bceb26",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 7,
-      "link": 3,
-      "heading": 0,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 7,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/articles/dark-sun-ose-genre-rules.mdx",
+    "checks": {
+      "native": true
     },
-    "draftImages": [
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun1.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun1.png",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun2.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun2.png",
-        "alt": "",
-        "order": 2
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun3.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun3.png",
-        "alt": "",
-        "order": 3
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun4.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun4.png",
-        "alt": "",
-        "order": 4
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun5.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun5.png",
-        "alt": "",
-        "order": 5
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun6.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun6.png",
-        "alt": "",
-        "order": 6
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun7.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun7.png",
-        "alt": "",
-        "order": 7
-      }
-    ],
-    "draftMedia": []
+    "fileSha256": "3a84fc182b105d9726d72b0524e22d3bad04317412cf78ce4c23dd2200c3f737"
   },
   "WP-134": {
-    "state": "staged",
+    "state": "done",
     "title": "Обзор Dark Sun для OSE, Часть 2: Dungeon Master’s Guide",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 0 из 19.",
+    "note": "Сергей Померанцев. Сверены девять построений, шесть этапов боя и авторская сноска о нанесении урона. Не получены 19 иллюстраций.",
     "archiveMediaUrls": 19,
-    "draft": "tasks/wordpress-transfer-2/drafts/articles/dark-sun-ose-dungeon-masters-guide.mdx",
-    "draftSha256": "72713262339f1c4e6192726120ce63bde30a64e43b3059eb512c87656f4e5616",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/27/obzor-dark-sun-dlya-ose-chast-2-dungeon-masters-guide/",
     "sourceSha256": "47083958531988dbb03fe8cd7f2e9a3d2764d641b76702997c1ca8c5afaea164",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 19,
-      "link": 4,
-      "heading": 0,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 19,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/articles/dark-sun-ose-dungeon-masters-guide.mdx",
+    "checks": {
+      "native": true
     },
-    "draftImages": [
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun1.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun1.png",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun2.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun2.png",
-        "alt": "",
-        "order": 2
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun3.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun3.png",
-        "alt": "",
-        "order": 3
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun4.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun4.png",
-        "alt": "",
-        "order": 4
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun5.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun5.png",
-        "alt": "",
-        "order": 5
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun6.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun6.png",
-        "alt": "",
-        "order": 6
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun7.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun7.png",
-        "alt": "",
-        "order": 7
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun8.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun8.png",
-        "alt": "",
-        "order": 8
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun9.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun9.png",
-        "alt": "",
-        "order": 9
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun10.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun10.png",
-        "alt": "",
-        "order": 10
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun11.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun11.png",
-        "alt": "",
-        "order": 11
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun12.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun12.png",
-        "alt": "",
-        "order": 12
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun13.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun13.png",
-        "alt": "",
-        "order": 13
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun14.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun14.png",
-        "alt": "",
-        "order": 14
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun15.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun15.png",
-        "alt": "",
-        "order": 15
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun16.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun16.png",
-        "alt": "",
-        "order": 16
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun17.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun17.png",
-        "alt": "",
-        "order": 17
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun18.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun18.png",
-        "alt": "",
-        "order": 18
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun19.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun19.png",
-        "alt": "",
-        "order": 19
-      }
-    ],
-    "draftMedia": []
+    "fileSha256": "77cc9719d143c48f0f5da360b3eb82ae04a357102c752bd8c9d4a3aeb288b52b"
   },
   "WP-135": {
-    "state": "staged",
+    "state": "done",
     "title": "Сеттинг мира Мидгард от компании Kobold Pres",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 0 из 5.",
+    "note": "Обзор 2019 года. Уточнены семь особенностей мира и география, исправлены ссылки и названия книг. Добавлен переход к статье о Зобеке. Пять иллюстраций недоступны.",
     "archiveMediaUrls": 5,
-    "draft": "tasks/wordpress-transfer-2/drafts/articles/kobold-press-midgard.mdx",
-    "draftSha256": "7d8856728c17683ddf145ac7990589b1616b2361691526f46b57b8717ef48452",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/06/17/setting-mira-midgard-ot-kompanii-kobold-pres-2/",
     "sourceSha256": "5de888fcd1e7339287cc5695abdfd3e0748b1c50e8c243676850442c3df43dbd",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 5,
-      "link": 10,
-      "heading": 13,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 5,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/articles/kobold-press-midgard.mdx",
+    "checks": {
+      "native": true
     },
-    "draftImages": [
-      {
-        "image": "https://sun1-28.userapi.com/c855220/v855220779/5648b/MXk5MoA1i0E.jpg",
-        "link": "https://sun1-28.userapi.com/c855220/v855220779/5648b/MXk5MoA1i0E.jpg",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://pp.userapi.com/c855220/v855220779/564f0/PEbIpujUeas.jpg",
-        "link": "https://pp.userapi.com/c855220/v855220779/564f0/PEbIpujUeas.jpg",
-        "alt": "",
-        "order": 2
-      },
-      {
-        "image": "https://pp.userapi.com/c855220/v855220779/564e6/5-QPEVUj2AM.jpg",
-        "link": "https://pp.userapi.com/c855220/v855220779/564e6/5-QPEVUj2AM.jpg",
-        "alt": "",
-        "order": 3
-      },
-      {
-        "image": "https://pp.userapi.com/c855220/v855220779/564fd/wWyIAWJI_Zc.jpg",
-        "link": "https://pp.userapi.com/c855220/v855220779/564fd/wWyIAWJI_Zc.jpg",
-        "alt": "",
-        "order": 4
-      },
-      {
-        "image": "https://pp.userapi.com/c855220/v855220779/5650e/W7pXMD6xxDo.jpg",
-        "link": "https://pp.userapi.com/c855220/v855220779/5650e/W7pXMD6xxDo.jpg",
-        "alt": "",
-        "order": 5
-      }
-    ],
-    "draftMedia": []
+    "fileSha256": "ca9e1d71eb0dfc28229578198577cc05ad9789ced1787c095e43991fb3c92acb"
   },
   "WP-136": {
     "state": "done",
@@ -2277,323 +1744,209 @@
     "fileSha256": "e1d70c3c09e85fa626a7bbb5f827e70a79893ba66b02567358d8f84a58702ef3"
   },
   "WP-141": {
-    "state": "staged",
+    "state": "done",
     "title": "Магия со звезд",
     "verifiedArchiveCopies": 2,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/magic-from-the-stars.mdx",
-    "draftSha256": "a20f3a79070ab6f465c4c5e9b433426b4a9351d0dccf3ef0e1714159f4fb9587",
+    "note": "Стивен Шенд, перевод Sergei the Sage. Проверены обе версии и Dragon № 159, с. 15–18. Иллюстраций в архиве нет.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/07/magiya-so-zvezd-2/",
     "sourceSha256": "85677b9917442c73e0efcfd1d1ffbd5320a8ba5cc3ff1275c83b452042a1cc5a",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 3,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 1,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/magic-from-the-stars.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "d91f492af72c063bd0c712c0aa77a00cb582a081126889b6d3bbb137ef3b4eea"
   },
   "WP-142": {
-    "state": "staged",
+    "state": "done",
     "title": "“Йо-хо-хо и бутылка рома!”",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/spelljammer-pirates-and-privateers.mdx",
-    "draftSha256": "558eae528b37f57782c88fd99da904dfca538929e2b8e4928029ed02de4e1905",
+    "note": "Л. Ричард Бейкер III, Dragon № 183. Сохранено архивное название, в тексте дан оригинальный заголовок. Проверены 57 ячеек и 12 пояснений. Переводчик не указан.",
     "sourceCopy": 1,
     "sourceUrl": "https://adventurersleague.wordpress.com/2019/03/09/%d0%b9%d0%be-%d1%85%d0%be-%d1%85%d0%be-%d0%b8-%d0%b1%d1%83%d1%82%d1%8b%d0%bb%d0%ba%d0%b0-%d1%80%d0%be%d0%bc%d0%b0%ef%bb%bf/",
     "sourceSha256": "f56467e7811022ac65629fda749bd8149f7d8522b9044c8ae68727a18b0df41c",
-    "draftChecks": {
-      "mdx": true,
-      "table": 1,
-      "image": 0,
-      "link": 1,
-      "heading": 9,
-      "tableRow": 20,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/spelljammer-pirates-and-privateers.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "1087598aa2d0f72409f0df3e3428d5836272c90ef5007b048fdd923b8f3ce04b"
   },
   "WP-143": {
-    "state": "staged",
+    "state": "done",
     "title": "Воины ветра",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/warriors-of-the-wind.mdx",
-    "draftSha256": "cf0ee8ce93f52a2e3bb6e1f06fc3bdb8e4930e74a044251b705143e3fe029a23",
+    "note": "Майкл Ламберт, Dragon № 244, с. 23–33. Перевёл Дрого. Сверены пять таблиц, четыре блока параметров и 12 предметов.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/19/voiny-vetra/",
     "sourceSha256": "ae45ae0205ef27f20a437e12fcc2ae87edf58f025300af29339035e81277c76c",
-    "draftChecks": {
-      "mdx": true,
-      "table": 5,
-      "image": 0,
-      "link": 1,
-      "heading": 32,
-      "tableRow": 23,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 3,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/warriors-of-the-wind.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "47654b7b4cf1ab9fc78b61dc01e251ace31d32386cdc4fe09757cee456d86382"
   },
   "WP-144": {
-    "state": "staged",
+    "state": "done",
     "title": "Гости сверху",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 5 из 5.",
+    "note": "Шонн Эверетт, Dungeon № 28, с. 50–69. Перевёл Дрого, редактор Silent. Восстановлены заставка и три карты. Карты C в архиве нет, дана ссылка на выпуск и номер страницы.",
     "archiveMediaUrls": 5,
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/visitors-from-above.mdx",
-    "draftSha256": "9d2081f1fa17dbf76177cbe348c4c474126976d1eb672d7ce5f3143e258325b0",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/gosti-sverhu/",
     "sourceSha256": "0b417d92dd07355fed86c41bd7e2ef7a261da50b8003f6d7865cbe863dd4e7e6",
-    "draftChecks": {
-      "mdx": true,
-      "table": 1,
-      "image": 5,
-      "link": 2,
-      "heading": 25,
-      "tableRow": 21,
-      "localImages": 5,
-      "externalImages": 0,
-      "selectedTerms": 4,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/visitors-from-above.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftImages": [
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_1.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_1.png",
-        "alt": "",
-        "order": 1
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_2.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_2.png",
-        "alt": "",
-        "order": 2
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_3.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_3.png",
-        "alt": "",
-        "order": 3
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_4.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_4.png",
-        "alt": "",
-        "order": 4
-      },
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_5.png",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_5.png",
-        "alt": "",
-        "order": 5
-      }
-    ],
-    "draftMedia": [
+    "fileSha256": "f57d90925b6cc06f602792ca8f246f248ee5057c4bbeaba17bfcce9d0aa51c8a",
+    "restoredFiles": [
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_1.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-144-01.png",
+        "file": "public/images/visitors-from-above-1.png",
         "blob": "7ecebcdae705b259e478b9f10cf0df57eb75e51e",
         "sha256": "6a5d44006f3c3e78c93a0f6a22807b6d31d1e627774aca8bdccd57ae2b181751"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_2.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-144-02.png",
+        "file": "public/images/visitors-from-above-2.png",
         "blob": "589f4672a6b95a3089cc2652a971db9f89020169",
         "sha256": "eda4d193a7adb1de0f539beb50feb98098bcffa5561e4eac2f1304b06876d0fd"
       },
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_3.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-144-03.png",
+        "file": "public/images/visitors-from-above-3.png",
         "blob": "88f283999ff94704034a62afd5cd941a54a7d0dd",
         "sha256": "615aa13613efafe9a3b08c892bc1e50614152ccc0d4582b355cf1bbd81855b9e"
       },
       {
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_4.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-144-04.png",
-        "blob": "75a5391c0b78b8acedc294630b3c3258f22913a1",
-        "sha256": "72d4f55bc44c687271db0717bbe192e070b329cdcfd0bb92116cc39921d05b66"
-      },
-      {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_5.png",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-144-05.png",
+        "file": "public/images/visitors-from-above-5.png",
         "blob": "ee5acdd149b4e34ae49502c9ceb4f7a84bc37da0",
         "sha256": "1e3f25e10fc39ce248dcee7d2ac7bb02733fa7a98d5a39e0fd6832f0250bb6fa"
       }
     ]
   },
   "WP-145": {
-    "state": "staged",
+    "state": "done",
     "title": "Гномопад (Gnome Droppings)",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка. Изображения в проекте — 1 из 1.",
+    "note": "Кристофер Перкинс, Dungeon № 63. Восстановлена карта. Переводчик неизвестен. В английском распознавании есть пробелы на с. 26–27, эти фрагменты проверены по архиву.",
     "archiveMediaUrls": 1,
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/gnome-droppings.mdx",
-    "draftSha256": "53a7d014137389c4dc8d5bce39379f84784cd2145e38a41d18d6ed9bce5461bb",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/gnomopad-gnome-droppings/",
     "sourceSha256": "da85f2a5c4448f80e6fe40c5e0bc7cc222b18cb3fb741431626339c38ed6222d",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 1,
-      "link": 1,
-      "heading": 18,
-      "tableRow": 0,
-      "localImages": 1,
-      "externalImages": 0,
-      "selectedTerms": 1,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/gnome-droppings.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftImages": [
-      {
-        "image": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0313_gnome1.jpg",
-        "link": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0313_gnome1.jpg",
-        "alt": "",
-        "order": 1
-      }
-    ],
-    "draftMedia": [
+    "fileSha256": "76a94853e53e56ed6c6766942de1218609f39e8d86b9c409d8110361272fc12f",
+    "restoredFiles": [
       {
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0313_gnome1.jpg",
-        "file": "tasks/wordpress-transfer-2/drafts/media/wp-145-01.jpg",
+        "file": "public/images/gnome-droppings-1.jpg",
         "blob": "d0cd955f32d112bc939e9a5c1461deff6a632227",
         "sha256": "df0f5520523d7dae7295c4a96f6a07fbfd0ef5f54346ba1da331d64524979b05"
       }
     ]
   },
   "WP-146": {
-    "state": "staged",
+    "state": "done",
     "title": "КРАТКИЙ ЭКСКУРС В ИСТОРИЮ ВИКИНГОВ",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/vikings-2.mdx",
-    "draftSha256": "18675d3ef773590338282509556afa96c3d07aee7dfe15411dcf445704599dd5",
+    "note": "Дэвид «Зеб» Кук, HR1. Сверены с главой 2 HR1 повествование, 66 топонимов и 96 строк хронологии. Восстановлены Дорестад, Бове и два эпизода о Харальде. Сохранена оговорка о датах на шкале с делениями по десятилетиям. Переводчик в архиве не указан.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/kratkij-ekskurs-v-istoriyu-vikingov/",
     "sourceSha256": "b4e9047b7aff0aba9226f24d213e740b00ddbb8707c31cb39ad89dd717b73d5b",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 11,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/vikings-2.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "80a757720f142f840436b634a02cfa082294c46e05c9caf7b1b5b87fce04da52"
   },
   "WP-147": {
-    "state": "staged",
+    "state": "done",
     "title": "КАМПАНИИ ВИКИНГОВ — ГЕРОИ И СРАЖЕНИЯ",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/vikings-3.mdx",
-    "draftSha256": "3fe48db5c7ed135b327ed1a555ecdc89c2f22497e68fcc8e08f357852091881d",
+    "note": "Дэвид «Зеб» Кук, HR1, с. 14–32. Проверены три таблицы к100. Имя переводчика в архиве не указано.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/kampanii-vikingov-geroi-i-srazheniya/",
     "sourceSha256": "e967949cf4cc47ba473bda2f4ee03360eab6241a6b5dacac09153e2e3d4a5723",
-    "draftChecks": {
-      "mdx": true,
-      "table": 3,
-      "image": 0,
-      "link": 1,
-      "heading": 28,
-      "tableRow": 31,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 1,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/vikings-3.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "b49636d00c221606ebb47285a3abc46a73a720721ea19da58fd0dc54aeb36ce5"
   },
   "WP-148": {
-    "state": "staged",
+    "state": "done",
     "title": "КАМПАНИЯ ВИКИНГОВ — МАГИЯ РУН",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/vikings-4.mdx",
-    "draftSha256": "ffbf82623ff0ecf92ca0d8a1233af3b07b6b073d02981b2c3c9b0ed208b34972",
+    "note": "Дэвид «Зеб» Кук, HR1. Сверены с главой 4 HR1 все 24 руны, три этапа работы, время 15 + 1к20 минут, проверка Мудрости и два раунда на активацию. Проверены создание новых рун и второе зрение. Переводчик в архиве не указан.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/kampaniya-vikingov-magiya-run/",
     "sourceSha256": "69f679015e3c8ea49b1112416214fbd60c15f51ea77b6967bf4bf13819266df1",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 22,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 1,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/vikings-4.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "eb0085cefa864d3557b34d12bdee5bc7d44f4a5733059e9bcf40cd0ecfa281ee"
   },
   "WP-149": {
-    "state": "staged",
+    "state": "done",
     "title": "КАМПАНИИ ВИКИНГОВ — КУЛЬТУРА ВИКИНГОВ",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/vikings-7.mdx",
-    "draftSha256": "3b6dae18d8fe5e71f160d8235c2811196cd4880a4b4a7ee44ab9a00c39fae8f2",
+    "note": "Дэвид «Зеб» Кук, HR1, с. 69–87. Переводчик в архиве не указан. Связаны семь доступных глав.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/kampanii-vikingov-kultura-vikingov/",
     "sourceSha256": "1ae5620379ee70eae97f58630300f7a35a5ce7c6e92025c465f5c3721fe63eda",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 19,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 1,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/vikings-7.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "3f7a4a3b7764a7872598fd01ee2a8850a2c2b0c0c984f4ef7c8b74a5e901d15b"
   },
   "WP-150": {
-    "state": "staged",
+    "state": "done",
     "title": "КАМПАНИЯ ВИКИНГОВ — АТЛАС ТЕМНЫХ ВЕКОВ",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/translations/vikings-8.mdx",
-    "draftSha256": "4f614161f5264eae41547e81b50b622a923f678b186fb542efa58beceb131019",
+    "note": "Дэвид «Зеб» Кук, HR1. Сверены с главой 8 HR1 рассказ о карте Винланда, география северных стран, правление годи, союзы и мифические земли. Сохранена авторская версия мифов для игры. Переводчик в архиве не указан.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/kampaniya-vikingov-atlas-temnyh-vekov/",
     "sourceSha256": "bbd6befaaa9d0490f68fc9ba4911c48b60fc938a0040413d2624bd84f127ff98",
-    "draftChecks": {
-      "mdx": true,
-      "table": 0,
-      "image": 0,
-      "link": 1,
-      "heading": 4,
-      "tableRow": 0,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/translations/vikings-8.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "b29563efbddd3ade3f74603555f5e04d41c89cd325ef01866caa6943fe1a89b2"
   }
 }

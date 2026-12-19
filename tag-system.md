@@ -135,6 +135,13 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Shonn Everett`
+- `Ben Milton, Steven Lumpkin, David Perry`
+- `Michael Lambert`
+- `Christopher Perkins`
+- `David “Zeb” Cook`
+- `L. Richard Baker III`
+- `Steven E. Schend`
 - `Marcus L. Rowland`
 - `Jay Dragon`
 - `Jared Rascher`
@@ -320,6 +327,13 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Shonn Everett` | `Shonn Everett` |
+| `Ben Milton, Steven Lumpkin, David Perry` | `Ben Milton, Steven Lumpkin, David Perry` |
+| `Michael Lambert` | `Michael Lambert` |
+| `Christopher Perkins` | `Christopher Perkins` |
+| `David “Zeb” Cook` | `David “Zeb” Cook` |
+| `L. Richard Baker III` | `L. Richard Baker III` |
+| `Steven E. Schend` | `Steven E. Schend` |
 | `Marcus L. Rowland` | `Marcus L. Rowland` |
 | `Jay Dragon` | `Jay Dragon` |
 | `Jared Rascher` | `Jared Rascher` |
