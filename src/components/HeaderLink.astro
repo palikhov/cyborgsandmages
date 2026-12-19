@@ -1,28 +1,23 @@
 ---
-import type { HTMLAttributes } from "astro/types";
-
-type Props = HTMLAttributes<"a">;
+interface Props {
+	href: string;
+}
 
 const { href } = Astro.props;
-
-const { pathname } = Astro.url;
-
-let isActive = false;
-
-if (href != null) {
-	const link = href.toString();
-	isActive =
-		link.length > 0 &&
-		(pathname.startsWith("/posts" + link) || pathname.startsWith(link));
-}
-
-if (href === "/" && pathname !== "/") {
-	isActive = false;
-}
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const target = href.replace(/\/$/, "") || "/";
+// Category links point to page one, but the section also includes other pages and posts.
+const category = target.match(/^\/([^/]+)\/1$/)?.[1];
+const inSection = category && (path.startsWith(`/${category}/`) || path.startsWith(`/posts/${category}/`));
+const current = path === target ? "page" : inSection ? "location" : undefined;
 ---
 
 <a
 	href={href}
-	class:list={["font-medium hover:text-brand-crimson", { "text-brand-crimson": isActive }]}>
+	aria-current={current}
+	class:list={[
+		"rounded-sm underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-gold",
+		current ? "font-semibold text-brand-gold underline decoration-2" : "font-medium hover:text-brand-wave hover:underline"
+	]}>
 	<slot />
 </a>

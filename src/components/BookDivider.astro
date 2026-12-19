@@ -1,0 +1,44 @@
+---
+const vine = "M7 12C17 12 20 5 30 5C39 5 42 12 50 12C42 12 39 19 32 19C25 19 24 12 29 12C32 12 33 15 31 16";
+---
+
+<div class="book-divider" aria-hidden="true">
+	<svg viewBox="0 0 120 24" width="120" height="24" fill="currentColor" focusable="false">
+		{[false, true].map((mirror) => (
+			<g transform={mirror ? "translate(120 0) scale(-1 1)" : undefined}>
+				<circle cx="3" cy="12" r="1.5" />
+				<path d={vine} fill="none" stroke="currentColor" stroke-linecap="round" />
+				<path d="M9 12Q10 6 19 6Q16 11 9 12M14 12Q22 11 24 17Q17 17 14 12M41 5Q49 4 52 11Q46 10 41 5" />
+			</g>
+		))}
+		<path fill-rule="evenodd" d="M60 1L67 12L60 23L53 12ZM60 5L55 12L60 19L65 12Z" />
+		<path d="M60 8L62 12L60 16L58 12Z" />
+	</svg>
+</div>
+
+<style>
+	.book-divider {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		color: rgb(var(--brand-gold));
+	}
+
+	.book-divider::before,
+	.book-divider::after {
+		content: "";
+		flex: 1;
+		height: 1px;
+		background: linear-gradient(to right, transparent, currentColor);
+		opacity: 0.75;
+	}
+
+	.book-divider::after {
+		transform: scaleX(-1);
+	}
+
+	svg {
+		width: clamp(5rem, 12vw, 7.5rem);
+		height: auto;
+	}
+</style>

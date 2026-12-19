@@ -46,15 +46,7 @@ import { SITE_NAVIGATION, SITE_TITLE } from "../consts";
 				>Навигация</summary
 			>
 			<div class="mt-2 flex flex-col gap-2">
-				{
-					SITE_NAVIGATION.map((item) => (
-						<a
-							href={item.href}
-							class="font-medium hover:text-brand-crimson">
-							{item.label}
-						</a>
-					))
-				}
+				{SITE_NAVIGATION.map((item) => <HeaderLink href={item.href}>{item.label}</HeaderLink>)}
 			</div>
 		</details>
 	</nav>

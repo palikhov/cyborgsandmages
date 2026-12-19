@@ -11,6 +11,7 @@ import Swords from "~icons/tabler/swords";
 import Dice from "~icons/tabler/dice-5";
 import Castle from "~icons/tabler/building-castle";
 import BaseLayout from "~layouts/BaseLayout.astro";
+import BookDivider from "~components/BookDivider.astro";
 import PostCard from "~components/PostCard.astro";
 import RandomArticle from "~components/RandomArticle.astro";
 import banner from "~assets/branding/banner.jpg";
@@ -164,7 +165,7 @@ const projects = [
 			/>
 		</section>
 
-		<section class="border-y border-brand-mist py-6">
+		<section class="border-t border-brand-mist pt-6 pb-4 sm:pb-5">
 			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 				{
 					collections.map((item) => (
@@ -177,7 +178,9 @@ const projects = [
 			</div>
 		</section>
 
-		<nav aria-labelledby="topics-heading" class="py-8">
+		<BookDivider />
+
+		<nav aria-labelledby="topics-heading" class="py-4 sm:py-5">
 			<div class="mb-5 flex flex-wrap items-center justify-between gap-2">
 				<h2 id="topics-heading" class="font-serif text-2xl font-bold sm:text-3xl">Статьи по темам</h2>
 				<a href="/tags" class="section-link py-2">
@@ -198,7 +201,9 @@ const projects = [
 			</div>
 		</nav>
 
-		<section class="grid gap-8 py-8 lg:grid-cols-[1fr_1fr]">
+		<BookDivider />
+
+		<section class="grid gap-8 pt-4 pb-8 sm:pt-5 lg:grid-cols-[1fr_1fr]">
 			<nav aria-labelledby="guides-heading">
 				<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">С чего начать</p>
 				<h2 id="guides-heading" class="mb-4 font-serif text-2xl font-bold sm:text-3xl">Ключевые подборки</h2>
@@ -234,7 +239,9 @@ const projects = [
 
 		{posts.length > 0 && <RandomArticle post={posts[Math.floor(Math.random() * posts.length)]} total={posts.length} />}
 
-		<section class="py-8">
+		<BookDivider />
+
+		<section class="pt-4 pb-8 sm:pt-5">
 			<div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
 				<div>
 					<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">Новое</p>
