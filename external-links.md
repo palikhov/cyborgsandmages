@@ -1848,6 +1848,10 @@
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 - `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
 
+## <http://wiki.aerie.ru/wiki/%D0%A4%D0%BB%D0%B0%D0%BD>
+
+- `src/content/posts/forgotten-realms/factions-phlan.mdx`
+
 ## <http://wizards.com/dnd/Article.aspx?x=dnd/4ll/20140428>
 
 - `src/content/posts/translations/delta-dnd-next-battlesystem.mdx`
@@ -4065,15 +4069,15 @@
 
 - `src/content/posts/translations/total-generalship-part-iiib-officers.mdx`
 
+## <https://adventurersleague.fandom.com/wiki/Phlan>
+
+- `src/content/posts/forgotten-realms/factions-phlan.mdx`
+
 ## <https://adventurersleague.wikia.com/wiki/Mulmaster>
 
 - `src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 - `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
-
-## <https://adventurersleague.wordpress.com/2018/07/26/%d0%b4%d0%be%d0%b1%d1%80%d0%be-%d0%bf%d0%be%d0%b6%d0%b0%d0%bb%d0%be%d0%b2%d0%b0%d1%82%d1%8c-%d0%b2-%d1%8d%d0%b1%d0%b5%d1%80%d1%80%d0%be%d0%bd-%d0%b2%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b2>
-
-- `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
 
 ## <https://adventurersleague.wordpress.com/2018/10/27/%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%81%d1%82%d0%b8-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d1%83%d1%8e-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8e>
 
@@ -4094,6 +4098,14 @@
 ## <https://agora.ascsa.net/id/agora/monument/square%20peristyle>
 
 - `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
+
+## <https://ai.googleblog.com/2020/01/reformer-efficient-transformer.html>
+
+- `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
+
+## <https://aidungeon.io>
+
+- `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
 
 ## <https://alldeadgenerations.blogspot.com>
 
@@ -4127,9 +4139,31 @@
 
 - `src/content/posts/translations/alone-in-the-labyrinth-scale-sublimation.mdx`
 
+## <https://alphastream.org/index.php/2015/10/02/warming-up-for-dark-sun>
+
+- `src/content/posts/translations/alphastream-dark-sun-1.mdx`
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://alphastream.org/index.php/2017/01/04/return-of-the-classics>
+
+- `src/content/posts/translations/alphastream-dark-sun-1.mdx`
+
 ## <https://alphastream.org/index.php/2021/06/10/how-to-challenge-players-just-add-damage>
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
+
+## <https://alphastream.org/index.php/ashes-of-athas>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://alphastream.org/index.php/tag/downtime>
+
+- `src/content/posts/translations/alphastream-downtime-4.mdx`
+
+## <https://alphastream.org/wp-content/uploads/2019/11/Downtime-Reference-Sheet-v1.1.pdf>
+
+- `src/content/posts/translations/alphastream-downtime-2.mdx`
+- `src/content/posts/translations/alphastream-downtime-3.mdx`
 
 ## <https://americanart.si.edu/artwork/iron-mine-port-henry-new-york-16373>
 
@@ -4256,6 +4290,10 @@
 ## <https://asana.com/resources/what-is-timeboxing>
 
 - `src/content/posts/translations/welsh-piper-laws-of-worldbuilding.mdx`
+
+## <https://athas.org>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
 ## <https://atlas-games.com/product_tables/AG2003>
 
@@ -4394,6 +4432,10 @@
 ## <https://bmcr.brynmawr.edu/2021/2021.03.19>
 
 - `src/content/posts/translations/acoup-logistics-part-iii-on-the-move.mdx`
+
+## <https://boardgamegeek.com/boardgame/1628/elric>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
 ## <https://books.google.ca/books/about/Feudal_Society_in_Medieval_France.html?id=Hb8UDJM90-wC&redir_esc=y>
 
@@ -4667,6 +4709,7 @@
 
 ## <https://creativecommons.org/licenses/by-nc/4.0>
 
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
 ## <https://creativecommons.org/licenses/by/3.0>
@@ -4852,6 +4895,10 @@
 ## <https://diyanddragons.blogspot.com/2020/08/xp-for-exploration-maps-monster.html>
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
+
+## <https://dmdavid.com>
+
+- `src/content/posts/translations/alphastream-dark-sun-1.mdx`
 
 ## <https://dmdavid.com/tag/10-ways-to-build-a-character-that-will-earn-the-love-of-your-party>
 
@@ -5069,6 +5116,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
 
+## <https://dnd.wizards.com/articles/news/oracle-war>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
 ## <https://dnd.wizards.com/articles/news/rageofdemons>
 
 - `src/content/posts/translations/slushlush-playing-a-dragonborn-forgotten-realms-part-1.mdx`
@@ -5090,6 +5141,14 @@
 ## <https://dnd.wizards.com/products/tashas-cauldron-everything>
 
 - `src/content/posts/translations/dumpstat-pricing-magic-items-part-8.mdx`
+
+## <https://dnd.wizards.com/products/wildemount>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://dndadventurersleague.org>
+
+- `src/content/posts/translations/slyflourish-finding-players.mdx`
 
 ## <https://dndblogs.com>
 
@@ -5953,6 +6012,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Phlan>
+
+- `src/content/posts/forgotten-realms/factions-phlan.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -6036,6 +6099,10 @@
 
 - `src/content/posts/translations/alexandrian-visualizing-combat.mdx`
 
+## <https://gamebooks.org>
+
+- `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
+
 ## <https://gameofthrones.fandom.com/wiki/Arakh>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -6097,6 +6164,10 @@
 
 - `src/content/posts/translations/manage-your-information.mdx`
 
+## <https://gnomestew.com/gnomecast-55-session-zero>
+
+- `src/content/posts/translations/gnomestew-missing-session-zero.mdx`
+
 ## <https://gnomestew.com/how-do-i-pick-the-right-game>
 
 - `src/content/posts/translations/gnomestew-where-do-i-start-with-a-campaign.mdx`
@@ -6141,9 +6212,21 @@
 
 - `src/content/posts/translations/ludusludorum-old-school-magic-joseph-garcia.mdx`
 
+## <https://grognardia.blogspot.com/2022/02/white-dwarf-issue-26.html>
+
+- `src/content/posts/translations/space-travel-in-adnd.mdx`
+
 ## <https://grognardia.blogspot.com/2024/04/review-how-to-make-fantasy-sandbox.html>
 
 - `src/content/posts/translations/batintheattic-how-to-make-fantasy-sandbox.mdx`
+
+## <https://habr.com/ru/articles/161035>
+
+- `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
+
+## <https://habr.com/ru/articles/461177>
+
+- `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
 
 ## <https://hawkstower.wordpress.com/2015/06/16/comparing-the-red-wedding-to-historical-events>
 
@@ -6184,6 +6267,10 @@
 ## <https://historynet.com/weapons-of-world-war-i>
 
 - `src/content/posts/translations/mongols-logistics-of-grass.mdx`
+
+## <https://hobbyworld.ru/drevnij-uzhas>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
 
 ## <https://holiviantales.wordpress.com/gameplay/spells/beget-bogun>
 
@@ -6362,6 +6449,18 @@
 
 - `src/content/posts/translations/angrygm-the-gms-burden-and-other-stories.mdx`
 
+## <https://marketplace.dndbeyond.com/adventures/curse-of-strahd>
+
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
+
+## <https://marketplace.dndbeyond.com/adventures/out-of-the-abyss>
+
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
+
+## <https://marketplace.dndbeyond.com/adventures/tomb-of-annihilation>
+
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
+
 ## <https://mausritter.com>
 
 - `src/content/posts/translations/elmc-how-to-set-up-and-use-faction-turns.mdx`
@@ -6393,6 +6492,10 @@
 ## <https://medium.com/@increment/the-ambush-at-sheridan-springs-3a29d07f6836>
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
+
+## <https://medium.com/@shortformernie/public-domain-films-copyright-history-eda40b631da7>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
 ## <https://medium.com/migration-issues/notes-on-medieval-population-geography-fd062449364f>
 
@@ -6910,6 +7013,10 @@
 
 - `src/content/posts/translations/writing-your-gms-guide.mdx`
 
+## <https://roll20.net>
+
+- `src/content/posts/translations/slyflourish-finding-players.mdx`
+
 ## <https://roll20.net/compendium/dnd5e/Weapons>
 
 - `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
@@ -7009,6 +7116,7 @@
 ## <https://slyflourish.com>
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
 ## <https://slyflourish.com/2024_dmg_encounter_building_versus_the_lazy_benchmark.html>
@@ -7091,6 +7199,10 @@
 ## <https://slyflourish.com/fronts_in_dnd.html>
 
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
+
+## <https://slyflourish.com/greenest_in_flames.html>
+
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 
 ## <https://slyflourish.com/guide_to_narrative_combat.html>
 
@@ -7176,6 +7288,7 @@
 ## <https://slyflourish.com/new_dms_guide_to_encounters.html>
 
 - `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 
 ## <https://slyflourish.com/quests_for_villains.html>
 
@@ -7205,6 +7318,7 @@
 
 ## <https://slyflourish.com/returnofthelazydm>
 
+- `src/content/posts/translations/alphastream-downtime-3.mdx`
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
@@ -7227,6 +7341,14 @@
 ## <https://slyflourish.com/run_easy_battles.html>
 
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
+
+## <https://slyflourish.com/running_curse_of_strahd.html>
+
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
+
+## <https://slyflourish.com/running_downtime_sessions.html>
+
+- `src/content/posts/translations/alphastream-downtime-4.mdx`
 
 ## <https://slyflourish.com/running_rise_of_tiamat.html>
 
@@ -7290,6 +7412,7 @@
 
 ## <https://slyflourish.com/tweaking_monster_hit_points.html>
 
+- `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 - `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
 ## <https://slyflourish.com/tying_characters_to_a_campaigns_theme.html>
@@ -7693,6 +7816,14 @@
 ## <https://store.paizo.com/pathfinder-rpg-ultimate-campaign>
 
 - `src/content/posts/translations/gnomestew-troys-crock-pot-politics-in-campaign-downtime.mdx`
+
+## <https://store.penny-arcade.com/collections/acquisitions-incorporated/products/the-official-d-d-acquisitions-incorporated-book>
+
+- `src/content/posts/translations/alphastream-downtime-4.mdx`
+
+## <https://store.penny-arcade.com/products/the-official-d-d-acquisitions-incorporated-book>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
 ## <https://store.steampowered.com/app/1434950/HighFleet>
 
@@ -11280,6 +11411,10 @@
 
 - `src/content/posts/translations/angrygm-true-scenario-designery.mdx`
 
+## <https://theangrygm.com/death-sucks>
+
+- `src/content/posts/translations/koboldpress-the-far-side-of-the-table-character-death.mdx`
+
 ## <https://theangrygm.com/early-access/the-anatomy-of-a-screwjob>
 
 - `src/content/posts/translations/angrygm-pretty-good-dungeon-introduction.mdx`
@@ -11859,6 +11994,10 @@
 
 - `src/content/posts/translations/alexandrian-ivory-tower-design.mdx`
 
+## <https://web.archive.org/web/20090621043839/http://www.tachyonpublications.com/zblog/2009/06/readers-of-boing-boing-interview.html>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
 ## <https://web.archive.org/web/20100324065908/http://webamused.com:80/bumblers?p=160>
 
 - `src/content/posts/translations/rambling-bumblers-sandbox-play.mdx`
@@ -12048,6 +12187,10 @@
 
 - `src/content/posts/translations/top-down-worldbuilding.mdx`
 
+## <https://worldbuilderblog.me/2020/01/02/downtime-rocks>
+
+- `src/content/posts/translations/alphastream-downtime-5.mdx`
+
 ## <https://wp.me/p7jgaA-F1>
 
 - `src/content/posts/articles/how-to-write-an-adventure-6.mdx`
@@ -12076,6 +12219,10 @@
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
 
+## <https://www.acaeum.com>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
 ## <https://www.acaeum.com/forum/viewtopic.php?cache=1&f=10&t=12598&c=1>
 
 - `src/content/posts/translations/dmdavid-most-important-gamer-after-gary.mdx`
@@ -12087,6 +12234,10 @@
 ## <https://www.acaeum.com/indexes/modules/desert.html>
 
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-ii.mdx`
+
+## <https://www.acaeum.com/indexes/rulebooks/deities.html>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
 ## <https://www.advancedtissue.com/signs-wound-healing-stages>
 
@@ -12385,6 +12536,10 @@
 ## <https://www.badassoftheweek.com/lamaupin.html>
 
 - `src/content/posts/translations/ludus-population-engine.mdx`
+
+## <https://www.baldmangames.com/winter-fantasy>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
 ## <https://www.barnesandnoble.com/w/ashes-of-the-tyrant-erin-m-evans/1121116651?ean=9780786965731>
 
@@ -12873,9 +13028,61 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/120836/Dark-Sun-Fury-of-the-Wastewalker-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/121710/Players-Option-Heroes-of-the-Feywild-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
 ## <https://www.dmsguild.com/product/125600/Dreams-of-the-Red-Wizards-Scourge-of-the-Sword-Coast-DD-Next?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-1b-nightstone-conclusions.mdx`
+
+## <https://www.dmsguild.com/product/129293/Dark-Sun-Campaign-Setting-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/133464/Dark-Sun-Creature-Catalog-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/144596/Psionic-Power-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/148010/The-Shadowfell-Gloomwrought-and-Beyond-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/149853/The-Plane-Below-Secrets-of-the-Elemental-Chaos-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/150473/Eberron-Campaign-Guide-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/151463/Halls-of-Undermountain-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/154830/Dungeon-202-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/161669/The-Plane-Above-Secrets-of-the-Astral-Sea-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/163174/Neverwinter-Campaign-Setting-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/164603/Underdark-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
 ## <https://www.dmsguild.com/product/166079/Legacy-of-the-Crystal-Shard-Next?affiliate_id=81207>
 
@@ -12918,6 +13125,10 @@
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/168539/Menzoberranzan-City-of-Intrigue-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
 ## <https://www.dmsguild.com/product/17002/Monster-Manual-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
@@ -12929,6 +13140,10 @@
 ## <https://www.dmsguild.com/product/17067/T1-The-Village-of-Hommlet-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/17068/T14-Temple-of-Elemental-Evil-1e?it=1>
+
+- `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
 
 ## <https://www.dmsguild.com/product/17081/B1-In-Search-of-the-Unknown-Basic?affiliate_id=8278>
 
@@ -12962,6 +13177,10 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/174389/The-Temple-of-Shattered-Minds>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
+
 ## <https://www.dmsguild.com/product/17473/Return-to-the-Tomb-of-Horrors-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
@@ -12991,6 +13210,10 @@
 - `src/content/posts/forgotten-realms/mulmaster-personalities-and-adventures.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 
+## <https://www.dmsguild.com/product/225307/Jungle-Treks>
+
+- `src/content/posts/translations/alphastream-downtime-5.mdx`
+
 ## <https://www.dmsguild.com/product/230030/DDAL0003-Those-That-Came-Before>
 
 - `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
@@ -13007,6 +13230,14 @@
 
 - `src/content/posts/translations/tribality-warlord-class-part-five.mdx`
 - `src/content/posts/translations/tribality-warlord-class-part-six.mdx`
+
+## <https://www.dmsguild.com/product/247882/Wayfinders-Guide-to-Eberron-5e>
+
+- `src/content/posts/translations/welcome-to-eberron.mdx`
+
+## <https://www.dmsguild.com/product/25107/Stronghold-Builders-Guidebook-3e>
+
+- `src/content/posts/translations/alphastream-downtime-4.mdx`
 
 ## <https://www.dmsguild.com/product/251792/Unseen-Waterdeep?affiliate_id=301495>
 
@@ -13080,6 +13311,14 @@
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
 
+## <https://www.dmsguild.com/product/57376/Forgotten-Realms-Campaign-Guide-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/58822/Manual-of-the-Planes-4e>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
 ## <https://www.dndbeyond.com/backgrounds/haunted-one>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
@@ -13087,6 +13326,26 @@
 ## <https://www.dndbeyond.com/claim/source/dnd-international-day-of-play-2025>
 
 - `src/content/posts/translations/alexandrian-whither-dungeon-goblin-trouble.mdx`
+
+## <https://www.dndbeyond.com/compendium/adventures/skt>
+
+- `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
+
+## <https://www.dndbeyond.com/compendium/adventures/tftyp/a5/dead-in-thay>
+
+- `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
+
+## <https://www.dndbeyond.com/compendium/adventures/wdotmm/arcane-chambers>
+
+- `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
+
+## <https://www.dndbeyond.com/compendium/adventures/wdotmm/crystal-labyrinth>
+
+- `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
+
+## <https://www.dndbeyond.com/compendium/rules/basic-rules/monsters>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
 
 ## <https://www.dndbeyond.com/compendium/rules/dmg/dungeon-masters-workshop>
 
@@ -13416,9 +13675,37 @@
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
 
+## <https://www.dndbeyond.com/forums/d-d-beyond-general/looking-for-players-groups>
+
+- `src/content/posts/translations/slyflourish-finding-players.mdx`
+
+## <https://www.dndbeyond.com/magic-items/broom-of-flying>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/magic-items/carpet-of-flying>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/magic-items/crystal-ball>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/magic-items/dragon-slayer-longsword>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/magic-items/ring-of-fire-resistance>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
 ## <https://www.dndbeyond.com/magic-items/spellguard-shield>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/magic-items/winged-boots>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
 
 ## <https://www.dndbeyond.com/marketplace/sourcebooks/players-handbook>
 
@@ -13432,13 +13719,29 @@
 
 - `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
 
+## <https://www.dndbeyond.com/monsters/17001-rust-monster>
+
+- `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
+
 ## <https://www.dndbeyond.com/monsters/acolyte>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
 
+## <https://www.dndbeyond.com/monsters/adult-red-dragon>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/monsters/ancient-red-dragon>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
 ## <https://www.dndbeyond.com/monsters/archer>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+
+## <https://www.dndbeyond.com/monsters/berserker>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
 
 ## <https://www.dndbeyond.com/monsters/camel>
 
@@ -13480,6 +13783,14 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/monsters/ogre>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
+
+## <https://www.dndbeyond.com/monsters/red-dragon-wyrmling>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
 ## <https://www.dndbeyond.com/monsters/riding-horse>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
@@ -13487,6 +13798,10 @@
 ## <https://www.dndbeyond.com/monsters/warhorse>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/monsters/young-red-dragon>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
 
 ## <https://www.dndbeyond.com/posts/1251-claim-your-copy-of-lost-mine-of-phandelver-and>
 
@@ -13545,6 +13860,94 @@
 ## <https://www.dndbeyond.com/spells/animate-dead>
 
 - `src/content/posts/translations/flutesloot-building-a-necromancer-5e.mdx`
+
+## <https://www.dndbeyond.com/spells/confusion>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/control-winds>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/detect-thoughts>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
+
+## <https://www.dndbeyond.com/spells/dominate-monster>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
+
+## <https://www.dndbeyond.com/spells/earth-tremor>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/elemental-bane>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/erupting-earth>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/etherealness>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/finger-of-death>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/fireball>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/fly>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/greater-invisibility>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/haste>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/heroes-feast>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/heroism>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/levitate>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
+
+## <https://www.dndbeyond.com/spells/nondetection>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/pass-without-trace>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/plane-shift>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
+
+## <https://www.dndbeyond.com/spells/shield>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/stinking-cloud>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/spells/whirlwind>
+
+- `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
 
 ## <https://www.dragonsfoot.org/forums/viewtopic.php?f=11&t=35588&p=789009>
 
@@ -13692,6 +14095,10 @@
 
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
+## <https://www.drivethrurpg.com/product/110198/Deities--Demigods-1e>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
 ## <https://www.drivethrurpg.com/product/11900/Ptolus-Deluxe-City-Map?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-weaving-the-background.mdx`
@@ -13719,6 +14126,11 @@
 ## <https://www.drivethrurpg.com/product/140761/Castle-of-the-Mad-Archmage-OSR-Edition-Digital--Print-Bundle-BUNDLE?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-re-running-the-megadungeon.mdx`
+
+## <https://www.drivethrurpg.com/product/141205/Designers--Dragons-The-Complete-Set-BUNDLE>
+
+- `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
 ## <https://www.drivethrurpg.com/product/149190/Castle-Gargantua>
 
@@ -13751,6 +14163,10 @@
 ## <https://www.drivethrurpg.com/product/17165/DD-Companion-Set-BECMI-Ed-Basic?affiliate_id=428743>
 
 - `src/content/posts/translations/dragon-cults.mdx`
+
+## <https://www.drivethrurpg.com/product/177116/RuneQuest-2nd-Edition-1980>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
 ## <https://www.drivethrurpg.com/product/177767/Alchemist-5E>
 
@@ -13861,6 +14277,10 @@
 
 - `src/content/posts/translations/dragon-cults.mdx`
 
+## <https://www.drivethrurpg.com/product/28474/Eberron-Campaign-Setting-3e>
+
+- `src/content/posts/translations/welcome-to-eberron.mdx`
+
 ## <https://www.drivethrurpg.com/product/285960/Odyssey-of-the-Dragonlords-Adventure-Book?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
@@ -13970,6 +14390,10 @@
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-5e-waging-war.mdx`
 
+## <https://www.drivethrurpg.com/product/83450/Hamlets-Hit-Points>
+
+- `src/content/posts/translations/alphastream-downtime-4.mdx`
+
 ## <https://www.drivethrurpg.com/product/84298/De-Profundis-Second-Edition?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-running-campaign-bluebooking.mdx`
@@ -14030,9 +14454,21 @@
 
 - `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
 
+## <https://www.facebook.com/james.m.ward.7/posts/1497168903701413>
+
+- `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
 ## <https://www.failuretolerated.com/a-small-rant-about-investigation-in-rpgs>
 
 - `src/content/posts/translations/why-most-ttrpg-mysteries-suck.mdx`
+
+## <https://www.fantasygrounds.com/home/home.php>
+
+- `src/content/posts/translations/slyflourish-finding-players.mdx`
+
+## <https://www.filfre.net>
+
+- `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
 
 ## <https://www.flutesloot.com/5e-afterlife-lore-and-analysis>
 
@@ -14273,6 +14709,10 @@
 ## <https://www.medievalists.net/2013/07/bread-in-the-middle-ages>
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
+
+## <https://www.meetup.com/topics/dnd>
+
+- `src/content/posts/translations/slyflourish-finding-players.mdx`
 
 ## <https://www.merriam-webster.com/dictionary/harrowing>
 

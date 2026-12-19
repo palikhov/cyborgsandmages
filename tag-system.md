@@ -100,6 +100,7 @@
 - `Chris Curran`
 - `Chris Harrison`
 - `Chris Kutalik`
+- `Chris Perkins, Greg Bilsland`
 - `Chris Sampson`
 - `Chris Sniezak`
 - `Craig Dedrick`
@@ -133,8 +134,11 @@
 - `J. Clements`
 - `J.T. Evans`
 - `Jacob Huebsch`
+- `James Haeck`
+- `Marcus L. Rowland`
 - `Jay Dragon`
 - `Jared Rascher`
+- `Jeff Grubb`
 - `Jeff McAleer`
 - `Jeff Rients`
 - `Jens D.`
@@ -215,6 +219,7 @@
 - `steamtunnel.blogspot.com`
 - `Stephen Bandstra`
 - `Steve D`
+- `technicshistory`
 - `The Dragon’s Flagon`
 - `The Robgoblin`
 - `The Usual Tongues`
@@ -275,6 +280,7 @@
 | `Chris Curran` | `Chris Curran` |
 | `Chris Harrison` | `Chris Harrison` |
 | `Chris Kutalik` | `Chris Kutalik` |
+| `Chris Perkins, Greg Bilsland` | `Chris Perkins, Greg Bilsland` |
 | `Chris Sampson` | `Chris Sampson` |
 | `Chris Sniezak` | `Chris Sniezak` |
 | `Craig Dedrick` | `Craig Dedrick` |
@@ -313,8 +319,11 @@
 | `J. Clements` | `J. Clements` |
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
+| `James Haeck` | `James Haeck` |
+| `Marcus L. Rowland` | `Marcus L. Rowland` |
 | `Jay Dragon` | `Jay Dragon` |
 | `Jared Rascher` | `Jared Rascher` |
+| `Jeff Grubb` | `Jeff Grubb` |
 | `Jeff McAleer` | `Jeff McAleer` |
 | `Jeff Rients` | `Jeff Rients` |
 | `Jens D.` | `Jens D.` |
@@ -403,6 +412,7 @@
 | `Stephen Bandstra` | `Stephen Bandstra` |
 | `Steve D` | `Steve D` |
 | `The Angry GM` | `Angry GM` |
+| `technicshistory` | `technicshistory` |
 | `The Dragon’s Flagon` | `The Dragon’s Flagon` |
 | `The Robgoblin` | `The Robgoblin` |
 | `The Usual Tongues` | `The Usual Tongues` |
