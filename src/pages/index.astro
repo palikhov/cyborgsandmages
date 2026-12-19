@@ -2,6 +2,14 @@
 import { getPublicPosts } from "~utils/publicPosts";
 import { tagPath } from "~utils/tagPath";
 import { Image } from "astro:assets";
+import Books from "~icons/tabler/books";
+import Feather from "~icons/tabler/feather";
+import Hexagons from "~icons/tabler/hexagons";
+import Messages from "~icons/tabler/messages";
+import Coins from "~icons/tabler/coins";
+import Swords from "~icons/tabler/swords";
+import Dice from "~icons/tabler/dice-5";
+import Castle from "~icons/tabler/building-castle";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
 import RandomArticle from "~components/RandomArticle.astro";
@@ -57,14 +65,54 @@ const collections = [
 ];
 
 const startingPoints = [
-	{ label: "Индекс переводов", href: "/posts/translations/translations-index" },
-	{ label: "Alexandrian", href: "/posts/translations/alexandrian-index" },
-	{ label: "Гекскраул", href: "/posts/articles/index-hexcrawl" },
-	{ label: "Социальные столкновения", href: "/posts/articles/index-social-encounters" },
-	{ label: "Экономика", href: "/posts/articles/index-economy" },
-	{ label: "Массовые сражения", href: "/posts/articles/index-mass-combat" },
-	{ label: "Советы игроку", href: "/posts/articles/index-player-advice" },
-	{ label: "Твердыни", href: "/posts/articles/index-stronghold" }
+	{
+		label: "Индекс переводов",
+		description: "По авторам и циклам",
+		href: "/posts/translations/translations-index",
+		icon: Books
+	},
+	{
+		label: "The Alexandrian",
+		description: "Циклы Джастина Александера",
+		href: "/posts/translations/alexandrian-index",
+		icon: Feather
+	},
+	{
+		label: "Гекскраул",
+		description: "Навигация и таблицы встреч",
+		href: "/posts/articles/index-hexcrawl",
+		icon: Hexagons
+	},
+	{
+		label: "Социальные столкновения",
+		description: "Отыгрыш и репутация",
+		href: "/posts/articles/index-social-encounters",
+		icon: Messages
+	},
+	{
+		label: "Экономика",
+		description: "Цены на предметы и услуги",
+		href: "/posts/articles/index-economy",
+		icon: Coins
+	},
+	{
+		label: "Массовые сражения",
+		description: "Отряды и командиры",
+		href: "/posts/articles/index-mass-combat",
+		icon: Swords
+	},
+	{
+		label: "Советы игроку",
+		description: "Игра в группе и тактика боя",
+		href: "/posts/articles/index-player-advice",
+		icon: Dice
+	},
+	{
+		label: "Твердыни",
+		description: "Замки и владения",
+		href: "/posts/articles/index-stronghold",
+		icon: Castle
+	}
 ];
 
 const projects = [
@@ -120,28 +168,28 @@ const projects = [
 			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 				{
 					collections.map((item) => (
-						<a href={item.href} class="group rounded-md bg-brand-mist p-4 no-underline ring-1 ring-transparent hover:ring-brand-gold">
-							<h2 class="font-serif text-2xl font-bold text-brand-ivory group-hover:text-brand-gold">{item.title}</h2>
-							<p class="mt-2 text-sm leading-6 text-brand-wave">{item.description}</p>
+						<a href={item.href} class="home-card block p-4">
+							<h2 class="font-serif text-2xl font-bold">{item.title}</h2>
+							<p class="mt-2 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
 						</a>
 					))
 				}
 			</div>
 		</section>
 
-		<nav aria-labelledby="topics-heading" class="topics py-8">
+		<nav aria-labelledby="topics-heading" class="py-8">
 			<div class="mb-5 flex flex-wrap items-center justify-between gap-2">
 				<h2 id="topics-heading" class="font-serif text-2xl font-bold sm:text-3xl">Статьи по темам</h2>
-				<a href="/tags" class="py-2 font-semibold text-brand-link underline-offset-4 hover:underline">
+				<a href="/tags" class="section-link py-2">
 					Все теги <span aria-hidden="true">→</span>
 				</a>
 			</div>
 			<div class="flex flex-wrap gap-2 sm:gap-2.5">
 				{
 					primaryTags.map(({ tag, count }) => (
-						<a href={tagPath(tag)} class="topic">
+						<a href={tagPath(tag)} class="home-card topic">
 							<span>{tag}</span>
-							<span class="shrink-0 border-l border-inherit pl-2.5 text-[13px] tabular-nums text-brand-wave">
+							<span class="shrink-0 border-l border-brand-gold/40 pl-2.5 text-[13px] tabular-nums text-brand-gold">
 								<span class="sr-only">Статей: </span>{count.toLocaleString("ru-RU")}
 							</span>
 						</a>
@@ -151,28 +199,32 @@ const projects = [
 		</nav>
 
 		<section class="grid gap-8 py-8 lg:grid-cols-[1fr_1fr]">
-			<div>
+			<nav aria-labelledby="guides-heading">
 				<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">С чего начать</p>
-				<h2 class="mb-4 font-serif text-3xl font-bold text-brand-ivory">Ключевые подборки</h2>
-				<div class="grid gap-2 sm:grid-cols-2">
+				<h2 id="guides-heading" class="mb-4 font-serif text-2xl font-bold sm:text-3xl">Ключевые подборки</h2>
+				<div class="grid gap-2 sm:grid-cols-2 sm:gap-2.5">
 					{
-						startingPoints.map((item) => (
-							<a href={item.href} class="rounded-md border border-brand-mist px-3 py-2 font-semibold text-brand-ivory hover:border-brand-gold hover:text-brand-gold">
-								{item.label}
+						startingPoints.map(({ href, label, description, icon: Icon }) => (
+							<a href={href} class="home-card flex items-center gap-2.5 p-3">
+								<Icon class="h-5 w-5 shrink-0 text-brand-gold" aria-hidden="true" />
+								<span>
+									<span class="block font-serif text-base font-bold leading-5">{label}</span>
+									<span class="mt-1 block text-[13px] leading-[1.125rem] text-brand-ivory/85">{description}</span>
+								</span>
 							</a>
 						))
 					}
 				</div>
-			</div>
+			</nav>
 			<div>
 				<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">Проекты</p>
-				<h2 class="mb-4 font-serif text-3xl font-bold text-brand-ivory">Что сейчас важно</h2>
+				<h2 class="mb-4 font-serif text-2xl font-bold sm:text-3xl">Что сейчас важно</h2>
 				<div class="space-y-3">
 					{
 						projects.map((item) => (
-							<a href={item.href} class="block rounded-md bg-brand-mist p-4 ring-1 ring-transparent hover:ring-brand-gold">
-								<h3 class="font-serif text-xl font-bold text-brand-ivory">{item.title}</h3>
-								<p class="mt-1 text-sm leading-6 text-brand-wave">{item.description}</p>
+							<a href={item.href} class="home-card block p-4">
+								<h3 class="font-serif text-xl font-bold">{item.title}</h3>
+								<p class="mt-1 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
 							</a>
 						))
 					}
@@ -188,7 +240,7 @@ const projects = [
 					<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">Новое</p>
 					<h2 class="font-serif text-3xl font-bold text-brand-ivory">Последние материалы</h2>
 				</div>
-				<a href="/articles/1" class="text-sm font-semibold text-brand-wave hover:text-brand-gold">Архив статей</a>
+				<a href="/articles/1" class="section-link">Архив статей</a>
 			</div>
 			<div class="space-y-6">
 				{latestPosts.map((post) => <PostCard post={post} />)}
@@ -198,27 +250,20 @@ const projects = [
 </BaseLayout>
 
 <style>
-	.topics {
-		color: #f4e9cf;
-		--topic-border: #373943;
-	}
-
-	:global([data-theme="light"]) .topics {
-		color: rgb(var(--brand-heading));
-		--topic-border: #cfc5b4;
+	.home-card {
+		@apply rounded-md bg-brand-mist text-brand-ivory ring-1 ring-transparent hover:ring-brand-gold;
 	}
 
 	.topic {
-		@apply flex min-h-[42px] max-w-full items-center gap-2 rounded-md border bg-brand-mist px-2.5 py-2 text-sm font-medium sm:gap-3 sm:px-3 sm:text-[15px];
-		border-color: var(--topic-border);
+		@apply flex min-h-[42px] max-w-full items-center gap-2 px-2.5 py-2 text-sm font-medium sm:gap-3 sm:px-3 sm:text-[15px];
 	}
 
-	.topic:is(:hover, :focus-visible) {
-		@apply border-brand-wave text-brand-link;
-		background-color: var(--link-highlight);
+	.section-link {
+		@apply text-sm font-semibold text-brand-wave underline-offset-4 hover:text-brand-gold hover:underline;
 	}
 
-	.topics a:focus-visible {
-		@apply outline outline-2 outline-offset-4 outline-brand-link;
+	.home-card:focus-visible,
+	.section-link:focus-visible {
+		@apply outline outline-2 outline-offset-4 outline-brand-gold;
 	}
 </style>
