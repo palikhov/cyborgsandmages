@@ -12,7 +12,11 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "b702a0d91c56fb48ac249e339b2ae87395d9fbe93d920ff7ab562e960757b3d5"
+    "fileSha256": "b702a0d91c56fb48ac249e339b2ae87395d9fbe93d920ff7ab562e960757b3d5",
+    "archiveMediaSources": [
+      "https://leonardo.osnova.io/04ad41b9-5314-634a-5add-5961fcc01bbb/-/scale_crop/680x370/center/-/format/webp/",
+      "https://leonardo.osnova.io/011c2a1a-c5fb-a261-a5ac-4b2c9ecc370a/-/scale_crop/341x461/center/-/format/webp/"
+    ]
   },
   "WP-052": {
     "state": "done",
@@ -27,7 +31,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "df5a8e84cb5e41f658f8acee38ca13012d0e6c80942079f63c602a47d646a5fd"
+    "fileSha256": "df5a8e84cb5e41f658f8acee38ca13012d0e6c80942079f63c602a47d646a5fd",
+    "archiveMediaSources": [
+      "https://sun6-13.userapi.com/c858016/v858016394/d445d/e7Pv14bYCyw.jpg"
+    ]
   },
   "WP-053": {
     "state": "done",
@@ -101,6 +108,12 @@
         "blob": "1db5498f1568a3088f1390e52329ed86551d66b2",
         "sha256": "985b251c4b6817669b01038dbb14f6f7b6ba8bcbe83049b1a44326d721cc795e"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2313_dd1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2313_dd2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2313_dd3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2313_dd4.png"
     ]
   },
   "WP-057": {
@@ -169,6 +182,16 @@
         "blob": "1f8ae3e07a31461c441d4aef8331f15580eb4d45",
         "sha256": "ef2ad65460031cbc9805b5987a16d0a85797352cac550b6826ca558e74cecd1a"
       }
+    ],
+    "archiveMediaSources": [
+      "https://habrastorage.org/getpro/habr/post_images/fa6/c0f/547/fa6c0f547cdadc881a936905e71f5c0d.jpg",
+      "https://habrastorage.org/getpro/habr/post_images/97c/a80/d92/97ca80d92be60051255e96fda9585b11.jpg",
+      "https://habrastorage.org/getpro/habr/post_images/091/826/477/091826477c773dd633c697cf5848c623.jpg",
+      "https://habrastorage.org/getpro/habr/post_images/862/8cd/da8/8628cdda8ef6db7d874ae8f38406fa27.jpg",
+      "https://habrastorage.org/getpro/habr/post_images/c68/314/c59/c68314c590a1d103d676312c79cbde62.gif",
+      "https://habrastorage.org/getpro/habr/post_images/d57/38c/7c1/d5738c7c1953aaba1f0bcf9a4222b9d5.png",
+      "https://habrastorage.org/getpro/habr/post_images/8aa/0a9/478/8aa0a9478345d70527d4ef023bd7a5a3.png",
+      "https://habrastorage.org/getpro/habr/post_images/a0b/a6a/e17/a0ba6ae1758abb7d03bb9c0188941f5c.png"
     ]
   },
   "WP-058": {
@@ -181,7 +204,11 @@
       "native": true
     },
     "fileSha256": "ac35355838f9b93e786271136fabbbe7e6708aa9eaaedf3d545cd428b3102b8f",
-    "archiveMediaUrls": 2
+    "archiveMediaUrls": 2,
+    "archiveMediaSources": [
+      "https://longstoryshort.app/files/ao/ankheg-ao-lss.pdf",
+      "https://longstoryshort.app/files/ao/goblin-boss-ao-lss.pdf"
+    ]
   },
   "WP-059": {
     "state": "done",
@@ -247,6 +274,20 @@
         "blob": "75cd503d861ea71d14b0930e0291d34febadba9b",
         "sha256": "7c462e51dcd501e2d8309b0911d9e2b6da6f0c22df02f7cad74c3a4992510f7f"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_4.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_5.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_6.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_7.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_8.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_9.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_10.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_11.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_1806_12.png"
     ]
   },
   "WP-062": {
@@ -320,6 +361,11 @@
         "blob": "90469eb026c99423b731f60ef8b95575dae1f592",
         "sha256": "40679e06c4e7a3e81c4a78294d4f87f0f1ae12b85a506720e7bf07c278181e99"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072822_1724_1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072822_1724_2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072822_1724_3.png"
     ]
   },
   "WP-066": {
@@ -344,7 +390,15 @@
       "native": true
     },
     "fileSha256": "677f35f8c85ba395f406176f8aff56d9e397ceee47760b2c0cf7fa013caf6367",
-    "unavailableImages": 6
+    "unavailableImages": 6,
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c851136/v851136277/9a8e0/FG5PM1V_FLQ.jpg",
+      "https://pp.userapi.com/c851136/v851136277/9a915/V0qCj_uITGs.jpg",
+      "https://pp.userapi.com/c851136/v851136277/9a92f/UODy0llhou0.jpg",
+      "https://pp.userapi.com/c851136/v851136277/9a95e/twzl_PQgcY4.jpg",
+      "https://pp.userapi.com/c851136/v851136277/9a976/T8auOuhx4Hs.jpg",
+      "https://pp.userapi.com/c851136/v851136277/9a97e/uQzo8OY31xo.jpg"
+    ]
   },
   "WP-068": {
     "state": "done",
@@ -357,7 +411,10 @@
       "native": true
     },
     "fileSha256": "16717a1f52b96ebf729bf90d76e4544dbdf88aa506240f73e8b573bc30664a1b",
-    "unavailableImages": 1
+    "unavailableImages": 1,
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c846323/v846323260/18183f/W2IhvltaVPw.jpg"
+    ]
   },
   "WP-069": {
     "state": "done",
@@ -370,7 +427,10 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "9bdfce8862d025a94edc211cc4aa011a47681d85f5530b0af54faa66dea05026"
+    "fileSha256": "9bdfce8862d025a94edc211cc4aa011a47681d85f5530b0af54faa66dea05026",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c845219/v845219290/187653/7J_Fzd0x-u0.jpg"
+    ]
   },
   "WP-070": {
     "state": "done",
@@ -383,7 +443,11 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "4af3ce77829df1f203232387c96accb47015c5ede696f5182c95f2b4546ea026"
+    "fileSha256": "4af3ce77829df1f203232387c96accb47015c5ede696f5182c95f2b4546ea026",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c849536/v849536823/10d2b9/_AsDNWB_lmY.jpg",
+      "https://pp.userapi.com/c851424/v851424072/9525c/zpHOh6bVBpw.jpg"
+    ]
   },
   "WP-071": {
     "state": "done",
@@ -399,7 +463,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "be63fb5d1a7e00055583732bdd8c74b0f1c1509966d039c3f87a2ef7ffa32e53"
+    "fileSha256": "be63fb5d1a7e00055583732bdd8c74b0f1c1509966d039c3f87a2ef7ffa32e53",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c845121/v845121439/18fa30/2ZdahAj_YfE.jpg"
+    ]
   },
   "WP-072": {
     "state": "done",
@@ -415,7 +482,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "61b29cd705af8c5982690f19d0d3091eb9966cfb6a1c8107e99f2df1bc968f77"
+    "fileSha256": "61b29cd705af8c5982690f19d0d3091eb9966cfb6a1c8107e99f2df1bc968f77",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c845520/v845520891/18f7eb/U1nrMolWpO0.jpg"
+    ]
   },
   "WP-073": {
     "state": "done",
@@ -431,7 +501,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "0ba3d3b3525595690875e10e1d4b772cc1ac04e0dfcc708fbc320e54e873913c"
+    "fileSha256": "0ba3d3b3525595690875e10e1d4b772cc1ac04e0dfcc708fbc320e54e873913c",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c852016/v852016268/a47fe/JMfVDwlIDGM.jpg"
+    ]
   },
   "WP-074": {
     "state": "done",
@@ -444,7 +517,11 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "eae0c8fe484f03515b9dd71911afb6eb04742af3fe37b67e439dc93f8d041cd1"
+    "fileSha256": "eae0c8fe484f03515b9dd71911afb6eb04742af3fe37b67e439dc93f8d041cd1",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c850624/v850624437/a4e88/cFyuSbcvbrM.jpg",
+      "https://pp.userapi.com/c850624/v850624437/a4e80/zV7OLlvhBgQ.jpg"
+    ]
   },
   "WP-075": {
     "state": "done",
@@ -462,7 +539,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "4d5eb213b4423566c5febedf4a365dd546f93cdf97d90398720b4dc28eea387e"
+    "fileSha256": "4d5eb213b4423566c5febedf4a365dd546f93cdf97d90398720b4dc28eea387e",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c844616/v844616724/119ea1/g7GVgmhIRp0.jpg"
+    ]
   },
   "WP-076": {
     "state": "done",
@@ -480,7 +560,12 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "a2995f41a37a093f7c627a38df8d7993c137cc7ccb8dd08a7113f2dc2805398a"
+    "fileSha256": "a2995f41a37a093f7c627a38df8d7993c137cc7ccb8dd08a7113f2dc2805398a",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c851328/v851328851/482cc/XG9PQLD5Y98.jpg",
+      "https://pp.userapi.com/c846322/v846322831/12fe74/gIKnHUy9KqQ.jpg",
+      "https://pp.userapi.com/c846322/v846322831/12fe86/HSTak5KmvUg.jpg"
+    ]
   },
   "WP-077": {
     "state": "done",
@@ -520,7 +605,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "96146ef978d9095e7734dd3a06900cd2d70d134596deee945cc8fa81018fdaad"
+    "fileSha256": "96146ef978d9095e7734dd3a06900cd2d70d134596deee945cc8fa81018fdaad",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c850224/v850224306/b77e0/rS2lIJdr-xA.jpg"
+    ]
   },
   "WP-080": {
     "state": "done",
@@ -532,7 +620,12 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "d2ef31af212a770e3629e787e02b28f36050a4418157f4215a5a56cc737c3643"
+    "fileSha256": "d2ef31af212a770e3629e787e02b28f36050a4418157f4215a5a56cc737c3643",
+    "archiveMediaSources": [
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2019/04/d0a1d0bbd183d187d0b0d0b9d0bdd18bd0b5-d0bfd180d0b5d0b4d18bd181d182d0bed180d0b8d0b8-dragon-422.pdf",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/08/al-backgrounds-compendium-097.pdf",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/al-compendium-of-al-backgrounds-rus-v-0-9-0.pdf"
+    ]
   },
   "WP-081": {
     "state": "done",
@@ -550,7 +643,13 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "9cf7659b431698bed709fce163530e9d3ca7b3926d57fb76092d91c65319519f"
+    "fileSha256": "9cf7659b431698bed709fce163530e9d3ca7b3926d57fb76092d91c65319519f",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c849020/v849020661/16d283/Fwi49J0cyxY.jpg",
+      "https://pp.userapi.com/c849020/v849020661/16d28a/EFSMqsGJbac.jpg",
+      "https://pp.userapi.com/c849020/v849020661/16d291/WM_UNOYah7I.jpg",
+      "https://pp.userapi.com/c849020/v849020661/16d298/REC7_8-PaWQ.jpg"
+    ]
   },
   "WP-082": {
     "state": "done",
@@ -607,7 +706,10 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "4b7c4bb5e5abe564241fcc7695b5a75d3cd4fa8ab7ac6ef989c3d8959ed3813a"
+    "fileSha256": "4b7c4bb5e5abe564241fcc7695b5a75d3cd4fa8ab7ac6ef989c3d8959ed3813a",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c846121/v846121503/18665e/gkTOqYHA7dw.jpg"
+    ]
   },
   "WP-086": {
     "state": "done",
@@ -625,7 +727,11 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "9bd2d5cab5ef5b9ff83acfc0456cbffd55c8e93afd8fddb8a8352d1333494938"
+    "fileSha256": "9bd2d5cab5ef5b9ff83acfc0456cbffd55c8e93afd8fddb8a8352d1333494938",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c846321/v846321927/202063/fqHwqbrZE8Q.jpg",
+      "https://pp.userapi.com/c846321/v846321108/1f9192/QGXvnXuDPJE.jpg"
+    ]
   },
   "WP-087": {
     "state": "done",
@@ -671,7 +777,12 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "05db9616fafa7175c5e0f78f3aaef6daee8db62999dfb36de7b2c9a60c0453e8"
+    "fileSha256": "05db9616fafa7175c5e0f78f3aaef6daee8db62999dfb36de7b2c9a60c0453e8",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c840230/v840230645/87d2b/Wn418yTjpq8.jpg",
+      "https://pp.userapi.com/c840230/v840230645/87d44/ycXJRVRWMq0.jpg",
+      "https://pp.userapi.com/c840230/v840230645/87d3b/L9lwZh1REaM.jpg"
+    ]
   },
   "WP-090": {
     "state": "done",
@@ -689,7 +800,12 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "8d526ddd470693b9b4a1c6f2ecd3836adbf5c206db72357fe532cdce561faec6"
+    "fileSha256": "8d526ddd470693b9b4a1c6f2ecd3836adbf5c206db72357fe532cdce561faec6",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c834301/v834301710/e293f/xWV13y-kCgM.jpg",
+      "https://pp.userapi.com/c834301/v834301803/e439a/Udzk7BkcUFc.jpg",
+      "https://pp.userapi.com/c834301/v834301710/e2936/MXKBQpW5Aik.jpg"
+    ]
   },
   "WP-091": {
     "state": "done",
@@ -754,6 +870,9 @@
         "blob": "107893f870724c77f15f3e752de6111bfc543986",
         "sha256": "2b0fefa1e8068cc28ae9229d738ede4ea1c4fee74adb8e4eb3dab629366eadd7"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0434_1.png"
     ]
   },
   "WP-095": {
@@ -821,6 +940,14 @@
         "blob": "ed077bd46eb92fec40ae44f93f3da52be96d652b",
         "sha256": "a0f93336308e1d091ae8066e9e4ebb1cd70081f1bbc6f836a42db03104cc7f3a"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0443_1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0443_2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0443_3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0443_4.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0443_5.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070822_0443_6.png"
     ]
   },
   "WP-097": {
@@ -962,7 +1089,12 @@
       "apply": true,
       "check": true
     },
-    "fileSha256": "7c05845616c2e3afefcb550612ae1d2db570a154c104d8c823522295a11a26d8"
+    "fileSha256": "7c05845616c2e3afefcb550612ae1d2db570a154c104d8c823522295a11a26d8",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c851420/v851420320/89c32/XwloKOh4BJw.jpg",
+      "https://pp.userapi.com/c851420/v851420320/89c39/ylfV4VGcYO4.jpg",
+      "https://pp.userapi.com/c851420/v851420320/89c40/SKuoYcxiWu4.jpg"
+    ]
   },
   "WP-107": {
     "state": "done",
@@ -1035,6 +1167,17 @@
         "blob": "3f324def9b3dcd5316e8bd833cfae61d0b9b70ea",
         "sha256": "0f5e08d985fc5e134ca1f0977490af316e3291a25b4b71cb482667c265f04c3c"
       }
+    ],
+    "archiveMediaSources": [
+      "https://adventurersleague.files.wordpress.com/2018/07/calendar_fr_hraptos_rus_full.jpg?w=763&h=1080",
+      "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_of_harptos_lowres.jpg?w=123&h=174&ssl=1",
+      "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_of_harptos_lowres2.jpg?w=123&h=174&ssl=1",
+      "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_harptos3.jpg?w=123&h=174&ssl=1",
+      "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar1.jpg?w=115&h=174&ssl=1",
+      "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_harptos.jpg?w=215&h=279&ssl=1",
+      "https://i0.wp.com/adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg?w=277&h=279&ssl=1",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus_full.jpg?w=763&h=1080",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus-e1532047149255.jpg"
     ]
   },
   "WP-109": {
@@ -1061,31 +1204,27 @@
         "blob": "ccec2f246c316e048504b8cefbc4678297d20649",
         "sha256": "2948275464f143fb962ec6f3df0cdcebb3dfa9651e24684095b9a15fb52cbb43"
       }
+    ],
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c851428/v851428210/4033e/fk0ng69oTFY.jpg"
     ]
   },
   "WP-110": {
-    "state": "staged",
+    "state": "done",
     "title": "Замученные Земли",
     "verifiedArchiveCopies": 1,
-    "note": "Требуется сверка и вычитка.",
-    "draft": "tasks/wordpress-transfer-2/drafts/forgotten-realms/the-tortured-lands.mdx",
-    "draftSha256": "550f07d7732509e8efafb2f6c98e433db98336e9f192f5b341170a22c37c999f",
+    "note": "Джей Джонсон, перевод Анакхи. Оригинал эпиграфа установлен, весь английский очерк найти не удалось. Сохранены обе таблицы и комментарии переводчика.",
     "sourceCopy": 1,
     "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/%d0%b7%d0%b0%d0%bc%d1%83%d1%87%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d0%b7%d0%b5%d0%bc%d0%bb%d0%b8/",
     "sourceSha256": "90b62d0f43bdec1384d864321465a6ad14cbd917564c70291b89951d2e066ec8",
-    "draftChecks": {
-      "mdx": true,
-      "table": 2,
-      "image": 0,
-      "link": 1,
-      "heading": 39,
-      "tableRow": 26,
-      "localImages": 0,
-      "externalImages": 0,
-      "selectedTerms": 0,
-      "archiveUrlChecked": true
+    "article": "src/content/posts/forgotten-realms/the-tortured-lands.mdx",
+    "checks": {
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
     },
-    "draftMedia": []
+    "fileSha256": "1004b55b96b9f128b7380aa4c4b86ad64738fae7a8f7efb34daa33df9ba3a4e2"
   },
   "WP-111": {
     "state": "done",
@@ -1111,6 +1250,10 @@
         "blob": "c15f2341dc4039f5da95b7cb38927b987737d63a",
         "sha256": "088aa55a2d262cee9e86e2db9abae0cbf4775aba8c26392c1ede2b5a5abcf9de"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2018/07/stagwick.png",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/04/stagwick.png"
     ]
   },
   "WP-112": {
@@ -1250,6 +1393,25 @@
         "blob": "f7ba1abfa8ec86354b01964b55de7175173208d5",
         "sha256": "6b10c0e4099a656fe51d9d0ce0dbd4293e599b732377dc2928aa21c0e5f1eb54"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_4.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_5.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_6.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_7.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_8.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_9.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_10.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_11.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_12.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_13.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_14.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_15.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_16.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_2142_17.png"
     ]
   },
   "WP-114": {
@@ -1276,6 +1438,10 @@
         "blob": "6dd467e6ec0feaf314cf36f24dc5acd668ce299e",
         "sha256": "275cf09f3e3a7b4a192487ba35d7907378674133f5f32fb16142b9234664c2cb"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2018/07/phlancore.pdf",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/03/phlancore.pdf"
     ]
   },
   "WP-115": {
@@ -1302,7 +1468,11 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "56ca3262bf6ae707be88dbba887a223f029b59d0439a82a4571b1862badca0de"
+    "fileSha256": "56ca3262bf6ae707be88dbba887a223f029b59d0439a82a4571b1862badca0de",
+    "archiveMediaSources": [
+      "https://pp.userapi.com/c845219/v845219989/1c5f71/hXkL57GssE0.jpg",
+      "https://pp.userapi.com/c850424/v850424936/daed6/0L7vlORIkt0.jpg"
+    ]
   },
   "WP-117": {
     "state": "done",
@@ -1334,7 +1504,36 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "070a3a15cd8dc2afb88988c710156bb46696bdacd648305309c8bec2981ba33d"
+    "fileSha256": "070a3a15cd8dc2afb88988c710156bb46696bdacd648305309c8bec2981ba33d",
+    "archiveMediaSources": [
+      "http://apjournal.ru/wp-content/uploads/2017/12/800px-Toril_space.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/800px-Toril_space.jpg.pagespeed.ce.hbjxsvFlF6.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/X_5697bef4.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/X_5697bef4.jpg.pagespeed.ce.9NBHs_WR_4.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/selune_and_shar_by_ladysiryna-da3cye1.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/selune_and_shar_by_ladysiryna-da3cye1.jpg.pagespeed.ce.ejnW1vZ2Rg.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/14ecdf0302f4bbc84cfbbf85b3b94013.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/1.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/Sarrukh.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/Sarrukh.jpg.pagespeed.ce.iU-FtKpkzQ.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/Slaad.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/Slaad.jpg.pagespeed.ce.Evqt0B-xJg.jpg",
+      "http://apjournal.ru/wp-content/uploads/2017/12/185.gif",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/185.gif.pagespeed.ce.oJKlrUQ7vu.gif",
+      "http://apjournal.ru/wp-content/uploads/2017/12/merrouroboros-300x271.png",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/merrouroboros-300x271.png.pagespeed.ce.RW4YqdmU7v.png",
+      "http://apjournal.ru/wp-content/uploads/2017/12/sarrukh_empire-1.png",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/sarrukh_empire-1.png.pagespeed.ce.edGS_PGGw4.png",
+      "http://apjournal.ru/wp-content/uploads/2017/12/primative-batrachi.png",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/primative-batrachi.png.pagespeed.ce.0GfNZdjlSd.png",
+      "http://apjournal.ru/wp-content/uploads/2017/12/batrachi-empire.png",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/batrachi-empire.png.pagespeed.ce.X609YMP44E.png",
+      "http://apjournal.ru/wp-content/uploads/2017/12/EuSAabUZvY.jpeg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/EuSAabUZvY.jpeg.pagespeed.ce.UyX9DXGLGV.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/faerun-24000-300x266.png.pagespeed.ce.2V7NkzfyJL.png",
+      "http://apjournal.ru/wp-content/uploads/2017/12/Evermeet.jpg",
+      "https://i0.wp.com/apjournal.ru/wp-content/uploads/2017/12/Evermeet.jpg.pagespeed.ce.RLQ6zPxW-3.jpg"
+    ]
   },
   "WP-119": {
     "state": "done",
@@ -1381,7 +1580,19 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "3e42dc02bacbeede698917599c505148827c66e0a6eb5231ac65c8c14195cb4e"
+    "fileSha256": "3e42dc02bacbeede698917599c505148827c66e0a6eb5231ac65c8c14195cb4e",
+    "archiveMediaSources": [
+      "https://adventurersleague.files.wordpress.com/2018/07/calendar_fr_hraptos_rus.jpg?w=763&h=1080",
+      "https://adventurersleague.files.wordpress.com/2018/07/waterdeep_1.jpg?w=1280&h=718",
+      "https://adventurersleague.files.wordpress.com/2018/07/waterdeep_2.jpg?w=1280&h=720",
+      "https://adventurersleague.files.wordpress.com/2018/07/waterdeep_3.jpg?w=1280&h=722",
+      "https://adventurersleague.files.wordpress.com/2018/07/waterdeep_4.jpg?w=1280&h=716",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/calendar_fr_hraptos_rus.jpg?w=763&h=1080",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/waterdeep_1.jpg?w=1280&h=718",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/waterdeep_2.jpg?w=1280&h=720",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/waterdeep_3.jpg?w=1280&h=722",
+      "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/waterdeep_4.jpg?w=1280&h=716"
+    ]
   },
   "WP-120": {
     "state": "done",
@@ -1421,6 +1632,10 @@
         "blob": "d3f7c5d3e23656825d92be474ad10f4ff9a9cbaa",
         "sha256": "9cf26b7174da9ff69ddc774c4bdf1cf46d0e18a83ff0a9b9ec38c9bf856794a5"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/04/org.statute.docx",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/04/treasure-statute.docx"
     ]
   },
   "WP-122": {
@@ -1590,7 +1805,16 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "3a84fc182b105d9726d72b0524e22d3bad04317412cf78ce4c23dd2200c3f737"
+    "fileSha256": "3a84fc182b105d9726d72b0524e22d3bad04317412cf78ce4c23dd2200c3f737",
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun4.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun5.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun6.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082022_2310_darksun7.png"
+    ]
   },
   "WP-134": {
     "state": "done",
@@ -1605,7 +1829,28 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "77cc9719d143c48f0f5da360b3eb82ae04a357102c752bd8c9d4a3aeb288b52b"
+    "fileSha256": "77cc9719d143c48f0f5da360b3eb82ae04a357102c752bd8c9d4a3aeb288b52b",
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun4.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun5.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun6.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun7.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun8.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun9.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun10.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun11.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun12.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun13.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun14.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun15.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun16.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun17.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun18.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/082722_1031_darksun19.png"
+    ]
   },
   "WP-135": {
     "state": "done",
@@ -1620,7 +1865,14 @@
     "checks": {
       "native": true
     },
-    "fileSha256": "ca9e1d71eb0dfc28229578198577cc05ad9789ced1787c095e43991fb3c92acb"
+    "fileSha256": "ca9e1d71eb0dfc28229578198577cc05ad9789ced1787c095e43991fb3c92acb",
+    "archiveMediaSources": [
+      "https://sun1-28.userapi.com/c855220/v855220779/5648b/MXk5MoA1i0E.jpg",
+      "https://pp.userapi.com/c855220/v855220779/564f0/PEbIpujUeas.jpg",
+      "https://pp.userapi.com/c855220/v855220779/564e6/5-QPEVUj2AM.jpg",
+      "https://pp.userapi.com/c855220/v855220779/564fd/wWyIAWJI_Zc.jpg",
+      "https://pp.userapi.com/c855220/v855220779/5650e/W7pXMD6xxDo.jpg"
+    ]
   },
   "WP-136": {
     "state": "done",
@@ -1658,6 +1910,11 @@
         "blob": "aaeaf3ab5ae0ea671043540c58b275ff53311a58",
         "sha256": "6e0d5c03c2e7bdefcd74d1c62798d6b49653b3f33adf2bda1595a707c782731a"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062322_0448_1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062322_0448_2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/062322_0448_3.png"
     ]
   },
   "WP-137": {
@@ -1690,6 +1947,10 @@
         "blob": "90a3dcd870b11d10c5839764f973dce3ba338d79",
         "sha256": "54ba86260b7200841659b93611ca1dca4817d1651c271139861e25556447b707"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0202_1.jpg",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0202_2.jpg"
     ]
   },
   "WP-138": {
@@ -1836,6 +2097,13 @@
         "blob": "ee5acdd149b4e34ae49502c9ceb4f7a84bc37da0",
         "sha256": "1e3f25e10fc39ce248dcee7d2ac7bb02733fa7a98d5a39e0fd6832f0250bb6fa"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_1.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_2.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_3.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_4.png",
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0244_5.png"
     ]
   },
   "WP-145": {
@@ -1862,6 +2130,9 @@
         "blob": "d0cd955f32d112bc939e9a5c1461deff6a632227",
         "sha256": "df0f5520523d7dae7295c4a96f6a07fbfd0ef5f54346ba1da331d64524979b05"
       }
+    ],
+    "archiveMediaSources": [
+      "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0313_gnome1.jpg"
     ]
   },
   "WP-146": {
