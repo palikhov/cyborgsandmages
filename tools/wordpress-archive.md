@@ -11,7 +11,7 @@ node tools/wordpress-archive.mjs extract WP-051
 ```
 
 - `index` выводит дату и размер каждой выгрузки. Указатель в `.wp-cache/` создаётся при первом обращении и перестраивается при изменении файлов. `check` принудительно перечитывает обе выгрузки и вычисляет SHA-256 текстов.
-- `search` ищет по части заголовка или URL в обоих архивах. Перед отбором прочитай сам материал, сравни с сайтом, реестрами и всеми очередями, включая [третью](../tasks/wordpress-transfer-3/LIST.md), [четвёртую](../tasks/wordpress-transfer-4/LIST.md), [пятую](../tasks/wordpress-transfer-5/LIST.md) и [шестую](../tasks/wordpress-transfer-6/LIST.md) подборки.
+- `search` ищет по части заголовка или URL в обоих архивах. Перед отбором прочитай сам материал, сравни с сайтом, реестрами и всеми очередями, включая [третью](../tasks/wordpress-transfer-3/LIST.md), [четвёртую](../tasks/wordpress-transfer-4/LIST.md), [пятую](../tasks/wordpress-transfer-5/LIST.md), [шестую](../tasks/wordpress-transfer-6/LIST.md) и [седьмую](../tasks/wordpress-transfer-7/LIST.md) подборки.
 - `extract` находит ID в одной из очередей и сохраняет запись и её варианты в `work/WP-NNN/archive-*.json` соответствующей задачи. Проверяет ID, URL, дату и SHA-256 HTML по очереди. При расхождении остановись на этом ID и выясни причину. Не заменяй исходный хеш новым.
 - В первой очереди продолжай пользоваться `node tasks/wordpress-transfer/batch.mjs` по [инструкции задачи](../tasks/wordpress-transfer/TASK.md). Команды `check` и `next` используют указатель, а `extract` проверяет сам текст.
 

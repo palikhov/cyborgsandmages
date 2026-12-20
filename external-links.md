@@ -3962,6 +3962,10 @@
 
 - `src/content/posts/translations/e5e-weapon-properties.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19gQQVMFFWY1J_hqIw?e=vTyNcM>
+
+- `src/content/posts/translations/e5e-common-poisons.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19gSUv3WRr9HOoTOwQ?e=OaXFlw>
 
 - `src/content/posts/translations/e5e-survival-gear.mdx`
@@ -12841,6 +12845,10 @@
 ## <https://vk.com/dungeonsandsuffering>
 
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
+
+## <https://vk.com/wall-200946551_258>
+
+- `src/content/posts/translations/fugitive-background.mdx`
 
 ## <https://vrv.co/series/GRNQZ129R/HarmonQuest>
 
