@@ -188,6 +188,10 @@
 
 - `src/content/posts/translations/fistsofcinderandstone-lessons-in-forest-ecology-part-1.mdx`
 
+## <http://citizencodeofconduct.org>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
+
 ## <http://community.wizards.com/comment/51134506>
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-4-part-2.mdx`
@@ -1051,6 +1055,10 @@
 
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-xviii.mdx`
 
+## <http://heraldsguild.com/sample-page-2/code-of-conduct>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
+
 ## <http://hillcantons.blogspot.ca/2016/02/hexcrawls-vs-pointcrawls.html>
 
 - `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
@@ -1298,6 +1306,10 @@
 ## <http://norwegianstyle.wordpress.com/2007/12/07/37>
 
 - `src/content/posts/translations/alexandrian-art-of-pacing-4-closing-the-frame.mdx`
+
+## <http://oakthorne.net/wiki/index.php?title=Knights_in_Silver>
+
+- `src/content/posts/forgotten-realms/knights-in-silver.mdx`
 
 ## <http://obeythedna.com/podcast/dna-episode-086-interview-with-lee-gold>
 
@@ -2276,6 +2288,10 @@
 ## <http://www.autarch.co/forums/general-discussion/hex-grid-overlay-google-earth>
 
 - `src/content/posts/translations/sienas-six-mile-hex.mdx`
+
+## <http://www.avivor.com>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
 
 ## <http://www.barnesandnoble.com/w/fire-in-the-blood-erin-m-evans/1117655172?ean=9780786965298>
 
@@ -3938,17 +3954,57 @@
 
 - `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19FhcA_0tR-D7CImiw?e=ehdu3x>
+
+- `src/content/posts/translations/e5e-weapon-properties.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19FiND9AVGHPOspScg?e=f7Sdh2>
+
+- `src/content/posts/translations/e5e-weapon-properties.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19gSUv3WRr9HOoTOwQ?e=OaXFlw>
 
 - `src/content/posts/translations/e5e-survival-gear.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19gYciPC4d_NlM9A0g?e=1JOWGz>
+
+- `src/content/posts/translations/e5e-adventuring-gear-and-equipment-packs.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hQdVxchU7FQ9WW0A?e=DCuej2>
+
+- `src/content/posts/translations/e5e-clothing.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hfR0nPgX9kJFh7qw?e=wn5LLV>
+
+- `src/content/posts/translations/e5e-spellcasting.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hh-FGXrPYE5YJEcA?e=MlqIr3>
+
+- `src/content/posts/translations/e5e-spellcasting.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hjzfO2RsBxQOL_Qw?e=VLXdTo>
+
+- `src/content/posts/translations/e5e-spellcasting.mdx`
 
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19hprZa5W17l-DdMCg?e=95UCid>
 
 - `src/content/posts/translations/e5e-armor-properties.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19kDP7z616Ialm41BA?e=GSEZAC>
+
+- `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBAwtNd_SuxFDbTTE6Y3w>
 
 - `src/content/posts/translations/outfits-simple-system.mdx`
+
+## <https://a5e.tools/rules/miscellaneous-adventuring-gear>
+
+- `src/content/posts/translations/e5e-adventuring-gear-and-equipment-packs.mdx`
+
+## <https://abc.xyz/investor/other/google-code-of-conduct>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
 
 ## <https://acoup.blog/2019/08/16/miscellanea-sparta-glossary>
 
@@ -4162,6 +4218,10 @@
 
 - `src/content/posts/forgotten-realms/emerald-enclave.mdx`
 
+## <https://adventurersleague.wikia.com/wiki/Lord%27s_Alliance>
+
+- `src/content/posts/forgotten-realms/lords-alliance.mdx`
+
 ## <https://adventurersleague.wikia.com/wiki/Monastery_of_the_Yellow_Rose>
 
 - `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
@@ -4172,6 +4232,10 @@
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 - `src/content/posts/forgotten-realms/the-arcane-edict-in-mulmaster.mdx`
 
+## <https://adventurersleague.wordpress.com/%d1%84%d1%80%d0%b0%d0%ba%d1%86%d0%b8%d0%b8>
+
+- `src/content/posts/forgotten-realms/lords-alliance.mdx`
+
 ## <https://adventurersleague.wordpress.com/2018/10/27/%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%81%d1%82%d0%b8-%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d1%83%d1%8e-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b0%d0%bd%d0%b8%d1%8e>
 
 - `src/content/posts/translations/plus-one-hat-how-to-run-a-political-campaign.mdx`
@@ -4179,6 +4243,10 @@
 ## <https://adventurersleague.wordpress.com/2019/03/19/%d0%b3%d0%be%d0%bb%d0%be%d0%b4-%d0%ba%d0%b0%d0%bc%d0%bf%d0%b5%d0%b9%d0%bd-%d1%81-%d0%b3%d0%bd%d0%be%d0%bb%d0%bb%d0%b0%d0%bc%d0%b8-%d0%be%d1%82-%d0%bf%d0%b5%d1%80%d0%b2%d0%be%d0%b3%d0%be-%d0%b4%d0%be>
 
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
+## <https://adventurersleague.wordpress.com/harpers>
+
+- `src/content/posts/forgotten-realms/lords-alliance.mdx`
 
 ## <https://adventurersleague.wordpress.com/wp-content/uploads/2019/04/d0a1d0bbd183d187d0b0d0b9d0bdd18bd0b5-d0bfd180d0b5d0b4d18bd181d182d0bed180d0b8d0b8-dragon-422.pdf>
 
@@ -4231,6 +4299,10 @@
 ## <https://aloneinthelabyrinth.blogspot.com/search/label/walkthrough>
 
 - `src/content/posts/translations/alone-in-the-labyrinth-scale-sublimation.mdx`
+
+## <https://alphastream.org>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
 
 ## <https://alphastream.org/index.php/2015/10/02/warming-up-for-dark-sun>
 
@@ -4378,6 +4450,10 @@
 ## <https://answers.google.com/answers/threadview?id=339720>
 
 - `src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx`
+
+## <https://anyflip.com/vflsv/kvqa/basic>
+
+- `src/content/posts/translations/e5e-clothing.mdx`
 
 ## <https://aprilmunday.wordpress.com/2016/10/02/edward-iii-and-king-arthur>
 
@@ -4871,10 +4947,29 @@
 
 ## <https://creativecommons.org/licenses/by/4.0/legalcode>
 
+- `src/content/posts/translations/srd-51-backgrounds-and-inspiration.mdx`
+- `src/content/posts/translations/srd-51-barbarian.mdx`
+- `src/content/posts/translations/srd-51-bard.mdx`
+- `src/content/posts/translations/srd-51-class-spell-lists.mdx`
+- `src/content/posts/translations/srd-51-cleric.mdx`
+- `src/content/posts/translations/srd-51-conditions.mdx`
 - `src/content/posts/translations/srd-51-diseases.mdx`
+- `src/content/posts/translations/srd-51-druid.mdx`
+- `src/content/posts/translations/srd-51-fighter.mdx`
 - `src/content/posts/translations/srd-51-madness.mdx`
+- `src/content/posts/translations/srd-51-monk.mdx`
+- `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
+- `src/content/posts/translations/srd-51-objects.mdx`
+- `src/content/posts/translations/srd-51-paladin.mdx`
+- `src/content/posts/translations/srd-51-pantheons-and-planes.mdx`
 - `src/content/posts/translations/srd-51-poisons.mdx`
+- `src/content/posts/translations/srd-51-races.mdx`
+- `src/content/posts/translations/srd-51-ranger.mdx`
+- `src/content/posts/translations/srd-51-rogue.mdx`
+- `src/content/posts/translations/srd-51-sorcerer.mdx`
 - `src/content/posts/translations/srd-51-traps.mdx`
+- `src/content/posts/translations/srd-51-warlock.mdx`
+- `src/content/posts/translations/srd-51-wizard.mdx`
 
 ## <https://critical-hits.com/blog/2008/05/20/session-report-keep-on-the-shadowfell>
 
@@ -4947,6 +5042,10 @@
 ## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/d09fd0b5d180d0b5d0b2d0bed0b4-downtime-and-demesne-d187d0b0d181d182d18c-2-100-d091d0bbd0b0d0b3d0bed180d0bed0b4d0bdd18bd185-d0bfd0bed0bad180d0bed0b2d0b8d182d0b5d0bbd0b5d0b9.pdf>
 
 - `src/content/posts/translations/downtime-and-demesnes-5e-100-noble-patrons.mdx`
+
+## <https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/17256-sample.pdf>
+
+- `src/content/posts/translations/spelljammer-the-good-ship-gump.mdx`
 
 ## <https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/176199-sample.pdf>
 
@@ -5350,10 +5449,33 @@
 
 ## <https://dnd.wizards.com/resources/systems-reference-document>
 
+- `src/content/posts/translations/srd-51-backgrounds-and-inspiration.mdx`
+- `src/content/posts/translations/srd-51-barbarian.mdx`
+- `src/content/posts/translations/srd-51-bard.mdx`
+- `src/content/posts/translations/srd-51-class-spell-lists.mdx`
+- `src/content/posts/translations/srd-51-cleric.mdx`
+- `src/content/posts/translations/srd-51-conditions.mdx`
 - `src/content/posts/translations/srd-51-diseases.mdx`
+- `src/content/posts/translations/srd-51-druid.mdx`
+- `src/content/posts/translations/srd-51-fighter.mdx`
 - `src/content/posts/translations/srd-51-madness.mdx`
+- `src/content/posts/translations/srd-51-monk.mdx`
+- `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
+- `src/content/posts/translations/srd-51-objects.mdx`
+- `src/content/posts/translations/srd-51-paladin.mdx`
+- `src/content/posts/translations/srd-51-pantheons-and-planes.mdx`
 - `src/content/posts/translations/srd-51-poisons.mdx`
+- `src/content/posts/translations/srd-51-races.mdx`
+- `src/content/posts/translations/srd-51-ranger.mdx`
+- `src/content/posts/translations/srd-51-rogue.mdx`
+- `src/content/posts/translations/srd-51-sorcerer.mdx`
 - `src/content/posts/translations/srd-51-traps.mdx`
+- `src/content/posts/translations/srd-51-warlock.mdx`
+- `src/content/posts/translations/srd-51-wizard.mdx`
+
+## <https://dnd5e.fandom.com/wiki/Sage>
+
+- `src/content/posts/translations/malcon-sages-in-dungeons-and-dragons.mdx`
 
 ## <https://dndadventurersleague.org>
 
@@ -6224,9 +6346,17 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Knights_in_Silver>
+
+- `src/content/posts/forgotten-realms/knights-in-silver.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Lathander>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Lords%27_Alliance>
+
+- `src/content/posts/forgotten-realms/lords-alliance.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Maw_demon>
 
@@ -6842,6 +6972,10 @@
 
 - `src/content/posts/translations/sam-sorensen-which-rules-elide.mdx`
 
+## <https://m.vk.com/@dungeonsandsuffering-dizain-so-stilem-vzlamyvaya-rukovodstvo-po-stilu-s-ispolzova>
+
+- `src/content/posts/translations/kobold-press-designing-with-style-thieves-tools.mdx`
+
 ## <https://magic.wizards.com/en/articles/archive/making-magic/ten-things-every-game-needs-part-1-part-2-2011-12-19>
 
 - `src/content/posts/translations/angrygm-the-gms-burden-and-other-stories.mdx`
@@ -6888,10 +7022,29 @@
 
 ## <https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf>
 
+- `src/content/posts/translations/srd-51-backgrounds-and-inspiration.mdx`
+- `src/content/posts/translations/srd-51-barbarian.mdx`
+- `src/content/posts/translations/srd-51-bard.mdx`
+- `src/content/posts/translations/srd-51-class-spell-lists.mdx`
+- `src/content/posts/translations/srd-51-cleric.mdx`
+- `src/content/posts/translations/srd-51-conditions.mdx`
 - `src/content/posts/translations/srd-51-diseases.mdx`
+- `src/content/posts/translations/srd-51-druid.mdx`
+- `src/content/posts/translations/srd-51-fighter.mdx`
 - `src/content/posts/translations/srd-51-madness.mdx`
+- `src/content/posts/translations/srd-51-monk.mdx`
+- `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
+- `src/content/posts/translations/srd-51-objects.mdx`
+- `src/content/posts/translations/srd-51-paladin.mdx`
+- `src/content/posts/translations/srd-51-pantheons-and-planes.mdx`
 - `src/content/posts/translations/srd-51-poisons.mdx`
+- `src/content/posts/translations/srd-51-races.mdx`
+- `src/content/posts/translations/srd-51-ranger.mdx`
+- `src/content/posts/translations/srd-51-rogue.mdx`
+- `src/content/posts/translations/srd-51-sorcerer.mdx`
 - `src/content/posts/translations/srd-51-traps.mdx`
+- `src/content/posts/translations/srd-51-warlock.mdx`
+- `src/content/posts/translations/srd-51-wizard.mdx`
 
 ## <https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1315>
 
@@ -12237,7 +12390,12 @@
 
 ## <https://twitter.com/Alphastream>
 
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
 - `src/content/posts/translations/slyflourish-scaling-the-story.mdx`
+
+## <https://twitter.com/AvivOr>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
 
 ## <https://twitter.com/BrandesStoddard/status/1058075523367268353>
 
@@ -12432,6 +12590,10 @@
 
 - `src/content/posts/translations/delta-swimming-in-armor-videos.mdx`
 
+## <https://vk.com/@dnd_for_all-16-samyh-strannyh-drakonov-v-dd>
+
+- `src/content/posts/translations/gizmodo-sixteen-strangest-dragons.mdx`
+
 ## <https://vk.com/@dnd_for_all-igra-za-kovannyh-sovety-ot-kita-beikera>
 
 - `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
@@ -12443,6 +12605,10 @@
 ## <https://vk.com/@dnd_for_all-poslednyaya-voina-v-eberrone>
 
 - `src/content/posts/translations/keith-baker-eberron-last-war.mdx`
+
+## <https://vk.com/@dnd_for_all-proklyatye-predmety-kotorye-svedut-vashih-igrokov-s-uma-chas>
+
+- `src/content/posts/translations/seven-cursed-weapons-part-one.mdx`
 
 ## <https://vk.com/@dnd_for_all-vse-o-glubokovode-intervu-s-dzheremi-krofordom-i-krisom-perk>
 
@@ -12547,6 +12713,10 @@
 ## <https://vk.com/@dungeonsandsuffering-miry-dizaina-staraya-shkola-v-rolevyh-i-inyh-igrah-chasti-2>
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-mudrecy-v-dungeons-and-dragons>
+
+- `src/content/posts/translations/malcon-sages-in-dungeons-and-dragons.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-mysl-dnya-drakony-podzemelya>
 
@@ -13839,6 +14009,10 @@
 
 - `src/content/posts/translations/ludus-population-engine.mdx`
 
+## <https://www.djangoproject.com/conduct/enforcement-manual>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
+
 ## <https://www.dmsguild.com/browse.php?author=Eugene%20Mokeiev>
 
 - `src/content/posts/translations/mokeiev-random-encounters.mdx`
@@ -14165,6 +14339,10 @@
 ## <https://www.dmsguild.com/product/58822/Manual-of-the-Planes-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/DMs-Guild-Creator-Resource--Style-Guide-Resources>
+
+- `src/content/posts/translations/kobold-press-designing-with-style-thieves-tools.mdx`
 
 ## <https://www.dndbeyond.com/backgrounds/haunted-one>
 
@@ -15473,6 +15651,10 @@
 
 - `src/content/posts/translations/dumpstat-exploration-homebrew-rules-for-travel.mdx`
 
+## <https://www.gmbinder.com/share/-M7MV8FuzyztGbD57f-N>
+
+- `src/content/posts/translations/e5e-weapon-properties.mdx`
+
 ## <https://www.gmbinder.com/share/-MU66Q6huMXMOvIEjutz>
 
 - `src/content/posts/translations/dumpstat-environment-surviving-the-wilds.mdx`
@@ -15760,6 +15942,10 @@
 
 - `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 
+## <https://www.neogames.fi/the-finnish-game-industry-code-of-conduct>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
+
 ## <https://www.nethack.org>
 
 - `src/content/posts/translations/alexandrian-odd-caverns-thracia-part-1-character-creation.mdx`
@@ -15964,6 +16150,10 @@
 ## <https://www.playthepast.org?p=2850>
 
 - `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
+## <https://www.pmi.org/learning/library/project-managers-code-of-ethics-10343>
+
+- `src/content/posts/translations/alphastream-code-of-conduct-for-rpg-projects.mdx`
 
 ## <https://www.polygon.com/2014/7/9/5882509/dungeons-and-dragons-gender-sexuality>
 
@@ -16176,6 +16366,10 @@
 ## <https://www.scribd.com/doc/314234107/AD-D-Forgotten-Realms-Dwarves-Deep>
 
 - `src/content/posts/forgotten-realms/dwarven-priesthood.mdx`
+
+## <https://www.scribd.com/document/464641849/Homebrew-Rules>
+
+- `src/content/posts/translations/e5e-alternative-class-features.mdx`
 
 ## <https://www.skullsplitterdice.com/blogs/andrars-rumblings/ultimate-necromancers-guide>
 
@@ -16480,6 +16674,10 @@
 ## <https://www.worldanvil.com/w/fr-----palant/c/emerald-enclave-category>
 
 - `src/content/posts/forgotten-realms/emerald-enclave.mdx`
+
+## <https://www.worldanvil.com/w/fr-----palant/c/lords-alliance-category>
+
+- `src/content/posts/forgotten-realms/lords-alliance.mdx`
 
 ## <https://www.worldanvil.com/w/not-forgotten-realms-palant/a/D0A1D182D0B0D0B3D0B2D0B8D0BA-article>
 

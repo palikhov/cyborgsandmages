@@ -135,6 +135,12 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Level Up Design Team и Randall Right`
+- `u/whyismywatchstopped`
+- `Rob Bricken`
+- `Bruce Nesmith`
+- `Hannah Rose`
+- `Nicky Rea, Wes Nicholson`
 - `Christopher Chinn`
 - `Keith Hann`
 - `Stephen Payne`
@@ -306,6 +312,7 @@
 | `Alexander Macris` | `Alexander Macris` |
 | `Alexis Smolensk` | `Alexis Smolensk` |
 | `Alphastream` | `Alphastream` |
+| `Teos Abadía` | `Alphastream` |
 | `Amaril` | `Amaril` |
 | `Angry GM` | `Angry GM` |
 | `Angela Murray` | `Angela Murray` |
@@ -371,6 +378,12 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Level Up Design Team и Randall Right` | `Level Up Design Team и Randall Right` |
+| `u/whyismywatchstopped` | `u/whyismywatchstopped` |
+| `Rob Bricken` | `Rob Bricken` |
+| `Bruce Nesmith` | `Bruce Nesmith` |
+| `Hannah Rose` | `Hannah Rose` |
+| `Nicky Rea, Wes Nicholson` | `Nicky Rea, Wes Nicholson` |
 | `Christopher Chinn` | `Christopher Chinn` |
 | `Keith Hann` | `Keith Hann` |
 | `Stephen Payne` | `Stephen Payne` |

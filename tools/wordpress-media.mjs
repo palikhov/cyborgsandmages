@@ -13,7 +13,7 @@ const digest=text=>createHash('sha256').update(text).digest('hex');
 const read=f=>JSON.parse(readFileSync(f,'utf8').replace(/^\uFEFF/,''));
 function previousCaches() {
   const files=new Map();
-  for (const task of ['wordpress-transfer','wordpress-transfer-2','wordpress-transfer-3','wordpress-transfer-4','wordpress-transfer-5']) {
+  for (const task of ['wordpress-transfer','wordpress-transfer-2','wordpress-transfer-3','wordpress-transfer-4','wordpress-transfer-5','wordpress-transfer-6']) {
     const work=resolve(root,'tasks',task,'work');
     if (!existsSync(work)) continue;
     for (const entry of readdirSync(work,{withFileTypes:true})) {
