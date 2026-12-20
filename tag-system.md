@@ -135,6 +135,25 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `pointyman2000`
+- `Lawrence M. Kapture`
+- `DM Shade`
+- `Matt Mercer`
+- `Neal Litherland`
+- `Sabazius`
+- `Panayiotis Lines`
+- `Mike Bernier`
+- `Имя автора в архиве не указано`
+- `Gary Gygax и Dave Arneson`
+- `Jacob Hurst, Evan Peterson, Donnie Garcia`
+- `Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining`
+- `Dan Dillon, Chris Harris, Jeff Lee`
+- `Laura Gray`
+- `Mage Hand Press`
+- `Антон «Palant» Палихов`
+- `Алексей Живцов aka HellFell`
+- `Camdon Wright`
+- `xanth-the-wizard`
 - `Lewis Pulsipher`
 - `Brent Dedeaux`
 - `Newton Ewell`
@@ -343,6 +362,25 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `pointyman2000` | `pointyman2000` |
+| `Lawrence M. Kapture` | `Lawrence M. Kapture` |
+| `DM Shade` | `DM Shade` |
+| `Matt Mercer` | `Matt Mercer` |
+| `Neal Litherland` | `Neal Litherland` |
+| `Sabazius` | `Sabazius` |
+| `Panayiotis Lines` | `Panayiotis Lines` |
+| `Mike Bernier` | `Mike Bernier` |
+| `Имя автора в архиве не указано` | `Имя автора в архиве не указано` |
+| `Gary Gygax и Dave Arneson` | `Gary Gygax и Dave Arneson` |
+| `Jacob Hurst, Evan Peterson, Donnie Garcia` | `Jacob Hurst, Evan Peterson, Donnie Garcia` |
+| `Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining` | `Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining` |
+| `Dan Dillon, Chris Harris, Jeff Lee` | `Dan Dillon, Chris Harris, Jeff Lee` |
+| `Laura Gray` | `Laura Gray` |
+| `Mage Hand Press` | `Mage Hand Press` |
+| `Антон «Palant» Палихов` | `Антон «Palant» Палихов` |
+| `Алексей Живцов aka HellFell` | `Алексей Живцов aka HellFell` |
+| `Camdon Wright` | `Camdon Wright` |
+| `xanth-the-wizard` | `xanth-the-wizard` |
 | `Lewis Pulsipher` | `Lewis Pulsipher` |
 | `Brent Dedeaux` | `Brent Dedeaux` |
 | `Newton Ewell` | `Newton Ewell` |
@@ -377,6 +415,7 @@
 | `Jim Parkin` | `Jim Parkin` |
 | `Joe` | `Joe` |
 | `Joe Inkwell Ideas` | `Joe Inkwell Ideas` |
+| `Joe Wetzel` | `Joe Inkwell Ideas` |
 | `Joel H` | `Joel H` |
 | `Joseph Manola` | `Joseph Manola` |
 | `John` | `John` |

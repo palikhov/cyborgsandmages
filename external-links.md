@@ -1093,6 +1093,10 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <http://indie-rpgs.com/reference/index.php/welcome/topic/20683>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
+
 ## <http://inkwellideas.com/2012/03/inkwell-ideashexographer-hex-crawl-contest>
 
 - `src/content/posts/translations/hex-crawl-encounters.mdx`
@@ -1577,6 +1581,10 @@
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
 
+## <http://swordfishislands.com>
+
+- `src/content/posts/translations/hot-springs-island-hexcrawl.mdx`
+
 ## <http://talesofthefroggod.com/tome-of-adventurer.html>
 
 - `src/content/posts/translations/hex-basics-4-detailing-outposts-and-adventure-sites.mdx`
@@ -1825,6 +1833,10 @@
 ## <http://udan-adan.blogspot.com/2021/05/meet-new-boss-some-thoughts-on-domain.html>
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
+
+## <http://universalisrpg.com>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
 
 ## <http://untimately.blogspot.com>
 
@@ -2316,6 +2328,10 @@
 ## <http://www.britainirelandcastles.com/map/England.html>
 
 - `src/content/posts/translations/coinsandscrolls-fast-mapping-part-3.mdx`
+
+## <http://www.candlekeep.com/downloads/yellowrose.zip>
+
+- `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
 
 ## <http://www.candlekeep.com/library/articles/wotn/wotn_01.htm>
 
@@ -3047,6 +3063,10 @@
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
 
+## <http://www.enworld.org/forum/content.php?5556-Boss-Monsters-I-Just-Say-No!>
+
+- `src/content/posts/translations/worlds-of-design-monster-workshop-part-2.mdx`
+
 ## <http://www.enworld.org/forum/content.php?5647-Burning-Questions-How-Do-You-Deal-With-Ludicrous-Players>
 
 - `src/content/posts/translations/worlds-of-design-old-school-part-1-failure-and-story.mdx`
@@ -3054,6 +3074,11 @@
 ## <http://www.enworld.org/forum/content.php?5652-Worlds-of-Design-%93All-About-Me%94-RPGs->
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
+
+## <http://www.enworld.org/forum/member.php?30518-lewpuls>
+
+- `src/content/posts/translations/worlds-of-design-monster-workshop-part-1.mdx`
+- `src/content/posts/translations/worlds-of-design-monster-workshop-part-2.mdx`
 
 ## <http://www.enworld.org/forum/showthread.php?22566-Q-amp-A-with-Gary-Gygax/page729>
 
@@ -3249,6 +3274,10 @@
 ## <http://www.indie-rpgs.com/_articles/system_does_matter.html>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
+
+## <http://www.indie-rpgs.com/archive/index.php?topic=16975.0>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
 
 ## <http://www.indie-rpgs.com/archive/index.php?topic=18707.0>
 
@@ -3893,6 +3922,10 @@
 
 - `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBAwtNd_SuxFDbTTE6Y3w>
+
+- `src/content/posts/translations/outfits-simple-system.mdx`
+
 ## <https://acoup.blog/2019/08/16/miscellanea-sparta-glossary>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
@@ -4101,6 +4134,14 @@
 
 - `src/content/posts/forgotten-realms/factions-phlan.mdx`
 
+## <https://adventurersleague.wikia.com/wiki/Emerald_Enclave>
+
+- `src/content/posts/forgotten-realms/emerald-enclave.mdx`
+
+## <https://adventurersleague.wikia.com/wiki/Monastery_of_the_Yellow_Rose>
+
+- `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
+
 ## <https://adventurersleague.wikia.com/wiki/Mulmaster>
 
 - `src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx`
@@ -4209,6 +4250,10 @@
 
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
 
+## <https://amzn.to/2LTjkAC>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
+
 ## <https://amzn.to/2M7Kiig>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -4257,6 +4302,10 @@
 ## <https://amzn.to/30dSXvG>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://amzn.to/38N5KYv>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
 
 ## <https://amzn.to/3GhzbSN>
 
@@ -4476,6 +4525,10 @@
 ## <https://boardgamegeek.com/boardgame/1628/elric>
 
 - `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
+## <https://boardgamegeek.com/boardgame/1631/barbarian-prince>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
 
 ## <https://books.google.ca/books/about/Feudal_Society_in_Medieval_France.html?id=Hb8UDJM90-wC&redir_esc=y>
 
@@ -4759,9 +4812,14 @@
 
 - `src/content/posts/translations/improvisation-for-new-dms.mdx`
 - `src/content/posts/translations/nastier-specials.mdx`
+- `src/content/posts/translations/slyflourish-deep-dive-with-crawford.mdx`
 - `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
+
+## <https://creativecommons.org/licenses/by-sa/3.0>
+
+- `src/content/posts/translations/inkwell-introducing-new-players.mdx`
 
 ## <https://creativecommons.org/licenses/by/3.0>
 
@@ -4794,6 +4852,10 @@
 ## <https://cropwatch.unl.edu/determining-seeding-rate-your-winter-wheat>
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2019/08/28/open-gaming-license>
+
+- `src/content/posts/translations/npc-templates-for-a-feudal-setting.mdx`
 
 ## <https://cyborgsandmages.wordpress.com/2019/11/05/retmar-krysinaya-dyra-shaara>
 
@@ -4925,6 +4987,10 @@
 ## <https://discover.hubpages.com/travel/chester_england>
 
 - `src/content/posts/translations/ludusludorum-get-medieval-town.mdx`
+
+## <https://diyanddragons.blogspot.com/2018/03/sub-hex-crawling-15-more-pointcrawl-maps.html>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
 
 ## <https://diyanddragons.blogspot.com/2019/03/5e-backgrounds-lifepaths-random.html>
 
@@ -5259,6 +5325,10 @@
 ## <https://dontsplitthepodcastnetwork.com/dms-deep-dive/2017/7/26/dms-deep-dive-episode-7-with-matt-mercer>
 
 - `src/content/posts/translations/dmdavid-encouraging-role-playing.mdx`
+
+## <https://dreampuf.github.io/GraphvizOnline>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
 
 ## <https://drive.google.com/file/d/0B2RlGhhWYcFtYnF0VFQ0a3hCcEU/view?usp=sharing>
 
@@ -5874,6 +5944,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
+## <https://en.wikipedia.org/wiki/The_Caverns_of_Thracia>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
+
 ## <https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -6056,6 +6130,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Emerald_Enclave>
+
+- `src/content/posts/forgotten-realms/emerald-enclave.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Far_Realm>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
@@ -6079,6 +6157,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Mirt>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Monastery_of_the_Yellow_Rose>
+
+- `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Mystra>
 
@@ -6167,6 +6249,22 @@
 ## <https://forlornencystment.blogspot.com/2024/02/ad-2e-play-report-session-8.html>
 
 - `src/content/posts/translations/forlorn-encystment-on-settlements.mdx`
+
+## <https://forum.rpg.net/archive/index.php/t-629426.html>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
+
+## <https://forum.rpg.net/showthread.php?27554-The-auteur-theory-of-campaign-design&p=478346>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
+
+## <https://forum.rpg.net/showthread.php?346384-D-amp-D3-5-Savage-Tide>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
+
+## <https://forum.rpg.net/showthread.php?64138-Nobilis-Actual-Play->
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
 
 ## <https://forum.rpg.net/showthread.php?668828-Theory-Flavors-of-D-amp-D>
 
@@ -6363,9 +6461,17 @@
 
 - `src/content/posts/translations/why-i-love-published-adventures-and-why-i-dont-use-them.mdx`
 
+## <https://hillcantons.blogspot.com/2014/11/pointcrawl-series-index.html>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
+
 ## <https://hillcantons.blogspot.com/2016/01/information-as-treasure-type-building.html>
 
 - `src/content/posts/translations/pleasures-of-osr-emergent-story-and-open-worlds.mdx`
+
+## <https://hillcantons.blogspot.com/2016/02/hexcrawls-vs-pointcrawls.html>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
 
 ## <https://historicenterprises.com/fabrics-colors-c-100_198_200.html>
 
@@ -6542,6 +6648,18 @@
 
 - `src/content/posts/translations/practical-polytheism-part-ii-practice.mdx`
 
+## <https://leyline.press/blogs/leyline-press-blog/a-comparative-history-of-dungeons-and-dragons-0e-d-d>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
+
+## <https://leyline.press/blogs/leyline-press-blog/a-comparative-history-of-dungeons-and-dragons-basic-and-expert-b-x-d-d-1981>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
+
+## <https://leyline.press/blogs/leyline-press-blog/old-school-essentials>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
+
 ## <https://lithyscaphe.blogspot.com>
 
 - `src/content/posts/translations/principia-apocrypha.mdx`
@@ -6558,9 +6676,25 @@
 
 - `src/content/posts/translations/dungeon-as-ecosystem.mdx`
 
+## <https://longstoryshort.app/long/easy-battles>
+
+- `src/content/posts/translations/managing-dnd-tips.mdx`
+
+## <https://longstoryshort.app/long/home-rules>
+
+- `src/content/posts/translations/house-rules-to-consider.mdx`
+
 ## <https://longstoryshort.app/long/improvisation>
 
 - `src/content/posts/translations/improvisation-for-new-dms.mdx`
+
+## <https://longstoryshort.app/long/managing-tips>
+
+- `src/content/posts/translations/managing-dnd-tips.mdx`
+
+## <https://longstoryshort.app/long/second-check>
+
+- `src/content/posts/translations/house-rules-to-consider.mdx`
 
 ## <https://longstoryshort.app/long/taxes>
 
@@ -6741,6 +6875,10 @@
 
 - `src/content/posts/translations/hazard-system-v02.mdx`
 
+## <https://necroticgnome.com/products/old-school-essentials-basic-rules>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
+
 ## <https://newbiedm.com/2008/11/22/newbiedm-tutorial-counters-tokens-or-pogs>
 
 - `src/content/posts/translations/alexandrian-art-of-the-key-4-adversary-rosters.mdx`
@@ -6813,6 +6951,10 @@
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-xix.mdx`
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-xv.mdx`
 
+## <https://palikhov.wordpress.com>
+
+- `src/content/posts/forgotten-realms/emerald-enclave.mdx`
+
 ## <https://pastsimperfect.substack.com/p/pasts-imperfect-5125>
 
 - `src/content/posts/translations/acoup-on-lighter-bows.mdx`
@@ -6872,6 +7014,10 @@
 ## <https://peterturchin.com/fall-rome-happen>
 
 - `src/content/posts/translations/acoup-how-many-people-ancient-demography.mdx`
+
+## <https://philgamer.wordpress.com/2008/08/20/4e-encounter-builder-checklist-4-rewards>
+
+- `src/content/posts/translations/metagame-rewards.mdx`
 
 ## <https://physics.stackexchange.com/questions/141779/what-causes-damage-kinetic-energy-or-momentum>
 
@@ -7250,9 +7396,21 @@
 
 - `src/content/posts/translations/silverarmpress-a-web-of-hooks.mdx`
 
+## <https://screenrant.com/adventure-zone-dnd-dungeons-dragons-easy-introduction-podcast>
+
+- `src/content/posts/translations/house-rules-to-consider.mdx`
+
+## <https://screenrant.com/dungeons-dragons-best-rules-edition-3-5-4e-5e>
+
+- `src/content/posts/translations/house-rules-to-consider.mdx`
+
 ## <https://scrollforinitiative.com/2021/02/08/how-medieval-is-dd>
 
 - `src/content/posts/translations/forlorn-encystment-on-settlements.mdx`
+
+## <https://seanfsmith.itch.io/puffin>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
 
 ## <https://seedofworlds.blogspot.com/2020/11/i-was-raised-on-lower-planes-on-running.html>
 
@@ -7274,6 +7432,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 
+## <https://shop.swordfishislands.com/the-dark-of-hot-springs-island>
+
+- `src/content/posts/translations/hot-springs-island-hexcrawl.mdx`
+
 ## <https://shopthesquirrel.com/product/gaming-paper-clear-dry-erase-tiles-1-grid-pattern>
 
 - `src/content/posts/translations/dmdavid-multi-level-battles-extraordinary.mdx`
@@ -7285,6 +7447,10 @@
 ## <https://site.pelgranepress.com/index.php/the-gumshoe-system-reference-document>
 
 - `src/content/posts/translations/pelgrane-see-page-xx-designing-your-own-gumshoe-one-2-one-scenarios.mdx`
+
+## <https://sites.google.com/site/amagigames/the-what-i-like-glossary>
+
+- `src/content/posts/translations/metagame-rewards.mdx`
 
 ## <https://slate.com/technology/2014/04/what-do-sat-and-iq-tests-measure-general-intelligence-predicts-school-and-life-success.html>
 
@@ -7299,6 +7465,7 @@
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 - `src/content/posts/translations/improvisation-for-new-dms.mdx`
 - `src/content/posts/translations/nastier-specials.mdx`
+- `src/content/posts/translations/slyflourish-deep-dive-with-crawford.mdx`
 - `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
@@ -7323,6 +7490,10 @@
 
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/about_mike_shea.html>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
 
 ## <https://slyflourish.com/acereraks_spells.html>
 
@@ -7518,10 +7689,12 @@
 - `src/content/posts/translations/alphastream-downtime-3.mdx`
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 - `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
+- `src/content/posts/translations/slyflourish-throwing-away-secrets.mdx`
 
 ## <https://slyflourish.com/returnofthelazydm/index.html>
 
@@ -7557,10 +7730,6 @@
 
 - `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
 
-## <https://slyflourish.com/scaling_the_story.html>
-
-- `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
-
 ## <https://slyflourish.com/seven_samurai_dnd.html>
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
@@ -7592,10 +7761,6 @@
 ## <https://slyflourish.com/three_choices.html>
 
 - `src/content/posts/translations/dmdavid-help-party-make-choices.mdx`
-
-## <https://slyflourish.com/throwing_away_secrets.html>
-
-- `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
 
 ## <https://slyflourish.com/timing_sessions.html>
 
@@ -8137,6 +8302,18 @@
 ## <https://tenfootpole.org/ironspike?p=7345>
 
 - `src/content/posts/translations/beyond-fomalhaut-hex-crawls-simple-guide.mdx`
+
+## <https://tentaculus.ru/archive/articles/How_to_Engage_Your_Players.html>
+
+- `src/content/posts/translations/engaging-your-players.mdx`
+
+## <https://tentaculus.ru/archive/articles/To_dnd_novice.html>
+
+- `src/content/posts/translations/inkwell-introducing-new-players.mdx`
+
+## <https://tentaculus.ru/names>
+
+- `src/content/posts/translations/inkwell-introducing-new-players.mdx`
 
 ## <https://the-disoriented-ranger.blogspot.com/2014/11/dynamic-balance-in-role-playing-games.html>
 
@@ -9098,10 +9275,6 @@
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-7-how-the-remix-works.mdx`
 - `src/content/posts/translations/alexandrian-running-the-campaign-dragon-heist-a-party-at-shipwrights-house.mdx`
-
-## <https://thealexandrian.net/wordpress/41262/roleplaying-games/thought-of-the-day-evolution-of-session-zero>
-
-- `src/content/posts/translations/alexandrian-session-0-modules.mdx`
 
 ## <https://thealexandrian.net/wordpress/41287/roleplaying-games/dragon-heist-remix-part-5c-the-nimblewright-investigation>
 
@@ -11960,6 +12133,10 @@
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-ii-spartan-equality.mdx`
 
+## <https://twitter.com/Alphastream>
+
+- `src/content/posts/translations/slyflourish-scaling-the-story.mdx`
+
 ## <https://twitter.com/BrandesStoddard/status/1058075523367268353>
 
 - `src/content/posts/translations/brandes-leveling-up-your-background.mdx`
@@ -12044,9 +12221,17 @@
 
 - `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 
+## <https://twitter.com/Styro_Vgc>
+
+- `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
+
 ## <https://twitter.com/TheEdVerse/status/1232757800142622722>
 
 - `src/content/posts/translations/deep-dive-the-named-spells.mdx`
+
+## <https://twitter.com/TraylorAlan>
+
+- `src/content/posts/translations/dmdavid-unfrozen-dungeon-master.mdx`
 
 ## <https://twitter.com/WinningerR/status/1495110310830559235>
 
@@ -12092,9 +12277,17 @@
 
 - `src/content/posts/translations/alexandrian-forgotten-realms-the-trade-way.mdx`
 
+## <https://twitter.com/roll20app>
+
+- `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
+
 ## <https://twitter.com/stat_dump>
 
 - `src/content/posts/translations/deep-dive-the-named-spells-ii.mdx`
+
+## <https://twitter.com/technoskald>
+
+- `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
 
 ## <https://twitter.com/webjr1981/status/1026653349595279366>
 
@@ -12133,9 +12326,21 @@
 
 - `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
 
+## <https://vk.com/@dnd_for_all-korenast-i-surov-istoriya-dvarfov-ot-maikla-merlsa>
+
+- `src/content/posts/translations/mike-mearls-dwarves-and-duergar.mdx`
+
 ## <https://vk.com/@dnd_for_all-poslednyaya-voina-v-eberrone>
 
 - `src/content/posts/translations/keith-baker-eberron-last-war.mdx`
+
+## <https://vk.com/@dnd_for_all-vse-o-glubokovode-intervu-s-dzheremi-krofordom-i-krisom-perk>
+
+- `src/content/posts/forgotten-realms/waterdeep-at-origins.mdx`
+
+## <https://vk.com/@drakzar-masshtabiruya-istoriu-pod-uroven-personazhei>
+
+- `src/content/posts/translations/slyflourish-scaling-the-story.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-4-soveta-dlya-sluchaya-kogda-odin-igrok-razvedyvaet-podzemel>
 
@@ -12169,9 +12374,25 @@
 
 - `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-igrat-po-pravilam-v-pesochnice>
+
+- `src/content/posts/translations/playing-nicely-in-the-sandbox.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-issledovanie-po-tochkam-v-dd-dlya-gorodov-i-puteshestvii-v-o>
+
+- `src/content/posts/translations/slyflourish-pointcrawls.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-izbavlyayas-ot-sekretov>
+
+- `src/content/posts/translations/slyflourish-throwing-away-secrets.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-kak-brosit-vyzov-personazham-vysokogo-urovnya-ne-slomav-mast>
 
 - `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-kak-ispolzovat-metageim-igrokov-chtoby-zaputat-ih-i-uluchshi>
+
+- `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-kak-nabratsya-hrabrosti-dlya-vozhdeniya-dd>
 
@@ -12181,6 +12402,18 @@
 
 - `src/content/posts/translations/gnome-stew-when-youre-not-feeling-it.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-mir-tysyachei-tysyach-istorii>
+
+- `src/content/posts/forgotten-realms/a-world-of-a-thousand-thousand-stories.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-miry-dizaina-masterskaya-monstrov-chast-1>
+
+- `src/content/posts/translations/worlds-of-design-monster-workshop-part-1.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-miry-dizaina-masterskaya-monstrov-chast-2>
+
+- `src/content/posts/translations/worlds-of-design-monster-workshop-part-2.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-miry-dizaina-staraya-shkola-v-rolevyh-i-inyh-igrah-chast-1>
 
 - `src/content/posts/translations/worlds-of-design-old-school-part-1-failure-and-story.mdx`
@@ -12188,6 +12421,10 @@
 ## <https://vk.com/@dungeonsandsuffering-miry-dizaina-staraya-shkola-v-rolevyh-i-inyh-igrah-chasti-2>
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-mysl-dnya-evoluciya-nulevoi-sessii>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-ne-vkladyvaites-v-svoi-kampaniisrazu-zhe>
 
@@ -12209,6 +12446,10 @@
 
 - `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-sdelaite-tak-chtoby-igra-zatragivala-igrokov-lichno>
+
+- `src/content/posts/translations/make-it-personal.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-skvernye-osobennosti-dlya-dd>
 
 - `src/content/posts/translations/nastier-specials.mdx`
@@ -12216,6 +12457,14 @@
 ## <https://vk.com/@dungeonsandsuffering-sozdanie-i-vedenie-kampanii-po-korolevstvam>
 
 - `src/content/posts/forgotten-realms/getting-a-realms-campaign-up-and-running.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-tyazhelaya-uchast-ottayavshego-mastera-podzemelii>
+
+- `src/content/posts/translations/dmdavid-unfrozen-dungeon-master.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-v-konce-koncov-chya-eto-igra>
+
+- `src/content/posts/translations/whose-game-is-it-anyway.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-vozhdenie-protiv-svoei-natury>
 
@@ -12229,6 +12478,10 @@
 
 - `src/content/posts/translations/gnome-stew-the-power-of-no.mdx`
 
+## <https://vk.com/@rolecon-gid-spelldzhammera-po-dikomu-kosmosu-v-dungeons-dragons>
+
+- `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
+
 ## <https://vk.com/@trpgkingdom-desyat-osnovnyh-elementov-staroi-shkoly-dd>
 
 - `src/content/posts/translations/ten-essential-elements-of-old-school-dnd.mdx`
@@ -12240,6 +12493,10 @@
 ## <https://vk.com/@trpgkingdom-manifest-simulyacionista>
 
 - `src/content/posts/translations/a-simulationist-manifesto.mdx`
+
+## <https://vk.com/@trpgkingdom-metaigrovye-nagrady-ili-raznye-vidy-fana>
+
+- `src/content/posts/translations/metagame-rewards.mdx`
 
 ## <https://vk.com/@trpgkingdom-poteryannye-navyki-igroka-koller>
 
@@ -12256,6 +12513,10 @@
 ## <https://vk.com/@trpgkingdom-simulyacionno-immersivnaya-rolevaya-igra-fizika-sluchainost>
 
 - `src/content/posts/translations/simulationist-immersive-roleplaying-physics-randomness-and-plot-armor.mdx`
+
+## <https://vk.com/augustvonwerder>
+
+- `src/content/posts/forgotten-realms/emerald-enclave.mdx`
 
 ## <https://vk.com/dungeonsandsuffering>
 
@@ -12542,6 +12803,10 @@
 
 - `src/content/posts/translations/tribality-fighter-class-part-thirteenth-age.mdx`
 
+## <https://www.5esrd.com/gamemastering/combat>
+
+- `src/content/posts/translations/vampire-slayer-ranger.mdx`
+
 ## <https://www.abeir-toril.ru/adventures/gosti-sverhu.html>
 
 - `src/content/posts/translations/visitors-from-above.mdx`
@@ -12653,6 +12918,18 @@
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
+
+## <https://www.amazon.com/dp/0975888943>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
+
+## <https://www.amazon.com/dp/1880494000>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
+
+## <https://www.amazon.com/dp/1899749306>
+
+- `src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx`
 
 ## <https://www.amazon.com/dp/190898340X>
 
@@ -12820,6 +13097,10 @@
 
 - `src/content/posts/translations/acoup-universal-warrior-part-i.mdx`
 
+## <https://www.artic.edu/artworks/83905/that-which-i-should-have-done-i-did-not-do-the-door>
+
+- `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
+
 ## <https://www.artpal.com/alanthompsonart?i=68284-16>
 
 - `src/content/posts/translations/dumpstat-exploring-the-wilds-gm-tips.mdx`
@@ -12911,6 +13192,10 @@
 
 - `src/content/posts/translations/prismatic-wasteland-secret-to-realism-in-games.mdx`
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <https://www.belloflostsouls.net/2023/01/dd-matt-mercers-five-best-player-tips.html>
+
+- `src/content/posts/translations/matt-mercer-five-player-tips.mdx`
 
 ## <https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/common-foxglove>
 
@@ -13245,6 +13530,10 @@
 
 - `src/content/posts/translations/creighton-gygax-on-rules-lawyers.mdx`
 
+## <https://www.creightonbroadhurst.com/gaming-advice-the-paradox-of-choice>
+
+- `src/content/posts/translations/broadhurst-art-of-simplicity.mdx`
+
 ## <https://www.creightonbroadhurst.com/gloamhold>
 
 - `src/content/posts/translations/what-old-school-means-to-me.mdx`
@@ -13260,6 +13549,10 @@
 ## <https://www.creightonbroadhurst.com/gm-advice-putting-the-wonder-back-into-wondrous-items>
 
 - `src/content/posts/translations/what-old-school-means-to-me.mdx`
+
+## <https://www.creightonbroadhurst.com/gm-advice-why-a-gm-should-kiss-as-much-as-possible>
+
+- `src/content/posts/translations/broadhurst-art-of-simplicity.mdx`
 
 ## <https://www.creightonbroadhurst.com/is-pathfinder-too-adventure-centric>
 
@@ -13498,6 +13791,18 @@
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
 
+## <https://www.dmsguild.com/product/170480/DDEX206-Breath-of-the-Yellow-Rose-5e>
+
+- `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
+
+## <https://www.dmsguild.com/product/170484/DDEX209-Eye-of-the-Tempest-5e>
+
+- `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
+
+## <https://www.dmsguild.com/product/170488/DDEX213-The-Howling-Void-5e>
+
+- `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
+
 ## <https://www.dmsguild.com/product/17065/S3-Expedition-to-the-Barrier-Peaks-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-dungeon-pacing-room-by-room.mdx`
@@ -13635,6 +13940,10 @@
 ## <https://www.dmsguild.com/product/28306/ODD-Dungeons--Dragons-Original-Edition-0e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-rpg-essential-reading-list.mdx`
+
+## <https://www.dmsguild.com/product/28447/Return-to-the-Temple-of-Elemental-Evil-3e>
+
+- `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
 
 ## <https://www.dmsguild.com/product/28797/Red-Hand-of-Doom-3e?affiliate_id=81207>
 
@@ -14044,6 +14353,10 @@
 
 - `src/content/posts/translations/slyflourish-finding-players.mdx`
 
+## <https://www.dndbeyond.com/forums/dungeons-dragons-discussion/homebrew-house-rules/14899-house-rules-you-use-in-your-5e-campaign>
+
+- `src/content/posts/translations/house-rules-to-consider.mdx`
+
 ## <https://www.dndbeyond.com/magic-items/broom-of-flying>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
@@ -14091,6 +14404,10 @@
 ## <https://www.dndbeyond.com/monsters/17001-rust-monster>
 
 - `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
+
+## <https://www.dndbeyond.com/monsters/2506149-clockwork-horror>
+
+- `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
 
 ## <https://www.dndbeyond.com/monsters/acolyte>
 
@@ -14176,9 +14493,21 @@
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
 
+## <https://www.dndbeyond.com/posts/1229-monstrous-compendium-volume-one-spelljammer>
+
+- `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
+
 ## <https://www.dndbeyond.com/posts/1251-claim-your-copy-of-lost-mine-of-phandelver-and>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
+
+## <https://www.dndbeyond.com/posts/1281-devour-everything-in-your-path-with-the-astral>
+
+- `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
+
+## <https://www.dndbeyond.com/posts/1285-building-your-character-to-survive-spelljammer>
+
+- `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
 
 ## <https://www.dndbeyond.com/posts/160-improvisation-in-d-d-for-new-dungeon-masters>
 
@@ -14207,6 +14536,10 @@
 ## <https://www.dndbeyond.com/search?q=Robe%20of%20Scintillating%20Colors>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://www.dndbeyond.com/sources/basic-rules/adventuring>
+
+- `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
 
 ## <https://www.dndbeyond.com/sources/basic-rules/appendix-a-conditions>
 
@@ -14516,6 +14849,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-improvising-floorplans.mdx`
 
+## <https://www.drivethrurpg.com/product/126929/Mutant-Chronicles-3rd-Edition-FREE-Quickstart>
+
+- `src/content/posts/translations/learning-to-speak-multiple-rpgs.mdx`
+
 ## <https://www.drivethrurpg.com/product/140761/Castle-of-the-Mad-Archmage-OSR-Edition-Digital--Print-Bundle-BUNDLE?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-re-running-the-megadungeon.mdx`
@@ -14528,6 +14865,10 @@
 ## <https://www.drivethrurpg.com/product/149190/Castle-Gargantua>
 
 - `src/content/posts/translations/pleasures-of-osr-secrecy-and-discovery.mdx`
+
+## <https://www.drivethrurpg.com/product/151831/Mutant-Chronicles-3rd-Edition-Roleplaying-Game>
+
+- `src/content/posts/translations/learning-to-speak-multiple-rpgs.mdx`
 
 ## <https://www.drivethrurpg.com/product/155572/Shadow-of-the-Demon-Lord>
 
@@ -14781,9 +15122,21 @@
 
 - `src/content/posts/translations/batintheattic-how-to-make-fantasy-sandbox.mdx`
 
+## <https://www.drivethrurpg.com/product/61554/Werewolf-The-Apocalypse-Second-Edition>
+
+- `src/content/posts/translations/learning-to-speak-multiple-rpgs.mdx`
+
 ## <https://www.drivethrurpg.com/product/64332/Labyrinth-Lord-Revised-Edition>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
+
+## <https://www.drivethrurpg.com/product/65872/Dark-Heresy-Core-Rulebook>
+
+- `src/content/posts/translations/learning-to-speak-multiple-rpgs.mdx`
+
+## <https://www.drivethrurpg.com/product/65991/Rogue-Trader-Core-Rulebook>
+
+- `src/content/posts/translations/learning-to-speak-multiple-rpgs.mdx`
 
 ## <https://www.drivethrurpg.com/product/680/Chaositech?affiliate_id=81207>
 
@@ -14814,6 +15167,10 @@
 ## <https://www.dungeon-world.com>
 
 - `src/content/posts/translations/nastier-specials.mdx`
+
+## <https://www.enworld.org/forum/member.php?7010779-Ed-Greenwood>
+
+- `src/content/posts/forgotten-realms/a-world-of-a-thousand-thousand-stories.mdx`
 
 ## <https://www.enworld.org/threads/dungeon-layout-map-flow-and-old-school-game-design.168563>
 
@@ -14866,6 +15223,10 @@
 ## <https://www.facebook.com/james.m.ward.7/posts/1497168903701413>
 
 - `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
+## <https://www.facebook.com/profile.php?id=100008212307324>
+
+- `src/content/posts/forgotten-realms/emerald-enclave.mdx`
 
 ## <https://www.failuretolerated.com/a-small-rant-about-investigation-in-rpgs>
 
@@ -15171,6 +15532,10 @@
 
 - `src/content/posts/translations/alexandrian-numenera-welcome-to-the-ninth-world.mdx`
 
+## <https://www.mothershiprpg.com>
+
+- `src/content/posts/translations/old-school-design-principles.mdx`
+
 ## <https://www.museicapitolini.org/en/percorso/scalone-0>
 
 - `src/content/posts/translations/total-generalship-part-ii-commands.mdx`
@@ -15373,6 +15738,7 @@
 
 ## <https://www.patreon.com/slyflourish>
 
+- `src/content/posts/translations/managing-dnd-tips.mdx`
 - `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
 ## <https://www.patreon.com/user?u=20122096>
@@ -15498,6 +15864,10 @@
 ## <https://www.reddit.com/r/AskHistorians/comments/rqxa0t/did_medieval_archers_fire_in_volleys>
 
 - `src/content/posts/translations/acoup-why-archers-didnt-volley-fire.mdx`
+
+## <https://www.reddit.com/r/DnD/comments/741lrj/best_house_rules/dnuw8iz>
+
+- `src/content/posts/translations/house-rules-to-consider.mdx`
 
 ## <https://www.reddit.com/r/DnD/comments/9uyxlm/false_hydra_art>
 
@@ -15786,6 +16156,10 @@
 
 - `src/content/posts/translations/alexandrian-legends-labyrinths-sidebar-reference-system-srs.mdx`
 
+## <https://www.theatlantic.com/entertainment/archive/2011/04/stephen-king-on-the-creative-process-the-state-of-fiction-and-more/237023>
+
+- `src/content/posts/translations/slyflourish-throwing-away-secrets.mdx`
+
 ## <https://www.theatlantic.com/science/archive/2018/05/scientists-reclaim-the-long-lost-economic-history-of-rome/560339>
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
@@ -15898,6 +16272,10 @@
 ## <https://www.wolframalpha.com/input?i=line+through+%2820,+0.28%29+and+%2840,+0.73%29>
 
 - `src/content/posts/translations/delta-more-missile-modeling.mdx`
+
+## <https://www.worldanvil.com/w/fr-----palant/c/emerald-enclave-category>
+
+- `src/content/posts/forgotten-realms/emerald-enclave.mdx`
 
 ## <https://www.worldanvil.com/w/not-forgotten-realms-palant/a/D0A1D182D0B0D0B3D0B2D0B8D0BA-article>
 

@@ -99,7 +99,7 @@ function main([cmd='check', arg, site]) {
   }
   if (cmd==='extract') {
     assert.match(arg,/^WP-\d{3}$/);
-    const matches=['wordpress-transfer','wordpress-transfer-2','wordpress-transfer-3']
+    const matches=['wordpress-transfer','wordpress-transfer-2','wordpress-transfer-3','wordpress-transfer-4']
       .map(name=>'tasks/'+name+'/queue.json').filter(existsSync)
       .flatMap(file=>json(file).items.filter(r=>r.id===arg).map(item=>({item,dir:dirname(file)})));
     assert.equal(matches.length,1,'ID должен однозначно определять статью');
