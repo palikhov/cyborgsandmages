@@ -4006,6 +4006,11 @@
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19hjzfO2RsBxQOL_Qw?e=VLXdTo>
 
 - `src/content/posts/translations/e5e-spellcasting.mdx`
+- `src/content/posts/translations/e5e-spells-2-lvl.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hlYcncOtxGm2fmTA?e=tBcC4j>
+
+- `src/content/posts/translations/e5e-third-level-spells.mdx`
 
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19hprZa5W17l-DdMCg?e=95UCid>
 

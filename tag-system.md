@@ -135,6 +135,7 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Paradigm Concepts`
 - `Omer Golan-Joel`
 - `Level Up Design Team и Randall Right`
 - `u/whyismywatchstopped`
@@ -379,6 +380,7 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Paradigm Concepts` | `Paradigm Concepts` |
 | `Omer Golan-Joel` | `Omer Golan-Joel` |
 | `Level Up Design Team и Randall Right` | `Level Up Design Team и Randall Right` |
 | `u/whyismywatchstopped` | `u/whyismywatchstopped` |

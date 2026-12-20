@@ -2945,28 +2945,469 @@
     "warnings": []
   },
   "WP-463": {
-    "state": "working"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Заклинания второго круга",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/05/29/e5e-spells-2-lvl",
+    "originalTitle": "[E5E] Заклинания &#8212; 2й круг",
+    "archive": [
+      {
+        "date": "2022-05-29T02:28:02+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/05/29/e5e-spells-2-lvl/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Восемь заклинаний второго круга для E5E. Кислотная стрела наносит урон дважды, молот Морадина оглушает цель, а призыв погибшего скакуна придётся отложить на десять дней.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Homebrew",
+      "Заклинания"
+    ],
+    "review": {
+      "source": "Снимок архивной редакции E5E из блога «Киборги и Чародеи». Авторство относится к редакции правил.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сверены все восемь записей, сохранены 6к4 и 3к4 с двойным ростом, выбор действия и час при КЗ 16, два удара или четыре раунда, запрет на 10 дней, 80 футов и длительность 2к6 раундов. Вариант «Дубовой коры» оставлен отдельно.",
+      "proofreading": "Унифицировано обращение к читателю. В русском описании скакуна исправлены повторы, орфография и различены временная отсылка и окончательное освобождение. Убраны пустая строка классов у стрелы и задвоенный заголовок роста у удержания.",
+      "recheck": "Сопоставлены дистанции, компоненты и цели восьми формул с архивной редакцией. Повреждение двух строк компонентов Bladeweave и принятое чтение раскрыты на месте. Ссылка на документ OneDrive сохранена.",
+      "format": "Восемь разделов с параметрами заклинаний, отдельными условиями и эффектами ячеек высоких кругов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "5 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-spells-2-lvl.mdx",
+    "date": "2026-12-20T19:23:29+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Заклинания второго круга",
+      "description": "ПЕРЕВОД - Восемь заклинаний второго круга для E5E. Кислотная стрела наносит урон дважды, молот Морадина оглушает цель, а призыв погибшего скакуна придётся отложить на десять дней.",
+      "date": "2026-12-20T19:23:29+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/05/29/e5e-spells-2-lvl",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-464": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Заклинания третьего круга",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/e5e-spells-3-lvl",
+    "originalTitle": "E5E. Third-Level Spells",
+    "archive": [
+      {
+        "date": "2022-05-29T03:06:09+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/e5e-spells-3-lvl/"
+      },
+      {
+        "date": "2019-09-17T02:39:02+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/analyze-contraption/"
+      },
+      {
+        "date": "2019-09-17T00:53:18+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/prayer/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Восемнадцать заклинаний E5E, от охраны предмета и связанных знаков до телепортации вещей. Приведены обе архивные версии «Молитвы».",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Заклинания",
+      "Сражение",
+      "Спасброски",
+      "Исследование"
+    ],
+    "review": {
+      "source": "Сводный документ и две карточки. Разбор механизма совпадает, краткая Молитва дана отдельным вариантом.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены 18 заклинаний, пределы дальности, число костей, реакции, эффекты ячеек. Сохранены расхождения Молитвы и Ускорения.",
+      "proofreading": "Разделены условия, команды и результаты, исправлены разрывы и опечатки в названиях.",
+      "recheck": "Повторно проверены расход камней, коэффициент поглощения, диапазоны для знаков и предел общего веса. В источнике нет блока слуги.",
+      "format": "Параметры вынесены в списки, вес и урон сверены по таблицам, примечания отделены от правил.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Ссылка OneDrive на DOCX сохранена. Получить файл по сети не удалось.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-third-level-spells.mdx",
+    "date": "2026-12-20T19:24:41+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Заклинания третьего круга",
+      "description": "ПЕРЕВОД - Восемнадцать заклинаний E5E, от охраны предмета и связанных знаков до телепортации вещей. Приведены обе архивные версии «Молитвы».",
+      "date": "2026-12-20T19:24:41+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/e5e-spells-3-lvl",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-465": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Как изменить заклинание «Дубовая кора»",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/domashnee-pravilo-po-ustraneniyu-nedostatkov-u-zaklinaniya-barkskin",
+    "originalTitle": "Домашнее правило по устранению недостатков у заклинания Barkskin",
+    "archive": [
+      {
+        "date": "2022-12-18T00:07:03+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/18/domashnee-pravilo-po-ustraneniyu-nedostatkov-u-zaklinaniya-barkskin/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Вариант «Дубовой коры» без концентрации. Минимальный Класс Защиты зависит от бонуса мастерства, а длительность растёт от десяти минут до рассеивания.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "D&D 5e",
+      "Homebrew",
+      "Заклинания",
+      "Оружие и доспехи"
+    ],
+    "review": {
+      "source": "Домашнее правило и пояснение из архива «Киборгов и Чародеев», 18 декабря 2022 года.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Переведены формула 14 + бонус мастерства заклинателя, оба способа завершить эффект и пять порогов длительности. Сверена оговорка о том, что менять установленный КЗ автор не предполагает.",
+      "proofreading": "Сохранено различие между эффектом заклинания и авторским допущением о КЗ. В комментарии заменены кальки и старый вариант названия.",
+      "recheck": "Сопоставлены 10 минут, до 1 и 4 часов, 8 и 24 часа, действие до рассеивания. Проверены отсутствие концентрации и предел в один активный эффект. Ранняя майская версия оставлена отдельной ссылкой.",
+      "format": "Восстановлены уровни заголовков, списки и выделения игровых терминов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "6 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/barkskin-house-rule.mdx",
+    "date": "2026-12-20T19:24:28+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как изменить заклинание «Дубовая кора»",
+      "description": "ПЕРЕВОД - Вариант «Дубовой коры» без концентрации. Минимальный Класс Защиты зависит от бонуса мастерства, а длительность растёт от десяти минут до рассеивания.",
+      "date": "2026-12-20T19:24:28+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/12/18/domashnee-pravilo-po-ustraneniyu-nedostatkov-u-zaklinaniya-barkskin",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-466": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Постоянство и зачарование предметов",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/11/04/%d0%b7%d0%b0%d0%ba%d0%bb%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d1%8b%d1%85-%d0%bf%d1%80",
+    "originalTitle": "Заклинания для создания волшебных предметов &#8211; Enchant an Item &amp; Permanency",
+    "archive": [
+      {
+        "date": "2019-11-04T08:55:31+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/11/04/%d0%b7%d0%b0%d0%ba%d0%bb%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d1%8b%d1%85-%d0%bf%d1%80/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Какие заклинания можно сделать постоянными, чем рискует волшебник и сколько времени занимают подготовка предмета и каждое последующее зачарование.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "D&D 5e",
+      "Homebrew",
+      "Заклинания",
+      "Создание предметов",
+      "Магические предметы"
+    ],
+    "review": {
+      "source": "Архивная публикация «Киборгов и Чародеев» от 4 ноября 2019 года. В архиве указан Антон Палихов. Отдельно вынесено его заключительное замечание к правилам.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сверены две формулы и три списка из 8, 10 и 10 заклинаний с их исключениями. Различены снижение Телосложения на время действия и риск его потери в 5 % при создании предмета. Сохранены особые правила рассеивания, срок 1000 лет и оба способа подсчёта времени из архива.",
+      "proofreading": "Переведены все требования к мастерской и предмету, примеры компонентов, ограничения работы и отдыха. Авторское замечание о месяцах и днях отделено от самих правил.",
+      "recheck": "Повторно сверены минимум 200 зм и стоимость сырья больше 200 зм, расстояния 30 футов и 1 фут, 16 часов + 1к8 за круг, 8 часов в день, 2к4 за круг, 24 часа между работами, запрет устройств и разрешение свитков.",
+      "format": "Восстановлены уровни заголовков, списки и выделения игровых терминов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/permanency-and-enchant-an-item.mdx",
+    "date": "2026-12-20T19:25:06+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Постоянство и зачарование предметов",
+      "description": "ПЕРЕВОД - Какие заклинания можно сделать постоянными, чем рискует волшебник и сколько времени занимают подготовка предмета и каждое последующее зачарование.",
+      "date": "2026-12-20T19:25:06+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/11/04/%d0%b7%d0%b0%d0%ba%d0%bb%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b4%d0%bb%d1%8f-%d1%81%d0%be%d0%b7%d0%b4%d0%b0%d0%bd%d0%b8%d1%8f-%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d1%8b%d1%85-%d0%bf%d1%80",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-467": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Как заключить заклинание в камень",
+    "author": "Ed Greenwood",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/focal-stone",
+    "originalTitle": "Focal Stone and Dweomerflow",
+    "archive": [
+      {
+        "date": "2019-09-17T21:23:41+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/focal-stone/"
+      },
+      {
+        "date": "2019-09-17T21:37:44+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/dweomerflow/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как подготовить самоцвет к хранению чар, отвести в него заклинание и передать магический заряд из одного предмета в другой.",
+    "tags": [
+      "Перевод",
+      "Эд Гринвуд",
+      "D&D 5e",
+      "Заклинания",
+      "Магические предметы",
+      "Создание предметов",
+      "Забытые Королевства",
+      "Homebrew"
+    ],
+    "review": {
+      "source": "Две отдельные формулы. Обрыв «mak.» проверен по Volo’s Guide to All Things Magical, раздел Dweomerflow. Автор адаптации не подписан.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Восстановлен спасбросок обоих предметов, отсутствующую в адаптации КС не добавлял. В первом режиме спасбросков нет.",
+      "proofreading": "Разведены передающий и принимающий предметы. Сохранены примеры и запреты.",
+      "recheck": "Повторно проверены КС 18, предел размера, уничтожение камня и заряда только при соответствующих условиях.",
+      "format": "Два блока с параметрами и две разновидности применения потока.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Эд Гринвуд».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/focal-stone-dweomerflow.mdx",
+    "date": "2026-12-20T19:25:17+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как заключить заклинание в камень",
+      "description": "ПЕРЕВОД - Как подготовить самоцвет к хранению чар, отвести в него заклинание и передать магический заряд из одного предмета в другой.",
+      "date": "2026-12-20T19:25:17+02:00",
+      "author": "Ed Greenwood",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/focal-stone",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-468": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Очищение Азундела и синее сияние",
+    "author": "Ed Greenwood",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/azundels-purification",
+    "originalTitle": "Azundel’s Purification and Blueshine",
+    "archive": [
+      {
+        "date": "2019-09-17T21:40:14+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/azundels-purification/"
+      },
+      {
+        "date": "2019-09-17T21:42:45+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/blueshine/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Два заклинания для зачарователя. Одно очищает материалы от примесей и старых чар, второе восстанавливает металл и защищает от ржавчины.",
+    "tags": [
+      "Перевод",
+      "Эд Гринвуд",
+      "D&D 5e",
+      "Заклинания",
+      "Магические предметы",
+      "Создание предметов",
+      "Забытые Королевства",
+      "Homebrew"
+    ],
+    "review": {
+      "source": "Два отдельных архивных описания, адаптация заклинаний из Volo’s Guide to All Things Magical. Персональная подпись адаптации отсутствует.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены особенности жреческих и волшебных чар, срок смерти, эффект повторного очищения и доля органики.",
+      "proofreading": "Сохранены оговорки автора и примеры, восстановлен разрыв перед описанием частей предмета.",
+      "recheck": "У синего сияния в области сказано «меньше», в тексте «не больше». Сохранены обе формулировки и порог 1/10.",
+      "format": "Два комплекта параметров, компоненты и исключения отдельными абзацами.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Эд Гринвуд».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/azundels-purification-blueshine.mdx",
+    "date": "2026-12-20T19:25:29+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Очищение Азундела и синее сияние",
+      "description": "ПЕРЕВОД - Два заклинания для зачарователя. Одно очищает материалы от примесей и старых чар, второе восстанавливает металл и защищает от ржавчины.",
+      "date": "2026-12-20T19:25:29+02:00",
+      "author": "Ed Greenwood",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/azundels-purification",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-469": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Проявление магии",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/reveal-magic",
+    "originalTitle": "REVEAL MAGIC",
+    "archive": [
+      {
+        "date": "2019-09-17T02:37:56+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/reveal-magic/"
+      },
+      {
+        "date": "2022-08-07T00:40:38+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/reveal-magic-2/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Ритуал второго круга, который делает магические ауры видимыми для всех. Как по сиянию определить школу магии и силу чар.",
+    "tags": [
+      "Перевод",
+      "Unknown",
+      "D&D 5e",
+      "Заклинания",
+      "Исследование",
+      "Магические предметы",
+      "Проверки и сложность"
+    ],
+    "review": {
+      "source": "Две версии ритуала с одной формулировкой. Автор в тексте не назван.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены доступность для всех, необходимость проверки для изучения и зависимость от силы или редкости.",
+      "proofreading": "Разведены видимость, изучение и помехи.",
+      "recheck": "Сверены КС 14, радиус 20 футов, прибавка 10 и толщина четырёх преград.",
+      "format": "Сведены обе записи без повтора текста.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Unknown».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/reveal-magic.mdx",
+    "date": "2026-12-20T19:25:40+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Проявление магии",
+      "description": "ПЕРЕВОД - Ритуал второго круга, который делает магические ауры видимыми для всех. Как по сиянию определить школу магии и силу чар.",
+      "date": "2026-12-20T19:25:40+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/reveal-magic",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-470": {
-    "state": "pending"
+    "state": "working"
   },
   "WP-471": {
     "state": "pending"
