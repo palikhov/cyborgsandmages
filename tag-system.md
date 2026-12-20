@@ -135,6 +135,22 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Lewis Pulsipher`
+- `Brent Dedeaux`
+- `Newton Ewell`
+- `Dale "Slade" Henson`
+- `Arthur Severance, Jon Lamkin, Derek Gray`
+- `D&D Adventurers League`
+- `Автор публикации в r/dndnext`
+- `Wizards of the Coast`
+- `Ian Chapman`
+- `Rolang`
+- `Exoknight`
+- `Red Dice Diaries`
+- `DC (DungeonCommandr)`
+- `Sarah Madsen`
+- `Tabletop RPGs`
+- `Josh McCrowell`
 - `Shonn Everett`
 - `Ben Milton, Steven Lumpkin, David Perry`
 - `Michael Lambert`
@@ -327,6 +343,23 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Lewis Pulsipher` | `Lewis Pulsipher` |
+| `Brent Dedeaux` | `Brent Dedeaux` |
+| `Newton Ewell` | `Newton Ewell` |
+| `Dale "Slade" Henson` | `Dale "Slade" Henson` |
+| `Arthur Severance, Jon Lamkin, Derek Gray` | `Arthur Severance, Jon Lamkin, Derek Gray` |
+| `D&D Adventurers League` | `D&D Adventurers League` |
+| `Автор публикации в r/dndnext` | `Автор публикации в r/dndnext` |
+| `Wizards of the Coast` | `Wizards of the Coast` |
+| `Ian Chapman` | `Ian Chapman` |
+| `Rolang` | `Rolang` |
+| `Wizards of the Coast (таблица целей), авторы остальных таблиц не указаны` | `Wizards of the Coast` |
+| `Exoknight` | `Exoknight` |
+| `Red Dice Diaries` | `Red Dice Diaries` |
+| `DC (DungeonCommandr)` | `DC (DungeonCommandr)` |
+| `Sarah Madsen` | `Sarah Madsen` |
+| `Tabletop RPGs` | `Tabletop RPGs` |
+| `Josh` | `Josh McCrowell` |
 | `Shonn Everett` | `Shonn Everett` |
 | `Ben Milton, Steven Lumpkin, David Perry` | `Ben Milton, Steven Lumpkin, David Perry` |
 | `Michael Lambert` | `Michael Lambert` |
