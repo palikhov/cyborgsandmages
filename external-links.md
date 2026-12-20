@@ -4020,6 +4020,10 @@
 
 - `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19kFEQuShNYMKSSSKw?e=jiGpNJ>
+
+- `src/content/posts/translations/srd-51-monsters.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA1tFhGVLuVDnjGinB0w?e=N9bWhF>
 
 - `src/content/posts/translations/e5e-martial-schools.mdx`
@@ -4992,6 +4996,7 @@
 - `src/content/posts/translations/srd-51-fighter.mdx`
 - `src/content/posts/translations/srd-51-madness.mdx`
 - `src/content/posts/translations/srd-51-monk.mdx`
+- `src/content/posts/translations/srd-51-monsters.mdx`
 - `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
 - `src/content/posts/translations/srd-51-objects.mdx`
 - `src/content/posts/translations/srd-51-paladin.mdx`
@@ -5001,6 +5006,7 @@
 - `src/content/posts/translations/srd-51-ranger.mdx`
 - `src/content/posts/translations/srd-51-rogue.mdx`
 - `src/content/posts/translations/srd-51-sorcerer.mdx`
+- `src/content/posts/translations/srd-51-spell-descriptions-a.mdx`
 - `src/content/posts/translations/srd-51-traps.mdx`
 - `src/content/posts/translations/srd-51-warlock.mdx`
 - `src/content/posts/translations/srd-51-wizard.mdx`
@@ -5096,6 +5102,10 @@
 ## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/d09fd0b5d180d0b5d0b2d0bed0b4-downtime-and-demesne-d187d0b0d181d182d18c-2-100-d091d0bbd0b0d0b3d0bed180d0bed0b4d0bdd18bd185-d0bfd0bed0bad180d0bed0b2d0b8d182d0b5d0bbd0b5d0b9.pdf>
 
 - `src/content/posts/translations/downtime-and-demesnes-5e-100-noble-patrons.mdx`
+
+## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/04/%D0%91%D0%B5%D1%81%D1%82%D0%B8%D0%B0%D1%80%D0%B8%D0%B9.docx>
+
+- `src/content/posts/translations/srd-51-monsters.mdx`
 
 ## <https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/17256-sample.pdf>
 
@@ -5514,6 +5524,7 @@
 - `src/content/posts/translations/srd-51-fighter.mdx`
 - `src/content/posts/translations/srd-51-madness.mdx`
 - `src/content/posts/translations/srd-51-monk.mdx`
+- `src/content/posts/translations/srd-51-monsters.mdx`
 - `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
 - `src/content/posts/translations/srd-51-objects.mdx`
 - `src/content/posts/translations/srd-51-paladin.mdx`
@@ -5523,6 +5534,7 @@
 - `src/content/posts/translations/srd-51-ranger.mdx`
 - `src/content/posts/translations/srd-51-rogue.mdx`
 - `src/content/posts/translations/srd-51-sorcerer.mdx`
+- `src/content/posts/translations/srd-51-spell-descriptions-a.mdx`
 - `src/content/posts/translations/srd-51-traps.mdx`
 - `src/content/posts/translations/srd-51-warlock.mdx`
 - `src/content/posts/translations/srd-51-wizard.mdx`
@@ -7091,6 +7103,7 @@
 - `src/content/posts/translations/srd-51-fighter.mdx`
 - `src/content/posts/translations/srd-51-madness.mdx`
 - `src/content/posts/translations/srd-51-monk.mdx`
+- `src/content/posts/translations/srd-51-monsters.mdx`
 - `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
 - `src/content/posts/translations/srd-51-objects.mdx`
 - `src/content/posts/translations/srd-51-paladin.mdx`
@@ -7100,6 +7113,7 @@
 - `src/content/posts/translations/srd-51-ranger.mdx`
 - `src/content/posts/translations/srd-51-rogue.mdx`
 - `src/content/posts/translations/srd-51-sorcerer.mdx`
+- `src/content/posts/translations/srd-51-spell-descriptions-a.mdx`
 - `src/content/posts/translations/srd-51-traps.mdx`
 - `src/content/posts/translations/srd-51-warlock.mdx`
 - `src/content/posts/translations/srd-51-wizard.mdx`
@@ -7346,6 +7360,10 @@
 ## <https://physics.stackexchange.com/questions/141779/what-causes-damage-kinetic-energy-or-momentum>
 
 - `src/content/posts/translations/delta-falling-revisited.mdx`
+
+## <https://pin.it/1JpdtVp>
+
+- `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
 
 ## <https://pixabay.com/illustrations/abstract-fractal-formula-math-1022206>
 
@@ -12832,6 +12850,10 @@
 
 - `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-rules-as-suffering-obnovlenie-kotorogo-my-ne-zhdali>
+
+- `src/content/posts/translations/rules-as-suffering-season-eight.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-sdelaite-tak-chtoby-igra-zatragivala-igrokov-lichno>
 
 - `src/content/posts/translations/make-it-personal.mdx`
@@ -14105,6 +14127,7 @@
 
 ## <https://www.dmsguild.com/browse.php?author=Eugene%20Mokeiev>
 
+- `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
 - `src/content/posts/translations/mokeiev-random-encounters.mdx`
 
 ## <https://www.dmsguild.com/en/product/16865/monstrous-manual-2e?affiliate_id=81207>
@@ -16244,6 +16267,10 @@
 ## <https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=D.H.miourgo/s&highlight=demiurge>
 
 - `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
+
+## <https://www.pinterest.com/pin/617345061395358344>
+
+- `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
 
 ## <https://www.playthepast.org?p=2850>
 

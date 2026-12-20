@@ -3407,40 +3407,655 @@
     "warnings": []
   },
   "WP-470": {
-    "state": "working"
+    "state": "done",
+    "kind": "translation",
+    "title": "Два заклинания Арканиса. Вихревой клинок и кровавая буря",
+    "author": "Paradigm Concepts",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/11/29/%d0%bd%d0%b5%d0%bc%d0%bd%d0%be%d0%b3%d0%be-%d0%b7%d0%b0%d0%ba%d0%bb%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d0%b9-%d0%b2%d0%b0%d0%bc-%d0%b8%d0%b7-%d0%b0%d1%80%d0%ba%d0%b0%d0%bd%d0%b8%d1%81%d0%b0",
+    "originalTitle": "Arcanis. Whirling Blade and Blood Storm",
+    "archive": [
+      {
+        "date": "2019-11-29T21:08:17+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/11/29/%d0%bd%d0%b5%d0%bc%d0%bd%d0%be%d0%b3%d0%be-%d0%b7%d0%b0%d0%ba%d0%bb%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d0%b9-%d0%b2%d0%b0%d0%bc-%d0%b8%d0%b7-%d0%b0%d1%80%d0%ba%d0%b0%d0%bd%d0%b8%d1%81%d0%b0/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как поразить одним броском клинка до трёх целей и чем опасна кровавая буря даже для тех, кого не задели её осколки.",
+    "tags": [
+      "Перевод",
+      "Paradigm Concepts",
+      "D&D 5e",
+      "Заклинания",
+      "Сражение",
+      "Оружие и доспехи",
+      "Спасброски",
+      "Тактика"
+    ],
+    "review": {
+      "source": "Архив с указанием Арканиса, авторство по издателю системы. Индивидуальной подписи в записи нет.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сохранены повторные атаки одной цели и отдельные области урона и испуга.",
+      "proofreading": "Уточнены последовательность полёта оружия и область видимости второго эффекта.",
+      "recheck": "Проверены 3 атаки, 120 футов, 20 и 60 футов, к8 и к6. Автоуспех касается только Мудрости.",
+      "format": "Два описания с одинаковым порядком параметров.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Paradigm Concepts».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/arcanis-whirling-blade-blood-storm.mdx",
+    "date": "2026-12-20T19:25:50+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Два заклинания Арканиса. Вихревой клинок и кровавая буря",
+      "description": "ПЕРЕВОД - Как поразить одним броском клинка до трёх целей и чем опасна кровавая буря даже для тех, кого не задели её осколки.",
+      "date": "2026-12-20T19:25:50+02:00",
+      "author": "Paradigm Concepts",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/11/29/%d0%bd%d0%b5%d0%bc%d0%bd%d0%be%d0%b3%d0%be-%d0%b7%d0%b0%d0%ba%d0%bb%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d0%b9-%d0%b2%d0%b0%d0%bc-%d0%b8%d0%b7-%d0%b0%d1%80%d0%ba%d0%b0%d0%bd%d0%b8%d1%81%d0%b0",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-471": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Барьер и ещё семь домашних заклинаний",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/homebrew-zaklinanie-barer",
+    "originalTitle": "[Homebrew] Заклинание: Барьер",
+    "archive": [
+      {
+        "date": "2022-07-25T21:48:55+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/homebrew-zaklinanie-barer/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как усилить барьер и сколько продержится преграда под ударами отряда. Ещё семь заклинаний позволяют разобрать крепость, открыть портал и призвать припасы из хранилища.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "D&D 5e",
+      "Homebrew",
+      "Заклинания",
+      "Фортификация и осады",
+      "Массовые сражения"
+    ],
+    "review": {
+      "source": "Архивная подборка домашних правил из блога «Киборги и Чародеи», 25 июля 2022 года. Отдельный автор каждой формулы в тексте не назван.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Объединены русская и английская формулировки Барьера. Исправлена перепутанная направленность отражённого урона, условие восстановления взято по полной английской строке о конструкте. Сохранены примеры для отряда и шести ритуалов, а также семь следующих заклинаний без пропусков.",
+      "proofreading": "Вычитаны термины укреплений, школы и редкость предметов. Правила разделены по отдельным заклинаниям. Не придуманы единицы участка 20 × 20 и отсутствующие параметры волшебного слуги, отсылающего к исходному заклинанию.",
+      "recheck": "Сверены 8 заклинаний, две заметки, последовательность урона 22 → 17 → 8 и восстановления 2 → 3, сроки и расстояния портала, расход в 25 зм, пороги 5/7/9. Отмечено расхождение заявленного максимума в 9 миль и 9 минут с расчётом от 2-го круга.",
+      "format": "Восстановлены уровни заголовков, списки и выделения игровых терминов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/homebrew-barrier-and-seven-more-spells.mdx",
+    "date": "2026-12-20T19:26:01+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Барьер и ещё семь домашних заклинаний",
+      "description": "ПЕРЕВОД - Как усилить барьер и сколько продержится преграда под ударами отряда. Ещё семь заклинаний позволяют разобрать крепость, открыть портал и призвать припасы из хранилища.",
+      "date": "2026-12-20T19:26:01+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/homebrew-zaklinanie-barer",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-472": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Солтмарш. Предыстории и связи с городом",
+    "author": "Wizards of the Coast",
+    "translator": "Имя переводчика в архиве не указано. Перевод исправленных фрагментов — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/06/09/predystorii-soltmarsha-chernovik-pere",
+    "originalTitle": "Ghosts of Saltmarsh. Chapter 1. Backgrounds",
+    "archive": [
+      {
+        "date": "2019-06-09T21:18:56+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/06/09/predystorii-soltmarsha-chernovik-pere/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как вписать в Солтмарш 13 предысторий из «Книги игрока». Четыре новые предыстории с умениями, снаряжением и таблицами для рыбака, морского пехотинца, корабела и контрабандиста.",
+    "tags": [
+      "Перевод",
+      "Wizards of the Coast",
+      "D&D 5e",
+      "Предыстории персонажей",
+      "Создание персонажа",
+      "Случайные таблицы",
+      "Отыгрыш",
+      "НИП",
+      "Сюжетные зацепки",
+      "Подготовка кампании"
+    ],
+    "review": {
+      "source": "По архивному черновику от 9 июня 2019 года и разделу Backgrounds первой главы Ghosts of Saltmarsh. Подпись переводчика в записи отсутствует. Форма обратной связи, повторная ссылка WordPress и призывы к пожертвованиям не относятся к тексту.",
+      "language": "Архивный русский черновик, построчная сверка с английским разделом, исправление перевода и вычитка.",
+      "fidelity": "Сопоставлены 13 дополнений к предысториям «Книги игрока» и четыре полные предыстории, включая всё снаряжение, особенности, местные связи и все варианты таблиц. Уточнены пруд в Стране Фей, риск рыбака, имена морских пехотинцев и захват невольничьего корабля.",
+      "proofreading": "Устранены машинные кальки и перескоки между лицами, авторское «вы» отделено от самохарактеристик героев. Приведены к единому виду имена, названия таверн и объектов, меры и монеты.",
+      "recheck": "Повторно сверены 17 разделов, 25 таблиц и 147 исходов, включая диапазоны 1–2, 3–4 и 5–6. Проверены пропитание рыбака и слушатели, 16 часов марша, срок аудиенции, ремонт корпуса, ограничения укрытий и финальный пример с Гелланом.",
+      "format": "Вместо оборванных списков восстановлены таблицы, отделены заголовки и абзацы. У предысторий из книги сохранены дополнения, у четырёх новых явно отмечены полные правила.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "10 по справочнику с авторским тегом «Wizards of the Coast».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/ghosts-of-saltmarsh-backgrounds.mdx",
+    "date": "2026-12-20T19:26:22+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Солтмарш. Предыстории и связи с городом",
+      "description": "ПЕРЕВОД - Как вписать в Солтмарш 13 предысторий из «Книги игрока». Четыре новые предыстории с умениями, снаряжением и таблицами для рыбака, морского пехотинца, корабела и контрабандиста.",
+      "date": "2026-12-20T19:26:22+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/06/09/predystorii-soltmarsha-chernovik-pere",
+      "translator": "Имя переводчика в архиве не указано. Перевод исправленных фрагментов — Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-473": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Природные опасности из «Котелка Таши»",
+    "author": "Wizards of the Coast",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/04/%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82%d0%b8-%d0%be%d0%ba%d1%80%d1%83%d0%b6%d0%b0%d1%8e%d1%89%d0%b5%d0%b9-%d1%81%d1%80%d0%b5%d0%b4%d1%8b-%d1%84%d1%80%d0%b0%d0%b3%d0%bc%d0%b5%d0%bd%d1%82",
+    "originalTitle": "Tasha’s Cauldron of Everything. Natural Hazards",
+    "archive": [
+      {
+        "date": "2022-07-04T02:47:49+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/04/%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82%d0%b8-%d0%be%d0%ba%d1%80%d1%83%d0%b6%d0%b0%d1%8e%d1%89%d0%b5%d0%b9-%d1%81%d1%80%d0%b5%d0%b4%d1%8b-%d1%84%d1%80%d0%b0%d0%b3%d0%bc%d0%b5%d0%bd%d1%82/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как провести сход лавины по раундам, разрешить падение в воду или на другое существо и подобрать эффекты заклинаний для 23 природных явлений.",
+    "tags": [
+      "Перевод",
+      "Wizards of the Coast",
+      "D&D 5e",
+      "Дикая местность",
+      "Путешествия",
+      "Заклинания",
+      "Спасброски",
+      "Игровые процедуры",
+      "Советы Мастеру"
+    ],
+    "review": {
+      "source": "Сопоставлены архивный фрагмент и раздел Natural Hazards из Tasha’s Cauldron of Everything. Автор русского перевода в записи не назван.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сверены размеры и перемещение лавины, спасброски, урон и условия освобождения. Проверены обе ситуации падения и все 23 соответствия опасностей заклинаниям.",
+      "proofreading": "Разделены последствия попадания в поток, погребения и освобождения. Устранены разрывы слов и ошибки согласования.",
+      "recheck": "Ещё раз проверены инициатива 10 и 0, 300 футов за перемещение, КС 15, три провала, помощь за минуту, порог размеров и «Рой метеоров» по словарю.",
+      "format": "Четыре раздела и таблица из 23 строк. Восстановлены названия и курсив английских терминов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Wizards of the Coast».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/tasha-natural-hazards.mdx",
+    "date": "2026-12-20T19:26:44+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Природные опасности из «Котелка Таши»",
+      "description": "ПЕРЕВОД - Как провести сход лавины по раундам, разрешить падение в воду или на другое существо и подобрать эффекты заклинаний для 23 природных явлений.",
+      "date": "2026-12-20T19:26:44+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/04/%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82%d0%b8-%d0%be%d0%ba%d1%80%d1%83%d0%b6%d0%b0%d1%8e%d1%89%d0%b5%d0%b9-%d1%81%d1%80%d0%b5%d0%b4%d1%8b-%d1%84%d1%80%d0%b0%d0%b3%d0%bc%d0%b5%d0%bd%d1%82",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-474": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Таинственные тропы из «Котелка Таши»",
+    "author": "Wizards of the Coast",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/04/%d1%82%d0%b0%d0%b8%d0%bd%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d1%82%d1%80%d0%be%d0%bf%d1%8b-%d1%84%d1%80%d0%b0%d0%b3%d0%bc%d0%b5%d0%bd%d1%82-%d0%b8%d0%b7-%d0%ba%d0%be%d1%82%d0%b5%d0%bb",
+    "originalTitle": "Tasha’s Cauldron of Everything. Unearthly Roads",
+    "archive": [
+      {
+        "date": "2022-07-04T02:48:55+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/04/%d1%82%d0%b0%d0%b8%d0%bd%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d1%82%d1%80%d0%be%d0%bf%d1%8b-%d1%84%d1%80%d0%b0%d0%b3%d0%bc%d0%b5%d0%bd%d1%82-%d0%b8%d0%b7-%d0%ba%d0%be%d1%82%d0%b5%d0%bb/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как устроены магические пути между далёкими землями и планами бытия, что видит путник за пределами тропы и какие шесть ключей могут открыть её врата.",
+    "tags": [
+      "Перевод",
+      "Wizards of the Coast",
+      "D&D 5e",
+      "Путешествия",
+      "Космология",
+      "Случайные таблицы",
+      "Миростроение",
+      "Советы Мастеру"
+    ],
+    "review": {
+      "source": "Архивный фрагмент проверен по разделу Unearthly Roads из Tasha’s Cauldron of Everything. Переводчик не подписан.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сохранены устройство путей, двустороннее движение, расстояние, ограниченная видимость, изменение местоположения и условия входа. Все шесть ключей проверены по оригиналу.",
+      "proofreading": "Вычищены переносы и кальки, разделены описание тропы и правила движения. Для результатов броска использованы однотипные формулировки.",
+      "recheck": "Подтверждено необычное соотношение 21 мили к 1 миле. Проверены объём крови, троекратное произнесение имени, необратимость жертвы и происхождение героя.",
+      "format": "Самостоятельный заголовок таблицы, две колонки и шесть исходов 1к6.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Wizards of the Coast».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/tasha-unearthly-roads.mdx",
+    "date": "2026-12-20T19:24:28+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Таинственные тропы из «Котелка Таши»",
+      "description": "ПЕРЕВОД - Как устроены магические пути между далёкими землями и планами бытия, что видит путник за пределами тропы и какие шесть ключей могут открыть её врата.",
+      "date": "2026-12-20T19:24:28+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/04/%d1%82%d0%b0%d0%b8%d0%bd%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%bd%d1%8b%d0%b5-%d1%82%d1%80%d0%be%d0%bf%d1%8b-%d1%84%d1%80%d0%b0%d0%b3%d0%bc%d0%b5%d0%bd%d1%82-%d0%b8%d0%b7-%d0%ba%d0%be%d1%82%d0%b5%d0%bb",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-475": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "SRD 5.1. Заклинания на латинскую букву A",
+    "author": "Wizards of the Coast",
+    "translator": "Киборги и Чародеи, дополнения — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/06/perevod-srd-5-1-opisanie-zaklinanij-a",
+    "originalTitle": "System Reference Document 5.1: Spell Descriptions (A)",
+    "archive": [
+      {
+        "date": "2022-08-06T22:59:45+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/06/perevod-srd-5-1-opisanie-zaklinanij-a/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Все 21 заклинание SRD 5.1 на латинскую букву A, от «Кислотной стрелы» до «Пробуждения разума». Включены «Дружба с животными» и параметры оживших предметов.",
+    "tags": [
+      "Перевод",
+      "Wizards of the Coast",
+      "D&D 5e",
+      "Правила",
+      "Заклинания"
+    ],
+    "review": {
+      "source": "Снимок WordPress содержит 20 карточек. Сверен раздел Spell Descriptions, с. 114–120 оригинала SRD 5.1, до Bane. Названия согласованы с опубликованными списками по классам WP-406. Учтены уведомления проекта и указана лицензия.",
+      "language": "Вычитан русский перевод и переведены пропущенные части, включая Animal Friendship и материальный компонент Animal Messenger.",
+      "fidelity": "Для каждой из 21 формул сопоставлены заголовок, параметры, начало, конец и числовые значения с оригиналом SRD 5.1. Восстановлены пропущенная «Дружба с животными», требование для Крошечного существа у «Тревоги», школа вызова у «Брызг кислоты» и бонусное действие сжатия при захвате «Магической дланью». Исправлено условие «или» у «Антипатии».",
+      "proofreading": "Собраны разрывы строк и убраны повторы у «Астральной проекции» и «Магической длани». Исправлены распознанные как буквы числа и значения 0, 10, 11, 20, 30, 60, 100, 1000. Различены персонаж и его проекция, действие и бонусное действие.",
+      "recheck": "Перепроверены 21 английское название и 21 русский эквивалент, четыре поля каждой карточки и одна таблица 5 × 6 без пустой шапки. Сравнение чисел по каждой формуле с английскими с. 114–120 не выявило потерь. Проверены 4к4 и 2к4 у Кислотной стрелы, 20 футов перемещения меча, 1000 и 100 зм расходуемых компонентов.",
+      "format": "21 заголовок от Acid Arrow до Awaken в английском алфавитном порядке, 4 поля на каждую формулу. Восстановлена шапка и все пять размеров для оживших предметов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Указаны SRD 5.1, лицензия CC BY 4.0, характер внесённых изменений и ссылка на правовую информацию проекта.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "5 по справочнику с авторским тегом «Wizards of the Coast».",
+      "links": "Сверено адресов по реестрам — 5. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/srd-51-spell-descriptions-a.mdx",
+    "date": "2026-12-20T19:28:59+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "SRD 5.1. Заклинания на латинскую букву A",
+      "description": "ПЕРЕВОД - Все 21 заклинание SRD 5.1 на латинскую букву A, от «Кислотной стрелы» до «Пробуждения разума». Включены «Дружба с животными» и параметры оживших предметов.",
+      "date": "2026-12-20T19:28:59+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/06/perevod-srd-5-1-opisanie-zaklinanij-a",
+      "translator": "Киборги и Чародеи, дополнения — Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-476": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "SRD 5.1. Бестиарий от А до Я",
+    "author": "Wizards of the Coast",
+    "translator": "Киборги и Чародеи, дополнения — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/04/08/bestiary-srd-51-monsters-a-z",
+    "originalTitle": "System Reference Document 5.1: Monsters (A–Z)",
+    "archive": [
+      {
+        "date": "2022-04-08T00:03:52+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/04/08/bestiary-srd-51-monsters-a-z/"
+      },
+      {
+        "date": "2022-07-03T14:19:48+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/perevod-srd-bestiarij-sushhestva-ot-a-do/"
+      },
+      {
+        "date": "2022-06-04T00:33:11+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/04/perevod-srd-chudovishha-ot-a-do-ya/"
+      }
+    ],
+    "description": "ПЕРЕВОД - 201 блок параметров чудовищ D&D, от аболета до огра-зомби. Русский указатель, атаки и заклинания, легендарные действия и шаблон полудракона.",
+    "tags": [
+      "Перевод",
+      "Wizards of the Coast",
+      "D&D 5e",
+      "Бестиарий",
+      "Статблоки",
+      "Виды монстров",
+      "Драконы",
+      "Нежить",
+      "Заклинания",
+      "Сражение"
+    ],
+    "review": {
+      "source": "Сверены апрельская, июньская и июльская записи 2022 года, три русских документа из истории Git, английская версия Word и текст раздела Monsters (A–Z) официального SRD 5.1 в PDF. Основной источник переноса — запись 8 апреля.",
+      "language": "Русский черновой перевод восстановлен по английскому тексту SRD 5.1. Заново переведены искажённые названия, значительная часть правил и пропущенный в архиве блок древнего зелёного дракона.",
+      "fidelity": "Сверены 201 существо, 1 206 значений характеристик и модификаторов, 369 атак, 24 набора врождённых заклинаний и 6 обычных заклинателей. Сопоставлены 1 509 элементов способностей, включая заголовки и продолжения, и обе таблицы шаблона полудракона. Результаты по каждому существу сохранены в creatures.json.",
+      "proofreading": "Устранены машинные подстановки в названиях оборотней, кокатрикса и других существ. Унифицированы условия атак, захвата, спасбросков и восстановления, названия заклинаний сверены с опубликованными списками по классам.",
+      "recheck": "По PDF исправлены хиты рогатого дьявола, урон гарпуна мерроу, действие лича и условие засады доппельгангера. Возвращены на свои места действия ледяного дьявола и древнего латунного дракона, спасброски наги-духа отделены от спасбросков наги-хранителя. Проверены все числа и принадлежность строк конкретному существу.",
+      "format": "Русский указатель при сохранении исходного порядка. Разбор MDX с GFM подтвердил 203 таблицы и 202 разных действующих якоря. Проверены 200 разделов действий, 8 разделов реакций и 30 разделов легендарных действий. У крикуна есть только реакция.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Два DOCX восстановлены из Git, в каждом 202 таблицы, встроенных рисунков нет. Первый соответствует SRD-51-BESTIARY-Monsters-A-Zru-1.docx. Второй — близкая редакция, точное совпадение с файлом «Бестиарий» и облачным документом не доказано. Оба исходных адреса сохранены.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "10 по справочнику с авторским тегом «Wizards of the Coast».",
+      "links": "Сверено адресов по реестрам — 8. Изменены external-links.md, translated-articles.md. Проверены 202 перехода по указателю и шаблону и пять внутренних адресов на материалы SRD.",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/srd-51-monsters.mdx",
+    "date": "2026-12-20T19:29:12+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "SRD 5.1. Бестиарий от А до Я",
+      "description": "ПЕРЕВОД - 201 блок параметров чудовищ D&D, от аболета до огра-зомби. Русский указатель, атаки и заклинания, легендарные действия и шаблон полудракона.",
+      "date": "2026-12-20T19:29:12+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/04/08/bestiary-srd-51-monsters-a-z",
+      "translator": "Киборги и Чародеи, дополнения — Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-477": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Чульт. Покупки у торговых принцев во время простоя",
+    "author": "D&D Adventurers League",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://adventurersleague.wordpress.com/2018/07/12/downtime-activity-buying-from-princes",
+    "originalTitle": "DOWNTIME ACTIVITY: BUYING FROM PRINCES",
+    "archive": [
+      {
+        "date": "2018-07-12T09:07:55+03:00",
+        "url": "https://adventurersleague.wordpress.com/2018/07/12/downtime-activity-buying-from-princes/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Что можно было купить за десять дней простоя у четырёх торговых принцев Чульта в седьмом сезоне Лиги авантюристов.",
+    "tags": [
+      "Перевод",
+      "Забытые Королевства",
+      "Чульт",
+      "Adventurers League",
+      "Простой",
+      "Торговля и ремесло",
+      "Деньги и цены",
+      "Магические предметы"
+    ],
+    "review": {
+      "source": "Архив Лиги от 12 июля 2018 года, историческое ограничение сезона указано в описании и тексте.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены требования к сделке, учёт постоянного предмета, запрет обмена, фамильяры и задание Ваканги.",
+      "proofreading": "Разделены вводное условие и четыре продавца, восстановлены границы строк цен.",
+      "recheck": "Проверены десять дней, десять боеприпасов, лимиты 2 000 и 750 зм, все десять строк цен.",
+      "format": "Четыре раздела и три таблицы из слитного текста.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/chult-buying-from-merchant-princes.mdx",
+    "date": "2026-12-20T19:29:41+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Чульт. Покупки у торговых принцев во время простоя",
+      "description": "ПЕРЕВОД - Что можно было купить за десять дней простоя у четырёх торговых принцев Чульта в седьмом сезоне Лиги авантюристов.",
+      "date": "2026-12-20T19:29:41+02:00",
+      "author": "D&D Adventurers League",
+      "sourceUrl": "https://adventurersleague.wordpress.com/2018/07/12/downtime-activity-buying-from-princes",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-478": {
-    "state": "pending"
+    "state": "done",
+    "kind": "native",
+    "title": "Почему в Adventurers League не работала система фракций",
+    "author": "Антон «Palant» Палихов",
+    "translator": null,
+    "sourceUrl": "https://adventurersleague.wordpress.com/2019/03/09/%d0%bf%d1%80%d0%be%d0%b1%d0%bb%d0%b5%d0%bc%d0%b0-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d1%84%d1%80%d0%b0%d0%ba%d1%86%d0%b8%d0%b9-%d0%b2-%d0%be%d1%80%d0%b3%d0%b0%d0%bd%d0%b8%d0%b7%d0%be%d0%b2",
+    "originalTitle": "Проблема системы фракций в организованной игротеке Adventurers League",
+    "archive": [
+      {
+        "date": "2019-03-09T08:49:45+02:00",
+        "url": "https://adventurersleague.wordpress.com/2019/03/09/%d0%bf%d1%80%d0%be%d0%b1%d0%bb%d0%b5%d0%bc%d0%b0-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d1%84%d1%80%d0%b0%d0%ba%d1%86%d0%b8%d0%b9-%d0%b2-%d0%be%d1%80%d0%b3%d0%b0%d0%bd%d0%b8%d0%b7%d0%be%d0%b2/"
+      }
+    ],
+    "description": "Как дать героям дело между приключениями, учесть влияние игроков на фракции и решить, какие события общей кампании считать каноном. Взгляд Антона Палихова в марте 2019 года.",
+    "tags": [
+      "Мысли вслух",
+      "D&D 5e",
+      "Adventurers League",
+      "Организованная игра",
+      "Организации",
+      "Простой",
+      "Состояние кампании"
+    ],
+    "review": {
+      "source": "Авторская запись Антона Палихова от 9 марта 2019 года, без сторонних подписей, вставок и иллюстраций.",
+      "language": "Русский оригинал. Названия классов даны с английскими соответствиями, в том числе чародей по словарю.",
+      "fidelity": "Сверены вопрос и ответ, четыре требования, местные примеры, сезонная доработка, учёт событий за кадром, все исходные оценки и предложение о каноне.",
+      "proofreading": "Устранены дубли и смешение русских и английских терминов, длинные перечисления разделены по логике аргумента. Сохранено первое лицо.",
+      "recheck": "Повторно проверены все числа и четыре класса. Исходные оценки сохранены как мнение автора, расхождение с расчётом при максимальном населении вынесено в редакторскую сноску.",
+      "format": "Вопрос и краткий ответ, список из четырёх пунктов, подзаголовки, отдельное примечание и внутренняя ссылка на Бдительный орден.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "7 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/adventurers-league-faction-problem.mdx",
+    "date": "2026-12-20T19:29:57+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Почему в Adventurers League не работала система фракций",
+      "description": "Как дать героям дело между приключениями, учесть влияние игроков на фракции и решить, какие события общей кампании считать каноном. Взгляд Антона Палихова в марте 2019 года.",
+      "date": "2026-12-20T19:29:57+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://adventurersleague.wordpress.com/2019/03/09/%d0%bf%d1%80%d0%be%d0%b1%d0%bb%d0%b5%d0%bc%d0%b0-%d1%81%d0%b8%d1%81%d1%82%d0%b5%d0%bc%d1%8b-%d1%84%d1%80%d0%b0%d0%ba%d1%86%d0%b8%d0%b9-%d0%b2-%d0%be%d1%80%d0%b3%d0%b0%d0%bd%d0%b8%d0%b7%d0%be%d0%b2"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
   },
   "WP-479": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Rules as Suffering. Обновление, которого мы (не) ждали",
+    "author": "Dungeons and Suffering",
+    "translator": "Станислав Иванов",
+    "sourceUrl": "https://adventurersleague.wordpress.com/2018/11/12/rules-as-suffering-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%ba%d0%be%d1%82%d0%be%d1%80%d0%be%d0%b3%d0%be-%d0%bc%d1%8b-%d0%bd%d0%b5-%d0%b6%d0%b4%d0%b0%d0%bb%d0%b8",
+    "originalTitle": "Rules as Suffering. Обновление, которого мы (не) ждали",
+    "archive": [
+      {
+        "date": "2018-11-12T21:42:56+02:00",
+        "url": "https://adventurersleague.wordpress.com/2018/11/12/rules-as-suffering-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%ba%d0%be%d1%82%d0%be%d1%80%d0%be%d0%b3%d0%be-%d0%bc%d1%8b-%d0%bd%d0%b5-%d0%b6%d0%b4%d0%b0%d0%bb%d0%b8/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Впечатления Мастера от старта восьмого сезона Adventurers League в сентябре 2018 года. Что изменилось, когда из наград исчезло привычное золото, и зачем игроки теперь идут на риск?",
+    "tags": [
+      "Перевод",
+      "Dungeons and Suffering",
+      "Мысли вслух",
+      "D&D 5e",
+      "Adventurers League",
+      "Организованная игра",
+      "Награды и опыт",
+      "Решения игроков",
+      "Магические предметы"
+    ],
+    "review": {
+      "source": "Архив от 12 ноября 2018 года прямо подписывает Станислава Иванова как переводчика. Указано сообщество Dungeons and Suffering по ссылке на выпуск, личное имя автора оригинала отсутствует.",
+      "language": "Архивная русская колонка с подписью переводчика. Англоязычного текста в архивной записи нет.",
+      "fidelity": "Сопоставлены вводная часть, четыре раздела и все примеры. Сохранены оговорки о посохе с 11-го уровня, покупках, целях боевых сцен, гоблинах, других системах и ушедших участниках.",
+      "proofreading": "Исправлены согласование, пунктуация и повторяющиеся обороты. Сохранены разговорная манера, сарказм и сочетание критики с личным опытом.",
+      "recheck": "Разведены ноябрьская дата публикации, сентябрьские изменения и слова автора в конце октября. Проверены подпись перевода и ссылка на сообщество.",
+      "format": "Снята разметка цитат с четырёх заголовков, восстановлены амперсанды, названия игр и историческая подводка.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Dungeons and Suffering».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/rules-as-suffering-season-eight.mdx",
+    "date": "2026-12-20T19:30:18+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Rules as Suffering. Обновление, которого мы (не) ждали",
+      "description": "ПЕРЕВОД - Впечатления Мастера от старта восьмого сезона Adventurers League в сентябре 2018 года. Что изменилось, когда из наград исчезло привычное золото, и зачем игроки теперь идут на риск?",
+      "date": "2026-12-20T19:30:18+02:00",
+      "author": "Dungeons and Suffering",
+      "sourceUrl": "https://adventurersleague.wordpress.com/2018/11/12/rules-as-suffering-%d0%be%d0%b1%d0%bd%d0%be%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%ba%d0%be%d1%82%d0%be%d1%80%d0%be%d0%b3%d0%be-%d0%bc%d1%8b-%d0%bd%d0%b5-%d0%b6%d0%b4%d0%b0%d0%bb%d0%b8",
+      "translator": "Станислав Иванов"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-480": {
     "state": "pending"
   },
   "WP-481": {
-    "state": "pending"
+    "state": "working"
   },
   "WP-482": {
     "state": "pending"
