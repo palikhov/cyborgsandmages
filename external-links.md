@@ -939,6 +939,10 @@
 
 - `src/content/posts/translations/dmdavid-party-guide.mdx`
 
+## <http://grognardia.blogspot.com/2010/02/gygax-on-od-and-ad.html>
+
+- `src/content/posts/translations/bankuei-the-roots-of-the-big-problems.mdx`
+
 ## <http://grognardia.blogspot.com/2010/02/interview-jean-wells-part-i.html>
 
 - `src/content/posts/translations/dmdavid-palace-silver-princess-story.mdx`
@@ -3291,6 +3295,10 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <http://www.indie-rpgs.com/articles/20>
+
+- `src/content/posts/translations/bankuei-the-roots-of-the-big-problems.mdx`
+
 ## <http://www.indie-rpgs.com/forge/index.php>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
@@ -3930,6 +3938,14 @@
 
 - `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19gSUv3WRr9HOoTOwQ?e=OaXFlw>
+
+- `src/content/posts/translations/e5e-survival-gear.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hprZa5W17l-DdMCg?e=95UCid>
+
+- `src/content/posts/translations/e5e-armor-properties.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBAwtNd_SuxFDbTTE6Y3w>
 
 - `src/content/posts/translations/outfits-simple-system.mdx`
@@ -4363,6 +4379,10 @@
 
 - `src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx`
 
+## <https://aprilmunday.wordpress.com/2016/10/02/edward-iii-and-king-arthur>
+
+- `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
+
 ## <https://archive.org/details/arthurianchronic10472gut>
 
 - `src/content/posts/translations/ludusludorum-medieval-ruins.mdx`
@@ -4433,6 +4453,10 @@
 ## <https://bankuei.wordpress.com/2009/12/11/abused-gamer-syndrome>
 
 - `src/content/posts/translations/alexandrian-abused-gamer-syndrome.mdx`
+
+## <https://bankuei.wordpress.com/2009/12/19/a-way-out>
+
+- `src/content/posts/translations/bankuei-the-roots-of-the-big-problems.mdx`
 
 ## <https://bastionlandpress.com/products/electric-bastionland-hardback-book>
 
@@ -4844,6 +4868,13 @@
 ## <https://creativecommons.org/licenses/by/3.0>
 
 - `src/content/posts/translations/hazard-system-v02.mdx`
+
+## <https://creativecommons.org/licenses/by/4.0/legalcode>
+
+- `src/content/posts/translations/srd-51-diseases.mdx`
+- `src/content/posts/translations/srd-51-madness.mdx`
+- `src/content/posts/translations/srd-51-poisons.mdx`
+- `src/content/posts/translations/srd-51-traps.mdx`
 
 ## <https://critical-hits.com/blog/2008/05/20/session-report-keep-on-the-shadowfell>
 
@@ -5317,6 +5348,13 @@
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://dnd.wizards.com/resources/systems-reference-document>
+
+- `src/content/posts/translations/srd-51-diseases.mdx`
+- `src/content/posts/translations/srd-51-madness.mdx`
+- `src/content/posts/translations/srd-51-poisons.mdx`
+- `src/content/posts/translations/srd-51-traps.mdx`
+
 ## <https://dndadventurersleague.org>
 
 - `src/content/posts/translations/slyflourish-finding-players.mdx`
@@ -5727,6 +5765,10 @@
 
 - `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
 
+## <https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect>
+
+- `src/content/posts/translations/slyflourish-always-be-learning.mdx`
+
 ## <https://en.wikipedia.org/wiki/Einsatzgruppen>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -5814,6 +5856,10 @@
 ## <https://en.wikipedia.org/wiki/Lamellar_armour>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/List_of_cognitive_biases>
+
+- `src/content/posts/translations/slyflourish-always-be-learning.mdx`
 
 ## <https://en.wikipedia.org/wiki/List_of_states_with_nuclear_weapons>
 
@@ -6493,6 +6539,10 @@
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
 
+## <https://healthahoy.com/ancient-sports/chinese-cuju-ancient-soccer>
+
+- `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
+
 ## <https://hero.fandom.com/wiki/John_Spartan>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-vi-spartan-battle.mdx`
@@ -6736,6 +6786,10 @@
 
 - `src/content/posts/translations/managing-dnd-tips.mdx`
 
+## <https://longstoryshort.app/long/roleplaying-before-dnd>
+
+- `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
+
 ## <https://longstoryshort.app/long/second-check>
 
 - `src/content/posts/translations/house-rules-to-consider.mdx`
@@ -6827,6 +6881,17 @@
 ## <https://media.wizards.com/2014/downloads/dnd/TuckersKobolds.pdf>
 
 - `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
+
+## <https://media.wizards.com/2017/dnd/downloads/UAGreyhawkInitiative.pdf>
+
+- `src/content/posts/translations/slyflourish-always-be-learning.mdx`
+
+## <https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf>
+
+- `src/content/posts/translations/srd-51-diseases.mdx`
+- `src/content/posts/translations/srd-51-madness.mdx`
+- `src/content/posts/translations/srd-51-poisons.mdx`
+- `src/content/posts/translations/srd-51-traps.mdx`
 
 ## <https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1315>
 
@@ -7705,6 +7770,7 @@
 
 ## <https://slyflourish.com/mob_calculator.html>
 
+- `src/content/posts/translations/slyflourish-always-be-learning.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
 ## <https://slyflourish.com/quests_for_villains.html>
@@ -12382,6 +12448,10 @@
 
 - `src/content/posts/forgotten-realms/waterdeep-at-origins.mdx`
 
+## <https://vk.com/@dnd_group-kak-rabotaut-pravila-nri>
+
+- `src/content/posts/translations/bankuei-the-roots-of-the-big-problems.mdx`
+
 ## <https://vk.com/@drakzar-masshtabiruya-istoriu-pod-uroven-personazhei>
 
 - `src/content/posts/translations/slyflourish-scaling-the-story.mdx`
@@ -12521,6 +12591,10 @@
 ## <https://vk.com/@dungeonsandsuffering-tyazhelaya-uchast-ottayavshego-mastera-podzemelii>
 
 - `src/content/posts/translations/dmdavid-unfrozen-dungeon-master.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-uchites-vsegda>
+
+- `src/content/posts/translations/slyflourish-always-be-learning.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-v-konce-koncov-chya-eto-igra>
 
@@ -15658,6 +15732,10 @@
 - `src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx`
 - `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
 
+## <https://www.nationalgeographic.com/history/history-magazine/article/roman-mock-naval-sea-battles-naumachia?irgwc=1&irclickid=W-AT3KRAzxyLW0QwUx0Mo3ENUkBwZMxPcQ28Rc0&cmpid=org%3Dngp%3A%3Amc%3Daffiliate%3A%3Asrc%3Daffiliate%3A%3Acmp%3Dsubs_aff%3A%3A&add=Skimbit%20Ltd.>
+
+- `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
+
 ## <https://www.nationalgeographic.com/science/article/140927-largest-cave-china-exploration-science>
 
 - `src/content/posts/translations/ludusludorum-low-prep-2-tarterian-highway.mdx`
@@ -16063,6 +16141,10 @@
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
 
+## <https://www.rpg.net>
+
+- `src/content/posts/translations/movements-in-tabletop-roleplaying.mdx`
+
 ## <https://www.rpg.net/columns/advanced-designers-and-dragons/advanced-designers-and-dragons56.phtml>
 
 - `src/content/posts/translations/prismatic-wasteland-secret-to-realism-in-games.mdx`
@@ -16406,6 +16488,10 @@
 ## <https://www.worldcraftclub.com/podcast/44-rjd20-trusting-your-visitant-with-your-world>
 
 - `src/content/posts/translations/rjd20-ask-loaded-focused-questions.mdx`
+
+## <https://www.worldhistory.org/Medieval_Tournament>
+
+- `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
 
 ## <https://www.wsj.com/articles/SB10001424127887323596204578243702404190338>
 

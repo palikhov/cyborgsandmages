@@ -135,6 +135,12 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Christopher Chinn`
+- `Keith Hann`
+- `Stephen Payne`
+- `Level Up Design Team`
+- `Greyhawk Rebooted`
+- `Celeste Conowitch, Jeff Lee, Sarah Madsen, Ben McFarland, Kelly Pawlik, Brian Suskind`
 - `Євген Мокеєв`
 - `John Carney`
 - `Paul Wolfe`
@@ -365,6 +371,12 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Christopher Chinn` | `Christopher Chinn` |
+| `Keith Hann` | `Keith Hann` |
+| `Stephen Payne` | `Stephen Payne` |
+| `Level Up Design Team` | `Level Up Design Team` |
+| `Greyhawk Rebooted` | `Greyhawk Rebooted` |
+| `Celeste Conowitch, Jeff Lee, Sarah Madsen, Ben McFarland, Kelly Pawlik, Brian Suskind` | `Celeste Conowitch, Jeff Lee, Sarah Madsen, Ben McFarland, Kelly Pawlik, Brian Suskind` |
 | `Євген Мокеєв` | `Євген Мокеєв` |
 | `John Carney` | `John Carney` |
 | `Paul Wolfe` | `Paul Wolfe` |
