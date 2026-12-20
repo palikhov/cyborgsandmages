@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import type { CollectionEntry } from "astro:content";
 import { isPlaceholder } from "~utils/indexing";
-import { getRoutablePosts } from "~utils/publicPosts";
+import { getPostCatalog } from "~utils/publicPosts";
 import ArticleLayout from "~layouts/ArticleLayout.astro";
 import Aside from "~components/Aside.astro";
 import Verse from "~components/Verse.astro";
@@ -19,8 +19,7 @@ import { createReadingGuides, type ReadingGuide } from "~utils/readingOrder";
 import { createRelatedPostLookup } from "~utils/relatedPosts";
 
 export async function getStaticPaths() {
-	const posts = await getRoutablePosts();
-	const listed = posts.filter((post) => !isPlaceholder(post.slug));
+	const { routable: posts, listed } = await getPostCatalog();
 	const getRelatedPosts = createRelatedPostLookup(listed);
 	// MDX bodies may be absent from collection entries in production.
 	const indexes = import.meta.glob<string>(
@@ -67,7 +66,7 @@ const { Content, headings } = await post.render();
 		client:visible
 	/>
 
-	<div data-article-body>
+	<div data-article-body data-pagefind-body={isPlaceholder(post.slug) ? undefined : ""}>
 		<Content
 			components={{
 				Aside: Aside,

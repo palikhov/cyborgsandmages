@@ -1,5 +1,5 @@
 ---
-import { getPublicPosts } from "~utils/publicPosts";
+import { getPostCatalog } from "~utils/publicPosts";
 import { tagPath } from "~utils/tagPath";
 import { Image } from "astro:assets";
 import Books from "~icons/tabler/books";
@@ -17,15 +17,7 @@ import RandomArticle from "~components/RandomArticle.astro";
 import banner from "~assets/branding/banner.jpg";
 import { SITE_DESCRIPTION, SITE_TITLE } from "src/consts";
 
-const allPosts = await getPublicPosts();
-
-const posts = allPosts.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
-const latestPosts = posts.slice(0, 6);
-
-const tagCounts = posts.reduce((acc, post) => {
-	post.data.tags.forEach((tag) => acc.set(tag, (acc.get(tag) ?? 0) + 1));
-	return acc;
-}, new Map<string, number>());
+const { recent: posts, latest: latestPosts, tagCounts } = await getPostCatalog();
 
 const primaryTags = [
 	"Советы Мастеру",

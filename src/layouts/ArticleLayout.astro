@@ -2,6 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import { Image } from "astro:assets";
 import { tagPath } from "~utils/tagPath";
+import { isPlaceholder } from "~utils/indexing";
 import { SITE_POST_CATEGORIES } from "src/consts";
 import ArticleMetadata from "~components/ArticleMetadata.astro";
 import Breadcrumbs from "~components/Breadcrumbs.astro";
@@ -18,6 +19,7 @@ const { data, headings, slug, id } = Astro.props;
 const { title, description, date, updatedAt, cover, author, authorUrl, translator, sourceUrl, tags, links } = data;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
 const category = SITE_POST_CATEGORIES.find((entry) => entry.path === id.split("/")[0]);
+const indexBody = isPlaceholder(slug) ? undefined : "";
 const breadcrumbs = [
 	{ name: "Главная", url: new URL("/", Astro.site).href },
 	...(category ? [{ name: category.title, url: new URL(`/${category.path}/1`, Astro.site).href }] : []),
@@ -47,7 +49,9 @@ const breadcrumbs = [
 				/>
 			)
 		}
-		<h1>{title}</h1>
+		<h1 data-pagefind-body={indexBody} data-pagefind-meta="title" data-pagefind-weight="10"
+			data-pagefind-filter={`category:${id.split("/")[0]}`}>{title}</h1>
+		<span hidden data-pagefind-body={indexBody}>{description}</span>
 		<div class="mb-8 mt-4 flex flex-col font-sans">
 			<div><span class="font-semibold">Автор: {authorUrl ? <a href={authorUrl}>{author}</a> : author}</span></div>
 			{
@@ -73,9 +77,9 @@ const breadcrumbs = [
 				)
 			}
 
-			<div class="not-prose flex flex-wrap">
+			<div class="not-prose flex flex-wrap" data-pagefind-body={indexBody} data-pagefind-weight="5">
 				{
-					tags.sort().flatMap((tag) => (
+					[...tags].sort().flatMap((tag) => (
 						<a
 							href={tagPath(tag)}
 							class="tag">

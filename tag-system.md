@@ -135,6 +135,7 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Dungeons and Suffering`
 - `Paradigm Concepts`
 - `Omer Golan-Joel`
 - `Level Up Design Team и Randall Right`
@@ -380,6 +381,7 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Dungeons and Suffering` | `Dungeons and Suffering` |
 | `Paradigm Concepts` | `Paradigm Concepts` |
 | `Omer Golan-Joel` | `Omer Golan-Joel` |
 | `Level Up Design Team и Randall Right` | `Level Up Design Team и Randall Right` |

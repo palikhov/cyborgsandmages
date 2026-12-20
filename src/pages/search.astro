@@ -1,6 +1,10 @@
 ---
 import BaseLayout from "~layouts/BaseLayout.astro";
 import { SITE_POST_CATEGORIES } from "../consts";
+import { getPostCatalog } from "~utils/publicPosts";
+
+const { byCategory } = await getPostCatalog();
+const extra = [...byCategory.keys()].filter(path => !SITE_POST_CATEGORIES.some(c => c.path === path));
 ---
 
 <BaseLayout title="Поиск по сайту" description="Поиск по статьям, переводам и другим публикациям Киборгов и Чародеев" sidebar={false}>
@@ -17,6 +21,7 @@ import { SITE_POST_CATEGORIES } from "../consts";
 			<select id="search-category" name="category" class="rounded bg-brand-mist px-3 py-2 text-brand-ivory">
 				<option value="">Все разделы</option>
 				{SITE_POST_CATEGORIES.map((category) => <option value={category.path}>{category.title}</option>)}
+				{extra.map(path => <option value={path}>{path === "news" ? "Новости" : path}</option>)}
 			</select>
 		</form>
 		<noscript><p class="mt-4">Для поиска включите JavaScript в браузере.</p></noscript>
@@ -31,14 +36,7 @@ import { SITE_POST_CATEGORIES } from "../consts";
 </style>
 
 <script>
-	import { prepareSearch, searchDocuments, excerpt, type SearchDocument } from "../utils/search";
-	let indexPromise: Promise<ReturnType<typeof prepareSearch>> | undefined;
-	function loadIndex() {
-		return indexPromise ??= fetch("/search-index.json").then(async (response) => {
-			if (!response.ok) throw new Error("Search index unavailable");
-			return prepareSearch(await response.json() as SearchDocument[]);
-		}).catch((error) => { indexPromise = undefined; throw error; });
-	}
+	import { searchArticles, renderExcerpt, type Match } from "../utils/articleSearch";
 	function initSearch() {
 		const root = document.querySelector<HTMLElement>("[data-search]");
 		if (!root || root.dataset.ready) return;
@@ -49,23 +47,34 @@ import { SITE_POST_CATEGORIES } from "../consts";
 		const status = root.querySelector<HTMLElement>("[data-status]")!;
 		const results = root.querySelector<HTMLElement>("[data-results]")!;
 		const more = root.querySelector<HTMLButtonElement>("[data-more]")!;
-		let matches: ReturnType<typeof searchDocuments> = [];
+		let matches: Match[] = [];
 		let shown = 0;
 		let version = 0;
 		let timer: ReturnType<typeof setTimeout>;
-		let activeQuery = "";
-		function showMore() {
-			for (const { document: post } of matches.slice(shown, shown + 20)) {
+		async function showMore() {
+			const request = version;
+			more.hidden = true;
+			let posts;
+			try {
+				posts = await Promise.all(matches.slice(shown, shown + 20).map(match => match.data()));
+			} catch {
+				if (request !== version || !root?.isConnected) return;
+				status.textContent = "Не удалось загрузить результаты. Повторите попытку.";
+				more.hidden = false;
+				return;
+			}
+			if (request !== version || !root?.isConnected) return;
+			for (const post of posts) {
 				const item = document.createElement("li");
 				const heading = document.createElement("h2");
 				const link = document.createElement("a");
 				link.href = post.url;
-				link.textContent = post.title;
+				link.textContent = post.meta.title;
 				link.className = "font-serif text-xl font-bold underline underline-offset-4";
 				heading.append(link);
 				const snippet = document.createElement("p");
 				snippet.className = "mt-2";
-				snippet.textContent = excerpt(post.text || post.description, activeQuery);
+				renderExcerpt(snippet, post.excerpt);
 				item.append(heading, snippet);
 				results.append(item);
 			}
@@ -75,8 +84,7 @@ import { SITE_POST_CATEGORIES } from "../consts";
 		}
 		async function runSearch() {
 			const request = ++version;
-			activeQuery = input.value.trim();
-			const query = activeQuery;
+			const query = input.value.trim();
 			const section = category.value;
 			const url = new URL(window.location.href);
 			query ? url.searchParams.set("q", query) : url.searchParams.delete("q");
@@ -87,16 +95,12 @@ import { SITE_POST_CATEGORIES } from "../consts";
 			if (!query) { status.textContent = "Введите запрос для поиска."; return; }
 			status.textContent = "Ищем публикации…";
 			try {
-				const index = await loadIndex();
+				const found = await searchArticles(query, section);
 				if (request !== version || !root?.isConnected) return;
-				// Include sections absent from the main navigation (for example, news).
-				for (const value of new Set(index.map(({ document }) => document.category))) {
-					if (!Array.from(category.options).some((option) => option.value === value)) category.add(new Option(value === "news" ? "Новости" : value, value));
-				}
-				matches = searchDocuments(index, query, section);
+				matches = found;
 				shown = 0;
 				if (!matches.length) { status.textContent = "Ничего не найдено. Попробуйте другое слово или выберите все разделы."; return; }
-				showMore();
+				await showMore();
 			} catch {
 				if (request === version && root?.isConnected) status.textContent = "Не удалось загрузить поиск. Проверьте соединение и нажмите «Найти» ещё раз.";
 			}

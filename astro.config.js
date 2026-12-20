@@ -12,7 +12,10 @@ import vercel from "@astrojs/vercel";
 import { isIndexablePath } from "./src/utils/indexing.ts";
 import { partCount, previewPath } from "./src/utils/randomArticles.ts";
 import { reportRenderSize } from "./scripts/report-render-size.mjs";
+import { articleImages } from "./scripts/article-images.mjs";
 import { sitemapCopier } from "./sitemap-copier.ts";
+
+const illustrations = articleImages();
 
 // Static MDX bypasses the JSX conversion of Markdown table alignment to inline CSS.
 function preserveTableAlignment() {
@@ -45,10 +48,14 @@ export default defineConfig({
 	},
 
 	integrations: [
+		illustrations.integration,
 		{
 			name: "static-images",
 			hooks: {
-				"astro:config:setup": ({ command, updateConfig }) => {
+				"astro:config:setup": ({ command, updateConfig, injectRoute }) => {
+					if (command === "dev") {
+						injectRoute({ pattern: "/search-index.json", entrypoint: "./src/dev/search-index.ts" });
+					}
 					// Every HTML page is prerendered. Keep Sharp for builds and local development only.
 					if (command === "build") {
 						updateConfig({ image: { endpoint: { entrypoint: "./src/staticImageEndpoint.ts" } } });
@@ -66,6 +73,7 @@ export default defineConfig({
 				footnoteLabel: "Примечания"
 			},
 			rehypePlugins: [
+				illustrations.rehype,
 				preserveTableAlignment,
 				rehypeSlug,
 				[

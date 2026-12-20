@@ -26,7 +26,12 @@ function normalizeAuthor(name: string) {
 }
 
 export function createRelatedPostLookup(posts: Post[], now = new Date()) {
-	const authorNames = new Set(posts.map((post) => normalizeAuthor(post.data.author)));
+	// Normalize once per entry instead of once for every pair sharing a topic.
+	const authors = new Map(posts.map(post => [post, normalizeAuthor(post.data.author)]));
+	const authorNames = new Set(authors.values());
+	const seriesByPost = new Map(posts.map(post => [post,
+		post.slug.toLowerCase().replace(/-part-(?:\d+[a-z]?|[ivxlcdm]+)(?:-.*)?$|-\d+[a-z]?$/, "")
+	]));
 	const topicsByPost = new Map<Post, Set<string>>();
 	const postsByTopic = new Map<string, Post[]>();
 	const published = new Set<Post>();
@@ -53,7 +58,7 @@ export function createRelatedPostLookup(posts: Post[], now = new Date()) {
 	const appearances = new Map<Post, number>();
 	const pools = [...topicsByPost]
 		.sort(([a], [b]) => a.slug.localeCompare(b.slug))
-		.map(([post, topics]) => ({ post, candidates: getCandidates(post, topics, postsByTopic) }));
+		.map(([post, topics]) => ({ post, candidates: getCandidates(post, topics, postsByTopic, authors, seriesByPost) }));
 
 	for (const { post, candidates } of pools) {
 		selections.set(post, []);
@@ -122,9 +127,10 @@ export function createRelatedPostLookup(posts: Post[], now = new Date()) {
 	}
 }
 
-function getCandidates(post: Post, topics: Iterable<string>, postsByTopic: Map<string, Post[]>): Candidate[] {
+function getCandidates(post: Post, topics: Iterable<string>, postsByTopic: Map<string, Post[]>,
+	authors: Map<Post, string>, seriesByPost: Map<Post, string>): Candidate[] {
 	const scores = new Map<Post, { score: number; sharedTopics: Map<string, number> }>();
-	const sourceAuthor = normalizeAuthor(post.data.author);
+	const sourceAuthor = authors.get(post);
 
 	for (const topic of topics) {
 		const matches = postsByTopic.get(topic);
@@ -146,9 +152,8 @@ function getCandidates(post: Post, topics: Iterable<string>, postsByTopic: Map<s
 
 	return [...scores]
 		.map(([entry, { score, sharedTopics }]) => {
-			const author = normalizeAuthor(entry.data.author);
-			// Recognize numbered series from slugs without requiring new frontmatter.
-			const series = entry.slug.toLowerCase().replace(/-part-(?:\d+[a-z]?|[ivxlcdm]+)(?:-.*)?$|-\d+[a-z]?$/, "");
+			const author = authors.get(entry)!;
+			const series = seriesByPost.get(entry)!;
 			const sameAuthor = author && author !== "unknown" && author === sourceAuthor;
 			return { entry, author, series, score: sameAuthor ? score * 1.05 : score, sharedTopics };
 		})

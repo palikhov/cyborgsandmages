@@ -7,6 +7,21 @@ export interface SearchDocument {
 	text: string;
 }
 
+let localIndex: Promise<ReturnType<typeof prepareSearch>> | undefined;
+export async function searchLocal(query: string, section: string) {
+	localIndex ??= fetch("/search-index.json").then(async response => {
+		if (!response.ok) throw new Error("Search index unavailable");
+		return prepareSearch(await response.json());
+	}).catch(error => { localIndex = undefined; throw error; });
+	return searchDocuments(await localIndex, query, section).map(({ document: post }) => ({
+		data: async () => ({
+			url: post.url,
+			meta: { title: post.title },
+			excerpt: excerpt(post.text || post.description, query).replaceAll("&", "&amp;").replaceAll("<", "&lt;")
+		})
+	}));
+}
+
 export const normalize = (text: string) => text.toLocaleLowerCase("ru").replace(/ё/g, "е");
 
 // A small suffix heuristic, not a full morphological dictionary.

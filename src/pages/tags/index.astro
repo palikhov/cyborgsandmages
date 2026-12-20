@@ -1,18 +1,12 @@
 ---
 import { readFileSync } from "node:fs";
 import BaseLayout from "~layouts/BaseLayout.astro";
-import { getPublicPosts } from "~utils/publicPosts";
+import { getPostCatalog } from "~utils/publicPosts";
 import { tagPath } from "~utils/tagPath";
 
 const tagRegistry = readFileSync("tag-system.md", "utf8");
 
-const allPosts = await getPublicPosts();
-const counts = new Map<string, number>();
-for (const { data } of allPosts) {
-	for (const tag of new Set(data.tags)) {
-		counts.set(tag, (counts.get(tag) ?? 0) + 1);
-	}
-}
+const { listed: allPosts, tagCounts: counts } = await getPostCatalog();
 
 const sections = [...tagRegistry.matchAll(/^### (.+)\r?\n([\s\S]*?)(?=^#{1,3} |(?![\s\S]))/gm)];
 const authorSection = sections.find(([, heading]) => heading === "Авторские теги переводов");

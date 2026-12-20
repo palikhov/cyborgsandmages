@@ -1,19 +1,13 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { getPublicPosts } from "~utils/publicPosts";
+import { getPostCatalog } from "~utils/publicPosts";
 import { tagPath, tagSegment } from "~utils/tagPath";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostCard from "~components/PostCard.astro";
 
 export async function getStaticPaths() {
-	const allPosts = await getPublicPosts();
-	const uniqueTags = [...new Set(allPosts.flatMap((post) => post.data.tags))];
-
-	const paths = uniqueTags.map((tag) => {
-		const filteredPosts = allPosts
-			.filter((post) => post.data.tags.includes(tag))
-			.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
-
+	const { byTag } = await getPostCatalog();
+	const paths = [...byTag].map(([tag, filteredPosts]) => {
 		return {
 			params: { tag: tagSegment(tag) },
 			props: { tag, posts: filteredPosts, redirectTo: null as string | null }
@@ -25,7 +19,7 @@ export async function getStaticPaths() {
 		Waterdeep: "Глубоководье"
 	};
 	return [...paths, ...Object.entries(legacyTags)
-		.filter(([, tag]) => uniqueTags.includes(tag))
+		.filter(([, tag]) => byTag.has(tag))
 		.map(([legacy, tag]) => ({
 			params: { tag: legacy },
 			props: { tag, posts: [], redirectTo: tagPath(tag) }

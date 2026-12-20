@@ -8,7 +8,8 @@
 	"scripts": {
 		"dev": "astro dev",
 		"start": "astro dev",
-		"build": "astro build",
+		"build": "astro build && pnpm run search:index",
+		"search:index": "pagefind --site .vercel/output/static --glob \"posts/**/*.html\"",
 		"preview": "astro preview",
 		"astro": "astro",
 		"translation:publish": "node scripts/publish-translation.mjs",
@@ -32,6 +33,7 @@
 		"@tailwindcss/typography": "^0.5.15",
 		"ai": "^4.0.25",
 		"astro": "^5.1.2",
+		"pagefind": "1.5.2",
 		"prettier": "~3.4.2",
 		"prettier-plugin-astro": "^0.14.1",
 		"prettier-plugin-svelte": "^3.3.2",

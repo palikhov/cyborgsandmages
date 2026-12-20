@@ -1,15 +1,15 @@
 ---
-import { Image } from 'astro:assets';
+import { cardCover } from '~utils/cardCover';
 import { tagPath } from '~utils/tagPath';
 import type { CollectionEntry } from 'astro:content';
 import FormattedDate from '~components/FormattedDate.astro';
-import placeholder from '~assets/branding/placeholder.webp';
 
 interface Props {
 	post: CollectionEntry<'posts'>;
 }
 
 const { post } = Astro.props;
+const cover = await cardCover(post.data.cover);
 ---
 
 <div
@@ -17,26 +17,13 @@ const { post } = Astro.props;
 	<a
 		href={`/posts/${post.slug}`}
 		class="w-full sm:w-64 sm:min-w-max">
-		{
-			post.data.cover ? (
-				<Image
-					height={512}
-					quality={'mid'}
-					src={post.data.cover}
-					alt={post.data.title}
-					class="!m-0 h-64 w-full rounded-md object-cover object-center sm:aspect-square sm:w-64 sm:min-w-max"
-				/>
-			) : (
-				<Image
-					height={512}
-					quality={'mid'}
-					src={placeholder}
-					data-placeholder-cover="true"
-					alt={post.data.title}
-					class="!m-0 h-64 w-full rounded-md object-cover object-center sm:aspect-square sm:w-64 sm:min-w-max"
-				/>
-			)
-		}
+		<img
+			{...cover.attributes}
+			src={cover.src}
+			data-placeholder-cover={!post.data.cover ? "true" : undefined}
+			alt={post.data.title}
+			class="!m-0 h-64 w-full rounded-md object-cover object-center sm:aspect-square sm:w-64 sm:min-w-max"
+		/>
 	</a>
 	<div class="mt-4 sm:ml-6 sm:mt-0">
 		<a
@@ -50,7 +37,7 @@ const { post } = Astro.props;
 
 		<div class="not-prose flex flex-wrap">
 			{
-				post.data.tags.sort().flatMap((tag) => (
+				[...post.data.tags].sort().flatMap((tag) => (
 					<a
 						href={tagPath(tag)}
 						class="tag">

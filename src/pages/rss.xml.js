@@ -1,9 +1,8 @@
 import rss from "@astrojs/rss";
-import { getPublicPosts } from "~utils/publicPosts";
+import { getPostCatalog } from "~utils/publicPosts";
 
 export async function GET(context) {
-	const posts = (await getPublicPosts())
-		.sort((a, b) => new Date(b.data.date).valueOf() - new Date(a.data.date).valueOf());
+	const { recent: posts } = await getPostCatalog();
 
 	const response = await rss({
 		title: "Киборги и Чародеи",

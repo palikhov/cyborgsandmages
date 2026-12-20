@@ -1,17 +1,16 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getPublicPosts } from "~utils/publicPosts";
-import { plainText, type SearchDocument } from "../utils/search";
+import { plainText, type SearchDocument } from "./search";
 
-export const prerender = true;
+// Local development has no prerendered HTML for Pagefind to index.
 
 export async function GET() {
 	const posts = await getPublicPosts();
 	const encoder = new TextEncoder();
 	let index = 0;
 
-	// MDX entries may lack a body. Read one source at a time during prerendering
-	// so Vite doesn't bundle a second copy of every article as a raw module.
+	// Read one source at a time without bundling the complete archive in Vite.
 	const body = new ReadableStream<Uint8Array>({
 		async pull(controller) {
 			if (index === posts.length) {

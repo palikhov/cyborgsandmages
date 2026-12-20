@@ -1,7 +1,6 @@
 ---
-import { Image } from "astro:assets";
-import { getPublicPosts } from "~utils/publicPosts";
-//import FormattedDate from '~components/FormattedDate.astro';
+import { cardCover } from "~utils/cardCover";
+import { getPostCatalog } from "~utils/publicPosts";
 
 import { SITE_FRIENDS } from "../consts";
 
@@ -12,9 +11,7 @@ export interface Props {
 
 const { headings, links } = Astro.props;
 
-const posts = (await getPublicPosts())
-	.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
-	.slice(0, 6);
+const { latest: posts } = await getPostCatalog();
 ---
 
 <aside class="px-2 sm:px-0 xl:max-w-xs">
@@ -60,16 +57,16 @@ const posts = (await getPublicPosts())
 
 		<div class="not-prose grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-1">
 			{
-				posts.flatMap((post) => (
+				posts.map(async (post) => {
+					const cover = post.data.cover && await cardCover(post.data.cover);
+					return (
 					<a
 						href={`/posts/${post.slug}`}
 						class="group mb-1 flex flex-col gap-1 rounded-md bg-brand-mist p-2 ring-2 ring-transparent hover:ring-brand-gold">
-						{post.data.cover && (
-							<Image
-								height={600}
-								format={"webp"}
-								quality={"mid"}
-								src={post.data.cover}
+						{cover && (
+							<img
+								{...cover.attributes}
+								src={cover.src}
 								alt={post.data.title}
 								class="aspect-video h-48 w-full rounded-md object-cover object-center md:h-32"
 							/>
@@ -81,7 +78,8 @@ const posts = (await getPublicPosts())
 							<p class="line-clamp-4 font-serif text-base">{post.data.description}</p>
 						</div>
 					</a>
-				))
+					);
+				})
 			}
 		</div>
 	</div>

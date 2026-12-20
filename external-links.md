@@ -4282,9 +4282,33 @@
 
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
+## <https://adventurersleague.wordpress.com/defenders-of-the-earthmother>
+
+- `src/content/posts/forgotten-realms/moonshae-organisations.mdx`
+
+## <https://adventurersleague.wordpress.com/harbingers-of-liberation>
+
+- `src/content/posts/forgotten-realms/moonshae-organisations.mdx`
+
 ## <https://adventurersleague.wordpress.com/harpers>
 
 - `src/content/posts/forgotten-realms/lords-alliance.mdx`
+
+## <https://adventurersleague.wordpress.com/kendrick-loyalists>
+
+- `src/content/posts/forgotten-realms/moonshae-organisations.mdx`
+
+## <https://adventurersleague.wordpress.com/moonshae-trade-league>
+
+- `src/content/posts/forgotten-realms/moonshae-organisations.mdx`
+
+## <https://adventurersleague.wordpress.com/serifal-faithful>
+
+- `src/content/posts/forgotten-realms/moonshae-organisations.mdx`
+
+## <https://adventurersleague.wordpress.com/wardens-of-the-deepshaes>
+
+- `src/content/posts/forgotten-realms/moonshae-organisations.mdx`
 
 ## <https://adventurersleague.wordpress.com/wp-content/uploads/2019/04/d0a1d0bbd183d187d0b0d0b9d0bdd18bd0b5-d0bfd180d0b5d0b4d18bd181d182d0bed180d0b8d0b8-dragon-422.pdf>
 
@@ -5043,9 +5067,29 @@
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
 
+## <https://cyborgsandmages.wordpress.com/2019/06/13/igraem-luchshe-priklyucheniya-v-podzemel>
+
+- `src/content/posts/translations/ability-checks-and-dungeon-turns.mdx`
+
 ## <https://cyborgsandmages.wordpress.com/2019/08/28/open-gaming-license>
 
 - `src/content/posts/translations/npc-templates-for-a-feudal-setting.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2019/09/17/analyze-contraption>
+
+- `src/content/posts/translations/e5e-third-level-spells.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2019/09/17/blueshine>
+
+- `src/content/posts/translations/azundels-purification-blueshine.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2019/09/17/dweomerflow>
+
+- `src/content/posts/translations/focal-stone-dweomerflow.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2019/09/17/prayer>
+
+- `src/content/posts/translations/e5e-third-level-spells.mdx`
 
 ## <https://cyborgsandmages.wordpress.com/2019/11/05/retmar-krysinaya-dyra-shaara>
 
@@ -5090,6 +5134,14 @@
 ## <https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl>
 
 - `src/content/posts/translations/kingmaker-condensed.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-minoga-udarnyj-lampreyship-striker>
+
+- `src/content/posts/translations/spelljammer-damselfly-dragonfly-lamprey.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-strekoza-dragonfly>
+
+- `src/content/posts/translations/spelljammer-damselfly-dragonfly-lamprey.mdx`
 
 ## <https://cyborgsandmages.wordpress.com/martial-maneuvers-e5e>
 
