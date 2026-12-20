@@ -1,5 +1,4 @@
-import { getImage } from "astro:assets";
-import placeholder from "~assets/branding/placeholder.webp";
+import { cardCover } from "./cardCover";
 import { getPublicPosts } from "./publicPosts";
 import { splitPreviews } from "./randomArticles";
 
@@ -7,7 +6,7 @@ import { splitPreviews } from "./randomArticles";
 export async function previewCatalog() {
 	const posts = await getPublicPosts();
 	const articles = await Promise.all(posts.map(async ({ slug, data }) => {
-		const cover = await getImage({ src: data.cover ?? placeholder, height: 512, quality: "mid" });
+		const cover = await cardCover(data.cover);
 		return {
 			slug,
 			title: data.title,
