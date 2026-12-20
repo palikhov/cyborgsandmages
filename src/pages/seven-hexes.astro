@@ -1,0 +1,19 @@
+---
+import BaseLayout from "~layouts/BaseLayout.astro";
+import SevenHexes from "~components/SevenHexes.svelte";
+---
+
+<BaseLayout
+	title="Семь гексов — приключение на вечер"
+	description="Интерактивная карта для настольных ролевых игр. Выберите сюжет, скачайте карту для игроков и заметки Мастера с семью связанными сценами."
+	sidebar={false}>
+	<div class="mx-auto max-w-6xl px-3 py-3 sm:px-0 sm:py-6">
+		<SevenHexes client:load />
+		<noscript>Для переключения гексов и скачивания карты включите JavaScript.</noscript>
+		<p class="mt-6 text-sm leading-6">
+			Начните в центре. Переход через общую грань занимает одну смену. Дайте игрокам выбрать путь
+			по карте или пойти по следу из описания сцены.
+			<a class="text-brand-wave underline underline-offset-4" href="/posts/articles/index-hexcrawl">Как вести гекскраул</a>
+		</p>
+	</div>
+</BaseLayout>

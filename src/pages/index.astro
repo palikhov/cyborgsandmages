@@ -15,6 +15,7 @@ import BookDivider from "~components/BookDivider.astro";
 import PostCard from "~components/PostCard.astro";
 import RandomArticle from "~components/RandomArticle.astro";
 import banner from "~assets/branding/banner.jpg";
+import hexMap from "~assets/branding/seven-hexes.webp";
 import { SITE_DESCRIPTION, SITE_TITLE } from "src/consts";
 
 const { recent: posts, latest: latestPosts, tagCounts } = await getPostCatalog();
@@ -109,6 +110,12 @@ const startingPoints = [
 ];
 
 const projects = [
+	{
+		title: "Семь гексов",
+		preview: hexMap,
+		description: "Приключение на вечер. Выберите сюжет, раздайте карту игрокам и откройте первый гекс.",
+		href: "/seven-hexes/"
+	},
 	{
 		title: "Создатель чудовищ",
 		description: "Веб-инструмент для подготовки статблоков существ для пятой редакции.",
@@ -219,9 +226,14 @@ const projects = [
 				<div class="space-y-3">
 					{
 						projects.map((item) => (
-							<a href={item.href} class="site-card block p-4">
-								<h3 class="font-serif text-xl font-bold">{item.title}</h3>
-								<p class="mt-1 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
+							<a href={item.href} class="site-card flex items-center gap-4 p-4">
+								<div>
+									<h3 class="font-serif text-xl font-bold">{item.title}</h3>
+									<p class="mt-1 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
+								</div>
+								{item.preview && (
+									<Image src={item.preview} width={264} height={232} alt="" class="ml-auto w-1/3 max-w-32 shrink-0 rounded" />
+								)}
 							</a>
 						))
 					}
