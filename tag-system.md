@@ -135,6 +135,10 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Євген Мокеєв`
+- `John Carney`
+- `Paul Wolfe`
+- `Luke Gearing`
 - `pointyman2000`
 - `Lawrence M. Kapture`
 - `DM Shade`
@@ -361,6 +365,10 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Євген Мокеєв` | `Євген Мокеєв` |
+| `John Carney` | `John Carney` |
+| `Paul Wolfe` | `Paul Wolfe` |
+| `Luke Gearing` | `Luke Gearing` |
 | `pointyman2000` | `pointyman2000` |
 | `Lawrence M. Kapture` | `Lawrence M. Kapture` |
 | `DM Shade` | `DM Shade` |

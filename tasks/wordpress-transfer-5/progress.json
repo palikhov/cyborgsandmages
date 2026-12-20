@@ -1,0 +1,2024 @@
+{
+  "WP-301": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Как я провожу игру",
+    "author": "Luke Gearing",
+    "translator": "Блог Stuart Zaq (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://antlerrr.blogspot.com/2020/06/running-game.html",
+    "originalTitle": "Running a Game",
+    "archive": [
+      {
+        "date": "2022-07-03T15:54:51+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b8%d0%b3%d1%80%d1%8b/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Люк Гиринг рассказывает, когда называть сложность проверки, как предупредить игроков о ловушке и о чём спросить их после встречи.",
+    "tags": [
+      "Перевод",
+      "Luke Gearing",
+      "OSR",
+      "Советы Мастеру",
+      "Подготовка к игре",
+      "Решения Мастера",
+      "Информация за столом",
+      "Темп игры",
+      "Сражение"
+    ],
+    "review": {
+      "source": "Архив с вводной переводчика сопоставлен с публикацией Люка Гиринга Running a Game от 11 июня 2020 г. В архиве дана ссылка на блог Stuart Zaq без отдельной подписи.",
+      "language": "Редактура русского перевода с английского.",
+      "fidelity": "Сверены оговорки автора и четыре списка (11, 41, 14 и 2 пункта, считая вложенные). Условия проверки объявляют до броска, а личный опыт помогает решать исход разговора.",
+      "proofreading": "Выправлены кальки, реплики игроков, синтаксис и опечатки с сохранением авторской резкости.",
+      "recheck": "Проверены пример с крышами, бонус +12, пять и шесть на костях, тройной повтор совета и последняя запись о знакомствах.",
+      "format": "Вложенные списки и четыре раздела. Вступление переводчика отделено от текста автора.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "9 по справочнику с авторским тегом «Luke Gearing».",
+      "links": "Сверено адресов по реестрам — 5. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/luke-gearing-running-a-game.mdx",
+    "date": "2026-12-20T15:46:24+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как я провожу игру",
+      "description": "ПЕРЕВОД - Люк Гиринг рассказывает, когда называть сложность проверки, как предупредить игроков о ловушке и о чём спросить их после встречи.",
+      "date": "2026-12-20T15:46:24+02:00",
+      "author": "Luke Gearing",
+      "sourceUrl": "https://antlerrr.blogspot.com/2020/06/running-game.html",
+      "translator": "Блог Stuart Zaq (имя переводчика в архиве не указано)",
+      "authorUrl": "https://lukegearing.blot.im/"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-302": {
+    "state": "done",
+    "kind": "native",
+    "title": "Правило пяти предложений",
+    "author": "Мыкола Г.",
+    "translator": null,
+    "sourceUrl": "https://telegra.ph/Pravilo-Pyati-Predlozhenij-07-02",
+    "originalTitle": "[Кросспост] Правило Пяти Предложений",
+    "archive": [
+      {
+        "date": "2022-07-03T05:31:30+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%ba%d1%80%d0%be%d1%81%d1%81%d0%bf%d0%be%d1%81%d1%82-%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d0%be-%d0%bf%d1%8f%d1%82%d0%b8-%d0%bf%d1%80%d0%b5%d0%b4%d0%bb%d0%be%d0%b6%d0%b5%d0%bd%d0%b8%d0%b9/"
+      }
+    ],
+    "description": "Как описать сцену, поле боя или злодея, пока игроки не заскучали, и когда стоит нарушить собственное правило.",
+    "tags": [
+      "Советы Мастеру",
+      "Игровые сцены",
+      "Информация за столом",
+      "Темп игры",
+      "Повествование в НРИ"
+    ],
+    "review": {
+      "source": "Архив содержит подпись и прямую ссылку на Telegraph от 2 июля 2022 года. Повторно открыть страницу не удалось.",
+      "language": "Русский оригинал.",
+      "fidelity": "Проверены пять предложений как верхний предел, пример с двумя персонажами и оговорка о сознательном нарушении правила.",
+      "proofreading": "Исправлены опечатки, обращение на «ты», повтор и пунктуация. Убрана просьба о пожертвовании.",
+      "recheck": "По самому плакату переведены крупная надпись и лозунг, сохранён акцент на запятой и контрасте шрифтов.",
+      "format": "Подписи к двум иллюстрациям, выделение формулировки правила.",
+      "media": "Перенесено и проверено иллюстраций — 2. Обложка ~assets/covers/five-sentence-rule.jpg. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, cover, tags.",
+      "tags": "5 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 4. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0231_1.jpg",
+        "file": "public/images/five-sentence-rule-1.jpg",
+        "sha256": "8a526c706d082e66a83b2d7c91aee854c15a4c975404891f139e18e857f4161a",
+        "note": "Одинокий дуб у дороги под пасмурным небом · public/images/five-sentence-rule-1.jpg · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0231_2.png",
+        "file": "public/images/five-sentence-rule-2.png",
+        "sha256": "f5545eca10ba06046330b1e60647efac7fde15eb6a88b85fd6c947647d4dfab7",
+        "note": "Плакат Nike с крупным полужирным заголовком и запятой на правом краю · public/images/five-sentence-rule-2.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/five-sentence-rule.mdx",
+    "date": "2026-12-20T15:48:30+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Правило пяти предложений",
+      "description": "Как описать сцену, поле боя или злодея, пока игроки не заскучали, и когда стоит нарушить собственное правило.",
+      "date": "2026-12-20T15:48:30+02:00",
+      "author": "Мыкола Г.",
+      "sourceUrl": "https://telegra.ph/Pravilo-Pyati-Predlozhenij-07-02",
+      "cover": "~assets/covers/five-sentence-rule.jpg"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-303": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Фэнтезийная песочница за пять простых шагов",
+    "author": "Paul Wolfe",
+    "translator": "Станислав Иванов, дополнения — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://www.mysticbull.com/post/a-fantasy-sandbox-in-five-easy-steps-0",
+    "originalTitle": "A Fantasy Sandbox in Five Easy Steps (#0)",
+    "archive": [
+      {
+        "date": "2022-07-03T05:46:19+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d1%84%d1%8d%d0%bd%d1%82%d0%b5%d0%b7%d0%b8%d0%b9%d0%bd%d0%b0%d1%8f-%d0%bf%d0%b5%d1%81%d0%be%d1%87%d0%bd%d0%b8%d1%86%d0%b0-%d0%b7%d0%b0-%d0%bf%d1%8f%d1%82%d1%8c-%d0%bf%d1%80%d0%be%d1%81/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Пол Вулф предлагает начать с места, где поселятся герои, заранее договориться о стиле игры и поручить часть работы самим персонажам.",
+    "tags": [
+      "Перевод",
+      "Paul Wolfe",
+      "Песочница",
+      "Подготовка кампании",
+      "Подготовка к игре",
+      "Советы Мастеру",
+      "Миростроение",
+      "Импровизация"
+    ],
+    "review": {
+      "source": "Русский архив указывает 19 ноября 2021 г. На странице Mystic Bull у автора стоит 18 ноября. Ссылка установлена по соседней части и оглавлению в ней.",
+      "language": "Сверка и доперевод по версии Mystic Bull.",
+      "fidelity": "Сверены пять шагов, пять групп решений и шаги 0.1–0.5. Восстановлены пропущенные фразы об инструментах подготовки и поддержке создателей материалов.",
+      "proofreading": "Исправлены оборванные предложения и кальки, восстановлена интонация ленивого Мастера.",
+      "recheck": "Сопоставлены примеры с деревом, Западными Марками и заготовками для домашней игры, а также переходы на шаги 1–4.",
+      "format": "Карта с подписью, нумерация двух списков и подзаголовков.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/wolfe-fantasy-sandbox-five-easy-steps.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "8 по справочнику с авторским тегом «Paul Wolfe».",
+      "links": "Сверено адресов по реестрам — 8. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0248_1.png",
+        "file": "public/images/wolfe-fantasy-sandbox-five-easy-steps-1.png",
+        "sha256": "866adfd79cbe5e41fb161e2a31575102cfba99a19c70f51f7e6b5a4a682ee346",
+        "note": "Фрагмент гексагональной карты с извилистой рекой, лесами и предгорьями · public/images/wolfe-fantasy-sandbox-five-easy-steps-1.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx",
+    "date": "2026-12-20T15:48:32+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Фэнтезийная песочница за пять простых шагов",
+      "description": "ПЕРЕВОД - Пол Вулф предлагает начать с места, где поселятся герои, заранее договориться о стиле игры и поручить часть работы самим персонажам.",
+      "date": "2026-12-20T15:48:32+02:00",
+      "author": "Paul Wolfe",
+      "sourceUrl": "https://www.mysticbull.com/post/a-fantasy-sandbox-in-five-easy-steps-0",
+      "translator": "Станислав Иванов, дополнения — Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/wolfe-fantasy-sandbox-five-easy-steps.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-304": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Фэнтезийная песочница за пять простых шагов. Шаг 1. Нарисуйте карту",
+    "author": "Paul Wolfe",
+    "translator": "Станислав Иванов, дополнения — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://www.mysticbull.com/post/a-fantasy-sandbox-in-five-easy-steps-1-make-a-map",
+    "originalTitle": "A Fantasy Sandbox in Five Easy Steps #1: Make a Map",
+    "archive": [
+      {
+        "date": "2022-07-03T05:51:37+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d1%84%d1%8d%d0%bd%d1%82%d0%b5%d0%b7%d0%b8%d0%b9%d0%bd%d0%b0%d1%8f-%d0%bf%d0%b5%d1%81%d0%be%d1%87%d0%bd%d0%b8%d1%86%d0%b0-%d0%b7%d0%b0-%d0%bf%d1%8f%d1%82%d1%8c-%d0%bf%d1%80%d0%be%d1%81-2/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как разместить приключения на карте в десять гексов шириной, проложить пути через горы и болота и подготовить отдельный слой Мастера для игры онлайн.",
+    "tags": [
+      "Перевод",
+      "Paul Wolfe",
+      "Песочница",
+      "Карты",
+      "Гекскраул",
+      "Подготовка кампании",
+      "Миростроение",
+      "Инструменты Мастера"
+    ],
+    "review": {
+      "source": "Перевод Станислава Иванова сверен с публикацией Mystic Bull от 24 ноября 2021 г. Введение и продолжения проверены по ссылкам автора.",
+      "language": "Редактура перевода и доперевод по Mystic Bull.",
+      "fidelity": "Сопоставлены все четыре раздела, размер 10 × 10 гексов, 60 × 60 миль, поперечники 5, 6 и 24 мили, 0–3 локации и 10–15 запасных карт.",
+      "proofreading": "Устранены кальки, «шкафчик для перчаток» заменён на бардачок машины, исправлено Inkscape.",
+      "recheck": "Сверены направления на карте, порядок трёх иллюстраций, отдельные слои секретов и подпись о времени рисования. Восстановлена фраза о странице ресурсов.",
+      "format": "У трёх иллюстраций сохранены подписи. Нумерация 1.1–1.4 и ссылки на цикл.",
+      "media": "Перенесено и проверено иллюстраций — 3. Обложка ~assets/covers/wolfe-fantasy-sandbox-make-a-map.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "8 по справочнику с авторским тегом «Paul Wolfe».",
+      "links": "Сверено адресов по реестрам — 11. Изменены src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx, src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0250_1.png",
+        "file": "public/images/wolfe-fantasy-sandbox-make-a-map-1.png",
+        "sha256": "9f615b78b6b9d72918844fb7025ef30a0d05064726b8d3136f21d10b912b7806",
+        "note": "Карта окрестностей Бэксли с горами на севере, болотами на востоке и рекой Трясущейся Руки · public/images/wolfe-fantasy-sandbox-make-a-map-1.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0250_2.png",
+        "file": "public/images/wolfe-fantasy-sandbox-make-a-map-2.png",
+        "sha256": "028644b6793ae91d4e91e0fcfec36cb1f51c8801233a5480934724283f9ac66a",
+        "note": "Крупный план берега, устья реки, дорог и строений · public/images/wolfe-fantasy-sandbox-make-a-map-2.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 3,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0250_3.png",
+        "file": "public/images/wolfe-fantasy-sandbox-make-a-map-3.png",
+        "sha256": "659d91c9f30afd6a000e698f46e0f46a7743daca5ff9f558055b7475cdb30182",
+        "note": "План подземелья с нумерацией помещений и проходами · public/images/wolfe-fantasy-sandbox-make-a-map-3.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx",
+    "date": "2026-12-20T15:50:33+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Фэнтезийная песочница за пять простых шагов. Шаг 1. Нарисуйте карту",
+      "description": "ПЕРЕВОД - Как разместить приключения на карте в десять гексов шириной, проложить пути через горы и болота и подготовить отдельный слой Мастера для игры онлайн.",
+      "date": "2026-12-20T15:50:33+02:00",
+      "author": "Paul Wolfe",
+      "sourceUrl": "https://www.mysticbull.com/post/a-fantasy-sandbox-in-five-easy-steps-1-make-a-map",
+      "translator": "Станислав Иванов, дополнения — Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/wolfe-fantasy-sandbox-make-a-map.png"
+    },
+    "updatedBacklinks": [
+      "src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx"
+    ],
+    "internalLinksReplaced": 1,
+    "changedFiles": [
+      "src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx",
+      "src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-305": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Время простоя и владения для пятой редакции. Часть 31. Сто идей для песочницы",
+    "author": "Courtney Campbell",
+    "translator": "Антон Палихов, Дмитрий Нелюбов",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/21/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-idei-dlya-provedeniya-pesochniczy",
+    "originalTitle": "Downtime & Demesnes, 5th Edition",
+    "archive": [
+      {
+        "date": "2022-07-21T20:48:02+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/21/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-idei-dlya-provedeniya-pesochniczy/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Сто слухов и событий для песочницы, от странной кражи в лавке до восстания и вторжения демонов.",
+    "tags": [
+      "Перевод",
+      "Courtney Campbell",
+      "D&D 5e",
+      "Песочница",
+      "Сюжетные зацепки",
+      "Случайные таблицы",
+      "Подготовка кампании"
+    ],
+    "review": {
+      "source": "Автор книги сверяется по уже опубликованному разделу «Влияние». Подписи переводчиков взяты из архива, адрес ведёт на конкретный фрагмент.",
+      "language": "Архивный русский перевод главы.",
+      "fidelity": "Все сто пунктов архива сохранены в исходном порядке, включая связанные слухи о Королеве Ведьм и Горном Короле.",
+      "proofreading": "Согласованы названия людоящеров и падежи в рассказе о Многоглазых Тиранах.",
+      "recheck": "Последовательно проверены номера 1–100. В п. 54 по контексту принято пренебрежение правилами гильдии, в п. 100 — угнетённые. Английского текста этих пунктов в снимке нет.",
+      "format": "Один нумерованный список, подписи в метаданных. Устаревший адрес оглавления убран.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Courtney Campbell».",
+      "links": "Сверено адресов по реестрам — 3. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/downtime-and-demesnes-5e-sandbox-ideas.mdx",
+    "date": "2026-12-20T15:52:08+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Время простоя и владения для пятой редакции. Часть 31. Сто идей для песочницы",
+      "description": "ПЕРЕВОД - Сто слухов и событий для песочницы, от странной кражи в лавке до восстания и вторжения демонов.",
+      "date": "2026-12-20T15:52:08+02:00",
+      "author": "Courtney Campbell",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/21/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-idei-dlya-provedeniya-pesochniczy",
+      "translator": "Антон Палихов, Дмитрий Нелюбов"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-306": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Как провести игровую встречу, посвящённую простою",
+    "author": "Mike Shea",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://slyflourish.com/running_downtime_sessions.html",
+    "originalTitle": "Running Downtime Sessions",
+    "archive": [
+      {
+        "date": "2022-07-08T07:30:11+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d1%81%d0%b5%d1%81%d1%81%d0%b8%d0%b9-%d1%81-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d0%b5%d0%bc/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Майк Ши предлагает заранее обсудить планы героев, подготовить тайны и держать под рукой карты для коротких вылазок.",
+    "tags": [
+      "Перевод",
+      "Sly Flourish",
+      "D&D 5e",
+      "Простой",
+      "Советы Мастеру",
+      "Подготовка к игре",
+      "Игровые сцены",
+      "Сюжетные зацепки",
+      "Импровизация"
+    ],
+    "review": {
+      "source": "Сверены имя, дата 23 сентября 2019 года, структура и текст Running Downtime Sessions на Sly Flourish. Архивный черновик не подписан.",
+      "language": "Новая русская версия по оригиналу и неподписанному черновику.",
+      "fidelity": "Сопоставлены все разделы, оба приключения, планы на свободную неделю и три повода для вылазки.",
+      "proofreading": "Исправлены буквальные ошибки в советах из Твиттера, названия занятий и действия в Десяти Городах.",
+      "recheck": "Повторно сверены пять списков, 5, 7, 13, 6 и 9 пунктов.",
+      "format": "Разделены склеенные ссылки, исправлен курсив, удалены параметры отслеживания. В архиве без иллюстраций.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Sly Flourish».",
+      "links": "Сверено адресов по реестрам — 16. Изменены src/content/posts/translations/shea-running-downtime-sessions.mdx, src/content/posts/translations/alphastream-downtime-4.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/shea-running-downtime-sessions.mdx",
+    "date": "2026-12-20T15:52:53+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как провести игровую встречу, посвящённую простою",
+      "description": "ПЕРЕВОД - Майк Ши предлагает заранее обсудить планы героев, подготовить тайны и держать под рукой карты для коротких вылазок.",
+      "date": "2026-12-20T15:52:53+02:00",
+      "author": "Mike Shea",
+      "sourceUrl": "https://slyflourish.com/running_downtime_sessions.html",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [
+      "src/content/posts/translations/alphastream-downtime-4.mdx"
+    ],
+    "internalLinksReplaced": 2,
+    "changedFiles": [
+      "src/content/posts/translations/shea-running-downtime-sessions.mdx",
+      "src/content/posts/translations/alphastream-downtime-4.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-307": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Когда поклонник игровых стримов приходит за ваш стол",
+    "author": "John Carney",
+    "translator": "Станислав Иванов",
+    "sourceUrl": "https://gnomestew.com/bringing-the-streaming-fan-to-the-table",
+    "originalTitle": "Bringing The Streaming Fan To The Table",
+    "archive": [
+      {
+        "date": "2018-11-25T01:41:53+02:00",
+        "url": "https://adventurersleague.wordpress.com/2018/11/25/%d0%ba%d0%be%d0%b3%d0%b4%d0%b0-%d1%84%d0%b0%d0%bd%d0%b0%d1%82-%d0%b8%d0%b3%d1%80%d0%be%d0%b2%d1%8b%d1%85-%d1%81%d1%82%d1%80%d0%b8%d0%bc%d0%be%d0%b2-%d0%bf%d1%80%d0%b8%d1%85%d0%be%d0%b4%d0%b8%d1%82/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Что можно узнать по ответам «Мне нравится Лиам» и «Мне нравится Вакс» и как обсудить ожидания новичка от домашней игры.",
+    "tags": [
+      "Перевод",
+      "John Carney",
+      "D&D 5e",
+      "Советы Мастеру",
+      "Обучение игре",
+      "Отыгрыш",
+      "Кампания",
+      "Советы игроку"
+    ],
+    "review": {
+      "source": "Дата и автор подтверждены по Gnome Stew. В тексте оставлена ссылка на перевод Станислава Иванова.",
+      "language": "Перевод Станислава Иванова. Перевод последнего вопроса — Codex по инструкциям Антона \"Palant\" Палихова.",
+      "fidelity": "Сопоставлены примеры четырёх шоу, имена персонажа и игрока, два формата кампании. По английскому тексту восстановлен вопрос читателю.",
+      "proofreading": "Устранены скачки между «ты» и «вы» и буквальные кальки, сохранены ирония и контекст 2018 года.",
+      "recheck": "Повторно проверен смысл much less и финальной реплики Мерсера. CR здесь обозначает Critical Role.",
+      "format": "Заголовки вместо цитат. Все четыре шоу разделены, примечание переводчика отмечено отдельно.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "8 по справочнику с авторским тегом «John Carney».",
+      "links": "Сверено адресов по реестрам — 8. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx",
+    "date": "2026-12-20T15:54:16+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Когда поклонник игровых стримов приходит за ваш стол",
+      "description": "ПЕРЕВОД - Что можно узнать по ответам «Мне нравится Лиам» и «Мне нравится Вакс» и как обсудить ожидания новичка от домашней игры.",
+      "date": "2026-12-20T15:54:16+02:00",
+      "author": "John Carney",
+      "sourceUrl": "https://gnomestew.com/bringing-the-streaming-fan-to-the-table",
+      "translator": "Станислав Иванов",
+      "authorUrl": "https://gnomestew.com/author/eviljohn/"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-308": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Как использовать случайные встречи",
+    "author": "Євген Мокеєв",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/18/krosspost-vipadkovi-zustrichi-yak-vikoristovuvati",
+    "originalTitle": "Випадкові зустрічі. Як використовувати?",
+    "archive": [
+      {
+        "date": "2022-07-18T02:52:29+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/krosspost-vipadkovi-zustrichi-yak-vikoristovuvati/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как решить, когда бросать кость, чем дополнить таблицу боевых встреч и как дать героям повод вспомнить дорогу.",
+    "tags": [
+      "Перевод",
+      "Євген Мокеєв",
+      "D&D 5e",
+      "Случайные встречи",
+      "Случайные таблицы",
+      "Советы Мастеру",
+      "Путешествия",
+      "Решения игроков",
+      "Исследование"
+    ],
+    "review": {
+      "source": "Имя автора из украинской подписи, рядом дана ссылка на приключения Eugene Mokeiev.",
+      "language": "Полный перевод с украинского и перевод эпиграфа с английского.",
+      "fidelity": "Переведены все разделы, эпиграф со словами Бильбо в пересказе Фродо, заключение и анонс следующей статьи.",
+      "proofreading": "Сверены термин «гекскраул», примеры с ночлегом, краденым кораблём, договором с феей и патрулём.",
+      "recheck": "Повторно сверены четыре списка, три вида встреч и соотношение между ними. Одна встреча в день осталась ориентиром для долгих переходов.",
+      "format": "Цитата с источником, пять заголовков, три маркированных списка и один нумерованный, перед эпиграфом одна иллюстрация.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/mokeiev-random-encounters.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "9 по справочнику с авторским тегом «Євген Мокеєв».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071722_2352_1.png",
+        "file": "public/images/mokeiev-random-encounters-1.png",
+        "sha256": "d157b5affdd130225000536a06a5e471c84ccaed1ce8a8d65e5b3106b56a95fe",
+        "note": "Отряд героев отбивается от чудовищ на фоне гор · public/images/mokeiev-random-encounters-1.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/mokeiev-random-encounters.mdx",
+    "date": "2026-12-20T15:56:23+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как использовать случайные встречи",
+      "description": "ПЕРЕВОД - Как решить, когда бросать кость, чем дополнить таблицу боевых встреч и как дать героям повод вспомнить дорогу.",
+      "date": "2026-12-20T15:56:23+02:00",
+      "author": "Євген Мокеєв",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/18/krosspost-vipadkovi-zustrichi-yak-vikoristovuvati",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/mokeiev-random-encounters.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-309": {
+    "state": "done",
+    "kind": "native",
+    "title": "Сырная атака. Как добавить в сражение неожиданное условие",
+    "author": "Мыкола Г.",
+    "translator": null,
+    "sourceUrl": "https://telegra.ph/Posredstvennyj-sovet-syrnaya-ataka-06-22",
+    "originalTitle": "[Кросспост] Посредственный совет: сырная атака",
+    "archive": [
+      {
+        "date": "2022-06-22T17:54:48+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/22/%d0%9a%d1%80%d0%be%d1%81%d1%81%d0%bf%d0%be%d1%81%d1%82-%d0%9f%d0%be%d1%81%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%be%d0%b2%d0%b5%d1%82-%d1%81%d1%8b%d1%80/"
+      }
+    ],
+    "description": "Безумный сыровар атакует таверну. Мыкола Г. показывает, как заранее дать игрокам понять, чем опасен газ и что можно успеть спасти.",
+    "tags": [
+      "D&D 5e",
+      "Советы Мастеру",
+      "Сражение",
+      "Подготовка к игре",
+      "Игровые сцены",
+      "Решения игроков"
+    ],
+    "review": {
+      "source": "Архив содержит подпись Мыколы Г. и адрес оригинала в Telegraph от 22 июня 2022 года. Страница не открылась, сверка по архиву. Предыдущая публикация найдена на сайте.",
+      "language": "Русский оригинал.",
+      "fidelity": "Сверены завязка, запах, закрытая таверна, выбор с вещами и три этапа введения правил.",
+      "proofreading": "Исправлены «запас сыра», мнимое противоречие со смертью хозяина и формы имён. Сохранены шутки и интонация автора.",
+      "recheck": "Проверены броски в конце каждого хода, рост сложности на 5 за раунд и два разных последствия провала.",
+      "format": "Четыре заголовка и четыре изображения на местах, сохранены подписи Massimo Ravera, Anna Pacchan и Jacob Fleming.",
+      "media": "Перенесено и проверено иллюстраций — 4. Обложка ~assets/covers/mykola-cheese-attack.jpg. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, cover, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 5. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://telegra.ph/file/aaf02ed96ff01be490be7.jpg",
+        "file": "public/images/mykola-cheese-attack-1.jpg",
+        "sha256": "113225cb113aea98780977186023331b28a8b02e317b7a52d39e8070dbcd2f9a",
+        "note": "Улыбающийся усатый мышонок Рокфор · public/images/mykola-cheese-attack-1.jpg · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://telegra.ph/file/4f318e4e143f333c33bbe.png",
+        "file": "public/images/mykola-cheese-attack-2.png",
+        "sha256": "ee633b68ae79cd266333fe9b920e00e221a25773aeded1b5044edda36efc0164",
+        "note": "Сыры на прилавке лавки · public/images/mykola-cheese-attack-2.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 3,
+        "url": "https://telegra.ph/file/11abdd23c9616825c12c2.jpg",
+        "file": "public/images/mykola-cheese-attack-3.jpg",
+        "sha256": "274350d93b495e9007f61218b5cd770b9a248fa02405d95c1e7696e083d9eabc",
+        "note": "Путники за столом в таверне · public/images/mykola-cheese-attack-3.jpg · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 4,
+        "url": "https://telegra.ph/file/ff2564fb86f95aa9b8740.png",
+        "file": "public/images/mykola-cheese-attack-4.png",
+        "sha256": "d0006b02045a118055aa1c48ba0d25b1ba691f721bb10a66e6c7b35e70dee97f",
+        "note": "Отряд сражается с призрачными чудовищами в подземелье · public/images/mykola-cheese-attack-4.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/mykola-cheese-attack.mdx",
+    "date": "2026-12-20T15:56:32+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Сырная атака. Как добавить в сражение неожиданное условие",
+      "description": "Безумный сыровар атакует таверну. Мыкола Г. показывает, как заранее дать игрокам понять, чем опасен газ и что можно успеть спасти.",
+      "date": "2026-12-20T15:56:32+02:00",
+      "author": "Мыкола Г.",
+      "sourceUrl": "https://telegra.ph/Posredstvennyj-sovet-syrnaya-ataka-06-22",
+      "cover": "~assets/covers/mykola-cheese-attack.jpg"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-310": {
+    "state": "done",
+    "kind": "native",
+    "title": "Сто обычных компонентов для зелий и снадобий",
+    "author": "Александр «Мэлфис К.» Фролов",
+    "translator": null,
+    "sourceUrl": "https://stormtower.ru/sovetyi-vedushhemu-i-igroku-nri/100-samyih-obyichnyih-komponentov-dlya-prigotovleniya-zeliy-i-snadobiy.html",
+    "originalTitle": "Сто самых обычных компонентов для приготовления зелий и снадобий",
+    "archive": [
+      {
+        "date": "2022-08-06T03:05:57+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/06/sto-samyh-obychnyh-komponentov-dlya-prigotovleniya-zelij-i-snadobij/"
+      }
+    ],
+    "description": "Что лежит на полках у алхимика и за чем он может отправить героев. Сто вариантов, от шафрана до пряди волос принцессы.",
+    "tags": [
+      "Алхимия и травничество",
+      "Создание предметов",
+      "Торговля и ремесло",
+      "Случайные таблицы"
+    ],
+    "review": {
+      "source": "Сверено со «Штормовой башней» от 27 мая 2017 года. Фролов подписан как автор и переводчик. Вдохновившая его рассылка Roleplaying Tips названа без номера и конкретного автора.",
+      "language": "Самостоятельная русская переработка по мотивам рассылки. Границы заимствований в первоисточнике не обозначены, обе роли Фролова указаны в подписи.",
+      "fidelity": "Все сто позиций сохранены в порядке первоисточника, включая повтор коры дуба. В п. 33 оставлено авторское написание с пояснением без догадки о значении.",
+      "proofreading": "Исправлены «цецидии», формы с ё, порядок слов и пунктуация в п. 100.",
+      "recheck": "Сверены номера 1–100 с двумя половинами исходного списка. Подпись и указание рассылки вынесены за его пределы.",
+      "format": "Набор текстовых маркеров заменён единым нумерованным списком. В снимке WordPress иллюстраций нет.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "4 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 4. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/frolov-100-potion-ingredients.mdx",
+    "date": "2026-12-20T15:56:54+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Сто обычных компонентов для зелий и снадобий",
+      "description": "Что лежит на полках у алхимика и за чем он может отправить героев. Сто вариантов, от шафрана до пряди волос принцессы.",
+      "date": "2026-12-20T15:56:54+02:00",
+      "author": "Александр «Мэлфис К.» Фролов",
+      "sourceUrl": "https://stormtower.ru/sovetyi-vedushhemu-i-igroku-nri/100-samyih-obyichnyih-komponentov-dlya-prigotovleniya-zeliy-i-snadobiy.html"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-311": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Ремикс «Авернуса». Часть 1. Начало",
+    "author": "Justin Alexander",
+    "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://thealexandrian.net/wordpress/44221/roleplaying-games/remixing-avernus-part-1-the-beginning",
+    "originalTitle": "Remixing Avernus – Part 1: The Beginning",
+    "archive": [
+      {
+        "date": "2022-07-07T20:31:40+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-chast-1-nachalo/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Четыре способа начать кампанию с каравана беженцев, двенадцать событий по пути к Вратам Балдура и сделка с Зоджем, на которую героям захочется согласиться.",
+    "tags": [
+      "Перевод",
+      "Alexandrian",
+      "D&D 5e",
+      "Забытые Королевства",
+      "Кампания",
+      "Адаптация приключений",
+      "Сюжетные зацепки",
+      "Путешествия",
+      "Подготовка кампании",
+      "Игровые сцены"
+    ],
+    "review": {
+      "source": "Русская публикация Here Be Dragons Penza. По указателю и доступным фрагментам статьи Джастина Александера от 15 марта 2020 г. подтверждены завязка, реквизит и слухи. Полная веб-страница потребовала проверки браузера.",
+      "language": "Редактура архивного перевода. Источник русской версии указан в WordPress.",
+      "fidelity": "Сверены четыре начала, двенадцать дорожных событий, порядок найма и три открытия. Исправлен смысл party planning.",
+      "proofreading": "Переработаны кальки в объяснении мотивации, женские имена, названия фракций и обращение к Мастеру.",
+      "recheck": "Повторно проверены 4–6 и 10–15 НИП, расстояние, десять дней, 2-й уровень, номера приёмов и последовательность частей.",
+      "format": "Заголовки, списки, авторские варианты и ссылки на статьи о приёмах, НИП и истории мира.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "10 по справочнику с авторским тегом «Alexandrian».",
+      "links": "Сверено адресов по реестрам — 3. Изменены src/content/posts/translations/alexandrian-remixing-avernus.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/alexandrian-remixing-avernus-part-1-the-beginning.mdx",
+    "date": "2026-12-20T15:57:16+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Ремикс «Авернуса». Часть 1. Начало",
+      "description": "ПЕРЕВОД - Четыре способа начать кампанию с каравана беженцев, двенадцать событий по пути к Вратам Балдура и сделка с Зоджем, на которую героям захочется согласиться.",
+      "date": "2026-12-20T15:57:16+02:00",
+      "author": "Justin Alexander",
+      "sourceUrl": "https://thealexandrian.net/wordpress/44221/roleplaying-games/remixing-avernus-part-1-the-beginning",
+      "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)"
+    },
+    "updatedBacklinks": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx"
+    ],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-312": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Ремикс «Авернуса». Часть 2. Создание персонажей",
+    "author": "Justin Alexander",
+    "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://thealexandrian.net/wordpress/44249/roleplaying-games/remixing-avernus-part-2-character-creation",
+    "originalTitle": "Remixing Avernus – Part 2: Character Creation",
+    "archive": [
+      {
+        "date": "2022-07-07T20:33:28+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-chast-2-sozdanie-per/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Зачем отдавать игрокам роли Реи, Лулу и связного Зоджа? Джастин Александер разбирает, как сделать ключевые открытия кампании личным делом героев.",
+    "tags": [
+      "Перевод",
+      "Alexandrian",
+      "D&D 5e",
+      "Забытые Королевства",
+      "Кампания",
+      "Адаптация приключений",
+      "Создание персонажа",
+      "Предыстории персонажей",
+      "НИП",
+      "Отыгрыш"
+    ],
+    "review": {
+      "source": "Русская версия Here Be Dragons Penza сопоставлена с оригиналом 44249. Возвращены ссылки на статью о союзниках и руководство по олифантам.",
+      "language": "Редактура архивного перевода. Источник русской версии указан в WordPress.",
+      "fidelity": "Проверены отличие GMPC от NPC, две причины неудачи, три функции Реи, появление Лулу и оба варианта введения игрока вместо Тарины.",
+      "proofreading": "Расшифровано сокращение МПИП, выправлены род Лулу и местоимения в примере с проводником.",
+      "recheck": "Сверены номера страниц 237 и 50 в английском издании и части 4B, 5 и 6.",
+      "format": "Разделы по персонажам и списки функций.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "10 по справочнику с авторским тегом «Alexandrian».",
+      "links": "Сверено адресов по реестрам — 7. Изменены src/content/posts/translations/alexandrian-remixing-avernus.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx",
+    "date": "2026-12-20T15:57:26+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Ремикс «Авернуса». Часть 2. Создание персонажей",
+      "description": "ПЕРЕВОД - Зачем отдавать игрокам роли Реи, Лулу и связного Зоджа? Джастин Александер разбирает, как сделать ключевые открытия кампании личным делом героев.",
+      "date": "2026-12-20T15:57:26+02:00",
+      "author": "Justin Alexander",
+      "sourceUrl": "https://thealexandrian.net/wordpress/44249/roleplaying-games/remixing-avernus-part-2-character-creation",
+      "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)"
+    },
+    "updatedBacklinks": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx"
+    ],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-313": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Ремикс «Авернуса». Часть 2B. Таверна «Эльфийская песнь»",
+    "author": "Justin Alexander",
+    "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://thealexandrian.net/wordpress/44253/roleplaying-games/remixing-avernus-part-2b-elfsong-tavern",
+    "originalTitle": "Remixing Avernus – Part 2B: Elfsong Tavern",
+    "archive": [
+      {
+        "date": "2022-07-07T20:38:35+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-chast-2v-taverna-el/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Пока герои ждут Тарину, им предстоит разобраться с постоялицей, выслушать слухи и понять, почему эльфийка вдруг сменила песню.",
+    "tags": [
+      "Перевод",
+      "Alexandrian",
+      "D&D 5e",
+      "Забытые Королевства",
+      "Кампания",
+      "Адаптация приключений",
+      "НИП",
+      "Городское исследование",
+      "Игровые сцены"
+    ],
+    "review": {
+      "source": "Статья 44253 на The Alexandrian, в архиве ошибочно дана ссылка на перевод части 2.",
+      "language": "Редактура архивного перевода. Источник русской версии указан в WordPress.",
+      "fidelity": "Сверены сцена на обоих этажах, два повтора и новая баллада, претенденты на должности, варианты с пиратами, восемь событий и альтернативное начало.",
+      "proofreading": "Согласованы имя Ошаллы, название таверны, орден и название приключения.",
+      "recheck": "Сопоставлены поступки Алита, реплики Тарины и последствия для беженцев с порядком событий в памятке.",
+      "format": "Три изображения в исходных местах. В тексте нет ссылок на номера комнат. Восстановлены списки и иерархия разделов.",
+      "media": "Перенесено и проверено иллюстраций — 3. Обложка ~assets/covers/alexandrian-remixing-avernus-part-2b-elfsong-tavern.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "9 по справочнику с авторским тегом «Alexandrian».",
+      "links": "Сверено адресов по реестрам — 3. Изменены src/content/posts/translations/alexandrian-remixing-avernus.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1738_1.png",
+        "file": "public/images/alexandrian-remixing-avernus-part-2b-elfsong-tavern-1.png",
+        "sha256": "572814f9e6f1f880117f9a07dfbc7f284b0deaef6005f5379c1bcb942ae732ae",
+        "note": "Двухэтажное здание таверны «Эльфийская песнь» · public/images/alexandrian-remixing-avernus-part-2b-elfsong-tavern-1.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1738_2.png",
+        "file": "public/images/alexandrian-remixing-avernus-part-2b-elfsong-tavern-2.png",
+        "sha256": "dea5f379d9e8721f889b3e7f7a5834f5bde4b81ff52db1d5d855842d34c345bc",
+        "note": "Каменные укрепления у городской стены · public/images/alexandrian-remixing-avernus-part-2b-elfsong-tavern-2.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 3,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1738_3.png",
+        "file": "public/images/alexandrian-remixing-avernus-part-2b-elfsong-tavern-3.png",
+        "sha256": "6688687e52a983bf94fe1b228fe5e6620e0d72a11c79f732a962fa4794190a1f",
+        "note": "Планы двух этажей таверны с пронумерованными помещениями · public/images/alexandrian-remixing-avernus-part-2b-elfsong-tavern-3.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/alexandrian-remixing-avernus-part-2b-elfsong-tavern.mdx",
+    "date": "2026-12-20T15:57:56+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Ремикс «Авернуса». Часть 2B. Таверна «Эльфийская песнь»",
+      "description": "ПЕРЕВОД - Пока герои ждут Тарину, им предстоит разобраться с постоялицей, выслушать слухи и понять, почему эльфийка вдруг сменила песню.",
+      "date": "2026-12-20T15:57:56+02:00",
+      "author": "Justin Alexander",
+      "sourceUrl": "https://thealexandrian.net/wordpress/44253/roleplaying-games/remixing-avernus-part-2b-elfsong-tavern",
+      "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)",
+      "cover": "~assets/covers/alexandrian-remixing-avernus-part-2b-elfsong-tavern.png"
+    },
+    "updatedBacklinks": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx"
+    ],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-314": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Ремикс «Авернуса». Дополнение. Слухи об Эльтуреле",
+    "author": "Justin Alexander",
+    "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://thealexandrian.net/wordpress/44167/roleplaying-games/avernus-rumors-of-elturel",
+    "originalTitle": "Avernus – Rumors of Elturel",
+    "archive": [
+      {
+        "date": "2022-07-07T20:40:17+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-sluhi-ob-elturele/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Двенадцать версий падения Эльтуреля, которые можно услышать от беженцев, стражников и завсегдатаев таверн во Вратах Балдура.",
+    "tags": [
+      "Перевод",
+      "Alexandrian",
+      "D&D 5e",
+      "Забытые Королевства",
+      "Кампания",
+      "Адаптация приключений",
+      "Сюжетные зацепки",
+      "Информация за столом",
+      "Социальные взаимодействия"
+    ],
+    "review": {
+      "source": "Сверено с 44167, русская версия Here Be Dragons Penza.",
+      "language": "Редактура архивного перевода. Источник русской версии указан в WordPress.",
+      "fidelity": "Проверены все 12 заголовков, тринадцать врат и балоров, оба форта, 1476 ДР и две версии судьбы Скорнубела.",
+      "proofreading": "Разделены голоса рассказчиков, согласованы Спутник, Тавиус Криг и Пламенный Кулак.",
+      "recheck": "Варианты сохранены как слухи без подтверждения. Дополнение подходит для каравана и бесед в таверне.",
+      "format": "Восстановлены подзаголовки, абзацы, кавычки и ссылка на путеводитель.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Alexandrian».",
+      "links": "Сверено адресов по реестрам — 4. Изменены src/content/posts/translations/alexandrian-remixing-avernus.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/alexandrian-avernus-rumors-of-elturel.mdx",
+    "date": "2026-12-20T15:58:06+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Ремикс «Авернуса». Дополнение. Слухи об Эльтуреле",
+      "description": "ПЕРЕВОД - Двенадцать версий падения Эльтуреля, которые можно услышать от беженцев, стражников и завсегдатаев таверн во Вратах Балдура.",
+      "date": "2026-12-20T15:58:06+02:00",
+      "author": "Justin Alexander",
+      "sourceUrl": "https://thealexandrian.net/wordpress/44167/roleplaying-games/avernus-rumors-of-elturel",
+      "translator": "Here Be Dragons Penza (имя переводчика в архиве не указано)"
+    },
+    "updatedBacklinks": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx"
+    ],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "src/content/posts/translations/alexandrian-remixing-avernus.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-315": {
+    "state": "done",
+    "kind": "native",
+    "title": "Мулмастер, Город Опасностей",
+    "author": "Here Be Dragons Penza",
+    "translator": null,
+    "sourceUrl": "https://vk.com/@herebedragonspenza-mulmaster-gorod-opasnostei",
+    "originalTitle": "[Кросс-пост] Мулмастер, Город Опасностей",
+    "archive": [
+      {
+        "date": "2022-07-07T20:43:25+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/%d0%ba%d1%80%d0%be%d1%81%d1%81-%d0%bf%d0%be%d1%81%d1%82-%d0%bc%d1%83%d0%bb%d0%bc%d0%b0%d1%81%d1%82%d0%b5%d1%80-%d0%b3%d0%be%d1%80%d0%be%d0%b4-%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82%d0%b5/"
+      }
+    ],
+    "description": "Мулмастер до Разорения. Как живут обитатели Гетто Зентов, почему стража редко помогает горожанам и чего боятся приезжие маги.",
+    "tags": [
+      "Забытые Королевства",
+      "Лунное море",
+      "Мулмастер",
+      "Политика и власть",
+      "Город",
+      "Организации"
+    ],
+    "review": {
+      "source": "Архив с подписью источника Here Be Dragons Penza. Индивидуальный автор и единый иностранный оригинал не установлены.",
+      "language": "Русский оригинал.",
+      "fidelity": "Джасин Дрейкхорн, 16 Клинков, 49 семейств и беженцы из Флана соответствуют описанию второго сезона до Разорения. Описания XIV века и восстановления города относятся к другим периодам.",
+      "proofreading": "Убраны повторы и разрыв в слове, сохранены авторские оценки. Приведены в соответствие с публикациями на сайте названия гетто и Зентильской твердыни.",
+      "recheck": "На месте три службы, требование вступить в Плащи, оба потока беженцев и слухи о культе.",
+      "format": "Гавань и карта идут в архивном порядке с подписями. Службы выделены в список.",
+      "media": "Перенесено и проверено иллюстраций — 2. Обложка ~assets/covers/mulmaster-city-of-danger.png. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, cover, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 3. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1742_1.png",
+        "file": "public/images/mulmaster-city-of-danger-1.png",
+        "sha256": "0c4abd1ac11b88ddebb17ca2872fce1c4cdff85034f1cd07fca6e8b3701d5c41",
+        "note": "Гавань и крепостные стены Мулмастера на закате · public/images/mulmaster-city-of-danger-1.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1742_2.png",
+        "file": "public/images/mulmaster-city-of-danger-2.png",
+        "sha256": "569a4b4789cad5f4155afc0a7ae32785a614473029f6d855d9267c3483f522fd",
+        "note": "Карта Мулмастера с нумерацией достопримечательностей и легендой · public/images/mulmaster-city-of-danger-2.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/mulmaster-city-of-danger.mdx",
+    "date": "2026-12-20T15:58:16+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Мулмастер, Город Опасностей",
+      "description": "Мулмастер до Разорения. Как живут обитатели Гетто Зентов, почему стража редко помогает горожанам и чего боятся приезжие маги.",
+      "date": "2026-12-20T15:58:16+02:00",
+      "author": "Here Be Dragons Penza",
+      "sourceUrl": "https://vk.com/@herebedragonspenza-mulmaster-gorod-opasnostei",
+      "cover": "~assets/covers/mulmaster-city-of-danger.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-316": {
+    "state": "done",
+    "kind": "native",
+    "title": "Монеты Фаэруна. Названия и обменные курсы",
+    "author": "Автор в архиве не указан",
+    "translator": null,
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2018/03/13/monety",
+    "originalTitle": "Монеты",
+    "archive": [
+      {
+        "date": "2018-03-13T13:30:49+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2018/03/13/monety/"
+      },
+      {
+        "date": "2018-03-13T13:30:49+02:00",
+        "url": "https://adventurersleague.wordpress.com/2018/03/13/%d0%bc%d0%be%d0%bd%d0%b5%d1%82%d1%8b/"
+      }
+    ],
+    "description": "Как пересчитать 29 местных монет в золотые, сколько стоит портовая луна за городом и каких размеров серебряный слиток на 25 зм.",
+    "tags": [
+      "Забытые Королевства",
+      "Сембия",
+      "Глубоководье",
+      "Деньги и цены",
+      "Экономика",
+      "Торговля и ремесло"
+    ],
+    "review": {
+      "source": "Оба архивных текста «Монеты» идентичны. В них не указан составитель и нет ссылки на единый оригинал.",
+      "language": "Русский оригинал.",
+      "fidelity": "Сверены 29 строк посимвольно, номиналы, вес и размеры слитков. Разные оценки железа за пределами Мирабара приведены обе.",
+      "proofreading": "Устранены разрывы, объединены повторяющиеся фрагменты о слитках, без потери чисел.",
+      "recheck": "Отличие от «Монет Забытых Королевств» — таблица, Серебристая Луна и курс портовой луны 30 зм вне города. Приведена ссылка на статью с расписками.",
+      "format": "Вместо пустого заголовка о Кормире дана отсылка к содержательному разделу другой статьи. Восстановлены заголовки таблиц.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/faerun-coins-and-exchange-rates.mdx",
+    "date": "2026-12-20T15:58:17+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Монеты Фаэруна. Названия и обменные курсы",
+      "description": "Как пересчитать 29 местных монет в золотые, сколько стоит портовая луна за городом и каких размеров серебряный слиток на 25 зм.",
+      "date": "2026-12-20T15:58:17+02:00",
+      "author": "Автор в архиве не указан",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2018/03/13/monety"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-317": {
+    "state": "done",
+    "kind": "native",
+    "title": "Имперские следователи Марванга как фракция",
+    "author": "Антон «Palant» Палихов",
+    "translator": null,
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/12/07/%d0%b8%d0%bc%d0%bf%d0%b5%d1%80%d1%81%d0%ba%d0%b8%d0%b5-%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d1%82%d0%b5%d0%bb%d0%b8-%d0%bc%d0%b0%d1%80%d0%b2%d0%b0%d0%bd%d0%b3%d0%b0-%d0%ba%d0%b0%d0%ba-%d1%84",
+    "originalTitle": "Имперские Следователи Марванга как фракция",
+    "archive": [
+      {
+        "date": "2019-12-07T02:16:33+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/12/07/%d0%b8%d0%bc%d0%bf%d0%b5%d1%80%d1%81%d0%ba%d0%b8%d0%b5-%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d1%82%d0%b5%d0%bb%d0%b8-%d0%bc%d0%b0%d1%80%d0%b2%d0%b0%d0%bd%d0%b3%d0%b0-%d0%ba%d0%b0%d0%ba-%d1%84/"
+      }
+    ],
+    "description": "Кому подчиняются имперские следователи Атеро, какие полномочия им даёт каждый ранг и как Мастеру оценить успех расследования.",
+    "tags": [
+      "Marwang",
+      "Homebrew",
+      "Миростроение",
+      "Организации",
+      "НИП",
+      "Награды и опыт"
+    ],
+    "review": {
+      "source": "Автор записи palikhov. Сверена связанная публикация о технологиях Атеро и подпись автора.",
+      "language": "Русский оригинал.",
+      "fidelity": "Все пять рангов, три вида заданий, жалованье и диапазоны количества предметов сверены. В источнике нет норм выдачи для пятого ранга.",
+      "proofreading": "Исправлены согласование, орфография, единообразие названий должностей и управление.",
+      "recheck": "Сохранены два варианта использования фракции, особое условие о коррупции и диапазон уровней 17–20.",
+      "format": "Выделены разделы и перечень предметов, добавлена ссылка на технологии Атеро.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/marwang-imperial-investigators.mdx",
+    "date": "2026-12-20T15:58:19+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Имперские следователи Марванга как фракция",
+      "description": "Кому подчиняются имперские следователи Атеро, какие полномочия им даёт каждый ранг и как Мастеру оценить успех расследования.",
+      "date": "2026-12-20T15:58:19+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/12/07/%d0%b8%d0%bc%d0%bf%d0%b5%d1%80%d1%81%d0%ba%d0%b8%d0%b5-%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d1%82%d0%b5%d0%bb%d0%b8-%d0%bc%d0%b0%d1%80%d0%b2%d0%b0%d0%bd%d0%b3%d0%b0-%d0%ba%d0%b0%d0%ba-%d1%84"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-318": {
+    "state": "done",
+    "kind": "native",
+    "title": "Кому ты служишь? I. Истоки государства, знати и престолонаследия",
+    "author": "Сенешаль Годерик",
+    "translator": null,
+    "sourceUrl": "https://vk.com/@sgschateau-komu-ty-sluzhish-i-istoki-gosudarstva-znati-i-prestolonasled",
+    "originalTitle": "Кому ты служишь? I. Истоки государства, знати и престолонаследия.",
+    "archive": [
+      {
+        "date": "2022-06-24T09:28:41+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/24/%d0%9a%d0%be%d0%bc%d1%83-%d1%82%d1%8b-%d1%81%d0%bb%d1%83%d0%b6%d0%b8%d1%88%d1%8c-i-%d0%98%d1%81%d1%82%d0%be%d0%ba%d0%b8-%d0%b3%d0%be%d1%81%d1%83%d0%b4%d0%b0%d1%80%d1%81%d1%82%d0%b2%d0%b0-%d0%b7/"
+      }
+    ],
+    "description": "Почему одни короли получают власть от отца, а других выбирают вельможи? Семь теорий возникновения государства и способы устроить династический конфликт в игре.",
+    "tags": [
+      "Миростроение",
+      "Политика и власть",
+      "Управление владениями",
+      "Исторические реалии",
+      "Культура и обычаи"
+    ],
+    "review": {
+      "source": "Имя автора установлено по завершению цикла в WP-319 и общему источнику sgschateau, в первой части нет отдельной подписи.",
+      "language": "Русский оригинал.",
+      "fidelity": "Сохранены семь теорий, семь групп знати, три способа передачи власти, четыре принципа наследования и равный раздел, четыре системы прав женщин.",
+      "proofreading": "Устранены опечатки, восстановлены связи в сложных предложениях, унифицированы даты и названия. Авторские оценки отделены от изложения теорий.",
+      "recheck": "Проверены примеры, ряды имён и оговорки автора. Сохранены цитата Макиавелли и заключительный анонс следующей части.",
+      "format": "Три основных раздела, иерархия подзаголовков, цитата, списки и выводы. Не добавлена отсутствующая часть II.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "5 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 3. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/whom-do-you-serve-1-state-and-succession.mdx",
+    "date": "2026-12-20T16:04:49+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Кому ты служишь? I. Истоки государства, знати и престолонаследия",
+      "description": "Почему одни короли получают власть от отца, а других выбирают вельможи? Семь теорий возникновения государства и способы устроить династический конфликт в игре.",
+      "date": "2026-12-20T16:04:49+02:00",
+      "author": "Сенешаль Годерик",
+      "sourceUrl": "https://vk.com/@sgschateau-komu-ty-sluzhish-i-istoki-gosudarstva-znati-i-prestolonasled"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-319": {
+    "state": "done",
+    "kind": "native",
+    "title": "Кому ты служишь? III. Аспекты власти и их сила",
+    "author": "Сенешаль Годерик",
+    "translator": null,
+    "sourceUrl": "https://vk.com/@sgschateau-komu-ty-sluzhish-iii-aspekty-vlasti-i-ih-sila",
+    "originalTitle": "Кому ты служишь? III. Аспекты власти и их сила",
+    "archive": [
+      {
+        "date": "2022-06-24T09:35:38+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/24/%d0%9a%d0%be%d0%bc%d1%83-%d1%82%d1%8b-%d1%81%d0%bb%d1%83%d0%b6%d0%b8%d1%88%d1%8c-iii-%d0%90%d1%81%d0%bf%d0%b5%d0%ba%d1%82%d1%8b-%d0%b2%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b8-%d0%b8%d1%85-%d1%81%d0%b8/"
+      }
+    ],
+    "description": "Кто на деле правит городом и чьей защиты ищут жители? Восемь вопросов о влиянии правителей, гильдий, храмов, магов и теневых организаций.",
+    "tags": [
+      "Миростроение",
+      "Политика и власть",
+      "Управление владениями",
+      "Организации",
+      "Исторические реалии",
+      "Торговля и ремесло"
+    ],
+    "review": {
+      "source": "Автор указан в начале и в финале. Оригинальный адрес sgschateau приведён в копии. В очереди I и III, без II.",
+      "language": "Русский оригинал.",
+      "fidelity": "Сохранены эпиграф, восемь аспектов, все авторские тезисы, пять причин отсутствия магов у власти, завершение цикла и подпись.",
+      "proofreading": "Исправлены склейка цитаты и атрибуции, грамматика, регистр, перегруженные предложения. Суждения о мотивах исторических лиц оставлены в авторском изложении.",
+      "recheck": "Повторно сверены номера разделов, отдельные выводы каждого, регентство, зависимость от торговли и полномочия на окраинах.",
+      "format": "Цитата оформлена отдельно, выводы выделены без восклицательных меток, перечень причин разбит на пункты.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 3. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/whom-do-you-serve-3-aspects-of-power.mdx",
+    "date": "2026-12-20T16:04:51+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Кому ты служишь? III. Аспекты власти и их сила",
+      "description": "Кто на деле правит городом и чьей защиты ищут жители? Восемь вопросов о влиянии правителей, гильдий, храмов, магов и теневых организаций.",
+      "date": "2026-12-20T16:04:51+02:00",
+      "author": "Сенешаль Годерик",
+      "sourceUrl": "https://vk.com/@sgschateau-komu-ty-sluzhish-iii-aspekty-vlasti-i-ih-sila"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-320": {
+    "state": "done",
+    "kind": "native",
+    "title": "Экономика искателей приключений",
+    "author": "Dicelords",
+    "translator": null,
+    "sourceUrl": "https://dicelords.wordpress.com/2017/02/05/hobonomics",
+    "originalTitle": "Экономическое обоснование бомжа-убийцы",
+    "archive": [
+      {
+        "date": "2022-07-08T06:02:15+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d1%8d%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%be%d0%b5-%d0%be%d0%b1%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b1%d0%be%d0%bc%d0%b6%d0%b0-%d1%83%d0%b1%d0%b8-2/"
+      }
+    ],
+    "description": "Зачем Джонсону команда теневиков, что общего у золотых галеонов и корпоративных войн и где профессиональным авантюристам нечего ловить.",
+    "tags": [
+      "Миростроение",
+      "Экономика",
+      "Организации",
+      "Фэнтезийные жанры"
+    ],
+    "review": {
+      "source": "Публикация Dicelords от 05.02.2017 указана в архивном тексте. Прямая проверка внешней страницы недоступна, индивидуальной подписи в копии нет.",
+      "language": "Русский оригинал.",
+      "fidelity": "Сверены противопоставление нищеты и шальных денег, все примеры доходов и условия найма независимых исполнителей.",
+      "proofreading": "Исправлены согласование и дефисы, сохранены жаргон и финальная реплика.",
+      "recheck": "Остались и условный Джонсон, и Осака с Роанапрой, и корпоративные войны, и фронтир.",
+      "format": "Короткие абзацы, адрес перенесён в ссылку источника.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "4 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 3. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/adventurer-hobonomics.mdx",
+    "date": "2026-12-20T16:04:53+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Экономика искателей приключений",
+      "description": "Зачем Джонсону команда теневиков, что общего у золотых галеонов и корпоративных войн и где профессиональным авантюристам нечего ловить.",
+      "date": "2026-12-20T16:04:53+02:00",
+      "author": "Dicelords",
+      "sourceUrl": "https://dicelords.wordpress.com/2017/02/05/hobonomics"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-321": {
+    "state": "done",
+    "kind": "native",
+    "title": "Поваренная книга Мастера. Торгаш",
+    "author": "Dicelords",
+    "translator": null,
+    "sourceUrl": "https://dicelords.wordpress.com/2012/04/22/face",
+    "originalTitle": "Поваренная книга мастера: торгаш",
+    "archive": [
+      {
+        "date": "2022-07-08T06:27:45+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%bf%d0%be%d0%b2%d0%b0%d1%80%d0%b5%d0%bd%d0%bd%d0%b0%d1%8f-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b0-%d0%bc%d0%b0%d1%81%d1%82%d0%b5%d1%80%d0%b0-%d1%82%d0%be%d1%80%d0%b3%d0%b0%d1%88-3/"
+      }
+    ],
+    "description": "Кто договорится с заказчиком, пристроит сомнительные трофеи и успокоит соседку, которой мешает стрельба. Обязанности, связи и снаряжение торгаша.",
+    "tags": [
+      "Советы Мастеру",
+      "Создание персонажа",
+      "Социальные взаимодействия",
+      "Реакции и переговоры",
+      "Снаряжение"
+    ],
+    "review": {
+      "source": "Публикация Dicelords от 22.04.2012 указана в архивном тексте. Прямая проверка внешней страницы недоступна, индивидуальной подписи нет.",
+      "language": "Русский оригинал.",
+      "fidelity": "Проверены функции посредника, поставщики и скупщики, граница с сетью осведомителей других героев, сравнение со следователем и оговорка о пистолете.",
+      "proofreading": "Убраны повторы и канцеляризмы, исправлены «расспросы», «субподрядчики» и согласование сказуемых.",
+      "recheck": "Сохранены оговорки о толпе, собственном клубе и провале переговорщика.",
+      "format": "Три однородных заголовка, перенесена ссылка на Dicelords.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "5 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 3. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/game-masters-cookbook-the-face.mdx",
+    "date": "2026-12-20T16:04:55+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Поваренная книга Мастера. Торгаш",
+      "description": "Кто договорится с заказчиком, пристроит сомнительные трофеи и успокоит соседку, которой мешает стрельба. Обязанности, связи и снаряжение торгаша.",
+      "date": "2026-12-20T16:04:55+02:00",
+      "author": "Dicelords",
+      "sourceUrl": "https://dicelords.wordpress.com/2012/04/22/face"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
+  },
+  "WP-322": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Мысль дня. Драконы и подземелья",
+    "author": "Justin Alexander",
+    "translator": "Dungeons & Suffering (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://thealexandrian.net/wordpress/41213/roleplaying-games/thought-of-the-day-dragons-dungeons",
+    "originalTitle": "Thought of the Day – Dragons = Dungeons",
+    "archive": [
+      {
+        "date": "2018-12-09T02:04:56+02:00",
+        "url": "https://adventurersleague.wordpress.com/2018/12/09/%d0%bc%d1%8b%d1%81%d0%bb%d1%8c-%d0%b4%d0%bd%d1%8f-%d0%b4%d1%80%d0%b0%d0%ba%d0%be%d0%bd%d1%8b-%d0%bf%d0%be%d0%b4%d0%b7%d0%b5%d0%bc%d0%b5%d0%bb%d1%8c%d1%8f/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Зачем нужны замки в мире, где водятся драконы? Джастин Александер рассуждает о власти магов, династиях учеников и городских убежищах.",
+    "tags": [
+      "Перевод",
+      "Alexandrian",
+      "Миростроение",
+      "Политика и власть",
+      "Фортификация и осады",
+      "Драконы",
+      "Подземелье"
+    ],
+    "review": {
+      "source": "Подтверждена публикация The Alexandrian № 41213 от 1 декабря 2018 года. В архиве указана русская публикация dungeonsandsuffering без личной подписи.",
+      "language": "Архивный перевод отредактирован по английскому тексту.",
+      "fidelity": "Сверены вопрос, редкость и наследование магии, устройство убежищ, альтернативы человеческой власти и условия договора жрецов с богами.",
+      "proofreading": "Устранены кальки и ошибки согласования. Возвращены принятые на сайте формы Агейрон и Глубоководье.",
+      "recheck": "Сохранены допущения автора и шутка о встречных раскопках.",
+      "format": "Вопрос выделен цитатой, сохранены ссылки на автора, вопрос, Блэкмур и русскую версию.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Alexandrian».",
+      "links": "Сверено адресов по реестрам — 6. Изменены src/content/posts/translations/alexandrian-dragons-equal-dungeons.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/alexandrian-dragons-equal-dungeons.mdx",
+    "date": "2026-12-20T16:04:57+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Мысль дня. Драконы и подземелья",
+      "description": "ПЕРЕВОД - Зачем нужны замки в мире, где водятся драконы? Джастин Александер рассуждает о власти магов, династиях учеников и городских убежищах.",
+      "date": "2026-12-20T16:04:57+02:00",
+      "author": "Justin Alexander",
+      "sourceUrl": "https://thealexandrian.net/wordpress/41213/roleplaying-games/thought-of-the-day-dragons-dungeons",
+      "translator": "Dungeons & Suffering (имя переводчика в архиве не указано)"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 1,
+    "changedFiles": [
+      "src/content/posts/translations/alexandrian-dragons-equal-dungeons.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-323": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Боги ненавидят орков",
+    "author": "Arnold K",
+    "translator": "labprofficuss (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://goblinpunch.blogspot.com/2014/11/god-hates-orcs.html",
+    "originalTitle": "God Hates Orcs",
+    "archive": [
+      {
+        "date": "2022-08-07T09:41:39+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/bogi-nenavidyat-orkov/"
+      }
+    ],
+    "description": "ПЕРЕВОД - В мире Арнольда К. орки читают будущее по шрамам, прячут нежность от богов и рассчитываются кровавыми долгами. Три обычая, которые можно перенести в игру.",
+    "tags": [
+      "Перевод",
+      "Arnold K",
+      "Миростроение",
+      "Культура и обычаи",
+      "Культы и религия",
+      "Расы",
+      "Отыгрыш",
+      "Экономика"
+    ],
+    "review": {
+      "source": "Установлен первоисточник Goblin Punch от 17.11.2014, метка Centerra. В русской публикации labprofficuss личной подписи нет.",
+      "language": "Русский перевод сверен с английским оригиналом. Недостающие фрагменты основного текста переведены заново.",
+      "fidelity": "Сверены три раздела вплоть до примера расчёта кровавым долгом и заключительной ссылки. Восстановлены обет у Красного Древа, корова и третья сделка кланов.",
+      "proofreading": "Исправлены кальки, грамматика и ошибки в транскрипции. Сохранены ритм, повторения и чёрный юмор.",
+      "recheck": "Тахлох передаёт долг Бларгуну и доплачивает коровой. Время тайного признания — полдень. Сеттинг не отнесён к Забытым Королевствам.",
+      "format": "Убраны шесть автоподписей WordPress, сохранены все шесть иллюстраций по порядку, размечены три раздела.",
+      "media": "Перенесено и проверено иллюстраций — 6. Обложка ~assets/covers/goblin-punch-god-hates-orcs.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "8 по справочнику с авторским тегом «Arnold K».",
+      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_1.png",
+        "file": "public/images/goblin-punch-god-hates-orcs-1.png",
+        "sha256": "9a68ba6ebde9b3e1066b27dce5353563429c16ba5ab73f5c558bd392a9a44b80",
+        "note": "Голова орка на фоне холмов · public/images/goblin-punch-god-hates-orcs-1.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_2.png",
+        "file": "public/images/goblin-punch-god-hates-orcs-2.png",
+        "sha256": "977f702d4ce0233cb6952123fca9c4846a1f3ba05a61b94d22b70d4aaef7d131",
+        "note": "Воин-орк со шрамами на лице · public/images/goblin-punch-god-hates-orcs-2.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 3,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_3.png",
+        "file": "public/images/goblin-punch-god-hates-orcs-3.png",
+        "sha256": "569637e8230961916499ff1b822a59a151ff652b1b2fe606bca0b04beb664ec7",
+        "note": "Орк с клыками и длинными тёмными волосами · public/images/goblin-punch-god-hates-orcs-3.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 4,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_4.png",
+        "file": "public/images/goblin-punch-god-hates-orcs-4.png",
+        "sha256": "fb6b0e495aaefb527e209c5b09fa6f3de651a97e03f1690774f20bbc8e4e18ca",
+        "note": "Двое орков в доспехах идут по лесу · public/images/goblin-punch-god-hates-orcs-4.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 5,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_5.png",
+        "file": "public/images/goblin-punch-god-hates-orcs-5.png",
+        "sha256": "8de938aeb664f272a1198ee06e338a3b694ad2d27d3783277ecb00fd20385241",
+        "note": "Нагромождение черепов · public/images/goblin-punch-god-hates-orcs-5.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 6,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_6.png",
+        "file": "public/images/goblin-punch-god-hates-orcs-6.png",
+        "sha256": "74a5cb0bf36eeb682d269788d3500e0739689f81d24b31551342b8ad41d4c919",
+        "note": "Орк с поднятым оружием на фоне огня · public/images/goblin-punch-god-hates-orcs-6.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/goblin-punch-god-hates-orcs.mdx",
+    "date": "2026-12-20T16:05:07+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Боги ненавидят орков",
+      "description": "ПЕРЕВОД - В мире Арнольда К. орки читают будущее по шрамам, прячут нежность от богов и рассчитываются кровавыми долгами. Три обычая, которые можно перенести в игру.",
+      "date": "2026-12-20T16:05:07+02:00",
+      "author": "Arnold K",
+      "sourceUrl": "https://goblinpunch.blogspot.com/2014/11/god-hates-orcs.html",
+      "translator": "labprofficuss (имя переводчика в архиве не указано)",
+      "cover": "~assets/covers/goblin-punch-god-hates-orcs.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-324": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Подземелье на краю Вселенной",
+    "author": "Marcus L. Rowland",
+    "translator": "drogo_of_athas (публикация перевода)",
+    "sourceUrl": "https://drogo-of-athas.livejournal.com/150008.html",
+    "originalTitle": "The Dungeon at the End of the Universe",
+    "archive": [
+      {
+        "date": "2022-07-25T05:10:31+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/restoran-na-krayu-podzemelya/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Правила космических приключений из White Dwarf № 27. Как остановить вращение корабля, сражаться в невесомости и заклинаниями защитить команду от вакуума.",
+    "tags": [
+      "Перевод",
+      "Marcus L. Rowland",
+      "AD&D и BECMI",
+      "Правила",
+      "Сражение",
+      "Снаряжение",
+      "Заклинания",
+      "Путешествия",
+      "История НРИ"
+    ],
+    "review": {
+      "source": "Библиографию подтвердил обзор White Dwarf № 27 на Penultimate HârnPage. Страница drogo-of-athas и полный английский выпуск недоступны для прямой сверки.",
+      "language": "Архивный русский перевод, английские остатки исправлены. Полного журнального оригинала для сверки нет.",
+      "fidelity": "Сверены по архиву 25 строк модификаторов с двумя примечаниями, 27 цен и 6 заклинаний. Необычный модификатор +2 для большого опыта сохранён.",
+      "proofreading": "Восстановлены знак дальности в дюймах, КЗ, названия классов, монеты и компоненты. Переведено Bolt Cutters.",
+      "recheck": "Отличено продолжение из № 27 от уже опубликованной статьи № 26, добавлена ссылка. Повторно проверены знаки штрафов, пределы урона и периоды вращения.",
+      "format": "Две таблицы с заголовками, списки, шесть разделов заклинаний, удалены ложные HTML-сущности в адресе.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Marcus L. Rowland».",
+      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/the-dungeon-at-the-end-of-the-universe.mdx",
+    "date": "2026-12-20T16:05:17+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Подземелье на краю Вселенной",
+      "description": "ПЕРЕВОД - Правила космических приключений из White Dwarf № 27. Как остановить вращение корабля, сражаться в невесомости и заклинаниями защитить команду от вакуума.",
+      "date": "2026-12-20T16:05:17+02:00",
+      "author": "Marcus L. Rowland",
+      "sourceUrl": "https://drogo-of-athas.livejournal.com/150008.html",
+      "translator": "drogo_of_athas (публикация перевода)"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-325": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Время простоя и владения. Рынки",
+    "author": "Courtney Campbell",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/09/downtimedemesne-5e-rynki",
+    "originalTitle": "On Downtime and Demesnes 5e. Markets",
+    "archive": [
+      {
+        "date": "2022-07-09T00:07:51+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/downtimedemesne-5e-rynki/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как найти покупателя на редкую добычу, определить стартовую цену и решить, когда торговец пойдёт на уступки, а когда прекратит торг.",
+    "tags": [
+      "Перевод",
+      "Courtney Campbell",
+      "D&D 5e",
+      "Экономика",
+      "Торговля и ремесло",
+      "Деньги и цены",
+      "Простой",
+      "Реакции и переговоры",
+      "Игровые процедуры"
+    ],
+    "review": {
+      "source": "Автор и состав книги сверены с оглавлением «Время простоя и владения» из архива и титульным листом «Заходи та власність» (с. 2). Сверено по записи блога и с. 104–106 украинской версии. Цены в скобках сохранены по русскому тексту.",
+      "language": "Вычитан архивный русский перевод. Сверка по русскому архиву и доступным фрагментам украинского издания. Полного английского подлинника в проекте нет.",
+      "fidelity": "Сопоставлены плата, срок поиска, предложения в 50, 100 и 150%, пять градаций редкости и расходуемые вещи.",
+      "proofreading": "Устранены «пластинчатая почта», ошибка в Харизме и двусмысленность между торгом за столом и таблицей.",
+      "recheck": "Пересчитаны 200 / 2,5 и 200 × 2,5. На с. 105 подтверждены ≤5 и 16–25. Для 25 осталось пересечение, оговорённое в тексте.",
+      "format": "Три вопроса и три ценовых диапазона оформлены списками, реакции торговца — таблицей.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Courtney Campbell».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/downtime-and-demesnes-5e-markets.mdx",
+    "date": "2026-12-20T16:05:26+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Время простоя и владения. Рынки",
+      "description": "ПЕРЕВОД - Как найти покупателя на редкую добычу, определить стартовую цену и решить, когда торговец пойдёт на уступки, а когда прекратит торг.",
+      "date": "2026-12-20T16:05:26+02:00",
+      "author": "Courtney Campbell",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/09/downtimedemesne-5e-rynki",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-326": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Время простоя и владения. Товары на базаре",
+    "author": "Courtney Campbell",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-7",
+    "originalTitle": "On Downtime and Demesnes 5e. Random Items for Sale at a Bazaar",
+    "archive": [
+      {
+        "date": "2022-07-09T00:33:09+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-7/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Две таблицы к100 для прогулки по базару, от уличной еды до дрессированных чудовищ и проклятой куклы.",
+    "tags": [
+      "Перевод",
+      "Courtney Campbell",
+      "D&D 5e",
+      "Простой",
+      "Случайные таблицы",
+      "Экономика",
+      "Торговля и ремесло",
+      "Деньги и цены",
+      "Снаряжение",
+      "Магические предметы"
+    ],
+    "review": {
+      "source": "Автор и состав книги сверены с оглавлением «Время простоя и владения» из архива и титульным листом «Заходи та власність» (с. 2). Регистры базара сопоставлены с соседней главой о рынках и украинской версией. Для масок, стрел, шакалов и клыков номинал в архиве неясен, оставлены монеты без уточнения.",
+      "language": "Вычитан архивный русский перевод. Сверка по русскому архиву и доступным фрагментам украинского издания. Полного английского подлинника в проекте нет.",
+      "fidelity": "Проверены 86 товаров, переход 87–100, сотня диковин и три несчастья. Разведены единицы веса, времени и монеты.",
+      "proofreading": "Исправлены кальки в мастях, названиях шкур, предметов и ингредиентов, согласование, кости и спасброски.",
+      "recheck": "Сверены 13 сроков приручения, −2 к инициативе и правила снятия проклятия.",
+      "format": "Два списка с отдельной инструкцией к100 и раздел о кукле. В тексте изображений нет.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "10 по справочнику с авторским тегом «Courtney Campbell».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/downtime-and-demesnes-5e-bazaar.mdx",
+    "date": "2026-12-20T16:05:36+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Время простоя и владения. Товары на базаре",
+      "description": "ПЕРЕВОД - Две таблицы к100 для прогулки по базару, от уличной еды до дрессированных чудовищ и проклятой куклы.",
+      "date": "2026-12-20T16:05:36+02:00",
+      "author": "Courtney Campbell",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-7",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-327": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Время простоя и владения. Бои на арене",
+    "author": "Courtney Campbell",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-8",
+    "originalTitle": "On Downtime and Demesnes 5e. Arena Fights",
+    "archive": [
+      {
+        "date": "2022-07-09T00:44:22+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-8/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как провести гладиаторский поединок за три проверки, завоевать толпу и выбрать одного из восьми необычных соперников.",
+    "tags": [
+      "Перевод",
+      "Courtney Campbell",
+      "D&D 5e",
+      "Простой",
+      "Сражение",
+      "Столкновения",
+      "Проверки и сложность",
+      "Награды и опыт",
+      "Сюжетные зацепки"
+    ],
+    "review": {
+      "source": "Автор и состав книги сверены с оглавлением «Время простоя и владения» из архива и титульным листом «Заходи та власність» (с. 2). Сверены правила и восемь сцен с изданием «Заходи та власність», с. 63–65.",
+      "language": "Вычитан архивный русский перевод. Сверка по русскому архиву и доступным фрагментам украинского издания. Полного английского подлинника в проекте нет.",
+      "fidelity": "Уточнены приз, разница уровней, опыт за нескольких бойцов, три проверки и условие двух успехов.",
+      "proofreading": "Разделены механики расположения толпы и идеи для боёв. Восстановлены субъект действия в сцене с принцессой и Кость Хитов.",
+      "recheck": "Проверены Сл 20, дополнительный урон 4, бросок инициативы не добавлялся, бонус 1/3 значения Харизмы.",
+      "format": "Вместо оборванной нумерации — восемь пунктов и отдельный список проверок.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Courtney Campbell».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/downtime-and-demesnes-5e-arena-fights.mdx",
+    "date": "2026-12-20T17:16:22+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Время простоя и владения. Бои на арене",
+      "description": "ПЕРЕВОД - Как провести гладиаторский поединок за три проверки, завоевать толпу и выбрать одного из восьми необычных соперников.",
+      "date": "2026-12-20T17:16:22+02:00",
+      "author": "Courtney Campbell",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-8",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-328": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Время простоя и владения. Сто несносных крестьян",
+    "author": "Courtney Campbell",
+    "translator": "Redrick (обновлённый перевод), переводчик архивной версии не указан",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2",
+    "originalTitle": "On Downtime and Demesnes 5e. 100 Obnoxious Peasants",
+    "archive": [
+      {
+        "date": "2021-08-11T13:18:31+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2/"
+      },
+      {
+        "date": "2021-08-11T13:18:31+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2-2/"
+      },
+      {
+        "date": "2021-08-11T13:18:31+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2-2-2/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Сто жителей, которым есть дело до героев. Выберите знакомого для отряда или бросьте к100, чтобы узнать, кто увяжется за ним на этот раз.",
+    "tags": [
+      "Перевод",
+      "Courtney Campbell",
+      "D&D 5e",
+      "НИП",
+      "Случайные таблицы",
+      "Сюжетные зацепки",
+      "Поселения",
+      "Импровизация",
+      "Социальные взаимодействия"
+    ],
+    "review": {
+      "source": "Автор и состав книги сверены с оглавлением «Время простоя и владения» из архива и титульным листом «Заходи та власність» (с. 2). Сверены архив, приложения и прежний перевод Redrick из истории проекта (родитель 26a300ed). Использованы вычитанные фрагменты обоих русских переводов. Имя автора первого перевода отдельно не подтверждено.",
+      "language": "Вычитан архивный русский перевод. Сверка по русскому архиву и доступным фрагментам украинского издания. Полного английского подлинника в проекте нет.",
+      "fidelity": "Сверены все сто номеров, включая три варианта с к4, короткий п. 79, шансы п. 88 и размер оплаты п. 96.",
+      "proofreading": "Исправлены профессии, фамильяры, доспехи, термины существ, ложные друзья переводчика и мотивация НИП.",
+      "recheck": "Проверена связь 42–44 и номер 100 с домовым, исправлены 62 и 87.",
+      "format": "Группы по десяткам с номерами, приложения переданы для отдельной локализации.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Восстановлены и проверены по Git — public/files/downloads/downtime-and-demesnes-100-peasants.docx, public/files/downloads/downtime-and-demesnes-100-peasants.pdf. ",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Courtney Campbell».",
+      "links": "Сверено адресов по реестрам — 4. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/downtime-and-demesnes-5e-100-peasants.mdx",
+    "date": "2026-12-20T17:16:55+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Время простоя и владения. Сто несносных крестьян",
+      "description": "ПЕРЕВОД - Сто жителей, которым есть дело до героев. Выберите знакомого для отряда или бросьте к100, чтобы узнать, кто увяжется за ним на этот раз.",
+      "date": "2026-12-20T17:16:55+02:00",
+      "author": "Courtney Campbell",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2",
+      "translator": "Redrick (обновлённый перевод), переводчик архивной версии не указан"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
+  },
+  "WP-329": {
+    "state": "working"
+  },
+  "WP-330": {
+    "state": "pending"
+  },
+  "WP-331": {
+    "state": "pending"
+  },
+  "WP-332": {
+    "state": "pending"
+  },
+  "WP-333": {
+    "state": "pending"
+  },
+  "WP-334": {
+    "state": "pending"
+  },
+  "WP-335": {
+    "state": "pending"
+  },
+  "WP-336": {
+    "state": "pending"
+  },
+  "WP-337": {
+    "state": "pending"
+  },
+  "WP-338": {
+    "state": "pending"
+  },
+  "WP-339": {
+    "state": "pending"
+  },
+  "WP-340": {
+    "state": "pending"
+  },
+  "WP-341": {
+    "state": "pending"
+  },
+  "WP-342": {
+    "state": "pending"
+  },
+  "WP-343": {
+    "state": "pending"
+  },
+  "WP-344": {
+    "state": "pending"
+  },
+  "WP-345": {
+    "state": "pending"
+  },
+  "WP-346": {
+    "state": "pending"
+  },
+  "WP-347": {
+    "state": "pending"
+  },
+  "WP-348": {
+    "state": "pending"
+  },
+  "WP-349": {
+    "state": "pending"
+  },
+  "WP-350": {
+    "state": "pending"
+  },
+  "WP-351": {
+    "state": "pending"
+  },
+  "WP-352": {
+    "state": "pending"
+  },
+  "WP-353": {
+    "state": "pending"
+  },
+  "WP-354": {
+    "state": "pending"
+  },
+  "WP-355": {
+    "state": "pending"
+  },
+  "WP-356": {
+    "state": "pending"
+  },
+  "WP-357": {
+    "state": "pending"
+  },
+  "WP-358": {
+    "state": "pending"
+  },
+  "WP-359": {
+    "state": "pending"
+  },
+  "WP-360": {
+    "state": "pending"
+  }
+}

@@ -1900,6 +1900,14 @@
 
 - `src/content/posts/translations/alexandrian-nomenclature-dnd-editions.mdx`
 
+## <http://www.acq-inc.com>
+
+- `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
+
+## <http://www.acq-inc.com/cteam/video/2>
+
+- `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
+
 ## <http://www.adventuregamespubs.com>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
@@ -4238,6 +4246,10 @@
 
 - `src/content/posts/translations/acoup-iron-1-mining.mdx`
 
+## <https://amzn.to/2AAyMYa>
+
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+
 ## <https://amzn.to/2BPbDmp>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -4274,6 +4286,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://amzn.to/2kypIQq>
+
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+
 ## <https://amzn.to/2n2IqRh>
 
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
@@ -4302,6 +4318,10 @@
 ## <https://amzn.to/30dSXvG>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://amzn.to/31Fh1DY>
+
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
 
 ## <https://amzn.to/38N5KYv>
 
@@ -4849,6 +4869,10 @@
 
 - `src/content/posts/translations/critical-hits-architect-dm-structural-dungeon-design.mdx`
 
+## <https://critrole.com>
+
+- `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
+
 ## <https://cropwatch.unl.edu/determining-seeding-rate-your-winter-wheat>
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
@@ -4888,6 +4912,10 @@
 ## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/04/adventuring-charter.pdf>
 
 - `src/content/posts/forgotten-realms/cormyr-moon-dogs-adventuring-charter.mdx`
+
+## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/d09fd0b5d180d0b5d0b2d0bed0b4-downtime-and-demesne-d187d0b0d181d182d18c-2-100-d091d0bbd0b0d0b3d0bed180d0bed0b4d0bdd18bd185-d0bfd0bed0bad180d0bed0b2d0b8d182d0b5d0bbd0b5d0b9.pdf>
+
+- `src/content/posts/translations/downtime-and-demesnes-5e-100-noble-patrons.mdx`
 
 ## <https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/176199-sample.pdf>
 
@@ -5543,9 +5571,17 @@
 
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
 
+## <https://dungeonsanddragons.ru/sword-coast-adventurers-guide>
+
+- `src/content/posts/translations/alexandrian-avernus-rumors-of-elturel.mdx`
+
 ## <https://dysonlogos.blog/2016/08/05/the-grand-library-of-coruvon>
 
 - `src/content/posts/translations/alexandrian-visualizing-combat.mdx`
+
+## <https://dysonlogos.blog/maps>
+
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
 
 ## <https://earthsky.org/space/what-is-a-dyson-sphere>
 
@@ -6397,6 +6433,10 @@
 
 - `src/content/posts/translations/gnomestew-7-tips-better-ttrpg-player.mdx`
 
+## <https://goblinpunch.blogspot.com/2014/11/an-orcish-prayer.html>
+
+- `src/content/posts/translations/goblin-punch-god-hates-orcs.mdx`
+
 ## <https://goblinpunch.blogspot.com/2016/03/1d135-osr-style-challenges.html>
 
 - `src/content/posts/translations/goblinpunch-a-comprehensive-guide-to-secret-doors.mdx`
@@ -6540,6 +6580,10 @@
 ## <https://indigogames.ru/product/fate-core-pdf>
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
+## <https://inkscape.org>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
 
 ## <https://inkwellideas.com/free-tools/random-city-map-generator>
 
@@ -6731,6 +6775,10 @@
 ## <https://ludusludorum.com/wp-content/uploads/2014/10/Mistmill-A-Town.pdf>
 
 - `src/content/posts/translations/ludusludorum-village-of-mistmill.mdx`
+
+## <https://lukegearing.blot.im>
+
+- `src/content/posts/translations/luke-gearing-running-a-game.mdx`
 
 ## <https://lukegearing.blot.im/reputation-tables>
 
@@ -7644,6 +7692,7 @@
 
 ## <https://slyflourish.com/lazydmsworkbook>
 
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/lazydmsworkbook/index.html>
@@ -7698,6 +7747,7 @@
 
 ## <https://slyflourish.com/returnofthelazydm/index.html>
 
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
@@ -7717,10 +7767,6 @@
 ## <https://slyflourish.com/running_curse_of_strahd.html>
 
 - `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
-
-## <https://slyflourish.com/running_downtime_sessions.html>
-
-- `src/content/posts/translations/alphastream-downtime-4.mdx`
 
 ## <https://slyflourish.com/running_rise_of_tiamat.html>
 
@@ -8217,6 +8263,10 @@
 
 - `src/content/posts/translations/gary-gygax-founding-greyhawk.mdx`
 
+## <https://stuartzaq.blot.im/%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B3%D1%80%D1%8B>
+
+- `src/content/posts/translations/luke-gearing-running-a-game.mdx`
+
 ## <https://support.drivethrurpg.com/hc/en-us/articles/360038227712-GUMSHOE-Community-Content-Guidelines>
 
 - `src/content/posts/translations/pelgrane-see-page-xx-designing-your-own-gumshoe-one-2-one-scenarios.mdx`
@@ -8321,6 +8371,7 @@
 
 ## <https://thealexandrian.net/about>
 
+- `src/content/posts/translations/alexandrian-dragons-equal-dungeons.mdx`
 - `src/content/posts/translations/alexandrian-playtesting-4th-edition.mdx`
 
 ## <https://thealexandrian.net/about/bibliography>
@@ -9624,23 +9675,7 @@
 - `src/content/posts/translations/alexandrian-calling-in-the-big-guns.mdx`
 - `src/content/posts/translations/alexandrian-dragon-heist-remix-part-1-villains.mdx`
 
-## <https://thealexandrian.net/wordpress/44167/roleplaying-games/avernus-rumors-of-elturel>
-
-- `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-
 ## <https://thealexandrian.net/wordpress/44190/roleplaying-games/corpsedamp-zombie>
-
-- `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-
-## <https://thealexandrian.net/wordpress/44221/roleplaying-games/remixing-avernus-part-1-the-beginning>
-
-- `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-
-## <https://thealexandrian.net/wordpress/44249/roleplaying-games/remixing-avernus-part-2-character-creation>
-
-- `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
-
-## <https://thealexandrian.net/wordpress/44253/roleplaying-games/remixing-avernus-part-2b-elfsong-tavern>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
@@ -9711,6 +9746,7 @@
 
 ## <https://thealexandrian.net/wordpress/44615/roleplaying-games/remixing-avernus-part-4b-the-road-to-avernus>
 
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
 - `src/content/posts/translations/alexandrian-remixing-avernus.mdx`
 
 ## <https://thealexandrian.net/wordpress/44646/roleplaying-games/remixing-avernus-part-4c-at-the-threshold-of-hell>
@@ -12221,6 +12257,10 @@
 
 - `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 
+## <https://twitter.com/SlyFlourish/status/1161823934968401921>
+
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+
 ## <https://twitter.com/Styro_Vgc>
 
 - `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
@@ -12240,6 +12280,10 @@
 ## <https://twitter.com/alyssavisscher>
 
 - `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
+
+## <https://twitter.com/danhopea/status/1066120571124092928>
+
+- `src/content/posts/translations/alexandrian-dragons-equal-dungeons.mdx`
 
 ## <https://twitter.com/hexcrawl/status/1309700143567056896>
 
@@ -12374,6 +12418,14 @@
 
 - `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-fenteziinaya-pesochnica-za-pyat-prostyh-shagov>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-fenteziinaya-pesochnica-za-pyat-prostyh-shagov-1-sdelaite-ka>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-igrat-po-pravilam-v-pesochnice>
 
 - `src/content/posts/translations/playing-nicely-in-the-sandbox.mdx`
@@ -12398,6 +12450,10 @@
 
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-kogda-fanat-igrovyh-strimov-prihodit-za-vash-stol>
+
+- `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-kogda-vy-ne-gotovy-vodit>
 
 - `src/content/posts/translations/gnome-stew-when-youre-not-feeling-it.mdx`
@@ -12421,6 +12477,10 @@
 ## <https://vk.com/@dungeonsandsuffering-miry-dizaina-staraya-shkola-v-rolevyh-i-inyh-igrah-chasti-2>
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-mysl-dnya-drakony-podzemelya>
+
+- `src/content/posts/translations/alexandrian-dragons-equal-dungeons.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-mysl-dnya-evoluciya-nulevoi-sessii>
 
@@ -12473,6 +12533,22 @@
 ## <https://vk.com/@georgegolovanov-sistema-imeet-znachenie>
 
 - `src/content/posts/translations/a-simulationist-manifesto.mdx`
+
+## <https://vk.com/@herebedragonspenza-remiks-avernusa-chast-2-sozdanie-personazha>
+
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
+
+## <https://vk.com/@herebedragonspenza-remiks-avernusa-glava-1-nachalo>
+
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-1-the-beginning.mdx`
+
+## <https://vk.com/@herebedragonspenza-remiks-avernusa-sluhi-ob-elturele>
+
+- `src/content/posts/translations/alexandrian-avernus-rumors-of-elturel.mdx`
+
+## <https://vk.com/@labprofficuss-bogi-nenavidyat-orkov>
+
+- `src/content/posts/translations/goblin-punch-god-hates-orcs.mdx`
 
 ## <https://vk.com/@noroleplaying-mosch-slova-net>
 
@@ -12779,6 +12855,11 @@
 
 - `src/content/posts/translations/alphastream-downtime-5.mdx`
 
+## <https://worldographer.com>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx`
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
 ## <https://wp.me/p7jgaA-F1>
 
 - `src/content/posts/articles/how-to-write-an-adventure-6.mdx`
@@ -12909,6 +12990,7 @@
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
 - `src/content/posts/translations/nastier-specials.mdx`
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
 
 ## <https://www.amazon.com/dp/0786965614>
 
@@ -12917,6 +12999,7 @@
 ## <https://www.amazon.com/dp/0786965622>
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+- `src/content/posts/translations/shea-running-downtime-sessions.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
 
 ## <https://www.amazon.com/dp/0975888943>
@@ -12934,6 +13017,10 @@
 ## <https://www.amazon.com/dp/190898340X>
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
+## <https://www.amazon.com/dp/B07VF7NQZJ>
+
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
 
 ## <https://www.amazon.com/exec/obidos/ASIN/0312862075/digitalcomics>
 
@@ -13192,6 +13279,10 @@
 
 - `src/content/posts/translations/prismatic-wasteland-secret-to-realism-in-games.mdx`
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <https://www.beadleandgrimms.com/store-swag/lulu-plushy>
+
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
 
 ## <https://www.belloflostsouls.net/2023/01/dd-matt-mercers-five-best-player-tips.html>
 
@@ -13674,6 +13765,10 @@
 
 - `src/content/posts/translations/ludus-population-engine.mdx`
 
+## <https://www.dmsguild.com/browse.php?author=Eugene%20Mokeiev>
+
+- `src/content/posts/translations/mokeiev-random-encounters.mdx`
+
 ## <https://www.dmsguild.com/en/product/16865/monstrous-manual-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-rpgnet-review-legions-of-hell.mdx`
@@ -13948,6 +14043,10 @@
 ## <https://www.dmsguild.com/product/28797/Red-Hand-of-Doom-3e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-5e-waging-war.mdx`
+
+## <https://www.dmsguild.com/product/290286/Lulus-Guide-to-Hollyphants>
+
+- `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
 
 ## <https://www.dmsguild.com/product/309926/Trinkets-of-Baldurs-Gate?affiliate_id=3014>
 
@@ -15292,6 +15391,10 @@
 
 - `src/content/posts/translations/angrygm-whats-really-in-a-campaign.mdx`
 
+## <https://www.gimp.org>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
 ## <https://www.gmbinder.com/share/-M5vnhK3iRLjM-hplMmK>
 
 - `src/content/posts/translations/dumpstat-exploration-homebrew-rules-for-travel.mdx`
@@ -15540,6 +15643,21 @@
 
 - `src/content/posts/translations/total-generalship-part-ii-commands.mdx`
 
+## <https://www.mysticbull.com/post/a-fantasy-sandbox-in-five-easy-steps-2-build-some-tables>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx`
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
+## <https://www.mysticbull.com/post/fantasy-sandbox-in-5-easy-steps-4-the-town-system>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx`
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
+## <https://www.mysticbull.com/post/fantasy-sandbox-in-five-easy-steps-3-sites-are-where-the-action-is>
+
+- `src/content/posts/translations/wolfe-fantasy-sandbox-five-easy-steps.mdx`
+- `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
 ## <https://www.nationalgeographic.com/science/article/140927-largest-cave-china-exploration-science>
 
 - `src/content/posts/translations/ludusludorum-low-prep-2-tarterian-highway.mdx`
@@ -15752,6 +15870,10 @@
 ## <https://www.pbs.org/program/irena-sendler>
 
 - `src/content/posts/translations/ludus-population-engine.mdx`
+
+## <https://www.penultimateharn.com/from-the-archives-white-dwarf-27>
+
+- `src/content/posts/translations/the-dungeon-at-the-end-of-the-universe.mdx`
 
 ## <https://www.persee.fr/doc/reg_0035-2039_1913_num_26_117_6726>
 

@@ -1,0 +1,2293 @@
+{
+  "selectionOnly": true,
+  "previous": "tasks/wordpress-transfer-4/queue.json",
+  "items": [
+    {
+      "id": "WP-301",
+      "title": "[Перевод] Проведение игры",
+      "suggestedTitle": "Как проводить игру. Советы Люка Гиринга",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3981,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b8%d0%b3%d1%80%d1%8b/",
+        "date": "2022-07-03T15:54:51+03:00",
+        "sha256": "96c85e5f4f01227be0c224c77b3d34514f2a5429bd85d7715ac9ea82dd927255"
+      },
+      "alternates": [],
+      "note": "От подготовки до решений за столом. Сверить четыре списка, повтор авторского совета о сюжете и имя переводчика по публикации Stuart Zaq.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-302",
+      "title": "[Кросспост] Правило Пяти Предложений",
+      "suggestedTitle": "Правило пяти предложений",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 2,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3939,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%ba%d1%80%d0%be%d1%81%d1%81%d0%bf%d0%be%d1%81%d1%82-%d0%bf%d1%80%d0%b0%d0%b2%d0%b8%d0%bb%d0%be-%d0%bf%d1%8f%d1%82%d0%b8-%d0%bf%d1%80%d0%b5%d0%b4%d0%bb%d0%be%d0%b6%d0%b5%d0%bd%d0%b8%d0%b9/",
+        "date": "2022-07-03T05:31:30+03:00",
+        "sha256": "01ab7bb73a28a1d5cc5da6eca7a8aa36621dcc3cd1deb5ec9d1f111afac148dc"
+      },
+      "alternates": [],
+      "note": "Короткий приём для описания места, сцены и персонажа. Сопоставить пример с дубом и рекламный плакат с текстом. Перевести надпись на плакате.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0231_1.jpg",
+          "gitBlob": "a53d074b8647ffc4b804efcf0734576836698906",
+          "gitPath": "public/images/070322_0231_1.jpg",
+          "width": 837,
+          "height": 485,
+          "format": "jpeg",
+          "sha256": "8a526c706d082e66a83b2d7c91aee854c15a4c975404891f139e18e857f4161a"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0231_2.png",
+          "gitBlob": "2009fc9dd0be6a52604a76215e490e1276b0432b",
+          "gitPath": "public/images/070322_0231_2.png",
+          "width": 864,
+          "height": 488,
+          "format": "png",
+          "sha256": "f5545eca10ba06046330b1e60647efac7fde15eb6a88b85fd6c947647d4dfab7"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-303",
+      "title": "Фэнтезийная «песочница» за пять простых шагов",
+      "suggestedTitle": "Фэнтезийная песочница за пять простых шагов",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3942,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d1%84%d1%8d%d0%bd%d1%82%d0%b5%d0%b7%d0%b8%d0%b9%d0%bd%d0%b0%d1%8f-%d0%bf%d0%b5%d1%81%d0%be%d1%87%d0%bd%d0%b8%d1%86%d0%b0-%d0%b7%d0%b0-%d0%bf%d1%8f%d1%82%d1%8c-%d0%bf%d1%80%d0%be%d1%81/",
+        "date": "2022-07-03T05:46:19+03:00",
+        "sha256": "c18bc5163a386d8bf68c11059d85d7c294c0497c9f4fddda374d254d1d48bcf5"
+      },
+      "alternates": [],
+      "note": "Пол Вулф показывает, с чего начать кампанию. Сохранить последовательность пяти шагов и дать переход к разбору карты.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0248_1.png",
+          "gitBlob": "810851376a4b363b02164bd55f694d791ee3741e",
+          "gitPath": "public/images/070322_0248_1.png",
+          "width": 592,
+          "height": 370,
+          "format": "png",
+          "sha256": "866adfd79cbe5e41fb161e2a31575102cfba99a19c70f51f7e6b5a4a682ee346"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-304",
+      "title": "Фэнтезийная «песочница» за пять простых шагов #1: Сделайте карту",
+      "suggestedTitle": "Песочница за пять шагов. Шаг 1. Нарисуйте карту",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3944,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d1%84%d1%8d%d0%bd%d1%82%d0%b5%d0%b7%d0%b8%d0%b9%d0%bd%d0%b0%d1%8f-%d0%bf%d0%b5%d1%81%d0%be%d1%87%d0%bd%d0%b8%d1%86%d0%b0-%d0%b7%d0%b0-%d0%bf%d1%8f%d1%82%d1%8c-%d0%bf%d1%80%d0%be%d1%81-2/",
+        "date": "2022-07-03T05:51:37+03:00",
+        "sha256": "89b42ba720e80d89274e65a087eaa85905e85f943ba7b9c3e69319425ae2c7a7"
+      },
+      "alternates": [],
+      "note": "От гексов к конкретным местам для игры. Сверить масштаб, последовательность трёх схем, подписи и ссылку на введение. Не придумывать ссылки на остальные шаги.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0250_1.png",
+          "gitBlob": "d243f2c7118ef183e8d68f3eceecf152bf99d594",
+          "gitPath": "public/images/070322_0250_1.png",
+          "width": 740,
+          "height": 871,
+          "format": "png",
+          "sha256": "9f615b78b6b9d72918844fb7025ef30a0d05064726b8d3136f21d10b912b7806"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0250_2.png",
+          "gitBlob": "1c0233cdf8a0c838812cf0165f3e56ff24e3c336",
+          "gitPath": "public/images/070322_0250_2.png",
+          "width": 740,
+          "height": 614,
+          "format": "png",
+          "sha256": "028644b6793ae91d4e91e0fcfec36cb1f51c8801233a5480934724283f9ac66a"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_0250_3.png",
+          "gitBlob": "12340ddfab79a17f4baddad0b5900b9e48781960",
+          "gitPath": "public/images/070322_0250_3.png",
+          "width": 740,
+          "height": 458,
+          "format": "png",
+          "sha256": "659d91c9f30afd6a000e698f46e0f46a7743daca5ff9f558055b7475cdb30182"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-305",
+      "title": "Перевод – Время простоя и владения для пятой редакции, ч.31 — Идеи для проведения «песочницы»",
+      "suggestedTitle": "Сто идей для песочницы",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4219,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/21/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-idei-dlya-provedeniya-pesochniczy/",
+        "date": "2022-07-21T20:48:02+03:00",
+        "sha256": "e9e2f115c08af6c6cba66f1508f30d84dd80e094edc41c0c6407d79b3712b88f"
+      },
+      "alternates": [],
+      "note": "Готовые события для оживления региона из Downtime & Demesnes. Проверить все 100 пунктов, порядок, названия существ и обе подписи переводчиков.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-306",
+      "title": "Проведение сессий с простоем",
+      "suggestedTitle": "Как провести игровую встречу, посвящённую простою",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4081,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5%d0%bd%d0%b8%d0%b5-%d1%81%d0%b5%d1%81%d1%81%d0%b8%d0%b9-%d1%81-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d0%b5%d0%bc/",
+        "date": "2022-07-08T07:30:11+03:00",
+        "sha256": "68aba6e7d2a67315e180d678084c545abf142b1d0de12ea216c59d376d95e80e"
+      },
+      "alternates": [],
+      "note": "Майк Ши предлагает заранее договориться о планах героев и разыграть короткие сцены. Архивный черновик полностью сверить с running_downtime_sessions.html, восстановить пять списков.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-307",
+      "title": "Когда фанат игровых стримов приходит за ваш стол",
+      "suggestedTitle": "Когда поклонник игровых стримов приходит за ваш стол",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2157,
+        "url": "https://adventurersleague.wordpress.com/2018/11/25/%d0%ba%d0%be%d0%b3%d0%b4%d0%b0-%d1%84%d0%b0%d0%bd%d0%b0%d1%82-%d0%b8%d0%b3%d1%80%d0%be%d0%b2%d1%8b%d1%85-%d1%81%d1%82%d1%80%d0%b8%d0%bc%d0%be%d0%b2-%d0%bf%d1%80%d0%b8%d1%85%d0%be%d0%b4%d0%b8%d1%82/",
+        "date": "2018-11-25T01:41:53+02:00",
+        "sha256": "47393d27e29219029d00dc369fcbb6f4758ffec96b542dcfe6e56b49a58c9360"
+      },
+      "alternates": [],
+      "note": "Как договориться об ожиданиях от домашней игры. Разделить примеры Critical Role и Acquisitions Incorporated, текст Джона Карни и примечание переводчика.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-308",
+      "title": "Кросспост — Випадкові зустрічі: як використовувати?",
+      "suggestedTitle": "Как использовать случайные встречи",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "uk",
+      "categoryHint": "translations",
+      "imagesHint": 1,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4347,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/krosspost-vipadkovi-zustrichi-yak-vikoristovuvati/",
+        "date": "2022-07-18T02:52:29+03:00",
+        "sha256": "9652b099f12f5d23134201babd8e90848f77ec1e3c5883c8847a9be6aa24eb5b"
+      },
+      "alternates": [],
+      "note": "Боевые, социальные и исследовательские встречи как источник решений. Перевести с украинского статью Євгена Мокеєва и английский эпиграф. Проверить четыре списка и иллюстрацию.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071722_2352_1.png",
+          "gitBlob": "7ccbd7ae5233cbc0b98ce83a683c1c999094c2ff",
+          "gitPath": "public/images/071722_2352_1.png",
+          "width": 497,
+          "height": 262,
+          "format": "png",
+          "sha256": "d157b5affdd130225000536a06a5e471c84ccaed1ce8a8d65e5b3106b56a95fe"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-309",
+      "title": "[Кросспост] Посредственный совет: сырная атака",
+      "suggestedTitle": "Сырная атака. Как добавить в сражение неожиданное условие",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 4,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3910,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/22/%d0%9a%d1%80%d0%be%d1%81%d1%81%d0%bf%d0%be%d1%81%d1%82-%d0%9f%d0%be%d1%81%d1%80%d0%b5%d0%b4%d1%81%d1%82%d0%b2%d0%b5%d0%bd%d0%bd%d1%8b%d0%b9-%d1%81%d0%be%d0%b2%d0%b5%d1%82-%d1%81%d1%8b%d1%80/",
+        "date": "2022-06-22T17:54:48+03:00",
+        "sha256": "b137a23e457ac85158dff6ddf0c2848accd84f3a832f8288db7e1716ffe876bc"
+      },
+      "alternates": [],
+      "note": "Подробный пример с безумным сыроваром. Сохранить переход от замысла к подготовке и игре, проверить четыре иллюстрации и подпись Мыколы Г.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://telegra.ph/file/aaf02ed96ff01be490be7.jpg",
+          "gitBlob": "27d0585bf5ab5bd7e32da8750caf8ad5305da129",
+          "gitPath": "public/images/aaf02ed96ff01be490be7.jpg",
+          "width": 650,
+          "height": 400,
+          "format": "jpeg",
+          "sha256": "113225cb113aea98780977186023331b28a8b02e317b7a52d39e8070dbcd2f9a"
+        },
+        {
+          "order": 2,
+          "url": "https://telegra.ph/file/4f318e4e143f333c33bbe.png",
+          "gitBlob": "fe1c93d6ca63539a7eaf08ef1ab418da659c1f41",
+          "gitPath": "public/images/4f318e4e143f333c33bbe.png",
+          "width": 768,
+          "height": 512,
+          "format": "png",
+          "sha256": "ee633b68ae79cd266333fe9b920e00e221a25773aeded1b5044edda36efc0164"
+        },
+        {
+          "order": 3,
+          "url": "https://telegra.ph/file/11abdd23c9616825c12c2.jpg",
+          "gitBlob": "fae39ced3eba730edbc2b1d5004012ba8cbdf763",
+          "gitPath": "public/images/11abdd23c9616825c12c2.jpg",
+          "width": 1920,
+          "height": 1357,
+          "format": "jpeg",
+          "sha256": "274350d93b495e9007f61218b5cd770b9a248fa02405d95c1e7696e083d9eabc"
+        },
+        {
+          "order": 4,
+          "url": "https://telegra.ph/file/ff2564fb86f95aa9b8740.png",
+          "gitBlob": "875fdfdc0943aae4eed5831d9124718a88201dcb",
+          "gitPath": "public/images/ff2564fb86f95aa9b8740.png",
+          "width": 1280,
+          "height": 951,
+          "format": "png",
+          "sha256": "d0006b02045a118055aa1c48ba0d25b1ba691f721bb10a66e6c7b35e70dee97f"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-310",
+      "title": "Сто самых обычных компонентов для приготовления зелий и снадобий",
+      "suggestedTitle": "Сто обычных компонентов для зелий и снадобий",
+      "group": "Десять материалов для ближайших игр",
+      "priority": "first",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5633,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/06/sto-samyh-obychnyh-komponentov-dlya-prigotovleniya-zelij-i-snadobij/",
+        "date": "2022-08-06T03:05:57+03:00",
+        "sha256": "2d95b01b8f046c29c8a7edb1695e0564bef860d5aae1fb78b0fc50415af3dfb5"
+      },
+      "alternates": [],
+      "note": "Список для лавки алхимика и выдачи поручений. Восстановить 100 отдельных позиций из маркеров и уточнить, где перевод, а где авторская переработка.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-311",
+      "title": "Ремикс Авернуса — Часть 1: Начало",
+      "suggestedTitle": "Ремикс Авернуса. Часть 1. Начало",
+      "group": "Ремикс Авернуса",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4029,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-chast-1-nachalo/",
+        "date": "2022-07-07T20:31:40+03:00",
+        "sha256": "19dd8ad9b6f293e0d84aaad8b65868b83ac56e152358761f3f4ef554620e5402"
+      },
+      "alternates": [],
+      "note": "Вместо пассивного вступления герои отвечают за караван. Сверить беженцев, ворота и тайну Эльтуреля с частью 1 из оглавления Александриана, запись 44221.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-312",
+      "title": "Ремикс Авернуса — Часть 2: Создание персонажа",
+      "suggestedTitle": "Ремикс Авернуса. Часть 2. Создание персонажей",
+      "group": "Ремикс Авернуса",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4030,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-chast-2-sozdanie-per/",
+        "date": "2022-07-07T20:33:28+03:00",
+        "sha256": "3a3c5d0993d18b16d8d98ec25eae8aac3bb4abbc4047f211bd1ab84eaa30159a"
+      },
+      "alternates": [],
+      "note": "Связать героев с катастрофой и спутниками. Сверить роли Реи, Лулу и Тарины, в том числе варианты персонажей игроков. Оригинал 44249.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-313",
+      "title": "Ремикс Авернуса — Часть 2В: Таверна Эльфийская песня",
+      "suggestedTitle": "Ремикс Авернуса. Часть 2B. Таверна «Эльфийская песнь»",
+      "group": "Ремикс Авернуса",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 3,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4031,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-chast-2v-taverna-el/",
+        "date": "2022-07-07T20:38:35+03:00",
+        "sha256": "74c1134d61934d660df20c08251668215a98a4a21cb6edc8a68343ef0cfa5544"
+      },
+      "alternates": [],
+      "note": "Готовая сцена для расследования. Проверить оба этажа на плане, три изображения, нумерацию комнат, песню и переход к слухам. Оригинал 44253.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1738_1.png",
+          "gitBlob": "a6fb187d6de550f72fd9c2f9e99794f9f49a00eb",
+          "gitPath": "public/images/070722_1738_1.png",
+          "width": 807,
+          "height": 448,
+          "format": "png",
+          "sha256": "572814f9e6f1f880117f9a07dfbc7f284b0deaef6005f5379c1bcb942ae732ae"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1738_2.png",
+          "gitBlob": "1ef386d14ef842b906878bdde2ab78aea3485da6",
+          "gitPath": "public/images/070722_1738_2.png",
+          "width": 646,
+          "height": 329,
+          "format": "png",
+          "sha256": "dea5f379d9e8721f889b3e7f7a5834f5bde4b81ff52db1d5d855842d34c345bc"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1738_3.png",
+          "gitBlob": "a23ec919b93dd173551734f5749bd64909957f78",
+          "gitPath": "public/images/070722_1738_3.png",
+          "width": 646,
+          "height": 282,
+          "format": "png",
+          "sha256": "6688687e52a983bf94fe1b228fe5e6620e0d72a11c79f732a962fa4794190a1f"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-314",
+      "title": "Ремикс Авернуса — Слухи об Эльтуреле",
+      "suggestedTitle": "Ремикс Авернуса. Дополнение. Слухи об Эльтуреле",
+      "group": "Ремикс Авернуса",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4032,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/remiks-avernusa-sluhi-ob-elturele/",
+        "date": "2022-07-07T20:40:17+03:00",
+        "sha256": "1e196210b99e388a638af5cec595c9572a249ba182fd113ced735d88c9d8c656"
+      },
+      "alternates": [],
+      "note": "Двенадцать конкурирующих объяснений катастрофы. Сохранить порядок и степень достоверности каждого слуха, проверить отсылки к таверне и каравану. Оригинал 44167.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-315",
+      "title": "[Кросс-пост] Мулмастер, Город Опасностей",
+      "suggestedTitle": "Мулмастер, Город опасностей",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 2,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 4033,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/07/%d0%ba%d1%80%d0%be%d1%81%d1%81-%d0%bf%d0%be%d1%81%d1%82-%d0%bc%d1%83%d0%bb%d0%bc%d0%b0%d1%81%d1%82%d0%b5%d1%80-%d0%b3%d0%be%d1%80%d0%be%d0%b4-%d0%be%d0%bf%d0%b0%d1%81%d0%bd%d0%be%d1%81%d1%82%d0%b5/",
+        "date": "2022-07-07T20:43:25+03:00",
+        "sha256": "a4fcd46a42e2b567eb3e3dc36ae4522aaba6f332c6e83df9a4fbccc619f59394"
+      },
+      "alternates": [],
+      "note": "Город через интересы жителей и стражи. Сопоставить период с другими статьями о Мулмастере, проверить панораму, карту и легенду.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1742_1.png",
+          "gitBlob": "1605b85e32194357889539f68f670018ba51c5e5",
+          "gitPath": "public/images/070722_1742_1.png",
+          "width": 807,
+          "height": 479,
+          "format": "png",
+          "sha256": "0c4abd1ac11b88ddebb17ca2872fce1c4cdff85034f1cd07fca6e8b3701d5c41"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1742_2.png",
+          "gitBlob": "6a9864dd6a1f017c56da2b58ffc2c39a9d37c6d8",
+          "gitPath": "public/images/070722_1742_2.png",
+          "width": 807,
+          "height": 480,
+          "format": "png",
+          "sha256": "569a4b4789cad5f4155afc0a7ae32785a614473029f6d855d9267c3483f522fd"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-316",
+      "title": "Монеты",
+      "suggestedTitle": "Монеты Фаэруна. Названия и обменные курсы",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "forgotten-realms",
+      "imagesHint": 0,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        30
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5538,
+        "url": "https://cyborgsandmages.wordpress.com/2018/03/13/monety/",
+        "date": "2018-03-13T13:30:49+02:00",
+        "sha256": "ecba1c66ed951295a13dbffbe35eb912118afdd0a0ddeb14048b81d7e5c59f50"
+      },
+      "alternates": [
+        {
+          "file": "reports/wordpress-archive/raw/post-1.json",
+          "id": 833,
+          "url": "https://adventurersleague.wordpress.com/2018/03/13/%d0%bc%d0%be%d0%bd%d0%b5%d1%82%d1%8b/",
+          "date": "2018-03-13T13:30:49+02:00",
+          "sha256": "435d867be9173a861d17dbdecad7c95fd3942cd924b7bd5634c28c427eec7896"
+        }
+      ],
+      "note": "Таблица местных денег для расчётов за столом. Сверить 29 строк данных в двух копиях. Сравнить с «Монетами Забытых Королевств», где речь также идёт о слитках и расписках.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-317",
+      "title": "Имперские Следователи Марванга как фракция",
+      "suggestedTitle": "Имперские следователи Марванга как фракция",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-2.json",
+        "id": 853,
+        "url": "https://cyborgsandmages.wordpress.com/2019/12/07/%d0%b8%d0%bc%d0%bf%d0%b5%d1%80%d1%81%d0%ba%d0%b8%d0%b5-%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d1%82%d0%b5%d0%bb%d0%b8-%d0%bc%d0%b0%d1%80%d0%b2%d0%b0%d0%bd%d0%b3%d0%b0-%d0%ba%d0%b0%d0%ba-%d1%84/",
+        "date": "2019-12-07T02:16:33+02:00",
+        "sha256": "b171b045cabda5d25bfbe030f2f7b5073e00347d23aee831de57d91425d4cbd9"
+      },
+      "alternates": [],
+      "note": "Готовая организация для кампании в Атеро. Сверить пять рангов, цели, способы использования и связь с материалом о рунических технологиях.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-318",
+      "title": "Кому ты служишь? I. Истоки государства, знати и престолонаследия.",
+      "suggestedTitle": "Кому ты служишь? I. Государство, знать и престолонаследие",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3933,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/24/%d0%9a%d0%be%d0%bc%d1%83-%d1%82%d1%8b-%d1%81%d0%bb%d1%83%d0%b6%d0%b8%d1%88%d1%8c-i-%d0%98%d1%81%d1%82%d0%be%d0%ba%d0%b8-%d0%b3%d0%be%d1%81%d1%83%d0%b4%d0%b0%d1%80%d1%81%d1%82%d0%b2%d0%b0-%d0%b7/",
+        "date": "2022-06-24T09:28:41+03:00",
+        "sha256": "f06873d75635ed25a53bc13aadc5c896d1ece54d67232cb0e4f4135302d92d94"
+      },
+      "alternates": [],
+      "note": "Материал для династического конфликта. Сохранить границу между историческими примерами и теориями автора, восстановить иерархию подзаголовков.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-319",
+      "title": "Кому ты служишь? III. Аспекты власти и их сила",
+      "suggestedTitle": "Кому ты служишь? III. Аспекты власти и их сила",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3935,
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/24/%d0%9a%d0%be%d0%bc%d1%83-%d1%82%d1%8b-%d1%81%d0%bb%d1%83%d0%b6%d0%b8%d1%88%d1%8c-iii-%d0%90%d1%81%d0%bf%d0%b5%d0%ba%d1%82%d1%8b-%d0%b2%d0%bb%d0%b0%d1%81%d1%82%d0%b8-%d0%b8-%d0%b8%d1%85-%d1%81%d0%b8/",
+        "date": "2022-06-24T09:35:38+03:00",
+        "sha256": "744fbb781436841af9f245d4eff928f2b23bdbc3dd1d9c2623c54d26068cd009"
+      },
+      "alternates": [],
+      "note": "Как эпоха, культура и масштаб владений меняют власть. Сверить подпись Сенешаля Годерика и нумерацию. Второй части в подборке нет.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-320",
+      "title": "Экономическое обоснование бомжа-убийцы",
+      "suggestedTitle": "Экономика искателей приключений",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4078,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d1%8d%d0%ba%d0%be%d0%bd%d0%be%d0%bc%d0%b8%d1%87%d0%b5%d1%81%d0%ba%d0%be%d0%b5-%d0%be%d0%b1%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b1%d0%be%d0%bc%d0%b6%d0%b0-%d1%83%d0%b1%d0%b8-2/",
+        "date": "2022-07-08T06:02:15+03:00",
+        "sha256": "94bf79fd74868b881746f667d3d2beec74c5c3b6159f7f2464304306481ec8f6"
+      },
+      "alternates": [],
+      "note": "Почему заказчику выгодно нанять независимый отряд. Сохранить юмор заметки Dicelords и сравнение разных источников дохода.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-321",
+      "title": "Поваренная книга мастера: торгаш",
+      "suggestedTitle": "Поваренная книга Мастера. Торгаш",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4079,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/08/%d0%bf%d0%be%d0%b2%d0%b0%d1%80%d0%b5%d0%bd%d0%bd%d0%b0%d1%8f-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b0-%d0%bc%d0%b0%d1%81%d1%82%d0%b5%d1%80%d0%b0-%d1%82%d0%be%d1%80%d0%b3%d0%b0%d1%88-3/",
+        "date": "2022-07-08T06:27:45+03:00",
+        "sha256": "d0cf3a2ebd764dd0cd2966d2a1f5e2b8d789f236d3dde648cfaa2d174b25a43a"
+      },
+      "alternates": [],
+      "note": "Как сделать переговорщика полезным в команде. Сверить функции посредника, связи с заказчиками и авторский вывод о провале переговоров.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-322",
+      "title": "Мысль дня: Драконы = Подземелья",
+      "suggestedTitle": "Мысль дня. Драконы и подземелья",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2176,
+        "url": "https://adventurersleague.wordpress.com/2018/12/09/%d0%bc%d1%8b%d1%81%d0%bb%d1%8c-%d0%b4%d0%bd%d1%8f-%d0%b4%d1%80%d0%b0%d0%ba%d0%be%d0%bd%d1%8b-%d0%bf%d0%be%d0%b4%d0%b7%d0%b5%d0%bc%d0%b5%d0%bb%d1%8c%d1%8f/",
+        "date": "2018-12-09T02:04:56+02:00",
+        "sha256": "7fb86af7ee7d213aa4fd881fbf6f391014506707ac6c72ec7a4ee232d7f81991"
+      },
+      "alternates": [],
+      "note": "Джастин Александер выводит общественный строй из существования чудовищ. Сохранить вопрос читателя и условные допущения про крепости и магию.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-323",
+      "title": "Боги ненавидят орков",
+      "suggestedTitle": "Боги ненавидят орков",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 6,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5822,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/bogi-nenavidyat-orkov/",
+        "date": "2022-08-07T09:41:39+03:00",
+        "sha256": "14b8f3d99474a060b2a5e38fe22b37bf60b8c0ce169a387e60dfb9563d21e303"
+      },
+      "alternates": [],
+      "note": "Представления орков о богах, шрамах и семье дают мотивы для отыгрыша. Проверить источник перевода и шесть иллюстраций. Не выдавать авторскую культуру за канон Фаэруна.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_1.png",
+          "gitBlob": "4f8afc658d449d7ceb85223d263b2b9ce1c5057f",
+          "gitPath": "public/images/080722_0640_1.png",
+          "width": 483,
+          "height": 388,
+          "format": "png",
+          "sha256": "9a68ba6ebde9b3e1066b27dce5353563429c16ba5ab73f5c558bd392a9a44b80"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_2.png",
+          "gitBlob": "0c2f97ed3f3dd17bf705c2cb34a780b48ee9f88d",
+          "gitPath": "public/images/080722_0640_2.png",
+          "width": 483,
+          "height": 483,
+          "format": "png",
+          "sha256": "977f702d4ce0233cb6952123fca9c4846a1f3ba05a61b94d22b70d4aaef7d131"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_3.png",
+          "gitBlob": "e7290aea0d6ddf873538c512bdfd2f1e941c4f61",
+          "gitPath": "public/images/080722_0640_3.png",
+          "width": 483,
+          "height": 270,
+          "format": "png",
+          "sha256": "569637e8230961916499ff1b822a59a151ff652b1b2fe606bca0b04beb664ec7"
+        },
+        {
+          "order": 4,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_4.png",
+          "gitBlob": "af1d48bf24398787f247260d47fd069e6edadfcc",
+          "gitPath": "public/images/080722_0640_4.png",
+          "width": 483,
+          "height": 322,
+          "format": "png",
+          "sha256": "fb6b0e495aaefb527e209c5b09fa6f3de651a97e03f1690774f20bbc8e4e18ca"
+        },
+        {
+          "order": 5,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_5.png",
+          "gitBlob": "f3ba0b85c6873638d7704e98793b863dcb74b0e9",
+          "gitPath": "public/images/080722_0640_5.png",
+          "width": 483,
+          "height": 322,
+          "format": "png",
+          "sha256": "8de938aeb664f272a1198ee06e338a3b694ad2d27d3783277ecb00fd20385241"
+        },
+        {
+          "order": 6,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080722_0640_6.png",
+          "gitBlob": "db32c782b0a62ef72c04c32ff01052e78b8e6612",
+          "gitPath": "public/images/080722_0640_6.png",
+          "width": 483,
+          "height": 258,
+          "format": "png",
+          "sha256": "74a5cb0bf36eeb682d269788d3500e0739689f81d24b31551342b8ad41d4c919"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-324",
+      "title": "Ресторан «На краю Подземелья»",
+      "suggestedTitle": "Подземелье на краю Вселенной",
+      "group": "Мир, фракции и приключения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4922,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/restoran-na-krayu-podzemelya/",
+        "date": "2022-07-25T05:10:31+03:00",
+        "sha256": "5cea008b05af2e9f3b6c31b5670e66cfb401b48bfec3c5cc0429a12e13351bb3"
+      },
+      "alternates": [],
+      "note": "Ранние правила космических приключений из White Dwarf № 27. Восстановить таблицы из абзацев, цены снаряжения и модификаторы невесомости. Различать выпуски 26 и 27.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-325",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), ч.8 —Рынки",
+      "suggestedTitle": "Время простоя и владения. Рынки",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        6
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4201,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/downtimedemesne-5e-rynki/",
+        "date": "2022-07-09T00:07:51+03:00",
+        "sha256": "61af1afb1a6a5d9c1ef7726ffd7292f45688e3680b7a228e599000875b280749"
+      },
+      "alternates": [],
+      "note": "Процедура оценки доступности товара. Сверить шесть строк с шапкой, пределы цен, бартер и переход к броску по товарам.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-326",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), ч.9 —Случайные предметы продаваемые на рынке",
+      "suggestedTitle": "Время простоя и владения. Случайные товары на рынке",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4204,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-7/",
+        "date": "2022-07-09T00:33:09+03:00",
+        "sha256": "ac3cddf894be3f14fd21c31017f253929b1805179373aaf6e93e29eec414164d"
+      },
+      "alternates": [],
+      "note": "Генератор покупок и приключений. Восстановить 86 обычных результатов, переход 87–100 к отдельным 100 необычным и последствия проклятия куклы.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-327",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), ч.10— Бои на арене",
+      "suggestedTitle": "Время простоя и владения. Бои на арене",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4206,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dl-8/",
+        "date": "2022-07-09T00:44:22+03:00",
+        "sha256": "352c61549f47fb5a73a4e4e150377bdcf57d072dbbbe71acec899dcb428cf288"
+      },
+      "alternates": [],
+      "note": "Мини-игра для перерыва между экспедициями. Проверить частоту боёв, расчёт ставки, порядок противников и последнюю запись после семи пронумерованных.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-328",
+      "title": "[Перевод] – Время простоя и владения (для пятой редакции), часть 2 – Сто несносных крестьян",
+      "suggestedTitle": "Время простоя и владения. Сто несносных крестьян",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-4.json",
+        "id": 2787,
+        "url": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2/",
+        "date": "2021-08-11T13:18:31+03:00",
+        "sha256": "76d3da855594403994156f2c13c6494b7dfcfff97ff9d82ea2dd65b3ac9f4a55"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+          "id": 4791,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2-2/",
+          "date": "2021-08-11T13:18:31+03:00",
+          "sha256": "f1b4b5c5f0f3a38f88bbd7a02476032ebf9d2479615468b19b5ace9be6768911"
+        },
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-18.json",
+          "id": 9620,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/11/translate-downtime-and-demesne-part-2-2-2/",
+          "date": "2021-08-11T13:18:31+03:00",
+          "sha256": "7379a1f4df711ad619085c5d5de6b8f0c5f6e4965cb7d4297274a09e5ba2e49d"
+        }
+      ],
+      "note": "Сто готовых знакомых для деревни. Проверить нумерацию 01–100, три архивные версии, вложения Word и PDF, а также старый MDX в истории Git.",
+      "mediaHints": [],
+      "attachmentHints": [
+        {
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/downtime-and-demesne-100-peasants-ru-v1-11082021.docx",
+          "gitBlob": "0cf8eb9d45070e97a96e8b6a1eb629e4bb1c4b0f",
+          "gitPath": "public/files/downloads/downtime-and-demesne-100-peasants-ru-v1-11082021.docx",
+          "sha256": "a9ae15b1276d91ee9563d3fd3068d854de0afbabc88e1c65dc43177cb2672ba7"
+        },
+        {
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/downtime-and-demesne-100-peasants-ru-v1-11082021.pdf",
+          "gitBlob": "e073edb7f1a0a8ea7f8f93d116d0eea2c7f6290b",
+          "gitPath": "public/files/downloads/downtime-and-demesne-100-peasants-ru-v1-11082021.pdf",
+          "sha256": "49ca066a87c8e5a2a741b2200e4b58c4087fe2421bcfd8070a22851e7d073164"
+        }
+      ]
+    },
+    {
+      "id": "WP-329",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), часть 3.1 — Сто благородных дворян",
+      "suggestedTitle": "Время простоя и владения. Сто благородных покровителей",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-4.json",
+        "id": 2801,
+        "url": "https://cyborgsandmages.wordpress.com/2021/08/20/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%b2%d1%80%d0%b5%d0%bc%d1%8f-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d1%8f-%d0%b8-%d0%b2%d0%bb%d0%b0%d0%b4%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%bb-2/",
+        "date": "2021-08-20T19:53:50+03:00",
+        "sha256": "0a9c465a279aefb524e43f247cabc1d7b7e1940d5d1c212732c0bfd5b3a1b6b3"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+          "id": 4789,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/20/perevod-vremya-prostoya-i-vladeniya-dl-2/",
+          "date": "2021-08-20T19:53:50+03:00",
+          "sha256": "0500b1a75edca180a41956cb42e720cd841ec301bc266a0c64e94d96ae4f10a7"
+        },
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+          "id": 9622,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/20/perevod-vremya-prostoya-i-vladeniya-dl-2-2/",
+          "date": "2021-08-20T19:53:50+03:00",
+          "sha256": "8b71d9d960920568fc3282c36368c625600c721563149a2c68ae29c6905ed5e1"
+        },
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-4.json",
+          "id": 2798,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/20/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%b2%d1%80%d0%b5%d0%bc%d1%8f-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d1%8f-%d0%b8-%d0%b2%d0%bb%d0%b0%d0%b4%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%bb/",
+          "date": "2021-08-20T01:43:22+03:00",
+          "sha256": "dd13da6169bc38d478a151cd97a2cd44d191c994c7d0417a460f8894eaa5a1b0"
+        },
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+          "id": 4790,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/20/perevod-vremya-prostoya-i-vladeniya-dl/",
+          "date": "2021-08-20T01:43:22+03:00",
+          "sha256": "84e3756c439482d92649f930bb186ef2642195e702fd69f258f6bfecfae632c0"
+        },
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+          "id": 9621,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/20/perevod-vremya-prostoya-i-vladeniya-dl-10/",
+          "date": "2021-08-20T01:43:22+03:00",
+          "sha256": "e0c160a2646522218216f6f2bf0a8810d83976636f851cfec14fb15cab3668af"
+        }
+      ],
+      "note": "Дворяне с планами и условиями покровительства. Сравнить три полные версии с тремя ранними выборками по десять. Проверить DOCX и PDF и не повторять десятку.",
+      "mediaHints": [],
+      "attachmentHints": [
+        {
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/d09fd0b5d180d0b5d0b2d0bed0b4-downtime-and-demesne-d187d0b0d181d182d18c-2-100-d091d0bbd0b0d0b3d0bed180d0bed0b4d0bdd18bd185-d0bfd0bed0bad180d0bed0b2d0b8d182d0b5d0bbd0b5d0b9.docx",
+          "gitBlob": "ce97ad2a8cd1aa4605aadc71a6a676b4e4d5b6e0",
+          "gitPath": "public/files/downloads/d09fd0b5d180d0b5d0b2d0bed0b4-downtime-and-demesne-d187d0b0d181d182d18c-2-100-d091d0bbd0b0d0b3d0bed180d0bed0b4d0bdd18bd185-d0bfd0bed0bad180d0bed0b2d0b8d182d0b5d0bbd0b5d0b9.docx",
+          "sha256": "d43ca1c94076a23b8cfe4919e746577948579a67ec179e9946e4016858b1e34f"
+        },
+        {
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/08/d09fd0b5d180d0b5d0b2d0bed0b4-downtime-and-demesne-d187d0b0d181d182d18c-2-100-d091d0bbd0b0d0b3d0bed180d0bed0b4d0bdd18bd185-d0bfd0bed0bad180d0bed0b2d0b8d182d0b5d0bbd0b5d0b9.pdf"
+        }
+      ]
+    },
+    {
+      "id": "WP-330",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), часть 4 – 10 Проказ Гоблинов",
+      "suggestedTitle": "Время простоя и владения. Десять проказ гоблинов",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-4.json",
+        "id": 2810,
+        "url": "https://cyborgsandmages.wordpress.com/2021/08/21/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d0%b2%d1%80%d0%b5%d0%bc%d1%8f-%d0%bf%d1%80%d0%be%d1%81%d1%82%d0%be%d1%8f-%d0%b8-%d0%b2%d0%bb%d0%b0%d0%b4%d0%b5%d0%bd%d0%b8%d1%8f-%d0%b4%d0%bb-3/",
+        "date": "2021-08-21T05:49:40+03:00",
+        "sha256": "aa467471d3771eefc06021a150d7e2d37ce3b9feaa150e4dadcf863af82b8904"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+          "id": 4788,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/21/perevod-vremya-prostoya-i-vladeniya-dl-3/",
+          "date": "2021-08-21T05:49:40+03:00",
+          "sha256": "cd73c7062962f3b0899a0493f09e27addfd43f765f3d2116a86404f19d0f3213"
+        },
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+          "id": 9623,
+          "url": "https://cyborgsandmages.wordpress.com/2021/08/21/perevod-vremya-prostoya-i-vladeniya-dl-3-2/",
+          "date": "2021-08-21T05:49:40+03:00",
+          "sha256": "99895328ab53de49bcd170596502cf8a323c9803064b0ac46870b5449939dc85"
+        }
+      ],
+      "note": "Десять городских происшествий для немедленного розыгрыша. Сверить три версии и фактическую длину списка, в перекрёстных ссылках встречается другое число.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-331",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), ч.19 — Наемники, приспешники, наемники, помощники, домашние животные и последователи",
+      "suggestedTitle": "Время простоя и владения. Приспешники, наёмники и последователи",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 2,
+      "tableRowsHint": [
+        6,
+        5
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4218,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/18/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-ch-19-naemniki-prispeshniki-naemniki-pomoshhniki-domashnie-zhivotnye-i-posledovateli/",
+        "date": "2022-07-18T01:15:09+03:00",
+        "sha256": "2c30c37924e956b7469d572a4ccc862351f15248d7dcfae680f18cf9583a9be1"
+      },
+      "alternates": [],
+      "note": "От вербовки до оплаты специалистов и содержания животных. Различить роли помощников, проверить две таблицы и пробел для результата 5 между «меньше 5» и «6–10».",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-332",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), ч.22 — Проблемы приспешников и наемников",
+      "suggestedTitle": "Время простоя и владения. Проблемы наёмников и приспешников",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4224,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-ch-22-problemy-prispeshnikov-i-naemnikov/",
+        "date": "2022-07-09T06:33:22+03:00",
+        "sha256": "111721aaf584dd6bd387d9e3bd1ad9ec10ca12cf477e331b6deaf9963a264e51"
+      },
+      "alternates": [],
+      "note": "Двенадцать осложнений для отряда. Свести каждую проблему с моментом её появления, уточнить стороны долга, условия и суммы.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-333",
+      "title": "[Перевод] — Время простоя и владения (для пятой редакции), ч.27 – Экспедиции",
+      "suggestedTitle": "Время простоя и владения. Экспедиции",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        5
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4229,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/09/perevod-vremya-prostoya-i-vladeniya-dlya-pyatoj-redakczii-ch-27-ekspediczii/",
+        "date": "2022-07-09T08:48:59+03:00",
+        "sha256": "faa9a3062f6cd4f998ac566e692dbf3685bd4bd54d11d810fc89f0565a3912b9"
+      },
+      "alternates": [],
+      "note": "Как закрепить за героями землю для будущих владений. Сверить стоимость экспедиции, защитную кость, шесть исходов и условия строительства.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-334",
+      "title": "[Перевод] Downtime & Demesnes 5e — Строительство",
+      "suggestedTitle": "Время простоя и владения. Строительство",
+      "group": "Время простоя и владения",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 17,
+      "tableRowsHint": [
+        9,
+        6,
+        12,
+        16,
+        11,
+        7,
+        12,
+        8,
+        6,
+        15,
+        29,
+        13,
+        10,
+        21,
+        11,
+        17,
+        5
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-15.json",
+        "id": 6385,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/16/perevod-downtime-demesnes-5e-stroitelstvo/",
+        "date": "2022-12-16T21:15:48+02:00",
+        "sha256": "7d60a42a26fd58483dcbe53ee62d4c5168612461e254ec5451a5a86470f2a7a5"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+          "id": 11650,
+          "url": "https://cyborgsandmages.wordpress.com/2023/02/11/perevod-downtime-demesnes-5e-stroitelstvo-2/",
+          "date": "2023-02-11T04:10:30+02:00",
+          "sha256": "6fdff341ae54618c5f9c997f5e5afc2b9f8dec61ce406c8a85b1f7b8c6163495"
+        }
+      ],
+      "note": "Расходы и сроки для построек, транспорта и необычных проектов. Сверить 17 таблиц по двум редакциям, включая текстовую копию, проверить единицы и формулы.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-335",
+      "title": "Дополнительные возможности пятой редакции",
+      "suggestedTitle": "Дополнительные правила боя в D&D 5e",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "en",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 2,
+      "tableRowsHint": [
+        6,
+        10
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-1.json",
+        "id": 769,
+        "url": "https://cyborgsandmages.wordpress.com/2019/11/10/%d0%b4%d0%be%d0%bf%d0%be%d0%bb%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d0%b2%d0%be%d0%b7%d0%bc%d0%be%d0%b6%d0%bd%d0%be%d1%81%d1%82%d0%b8-%d0%bf%d1%8f%d1%82%d0%be%d0%b9-%d1%80%d0%b5/",
+        "date": "2019-11-10T13:33:05+02:00",
+        "sha256": "d2b25e1c3711345117adb4fb23a44bfd1727028826433addcb1d1a2b53633029"
+      },
+      "alternates": [],
+      "note": "Перевести англоязычные варианты действий, тяжёлого урона и травм. Проверить все интервалы 1к10 и 1к20, источники и необязательный характер правил.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-336",
+      "title": "Изменение статблока существ пятой редакции",
+      "suggestedTitle": "Как изменились блоки параметров существ в пятой редакции",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "mixed",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3990,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%b8%d0%b7%d0%bc%d0%b5%d0%bd%d0%b5%d0%bd%d0%b8%d0%b5-%d1%81%d1%82%d0%b0%d1%82%d0%b1%d0%bb%d0%be%d0%ba%d0%b0-%d1%81%d1%83%d1%89%d0%b5%d1%81%d1%82%d0%b2-%d0%bf%d1%8f%d1%82%d0%be%d0%b9-%d1%80%d0%b5/",
+        "date": "2022-07-03T18:24:02+03:00",
+        "sha256": "a788c02c210cf739d43c49850461a6a9db61cf5198ffe9480f9a7e74a135a14f"
+      },
+      "alternates": [],
+      "note": "Пояснения к бонусным действиям, бонусу владения и логову. Перевести английские фрагменты. Различить авторский шаблон с переменными и незаполненные поля WordPress.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-337",
+      "title": "Кросспост — Домашние правила: Травмы 3.0",
+      "suggestedTitle": "Домашние правила. Травмы 3.0",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 5,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-8.json",
+        "id": 4593,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/19/krosspost-domashnie-pravila-travmy-3-0/",
+        "date": "2022-07-19T07:18:30+03:00",
+        "sha256": "6944a617ea5b3827ef91a5fb5fff52a89c70c2f3dcb97257275639e6190a815e"
+      },
+      "alternates": [],
+      "note": "Авторский вариант последствий тяжёлого боя. Распознать таблицы на рисунках и вынести в MDX. Проверить лист персонажа, примеры и все пять иллюстраций.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071922_0416_1.png",
+          "gitBlob": "6644c5442985e791cec181da51c53e1f9b114a33",
+          "gitPath": "public/images/071922_0416_1.png",
+          "width": 349,
+          "height": 776,
+          "format": "png",
+          "sha256": "519e9746ea3b54273cd3c7d60f077699c9e613697b129ba0e58ccba4b6ca7004"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071922_0416_2.png",
+          "gitBlob": "80ad4701067944a982478bf6f4f268e571156f6d",
+          "gitPath": "public/images/071922_0416_2.png",
+          "width": 735,
+          "height": 552,
+          "format": "png",
+          "sha256": "2f0f2794bfaab5789c3c5c2889f774401754337257af7dfb59ece4325f821062"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071922_0416_3.png",
+          "gitBlob": "1143dbcb54297b8a859ee04126ea382d11621e4f",
+          "gitPath": "public/images/071922_0416_3.png",
+          "width": 699,
+          "height": 699,
+          "format": "png",
+          "sha256": "6256bc7412de92db46f37b02f4be8b1c75fe7fc017504b2abdcd5e567d543c76"
+        },
+        {
+          "order": 4,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071922_0416_4.png",
+          "gitBlob": "ddf3b4bb2d686e05399886d91e69ae1781ebc7ef",
+          "gitPath": "public/images/071922_0416_4.png",
+          "width": 807,
+          "height": 450,
+          "format": "png",
+          "sha256": "a270040ce1774a6aa93b517b0707ed7bcfa4b5f2e0e90f0b1fb863ceffdfa17b"
+        },
+        {
+          "order": 5,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/071922_0416_5.png",
+          "gitBlob": "a8b68b123041486c55f18ae89a7782307064bc16",
+          "gitPath": "public/images/071922_0416_5.png",
+          "width": 807,
+          "height": 319,
+          "format": "png",
+          "sha256": "5be60a199543e151c35dede470e41bff306d484fb31b1d2f5115a26256e41502"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-338",
+      "title": "Защитный глиф (glyph of warding): оставьте своим врагам смертельный сюрприз",
+      "suggestedTitle": "Защитный глиф. Сюрприз для незваных гостей",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 2,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        10
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-14.json",
+        "id": 6214,
+        "url": "https://cyborgsandmages.wordpress.com/2022/10/08/zashhitnyj-glif-glyph-of-warding-ostavte-svoim-vragam-smertelnyj-syurpriz-2/",
+        "date": "2022-10-08T21:51:26+03:00",
+        "sha256": "e95e43de0d085d72ac91e17986faef616c0f933f8f9c0bd9b212255983ccf018"
+      },
+      "alternates": [],
+      "note": "Тактические примеры применения заклинания. Сверить черновик с публикацией Райли Сильверман на D&D Beyond, девять сочетаний в таблице и две иллюстрации.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/10/100822_1848_1-1.jpg",
+          "gitBlob": "8d31b5aacf96876b7390189b5197bb939c232e36",
+          "gitPath": "public/images/100822_1848_1-1.jpg",
+          "width": 780,
+          "height": 530,
+          "format": "jpeg",
+          "sha256": "19bfbc3a685b2d54e5b50500d1114b4fab034cf03ab4076da3896de1d2b39c6e"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/10/100822_1848_2-1.jpg",
+          "gitBlob": "ea46d588f1825a102dcaca3f84bdd92644a5cd5a",
+          "gitPath": "public/images/100822_1848_2-1.jpg",
+          "width": 780,
+          "height": 572,
+          "format": "jpeg",
+          "sha256": "3a3f9d2d16d9f724295176639642c95b8d949e67337adedf9e123fe95b7643ed"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-339",
+      "title": "Gunslinger – ranger archetype",
+      "suggestedTitle": "Стрелок. Архетип рейнджера",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "en",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        6
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5802,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/gunslinger-ranger-archetype/",
+        "date": "2022-08-07T05:21:19+03:00",
+        "sha256": "7e153e3f0a2c78c76ffe571205b1a45658600006c9aef4b31c823602ac77b847"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+          "id": 5803,
+          "url": "https://cyborgsandmages.wordpress.com/2022/08/07/gunslinger-ranger-archetype-2/",
+          "date": "2022-08-07T05:23:07+03:00",
+          "sha256": "f666a92358c3f3ed61f3991b0677077cf627d778cc318772d91b41fc68b35b76"
+        }
+      ],
+      "note": "Сверить две копии и перевести текст один раз. Проверить пять строк заклинаний, трюковые выстрелы, критические попадания и указание авторов Tome of Heroes.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-340",
+      "title": "Path of the shaman",
+      "suggestedTitle": "Путь шамана. Архетип варвара",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "en",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 2,
+      "tableRowsHint": [
+        7,
+        20
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5792,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/path-of-the-shaman/",
+        "date": "2022-08-07T03:34:14+03:00",
+        "sha256": "84e17aa09482c17967414e38347aeed20657331b768a8134820487ed357e5143"
+      },
+      "alternates": [],
+      "note": "Полный перевод домашнего пути с магией. Сверить шесть вариантов магической фокусировки, двухуровневую шапку и ячейки заклинаний для каждого уровня с 3-го по 20-й.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-341",
+      "title": "Новые волшебные предметы из Infernal Machine Rebuild",
+      "suggestedTitle": "Три волшебных предмета из Infernal Machine Rebuild",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "en",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-2.json",
+        "id": 868,
+        "url": "https://cyborgsandmages.wordpress.com/2019/12/07/%d0%bd%d0%be%d0%b2%d1%8b%d0%b5-%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d1%8b%d0%b5-%d0%bf%d1%80%d0%b5%d0%b4%d0%bc%d0%b5%d1%82%d1%8b-%d0%b8%d0%b7-infernal-machine-rebuild/",
+        "date": "2019-12-07T07:52:38+02:00",
+        "sha256": "122c1a596502e912d7a8c36aac7323a68259581fe845ca2e2afcce949d7bc3ea"
+      },
+      "alternates": [],
+      "note": "Перевести описания уздечки, противоядия и разумного клинка. Проверить редкость, условия применения, проклятие и собственные цели оружия.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-342",
+      "title": "Механические творения, транспортные средства и боевые животные",
+      "suggestedTitle": "Механические творения, транспорт и боевые животные",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 2,
+      "tableRowsHint": [
+        10,
+        15
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5817,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/mehanicheskie-tvoreniya-transportnye-sredstva-i-boevye-zhivotnye/",
+        "date": "2022-08-07T08:16:42+03:00",
+        "sha256": "a24af77a56aebccd4e0e6e413395c313cd45e16b5660f237337c27490205762a"
+      },
+      "alternates": [],
+      "note": "Правила для мастерской и каравана из Tome of Heroes. Проверить блоки параметров, модификации, цены, скорость и грузоподъёмность в двух таблицах.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-343",
+      "title": "Уровень знания языков",
+      "suggestedTitle": "Владение языками и переговоры",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-1.json",
+        "id": 532,
+        "url": "https://cyborgsandmages.wordpress.com/2019/10/13/%d1%83%d1%80%d0%be%d0%b2%d0%b5%d0%bd%d1%8c-%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d1%8f-%d1%8f%d0%b7%d1%8b%d0%ba%d0%be%d0%b2/",
+        "date": "2019-10-13T22:00:22+03:00",
+        "sha256": "c67e9ca3dbdc141cfb6fcb7654f7fab20de81393995f00f3ce2032aaa3e1406a"
+      },
+      "alternates": [],
+      "note": "Короткое правило для многоязычной кампании. Проверить модификаторы четырёх степеней владения, условия работы переводчика и стоимость обучения.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-344",
+      "title": "Снаряжение — для выживания | E5E",
+      "suggestedTitle": "E5E. Снаряжение для выживания",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "en",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        20
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-8.json",
+        "id": 4421,
+        "url": "https://cyborgsandmages.wordpress.com/2022/05/24/equipment-survival-gear-e5e/",
+        "date": "2022-05-24T23:48:23+03:00",
+        "sha256": "34def9bc2ad9e2159da11884cd3d1330f443bb6ba28ef8931e2c44b4bdb99417"
+      },
+      "alternates": [],
+      "note": "Перевести описания и прайс-лист из 19 строк данных. Сверить вес, единицы припасов, цены и ссылку на редакцию от 24 мая 2022 года.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-345",
+      "title": "E5E — Свойства доспехов",
+      "suggestedTitle": "E5E. Свойства доспехов и щитов",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "en",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-8.json",
+        "id": 4422,
+        "url": "https://cyborgsandmages.wordpress.com/2022/05/28/e5e-armor-properties/",
+        "date": "2022-05-28T11:30:01+03:00",
+        "sha256": "680c37bd6ac27411380764ad2f2b0f13381dc839018da7f136d230b85e7625f0"
+      },
+      "alternates": [],
+      "note": "Перевести свойства на английском. Согласовать терминологию с соседней статьёй E5E, проверить требования Силы и сверить версию от 29 мая 2022 года.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-346",
+      "title": "AD&D – Профессии (не боевые навыки)",
+      "suggestedTitle": "AD&D. Профессии и небоевые навыки",
+      "group": "Игровые правила и персонажи",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 34,
+      "tableRowsHint": [
+        21,
+        6,
+        9,
+        20,
+        20,
+        16,
+        17,
+        7,
+        27,
+        16,
+        21,
+        10,
+        4,
+        3,
+        3,
+        15,
+        6,
+        5,
+        3,
+        4,
+        7,
+        4,
+        6,
+        1,
+        6,
+        5,
+        7,
+        4,
+        6,
+        8,
+        1,
+        1,
+        7,
+        8
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-19.json",
+        "id": 11662,
+        "url": "https://cyborgsandmages.wordpress.com/2023/03/22/add-%d0%bf%d1%80%d0%be%d1%84%d0%b5%d1%81%d1%81%d0%b8%d0%b8-%d0%bd%d0%b5-%d0%b1%d0%be%d0%b5%d0%b2%d1%8b%d0%b5-%d0%bd%d0%b0%d0%b2%d1%8b%d0%ba%d0%b8/",
+        "date": "2023-03-22T01:12:10+02:00",
+        "sha256": "c2e184c294133a0811f19571fa5f50eda23264b6f44ef489a43bcc3f40d4c328"
+      },
+      "alternates": [],
+      "note": "Большой справочник для кампаний старых редакций. Восстановить 34 таблицы, включая вложенные и однострочные блоки. Сверить стоимость, характеристики, модификаторы и THAC0.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-347",
+      "title": "Ловушки | SRD 5.1",
+      "suggestedTitle": "SRD 5.1. Ловушки",
+      "group": "Справочник Мастера по SRD 5.1",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 2,
+      "tableRowsHint": [
+        4,
+        5
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/page-1.json",
+        "id": 1632,
+        "url": "https://cyborgsandmages.wordpress.com/traps-srd-51-rus/",
+        "date": "2020-09-18T08:36:37+03:00",
+        "sha256": "30a561564ad090c4b49ed531124872e7352975dca9a2ab97702dffd41650fd48"
+      },
+      "alternates": [],
+      "note": "От обнаружения и обезвреживания до примеров. Сверить две таблицы, пороги опасности и действие каждой ловушки. Не смешивать с новой редакцией.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-348",
+      "title": "Безумие | SRD 5.1",
+      "suggestedTitle": "SRD 5.1. Безумие",
+      "group": "Справочник Мастера по SRD 5.1",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 3,
+      "tableRowsHint": [
+        11,
+        13,
+        13
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/page-1.json",
+        "id": 1688,
+        "url": "https://cyborgsandmages.wordpress.com/madness-srd-51-rus/",
+        "date": "2020-09-18T17:11:32+03:00",
+        "sha256": "90b6a0f7870094f3f6e1d97167fe3c14f91460d9305b4b0b27913cdfed02c557"
+      },
+      "alternates": [],
+      "note": "Три таблицы эффектов для игры. Сверить все диапазоны 1к100, различия в продолжительности и способах снятия игровых эффектов.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-349",
+      "title": "Болезни | SRD 5.1",
+      "suggestedTitle": "SRD 5.1. Болезни",
+      "group": "Справочник Мастера по SRD 5.1",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 6013,
+        "url": "https://cyborgsandmages.wordpress.com/2020/09/18/diseases-srd-51-rus/",
+        "date": "2020-09-18T08:34:53+03:00",
+        "sha256": "f2031bf8462db3a0af26d3f3d5bb0f1368548d996284374ea3fa53ee04820af3"
+      },
+      "alternates": [
+        {
+          "file": "reports/cyborgsandmages-wordpress-archive/raw/page-1.json",
+          "id": 1626,
+          "url": "https://cyborgsandmages.wordpress.com/diseases-srd-51-rus/",
+          "date": "2020-09-18T08:34:53+03:00",
+          "sha256": "3fdc4e230d596a954cd7ac57b4b00e0fa6c8d888b48376813f6a8e121d1ebd10"
+        }
+      ],
+      "note": "Примеры игровых осложнений в путешествиях. Сопоставить две архивные версии и правила для каждого эффекта по SRD 5.1.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-350",
+      "title": "Яды | SRD 5.1",
+      "suggestedTitle": "SRD 5.1. Яды",
+      "group": "Справочник Мастера по SRD 5.1",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        15
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/page-1.json",
+        "id": 1629,
+        "url": "https://cyborgsandmages.wordpress.com/poisons-srd-51-rus/",
+        "date": "2020-09-18T08:35:43+03:00",
+        "sha256": "f3a1cafce61ff490329852675806945ed604193ec09f6c41e977345e000b0d38"
+      },
+      "alternates": [],
+      "note": "Игровой справочник из 14 позиций. Сверить названия в таблице с описаниями, цены, спасброски и длительность эффектов по SRD 5.1.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-351",
+      "title": "Важность выбора между равноценными вариантами",
+      "suggestedTitle": "Выбор между равноценными вариантами",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-2.json",
+        "id": 1225,
+        "url": "https://cyborgsandmages.wordpress.com/2020/07/08/%d0%b2%d0%b0%d0%b6%d0%bd%d0%be%d1%81%d1%82%d1%8c-%d0%b2%d1%8b%d0%b1%d0%be%d1%80%d0%b0-%d0%bc%d0%b5%d0%b6%d0%b4%d1%83-%d1%80%d0%b0%d0%b2%d0%bd%d0%be%d1%86%d0%b5%d0%bd%d0%bd%d1%8b%d0%bc%d0%b8-%d0%b2/",
+        "date": "2020-07-08T21:17:38+03:00",
+        "sha256": "07a490f238e2aef2aef73e8984203e4abbda653e45d83558b11ec8fa78b59b01"
+      },
+      "alternates": [],
+      "note": "Как последствия решений меняют игру. Сохранить последовательность от постановки проблемы до развязки и примеры Hellfell.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-352",
+      "title": "Учитесь всегда",
+      "suggestedTitle": "Учитесь всегда",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/wordpress-archive/raw/post-3.json",
+        "id": 2258,
+        "url": "https://adventurersleague.wordpress.com/2019/02/26/%d1%83%d1%87%d0%b8%d1%82%d0%b5%d1%81%d1%8c-%d0%b2%d1%81%d0%b5%d0%b3%d0%b4%d0%b0/",
+        "date": "2019-02-26T05:18:54+02:00",
+        "sha256": "a20122b14d92aabb791d3b425bbab97692d99eb09da27489ec7b7e7875d44c52"
+      },
+      "alternates": [],
+      "note": "Майк Ши предлагает проверять новые приёмы небольшими экспериментами. Сверить перевод Станислава Иванова, авторскую врезку и заключительную цитату.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-353",
+      "title": "Пятая редакция и OSR",
+      "suggestedTitle": "Пятая редакция и OSR",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-3.json",
+        "id": 2056,
+        "url": "https://cyborgsandmages.wordpress.com/2020/10/30/%d0%bf%d1%8f%d1%82%d0%b0%d1%8f-%d1%80%d0%b5%d0%b4%d0%b0%d0%ba%d1%86%d0%b8%d1%8f-%d0%b8-osr/",
+        "date": "2020-10-30T21:02:07+02:00",
+        "sha256": "05fdd909a912b10af0a965d6a6963bd2ea550d5b5c308a66c8f9adb90c7109e3"
+      },
+      "alternates": [],
+      "note": "Сравнение принципов и вариантов игры старой школы. Проверить описания отдельных систем, восстановить ссылки с разрывами и найти приложенный PDF.",
+      "mediaHints": [],
+      "attachmentHints": [
+        {
+          "url": "http://www.scruffygrognard.com/documents/DD5classic.pdf",
+          "gitBlob": "617a5c956ce1825829df61705e5c907b14a333a7",
+          "gitPath": "public/files/downloads/DD5Classic.pdf",
+          "sha256": "9692e4103b7cf76d1c946bdcf490a32d2aeceea8c974bc1fccf50f5a63fd30b8"
+        },
+        {
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2020/10/dnd-5e-d0b8-osr.pdf",
+          "gitBlob": "510f822c191186aa023f30a7536d8c23f57bb1bc",
+          "gitPath": "public/files/downloads/dnd-5e-d0b8-osr.pdf",
+          "sha256": "54b21905ac7eabcd4c800417ce7aece8a5b050cc6c9a8717bfba87da187ce34d"
+        }
+      ]
+    },
+    {
+      "id": "WP-354",
+      "title": "Течения в настольных ролевых играх",
+      "suggestedTitle": "Течения в настольных ролевых играх",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "mixed",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-7.json",
+        "id": 4091,
+        "url": "https://cyborgsandmages.wordpress.com/2020/02/17/techeniya-v-nastolnyh-rolevyh-igrah/",
+        "date": "2020-02-17T13:11:58+02:00",
+        "sha256": "4e45bee1264a68acc1b519164237f9245a2afe8694c222f751ee6cfa7a2f1c22"
+      },
+      "alternates": [],
+      "note": "Обзор школ игрового дизайна. Датировать авторское «сегодня», сверить хронологию, английские заголовки и атрибуцию из журнала «Ночная Ведьма».",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-355",
+      "title": "[Перевод] Что наша жизнь? Ролевые игры за столетия до D&D",
+      "suggestedTitle": "Ролевые игры за столетия до D&D",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 6,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-6.json",
+        "id": 3973,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%bf%d0%b5%d1%80%d0%b5%d0%b2%d0%be%d0%b4-%d1%87%d1%82%d0%be-%d0%bd%d0%b0%d1%88%d0%b0-%d0%b6%d0%b8%d0%b7%d0%bd%d1%8c-%d1%80%d0%be%d0%bb%d0%b5%d0%b2%d1%8b%d0%b5-%d0%b8%d0%b3%d1%80%d1%8b-%d0%b7/",
+        "date": "2022-07-03T15:16:35+03:00",
+        "sha256": "7c9e250207d29e6291bbb664c9b00397161c4074c1cbd4d7bec1dab4b67fbf37"
+      },
+      "alternates": [],
+      "note": "Исторические предшественники НРИ. Проверить первоисточник Dicebreaker, перевод Евгения Вислоухова и три пары размытых превью и чётких иллюстраций.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1215_1.jpg",
+          "gitBlob": "95807a338655549a2737ab5228df647bb7c73b14",
+          "gitPath": "public/images/070322_1215_1.jpg",
+          "width": 850,
+          "height": 478,
+          "format": "jpeg",
+          "sha256": "9cb5bc19010715a521f938d692f78e070a5f4fe36cf19559795974c1da44b899"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1215_2.jpg",
+          "gitBlob": "455923a50e96acef3f2fec34e277f6b3f603aba5",
+          "gitPath": "public/images/070322_1215_2.jpg",
+          "width": 850,
+          "height": 478,
+          "format": "jpeg",
+          "sha256": "381ac808da3c5aa07006d059aca1443baaa9e704ac394094404d72a7aadb10b0"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1215_3.jpg",
+          "gitBlob": "6d837148dc98f0b2afec13801d41c72c56ebede1",
+          "gitPath": "public/images/070322_1215_3.jpg",
+          "width": 850,
+          "height": 478,
+          "format": "jpeg",
+          "sha256": "9825d01d91993191d9d349eff6ba9af0f4f889c5d3b064d6acfc7ca36c02dd30"
+        },
+        {
+          "order": 4,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1215_4.jpg",
+          "gitBlob": "d985ff4424ac877624c1ab0a6d52d7cdd721c4db",
+          "gitPath": "public/images/070322_1215_4.jpg",
+          "width": 850,
+          "height": 478,
+          "format": "jpeg",
+          "sha256": "38e7933664bc2231ec68eea8430a691ae16e17bdb1ee63474af192df763bfc7a"
+        },
+        {
+          "order": 5,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1215_5.jpg",
+          "gitBlob": "df057455c3701ffd6e30c433f58b6c5f7eade146",
+          "gitPath": "public/images/070322_1215_5.jpg",
+          "width": 850,
+          "height": 478,
+          "format": "jpeg",
+          "sha256": "ce0339aeeb74579abcfd235cbd8a1debb7f151ee7f1b1107ba6240fae8c52a4f"
+        },
+        {
+          "order": 6,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1215_6.jpg",
+          "gitBlob": "50c77319027099e37c2c82c870a8c36a9ae9ee36",
+          "gitPath": "public/images/070322_1215_6.jpg",
+          "width": 850,
+          "height": 478,
+          "format": "jpeg",
+          "sha256": "ec6aa55c9923a6217147aa893338d7d1b409c29d4ccba1f0c2f173646ba588c6"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-356",
+      "title": "Исторический взгляд на OSR — Часть I",
+      "suggestedTitle": "Исторический взгляд на OSR. Часть I",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "mixed",
+      "categoryHint": "translations",
+      "imagesHint": 7,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-15.json",
+        "id": 6400,
+        "url": "https://cyborgsandmages.wordpress.com/2022/12/17/istoricheskij-vzglyad-na-osr-chast-i/",
+        "date": "2022-12-17T21:03:52+02:00",
+        "sha256": "447c7a9cbf3591a780e4bfd89912233f38b3ae9930344fe3ddc1523e0ed00150"
+      },
+      "alternates": [],
+      "note": "История движения по примерам опубликованных приключений. Сверить семь изображений с OSR Simulacrum, названия модулей, подписи и цитаты на сканах.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_1.png?w=735&ssl=1",
+          "gitBlob": "c36a2bd169bfc4b7f83f7ea5a0f22f5bbfde84c2",
+          "gitPath": "public/images/121722_1902_1.png",
+          "width": 483,
+          "height": 332,
+          "format": "png",
+          "sha256": "000928077308464d02ff02bbbca0d6f0c6df18e5284ac0fb3bd7e2a9e1e97d54"
+        },
+        {
+          "order": 2,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_2.png?w=735&ssl=1",
+          "gitBlob": "908002584fc72a6a8d9cc99a8cb777488402dd6f",
+          "gitPath": "public/images/121722_1902_2.png",
+          "width": 378,
+          "height": 483,
+          "format": "png",
+          "sha256": "a8634a54dd985934bccc49a51a43fe2b7a6d85dcfd4450c38589703e97afccdf"
+        },
+        {
+          "order": 3,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_3.png?w=735&ssl=1",
+          "gitBlob": "e57f8d1cdd517460fcffaadcfbe5f391a731e5a1",
+          "gitPath": "public/images/121722_1902_3.png",
+          "width": 374,
+          "height": 483,
+          "format": "png",
+          "sha256": "04fc57c7206d483ad489ce16883598eba7f0734de8fd02ab4a9648ebf873e6fe"
+        },
+        {
+          "order": 4,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_4.png?w=735&ssl=1",
+          "gitBlob": "039be6e62ae099ead475b18995f82037e602c907",
+          "gitPath": "public/images/121722_1902_4.png",
+          "width": 483,
+          "height": 294,
+          "format": "png",
+          "sha256": "20a754b4fd0751f438aa58949d398c41c15a3e398330474bf9a347024bc1a4b4"
+        },
+        {
+          "order": 5,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_5.png?w=735&ssl=1",
+          "gitBlob": "d70b2cf1ddf69e0ab2b0ec8a6705e41a63b3dddf",
+          "gitPath": "public/images/121722_1902_5.png",
+          "width": 381,
+          "height": 483,
+          "format": "png",
+          "sha256": "8d6eb90ac3c9f868b3d32a009a6bb7017a9f37f044b4a68bdb732b5523b28919"
+        },
+        {
+          "order": 6,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_6.png?w=735&ssl=1",
+          "gitBlob": "c664c6acdf8535f423ade17e64ff85fec4778244",
+          "gitPath": "public/images/121722_1902_6.png",
+          "width": 374,
+          "height": 483,
+          "format": "png",
+          "sha256": "071ae2703a12ab10eff088e2d980dbbdddfd4bbf450d9929e3fe1494671de820"
+        },
+        {
+          "order": 7,
+          "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1902_7.png?w=735&ssl=1",
+          "gitBlob": "0aba19515112dee52a4ab261624bc5c4fb26531b",
+          "gitPath": "public/images/121722_1902_7.png",
+          "width": 286,
+          "height": 483,
+          "format": "png",
+          "sha256": "9e2749d85edab7057ce12e27a369bb9b209d10ccef046e3f685d17bbfba41e33"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-357",
+      "title": "Корни больших проблем",
+      "suggestedTitle": "Корни больших проблем в ролевых играх",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "translations",
+      "imagesHint": 0,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5864,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/12/korni-bolshih-problem/",
+        "date": "2022-08-12T01:45:11+03:00",
+        "sha256": "2c8c1abc1c83b5f53f429495738b3d0d345450760613e76adab748de17f430f8"
+      },
+      "alternates": [],
+      "note": "Эссе Кристофера Чинна о том, как игровые традиции передавались между группами. Проверить дату, позднейшую авторскую правку и голос переводчика.",
+      "mediaHints": [],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-358",
+      "title": "Iron Heroes — «пятёрка» которую мы не заслужили",
+      "suggestedTitle": "Iron Heroes. Альтернативный путь развития D&D",
+      "group": "Опыт Мастера, дизайн и история игр",
+      "priority": "normal",
+      "language": "mixed",
+      "categoryHint": "articles",
+      "imagesHint": 8,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-13.json",
+        "id": 5866,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/12/iron-heroes-pyatyorka-kotoruyu-my-ne-zasluzhili/",
+        "date": "2022-08-12T02:03:10+03:00",
+        "sha256": "2ff3d6461949ce99ccfd00d6a436910a97c44565e2c0340aa97df1c436e76c62"
+      },
+      "alternates": [],
+      "note": "Как классы, жетоны и боевые возможности меняют игру без привычной магии. Проверить названия изданий, восемь рисунков и английские врезки.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes1.png",
+          "gitBlob": "8b0f0f6399894dd9f5be45729e2d06015093773d",
+          "gitPath": "public/images/081122_2301_ironheroes1.png",
+          "width": 405,
+          "height": 807,
+          "format": "png",
+          "sha256": "3dfa25d160a5d6e66471be818f3850581a73c9b94ed8da59036ed60461cee439"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes2.png",
+          "gitBlob": "1bfebe2435e67b976b87b7758cad6cf38d0d6811",
+          "gitPath": "public/images/081122_2301_ironheroes2.png",
+          "width": 352,
+          "height": 1080,
+          "format": "png",
+          "sha256": "0b4a4a81d7754e817aa9bb9ddb76641df63d1f1a2f8ee176d08fc9e0942f5588"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes3.png",
+          "gitBlob": "371fbec6450e71f3d7250b4e144e65c6d0fa1d53",
+          "gitPath": "public/images/081122_2301_ironheroes3.png",
+          "width": 358,
+          "height": 1143,
+          "format": "png",
+          "sha256": "efb47914446d87cfdbc89dbdf8cdb6b443e26748691216599c6a0d2062344dbf"
+        },
+        {
+          "order": 4,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes4.png",
+          "gitBlob": "bb84fb4a991cde4c6afea3c60a8e829f7583ec5c",
+          "gitPath": "public/images/081122_2301_ironheroes4.png",
+          "width": 807,
+          "height": 355,
+          "format": "png",
+          "sha256": "929c2099cd418826c5c6508ed5b4da3bc3a76b7aee746df14f9d4e1dbaca51a0"
+        },
+        {
+          "order": 5,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes5.png",
+          "gitBlob": "85e8a37f03a83c804b85bd3255d7da212977d55a",
+          "gitPath": "public/images/081122_2301_ironheroes5.png",
+          "width": 328,
+          "height": 1144,
+          "format": "png",
+          "sha256": "c8fb04c4e8059889c1a81977ea15ce1d23eec7f59977335b69e3f4ddb4a326db"
+        },
+        {
+          "order": 6,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes6.png",
+          "gitBlob": "9de95ce5dc313be8d348a5ce457530a295a46cd2",
+          "gitPath": "public/images/081122_2301_ironheroes6.png",
+          "width": 807,
+          "height": 539,
+          "format": "png",
+          "sha256": "36f50d8f45007f0c00200c578e58fb9e024f007fde09ceb72dbe5bc6acf503ed"
+        },
+        {
+          "order": 7,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes7.png",
+          "gitBlob": "7d6f31697de33b367a7a4f39e95d6f5e98a31457",
+          "gitPath": "public/images/081122_2301_ironheroes7.png",
+          "width": 455,
+          "height": 807,
+          "format": "png",
+          "sha256": "1b89040e13e0ae764eed8b1bd1c27bd6256cf3d0a67b7951c00722a63ac0e739"
+        },
+        {
+          "order": 8,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2301_ironheroes8.png",
+          "gitBlob": "35db1b4179b719f8a04cdcde88e722d4c88d1af9",
+          "gitPath": "public/images/081122_2301_ironheroes8.png",
+          "width": 477,
+          "height": 176,
+          "format": "png",
+          "sha256": "ecbe96eb26d7ed75ede0a4e1a0014c9fe18a3346527c2b72e394dccc9a6d9b14"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-359",
+      "title": "Пехота на марше",
+      "suggestedTitle": "Пехота на марше",
+      "group": "Исторические материалы для кампаний",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 3,
+      "tablesHint": 1,
+      "tableRowsHint": [
+        23
+      ],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-9.json",
+        "id": 4877,
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/24/pehota-na-marshe/",
+        "date": "2022-07-24T13:15:52+03:00",
+        "sha256": "acc7e454a189da34a6efc52a3d6ec9888ed3d5f3db5a87173487ff4985dfb94a"
+      },
+      "alternates": [],
+      "note": "Основа для оценки темпа перемещения отряда и обозов. Сверить таблицу из 23 строк, три рисунка, единицы и библиографию. Чётко обозначить эпохи примеров.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072422_1015_1.jpg",
+          "gitBlob": "8df1246d3f3ccece470179e8dccdec75959d2ff5",
+          "gitPath": "public/images/072422_1015_1.jpg",
+          "width": 335,
+          "height": 499,
+          "format": "jpeg",
+          "sha256": "19b2708f6c5d35468a6b06d95ef29bfa04d9705a6efcdabd77637583c0ab33ba"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072422_1015_2.jpg",
+          "gitBlob": "c3ed32c49a6767e72436a6180d25d5f9872f74c1",
+          "gitPath": "public/images/072422_1015_2.jpg",
+          "width": 634,
+          "height": 290,
+          "format": "jpeg",
+          "sha256": "8aec0241280e174883df364cad213e1e739b4a073d7269343041d27dd11b90af"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072422_1015_3.jpg",
+          "gitBlob": "5b523d277be1ff5c3e21d3a7698806d78942f09c",
+          "gitPath": "public/images/072422_1015_3.jpg",
+          "width": 697,
+          "height": 1164,
+          "format": "jpeg",
+          "sha256": "8d821b64efc876182bae71a44b1371066bbd8a72661af406b77c861e618d2c83"
+        }
+      ],
+      "attachmentHints": []
+    },
+    {
+      "id": "WP-360",
+      "title": "Война XVII века. Стратегия и тактика осады крепостей",
+      "suggestedTitle": "Осада крепостей в XVII веке",
+      "group": "Исторические материалы для кампаний",
+      "priority": "normal",
+      "language": "ru",
+      "categoryHint": "articles",
+      "imagesHint": 14,
+      "tablesHint": 0,
+      "tableRowsHint": [],
+      "source": {
+        "file": "reports/cyborgsandmages-wordpress-archive/raw/post-12.json",
+        "id": 5643,
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/06/vojna-xvii-veka-strategiya-i-taktika-osady-krepostej/",
+        "date": "2022-08-06T08:07:59+03:00",
+        "sha256": "5e79d848be0220bc58eb18d98dbb42ad92cfae59ad284e0d2f215e21c1acfcee"
+      },
+      "alternates": [],
+      "note": "Материал для описания крепости и хода осады в исторической кампании. Сохранить порядок 14 иллюстраций, легенды планов, исторические термины и библиографию.",
+      "mediaHints": [
+        {
+          "order": 1,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii1.jpg",
+          "gitBlob": "100cf00bb0d0ec410b937e8c89e0e3f4bfea89e9",
+          "gitPath": "public/images/080622_0505_xvii1.jpg",
+          "width": 309,
+          "height": 354,
+          "format": "jpeg",
+          "sha256": "e79c36bc22c7417fb66796c7b257d2981f598e1953b0832b638e57a77d03956d"
+        },
+        {
+          "order": 2,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii2.jpg",
+          "gitBlob": "a629d394c99d181d48b0ae3eed2aec6910366116",
+          "gitPath": "public/images/080622_0505_xvii2.jpg",
+          "width": 495,
+          "height": 294,
+          "format": "jpeg",
+          "sha256": "29b0c95cb626c40a20a36aa85bbeda630da6e3d429f66730d60b80bf0fec2e5a"
+        },
+        {
+          "order": 3,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii3.jpg",
+          "gitBlob": "ddd0240d84914ac9feb437567ccd14a0cc404fe8",
+          "gitPath": "public/images/080622_0505_xvii3.jpg",
+          "width": 392,
+          "height": 498,
+          "format": "jpeg",
+          "sha256": "a902d2073dab6392ecea9d48961af14c32d6b21709c3d38996d95876215ed964"
+        },
+        {
+          "order": 4,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii4.jpg",
+          "gitBlob": "5d27f6cf7f39d17033b7d923268f4e60c25eec39",
+          "gitPath": "public/images/080622_0505_xvii4.jpg",
+          "width": 577,
+          "height": 503,
+          "format": "jpeg",
+          "sha256": "971ada3c5a019530caf90139bbf1026d95018e76634d8343f692ffe5b05a35c2"
+        },
+        {
+          "order": 5,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii5.jpg",
+          "gitBlob": "971f30149ce685f0e2afe52e7559c04d83413f97",
+          "gitPath": "public/images/080622_0505_xvii5.jpg",
+          "width": 531,
+          "height": 341,
+          "format": "jpeg",
+          "sha256": "acbbdcea046e4d4b149248316dca5cdcb63939a263b5e2a8b64b0fac1b36e56e"
+        },
+        {
+          "order": 6,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii6.jpg",
+          "gitBlob": "a13896d503454ecac7a154e1f92b3350a008eda3",
+          "gitPath": "public/images/080622_0505_xvii6.jpg",
+          "width": 885,
+          "height": 232,
+          "format": "jpeg",
+          "sha256": "239844452bdb6fe0d08359563012014a3cf225ca8a16733c2dad9f2134691777"
+        },
+        {
+          "order": 7,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii7.jpg",
+          "gitBlob": "4b444df3f48f1a26a19de763d6fa2be04875a9dc",
+          "gitPath": "public/images/080622_0505_xvii7.jpg",
+          "width": 375,
+          "height": 241,
+          "format": "jpeg",
+          "sha256": "254227566a0a56e1326f4f790c607037bb6efccfe4c4631f9a53680d7d767841"
+        },
+        {
+          "order": 8,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii8.jpg",
+          "gitBlob": "8624df3e501cd4caec49118369f953a1492ae0dd",
+          "gitPath": "public/images/080622_0505_xvii8.jpg",
+          "width": 283,
+          "height": 195,
+          "format": "jpeg",
+          "sha256": "3595497c5a903a8857ad2dfc3c2314e136f67223449e2e05f37da693cfe5e2f5"
+        },
+        {
+          "order": 9,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii9.jpg",
+          "gitBlob": "f605fcbd4854584185b5d1fe5bca50c92493f430",
+          "gitPath": "public/images/080622_0505_xvii9.jpg",
+          "width": 425,
+          "height": 272,
+          "format": "jpeg",
+          "sha256": "fb8345d4ac69709c0b1fa25d18984b5f2afaf4b3cbb2358252ec10d13a520188"
+        },
+        {
+          "order": 10,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii10.jpg",
+          "gitBlob": "1720f95acec7ba46a7060b766828b32e15fda940",
+          "gitPath": "public/images/080622_0505_xvii10.jpg",
+          "width": 459,
+          "height": 327,
+          "format": "jpeg",
+          "sha256": "744499dbda49b2de18f404d4182492b9d74ecd0a466163eae668d069c446d39d"
+        },
+        {
+          "order": 11,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii11.jpg",
+          "gitBlob": "0b529d3e0b9c5a177332f8ae5d756819a56ea213",
+          "gitPath": "public/images/080622_0505_xvii11.jpg",
+          "width": 375,
+          "height": 214,
+          "format": "jpeg",
+          "sha256": "e4ab57236adb907aa6164428686d2b87304f898be25fd38dadc048936db982c2"
+        },
+        {
+          "order": 12,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii12.jpg",
+          "gitBlob": "4fce00692522dd9e3d2137c645f72eb4c32dc11a",
+          "gitPath": "public/images/080622_0505_xvii12.jpg",
+          "width": 495,
+          "height": 305,
+          "format": "jpeg",
+          "sha256": "a9896c92d7fe57aad3c597a9194dd3b4dcef32edb318b9dac28ec6fff55e2b6e"
+        },
+        {
+          "order": 13,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii13.jpg",
+          "gitBlob": "dca83608d05dec989cb45df7f86c621e9f8e7bb2",
+          "gitPath": "public/images/080622_0505_xvii13.jpg",
+          "width": 461,
+          "height": 241,
+          "format": "jpeg",
+          "sha256": "9d3d64d18ea3fed76e2309758ddb6fb93b3ea1309cebea79fbb9c701faa378c6"
+        },
+        {
+          "order": 14,
+          "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_0505_xvii14.jpg",
+          "gitBlob": "1f2b701064cf0164fa868fff4ec8bfdee3eaffca",
+          "gitPath": "public/images/080622_0505_xvii14.jpg",
+          "width": 495,
+          "height": 225,
+          "format": "jpeg",
+          "sha256": "8115383e164bbee3ac7c263edd72d450d7ccbd1d3dbe4b3d38dc2ee243ee955b"
+        }
+      ],
+      "attachmentHints": []
+    }
+  ]
+}
