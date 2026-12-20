@@ -7,6 +7,25 @@ dist/
 
 # dependencies
 node_modules/
+/.pnpm-store/
+/.uv-cache/
+/.uv-cache-*/
+__pycache__/
+*.pyc
+
+# Local translation scratch files and one-off publication requests
+/.agent-tmp/
+/.agent-work/
+/tmp/
+/tmp-*-images*/
+/tmp-image-transfer/
+/.tmp-*
+/.registry-request-*.json
+/.source-request-*.json
+/publication-*.json
+*.tmp
+*.swp
+Thumbs.db
 
 # Local article originals
 /originals/
