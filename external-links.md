@@ -3954,6 +3954,10 @@
 
 - `src/content/posts/translations/diy-and-dragons-sub-hex-crawling-part-1.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19FYJW0gtKusfHNydg?e=eTYOAT>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19FhcA_0tR-D7CImiw?e=ehdu3x>
 
 - `src/content/posts/translations/e5e-weapon-properties.mdx`
@@ -3961,6 +3965,10 @@
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19FiND9AVGHPOspScg?e=f7Sdh2>
 
 - `src/content/posts/translations/e5e-weapon-properties.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19dUDay03MgNRd31xg?e=XufoDS>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
 
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19gQQVMFFWY1J_hqIw?e=vTyNcM>
 
@@ -3978,12 +3986,21 @@
 
 - `src/content/posts/translations/e5e-clothing.mdx`
 
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hWtDTlK9IQjozOaA?e=G1JgtP>
+
+- `src/content/posts/translations/e5e-wizard-traditions.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA19hWtDTlK9IQjozOaA?e=ReepyW>
+
+- `src/content/posts/translations/e5e-rogue-archetypes.mdx`
+
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19hfR0nPgX9kJFh7qw?e=wn5LLV>
 
 - `src/content/posts/translations/e5e-spellcasting.mdx`
 
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19hh-FGXrPYE5YJEcA?e=MlqIr3>
 
+- `src/content/posts/translations/e5e-first-level-spells.mdx`
 - `src/content/posts/translations/e5e-spellcasting.mdx`
 
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19hjzfO2RsBxQOL_Qw?e=VLXdTo>
@@ -3997,6 +4014,14 @@
 ## <https://1drv.ms/w/s!Atcrhwwo1lBA19kDP7z616Ialm41BA?e=GSEZAC>
 
 - `src/content/posts/translations/srd-51-nonplayer-characters.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA1tFhGVLuVDnjGinB0w?e=N9bWhF>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
+## <https://1drv.ms/w/s!Atcrhwwo1lBA1tFjJoxNs78oKolfeA?e=QR3ybp>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
 
 ## <https://1drv.ms/w/s!Atcrhwwo1lBAwtNd_SuxFDbTTE6Y3w>
 
@@ -5023,6 +5048,22 @@
 
 - `src/content/posts/translations/glenn-blacow-aspects-of-adventure-gaming.mdx`
 
+## <https://cyborgsandmages.wordpress.com/2022/04/14/basic-martial-techniques-e5e>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/04/14/fighting-styles-e5e>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/04/14/martial-schools-e5e>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
+## <https://cyborgsandmages.wordpress.com/2022/04/14/martial-techniques-e5e>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
 ## <https://cyborgsandmages.wordpress.com/2022/07/05/%d1%87%d1%82%d0%be-%d0%b4%d0%b5%d0%bb%d0%b0%d0%b5%d1%82-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b5-%d0%b8%d1%81%d1%81%d0%bb%d0%b5%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8>
 
 - `src/content/posts/translations/angrygm-what-makes-exploration.mdx`
@@ -5038,6 +5079,10 @@
 ## <https://cyborgsandmages.wordpress.com/2022/08/07/uplotnenie-v-dejstvii-ot-600-stranichnogo-ap-do-3-stranichnogo-hexcrawl>
 
 - `src/content/posts/translations/kingmaker-condensed.mdx`
+
+## <https://cyborgsandmages.wordpress.com/martial-maneuvers-e5e>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
 
 ## <https://cyborgsandmages.wordpress.com/wp-content/uploads/2021/04/adventuring-charter.pdf>
 
@@ -6353,6 +6398,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Knights_in_Silver>
 
 - `src/content/posts/forgotten-realms/knights-in-silver.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Kraken_Society>
+
+- `src/content/posts/forgotten-realms/kraken-society.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Lathander>
 
@@ -12332,6 +12381,26 @@
 
 - `src/content/posts/translations/alexandrian-advanced-npc-roleplaying-templates.mdx`
 
+## <https://thedarkelf007.home.blog>
+
+- `src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx`
+
+## <https://thedarkelf007.home.blog/2019/06/25/dnd-mystara-weapon-mastery>
+
+- `src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx`
+
+## <https://thedarkelf007.home.blog/2020/02/27/dnd-downtime-levels-recovery>
+
+- `src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx`
+
+## <https://thedarkelf007.home.blog/2020/09/07/rpg-sourcebooks-rc>
+
+- `src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx`
+
+## <https://thedarkelf007.home.blog/2020/09/30/dnd-weapons-mastery-pike>
+
+- `src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx`
+
 ## <https://thehitformula.com/2013/04/30/songwriting-tips-try-david-bowies-cut-up-method-of-writing-lyrics>
 
 - `src/content/posts/translations/dmdavid-role-of-die-roll-love-letter.mdx`
@@ -12602,6 +12671,10 @@
 
 - `src/content/posts/translations/keith-baker-eberron-playing-warforged.mdx`
 
+## <https://vk.com/@dnd_for_all-kit-beiker-o-knige-po-eberronu-dlya-pyatoi-redakcii-dd>
+
+- `src/content/posts/translations/keith-baker-wayfinders-guide-to-eberron.mdx`
+
 ## <https://vk.com/@dnd_for_all-korenast-i-surov-istoriya-dvarfov-ot-maikla-merlsa>
 
 - `src/content/posts/translations/mike-mearls-dwarves-and-duergar.mdx`
@@ -12613,6 +12686,10 @@
 ## <https://vk.com/@dnd_for_all-proklyatye-predmety-kotorye-svedut-vashih-igrokov-s-uma-chas>
 
 - `src/content/posts/translations/seven-cursed-weapons-part-one.mdx`
+
+## <https://vk.com/@dnd_for_all-tiamat-boginya-zlyh-drakonov-v-dd>
+
+- `src/content/posts/translations/mike-mearls-tiamat.mdx`
 
 ## <https://vk.com/@dnd_for_all-vse-o-glubokovode-intervu-s-dzheremi-krofordom-i-krisom-perk>
 
@@ -14304,6 +14381,10 @@
 
 - `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
 
+## <https://www.dmsguild.com/product/305891/Palants-Guide-to-Combat>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
+
 ## <https://www.dmsguild.com/product/309926/Trinkets-of-Baldurs-Gate?affiliate_id=3014>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
@@ -15451,6 +15532,10 @@
 ## <https://www.drivethrurpg.com/product/377652/Doctrine-of-Ghul?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-ptolus-city-of-adventure.mdx`
+
+## <https://www.drivethrurpg.com/product/379531/E5E--Palant-Notes-about-Combat-Issue-1>
+
+- `src/content/posts/translations/e5e-martial-schools.mdx`
 
 ## <https://www.drivethrurpg.com/product/380768/The-Runeblood-Blessing?affiliate_id=81207>
 

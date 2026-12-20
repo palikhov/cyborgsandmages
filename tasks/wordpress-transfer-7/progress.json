@@ -1171,85 +1171,1781 @@
     "warnings": []
   },
   "WP-437": {
-    "state": "working"
+    "state": "done",
+    "kind": "translation",
+    "title": "Как собрать библиотеку для магических исследований",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/%d0%b1%d0%b8%d0%b1%d0%bb%d0%b8%d0%be%d1%82%d0%b5%d0%ba%d0%b8-%d0%bd%d0%b5%d0%be%d0%b1%d1%85%d0%be%d0%b4%d0%b8%d0%bc%d0%b0%d1%8f-%d0%b2%d0%b5%d1%89%d1%8c-%d0%b4%d0%bb%d1%8f-%d0%b8%d1%81%d1%81%d0%bb",
+    "originalTitle": "Research Libraries and Special Collections",
+    "archive": [
+      {
+        "date": "2019-09-17T16:26:38+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/09/17/%d0%b1%d0%b8%d0%b1%d0%bb%d0%b8%d0%be%d1%82%d0%b5%d0%ba%d0%b8-%d0%bd%d0%b5%d0%be%d0%b1%d1%85%d0%be%d0%b4%d0%b8%d0%bc%d0%b0%d1%8f-%d0%b2%d0%b5%d1%89%d1%8c-%d0%b4%d0%bb%d1%8f-%d0%b8%d1%81%d1%81%d0%bb/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Сколько стоит библиотека для изучения заклинаний пятого круга, когда пора нанять библиотекаря и почему волшебнику не стоит пренебрегать напыщенными трактатами о посохах.",
+    "tags": [
+      "Перевод",
+      "Unknown",
+      "D&D 5e",
+      "Homebrew",
+      "Простой",
+      "Магические предметы",
+      "Создание предметов",
+      "Заклинания",
+      "Деньги и цены"
+    ],
+    "review": {
+      "source": "В архивной записи нет подписи создателя правил. Версия 0.1.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Проверены пять ступеней стоимости, КС, круги, редкость предметов и штатные требования только там, где они указаны.",
+      "proofreading": "Вместо сплошного абзаца выделены описания ступеней. Сохранена авторская ирония о трактате.",
+      "recheck": "Проверены сложение 5 и 2 процентов, отдельные бонусы 3 и 1 процента и разные виды библиотек.",
+      "format": "Пять подрубрик и два раздела.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Unknown».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/research-libraries.mdx",
+    "date": "2026-12-20T19:16:51+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как собрать библиотеку для магических исследований",
+      "description": "ПЕРЕВОД - Сколько стоит библиотека для изучения заклинаний пятого круга, когда пора нанять библиотекаря и почему волшебнику не стоит пренебрегать напыщенными трактатами о посохах.",
+      "date": "2026-12-20T19:16:51+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/09/17/%d0%b1%d0%b8%d0%b1%d0%bb%d0%b8%d0%be%d1%82%d0%b5%d0%ba%d0%b8-%d0%bd%d0%b5%d0%be%d0%b1%d1%85%d0%be%d0%b4%d0%b8%d0%bc%d0%b0%d1%8f-%d0%b2%d0%b5%d1%89%d1%8c-%d0%b4%d0%bb%d1%8f-%d0%b8%d1%81%d1%81%d0%bb",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-438": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Дикий космос Забытых Королевств. Расстояния и время в пути",
+    "author": "Jeff Grubb",
+    "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/dikij-kosmos-zabytyh-korolevstv",
+    "originalTitle": "Realmspace. Travel Times",
+    "archive": [
+      {
+        "date": "2022-07-25T05:26:55+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/dikij-kosmos-zabytyh-korolevstv/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Сколько лететь с Торила на Карпри или Х’Кату? Схема восьми орбит и три таблицы времени в пути для Spelljammer.",
+    "tags": [
+      "Перевод",
+      "Забытые Королевства",
+      "AD&D и BECMI",
+      "Путешествия",
+      "Навигация",
+      "Карты",
+      "Космология",
+      "Инструменты Мастера"
+    ],
+    "review": {
+      "source": "Русская архивная таблица и схема Realmspace. Авторство набора сверено по параллельной публикации о Грейхоке, переводчик не подписан.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сверены три таблицы в HTML и названия на рисунке. Все 112 значений вне диагоналей соответствуют сумме либо разности времён от Солнца.",
+      "proofreading": "Единицы времени вынесены в заголовок, кодам планет дана русская расшифровка. Вместо Капри на схеме Karpri.",
+      "recheck": "Сверены 8 расстояний от Солнца и 16 прочерков. Имена Карпри, Глит, Гарден и Х’Ката сопоставлены со статьёй о небесных телах Торила.",
+      "format": "Две матрицы с шапками и отдельная таблица расстояний, легенда и схема.",
+      "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0226_1.png",
+        "file": "public/images/realmspace-travel-times-1.png",
+        "sha256": "c41899662865a20fd9db73ac30eaf25a5037b45f68989affb75328e87fd65435",
+        "note": "Солнце и восемь орбит от Анадии до Х’Каты в пространстве Забытых Королевств · public/images/realmspace-travel-times-1.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/realmspace-travel-times.mdx",
+    "date": "2026-12-20T19:17:14+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Дикий космос Забытых Королевств. Расстояния и время в пути",
+      "description": "ПЕРЕВОД - Сколько лететь с Торила на Карпри или Х’Кату? Схема восьми орбит и три таблицы времени в пути для Spelljammer.",
+      "date": "2026-12-20T19:17:14+02:00",
+      "author": "Jeff Grubb",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/dikij-kosmos-zabytyh-korolevstv",
+      "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-439": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Spelljammer. «Ночной волк», разведчик водони",
+    "author": "Dale \"Slade\" Henson",
+    "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/nochnoj-volk-nightwolf",
+    "originalTitle": "Nightwolf (Vodoni Scout)",
+    "archive": [
+      {
+        "date": "2022-07-25T06:22:18+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/nochnoj-volk-nightwolf/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Волчья голова на носу этого судна нужна только для устрашения. Почему же даже без тарана «Ночной волк» так опасен? Характеристики, вооружение и план двух палуб.",
+    "tags": [
+      "Перевод",
+      "Dale \"Slade\" Henson",
+      "AD&D и BECMI",
+      "Снаряжение",
+      "Оружие и доспехи",
+      "Путешествия",
+      "Сражение",
+      "Тактика",
+      "Карты"
+    ],
+    "review": {
+      "source": "По структуре и данным русской карточки использован Ship Recognition Manual, War Captain’s Companion. Автор плана отдельно установлен по SJA4. Легенда сопоставлена с английской подписью из Under the Dark Fist.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сверены 40 очков корпуса, 3/40, класс B, две средние катапульты по три человека и кормовой метатель с таким же расчётом. Носовая голова не служит тараном.",
+      "proofreading": "Исправлено описание силуэта, сохранены шутка о врагах и игра слов с «одиноким волком».",
+      "recheck": "Проверены условия потери боеспособности, ширина корпуса 20 футов и размах крыльев 80 футов, десять позиций плана.",
+      "format": "Две таблицы оснащения, масштаб и отдельная нумерация палуб.",
+      "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Dale \"Slade\" Henson».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0321_n1.png",
+        "file": "public/images/spelljammer-nightwolf-1.png",
+        "sha256": "45abf61e4f7cec336144f6529ece307b1c2fe8ea0d2e7e73bb8ec900cbef1873",
+        "note": "Разведчик водони в форме крылатого волка. Планы верхней и главной палуб · public/images/spelljammer-nightwolf-1.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/spelljammer-nightwolf.mdx",
+    "date": "2026-12-20T19:17:38+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Spelljammer. «Ночной волк», разведчик водони",
+      "description": "ПЕРЕВОД - Волчья голова на носу этого судна нужна только для устрашения. Почему же даже без тарана «Ночной волк» так опасен? Характеристики, вооружение и план двух палуб.",
+      "date": "2026-12-20T19:17:38+02:00",
+      "author": "Dale \"Slade\" Henson",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/nochnoj-volk-nightwolf",
+      "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-440": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Spelljammer. Эльфийский военный корабль",
+    "author": "Dale \"Slade\" Henson",
+    "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/letayushhij-korabl-voenkor-man-o-war",
+    "originalTitle": "Man-o-War",
+    "archive": [
+      {
+        "date": "2022-07-25T06:18:03+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/letayushhij-korabl-voenkor-man-o-war/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Почему крылья живого корабля приходится подрезать и как к растущему корпусу привить камень? Параметры эльфийского военного корабля и план трёх палуб.",
+    "tags": [
+      "Перевод",
+      "Dale \"Slade\" Henson",
+      "AD&D и BECMI",
+      "Снаряжение",
+      "Оружие и доспехи",
+      "Путешествия",
+      "Сражение",
+      "Тактика",
+      "Карты"
+    ],
+    "review": {
+      "source": "Сопоставлены русский текст, карточка и общий справочник кораблей Spelljammer. Карточка и план TSR сверены с текстовой версией Ship Recognition Manual по имеющимся материалам.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Масса 60 тонн по шкале тоннажа, экипаж 10/60, класс C, запрет посадки и все три типа орудий соответствуют архиву. У карточки отдельная оговорка о малом кормиле.",
+      "proofreading": "Название согласовано с «Кораблями дикого космоса». Уточнены рост крыльев и ремонт прививкой деревянных и каменных блоков.",
+      "recheck": "Повторно сверены 11, 8 и 2 метки на плане, три расчёта по типам вооружения, масштаб и разница в кормиле.",
+      "format": "Убрана повреждённая вставка выравнивания. Обе картинки, две таблицы и перечни палуб сохранены.",
+      "media": "Перенесено и проверено иллюстраций — 2. Обложка ~assets/covers/spelljammer-elven-man-o-war.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "9 по справочнику с авторским тегом «Dale \"Slade\" Henson».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0317_1.png",
+        "file": "public/images/spelljammer-elven-man-o-war-1.png",
+        "sha256": "df7dfa2021d2510b0addb36e352a4bb404d7149ce3bb6d02c8312110fb6c0a53",
+        "note": "Живой эльфийский корабль с золотистыми крыльями и английская карточка его параметров · public/images/spelljammer-elven-man-o-war-1.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0317_2.png",
+        "file": "public/images/spelljammer-elven-man-o-war-2.png",
+        "sha256": "236a28f118930434eae40136c119670ab3063e3c3d177e116d92a56a7c0947cb",
+        "note": "Палубы эльфийского военного корабля и продольный разрез с видом на трюм · public/images/spelljammer-elven-man-o-war-2.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/spelljammer-elven-man-o-war.mdx",
+    "date": "2026-12-20T19:17:53+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Spelljammer. Эльфийский военный корабль",
+      "description": "ПЕРЕВОД - Почему крылья живого корабля приходится подрезать и как к растущему корпусу привить камень? Параметры эльфийского военного корабля и план трёх палуб.",
+      "date": "2026-12-20T19:17:53+02:00",
+      "author": "Dale \"Slade\" Henson",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/letayushhij-korabl-voenkor-man-o-war",
+      "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/spelljammer-elven-man-o-war.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-441": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Spelljammer. «Паук смерти» неоги",
+    "author": "Dale \"Slade\" Henson",
+    "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/pauk-smerti-deathspider",
+    "originalTitle": "Deathspider",
+    "archive": [
+      {
+        "date": "2022-07-25T06:27:37+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/pauk-smerti-deathspider/"
+      }
+    ],
+    "description": "ПЕРЕВОД - В полом брюшке этого корабля целиком помещается «Паук мысли». Кто ведёт громадину в бой, сколько воздуха нужно её команде и в каких направлениях стреляют четыре баллисты?",
+    "tags": [
+      "Перевод",
+      "Dale \"Slade\" Henson",
+      "AD&D и BECMI",
+      "Снаряжение",
+      "Оружие и доспехи",
+      "Путешествия",
+      "Сражение",
+      "Тактика"
+    ],
+    "review": {
+      "source": "Сопоставлены русский текст, карточка и общий справочник кораблей Spelljammer. Сверено английское описание Deathspider в Ship Recognition Manual. У сопроводительной карточки иная система параметров.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Проверены восемь неоги и их личные слуги, расход воздуха в расчёте на 34 человека, вместимость брюшка и четыре сектора вооружения.",
+      "proofreading": "Исправлено буквальное «землистый амбал» и восстановлен смысл forestalling. Корабли в брюшке обозначены как типы судов.",
+      "recheck": "Легенда не подменяет исходные 100 очков корпуса, бронезащиту 5 и главное кормило значениями на рисунке. Повторно сверены четыре баллисты и число людей в расчёте.",
+      "format": "Описание, таблицы и отдельные пояснения к альтернативной карточке.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/spelljammer-neogi-deathspider.png. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "8 по справочнику с авторским тегом «Dale \"Slade\" Henson».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0326_d1.png",
+        "file": "public/images/spelljammer-neogi-deathspider-1.png",
+        "sha256": "4251d34a6512ff8b94c68e27e895bca3f69d276f3a9cd6034b69f04469b914b2",
+        "note": "Корабль неоги с полым красным брюшком и альтернативной карточкой параметров · public/images/spelljammer-neogi-deathspider-1.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/spelljammer-neogi-deathspider.mdx",
+    "date": "2026-12-20T19:18:04+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Spelljammer. «Паук смерти» неоги",
+      "description": "ПЕРЕВОД - В полом брюшке этого корабля целиком помещается «Паук мысли». Кто ведёт громадину в бой, сколько воздуха нужно её команде и в каких направлениях стреляют четыре баллисты?",
+      "date": "2026-12-20T19:18:04+02:00",
+      "author": "Dale \"Slade\" Henson",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/25/pauk-smerti-deathspider",
+      "translator": "Имя переводчика в архиве не указано. Перевод подписей и примечаний — Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/spelljammer-neogi-deathspider.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-442": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Spelljammer. «Цокотуха», «Стрекоза» и «Минога»",
+    "author": "Dale \"Slade\" Henson",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-czokotuha-damselfly",
+    "originalTitle": "Damselfly, Dragonfly and Lamprey Ship",
+    "archive": [
+      {
+        "date": "2022-09-01T12:05:07+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-czokotuha-damselfly/"
+      },
+      {
+        "date": "2022-09-01T12:06:45+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-strekoza-dragonfly/"
+      },
+      {
+        "date": "2022-09-01T12:09:49+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-minoga-udarnyj-lampreyship-striker/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Два десятитонных корабля для контрабандистов, отшельников и магов и боевая «Минога» с управляемыми челюстями. Варианты вооружения и параметры ударной модели.",
+    "tags": [
+      "Перевод",
+      "Dale \"Slade\" Henson",
+      "AD&D и BECMI",
+      "Снаряжение",
+      "Оружие и доспехи",
+      "Путешествия",
+      "Сражение",
+      "Тактика"
+    ],
+    "review": {
+      "source": "Сведены три самостоятельные записи одного цикла, а не только первая. Для «Цокотухи» и «Стрекозы» доступно сопоставление с английскими описаниями Ship Recognition Manual. «Минога» проверена по третьей русской записи.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Различены три альтернативы для «Цокотухи», две для «Стрекозы» и штатное вооружение «Миноги». Сохранены версии происхождения, доли движителей и эффект челюстей.",
+      "proofreading": "Сохранены шутка о нелюдимом маге и сомнения автора в эффективности тарана. Striker здесь модификация боевого корабля, а не роль атакующего в группе.",
+      "recheck": "Сверены все комплекты, манёвренность D/C/B, посадка, расчёты и различия между 6 и 3 тоннами. Ударной модели нужно на одного члена экипажа больше.",
+      "format": "Три описания, шесть таблиц и отдельная оговорка об ударной модели.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Dale \"Slade\" Henson».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/spelljammer-damselfly-dragonfly-lamprey.mdx",
+    "date": "2026-12-20T19:18:15+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Spelljammer. «Цокотуха», «Стрекоза» и «Минога»",
+      "description": "ПЕРЕВОД - Два десятитонных корабля для контрабандистов, отшельников и магов и боевая «Минога» с управляемыми челюстями. Варианты вооружения и параметры ударной модели.",
+      "date": "2026-12-20T19:18:15+02:00",
+      "author": "Dale \"Slade\" Henson",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/09/01/korabl-spelldzhammer-czokotuha-damselfly",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-443": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Spelljammer. Складной астральный скиф",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/20/folding-astral-skiff",
+    "originalTitle": "Folding Astral Skiff",
+    "archive": [
+      {
+        "date": "2022-08-20T22:50:04+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/20/folding-astral-skiff/"
+      }
+    ],
+    "description": "ПЕРЕВОД - В кармане лежит металлический куб, а стоит его раскрыть — перед вами целое судно. Как развернуть скиф и что помешает снова сложить его в куб.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "D&D 5e",
+      "Магические предметы",
+      "Снаряжение",
+      "Путешествия"
+    ],
+    "review": {
+      "source": "Сопоставлены обе версии одного архивного материала. В зеркале запись подписана Антоном Палиховым. Отдельная подпись переводчика отсутствует.",
+      "language": "Архивная билингва. Сверка и редактура русского текста по английской версии.",
+      "fidelity": "Сохранены 45 000 зм, редкость, действие для каждого превращения, ограничение раз в день только для раскрытия и наличие свободного места.",
+      "proofreading": "Убрана тавтология, исключение о штатном имуществе вынесено в отдельную фразу.",
+      "recheck": "У куба ребро 6 дюймов, а 15 см — округление. Проверены блокировка сворачивания существами и исключение для обычного содержимого.",
+      "format": "Одно описание вместо двуязычного повтора.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "6 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/folding-astral-skiff.mdx",
+    "date": "2026-12-20T19:18:29+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Spelljammer. Складной астральный скиф",
+      "description": "ПЕРЕВОД - В кармане лежит металлический куб, а стоит его раскрыть — перед вами целое судно. Как развернуть скиф и что помешает снова сложить его в куб.",
+      "date": "2026-12-20T19:18:29+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/20/folding-astral-skiff",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-444": {
-    "state": "pending"
+    "state": "done",
+    "kind": "native",
+    "title": "Библиография Spelljammer для AD&D",
+    "author": "Штормовая башня",
+    "translator": null,
+    "sourceUrl": "https://stormtower.ru/obzor/bibliografiya-spelljammer.html",
+    "originalTitle": "Библиография Spelljammer",
+    "archive": [
+      {
+        "date": "2022-07-25T05:50:54+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/25/bibliografiya-spelljammer-po-add/"
+      }
+    ],
+    "description": "Коробочные наборы, справочники и приключения Spelljammer с каталожными номерами TSR, журнальные статьи и сценарии с указанием уровней.",
+    "tags": [
+      "Ресурсы",
+      "AD&D и BECMI",
+      "Приключения",
+      "История НРИ"
+    ],
+    "review": {
+      "source": "Проверено по публикации «Штормовой башни» от 1 января 2017 года. Отдельной подписи составителя нет.",
+      "language": "Русская библиография с оригинальными названиями изданий.",
+      "fidelity": "Сопоставлены названия, авторство и номера обеих таблиц с первоисточником. Сохранены строки с неопределённой системой и раздел Polyhedron, пустой в источнике.",
+      "proofreading": "Заголовки, расшифровки и названия разделов по-русски, библиографические названия оставлены на языке публикаций.",
+      "recheck": "Сверены 16 строк Dragon, 13 Dungeon и два разных вида примечаний, номера 2159, четыре коробки, 11 дополнений и шесть приключений.",
+      "format": "Восстановлены шапки таблиц, ссылки на три перевода и два маркера сносок.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, tags.",
+      "tags": "4 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 3. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/spelljammer-bibliography.mdx",
+    "date": "2026-12-20T19:18:39+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Библиография Spelljammer для AD&D",
+      "description": "Коробочные наборы, справочники и приключения Spelljammer с каталожными номерами TSR, журнальные статьи и сценарии с указанием уровней.",
+      "date": "2026-12-20T19:18:39+02:00",
+      "author": "Штормовая башня",
+      "sourceUrl": "https://stormtower.ru/obzor/bibliografiya-spelljammer.html"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
   },
   "WP-445": {
-    "state": "pending"
+    "state": "done",
+    "kind": "native",
+    "title": "Dragonstar. Заклинания на флешке и драконы у власти",
+    "author": "Сообщество D&D (dnd_group)",
+    "translator": null,
+    "sourceUrl": "https://vk.com/@dnd_group-dragonstar",
+    "originalTitle": "Dragonstar",
+    "archive": [
+      {
+        "date": "2022-08-12T01:53:08+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/12/dragonstar/"
+      }
+    ],
+    "description": "Межзвёздная империя драконов, пантеон из двенадцати типов богов и арканисты с электронными книгами заклинаний в сеттинге для D&D 3.0.",
+    "tags": [
+      "Обзор",
+      "D&D 3.x",
+      "Драконы",
+      "Расы",
+      "Фэнтезийные жанры",
+      "Космология"
+    ],
+    "review": {
+      "source": "Источник в архиве — dnd_group. Личная подпись отсутствует. Названия двух базовых книг и издатель сверены по вступлению к Starfarer’s Handbook.",
+      "language": "Русский авторский обзор.",
+      "fidelity": "Сохранены устройство империи, перечень рас и бонус +2, 12 типов, пример флешки и числа из авторского обзора.",
+      "proofreading": "Выправлены повторы, аксиома Эскобара и шутка о галактическом дваче оставлены. Уточнено название Galaxy Guide.",
+      "recheck": "Заново прочитаны примеры магии, технологии и начальная цитата с подписью. Цель перехода на Радагастопедию восстановлена из ссылки VK в кодировке Windows-1251.",
+      "format": "Отдельная цитата, портрет и три раздела. Заголовки сформированы по переходам между темами.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/dragonstar.png. Отдельных приложений не выявлено.",
+      "metadata": "articles · title, description, date, author, sourceUrl, cover, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 5. ",
+      "technical": "Пройдены native. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_2248_dragonstar1.png",
+        "file": "public/images/dragonstar-1.png",
+        "sha256": "d254d7f8752fd488086707a12a0145ee99bc3bdaf8277076899a1243f8f4f248",
+        "note": "Остроухий офицер в парадном мундире с наградами на фоне эмблемы · public/images/dragonstar-1.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/articles/dragonstar.mdx",
+    "date": "2026-12-20T19:18:41+02:00",
+    "checks": {
+      "native": true
+    },
+    "attributes": {
+      "title": "Dragonstar. Заклинания на флешке и драконы у власти",
+      "description": "Межзвёздная империя драконов, пантеон из двенадцати типов богов и арканисты с электронными книгами заклинаний в сеттинге для D&D 3.0.",
+      "date": "2026-12-20T19:18:41+02:00",
+      "author": "Сообщество D&D (dnd_group)",
+      "sourceUrl": "https://vk.com/@dnd_group-dragonstar",
+      "cover": "~assets/covers/dragonstar.png"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": [],
+    "changedFiles": [],
+    "warnings": []
   },
   "WP-446": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Какой мир подразумевают правила Classic Traveller",
+    "author": "Omer Golan-Joel",
+    "translator": "Snarls-at-Fleas (русская публикация)",
+    "sourceUrl": "https://telegra.ph/O-Classic-Traveller-06-26",
+    "originalTitle": "Classic Traveller",
+    "archive": [
+      {
+        "date": "2022-07-03T15:26:16+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%ba%d1%80%d0%be%d1%81%d1%81%d0%bf%d0%be%d1%81%d1%82-%d0%be-classic-traveller/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Перелёт до соседней планеты обходится в три тысячи долларов, и ещё не факт, что вы его переживёте. Что это значит для путешественников, пиратов и наёмников?",
+    "tags": [
+      "Перевод",
+      "Omer Golan-Joel",
+      "Traveler",
+      "Путешествия",
+      "Экономика",
+      "Деньги и цены",
+      "Миростроение",
+      "Массовые сражения"
+    ],
+    "review": {
+      "source": "Омер Голан-Джоэл назван автором мысли. Запись от 26 июня подписана Snarls-at-Fleas. Доступен русский текст, исходная переписка ACKS не приложена.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Проверены цены, валюта и 15 % риска гибели. Различены два способа перелёта и три группы, которым доступны постоянные путешествия.",
+      "proofreading": "Сохранены рубленые фразы о перелёте в один конец и сравнение Картахены с днём «Д». Исправлено название издательства.",
+      "recheck": "Сверены 1 000 кредитов, 3 000 долларов и различие между платой за парсек и за весь субсектор в ценах 2020 года.",
+      "format": "Подпись, рисунок и три раздела. В тегах использовано каноническое написание Traveler из справочника.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/classic-traveller-isolated-worlds.jpg. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "8 по справочнику с авторским тегом «Omer Golan-Joel».",
+      "links": "Сверено адресов по реестрам — 3. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1225_C1.jpg",
+        "file": "public/images/classic-traveller-isolated-worlds-1.jpg",
+        "sha256": "1278dae2bddbefcae3ab111921e2cca94910b212c8cfc2a30679d427f882b5d4",
+        "note": "Торговый звездолёт на фоне космоса в двух ракурсах · public/images/classic-traveller-isolated-worlds-1.jpg · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/classic-traveller-isolated-worlds.mdx",
+    "date": "2026-12-20T19:18:43+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Какой мир подразумевают правила Classic Traveller",
+      "description": "ПЕРЕВОД - Перелёт до соседней планеты обходится в три тысячи долларов, и ещё не факт, что вы его переживёте. Что это значит для путешественников, пиратов и наёмников?",
+      "date": "2026-12-20T19:18:43+02:00",
+      "author": "Omer Golan-Joel",
+      "sourceUrl": "https://telegra.ph/O-Classic-Traveller-06-26",
+      "translator": "Snarls-at-Fleas (русская публикация)",
+      "cover": "~assets/covers/classic-traveller-isolated-worlds.jpg"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-447": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Общество Кракена. Культ на островах и шпионы на материке",
+    "author": "Wizards of the Coast",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://adventurersleague.wordpress.com/2018/07/20/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d1%80%d0%b0%d0%ba%d0%b5%d0%bd%d0%b0",
+    "originalTitle": "Storm King’s Thunder. The Kraken Society",
+    "archive": [
+      {
+        "date": "2018-07-20T21:52:51+03:00",
+        "url": "https://adventurersleague.wordpress.com/2018/07/20/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d1%80%d0%b0%d0%ba%d0%b5%d0%bd%d0%b0/"
+      },
+      {
+        "date": "2018-07-20T21:52:51+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/20/obshhestvo-krakena/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Кто служит Сларкретелу на Пурпурных Скалах и в городах Севера, зачем кракену война с драконами и почему Имрит нужен живой Хекатон.",
+    "tags": [
+      "Перевод",
+      "Забытые Королевства",
+      "D&D 5e",
+      "Организации",
+      "Культы и религия",
+      "Север",
+      "Побережье Мечей",
+      "Драконы"
+    ],
+    "review": {
+      "source": "Сравнены обе публикации и текст The Kraken Society в Storm King’s Thunder. На вики в архиве стоит дополнительная ссылка. Старые материалы о Сларкретеле на сайте дают иные трактовки.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сохранено различие между культом на островах и организацией в городах, последовательность событий с королевой и королём, две цели Имрит.",
+      "proofreading": "Согласованы Сларкретел, Имрит, Хекатон и Пурпурные Скалы с ремиксом. Исправлены местоимения и тяжёлые обороты.",
+      "recheck": "В оригинале указано сорок тысяч лет, а не более сорока тысяч. Возвращение островитян к хозяину отделено от их возвращения в деревню.",
+      "format": "Восстановлены герб, тематические подзаголовки, предупреждение о сюжете и три внутренних перехода.",
+      "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/krakensocietysymbol.jpg",
+        "file": "public/images/kraken-society-1.jpg",
+        "sha256": "6e5229ce9897a220fa240bc75072b3b3ff37311e9ed56788f8d52c38ace61ec6",
+        "note": "Знак Общества Кракена. Головоногий моллюск с раскинутыми щупальцами · public/images/kraken-society-1.jpg · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/kraken-society.mdx",
+    "date": "2026-12-20T19:18:54+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Общество Кракена. Культ на островах и шпионы на материке",
+      "description": "ПЕРЕВОД - Кто служит Сларкретелу на Пурпурных Скалах и в городах Севера, зачем кракену война с драконами и почему Имрит нужен живой Хекатон.",
+      "date": "2026-12-20T19:18:54+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://adventurersleague.wordpress.com/2018/07/20/%d0%be%d0%b1%d1%89%d0%b5%d1%81%d1%82%d0%b2%d0%be-%d0%ba%d1%80%d0%b0%d0%ba%d0%b5%d0%bd%d0%b0",
+      "translator": "Имя переводчика в архиве не указано"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-448": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Жетон Серой Руки",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/10/12/gray-hand-token",
+    "originalTitle": "Gray Hand Token",
+    "archive": [
+      {
+        "date": "2019-10-12T18:55:34+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2019/10/12/gray-hand-token/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как заручиться расположением чиновников Вотердипа и призвать на помощь драконью защиту Агайрона.",
+    "tags": [
+      "Перевод",
+      "Забытые Королевства",
+      "Глубоководье",
+      "D&D 5e",
+      "Магические предметы",
+      "Организации",
+      "Заклинания"
+    ],
+    "review": {
+      "source": "Карточка Streets of Waterdeep без подписи автора.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены настройка, согласие Чёрного Посоха и оба варианта усиления.",
+      "proofreading": "Разделены варианты применения. Сохранены строгие условия расстояния и времени.",
+      "recheck": "Сверены предел хода, повышение ячейки на круг и перезарядка после отдыха.",
+      "format": "Свойство и список из двух вариантов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/gray-hand-token.mdx",
+    "date": "2026-12-20T19:19:04+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Жетон Серой Руки",
+      "description": "ПЕРЕВОД - Как заручиться расположением чиновников Вотердипа и призвать на помощь драконью защиту Агайрона.",
+      "date": "2026-12-20T19:19:04+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/10/12/gray-hand-token",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-449": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Печать вестника",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/07/stamp-of-the-messenger",
+    "originalTitle": "Stamp of the Messenger",
+    "archive": [
+      {
+        "date": "2022-08-07T00:35:42+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/stamp-of-the-messenger/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Серебряная печать сама запечатывает письма. У золотой есть ещё одна хитрость — стоит назвать адресата, и восковые крылья оживают.",
+    "tags": [
+      "Перевод",
+      "Забытые Королевства",
+      "Глубоководье",
+      "Магические предметы",
+      "Торговля и ремесло",
+      "Город"
+    ],
+    "review": {
+      "source": "В архивной статье нет персональной подписи. Город установлен по упоминанию герольда.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены заказ, право на герб, оба командных слова и ограничения на адресата.",
+      "proofreading": "Уточнено различие между печатью и её оттиском.",
+      "recheck": "Сверены две мили по прямой, скорость 60, высота около 10 футов.",
+      "format": "Два варианта одного предмета.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "6 по справочнику без авторского тега.",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/forgotten-realms/stamp-of-the-messenger.mdx",
+    "date": "2026-12-20T19:19:15+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Печать вестника",
+      "description": "ПЕРЕВОД - Серебряная печать сама запечатывает письма. У золотой есть ещё одна хитрость — стоит назвать адресата, и восковые крылья оживают.",
+      "date": "2026-12-20T19:19:15+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/07/stamp-of-the-messenger",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-450": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Вечногорящая свеча и огненное кресало",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/07/candle-of-everburning-and-flint-of-fire",
+    "originalTitle": "Candle of Everburning and Flint of Fire",
+    "archive": [
+      {
+        "date": "2022-08-07T05:53:03+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/08/07/candle-of-everburning-and-flint-of-fire/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как зажечь холодный огонь, спрятать костёр от чужих глаз или сохранить пламя свечи под водой.",
+    "tags": [
+      "Перевод",
+      "Unknown",
+      "Магические предметы",
+      "Снаряжение",
+      "Исследование",
+      "Выживание",
+      "Дикая местность"
+    ],
+    "review": {
+      "source": "Автор адаптации не подписан. В обеих частях сохранено указание на Encyclopedia Magica.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Проверены масса, время горения и эффекты обеих разновидностей кресала.",
+      "proofreading": "Уточнено, что новое пламя тоже тёмное, устранены повторы.",
+      "recheck": "Сверены 24 часа, 12 свечей, предел распространения 1 фут и видимость 5 футов.",
+      "format": "Два описания с подзаголовками разновидностей кресала.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Unknown».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/candle-of-everburning-flint-of-fire.mdx",
+    "date": "2026-12-20T19:19:24+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Вечногорящая свеча и огненное кресало",
+      "description": "ПЕРЕВОД - Как зажечь холодный огонь, спрятать костёр от чужих глаз или сохранить пламя свечи под водой.",
+      "date": "2026-12-20T19:19:24+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/08/07/candle-of-everburning-and-flint-of-fire",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-451": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Майк Мирлз о Тиамат, богине злых драконов",
+    "author": "Mike Mearls",
+    "translator": "D&D для всех (имя переводчика в архиве не указано). Доперевод — Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://www.dndbeyond.com/posts/146-tiamat-the-goddess-of-evil-dragons",
+    "originalTitle": "Tiamat, the Goddess of Evil Dragons",
+    "archive": [
+      {
+        "date": "2018-04-24T00:48:45+03:00",
+        "url": "https://adventurersleague.wordpress.com/2018/04/23/%d1%82%d0%b8%d0%b0%d0%bc%d0%b0%d1%82-%d0%b1%d0%be%d0%b3%d0%b8%d0%bd%d1%8f-%d0%b7%d0%bb%d1%8b%d1%85-%d0%b4%d1%80%d0%b0%d0%ba%d0%be%d0%bd%d0%be%d0%b2-%d0%b2-dd/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Почему драконы не правят Материальным планом, а их королева заточена в Авернусе? Майк Мирлз сопоставляет судьбу Тиамат с историей великанов и Культа Дракона.",
+    "tags": [
+      "Перевод",
+      "Mike Mearls",
+      "D&D 5e",
+      "Драконы",
+      "Космология",
+      "Забытые Королевства",
+      "Пантеоны и божества",
+      "Культы и религия",
+      "Tyranny of Dragons"
+    ],
+    "review": {
+      "source": "Проверены архив, ссылка на русский перевод и расшифровка беседы Тодда Кенрека с Майком Мирлзом в D&D Beyond от 2 февраля 2018 года. Сохранены примечания русского переводчика.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Восстановлены подводка ведущего, гипотеза о создательнице драконов, Уложение, хронология войны и победа сторонников Тиамат. Сверены примеры и все вопросы Мирлза.",
+      "proofreading": "Разделены голоса ведущего и собеседника, устранены повторы, сохранены паузы и разговорные вопросы.",
+      "recheck": "Повторно сверены смысл отрицаний о Внешних планах, степень уверенности Мирлза, доли отступления и тревожная концовка.",
+      "format": "Заставка, диалог с выделением имён, примечания и ссылка на перевод.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/mike-mearls-tiamat.jpg. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "9 по справочнику с авторским тегом «Mike Mearls».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/04/rise_of_tiamat.jpg",
+        "file": "public/images/mike-mearls-tiamat-1.jpg",
+        "sha256": "609eb207f511769c234c0dd0246a908930dedfd4932c9543ef6ae0e54730494f",
+        "note": "Пятиглавая Тиамат среди языков пламени · public/images/mike-mearls-tiamat-1.jpg · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/mike-mearls-tiamat.mdx",
+    "date": "2026-12-20T19:19:34+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Майк Мирлз о Тиамат, богине злых драконов",
+      "description": "ПЕРЕВОД - Почему драконы не правят Материальным планом, а их королева заточена в Авернусе? Майк Мирлз сопоставляет судьбу Тиамат с историей великанов и Культа Дракона.",
+      "date": "2026-12-20T19:19:34+02:00",
+      "author": "Mike Mearls",
+      "sourceUrl": "https://www.dndbeyond.com/posts/146-tiamat-the-goddess-of-evil-dragons",
+      "translator": "D&D для всех (имя переводчика в архиве не указано). Доперевод — Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/mike-mearls-tiamat.jpg"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-452": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Молох, изгнанный архидьявол",
+    "author": "Wizards of the Coast",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://adventurersleague.wordpress.com/2018/04/23/%d0%bc%d0%be%d0%bb%d0%be%d1%85-moloch",
+    "originalTitle": "Mordenkainen’s Tome of Foes. Moloch",
+    "archive": [
+      {
+        "date": "2018-04-24T00:28:05+03:00",
+        "url": "https://adventurersleague.wordpress.com/2018/04/23/%d0%bc%d0%be%d0%bb%d0%be%d1%85-moloch/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как ночная карга Малагард склонила Молоха к мятежу против Асмодея и что свергнутый владыка Малболжа готов предложить смертным за помощь в возвращении престола.",
+    "tags": [
+      "Перевод",
+      "Wizards of the Coast",
+      "D&D 5e",
+      "Бестиарий",
+      "Космология",
+      "Культы и религия",
+      "Политика и власть",
+      "Сюжетные зацепки"
+    ],
+    "review": {
+      "source": "Архив содержит перевод описания Молоха из Mordenkainen’s Tome of Foes с одной иллюстрацией. Ссылка на отдельную публикацию оригинала и подпись переводчика отсутствуют.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сопоставлены все шесть абзацев. По параллельному описанию Молоха проверены переговоры с юголотами и условия сделки со смертными.",
+      "proofreading": "Устранены разрывы строк и неясные местоимения, разделены восстание, попытка вернуть трон и нынешнее положение Молоха.",
+      "recheck": "Повторно проверены последовательность событий, пределы облика беса, имена Малагард и Гласии, мотивы найма юголотов и заключение об идолах.",
+      "format": "Сохранены вводная иллюстрация и шесть самостоятельных абзацев без служебной разметки.",
+      "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/mordenkainen-moloch.jpg. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
+      "tags": "8 по справочнику с авторским тегом «Wizards of the Coast».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/04/moloch.jpg",
+        "file": "public/images/mordenkainen-moloch-1.jpg",
+        "sha256": "ba73141f209fdbd844ba3f28fe333f761337941d5f3758c5e030c04ba2ba316a",
+        "note": "Молох с хлыстом в руке · public/images/mordenkainen-moloch-1.jpg · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/mordenkainen-moloch.mdx",
+    "date": "2026-12-20T19:19:44+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Молох, изгнанный архидьявол",
+      "description": "ПЕРЕВОД - Как ночная карга Малагард склонила Молоха к мятежу против Асмодея и что свергнутый владыка Малболжа готов предложить смертным за помощь в возвращении престола.",
+      "date": "2026-12-20T19:19:44+02:00",
+      "author": "Wizards of the Coast",
+      "sourceUrl": "https://adventurersleague.wordpress.com/2018/04/23/%d0%bc%d0%be%d0%bb%d0%be%d1%85-moloch",
+      "translator": "Имя переводчика в архиве не указано",
+      "cover": "~assets/covers/mordenkainen-moloch.jpg"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-453": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Кит Бейкер об Эберроне в пятой редакции D&D",
+    "author": "Keith Baker",
+    "translator": "D&D для всех (имя переводчика в архиве не указано)",
+    "sourceUrl": "https://www.youtube.com/watch?v=4oRRP354Ir8",
+    "originalTitle": "‘Wayfinder’s Guide to Eberron’ for Dungeons & Dragons 5th Edition",
+    "archive": [
+      {
+        "date": "2018-07-26T21:23:19+03:00",
+        "url": "https://adventurersleague.wordpress.com/2018/07/26/%d0%ba%d0%b8%d1%82-%d0%b1%d1%8d%d0%b9%d0%ba%d0%b5%d1%80-%d0%be-%d0%ba%d0%bd%d0%b8%d0%b3%d0%b5-%d0%bf%d0%be-%d1%8d%d0%b1%d0%b5%d1%80%d1%80%d0%be%d0%bd%d1%83-%d0%b4%d0%bb%d1%8f-%d0%bf%d1%8f%d1%82%d0%be/"
+      },
+      {
+        "date": "2018-07-26T21:23:19+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2018/07/26/kit-bejker-o-knige-po-eberronu-dlya-pyato/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Зачем жителям Кхорвайра магия, что общего у Шарна с бандитским Нью-Йорком и как Последняя война и дома с драконьими метками меняют судьбы искателей приключений.",
+    "tags": [
+      "Перевод",
+      "Keith Baker",
+      "D&D 5e",
+      "Eberron",
+      "История сеттингов",
+      "Фэнтезийные жанры",
+      "Миростроение",
+      "Кампания",
+      "Предыстории персонажей"
+    ],
+    "review": {
+      "source": "Сверены обе русские архивные копии, ссылка на «D&D для всех» и библиографические сведения ролика D&D Beyond от 23 июля 2018 года. Расшифровки видео для отдельной сверки речи нет.",
+      "language": "Архивный русский перевод, редакторская сверка и вычитка.",
+      "fidelity": "Сопоставлены обе версии рассказа от одностраничной заявки до заключения о войне и домах. Термины сверены с опубликованными беседами с Бейкером.",
+      "proofreading": "Разделены вступление и речь Бейкера. Сохранены примеры из фильмов и игр, вопросы персонажам и авторское различение силы и доступности магии.",
+      "recheck": "Проверены имена Кхорвайра, Ксен’дрика, Изумрудного Когтя и Дня Траура. Соблюдено различие между катастрофой и окончанием войны за два года до игры.",
+      "format": "Добавлены три подзаголовка и внутренняя ссылка на рассказ о Последней войне. Сохранена атрибуция русского текста.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Keith Baker».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/keith-baker-wayfinders-guide-to-eberron.mdx",
+    "date": "2026-12-20T19:19:56+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Кит Бейкер об Эберроне в пятой редакции D&D",
+      "description": "ПЕРЕВОД - Зачем жителям Кхорвайра магия, что общего у Шарна с бандитским Нью-Йорком и как Последняя война и дома с драконьими метками меняют судьбы искателей приключений.",
+      "date": "2026-12-20T19:19:56+02:00",
+      "author": "Keith Baker",
+      "sourceUrl": "https://www.youtube.com/watch?v=4oRRP354Ir8",
+      "translator": "D&D для всех (имя переводчика в архиве не указано)"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-454": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Исследовательские приёмы, классовые знания и репутация",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/04/e5e-nadstrojka-nad-sistemoj-klassov",
+    "originalTitle": "E5E Надстройка над системой классов",
+    "archive": [
+      {
+        "date": "2022-07-04T05:59:33+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/07/04/e5e-nadstrojka-nad-sistemoj-klassov/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как друиду освоиться в незнакомых землях, воину распознать зачарованный клинок, а плуту спасти союзника от разоблачения. Три дополнения к системе классов.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Homebrew",
+      "Классы",
+      "Развитие персонажа",
+      "Исследование",
+      "Навыки",
+      "Социальные взаимодействия"
+    ],
+    "review": {
+      "source": "Снимок архивной редакции E5E из блога «Киборги и Чародеи». Авторство относится к редакции правил.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сверены 10 приёмов друида, 9 приёмов воина, 4 знания друида, два набора по 3 воинских знания, по 3 варианта репутации воина и плута. Все примеры и способы применения сохранены.",
+      "proofreading": "Согласованы названия навыков и приёмов, исправлены переносы и повтор в скобках. В вводном списке семь классов при ошибочной цифре шесть, сохранены все названия без спорного числительного.",
+      "recheck": "Различены две версии Weapon Lore. У первой есть проверка без касания и нет сведений о проклятиях, у второй нет проверки взглядом, но можно распознать проклятие. Сверены пять КС и правила повторных бросков.",
+      "format": "Разделы по классам, подзаголовки для каждого приёма, таблица пяти КС. Отделены вводные правила и три варианта плута.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-exploration-lore-reputation.mdx",
+    "date": "2026-12-20T19:20:11+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Исследовательские приёмы, классовые знания и репутация",
+      "description": "ПЕРЕВОД - Как друиду освоиться в незнакомых землях, воину распознать зачарованный клинок, а плуту спасти союзника от разоблачения. Три дополнения к системе классов.",
+      "date": "2026-12-20T19:20:11+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/07/04/e5e-nadstrojka-nad-sistemoj-klassov",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-455": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Архетипы и дополнительные умения плута",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/04/14/rogue-e5e",
+    "originalTitle": "Плут | E5E",
+    "archive": [
+      {
+        "date": "2022-04-14T16:34:31+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/04/14/rogue-e5e/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Чем различаются три школы дуэли, как перехитрить ловушку, скрыться от преследователей или взять в союзники городскую толпу. Архетипы и варианты умений плута.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Homebrew",
+      "Классы",
+      "Подклассы",
+      "Боевые приёмы",
+      "Навыки",
+      "Развитие персонажа"
+    ],
+    "review": {
+      "source": "Запись E5E, редакция 007 от 28.05.2022. Сравнение с двумя историческими копиями b2c90774, 4197d73e подтверждает исходные неоднозначности. Архивный раздел «Задира» совпадает с Duelist, сверены все 11 техник.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сохранены три различных варианта дуэлянта. Сверены 9 выходок и 4 стойки, 11 техник, состояния и расходы, уровни 3/9/13/17 и отдельные варианты умений плута. Версии Duelist объединены по английскому тексту.",
+      "proofreading": "Восстановлены переносы и порядок колонок в разделе о ловушках. Различены расхождения исходных правил и ошибки старого перевода. Фрагменты рассказа о морских налётчиках и о семье якудза оборваны во всех сверенных версиях, лакуны отмечены многоточиями.",
+      "recheck": "Повторно сверены трата доблести раз за ход, Рывок, условие промаха нападающего при парировании, срок действия КЗ, бонусы от татуировок и восстановление ресурсов. В Head Strike сохранено расхождение характеристик, у Witty Repartee сам эффект относится к броску атаки.",
+      "format": "Отдельные разделы для архетипов, альтернативных умений и усиления убийцы. В списках разделены эффекты на выбор, у дуэлянта разграничены техники и стойки.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "9 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-rogue-archetypes.mdx",
+    "date": "2026-12-20T19:20:23+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Архетипы и дополнительные умения плута",
+      "description": "ПЕРЕВОД - Чем различаются три школы дуэли, как перехитрить ловушку, скрыться от преследователей или взять в союзники городскую толпу. Архетипы и варианты умений плута.",
+      "date": "2026-12-20T19:20:23+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/04/14/rogue-e5e",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-456": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Школы и дополнительные умения волшебника",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/04/14/wizard-e5e",
+    "originalTitle": "E5E. Wizard",
+    "archive": [
+      {
+        "date": "2022-04-14T18:23:37+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/04/14/wizard-e5e/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Девять магических традиций и вариант волшебника-воителя. Как зарядить пулю заклинанием, обнаружить искажение времени и узнать истинное имя существа.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Классы",
+      "Подклассы",
+      "Заклинания",
+      "Боевые приёмы",
+      "Магические предметы"
+    ],
+    "review": {
+      "source": "Две сводные копии в одной записи. Сопоставлены по словам после нормализации, второй набор повторяет школы с переносом альтернативного умения в конец.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены девять школ, альтернативный вариант, все резонансы и обереги, пределы уровней и расходы ресурсов. Реплика о ловушках есть только в первом наборе.",
+      "proofreading": "Устранены разрывы слов, восстановлен заголовок Защитника леса, разведены два боевых варианта.",
+      "recheck": "Перепроверены снижение хитов при Перегрузке, общий запас ячеек двойника и радиусы Хранителя времени.",
+      "format": "Повтор набора устранён. Десять самостоятельных разделов, четыре свойства оберега, шесть резонансов, заключительная реплика.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Документ OneDrive недоступен по DNS, ссылка сохранена.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-wizard-traditions.mdx",
+    "date": "2026-12-20T19:20:35+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Школы и дополнительные умения волшебника",
+      "description": "ПЕРЕВОД - Девять магических традиций и вариант волшебника-воителя. Как зарядить пулю заклинанием, обнаружить искажение времени и узнать истинное имя существа.",
+      "date": "2026-12-20T19:20:35+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/04/14/wizard-e5e",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-457": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Черты пятой редакции. Боевые школы. Часть 0",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/06/10/e5e-feats-martial-traditions-part-0",
+    "originalTitle": "E5E Черты пятой редакции. Боевые школы. Часть 0",
+    "archive": [
+      {
+        "date": "2022-06-10T06:36:26+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/10/e5e-feats-martial-traditions-part-0/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как превратить обязательные для воина черты в школу со своим оружием, техниками и приёмами. Три примера школ и правила создания личного стиля.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Homebrew",
+      "Черты",
+      "Оружие и доспехи",
+      "Боевые приёмы",
+      "Развитие персонажа"
+    ],
+    "review": {
+      "source": "Авторская публикация Антона Палихова о его руководстве. Пять старых адресов страниц E5E сверены с архивными URL. Убраны партнёрские параметры и акция со скидкой.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сопоставлены пять черт, три школы и все пять приёмов и одиннадцать техник. У школ сохранены различия требований, оружия и основных характеристик.",
+      "proofreading": "Сведены названия школ, техник и приёмов в описаниях и списках. Восстановлены пробелы, убраны артефакты полужирного шрифта и дубли URL.",
+      "recheck": "Сверены 6-й и 7-й уровни Мастера, условие 12-го уровня, рост к6–к12, число реакций и строгое «более 5 футов». Разделены два эффекта защиты щитом.",
+      "format": "Уровни школ и стилей разделены заголовками, единый формат списков для преимуществ, отдельные метки техник.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 21. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-martial-schools.mdx",
+    "date": "2026-12-20T19:22:21+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Черты пятой редакции. Боевые школы. Часть 0",
+      "description": "ПЕРЕВОД - Как превратить обязательные для воина черты в школу со своим оружием, техниками и приёмами. Три примера школ и правила создания личного стиля.",
+      "date": "2026-12-20T19:22:21+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/06/10/e5e-feats-martial-traditions-part-0",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-458": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Оружейное мастерство. Перенос правил BECMI в пятую редакцию",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/06/10/e5e-weapon-mastery-system-conversion",
+    "originalTitle": "Оружейное мастерство (конверсия с изменениями)",
+    "archive": [
+      {
+        "date": "2022-06-10T04:59:54+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/06/10/e5e-weapon-mastery-system-conversion/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как перенести оружейное мастерство из BECMI в пятую редакцию. Пять ступеней обучения, приёмы с пикой, примеры для боевого топора и таблица для 14 видов оружия.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Homebrew",
+      "Боевые приёмы",
+      "Оружие и доспехи",
+      "Сражение",
+      "Простой"
+    ],
+    "review": {
+      "source": "Снимок архивной редакции E5E из блога «Киборги и Чародеи». Авторство относится к редакции правил.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сверены пять исходных таблиц и шесть ступеней обращения с пикой, включая отсутствие владения. Переведены все 13 перечней оружия с возможностями и приёмами. Расхождения между общими правилами и карточкой пики сохранены и обозначены.",
+      "proofreading": "Вычитаны термины ступеней, различены приёмы, техники и свойства. Пустые подзаголовки эскиза собраны в перечень намеченных разделов без дополнения правил.",
+      "recheck": "По трём PNG сверены пять строк BECMI, шесть строк по боевому топору и все 14 строк общей таблицы, включая меняющийся тип урона короткого меча и КЗ для молота. В полном изображении топора 1024 × 871 видна последняя строка гранд-мастера. Проверены КС, расходы, длительность и действия.",
+      "format": "Перенесены пять исходных таблиц. Три иллюстрации продублированы читаемыми русскими таблицами. Повторы карточки пики сведены в таблицу с общими пояснениями.",
+      "media": "Перенесено и проверено иллюстраций — 3. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 8. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/becmi-weapon-mastery.png?w=528&h=199",
+        "file": "public/images/e5e-weapon-mastery-system-conversion-1.png",
+        "sha256": "00b21b4c70250cb5b3e209c8ad725482e2915695d7eee2028728c32a1acc56db",
+        "note": "Таблица BECMI для пяти ступеней владения боевым топором · public/images/e5e-weapon-mastery-system-conversion-1.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/battleaxe-weapon-mastery-darkel-1024x765.png?w=910&h=680",
+        "file": "public/images/e5e-weapon-mastery-system-conversion-2.png",
+        "sha256": "d4d3d38ef474db86f6a8d5d5753ad013e636dbb36f8bee6aa2292a31c97c08aa",
+        "note": "Полная карточка боевого топора darkelf007 с уроном для двух хватов · public/images/e5e-weapon-mastery-system-conversion-2.png · проверено визуально. Копия из истории Git."
+      },
+      {
+        "order": 3,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/06/weapon-mastery-5e-one-handed-martial-1024x615.png?w=1024&h=616",
+        "file": "public/images/e5e-weapon-mastery-system-conversion-3.png",
+        "sha256": "8886ed615dd4b77e801e35a60d6613d3a71138752466d4701febd604975de9b5",
+        "note": "Сравнение шести ступеней владения одноручным и универсальным воинским оружием · public/images/e5e-weapon-mastery-system-conversion-3.png · проверено визуально. Копия из истории Git."
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx",
+    "date": "2026-12-20T19:22:34+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Оружейное мастерство. Перенос правил BECMI в пятую редакцию",
+      "description": "ПЕРЕВОД - Как перенести оружейное мастерство из BECMI в пятую редакцию. Пять ступеней обучения, приёмы с пикой, примеры для боевого топора и таблица для 14 видов оружия.",
+      "date": "2026-12-20T19:22:34+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/06/10/e5e-weapon-mastery-system-conversion",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-459": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Три боевых стиля для пятой редакции",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2020/01/15/3-%d0%b4%d0%be%d0%bf%d0%be%d0%bb%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b2%d0%be%d0%b8%d0%bd%d1%81%d0%ba%d0%b8%d1%85-%d1%81%d1%82%d0%b8%d0%bb%d1%8f",
+    "originalTitle": "Fighting Styles: Equilibrium, Sentinel, Versatile Fighting",
+    "archive": [
+      {
+        "date": "2020-01-15T14:12:37+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2020/01/15/3-%d0%b4%d0%be%d0%bf%d0%be%d0%bb%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b2%d0%be%d0%b8%d0%bd%d1%81%d0%ba%d0%b8%d1%85-%d1%81%d1%82%d0%b8%d0%bb%d1%8f/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Как сражаться без доспехов, перехватывать противников в защитной стойке и менять хват универсального оружия.",
+    "tags": [
+      "Перевод",
+      "Unknown",
+      "D&D 5e",
+      "Боевые приёмы",
+      "Оружие и доспехи",
+      "Сражение",
+      "Тактика",
+      "Развитие персонажа"
+    ],
+    "review": {
+      "source": "Английские описания не подписаны, редакция сохранена по архиву.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Для равновесия запрещены именно средний и тяжёлый щиты. Проверены две возможности часового.",
+      "proofreading": "Отделены ограничения стойки и условия смены хвата.",
+      "recheck": "Сверены оба бонуса, порог более 5 футов и начало следующего хода.",
+      "format": "Три раздела, списки эффектов.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Unknown».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/equilibrium-sentinel-versatile-fighting.mdx",
+    "date": "2026-12-20T19:22:45+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Три боевых стиля для пятой редакции",
+      "description": "ПЕРЕВОД - Как сражаться без доспехов, перехватывать противников в защитной стойке и менять хват универсального оружия.",
+      "date": "2026-12-20T19:22:45+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2020/01/15/3-%d0%b4%d0%be%d0%bf%d0%be%d0%bb%d0%bd%d0%b8%d1%82%d0%b5%d0%bb%d1%8c%d0%bd%d1%8b%d1%85-%d0%b2%d0%be%d0%b8%d0%bd%d1%81%d0%ba%d0%b8%d1%85-%d1%81%d1%82%d0%b8%d0%bb%d1%8f",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-460": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "Путь кэнсэя. Вариант монашеской традиции",
+    "author": "Имя автора в архиве не указано",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2020/01/15/kensei-revised-10",
+    "originalTitle": "Kensei, revised",
+    "archive": [
+      {
+        "date": "2020-01-15T14:08:35+02:00",
+        "url": "https://cyborgsandmages.wordpress.com/2020/01/15/kensei-revised-10/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Два изменения умений кэнсэя и новый приём «Шквал стали», позволяющий монаху за очко ки атаковать оружием бонусным действием.",
+    "tags": [
+      "Перевод",
+      "Unknown",
+      "D&D 5e",
+      "Homebrew",
+      "Классы",
+      "Подклассы",
+      "Оружие и доспехи",
+      "Боевые приёмы"
+    ],
+    "review": {
+      "source": "В архиве приведена переработка, автор изменений не назван.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сверены исключение для длинного лука, условия защиты, частота применения способностей и усиление магического оружия.",
+      "proofreading": "Выделены пометы о двух правках и новом умении, устранены повторы.",
+      "recheck": "Проверены 3-й, 6-й, 11-й, 17-й уровни и затраты 1 и до 3 очков ки.",
+      "format": "Четыре раздела и именованные умения.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "8 по справочнику с авторским тегом «Unknown».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/revised-way-of-the-kensei.mdx",
+    "date": "2026-12-20T19:22:56+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Путь кэнсэя. Вариант монашеской традиции",
+      "description": "ПЕРЕВОД - Два изменения умений кэнсэя и новый приём «Шквал стали», позволяющий монаху за очко ки атаковать оружием бонусным действием.",
+      "date": "2026-12-20T19:22:56+02:00",
+      "author": "Имя автора в архиве не указано",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2020/01/15/kensei-revised-10",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-461": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Заговоры и варианты их применения",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/e5e-spells-0-lvl-cantrips",
+    "originalTitle": "[E5E] Заклинания &#8212; заговоры",
+    "archive": [
+      {
+        "date": "2022-05-29T01:40:48+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/e5e-spells-0-lvl-cantrips/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Тридцать заговоров для E5E, от кислотного клыка до молниевого клинка. Как растёт урон, когда тратится реакция и какие два варианта меняют общие правила.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Homebrew",
+      "Заклинания",
+      "Сражение",
+      "Оружие и доспехи"
+    ],
+    "review": {
+      "source": "Снимок архивной редакции E5E из блога «Киборги и Чародеи». Авторство относится к редакции правил.",
+      "language": "Русский текст вычитан, английские разделы полностью переведены на русский.",
+      "fidelity": "Сопоставлены 29 англоязычных и одна русская карточки. Молниевый клинок совпадает с two-gish-spells, но отличается от Arc Blade дистанцией, компонентами, длительностью и уроном. Сохранена карточка в составе подборки со ссылкой на параллельную публикацию. Проверены все варианты, условия реакций и применения боевых заговоров.",
+      "proofreading": "Согласованы род падежных форм, терминология атак, стереотипные формулы увеличения урона. Исправлены распознанные как ld6 и ld4 обозначения и лишние буквы после бросков.",
+      "recheck": "Сверены 30 наборов атрибутов и ступени 5/11/17, а у Лунного огня ещё 3-й уровень. В Arc Blade пропущенная цифра 3 в 3к8 восстановлена по явно заданной прогрессии +1 кость. В Echoing Blow обрыв подтверждён в raw/page-1.json, иной версии в локальном архиве нет. Неизвестная прибавка не придумана, лакуна явно обозначена.",
+      "format": "Выделены общее правило и два варианта. Во всех тридцати записях даны школа, время, дистанция, компоненты и длительность.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-spells-0-lvl-cantrips.mdx",
+    "date": "2026-12-20T19:23:06+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Заговоры и варианты их применения",
+      "description": "ПЕРЕВОД - Тридцать заговоров для E5E, от кислотного клыка до молниевого клинка. Как растёт урон, когда тратится реакция и какие два варианта меняют общие правила.",
+      "date": "2026-12-20T19:23:06+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/e5e-spells-0-lvl-cantrips",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-462": {
-    "state": "pending"
+    "state": "done",
+    "kind": "translation",
+    "title": "E5E. Заклинания первого круга",
+    "author": "Антон «Palant» Палихов",
+    "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+    "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/05/29/e5e-spells-1-level",
+    "originalTitle": "E5E. First-Level Spells",
+    "archive": [
+      {
+        "date": "2022-05-29T01:56:27+03:00",
+        "url": "https://cyborgsandmages.wordpress.com/2022/05/29/e5e-spells-1-level/"
+      }
+    ],
+    "description": "ПЕРЕВОД - Град шипов поражает всех вокруг цели, ночное зрение позволяет видеть в темноте, а отвага помогает побороть страх.",
+    "tags": [
+      "Перевод",
+      "Антон «Palant» Палихов",
+      "E5E",
+      "Заклинания",
+      "Сражение",
+      "Спасброски",
+      "Исследование"
+    ],
+    "review": {
+      "source": "Архив E5E, редакция от 29 мая 2022 года. Составитель по циклу.",
+      "language": "Полный перевод с английского на русский.",
+      "fidelity": "Сохранены ограничения по целям и классам, концентрация у двух ритуалов и нет концентрации у града шипов.",
+      "proofreading": "Разделены обычный урон и дополнительное действие шипов.",
+      "recheck": "Проверены предел 6к12, 30 футов, временные хиты и дополнительные цели.",
+      "format": "По четыре параметра у каждого из трёх заклинаний.",
+      "media": "В архивном тексте и копиях нет иллюстраций. Документ OneDrive недоступен по DNS, ссылка сохранена.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
+      "tags": "7 по справочнику с авторским тегом «Антон «Palant» Палихов».",
+      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/e5e-first-level-spells.mdx",
+    "date": "2026-12-20T19:23:18+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "E5E. Заклинания первого круга",
+      "description": "ПЕРЕВОД - Град шипов поражает всех вокруг цели, ночное зрение позволяет видеть в темноте, а отвага помогает побороть страх.",
+      "date": "2026-12-20T19:23:18+02:00",
+      "author": "Антон «Palant» Палихов",
+      "sourceUrl": "https://cyborgsandmages.wordpress.com/2022/05/29/e5e-spells-1-level",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова"
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": []
   },
   "WP-463": {
-    "state": "pending"
+    "state": "working"
   },
   "WP-464": {
     "state": "pending"

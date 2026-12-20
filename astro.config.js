@@ -14,6 +14,20 @@ import { partCount, previewPath } from "./src/utils/randomArticles.ts";
 import { reportRenderSize } from "./scripts/report-render-size.mjs";
 import { sitemapCopier } from "./sitemap-copier.ts";
 
+// Static MDX bypasses the JSX conversion of Markdown table alignment to inline CSS.
+function preserveTableAlignment() {
+	return function visit(node) {
+		if ((node.tagName === "th" || node.tagName === "td") && node.properties?.align) {
+			const { align, style } = node.properties;
+			if (!style && ["left", "center", "right"].includes(align)) {
+				node.properties.style = `text-align:${align}`;
+				delete node.properties.align;
+			}
+		}
+		node.children?.forEach(visit);
+	};
+}
+
 // https://astro.build/config
 export default defineConfig({
 	site: "https://cyborgsandmages.com",
@@ -44,10 +58,15 @@ export default defineConfig({
 		},
 		svelte(),
 		mdx({
+			// Collapse static markup while keeping components supplied by the page templates dynamic.
+			optimize: {
+				ignoreElementNames: ["Aside", "Verse", "Link", "File", "Youtube", "Creature", "Item", "Generator"]
+			},
 			remarkRehype: {
 				footnoteLabel: "Примечания"
 			},
 			rehypePlugins: [
+				preserveTableAlignment,
 				rehypeSlug,
 				[
 					rehypeAutolinkHeadings,

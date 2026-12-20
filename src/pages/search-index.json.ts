@@ -1,33 +1,40 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { getPublicPosts } from "~utils/publicPosts";
 import { plainText, type SearchDocument } from "../utils/search";
 
 export const prerender = true;
 
-// MDX collection entries can omit `body` in production. Read the source
-// explicitly so full-text search works in both development and static output.
-const sources = import.meta.glob<string>("../content/posts/**/*.{md,mdx}", {
-	query: "?raw",
-	import: "default",
-	eager: true
-});
-
 export async function GET() {
 	const posts = await getPublicPosts();
-	const documents: SearchDocument[] = posts.map((post) => {
-		const source = sources[`../content/posts/${post.id}`];
-		if (typeof source !== "string") {
-			throw new Error(`Search index: source file not found for ${post.id}`);
+	const encoder = new TextEncoder();
+	let index = 0;
+
+	// MDX entries may lack a body. Read one source at a time during prerendering
+	// so Vite doesn't bundle a second copy of every article as a raw module.
+	const body = new ReadableStream<Uint8Array>({
+		async pull(controller) {
+			if (index === posts.length) {
+				controller.enqueue(encoder.encode(index === 0 ? "[]" : "]"));
+				controller.close();
+				return;
+			}
+
+			const post = posts[index];
+			const source = await readFile(join("src/content/posts", post.id), "utf8");
+			const document: SearchDocument = {
+				title: post.data.title,
+				url: `/posts/${post.slug}/`,
+				description: post.data.description,
+				category: post.id.split("/")[0],
+				tags: post.data.tags,
+				text: plainText(source)
+			};
+			controller.enqueue(encoder.encode((index === 0 ? "[" : ",") + JSON.stringify(document)));
+			index++;
 		}
-		return {
-			title: post.data.title,
-			url: `/posts/${post.slug}/`,
-			description: post.data.description,
-			category: post.id.split("/")[0],
-			tags: post.data.tags,
-			text: plainText(source)
-		};
 	});
-	return new Response(JSON.stringify(documents), {
+	return new Response(body, {
 		headers: { "Content-Type": "application/json; charset=utf-8" }
 	});
 }
