@@ -36,8 +36,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Две ссылки OneDrive на версии документа сохранены, доступность не подтверждена.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 5. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 5.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -56,7 +56,22 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены обе разработки отдельно. Перенесены все 13 подсетей августа и 9 направлений сентября, бонусы, 9 осложнений, 5 и 3 размера, различные условия контрразведки и пороги провала. Формулы 1к3 − 2 и 30 м совпадают с источником. Суммы, которых нет в рукописи, не придуманы.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      5,
+      5,
+      5,
+      3
+    ]
   },
   "WP-232": {
     "state": "done",
@@ -91,8 +106,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 3. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -111,7 +126,19 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены 5 ограничений, 5 уровней сложности и 5 вариантов преимуществ. Для каждого уровня сумма средних и трудных проверок даёт 4, 6, 8, 10 и 12 соответственно. Исключение из запрета повторять навык и последствия провалов сохранены.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      5
+    ]
   },
   "WP-233": {
     "state": "done",
@@ -146,8 +173,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, authorUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 4. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -167,7 +194,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены анонсы цикла, 13 вопросов и 13 ответов примера. Туман через три хода, пара карликов, сопротивление без полного иммунитета и переход к ближнему бою переданы без изменения условий.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-234": {
     "state": "done",
@@ -205,8 +242,8 @@
       "media": "Перенесено и проверено иллюстраций — 2. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "9 по справочнику с авторским тегом «Sly Flourish».",
-      "links": "Сверено адресов по реестрам — 18. Изменены src/content/posts/translations/slyflourish-pointcrawls.mdx, external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 18.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -214,14 +251,22 @@
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1652_1.png",
         "file": "public/images/slyflourish-pointcrawls-1.png",
         "sha256": "79c614f17175ee4e99062870f169668d0abc7b5870702f4c674ab3b72240c95e",
-        "note": "Пути по Стеклянному плато от станции Каршака до Врат Созидания · public/images/slyflourish-pointcrawls-1.png · проверено визуально. Копия из истории Git."
+        "note": "Пути по Стеклянному плато от станции Каршака до Врат Созидания · public/images/slyflourish-pointcrawls-1.png · проверено визуально. Копия из истории Git.",
+        "width": 807,
+        "height": 606,
+        "format": "png",
+        "alt": "Пути по Стеклянному плато от станции Каршака до Врат Созидания"
       },
       {
         "order": 2,
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070722_1652_2.png",
         "file": "public/images/slyflourish-pointcrawls-2.png",
         "sha256": "217246bc26608d1281766c3d880f9d3330a6d7a07a29122d4a42dbe4289e0cb0",
-        "note": "Город Созидания с двумя входами, петлями и тремя тайными переходами · public/images/slyflourish-pointcrawls-2.png · проверено визуально. Копия из истории Git."
+        "note": "Город Созидания с двумя входами, петлями и тремя тайными переходами · public/images/slyflourish-pointcrawls-2.png · проверено визуально. Копия из истории Git.",
+        "width": 807,
+        "height": 486,
+        "format": "png",
+        "alt": "Город Созидания с двумя входами, петлями и тремя тайными переходами"
       }
     ],
     "missingImages": 0,
@@ -250,7 +295,32 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены две схемы из истории Git, текст, таблица и граф. В первой легенде 13 мест, во второй 15 связей с тремя пунктирными маршрутами. Обозначение входов словом Entry в архивном коде отличается от схемы. Схема и актуальный код согласованы между собой.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 2,
+      "transferred": 2,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/alexandrian-xandering-the-dungeon",
+      "/posts/translations/crawling-without-hexes-pointcrawl",
+      "/posts/translations/detect-magic-pathcrawl",
+      "/posts/translations/crawling-without-hexes-pointcrawl",
+      "/posts/translations/wilderness-travel-with-a-pointcrawl-system",
+      "/posts/translations/diy-and-dragons-sub-hex-crawling-part-1",
+      "/posts/translations/alexandrian-hexcrawl",
+      "/posts/translations/alexandrian-thinking-wilderness-travel",
+      "/posts/translations/alexandrian-thinking-wilderness-travel-2",
+      "/posts/translations/alexandrian-remixing-avernus-5c-a-pointcrawl-elturel",
+      "/posts/translations/guide-to-hexcrawling-part-1"
+    ],
+    "tableRows": [
+      15
+    ],
+    "addedExternalUrls": 8
   },
   "WP-235": {
     "state": "done",
@@ -287,8 +357,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «Jacob Hurst, Evan Peterson, Donnie Garcia».",
-      "links": "Сверено адресов по реестрам — 5. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 5.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -315,7 +385,21 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Время, перемещения, развилки и карта сверены по архивному переложению. Шесть четырёхчасовых вахт покрывают сутки, цветовая последовательность совпадает. Сохранены четыре занятия, удвоение скорости, находки при поиске и все шесть результатов потери направления.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      6,
+      4
+    ],
+    "addedExternalUrls": 2
   },
   "WP-236": {
     "state": "done",
@@ -355,8 +439,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "7 по справочнику с авторским тегом «Lewis Pulsipher».",
-      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -384,7 +468,20 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Второй архив подтверждает имя переводчика. Проверены четыре способа удивить игроков, примеры с регенерацией, молниями и монстрами-танками, отличие предводителя группы от босса. White Dwarf здесь название журнала. Во второй части есть обратная ссылка.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/worlds-of-design-monster-workshop-part-2"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-237": {
     "state": "done",
@@ -424,8 +521,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "7 по справочнику с авторским тегом «Lewis Pulsipher».",
-      "links": "Сверено адресов по реестрам — 6. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 6.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -453,7 +550,21 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены две версии, пять тем, предвестники, условия ограничения времени и миньоны. По дополнительной итальянской публикации Dragons’ Lair подтверждены желе вместо резины, редкость замены снаряжения, личная оговорка автора о параметрах и номер EN World 669163.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/worlds-of-design-monster-workshop-part-1",
+      "/posts/translations/worlds-of-design-monster-workshop-part-1"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-238": {
     "state": "done",
@@ -487,8 +598,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "5 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 4. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -507,7 +618,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "В десяти советах сохранены градации награды, черта Great Cleave, вероятность 1/3, опасности после смерти и опыт за несмертельную победу. Псевдоним владельца архива не приписан автору исходного поста.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-239": {
     "state": "done",
@@ -544,8 +665,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "8 по справочнику с авторским тегом «Sabazius».",
-      "links": "Сверено адресов по реестрам — 3. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -572,7 +693,18 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Архив и оригинал на Reddit подтверждают разные поводы сотрудничать, историю со спасшим героя гномом, пример с сыщицей и три мотива в финале. Оговорка про реальную жизнь верно отделена как примечание к переводу.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-240": {
     "state": "done",
@@ -616,8 +748,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "7 по справочнику с авторским тегом «Matt Mercer».",
-      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -644,7 +776,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Три сгенерированных по архиву текста совпадают. Сверены все пять советов по порядку, примеры с пиццей, лабораторией, владениями и поддержкой товарищей. Позднее изложение не выдано за исходное интервью.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-241": {
     "state": "done",
@@ -682,8 +825,8 @@
       "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/inkwell-introducing-new-players.png. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "9 по справочнику с авторским тегом «Joe Inkwell Ideas».",
-      "links": "Сверено адресов по реестрам — 8. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 8.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -691,7 +834,11 @@
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072922_0446_1.png",
         "file": "public/images/inkwell-introducing-new-players-1.png",
         "sha256": "3bc1e903806f99acedd80daa9ac403bd414e5f8bcbdbac366f76a4be80b8f873",
-        "note": "Отряд приключенцев в зале с крылатой статуей, свитком и магическим шаром · public/images/inkwell-introducing-new-players-1.png · проверено визуально. Копия из истории Git."
+        "note": "Отряд приключенцев в зале с крылатой статуей, свитком и магическим шаром · public/images/inkwell-introducing-new-players-1.png · проверено визуально. Копия из истории Git.",
+        "width": 640,
+        "height": 318,
+        "format": "png",
+        "alt": "Отряд приключенцев в зале с крылатой статуей, свитком и магическим шаром"
       }
     ],
     "missingImages": 0,
@@ -719,7 +866,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены снимок адаптации и содержание Inkwell Ideas. Предыстории, четыре черты для лучника, очки навыков, подготовка заклинаний и демонстрационный бой сохранены с разграничением редакций. В оригинале есть CC BY-SA 3.0 и attack of opportunity.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 3
   },
   "WP-242": {
     "state": "done",
@@ -756,8 +914,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «D&D Adventurers League».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -783,7 +941,18 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены все разделы, шаги READ, три ступени игры, варианты на троих и семерых, сохранение опыта при исключении элемента сценария. Expertise здесь означает опыт ведущего. Расхождений не найдено.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-243": {
     "state": "done",
@@ -819,8 +988,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "7 по справочнику с авторским тегом «Sly Flourish».",
-      "links": "Сверено адресов по реестрам — 6. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 6.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -847,7 +1016,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены шесть разделов с английской публикацией Sly Flourish. Замена YouTube на Reddit, одиннадцать лет, более трёх тысяч публикаций и семь вопросов к опыту соответствуют подлиннику.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-244": {
     "state": "done",
@@ -884,8 +1064,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «xanth-the-wizard».",
-      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -912,7 +1092,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены десять советов, примеры спасения королевы и кражи предмета, два решения при недовольстве героем и оговорки о сторонних наблюдателях. Подпись Tentaculus и доперевод разделены. Tumblr в независимой проверке не открылся, граница сверки — архивная версия и редакторская запись.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-245": {
     "state": "done",
@@ -946,13 +1137,25 @@
       "proofreading": "Уточнены местоимения, исправлены тяжёлые конструкции и оформление прямой речи.",
       "recheck": "Сверены оговорки автора о близких, роль персонажей в выборе сюжетных линий и формулировка приказа.",
       "format": "Подзаголовки вместо цитат, отдельная реплика Мастера и ссылка на публикацию переводчика.",
-      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
-      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "media": "В архиве иллюстраций нет. В первоисточнике найдено и перенесено 1, исключено 0. Приложений нет. Первое изображение сохранено и как обложка.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, cover, tags.",
       "tags": "8 по справочнику с авторским тегом «Camdon Wright».",
-      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
-    "media": [],
+    "media": [
+      {
+        "order": 1,
+        "url": "https://gnomestew.com/wp-content/uploads/2018/10/annie-spratt-54462-unsplash.jpg",
+        "file": "public/images/make-it-personal-1.jpg",
+        "sha256": "3baff92507c5e4fda4f59e30c72565731811f287bec211426936ffdba1f0de84",
+        "note": "Двое детей идут по просёлочной дороге, обнявшись за плечи. Получено из исходной публикации автора, проверено визуально.",
+        "width": 1000,
+        "height": 600,
+        "format": "jpeg",
+        "alt": "Двое детей идут по просёлочной дороге, обнявшись за плечи"
+      }
+    ],
     "missingImages": 0,
     "article": "src/content/posts/translations/make-it-personal.mdx",
     "date": "2026-12-20T14:27:02+02:00",
@@ -970,7 +1173,8 @@
       "author": "Camdon Wright",
       "sourceUrl": "https://gnomestew.com/35622",
       "translator": "Станислав Иванов",
-      "authorUrl": "https://gnomestew.com/author/camdonwright/"
+      "authorUrl": "https://gnomestew.com/author/camdonwright/",
+      "cover": "~assets/covers/make-it-personal.jpg"
     },
     "updatedBacklinks": [],
     "internalLinksReplaced": 0,
@@ -978,7 +1182,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены бар, тайна Рози, зацепки на игре для одной встречи, игрушечный дракон, две развязки и примечание об отказе от шаблона «холодильника». Поведение стражников и инициатива героев сохранены.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-246": {
     "state": "done",
@@ -1012,13 +1227,36 @@
       "proofreading": "Убраны кальки, восстановлена метафора квадратного колышка, выправлено согласование и женский голос рассказчицы.",
       "recheck": "Повторно сверены оговорки о контроле, согласии участвовать и праве отказаться от игры.",
       "format": "Два списка по три пункта под вложенными заголовками, ссылка на перевод.",
-      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
-      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "media": "В архиве иллюстраций нет. В первоисточнике найдено и перенесено 2, исключено 0. Приложений нет. Первое изображение сохранено и как обложка.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, cover, tags.",
       "tags": "8 по справочнику с авторским тегом «Angela Murray».",
-      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
-    "media": [],
+    "media": [
+      {
+        "order": 1,
+        "url": "https://gnomestew.com/wp-content/uploads/2018/12/whosegame1.jpg",
+        "file": "public/images/whose-game-is-it-anyway-1.jpg",
+        "sha256": "4dbf857271568bd38f23b1cd99cd714072e94cc97770b5ff2ced85bb60465082",
+        "note": "Пять разноцветных человечков перетягивают канат с шестым. Получено из исходной публикации автора, проверено визуально.",
+        "width": 1000,
+        "height": 600,
+        "format": "jpeg",
+        "alt": "Пять разноцветных человечков перетягивают канат с шестым"
+      },
+      {
+        "order": 2,
+        "url": "https://gnomestew.com/wp-content/uploads/2018/12/whosegame2.jpg",
+        "file": "public/images/whose-game-is-it-anyway-2.jpg",
+        "sha256": "9de91fdd7338e55e296eadaf07ef1282ec6594c020974071daf2b0a41c1d3a60",
+        "note": "Две команды по четыре человека перетягивают канат на холме. Получено из исходной публикации автора, проверено визуально.",
+        "width": 1000,
+        "height": 600,
+        "format": "jpeg",
+        "alt": "Две команды по четыре человека перетягивают канат на холме"
+      }
+    ],
     "missingImages": 0,
     "article": "src/content/posts/translations/whose-game-is-it-anyway.mdx",
     "date": "2026-12-20T14:29:58+02:00",
@@ -1036,7 +1274,8 @@
       "author": "Angela Murray",
       "sourceUrl": "https://gnomestew.com/whose-game-is-it-anyway",
       "translator": "Станислав Иванов",
-      "authorUrl": "https://gnomestew.com/author/orikes/"
+      "authorUrl": "https://gnomestew.com/author/orikes/",
+      "cover": "~assets/covers/whose-game-is-it-anyway.jpg"
     },
     "updatedBacklinks": [],
     "internalLinksReplaced": 0,
@@ -1044,7 +1283,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены обе позиции и обращение ведущей от первого лица, пример с Powered by the Apocalypse и два списка по три рекомендации. Смысловых потерь не выявлено.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 2,
+      "transferred": 2,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-247": {
     "state": "done",
@@ -1080,8 +1330,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "7 по справочнику с авторским тегом «Alexandrian».",
-      "links": "Сверено адресов по реестрам — 19. Изменены src/content/posts/translations/alexandrian-evolution-of-session-zero.mdx, src/content/posts/translations/alexandrian-session-0-modules.mdx, external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 19.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1113,7 +1363,20 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены даты сообщений RPGnet и The Forge, хронология Strike Force, Nobilis, Universalis и Burning Empires. Публикация Александера даёт личное наблюдение, а не утверждает абсолютное первенство, что и сохранено. В финальном файле ссылка на блюбукинг локализована.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/alexandrian-ptolus-running-campaign-bluebooking"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 11
   },
   "WP-248": {
     "state": "done",
@@ -1147,13 +1410,36 @@
       "proofreading": "Убрана путаница между игроками и судьями, сохранены ледяная метафора и самоирония.",
       "recheck": "Перепроверены 1977, 1978, 1975, сроки Lair Assault по архивному примечанию и противопоставление двух ролей.",
       "format": "Опрос и цитаты выделены, пояснение о Lair Assault вынесено в примечание.",
-      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "media": "В архиве иллюстраций нет. В первоисточнике найдено и перенесено 2, исключено 0. Приложений нет.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "8 по справочнику с авторским тегом «David Hartlage».",
-      "links": "Сверено адресов по реестрам — 6. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 6.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
-    "media": [],
+    "media": [
+      {
+        "order": 1,
+        "url": "https://i0.wp.com/dmdavid.com/wp-content/uploads/2015/07/basic_set.jpg?resize=202%2C250",
+        "file": "public/images/dmdavid-unfrozen-dungeon-master-1.webp",
+        "sha256": "ccb1be17ce0954e82d13528cd90414954319a0aead380a2f285934412b60ffb6",
+        "note": "Обложка базового набора D&D с красным драконом на груде сокровищ. Получено из исходной публикации автора, проверено визуально.",
+        "width": 202,
+        "height": 250,
+        "format": "webp",
+        "alt": "Обложка базового набора D&D с красным драконом на груде сокровищ"
+      },
+      {
+        "order": 2,
+        "url": "https://i0.wp.com/dmdavid.com/wp-content/uploads/2013/05/chivalry%2Bsorcery.jpg?resize=228%2C300&ssl=1",
+        "file": "public/images/dmdavid-unfrozen-dungeon-master-2.webp",
+        "sha256": "fbe8f81e7e842cd98efca16bc19aaff2513b6dd7660bd5e3d597944d5d36316b",
+        "note": "Красная обложка Chivalry & Sorcery с рисунком поединка рыцаря и дракона. Получено из исходной публикации автора, проверено визуально.",
+        "width": 228,
+        "height": 300,
+        "format": "webp",
+        "alt": "Красная обложка Chivalry & Sorcery с рисунком поединка рыцаря и дракона"
+      }
+    ],
     "missingImages": 0,
     "article": "src/content/posts/translations/dmdavid-unfrozen-dungeon-master.mdx",
     "date": "2026-12-20T14:32:25+02:00",
@@ -1179,7 +1465,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены метафора разморозки, даты Lair Assault, авторская аналогия с рефери, ремарка о гроньярах и условие о приоритете истории. В оригинале Team Evil button именно значок. Рекомендую стилистическую правку.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 2,
+      "transferred": 2,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-249": {
     "state": "done",
@@ -1215,8 +1512,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "7 по справочнику с авторским тегом «Neal Litherland».",
-      "links": "Сверено адресов по реестрам — 7. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 7.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1243,7 +1540,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "В оригинале действительно organization head и psychic weapons. Смысл финального абзаца совпадает с архивным переводом, логически лишнее отрицание оригинала не воспроизведено. Проверены названия систем, шутки и дата.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 5
   },
   "WP-250": {
     "state": "done",
@@ -1277,13 +1585,25 @@
       "proofreading": "Исправлены согласования и два слипшихся пункта, закрыты кавычки, сохранены ироничные реплики.",
       "recheck": "Сверены сумма, пример с почтальоном, реплика о жетонах и исключение для описаний дверей.",
       "format": "По оригиналу восстановлена таблица из четырёх пар, врезка о фильме и список причин. Снята партнёрская метка.",
-      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "media": "В архиве иллюстраций нет. В первоисточнике найдено и перенесено 1, исключено 0. Приложений нет.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "8 по справочнику с авторским тегом «David Hartlage».",
-      "links": "Сверено адресов по реестрам — 11. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 11.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
-    "media": [],
+    "media": [
+      {
+        "order": 1,
+        "url": "https://i0.wp.com/dmdavid.com/wp-content/uploads/2015/07/Animated_Statue-Desert_of_Desolation_2.jpg?resize=300%2C300&ssl=1",
+        "file": "public/images/dmdavid-metagaming-expectations-1.webp",
+        "sha256": "8765ed06f546154895f5d2745fc32fe06f758439ba946900f1044895fca3f691",
+        "note": "Миниатюра каменной статуи в мантии с раскинутыми руками. Получено из исходной публикации автора, проверено визуально.",
+        "width": 300,
+        "height": 300,
+        "format": "webp",
+        "alt": "Миниатюра каменной статуи в мантии с раскинутыми руками"
+      }
+    ],
     "missingImages": 0,
     "article": "src/content/posts/translations/dmdavid-metagaming-expectations.mdx",
     "date": "2026-12-20T14:32:48+02:00",
@@ -1309,7 +1629,20 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "По источнику DMDavid независимо проверены момент гибели героини «Психо», сумма, отсутствие предсказания битвы в реплике про поляну, почтальон с повесткой и таблица из четырёх пар. Уточнения соответствуют оригиналу.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      4
+    ],
+    "addedExternalUrls": 6
   },
   "WP-251": {
     "state": "done",
@@ -1342,13 +1675,13 @@
       "language": "Редактура архивного перевода.",
       "fidelity": "Проверены уровни 1, 2, 4 и 20, различие предвестника, встречи и победы, три ступени угроз.",
       "proofreading": "Убраны кальки, восстановлены названия приключений и Чульт. Сохранены шутка о князьях и образ объектива.",
-      "recheck": "Сверены оговорки о случайном попадании в логово и авторская оценка ослабления угроз.",
+      "recheck": "Сверены оговорки о случайном попадании в логово и авторская оценка ослабления угроз. Рисунок Ларри Элмора из публикации Sly Flourish сохранён в WebP и визуально сверен.",
       "format": "Четыре заголовка второго уровня и цитата. Восстановлены положение иллюстрации и подпись Ларри Элмора по первоисточнику.",
       "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/slyflourish-scaling-the-story.webp. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "9 по справочнику с авторским тегом «Sly Flourish».",
-      "links": "Сверено адресов по реестрам — 4. Изменены src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx, external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -1356,7 +1689,11 @@
         "url": "https://slyflourish.com/images/dragon_slayers.jpg",
         "file": "public/images/slyflourish-scaling-the-story-1.webp",
         "sha256": "092264a5da2d1dc843f1dcfe3a0636cffa640d06e8dccc12e96cb18c0f4c5980",
-        "note": "Пятеро искателей приключений гордо позируют возле маленького побеждённого дракона · public/images/slyflourish-scaling-the-story-1.webp · проверено визуально. [Рисунок из первоисточника](https://slyflourish.com/images/dragon_slayers.jpg)."
+        "note": "Пятеро искателей приключений гордо позируют возле маленького побеждённого дракона · public/images/slyflourish-scaling-the-story-1.webp · проверено визуально. [Рисунок из первоисточника](https://slyflourish.com/images/dragon_slayers.jpg).",
+        "width": 2105,
+        "height": 2481,
+        "format": "webp",
+        "alt": "Пятеро искателей приключений гордо позируют возле маленького побеждённого дракона"
       }
     ],
     "missingImages": 0,
@@ -1387,7 +1724,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены твит и пример с чёрным драконом, предвестники, трёхступенчатая градация, номера уровней и подпись Элмора на Sly Flourish.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-252": {
     "state": "done",
@@ -1428,8 +1776,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "8 по справочнику с авторским тегом «Sly Flourish».",
-      "links": "Сверено адресов по реестрам — 8. Изменены src/content/posts/translations/slyflourish-sharing-secrets.mdx, external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 8.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1460,7 +1808,20 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Проверены обе копии, авторство, доля пяти из десяти, пример с цепью Механуса и итог о статусе нераскрытых секретов. Ссылка на ранее переведённую Sharing Secrets поставлена по смыслу.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/slyflourish-sharing-secrets"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-253": {
     "state": "done",
@@ -1501,8 +1862,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "8 по справочнику с авторским тегом «Creighton Broadhurst».",
-      "links": "Сверено адресов по реестрам — 5. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 5.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1530,7 +1891,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Обе русские архивные копии сопоставлены, лишняя ссылка на гекскраул действительно относится к другой статье. Варианты Choice & Simplicity и The Power of Simplicity существенно отличаются по содержанию и не подменяют источник. Проверены два варианта использования четырёх часов, назначение Пещер Хаоса, свобода игроков, оба примечания.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-254": {
     "state": "duplicate",
@@ -1586,8 +1958,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «Sly Flourish».",
-      "links": "Сверено адресов по реестрам — 5. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 5.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1614,7 +1986,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены обе заметки Майка, три совета и три вопроса с восстановленным оригиналом Sly Flourish. Проверены 86 единиц урона, восемь волн, ПО 1/8 и оба заклинания восстановления.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-256": {
     "state": "done",
@@ -1649,8 +2032,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 3. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1669,7 +2052,20 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "В четырёх разделах сохранены два года ведения игры, воспоминания об отце и детстве, Рама, восемь поколений, Frostpunk, рассуждение о модуле и импровизации и оговорка о личном опыте. Форма рассказа и авторство сохранены.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/articles/rules-as-suffering-his-majesty-the-one-shot",
+      "/posts/articles/rules-as-suffering-saying-no"
+    ],
+    "tableRows": []
   },
   "WP-257": {
     "state": "done",
@@ -1704,8 +2100,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1724,7 +2120,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены варианты о гильдии. Условия вступления, срок членства, плата за экзамен, работа оружейника, поручения новичкам и ограничение на покупки при наличии товара у поставщика сохранены.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-258": {
     "state": "blocked",
@@ -1780,8 +2186,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Gary Gygax и Dave Arneson».",
-      "links": "Сверено адресов по реестрам — 3. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1807,7 +2213,20 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверено с книгой III OD&D, с. 9–12. Совпадают броски на внезапность, укус виверны при 6, построение 300 хобгоблинов, дальности погони, обнаружение потайных дверей, потеря предмета, вероятности 10/50/90 % и интервалы реакции. Пропуск таблицы отмечен переводчиком.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      3
+    ],
+    "addedExternalUrls": 0
   },
   "WP-260": {
     "state": "done",
@@ -1843,8 +2262,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Связанная версия правил в местном PDF public/files/downloads/palant-wilderness-survival-guide-v0995-11112022-rev12.pdf. Добавлена ссылка и компонент File.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "7 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1863,7 +2282,32 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Проверены диапазоны шести таблиц, температурные шкалы, варианты видимости и КС в метель, три порога высоты, освобождение из лавины свободным действием, формулы скорости течения, радиусы странных осадков, опасности моря и Подземья, эффекты фаэрзресса. Отсутствие КС горной болезни восходит к незавершённой версии WordPress.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [
+      {
+        "file": "public/files/downloads/palant-wilderness-survival-guide-v0995-11112022-rev12.pdf",
+        "bytes": 3240877,
+        "sha256": "c9799e57a4aa2746021e1216bb7f695f55f2c86b58e60d1bdbb6fccb8b9f492f"
+      }
+    ],
+    "localLinks": [
+      "/posts/articles/e5e-random-encounters"
+    ],
+    "tableRows": [
+      7,
+      3,
+      5,
+      4,
+      4,
+      5
+    ]
   },
   "WP-261": {
     "state": "done",
@@ -1900,8 +2344,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «DM Shade».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1927,7 +2371,21 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сравнены правила DM Shade и архив. Проверены девять особенностей, три варианта щита, примеры расчётов 600 и 300 дней, КД + 10, оплата 10 зм и блоки характеристик. Расхождения по хитам и языкам учтены в примечании. У «Второго дыхания» сохранена формулировка архива «за короткий отдых», в английской версии сказано «за отдых».",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      1,
+      1
+    ],
+    "addedExternalUrls": 0
   },
   "WP-262": {
     "state": "done",
@@ -1969,8 +2427,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Одноимённый документ OneDrive недоступен из-за DNS. Ссылка сохранена, обе архивные копии текста полны.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Алексей Живцов aka HellFell».",
-      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -1997,7 +2455,21 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены обе равные по составу версии и перевод. Все 4 цели, 3 основных свойства, 6 дополнительных, пять примеров и коэффициенты сохранены. Цены сходятся, включая 2 × 3 × 2 = 12 и 90 × 4 = 360 зм. Имена и рейнджер согласованы со словарём.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      6,
+      7
+    ],
+    "addedExternalUrls": 1
   },
   "WP-263": {
     "state": "done",
@@ -2028,13 +2500,13 @@
       "language": "Русские заголовки сохранены. Обе английские таблицы переведены полностью.",
       "fidelity": "Сопоставлены названия, объёмы, вес, количество и цены 71 позиции для лаборатории и 12 для кузницы. В источнике указана стоимость всего количества по строке.",
       "proofreading": "Согласованы единицы веса, объёма и длины. Уточнены названия лабораторной посуды и инструментов.",
-      "recheck": "Суммы стоимостей по строкам составили 1305,8 и 321 зм. Пересчёт совпал с итогами источника.",
+      "recheck": "Суммы стоимостей по строкам составили 1305,8 и 321 зм. Пересчёт совпал с итогами источника. Итоги по стоимости позиций с учётом количества составляют 1 305,8 и 321 зм.",
       "format": "73 и 14 строк с заголовками и итогами. Порядок столбцов в обеих сметах единый, итоги помещены в столбец стоимости.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "7 по справочнику с авторским тегом «Антон «Palant» Палихов».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2060,7 +2532,21 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Имена и единицы сверены по 71 и 12 строкам оборудования. Повторно просуммированы затраты по строкам без повторного умножения на количество. Получено 1305,8 и 321 зм, порядок двух числовых столбцов кузницы нормализован правильно.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      72,
+      13
+    ],
+    "addedExternalUrls": 0
   },
   "WP-264": {
     "state": "done",
@@ -2102,8 +2588,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Антон «Palant» Палихов».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2129,7 +2615,20 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены обе версии, все 22 вида стрел, вес, цена, расход флакона и фляги, оба эффекта дыма, КС 12 и 13, дальности 225/675 и штраф к урону. Устранено лишь дословное удвоение описания осколочной стрелы.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      22
+    ],
+    "addedExternalUrls": 0
   },
   "WP-265": {
     "state": "done",
@@ -2166,8 +2665,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "8 по справочнику с авторским тегом «Mage Hand Press».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2194,7 +2693,18 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Все девять свойств сверены с записью. Повторная настройка, запрет второго бонуса, предел удвоения костей и однократное перемещение на 15 футов сохранены. Длительный отдых и момент исчезновения копии переданы верно.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-266": {
     "state": "done",
@@ -2213,7 +2723,7 @@
     "description": "ПЕРЕВОД - Когда скакун действует самостоятельно, как удержаться в седле и до каких противников можно дотянуться верхом? Правила управления скакуном, кормления, отдыха и боя с учётом роста животного.",
     "tags": [
       "Перевод",
-      "Имя автора в архиве не указано",
+      "Unknown",
       "D&D 5e",
       "Homebrew",
       "Правила",
@@ -2232,9 +2742,9 @@
       "format": "Из слитного текста восстановлены таблица потребностей и общая таблица недоступных целей по двум авторским шкалам.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
-      "tags": "10 по справочнику с авторским тегом «Имя автора в архиве не указано».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "tags": "10 тегов. Для автора без подписи использован существующий тег Unknown. Русская формулировка зарегистрирована как вариант в справочнике.",
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2260,7 +2770,21 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Проверены повторные блоки, шесть строк пищи и воды, восемь случаев досягаемости, порог 6, исключение для призванного скакуна, КС 10 и различие между эффектами для скакуна и всадника. Дубли не породили двойных правил.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      6,
+      4
+    ],
+    "addedExternalUrls": 0
   },
   "WP-267": {
     "state": "done",
@@ -2295,8 +2819,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2315,7 +2839,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены обе языковые части. Три и две заменяемые черты различены правильно. Восстановлены оба ограничения характеристик до 20, учтены владение щитами, эффект повторного выбора, бонус +3 к КЗ и снижение урона от немагического оружия на 3.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-268": {
     "state": "done",
@@ -2350,8 +2884,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2370,7 +2904,20 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены все пять ступеней, четыре навыка, два инструмента, семь очков полуэльфа-барда (1 + 2 + 2 + 2), интервалы выдачи очков и исключения для выдаваемых навыков. Итоги 5, 6 и 3 переданы по числу звёздочек в каждой строке.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      4,
+      3
+    ]
   },
   "WP-269": {
     "state": "done",
@@ -2409,11 +2956,11 @@
       "proofreading": "Согласованы названия чинов, оружия и свойств. Разорванная посередине строка атаки коротким мечом восстановлена. Вынесен заголовок арбалетчика.",
       "recheck": "Сверены дистанции, КС 14 и 20 футов разбега, применение действий, количество зелий и различия в доспехах лошадей.",
       "format": "19 самостоятельных разделов с действиями. Источник и ссылка на OGL сохранены.",
-      "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
+      "media": "В архиве нет иллюстраций и приложений. На странице автора указан более обширный сборник в PDF. Он не входил в архивную подборку из 19 блоков и не загружен. Ссылка на публикацию сохранена.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "9 по справочнику с авторским тегом «Robert Conley».",
-      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2441,7 +2988,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Восстановлены 19 блоков двух совпадающих архивов. Числа каждого блока сопоставлены отдельно, в том числе атаки, досягаемость, КС 14 и зелья. Отличия в записи объяснены передачей количества словами. Отступления от средних значений урона и модификаторов отражены в оговорке автора перевода.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-270": {
     "state": "done",
@@ -2483,8 +3041,8 @@
       "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/mana-based-spellcasting.jpg. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, authorUrl, tags.",
       "tags": "9 по справочнику с авторским тегом «Ronny».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -2492,7 +3050,11 @@
         "url": "https://olddungeonmaster.files.wordpress.com/2017/04/magic.jpg?w=630",
         "file": "public/images/mana-based-spellcasting-1.jpg",
         "sha256": "ed54f2252ad598a9a46c933144ca121ecee7f889e798eda55ed3c4efce990b4c",
-        "note": "Беловолосый эльф сверяется со свитком, пока его спутница льёт красную жидкость в дымящийся сосуд · public/images/mana-based-spellcasting-1.jpg · проверено визуально. Копия из истории Git."
+        "note": "Беловолосый эльф сверяется со свитком, пока его спутница льёт красную жидкость в дымящийся сосуд · public/images/mana-based-spellcasting-1.jpg · проверено визуально. Копия из истории Git.",
+        "width": 550,
+        "height": 370,
+        "format": "jpeg",
+        "alt": "Беловолосый эльф сверяется со свитком, пока его спутница льёт красную жидкость в дымящийся сосуд"
       }
     ],
     "missingImages": 0,
@@ -2520,7 +3082,22 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сравнены обе равные версии, поэлементно проверены все 180 ячеек трёх групп по 20 уровней. Проверены ограничения для уровней 6–9, классовые списки и короткий отдых колдуна при мультиклассировании. Сюжет иллюстрации соответствует подписи.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [
+      20,
+      20,
+      20
+    ],
+    "addedExternalUrls": 0
   },
   "WP-271": {
     "state": "done",
@@ -2558,8 +3135,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Laura Gray».",
-      "links": "Сверено адресов по реестрам — 10. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 10.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2586,7 +3163,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставил русский снимок Screen Rant в переводе Евгения Вислоухова и шесть разделов. На месте примеры для 1 и 20, тайные спасброски, зелья, компоненты, минута отыгрыша и старт на 3–5-м уровнях. Уточнение о правилах 2014 года относится к исходной редакции. Англоязычную публикацию отдельно не сверял.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 6
   },
   "WP-272": {
     "state": "done",
@@ -2628,8 +3216,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Kobold Press».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2655,7 +3243,25 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставил оба варианта, за основу взят текст с отсылкой к Tome of Heroes. Все четыре таблицы (8, 6, 6, 6), характерные для этой версии восьмая черта и привязанности, один час на поиски, 5 зм и имущество сохранены. Разница в названии упряжи обоснована в редакторской записи.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/former-adventurer-background"
+    ],
+    "tableRows": [
+      8,
+      6,
+      6,
+      6
+    ],
+    "addedExternalUrls": 0
   },
   "WP-273": {
     "state": "done",
@@ -2693,8 +3299,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Dan Dillon, Chris Harris, Jeff Lee».",
-      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2721,7 +3327,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставил английский снимок и перевод архетипа, выбор противников на 3-м, 6-м и 14-м уровнях, варианты способностей на 3-м, 7-м, 11-м и 15-м. Сохранены различия между разом за ход и разом за свой ход, 1к8 и 6к6, единственная рукопашная атака и раздел 15 с тремя авторами. Expertise в английском абзаце означает опыт сражений, механика одноимённой особенности не упоминается.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-274": {
     "state": "done",
@@ -2753,11 +3370,11 @@
       "proofreading": "Исправлены согласование, лишние повторы и опечатки в описании стило, орнаментов и кузниц.",
       "recheck": "Перепроверены 1–3, 0–3 и 1–4 соединения, ячейки 1–4 и 2–5, огранка и исключение для истинных драконов.",
       "format": "Врезки с правилами, маркированные перечисления, один компонент для PDF вместо двух одинаковых ссылок.",
-      "media": "В архивном тексте и копиях нет иллюстраций. Восстановлен PDF «Рунические технологии Новой Империи Атеро». Типовая иконка рубрики mechanics-icon не включена как иллюстрация статьи.",
+      "media": "Восстановлен PDF «Рунические технологии Новой Империи Атеро». Исключена служебная иконка рубрики mechanics-icon.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 3. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2776,7 +3393,23 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставил виды и связи рун, их 19 примеров, 11 камней, 13 материалов, четыре архетипа и примечание об эрзац-рунах. Сохранены степени 1–4 для рун и орнамента, 2–5 для штриха. Artificer передан как «искусник». Приложение представлено локальной ссылкой и компонентом File.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 0,
+      "excluded": 1
+    },
+    "localFiles": [
+      {
+        "file": "public/files/downloads/athero-runic-technology.pdf",
+        "bytes": 748943,
+        "sha256": "688898cc4e993527a472def3a615f4773058cfe5269a4e17bb8ee8459003cc83"
+      }
+    ],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-275": {
     "state": "done",
@@ -2814,8 +3447,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
       "tags": "9 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2843,7 +3476,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставил русский снимок и вычитанный рассказ Эда Гринвуда от 2 сентября 2019 года. Восстановлены имена автора и переводчика. Проверены эпизод с караваном, ссылка на The Dragon № 63, расстановка сил вокруг Сембии, регулярные игры с 1978 года и последняя шутка о новостях. По записи редактора отличия в описании карты и текущей воды основаны на дополнительном иноязычном источнике. Самостоятельной сверки с недоступным английским текстом нет.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 2
   },
   "WP-276": {
     "state": "done",
@@ -2880,8 +3524,8 @@
       "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/playing-nicely-in-the-sandbox.png. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "8 по справочнику с авторским тегом «Эд Гринвуд».",
-      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -2889,7 +3533,11 @@
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/081122_0943_1.png",
         "file": "public/images/playing-nicely-in-the-sandbox-1.png",
         "sha256": "d27646d48e7dff0cdf384bbc4ad5ea348b912897ef23d6af34ab2f372bc9ebef",
-        "note": "Карта западного Фаэруна с Побережьем Мечей и островами Моря Мечей · public/images/playing-nicely-in-the-sandbox-1.png · проверено визуально. Копия из истории Git."
+        "note": "Карта западного Фаэруна с Побережьем Мечей и островами Моря Мечей · public/images/playing-nicely-in-the-sandbox-1.png · проверено визуально. Копия из истории Git.",
+        "width": 480,
+        "height": 310,
+        "format": "png",
+        "alt": "Карта западного Фаэруна с Побережьем Мечей и островами Моря Мечей"
       }
     ],
     "missingImages": 0,
@@ -2917,7 +3565,18 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены дата, автор, сюжет с Кронтом, обращение к общим мирам, первая реакция игроков, две развязки истории с Равилонадаром и финальный вопрос о четвергах. Чужой переводчик не приписан. Служебная подпись картинки заменена описанием карты.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-277": {
     "state": "done",
@@ -2953,13 +3612,13 @@
       "language": "Переведён весь английский материал, включая названия диалектов, письменностей и содержимое таблиц.",
       "fidelity": "Проверены условия выбора тайного языка, взаимопонимание носителей диалектов, девятнадцать народов и все сочетания языка, носителей и письменности.",
       "proofreading": "Согласованы названия с материалом про Общий язык и перечнем народов. Убраны разрывы и слипшиеся заголовки.",
-      "recheck": "Проверены четыре диалекта, четыре языка мулан, отсутствие письма у глубинной речи и письменность для отдельных народов.",
+      "recheck": "Проверены четыре диалекта, четыре языка мулан, отсутствие письма у глубинной речи и письменность для отдельных народов. Восстановлена пара «Иллусканцы — иллусканский». В итоговом перечне 19 народов.",
       "format": "Две таблицы по девять строк с заголовками, список человеческих языков оформлен отдельно.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -2985,7 +3644,24 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "В обеих совпадающих версиях 19 народов. Проверены все пары языков и письменностей, четыре диалекта Первичного и по восемь строк стандартных и экзотических языков.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/forgotten-realms/common-the-language-of-trade",
+      "/posts/forgotten-realms/human-ethnicities-in-faerun"
+    ],
+    "tableRows": [
+      8,
+      8
+    ],
+    "addedExternalUrls": 0
   },
   "WP-278": {
     "state": "done",
@@ -3028,8 +3704,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "10 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3055,7 +3731,21 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены совпадающие копии и десять дополнительных народов от аркаюнов до улутиунов. Проверены все подборки имён, включая 13 названий бединских племён, различия фамилий и родительских имён у туйганов и улутиунов. Употреблено «Побережье Мечей».",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/forgotten-realms/languages-of-faerun",
+      "/posts/forgotten-realms/common-the-language-of-trade"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-279": {
     "state": "done",
@@ -3096,8 +3786,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 4. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3123,7 +3813,20 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Обе архивные версии совпадают по смыслу. Подпись мудреца отделена от выходных данных, на месте единственная должность Говорящего, число друидов в круге, три павших и пять действующих кругов, угроза с севера леса Мир. Два старых адреса Анклава указывают на объединённую публикацию.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/forgotten-realms/emerald-enclave"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-280": {
     "state": "done",
@@ -3168,13 +3871,13 @@
       "language": "Архивный перевод с допереводом эпиграфа, ведомости миссий и списка представителей. Указана подпись переводчиков из исторической статьи.",
       "fidelity": "Два периода описаны отдельно. Возвращён пропущенный в переводе круг Эльдат из The Vilhon Reach, с. 27. Круг Земли действительно указан в книге дважды на разных ступенях.",
       "proofreading": "Исправлены опечатки, обрывы, повтор абзаца о жизни в одиночестве, нумерация кругов и название Уилдат. Различены старые требования к мировоззрению и более поздние обычаи.",
-      "recheck": "Проверены хронология, число старейшин, шесть принципов, семь кругов, пять рангов, имена и пятнадцать заданий. Пустые ячейки ссылок заменены на прочерк.",
+      "recheck": "Проверены хронология, число старейшин, шесть принципов, семь кругов, пять рангов, имена и пятнадцать заданий. Пустые ячейки ссылок заменены на прочерк. В очереди четыре снимка, включая основной. Указание на пять версий в задании не подтверждается указателем.",
       "format": "Эпиграф, историческая часть и состояние на 1491 ЛД, таблица с кодами, ссылка на друидов и библиография.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 22. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 22.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3201,7 +3904,22 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Объединение четырёх вариантов сохраняет эпиграф Делаана, требования XIV века, срок изучения речи, шесть принципов и дары трёх старейшин. В архивах на развилке из Круга Воздуха пропущена водная ветвь, восстановленная по The Vilhon Reach с редакторским замечанием о двух Кругах Земли. Отдельно проверены цели 1491 ЛД, пять рангов, шесть представителей, 15 кодов, уровни и награды миссий, сведения о переводчиках из исторического раздела.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/forgotten-realms/druid-circles-of-faerun"
+    ],
+    "tableRows": [
+      15
+    ],
+    "addedExternalUrls": 6
   },
   "WP-281": {
     "state": "done",
@@ -3240,8 +3958,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "10 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3267,7 +3985,18 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены сцена защиты старика, диалог в репортаже Делвина Илара, условия «семьи», причины переезда беженцев и четыре примера выгоды от сотрудничества с фракциями вплоть до финального предложения билета. Перепутанные инициалы в эпизоде с кулаком исправлены по контексту. В переводе последовательно употреблены «Зентарим» и «Незерил».",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-282": {
     "state": "done",
@@ -3304,8 +4033,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3331,7 +4060,18 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены эпиграф с датой −278 ЛД, особенности на 2-м, 6-м, 10-м, 14-м уровнях, КЗ, вместимость 5 + модификатор Интеллекта, перенастройка камня, 10 минут, 1 день, 100 зм и режимы ячеек 5/7/9. Во всех трёх вариантах сохранено ограничение в одно запасённое заклинание бонусным действием и исключение из правил с. 202.",
+    "workType": "Новый перевод",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-283": {
     "state": "done",
@@ -3369,8 +4109,8 @@
       "media": "Перенесено и проверено иллюстраций — 1. Обложка ~assets/covers/waterdeep-at-origins.jpg. Отдельных приложений не выявлено.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "9 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 3. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -3378,7 +4118,11 @@
         "url": "https://adventurersleague.wordpress.com/wp-content/uploads/2018/07/waterdeep_night.jpg?w=1062&h=753",
         "file": "public/images/waterdeep-at-origins-1.jpg",
         "sha256": "f2475d2ff0d14b3bff53c90586d8f1d7571116df0cc0986ce94272c273725cb1",
-        "note": "Ночной Вотердип со стороны гавани, над крышами домов возвышается освещённый замок · public/images/waterdeep-at-origins-1.jpg · проверено визуально. Копия из истории Git."
+        "note": "Ночной Вотердип со стороны гавани, над крышами домов возвышается освещённый замок · public/images/waterdeep-at-origins-1.jpg · проверено визуально. Копия из истории Git.",
+        "width": 1062,
+        "height": 753,
+        "format": "jpeg",
+        "alt": "Ночной Вотердип со стороны гавани, над крышами домов возвышается освещённый замок"
       }
     ],
     "missingImages": 0,
@@ -3406,7 +4150,20 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверена архивная подборка вопросов и ответов к Origins 2018. На месте система времён года и злодеев, шутка о Diablo, 23 уровня и Порт Черепа у 3-го, астероид, связь 6-го и 22-го уровней, Джарлакс в роли союзника, рыбка Занатара и участие Мерсера. Сохранены авторство перевода, иллюстрация и историческая перспектива. Видеозапись целиком не использовалась.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/forgotten-realms/arriving-in-waterdeep"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-284": {
     "state": "done",
@@ -3447,8 +4204,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Сохранился восьмистраничный PDF yellowrose.pdf. ZIP Candlekeep не восстановлен, оставлена исходная ссылка http://www.candlekeep.com/downloads/yellowrose.zip.",
       "metadata": "forgotten-realms · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 14. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 14.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3475,7 +4232,26 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены две версии описания ледника и обители Илматера. Сохранены Лунное море и Айсмелт, размер стада, «король», предположение мудрецов, архивы четырёх стран и черничное вино. Кроме основного текста проверены номера DDEX2-6, DDEX2-09, DDEX2-13, три полных названия и ссылка на файл yellowrose.pdf. Невосстановленный ZIP обозначен внешней ссылкой и отражён в редакторской записи.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [
+      {
+        "file": "public/files/downloads/yellowrose.pdf",
+        "bytes": 144966,
+        "sha256": "b43ca7d4a8abb6b9e4ec283ef93f232a1786780c66432d960ea599aeb0cd02bf"
+      }
+    ],
+    "localLinks": [
+      "/posts/forgotten-realms/ilmater"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 6
   },
   "WP-285": {
     "state": "done",
@@ -3513,8 +4289,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3540,7 +4316,24 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены русский снимок, атрибуция фрагмента, Эрт, Оэрик, Фланаэсс и девять областей. Обе таблицы целы, 12 месяцев по 28 дней и четыре недельных праздника дают 364 дня. Обрыв описания двух лун перед таблицами устранён.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/articles/greyhawk-third-edition-setting",
+      "/posts/translations/greyspace-travel-times"
+    ],
+    "tableRows": [
+      7,
+      16
+    ],
+    "addedExternalUrls": 0
   },
   "WP-286": {
     "state": "done",
@@ -3577,8 +4370,8 @@
       "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «Jeff Grubb».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -3586,7 +4379,11 @@
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/072522_0213_1.png",
         "file": "public/images/greyspace-travel-times-1.png",
         "sha256": "9e2776be2ab915b55bda85979d61ae7e946c14513818d015954ef4160c4d1c32",
-        "note": "Орбиты небесных тел вокруг Эрта от Кьюла и Рэнэя до Призрака · public/images/greyspace-travel-times-1.png · проверено визуально. Копия из истории Git."
+        "note": "Орбиты небесных тел вокруг Эрта от Кьюла и Рэнэя до Призрака · public/images/greyspace-travel-times-1.png · проверено визуально. Копия из истории Git.",
+        "width": 1044,
+        "height": 370,
+        "format": "png",
+        "alt": "Орбиты небесных тел вокруг Эрта от Кьюла и Рэнэя до Призрака"
       }
     ],
     "missingImages": 0,
@@ -3612,7 +4409,25 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены 11 названий со схемой и легендой, единицы измерения, все 220 значений обеих матриц и 11 строк от центра системы. Числа совпали с архивом, в том числе по 36 суток Эдилль — Призрак в обоих направлениях.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/ships-of-wildspace",
+      "/posts/translations/spelljammer-movement-and-combat"
+    ],
+    "tableRows": [
+      11,
+      11,
+      11
+    ],
+    "addedExternalUrls": 0
   },
   "WP-287": {
     "state": "done",
@@ -3650,8 +4465,8 @@
       "media": "Перенесено и проверено иллюстраций — 3. Обложка ~assets/covers/spelljammers-guide-to-wildspace.jpg. К архивной карте добавлены две иллюстрации из D&D Beyond, включая схему гравитации. Проверены обозначения и масштаб. Отдельных приложений нет.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "9 по справочнику с авторским тегом «Mike Bernier».",
-      "links": "Сверено адресов по реестрам — 8. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 8.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -3659,21 +4474,33 @@
         "url": "https://www.dndbeyond.com/attachments/9/962/to-wildspace-and-beyond.jpg",
         "file": "public/images/spelljammers-guide-to-wildspace-1.jpg",
         "sha256": "d76381eec744767356322b8df8aec60d06c1cd41ac983062323c0881c01822ec",
-        "note": "Парусник среди космических китов у освещённого края планеты · public/images/spelljammers-guide-to-wildspace-1.jpg · проверено визуально. [Рисунок из первоисточника](https://www.dndbeyond.com/attachments/9/962/to-wildspace-and-beyond.jpg)."
+        "note": "Парусник среди космических китов у освещённого края планеты · public/images/spelljammers-guide-to-wildspace-1.jpg · проверено визуально. [Рисунок из первоисточника](https://www.dndbeyond.com/attachments/9/962/to-wildspace-and-beyond.jpg).",
+        "width": 1600,
+        "height": 1035,
+        "format": "jpeg",
+        "alt": "Парусник среди космических китов у освещённого края планеты"
       },
       {
         "order": 2,
         "url": "https://www.dndbeyond.com/attachments/9/991/ship-air-envelope-and-gravity-plane.jpg",
         "file": "public/images/spelljammers-guide-to-wildspace-2.jpg",
         "sha256": "c4fa84aa4e525d40e1f14d6d0877af1bf18c85e29a8bb5b277adde72f155bb9e",
-        "note": "Воздушная оболочка корабля, плоскость гравитации и направление силы тяжести · public/images/spelljammers-guide-to-wildspace-2.jpg · проверено визуально. [Рисунок из первоисточника](https://www.dndbeyond.com/attachments/9/991/ship-air-envelope-and-gravity-plane.jpg)."
+        "note": "Воздушная оболочка корабля, плоскость гравитации и направление силы тяжести · public/images/spelljammers-guide-to-wildspace-2.jpg · проверено визуально. [Рисунок из первоисточника](https://www.dndbeyond.com/attachments/9/991/ship-air-envelope-and-gravity-plane.jpg).",
+        "width": 1199,
+        "height": 776,
+        "format": "jpeg",
+        "alt": "Воздушная оболочка корабля, плоскость гравитации и направление силы тяжести"
       },
       {
         "order": 3,
         "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/08/080622_1211_1.png",
         "file": "public/images/spelljammers-guide-to-wildspace-3.png",
         "sha256": "ba1225c8a2f94cba274b5c877c81c98fdb4139ab2d670d9887e07167f8507896",
-        "note": "Системы Дикого космоса, владения и тела мёртвых богов в Астральном море · public/images/spelljammers-guide-to-wildspace-3.png · проверено визуально. Копия из истории Git."
+        "note": "Системы Дикого космоса, владения и тела мёртвых богов в Астральном море · public/images/spelljammers-guide-to-wildspace-3.png · проверено визуально. Копия из истории Git.",
+        "width": 959,
+        "height": 621,
+        "format": "png",
+        "alt": "Системы Дикого космоса, владения и тела мёртвых богов в Астральном море"
       }
     ],
     "missingImages": 0,
@@ -3701,7 +4528,21 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены имя Майка Бернье, кредит и примечания «Ролекона», время дыхания и порчи воздуха, слияние оболочек, притяжение при столкновении и направление дрейфа. Схема оболочки с легендой и вступительное изображение восстановлены в corrected.mdx, карта сохранена.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 3,
+      "transferred": 3,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/ships-of-wildspace",
+      "/posts/articles/spelljammer-astral-currents"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 6
   },
   "WP-288": {
     "state": "done",
@@ -3732,13 +4573,13 @@
       "language": "Авторский русский текст. Codex по инструкциям Антона \"Palant\" Палихова перевёл английскую часть о передаче сигналов и все пять описаний языков.",
       "fidelity": "Сохранены ограничения боя в невесомости, бонусы атаки, запрет суммировать эффекты заряжающих, пример с баллистой, исключения для боя и стоимость одиннадцати навыков. Переданы различия языков и пример с эльфийским флагом.",
       "proofreading": "Согласовано обращение к читателю. Исправлены разорванные выделения, ошибки управления, повторы и опечатки в описаниях навыков.",
-      "recheck": "Сверены 3 × (Интеллект − 10), нижняя граница только при создании, модификатор при повышении уровня, 25 дней за очко. Авторские разные единицы для семафора (минута и раунд) и заряжающего (раунд и действия) оставлены без пересчёта.",
+      "recheck": "Сверены 3 × (Интеллект − 10), нижняя граница только при создании, модификатор при повышении уровня, 25 дней за очко. Авторские разные единицы для семафора (минута и раунд) и заряжающего (раунд и действия) оставлены без пересчёта. В описании и описи исправлено число вторичных навыков. Семь по 250 и четыре по 125, всего одиннадцать.",
       "format": "Одиннадцать навыков с ценой в скобках, пять языков, три пункта обучения и примечание к кампании.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "7 по справочнику без авторского тега.",
       "links": "Сверено адресов по реестрам — 4. Устаревший адрес заменён на проверенный по архиву WordPress адрес статьи от 16.06.2020.",
-      "technical": "Пройдены native. Без предупреждений."
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3757,7 +4598,19 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Проверены бонусы расчёта, исключения при работе с семафором, единицы времени, английский пример с эльфийским флагом, пять языков и стоимость навыков. В исходнике и обеих MDX семь цен [250] и четыре [125].",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/articles/alternative-spelljamming-helms"
+    ],
+    "tableRows": []
   },
   "WP-289": {
     "state": "done",
@@ -3793,8 +4646,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "7 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -3813,7 +4666,19 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Проверены три возможных эффекта течений, временные и постоянные изменения, заклинания для перехода и поиска, видимость при связи с кормилом. Авторские изменения к пятой редакции отделены курсивом и названы домашними правилами.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/articles/alternative-spelljamming-helms"
+    ],
+    "tableRows": []
   },
   "WP-290": {
     "state": "done",
@@ -3846,13 +4711,13 @@
       "language": "Редактура старого русского перевода по выпуску 1993 года, локализация блоков параметров и обозначений в механике AD&D.",
       "fidelity": "Сохранены вводная, история и поведение пятерых кормчих, экология, 21 локация, бегство и спасение Гамминоля. Исправлены причина роста растений, количество эльфийских кораблей, описание арсенала и условия у мостика.",
       "proofreading": "Исправлены кальки, ошибки согласования имён и терминология. Сохранены шутки и примечание переводчика. Отдельно вычитаны тексты для чтения вслух.",
-      "recheck": "Сверены 1500 и 50 ярдов, три заряда и три свитка, 18 дополнительных Костей Хитов, штрафы −2 и −3, 32 очка корпуса, еженедельные проверки, 19 Интеллекта и 9-й уровень способностей. Сопоставлены номера 1–21 и масштаб с планами на с. 38 и 40.",
+      "recheck": "Сверены 1500 и 50 ярдов, три заряда и три свитка, 18 дополнительных Костей Хитов, штрафы −2 и −3, 32 очка корпуса, еженедельные проверки, 19 Интеллекта и 9-й уровень способностей. Сопоставлены номера 1–21 и масштаб с планами на с. 38 и 40. Уточнены обозначения на плане, описание ключа и боевой дух в блоках параметров.",
       "format": "Разделы, 21 номер, тексты для игроков в цитатах, отделённые блоки параметров, перечни заклинаний и содержимого сундуков. Для схем даны русские легенды, отмечено обратное направление силы тяжести. Добавлены оба плана и легенды, отмечено направление силы тяжести.",
-      "media": "Перенесено и проверено иллюстраций — 5. Обложка ~assets/covers/spelljammer-mammoth-problems.png. Три иллюстрации и два плана извлечены из Dungeon № 41, с. 36, 38, 40, 42, 43. На с. 44 повторяется фрагмент со скелетами со с. 42, отдельно не дублирован.",
+      "media": "Перенесено и проверено иллюстраций — 5. Обложка ~assets/covers/spelljammer-mammoth-problems.png. Три иллюстрации и два плана извлечены из Dungeon № 41, с. 36, 38, 40, 42, 43. На с. 44 повторяется фрагмент со скелетами со с. 42, отдельно не дублирован. Отдельных приложений нет.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "9 по справочнику с авторским тегом «Lawrence M. Kapture».",
-      "links": "Сверено адресов по реестрам — 2. Изменены translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -3860,35 +4725,55 @@
         "url": "https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=38",
         "file": "public/images/spelljammer-mammoth-problems-1.png",
         "sha256": "e3f1b83096bf19d06bb4632ba11d5a71a1d14bf219a8450c683d440f51ad2dc7",
-        "note": "Человек с мечом у борта корабля в космосе · public/images/spelljammer-mammoth-problems-1.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=38)."
+        "note": "Человек с мечом у борта корабля в космосе · public/images/spelljammer-mammoth-problems-1.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=38).",
+        "width": 463,
+        "height": 538,
+        "format": "png",
+        "alt": "Человек с мечом у борта корабля в космосе"
       },
       {
         "order": 2,
         "url": "https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=40",
         "file": "public/images/spelljammer-mammoth-problems-2.png",
         "sha256": "cb34ad2bb987f1aae3d6db39e2f6058e4ab81d00b4a3bbc0d1fa7af4680a81ef",
-        "note": "Вид сверху на оружейную палубу и боковая проекция корабля с расположением помещений · public/images/spelljammer-mammoth-problems-2.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=40)."
+        "note": "Вид сверху на оружейную палубу и боковая проекция корабля с расположением помещений · public/images/spelljammer-mammoth-problems-2.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=40).",
+        "width": 548,
+        "height": 474,
+        "format": "png",
+        "alt": "Вид сверху на оружейную палубу и боковая проекция корабля с расположением помещений"
       },
       {
         "order": 3,
         "url": "https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=42",
         "file": "public/images/spelljammer-mammoth-problems-3.png",
         "sha256": "faa9555a564e766dcdebb0cb4537b60170eb6fa973e620fc037a5d89804f564b",
-        "note": "Планы палуб «Тёмного Олифана» с нумерацией помещений и сеткой в пять футов · public/images/spelljammer-mammoth-problems-3.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=42)."
+        "note": "Планы палуб «Тёмного Олифана» с нумерацией помещений и сеткой в пять футов · public/images/spelljammer-mammoth-problems-3.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=42).",
+        "width": 546,
+        "height": 703,
+        "format": "png",
+        "alt": "Планы палуб «Тёмного Олифана» с нумерацией помещений и сеткой в пять футов"
       },
       {
         "order": 4,
         "url": "https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=44",
         "file": "public/images/spelljammer-mammoth-problems-4.png",
         "sha256": "28a7f16775ae08d3f57068ef03de9e5ebe0ed5c4c978fc8a1176dc69a7e4f366",
-        "note": "Скелеты с оружием в трюме корабля · public/images/spelljammer-mammoth-problems-4.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=44)."
+        "note": "Скелеты с оружием в трюме корабля · public/images/spelljammer-mammoth-problems-4.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=44).",
+        "width": 824,
+        "height": 492,
+        "format": "png",
+        "alt": "Скелеты с оружием в трюме корабля"
       },
       {
         "order": 5,
         "url": "https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=45",
         "file": "public/images/spelljammer-mammoth-problems-5.png",
         "sha256": "cc287eaa372283f47d9d0fc69d041f0eb314b614fae5c71979eb690a4add393e",
-        "note": "Воин со щитом и копьём перед сияющей завесой · public/images/spelljammer-mammoth-problems-5.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=45)."
+        "note": "Воин со щитом и копьём перед сияющей завесой · public/images/spelljammer-mammoth-problems-5.png · проверено визуально. [Рисунок из первоисточника](https://www.scribd.com/document/1078051505/Dungeon-Magazine-41#page=45).",
+        "width": 544,
+        "height": 597,
+        "format": "png",
+        "alt": "Воин со щитом и копьём перед сияющей завесой"
       }
     ],
     "missingImages": 0,
@@ -3915,7 +4800,21 @@
     "changedFiles": [
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены обе версии MDX с русским снимком и редакторской карточкой, проверены 21 локация, легенды по планам со с. 38 и 40, обратное направление тяжести, 18 дополнительных Костей Хитов, цифры сокровищницы, привязка ключа к столовой, 32 очка корпуса и условия переселения Гамминоля. Класс Защиты сокращён по словарю.",
+    "workType": "Редактура перевода",
+    "mediaCounts": {
+      "found": 6,
+      "transferred": 5,
+      "excluded": 1
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/ships-of-wildspace",
+      "/posts/translations/spelljammer-movement-and-combat"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 0
   },
   "WP-291": {
     "state": "done",
@@ -3952,13 +4851,13 @@
       "language": "Редактура перевода и перевод таблиц с иллюстраций, возвращён анонс следующей части.",
       "fidelity": "Проверены пять принципов, решения в лесу и у башни, броски, опыт за золото, финальная ссылка на следующую статью.",
       "proofreading": "Устранены кальки и повторы, уточнены действия игроков и термины.",
-      "recheck": "Повторно сверены 3к6, 1к4, 1к6, 15 минут, 20 строк встреч и наборы за 38, 32 и 42 зм.",
+      "recheck": "Повторно сверены 3к6, 1к4, 1к6, 15 минут, 20 строк встреч и наборы за 38, 32 и 42 зм. У гигантской землеройки в строке 13 исправлено число Костей Хитов на 2.",
       "format": "Пять разделов с иллюстрациями. Две таблицы с рисунков воспроизведены текстом. На открытке мелкий текст служит иллюстрацией формата, ссылка на игру сохранена.",
       "media": "Перенесено и проверено иллюстраций — 5. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "9 по справочнику с авторским тегом «Panayiotis Lines».",
-      "links": "Сверено адресов по реестрам — 11. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 11.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -3966,35 +4865,55 @@
         "url": "https://i1.wp.com/adventurersleague.ru/wp-content/uploads/2021/09/osr-article-001.jpg?resize=450%2C425&ssl=1",
         "file": "public/images/old-school-design-principles-1.jpg",
         "sha256": "ebae76ef48239e106aceab2e61abdd4b07aa278d9606b645f6b51c3c90e5765d",
-        "note": "Таблица блуждающих чудовищ на к20 · public/images/old-school-design-principles-1.jpg · проверено визуально. Копия из истории Git."
+        "note": "Таблица блуждающих чудовищ на к20 · public/images/old-school-design-principles-1.jpg · проверено визуально. Копия из истории Git.",
+        "width": 450,
+        "height": 425,
+        "format": "jpeg",
+        "alt": "Таблица блуждающих чудовищ на к20"
       },
       {
         "order": 2,
         "url": "https://i1.wp.com/adventurersleague.ru/wp-content/uploads/2021/09/osr-article-002-1.jpg?resize=341%2C480&ssl=1",
         "file": "public/images/old-school-design-principles-2.jpg",
         "sha256": "b611a5c61dcda8694cf4e5a49f0d82d4a7b2e48bfe793b0a1adb5f8e8c9c3ac8",
-        "note": "Гексовая карта местности с дорогами, лесами и горами · public/images/old-school-design-principles-2.jpg · проверено визуально. Копия из истории Git."
+        "note": "Гексовая карта местности с дорогами, лесами и горами · public/images/old-school-design-principles-2.jpg · проверено визуально. Копия из истории Git.",
+        "width": 341,
+        "height": 480,
+        "format": "jpeg",
+        "alt": "Гексовая карта местности с дорогами, лесами и горами"
       },
       {
         "order": 3,
         "url": "https://i1.wp.com/adventurersleague.ru/wp-content/uploads/2021/09/osr-article-003.jpg?resize=480%2C341&ssl=1",
         "file": "public/images/old-school-design-principles-3.jpg",
         "sha256": "5b336c7b26200303bed52c5f734a2cafdb6f0792685a0ed8bdec076f6a382d1b",
-        "note": "Обложка и правила Smithy of Sacrilege на двух сторонах открытки · public/images/old-school-design-principles-3.jpg · проверено визуально. Копия из истории Git."
+        "note": "Обложка и правила Smithy of Sacrilege на двух сторонах открытки · public/images/old-school-design-principles-3.jpg · проверено визуально. Копия из истории Git.",
+        "width": 480,
+        "height": 341,
+        "format": "jpeg",
+        "alt": "Обложка и правила Smithy of Sacrilege на двух сторонах открытки"
       },
       {
         "order": 4,
         "url": "https://i1.wp.com/adventurersleague.ru/wp-content/uploads/2021/09/osr-article-004.jpg?resize=480%2C314&ssl=1",
         "file": "public/images/old-school-design-principles-4.jpg",
         "sha256": "b178b65e55e498fe943316bfb06a0c08b0b1255870142453be07b92666191c05",
-        "note": "Искатели приключений сражаются с совомедведем · public/images/old-school-design-principles-4.jpg · проверено визуально. Копия из истории Git."
+        "note": "Искатели приключений сражаются с совомедведем · public/images/old-school-design-principles-4.jpg · проверено визуально. Копия из истории Git.",
+        "width": 480,
+        "height": 314,
+        "format": "jpeg",
+        "alt": "Искатели приключений сражаются с совомедведем"
       },
       {
         "order": 5,
         "url": "https://i1.wp.com/adventurersleague.ru/wp-content/uploads/2021/09/osr-article-005.jpg?resize=457%2C480&ssl=1",
         "file": "public/images/old-school-design-principles-5.jpg",
         "sha256": "c9d869d9b14dc466d1a44ec1590973f8d810d53a5b34fc6f3e23d34415242310",
-        "note": "Три готовых набора снаряжения из Затерянного города · public/images/old-school-design-principles-5.jpg · проверено визуально. Копия из истории Git."
+        "note": "Три готовых набора снаряжения из Затерянного города · public/images/old-school-design-principles-5.jpg · проверено визуально. Копия из истории Git.",
+        "width": 457,
+        "height": 480,
+        "format": "jpeg",
+        "alt": "Три готовых набора снаряжения из Затерянного города"
       }
     ],
     "missingImages": 0,
@@ -4021,7 +4940,23 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Оба архива идентичны по извлечённому тексту. Смысл пяти разделов, 3к6, 1к4, 1к6, 15 минут, анонс и пример с пятью багбирами сверены с двумя файлами Leyline Press. По изображениям проверены 20 встреч и три набора с ценами 38, 32, 42 зм. Подпись переводчика сохранена.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 5,
+      "transferred": 5,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/principia-apocrypha"
+    ],
+    "tableRows": [
+      20,
+      11
+    ],
+    "addedExternalUrls": 8
   },
   "WP-292": {
     "state": "done",
@@ -4056,8 +4991,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 4. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4076,7 +5011,19 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены с архивом три принципа и оговорка о применимости имеющихся правил. Сохранены примеры Fate, неизвестных законов и атаки, которая не даёт бонуса сама по себе. Редрику принадлежат комментарии, Финчу — исходный принцип. Существенных расхождений нет.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/translations/principia-apocrypha"
+    ],
+    "tableRows": []
   },
   "WP-293": {
     "state": "done",
@@ -4111,8 +5058,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 10. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 10.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4131,7 +5078,20 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены четыре раздела с архивом. Плотина, бивак, пустая комната, три итога риска, пять ссылок и авторская ирония на месте. Явной подписи автора в самом тексте нет, атрибуция к проекту косвенная.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/articles/rulings-at-the-table",
+      "/posts/translations/principia-apocrypha"
+    ],
+    "tableRows": []
   },
   "WP-294": {
     "state": "done",
@@ -4165,8 +5125,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "5 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 3. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4185,7 +5145,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены темы начального списка, цитата и оба вывода. Дата выхода журнала исправлена обоснованно. Текст Гайгэкса сверен с английским фрагментом Realism vs. Game Logic, в русской статье цитируются выборочные отрывки.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-295": {
     "state": "done",
@@ -4220,8 +5190,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 5. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 5.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4240,7 +5210,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверено английское сообщение с архивом. Сохранены следствие, оба обобщения и их обратные утверждения, важное «автоматически», обе крайности, Пун-Пун, Tri-Stat, d20, Exalted и цитируемый призыв. Все пять причин и пять советов присутствуют.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-296": {
     "state": "done",
@@ -4277,8 +5257,8 @@
       "media": "Перенесено и проверено иллюстраций — 3. Обложка ~assets/covers/metagame-rewards.png. Два PDF получены из общей папки, проверены формат и размеры. Русский — 96 550 байт, английский — 64 798 байт.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, tags.",
       "tags": "8 по справочнику с авторским тегом «pointyman2000».",
-      "links": "Сверено адресов по реестрам — 7. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 7.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [
       {
@@ -4286,21 +5266,33 @@
         "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1833_1.png?w=735&ssl=1",
         "file": "public/images/metagame-rewards-1.png",
         "sha256": "bb861dc99ef4aab6a2b98410cba4d39df2e25003e8fd39f089512731ccbbeaf7",
-        "note": "Игроки и Мастер за столом с объёмной картой · public/images/metagame-rewards-1.png · проверено визуально. Копия из истории Git."
+        "note": "Игроки и Мастер за столом с объёмной картой · public/images/metagame-rewards-1.png · проверено визуально. Копия из истории Git.",
+        "width": 646,
+        "height": 457,
+        "format": "png",
+        "alt": "Игроки и Мастер за столом с объёмной картой"
       },
       {
         "order": 2,
         "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1833_2.png?w=735&ssl=1",
         "file": "public/images/metagame-rewards-2.png",
         "sha256": "43e92d41d317c068f8459ec20e33154fd57e91f66070729f797bac32675723e5",
-        "note": "Участники игры радуются за столом · public/images/metagame-rewards-2.png · проверено визуально. Копия из истории Git."
+        "note": "Участники игры радуются за столом · public/images/metagame-rewards-2.png · проверено визуально. Копия из истории Git.",
+        "width": 646,
+        "height": 356,
+        "format": "png",
+        "alt": "Участники игры радуются за столом"
       },
       {
         "order": 3,
         "url": "https://i0.wp.com/cyborgsandmages.com/wp-content/uploads/2022/12/121722_1833_3.png?w=735&ssl=1",
         "file": "public/images/metagame-rewards-3.png",
         "sha256": "903da6cfda0e87e913a277b5cd676f4f84a1cebe2d8508b20256d3c16eb07b75",
-        "note": "Игровые кости и лист персонажа · public/images/metagame-rewards-3.png · проверено визуально. Копия из истории Git."
+        "note": "Игровые кости и лист персонажа · public/images/metagame-rewards-3.png · проверено визуально. Копия из истории Git.",
+        "width": 646,
+        "height": 363,
+        "format": "png",
+        "alt": "Игровые кости и лист персонажа"
       }
     ],
     "missingImages": 0,
@@ -4328,7 +5320,29 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены архив, английский текст и все 16 понятий, включая различие между paida и ludus. Вступление, примеры, примечание переводчика и заключение сохранены. Все три иллюстрации соответствуют описаниям и исходному порядку. В рабочем каталоге есть оба варианта анкеты с ожидаемыми именами и размерами.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 3,
+      "transferred": 3,
+      "excluded": 0
+    },
+    "localFiles": [
+      {
+        "file": "public/files/downloads/metagame-rewards-survey-ru.pdf",
+        "bytes": 96550,
+        "sha256": "a5c344fea7db72071e9164d03ae12359549ba1d5880370b2f6d2b51a9f37b4c3"
+      },
+      {
+        "file": "public/files/downloads/metagame-rewards-survey.pdf",
+        "bytes": 64798,
+        "sha256": "68d19fa27a2113204605270f0d5b639e6225a86e64a0dbf5a5598694d7e70937"
+      }
+    ],
+    "localLinks": [],
+    "tableRows": [],
+    "addedExternalUrls": 3
   },
   "WP-297": {
     "state": "done",
@@ -4363,8 +5377,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, authorUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 3. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 3.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4384,7 +5398,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены авторство, заголовок, редакторская оговорка, архив и три последовательных фрагмента авторской публикации в LiveJournal. Хронология, цифры, примеры заклинаний и спасбросков, все три разбора решений и заключение о Pathfinder сохранены. Изложение механик 4e и разделение на четыре роли принадлежат автору колонки. Иллюстраций в архиве нет.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-298": {
     "state": "done",
@@ -4413,13 +5437,13 @@
       "language": "Архив русскоязычный, восстановлены названия французских и итальянских произведений и пояснены игровые термины.",
       "fidelity": "Отделены исторический арьергард франков и противники героя эпоса, циклы Артура и Карла. Сохранены два списка пэров, призвание, обучение, кодекс, роль в отряде, расовые различия, авторский вывод. Два неустановленных имени сохранены с оговоркой.",
       "proofreading": "Убраны разрывы строк и повторы, исправлены согласование, кальки «песни гесты», «фронтмен», смешение единственного и множественного числа.",
-      "recheck": "Сверены 778 год, число пэров в обоих перечнях, Оливье и Фьерабрас, роль Ганелона, имена итальянских авторов. Игровые особенности отнесены к традиционному образу, название Neverwinter Nights сохранено целиком.",
+      "recheck": "Сверены 778 год, число пэров в обоих перечнях, Оливье и Фьерабрас, роль Ганелона, имена итальянских авторов. Игровые особенности отнесены к традиционному образу, название Neverwinter Nights сохранено целиком. Уточнены название класса «клерик» и датировка поэмы «Фьерабрас» концом XII века.",
       "format": "Эпиграф в цитате, тематические разделы и два списка, две копии ссылки на VK сведены в одну атрибуцию.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "5 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 6. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 6.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4438,7 +5462,17 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сверены 22 архивных абзаца, эпиграф, сведения об Эйнхарде, противники Роланда в истории и эпосе, два списка по 12 паладинов, Фьерабрас, паломничество Карла и игровой раздел от призвания до кодекса и милосердия. Фьерабрас правильно назван великаном, который сам принимает христианство. Два неустановленных имени выделены оговоркой. Neverwinter здесь часть названия игры Neverwinter Nights. Иллюстраций нет, две ссылки ведут к одному сообществу.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [],
+    "tableRows": []
   },
   "WP-299": {
     "state": "done",
@@ -4470,13 +5504,13 @@
       "language": "Вычитан перевод из архива, переведены пропущенные фрагменты речи и обе реплики ведущего.",
       "fidelity": "По расшифровке восстановлены примеры с обработкой адамантина, статуей, механизацией и выкованной клешнёй. Иллитиды сыграли на уже имевшемся желании обладать красивыми вещами. Обе версии трагедии переданы как взгляды двух народов.",
       "proofreading": "Сохранён голос рассказчика, отделены реплики Тодда Кенрека. Имена Морадин, Клангеддин, дуэргары и термины «иллитиды», «свежеватели разума» согласованы с материалами проекта.",
-      "recheck": "Повторно сверены значение семейных связей, десять часов труда подряд, различия способностей дуэргаров и условность примирения в будущем.",
+      "recheck": "Повторно сверены значение семейных связей, десять часов труда подряд, различия способностей дуэргаров и условность примирения в будущем. Ведущий и автор публикации Тодд Кенрек указан во вводном абзаце, автор основного рассказа Майк Мёрлс указан в атрибутах.",
       "format": "Беседа разделена на пять тематических частей. Сохранены ссылки на видео и архивный русский перевод.",
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "translations · title, description, date, author, sourceUrl, translator, tags.",
       "tags": "8 по справочнику с авторским тегом «Mike Mearls».",
-      "links": "Сверено адресов по реестрам — 4. Изменены external-links.md, translated-articles.md. ",
-      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 4.",
+      "technical": "Выполнены terms, validate, preview, apply и check. Повторный check сверил снимок, изменений не потребовал. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4503,7 +5537,21 @@
       "external-links.md",
       "translated-articles.md"
     ],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены архивный перевод и полная английская расшифровка D&D Beyond от 15 февраля 2018 года. Проверены обе реплики ведущего, ремёсла клана, семейные связи, трактовка жадности, нюансы похода в Подземье, версии конфликта и различия псионических способностей. Восстановлены пропущенные примеры и условность будущего примирения. Ссылка на русский перевод сохранена, изображений в теле нет.",
+    "workType": "Доперевод и редактура",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/forgotten-realms/ed-greenwood-dwarflore",
+      "/posts/articles/duergars-tactics-lore-encounters"
+    ],
+    "tableRows": [],
+    "addedExternalUrls": 1
   },
   "WP-300": {
     "state": "done",
@@ -4538,8 +5586,8 @@
       "media": "В архивном тексте и копиях нет иллюстраций. Отдельных приложений не выявлено.",
       "metadata": "articles · title, description, date, author, sourceUrl, tags.",
       "tags": "6 по справочнику без авторского тега.",
-      "links": "Сверено адресов по реестрам — 2. ",
-      "technical": "Пройдены native. Без предупреждений."
+      "links": "Сверено адресов по реестрам — 2.",
+      "technical": "Проверены схема, теги, файлы и ссылки. MDX скомпилирован без ошибок. Предупреждений нет."
     },
     "media": [],
     "missingImages": 0,
@@ -4558,6 +5606,19 @@
     "updatedBacklinks": [],
     "internalLinksReplaced": [],
     "changedFiles": [],
-    "warnings": []
+    "warnings": [],
+    "independentReview": "Сопоставлены архив и отредактированная колонка Станислава Иванова. Сохранены оговорки о личных границах, все три направления отказа, спорный совет о скрытом отказе, примеры с кобольдами и грифонами, четыре авторских повтора «Когда» и вывод о компромиссе. Класс Сложности соответствует словарю. Проверены оба пути к статьям той же рубрики, изображений в оригинале нет.",
+    "workType": "Русский оригинал",
+    "mediaCounts": {
+      "found": 0,
+      "transferred": 0,
+      "excluded": 0
+    },
+    "localFiles": [],
+    "localLinks": [
+      "/posts/articles/rules-as-suffering-bedtime-stories",
+      "/posts/articles/rules-as-suffering-his-majesty-the-one-shot"
+    ],
+    "tableRows": []
   }
 }

@@ -143,7 +143,6 @@
 - `Sabazius`
 - `Panayiotis Lines`
 - `Mike Bernier`
-- `Имя автора в архиве не указано`
 - `Gary Gygax и Dave Arneson`
 - `Jacob Hurst, Evan Peterson, Donnie Garcia`
 - `Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining`
@@ -370,7 +369,7 @@
 | `Sabazius` | `Sabazius` |
 | `Panayiotis Lines` | `Panayiotis Lines` |
 | `Mike Bernier` | `Mike Bernier` |
-| `Имя автора в архиве не указано` | `Имя автора в архиве не указано` |
+| `Имя автора в архиве не указано` | `Unknown` |
 | `Gary Gygax и Dave Arneson` | `Gary Gygax и Dave Arneson` |
 | `Jacob Hurst, Evan Peterson, Donnie Garcia` | `Jacob Hurst, Evan Peterson, Donnie Garcia` |
 | `Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining` | `Gary Holian, Erik Mona, Sean K Reynolds, Frederick Weining` |
