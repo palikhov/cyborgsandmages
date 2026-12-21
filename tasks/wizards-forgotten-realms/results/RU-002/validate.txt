@@ -1,0 +1,14 @@
+{
+  "ok": false,
+  "errors": [
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\map1_rpg.zip'",
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\map1_mini.zip'"
+  ],
+  "warnings": [],
+  "images": 1,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}

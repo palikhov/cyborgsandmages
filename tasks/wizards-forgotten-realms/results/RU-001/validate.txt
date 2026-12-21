@@ -1,0 +1,14 @@
+{
+  "ok": false,
+  "errors": [
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\FRMAP_lores.zip'",
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\Undermountain_Pieces.zip'"
+  ],
+  "warnings": [],
+  "images": 10,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}

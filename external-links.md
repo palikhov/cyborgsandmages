@@ -45,6 +45,7 @@
 ## <http://amzn.to/2v258IV>
 
 - `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
 
 ## <http://anydice.com/program/12e6>
 
@@ -584,6 +585,10 @@
 ## <http://dnd.wizards.com/products/tabletop-games/rpg-products/hoard-dragon-queen>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://dndadventurersleague.org>
+
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
 
 ## <http://dndadventurersleague.org/amendments-to-out-of-the-abyss>
 
@@ -1399,6 +1404,14 @@
 
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-x.mdx`
 
+## <http://navydm.blogspot.com/2018/08/on-changes-to-adventurers-league-in-s8.html>
+
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
+
+## <http://nealflitherland.blogspot.com/2018/03/dont-put-whole-world-on-chopping-block.html>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+
 ## <http://net.lib.byu.edu/%7Erdh7/wwi/comment/huachuca/HI1-05.htm>
 
 - `src/content/posts/translations/alexandrian-dd-calibrating-expectations.mdx`
@@ -1624,6 +1637,10 @@
 
 - `src/content/posts/translations/hackslashmaster-illusion-can-rob-your-game-of-fun.mdx`
 
+## <http://s3.amazonaws.com/slyflourish_content/return_of_the_lazy_dungeon_master_sample.pdf>
+
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
+
 ## <http://samhaine.wordpress.com/2012/01/16/the-worst-adventurers-guild-in-town>
 
 - `src/content/posts/translations/brandesstoddard-experimental-mechanics-dd-next-campaign.mdx`
@@ -1716,6 +1733,26 @@
 ## <http://swordfishislands.com>
 
 - `src/content/posts/translations/hot-springs-island-hexcrawl.mdx`
+
+## <http://taking10.blogspot.com/2016/09/your-story-progression-doesnt-have-to.html>
+
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
+
+## <http://taking10.blogspot.com/2017/12/if-you-want-better-game-give-your-pc.html>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+
+## <http://taking10.blogspot.com/2018/06/are-you-not-entertained-5-tips-on.html>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+
+## <http://taking10.blogspot.com/p/moon-pope-monday-funny-pictures-videos.html>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+
+## <http://taking10.blogspot.com/p/unusual-character-concepts.html>
+
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
 
 ## <http://talesofthefroggod.com/tome-of-adventurer.html>
 
@@ -2989,7 +3026,12 @@
 
 ## <http://www.d20play.com>
 
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 - `src/content/posts/translations/dmdavid-sharpshooters-worst-thing-in-dd.mdx`
+
+## <http://www.d20play.com/Rplaying/Downloads/Recommendations.pdf>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 
 ## <http://www.d20srd.org/srd/epic/monsters/leshay.htm>
 
@@ -4611,6 +4653,10 @@
 - `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
 - `src/content/posts/translations/slyflourish-tammerauts-fate.mdx`
 
+## <https://amzn.to/2LRjCHJ>
+
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
+
 ## <https://amzn.to/2LTjkAC>
 
 - `src/content/posts/translations/slyflourish-pointcrawls.mdx`
@@ -4643,6 +4689,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://amzn.to/2XkRFZL>
+
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
+
 ## <https://amzn.to/2kypIQq>
 
 - `src/content/posts/translations/shea-running-downtime-sessions.mdx`
@@ -4660,6 +4710,7 @@
 
 ## <https://amzn.to/2ubUgIt>
 
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://amzn.to/2vYvMqi>
@@ -5662,6 +5713,7 @@
 
 ## <https://dmdavid.com/tag/8-dd-thoughts-from-winter-fantasy>
 
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 - `src/content/posts/translations/dmdavid-loveable-npcs.mdx`
 
 ## <https://dmdavid.com/tag/all-the-troubles-that-can-make-high-level-dd-a-bitch-to-run-and-how-to-solve-them>
@@ -5671,6 +5723,7 @@
 ## <https://dmdavid.com/tag/author/admin>
 
 - `src/content/posts/translations/dmdavid-better-dnd-fights-home-team.mdx`
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 - `src/content/posts/translations/dmdavid-how-dd-shed-the-troubling-implications-of-half-orcs.mdx`
 - `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
 - `src/content/posts/translations/should-charm-person-work-like-a-jedi-mind-trick.mdx`
@@ -5685,6 +5738,7 @@
 
 ## <https://dmdavid.com/tag/dd-designers-cant-decide-whether-characters-must-rest-for-hit-points-and-healing-but-you-can-choose>
 
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
 ## <https://dmdavid.com/tag/dungeon-masters-instead-of-plots-prepare-secrets-clues-and-leads>
@@ -5707,6 +5761,10 @@
 ## <https://dmdavid.com/tag/forcing-characters-into-tough-choices>
 
 - `src/content/posts/translations/dmdavid-choose-your-adventure-pacing-decisions.mdx`
+
+## <https://dmdavid.com/tag/four-ways-the-new-dd-adventurers-league-rules-reshape-the-campaign-and-one-way-they-dont>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 
 ## <https://dmdavid.com/tag/from-the-brown-books-to-next-dd-tries-for-elegance>
 
@@ -5748,6 +5806,10 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
+## <https://dmdavid.com/tag/if-dd-play-styles-could-talk-the-one-i-hate-would-say-i-won-dd-for-you-youre-welcome>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
 ## <https://dmdavid.com/tag/if-you-want-to-write-games-for-everyone-play-with-everyone>
 
 - `src/content/posts/translations/dmdavid-11-dm-tips-winter-fantasy-2020.mdx`
@@ -5784,6 +5846,10 @@
 
 - `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
 
+## <https://dmdavid.com/tag/my-dungeons-dragons-adventurers-league-quick-reference-sheet>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
 ## <https://dmdavid.com/tag/nights-dark-terror-1986-greatest-dd-adventures-since-1985-number-1>
 
 - `src/content/posts/translations/dmdavid-better-dnd-fights-home-team.mdx`
@@ -5813,9 +5879,17 @@
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
 
+## <https://dmdavid.com/tag/the-adventurers-league-campaign-rules-offered-a-game-how-gamers-played-to-win>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
 ## <https://dmdavid.com/tag/the-focus-that-made-original-dungeons-dragons-almost-completely-different-from-today>
 
 - `src/content/posts/translations/should-charm-person-work-like-a-jedi-mind-trick.mdx`
+
+## <https://dmdavid.com/tag/the-fun-and-realism-of-unrealistically-awarding-experience-points-for-gold>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 
 ## <https://dmdavid.com/tag/the-history-of-traps-in-dungeons-dragons>
 
@@ -5902,6 +5976,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
 - `src/content/posts/translations/tabletopbuilds-hiding-surprise-and-more.mdx`
+
+## <https://dnd.wizards.com/articles/news/changes-dd-adventurers-league-rewards>
+
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
 
 ## <https://dnd.wizards.com/articles/news/oracle-war>
 
@@ -7268,6 +7346,7 @@
 
 ## <https://gnomestew.com/author/orikes>
 
+- `src/content/posts/translations/gnome-stew-commitment-and-scheduling.mdx`
 - `src/content/posts/translations/gnome-stew-when-youre-not-feeling-it.mdx`
 
 ## <https://gnomestew.com/author/senda>
@@ -7298,13 +7377,25 @@
 
 - `src/content/posts/translations/gnomestew-missing-session-zero.mdx`
 
+## <https://gnomestew.com/hitting-the-wall>
+
+- `src/content/posts/translations/gnome-stew-commitment-and-scheduling.mdx`
+
 ## <https://gnomestew.com/how-do-i-pick-the-right-game>
 
 - `src/content/posts/translations/gnomestew-where-do-i-start-with-a-campaign.mdx`
 
+## <https://gnomestew.com/precious-time>
+
+- `src/content/posts/translations/gnome-stew-commitment-and-scheduling.mdx`
+
 ## <https://gnomestew.com/proactive-and-reactive-gaming-the-dance>
 
 - `src/content/posts/translations/gnome-stew-running-a-game-against-your-grain.mdx`
+
+## <https://gnomestew.com/the-event-planner>
+
+- `src/content/posts/translations/gnome-stew-commitment-and-scheduling.mdx`
 
 ## <https://gnomestew.com/whats-in-my-session-zero-toolbox>
 
@@ -7786,6 +7877,10 @@
 
 - `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
 
+## <https://merricb.com/2018/07/31/dd-adventurers-league-changes-gold>
+
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
+
 ## <https://merricb.com/2019/01/02/waterdeep-dragon-heist-opening-stages>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -7813,8 +7908,10 @@
 ## <https://mikeshea.net/About_Mike_Shea.html>
 
 - `src/content/posts/translations/nastier-specials.mdx`
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
 - `src/content/posts/translations/slyflourish-tag-along-npcs.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
 
@@ -8529,6 +8626,10 @@
 
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
 
+## <https://slyflourish.com/2016_dm_survey_results.html>
+
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
+
 ## <https://slyflourish.com/2024_dmg_encounter_building_versus_the_lazy_benchmark.html>
 
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
@@ -8572,6 +8673,10 @@
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
+
+## <https://slyflourish.com/case_for_published_adventures.html>
+
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
 
 ## <https://slyflourish.com/choose_monsters_based_on_the_story.html>
 
@@ -8650,6 +8755,7 @@
 
 ## <https://slyflourish.com/guide_to_published_adventures.html>
 
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
@@ -8768,6 +8874,10 @@
 
 - `src/content/posts/translations/dmdavid-role-of-die-roll-love-letter.mdx`
 
+## <https://slyflourish.com/read_the_books.html>
+
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
+
 ## <https://slyflourish.com/relics.html>
 
 - `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
@@ -8782,6 +8892,7 @@
 ## <https://slyflourish.com/returnofthelazydm>
 
 - `src/content/posts/translations/alphastream-downtime-3.mdx`
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
 - `src/content/posts/translations/slyflourish-pointcrawls.mdx`
@@ -13533,9 +13644,17 @@
 
 - `src/content/posts/translations/bankuei-the-roots-of-the-big-problems.mdx`
 
+## <https://vk.com/@drakzar-esli-by-stili-igry-v-dd-mogli-govorit-to-tot-kotoryi-ya-nena>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
 ## <https://vk.com/@drakzar-masshtabiruya-istoriu-pod-uroven-personazhei>
 
 - `src/content/posts/translations/slyflourish-scaling-the-story.mdx`
+
+## <https://vk.com/@drakzar-poka-dizainery-dd-ne-mogut-reshit-dolzhny-li-personazhi-otdy>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-4-soveta-dlya-sluchaya-kogda-odin-igrok-razvedyvaet-podzemel>
 
@@ -13605,6 +13724,10 @@
 
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-kak-vernut-volnenie-ot-naidennyh-sokrovisch-v-dd-ligu-iskate>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-kogda-fanat-igrovyh-strimov-prihodit-za-vash-stol>
 
 - `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
@@ -13648,6 +13771,10 @@
 ## <https://vk.com/@dungeonsandsuffering-ne-vkladyvaites-v-svoi-kampaniisrazu-zhe>
 
 - `src/content/posts/translations/gnome-stew-dont-invest-in-your-campaign-at-first.mdx`
+
+## <https://vk.com/@dungeonsandsuffering-obyazatelstva-i-sostavlenie-raspisaniya>
+
+- `src/content/posts/translations/gnome-stew-commitment-and-scheduling.mdx`
 
 ## <https://vk.com/@dungeonsandsuffering-predystorii-personazhei-chast-1>
 
@@ -13768,6 +13895,10 @@
 ## <https://vk.com/wall-200946551_258>
 
 - `src/content/posts/translations/fugitive-background.mdx`
+
+## <https://vocal.media/gamers/how-to-build-thor-in-the-pathfinder-rpg>
+
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
 
 ## <https://vrv.co/series/GRNQZ129R/HarmonQuest>
 
@@ -14144,6 +14275,10 @@
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
+## <https://www.amazon.com/Players-Handbook-Dungeons-Dragons-Wizards/dp/0786965606>
+
+- `src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx`
+
 ## <https://www.amazon.com/Players-Handbook-Dungeons-Dragons-Wizards/dp/0786965606/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=BRA3KRG36IN5H3YC&creativeASIN=0786965606>
 
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
@@ -14363,6 +14498,14 @@
 
 - `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
 
+## <https://www.amazon.com/gp/product/0786966254>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
+## <https://www.amazon.com/gp/product/0786966262>
+
+- `src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx`
+
 ## <https://www.amazon.com/gp/product/B0006ZERXA/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=dmdavid-20&creative=9325&linkCode=as2&creativeASIN=B0006ZERXA&linkId=97790e80f50e5f31fdea1edfd927c6a7>
 
 - `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
@@ -14497,6 +14640,11 @@
 ## <https://www.bl.uk/catalogues/illuminatedmanuscripts/record.asp?MSID=8466&CollID=16&NStart=200307>
 
 - `src/content/posts/translations/acoup-logistics-part-ii-foraging.mdx`
+
+## <https://www.blogger.com/profile/01307649737269196558>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
 
 ## <https://www.blogofholding.com?p=6789>
 
@@ -16243,6 +16391,7 @@
 ## <https://www.drivethrurpg.com/product/155572/Shadow-of-the-Demon-Lord>
 
 - `src/content/posts/translations/nastier-specials.mdx`
+- `src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx`
 
 ## <https://www.drivethrurpg.com/product/159673/INFINITY-RPG-FREE-Quickstart>
 
@@ -16364,9 +16513,19 @@
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
 
+## <https://www.drivethrurpg.com/product/243883/100-Random-Mercenary-Companies>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
+
 ## <https://www.drivethrurpg.com/product/24802/Ptolus-Monte-Cooks-City-By-The-Spire-Ptolus-Core?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-tavern-time.mdx`
+
+## <https://www.drivethrurpg.com/product/253311/100-Random-Bandits-to-Meet>
+
+- `src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx`
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
 
 ## <https://www.drivethrurpg.com/product/257113/The-Stygian-Library?affiliate_id=81207>
 
@@ -16375,6 +16534,10 @@
 ## <https://www.drivethrurpg.com/product/258573/The-Blasphemies-of-For-Bwalsch>
 
 - `src/content/posts/translations/nastier-specials.mdx`
+
+## <https://www.drivethrurpg.com/product/261276/A-Bakers-Dozen-of-Noble-Families>
+
+- `src/content/posts/translations/improved-initiative-the-fallen-hero.mdx`
 
 ## <https://www.drivethrurpg.com/product/263061/Kepler-Station?affiliate_id=81207>
 

@@ -1,0 +1,718 @@
+{
+  "skill": "$translate-publish-article",
+  "category": "forgotten-realms",
+  "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+  "items": [
+    {
+      "id": "RU-001",
+      "position": 1,
+      "series": "Return to Undermountain",
+      "title": "Return to Undermountain Introduction",
+      "listedDate": "2005-03-09",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+      "slug": "return-to-undermountain-introduction"
+    },
+    {
+      "id": "RU-002",
+      "position": 2,
+      "series": "Return to Undermountain",
+      "title": "Room 1: The Bottom of the Well (EL –)",
+      "listedDate": "2005-03-09",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050309b",
+      "slug": "undermountain-room-1-the-bottom-of-the-well"
+    },
+    {
+      "id": "RU-003",
+      "position": 3,
+      "series": "Return to Undermountain",
+      "title": "Room 2: Down on Their Luck (EL 2)",
+      "listedDate": "2005-03-23",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050323a",
+      "slug": "undermountain-room-2-down-on-their-luck"
+    },
+    {
+      "id": "RU-004",
+      "position": 4,
+      "series": "Return to Undermountain",
+      "title": "Room 3: Antimagic Room (EL 6)",
+      "listedDate": "2005-04-06",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050406a",
+      "slug": "undermountain-room-3-antimagic-room"
+    },
+    {
+      "id": "RU-005",
+      "position": 5,
+      "series": "Return to Undermountain",
+      "title": "Room 4: The Hall of Mirrors (EL 4)",
+      "listedDate": "2005-04-20",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050420a",
+      "slug": "undermountain-room-4-the-hall-of-mirrors"
+    },
+    {
+      "id": "RU-006",
+      "position": 6,
+      "series": "Return to Undermountain",
+      "title": "Call to Adventurers Contest",
+      "listedDate": "2005-05-28",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+      "slug": "undermountain-call-to-adventurers-contest"
+    },
+    {
+      "id": "RU-007",
+      "position": 7,
+      "series": "Return to Undermountain",
+      "title": "Room 5: Gate-Fall Hall (EL 6)",
+      "listedDate": "2005-05-11",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050511a",
+      "slug": "undermountain-room-5-gate-fall-hall"
+    },
+    {
+      "id": "RU-008",
+      "position": 8,
+      "series": "Return to Undermountain",
+      "title": "Room 6: Undeath Trap (EL 7)",
+      "listedDate": "2005-05-18",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050518a",
+      "slug": "undermountain-room-6-undeath-trap"
+    },
+    {
+      "id": "RU-009",
+      "position": 9,
+      "series": "Return to Undermountain",
+      "title": "Room 7: Ghoul Pool (EL 7)",
+      "listedDate": "2005-06-01",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050601a",
+      "slug": "undermountain-room-7-ghoul-pool"
+    },
+    {
+      "id": "RU-010",
+      "position": 10,
+      "series": "Return to Undermountain",
+      "title": "Room 8: The Grim Statue (EL 12)",
+      "listedDate": "2005-06-15",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050615a",
+      "slug": "undermountain-room-8-the-grim-statue"
+    },
+    {
+      "id": "RU-011",
+      "position": 11,
+      "series": "Return to Undermountain",
+      "title": "Room 9: The Lanceboard (EL 11)",
+      "listedDate": "2005-07-13",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050713a",
+      "slug": "undermountain-room-9-the-lanceboard"
+    },
+    {
+      "id": "RU-012",
+      "position": 12,
+      "series": "Return to Undermountain",
+      "title": "Room 10: The Winding Way (EL 10)",
+      "listedDate": "2005-07-27",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050727a",
+      "slug": "undermountain-room-10-the-winding-way"
+    },
+    {
+      "id": "RU-013",
+      "position": 13,
+      "series": "Return to Undermountain",
+      "title": "Return to Undermountain Traps",
+      "listedDate": "2005-08-10",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050810b",
+      "slug": "return-to-undermountain-traps"
+    },
+    {
+      "id": "RU-014",
+      "position": 14,
+      "series": "Return to Undermountain",
+      "title": "Room 11: A Cold Welcome (EL 11)",
+      "listedDate": "2005-08-10",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050810a",
+      "slug": "undermountain-room-11-a-cold-welcome"
+    },
+    {
+      "id": "RU-015",
+      "position": 15,
+      "series": "Return to Undermountain",
+      "title": "Room 12: Top Three Rooms",
+      "listedDate": "2005-08-24",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050824a",
+      "slug": "undermountain-room-12-top-three-rooms"
+    },
+    {
+      "id": "RU-016",
+      "position": 16,
+      "series": "Return to Undermountain",
+      "title": "Room 13: Ogre Trouble (EL 10)",
+      "listedDate": "2005-09-07",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050907a",
+      "slug": "undermountain-room-13-ogre-trouble"
+    },
+    {
+      "id": "RU-017",
+      "position": 17,
+      "series": "Return to Undermountain",
+      "title": "Room 14: The Morgue (EL 10)",
+      "listedDate": "2005-09-21",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050921a",
+      "slug": "undermountain-room-14-the-morgue"
+    },
+    {
+      "id": "RU-018",
+      "position": 18,
+      "series": "Return to Undermountain",
+      "title": "Room 15: The Hall of Sleeping Kings (EL 8)",
+      "listedDate": "2005-10-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051005a",
+      "slug": "undermountain-room-15-the-hall-of-sleeping-kings"
+    },
+    {
+      "id": "RU-019",
+      "position": 19,
+      "series": "Return to Undermountain",
+      "title": "Room 16: Drow Camp (EL 13)",
+      "listedDate": "2005-10-19",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051019a",
+      "slug": "undermountain-room-16-drow-camp"
+    },
+    {
+      "id": "RU-020",
+      "position": 20,
+      "series": "Return to Undermountain",
+      "title": "Dungeon Room Description Generator",
+      "listedDate": "2005-10-26",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051026a",
+      "slug": "undermountain-dungeon-room-description-generator"
+    },
+    {
+      "id": "RU-021",
+      "position": 21,
+      "series": "Return to Undermountain",
+      "title": "Room 17: The Ice Prison (EL 14)",
+      "listedDate": "2005-11-02",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051102a",
+      "slug": "undermountain-room-17-the-ice-prison"
+    },
+    {
+      "id": "RU-022",
+      "position": 22,
+      "series": "Return to Undermountain",
+      "title": "Room 18: No Place Like Home (EL 3)",
+      "listedDate": "2005-11-16",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051116a",
+      "slug": "undermountain-room-18-no-place-like-home"
+    },
+    {
+      "id": "RU-023",
+      "position": 23,
+      "series": "Return to Undermountain",
+      "title": "Room 19: Not a Drop to Drink (EL 9)",
+      "listedDate": "2005-11-30",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051130a",
+      "slug": "undermountain-room-19-not-a-drop-to-drink"
+    },
+    {
+      "id": "RU-024",
+      "position": 24,
+      "series": "Return to Undermountain",
+      "title": "Room 20: Librarium (EL 7)",
+      "listedDate": "2005-12-14",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051214a",
+      "slug": "undermountain-room-20-librarium"
+    },
+    {
+      "id": "RU-025",
+      "position": 25,
+      "series": "Return to Undermountain",
+      "title": "Room 21: Moving Day (EL 12)",
+      "listedDate": "2005-12-28",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051228a",
+      "slug": "undermountain-room-21-moving-day"
+    },
+    {
+      "id": "RU-026",
+      "position": 26,
+      "series": "Return to Undermountain",
+      "title": "Room 22: Cavern, Part 1 (EL 2, 12, and 12)",
+      "listedDate": "2006-01-25",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20060125a",
+      "slug": "undermountain-room-22-cavern-part-1"
+    },
+    {
+      "id": "RU-027",
+      "position": 27,
+      "series": "Return to Undermountain",
+      "title": "Room 23: Cavern, Part 2 (EL 12 and 13)",
+      "listedDate": "2006-03-01",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20060301a",
+      "slug": "undermountain-room-23-cavern-part-2"
+    },
+    {
+      "id": "RU-028",
+      "position": 28,
+      "series": "Return to Undermountain",
+      "title": "The Dragon’s Legacy",
+      "listedDate": "2006-04-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20060405a",
+      "slug": "undermountain-the-dragons-legacy"
+    },
+    {
+      "id": "PG-001",
+      "position": 29,
+      "series": "Perilous Gateways",
+      "title": "Voices of the Lost",
+      "listedDate": "2001-01-31",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20010131b",
+      "slug": "voices-of-the-lost"
+    },
+    {
+      "id": "PG-002",
+      "position": 30,
+      "series": "Perilous Gateways",
+      "title": "The Winding Serpent",
+      "listedDate": "2001-07-14",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20010711x",
+      "slug": "the-winding-serpent"
+    },
+    {
+      "id": "PG-003",
+      "position": 31,
+      "series": "Perilous Gateways",
+      "title": "Portals of Lantan",
+      "listedDate": "2001-09-19",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20010919x",
+      "slug": "portals-of-lantan"
+    },
+    {
+      "id": "PG-004",
+      "position": 32,
+      "series": "Perilous Gateways",
+      "title": "Emerald Enclave Portals",
+      "listedDate": "2001-11-07",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20011128x",
+      "slug": "emerald-enclave-portals"
+    },
+    {
+      "id": "PG-005",
+      "position": 33,
+      "series": "Perilous Gateways",
+      "title": "The Trail of Tears",
+      "listedDate": "2001-12-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20011226x",
+      "slug": "the-trail-of-tears"
+    },
+    {
+      "id": "PG-006",
+      "position": 34,
+      "series": "Perilous Gateways",
+      "title": "Aarakocran Portals",
+      "listedDate": "2002-01-02",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020123x",
+      "slug": "aarakocran-portals"
+    },
+    {
+      "id": "PG-007",
+      "position": 35,
+      "series": "Perilous Gateways",
+      "title": "Portals in Ruins",
+      "listedDate": "2002-02-06",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020206x",
+      "slug": "portals-in-ruins"
+    },
+    {
+      "id": "PG-008",
+      "position": 36,
+      "series": "Perilous Gateways",
+      "title": "Great Rift Portals",
+      "listedDate": "2002-03-06",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020306x",
+      "slug": "great-rift-portals"
+    },
+    {
+      "id": "PG-009",
+      "position": 37,
+      "series": "Perilous Gateways",
+      "title": "One-Way Portals in Amn",
+      "listedDate": "2002-04-16",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020424x",
+      "slug": "one-way-portals-in-amn"
+    },
+    {
+      "id": "PG-010",
+      "position": 38,
+      "series": "Perilous Gateways",
+      "title": "The Dragons’ Claw Portals",
+      "listedDate": "2002-05-01",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x",
+      "slug": "the-dragons-claw-portals"
+    },
+    {
+      "id": "PG-011",
+      "position": 39,
+      "series": "Perilous Gateways",
+      "title": "Portals of the Frozen Wastes",
+      "listedDate": "2002-06-26",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020626z",
+      "slug": "portals-of-the-frozen-wastes"
+    },
+    {
+      "id": "PG-012",
+      "position": 40,
+      "series": "Perilous Gateways",
+      "title": "Ghostly Portals",
+      "listedDate": "2002-07-03",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020703z",
+      "slug": "ghostly-portals"
+    },
+    {
+      "id": "PG-013",
+      "position": 41,
+      "series": "Perilous Gateways",
+      "title": "Portal-Master Portals",
+      "listedDate": "2002-08-07",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020807z",
+      "slug": "portal-master-portals"
+    },
+    {
+      "id": "PG-014",
+      "position": 42,
+      "series": "Perilous Gateways",
+      "title": "The Shadow Path",
+      "listedDate": "2002-09-04",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020925x",
+      "slug": "the-shadow-path"
+    },
+    {
+      "id": "PG-015",
+      "position": 43,
+      "series": "Perilous Gateways",
+      "title": "Strongholds of Undeath",
+      "listedDate": "2002-10-02",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20021030x",
+      "slug": "strongholds-of-undeath"
+    },
+    {
+      "id": "PG-016",
+      "position": 44,
+      "series": "Perilous Gateways",
+      "title": "Dark Elf Portals",
+      "listedDate": "2002-11-06",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20021127x",
+      "slug": "dark-elf-portals"
+    },
+    {
+      "id": "PG-017",
+      "position": 45,
+      "series": "Perilous Gateways",
+      "title": "Portals of Thay",
+      "listedDate": "2002-12-04",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20021225x",
+      "slug": "portals-of-thay"
+    },
+    {
+      "id": "PG-018",
+      "position": 46,
+      "series": "Perilous Gateways",
+      "title": "One-Way Portals",
+      "listedDate": "2003-01-01",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20030122x",
+      "slug": "one-way-portals"
+    },
+    {
+      "id": "PG-019",
+      "position": 47,
+      "series": "Perilous Gateways",
+      "title": "Portals of the Moonsea",
+      "listedDate": "2003-02-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20030226x",
+      "slug": "portals-of-the-moonsea"
+    },
+    {
+      "id": "PG-020",
+      "position": 48,
+      "series": "Perilous Gateways",
+      "title": "Racial Portals of Faerun",
+      "listedDate": "2003-03-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20030326x",
+      "slug": "racial-portals-of-faerun"
+    },
+    {
+      "id": "PG-021",
+      "position": 49,
+      "series": "Perilous Gateways",
+      "title": "Portals in Time",
+      "listedDate": "2003-04-02",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030402x",
+      "slug": "portals-in-time"
+    },
+    {
+      "id": "PG-022",
+      "position": 50,
+      "series": "Perilous Gateways",
+      "title": "Portals of the Triad",
+      "listedDate": "2003-05-07",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030507x",
+      "slug": "portals-of-the-triad"
+    },
+    {
+      "id": "PG-023",
+      "position": 51,
+      "series": "Perilous Gateways",
+      "title": "Portals of Anauroch",
+      "listedDate": "2003-06-04",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030604x",
+      "slug": "portals-of-anauroch"
+    },
+    {
+      "id": "PG-024",
+      "position": 52,
+      "series": "Perilous Gateways",
+      "title": "Portals of the Written Word",
+      "listedDate": "2003-07-09",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030709x",
+      "slug": "portals-of-the-written-word"
+    },
+    {
+      "id": "PG-025",
+      "position": 53,
+      "series": "Perilous Gateways",
+      "title": "Portals Under the Black Gauntlet",
+      "listedDate": "2003-08-06",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030806x",
+      "slug": "portals-under-the-black-gauntlet"
+    },
+    {
+      "id": "PG-026",
+      "position": 54,
+      "series": "Perilous Gateways",
+      "title": "Dwarven Portals",
+      "listedDate": "2003-09-03",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030903x",
+      "slug": "dwarven-portals"
+    },
+    {
+      "id": "PG-027",
+      "position": 55,
+      "series": "Perilous Gateways",
+      "title": "Moon Portals",
+      "listedDate": "2003-10-01",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20031001x",
+      "slug": "moon-portals"
+    },
+    {
+      "id": "PG-028",
+      "position": 56,
+      "series": "Perilous Gateways",
+      "title": "Portals of the Harvest Gods",
+      "listedDate": "2003-11-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20031105x",
+      "slug": "portals-of-the-harvest-gods"
+    },
+    {
+      "id": "PG-029",
+      "position": 57,
+      "series": "Perilous Gateways",
+      "title": "Bandit Lord Portals",
+      "listedDate": "2003-12-03",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20031203x",
+      "slug": "bandit-lord-portals"
+    },
+    {
+      "id": "PG-030",
+      "position": 58,
+      "series": "Perilous Gateways",
+      "title": "Portals of the Moonstars",
+      "listedDate": "2004-01-14",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20040107x",
+      "slug": "portals-of-the-moonstars"
+    },
+    {
+      "id": "RT-001",
+      "position": 59,
+      "series": "Rand’s Travelogue",
+      "title": "Caravans of the Western Heartlands",
+      "listedDate": "2001-08-22",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822b",
+      "slug": "caravans-of-the-western-heartlands"
+    },
+    {
+      "id": "RT-002",
+      "position": 60,
+      "series": "Rand’s Travelogue",
+      "title": "Caravans and Trading Companies in Sembia",
+      "listedDate": "2001-09-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905b",
+      "slug": "caravans-and-trading-companies-in-sembia"
+    },
+    {
+      "id": "RT-003",
+      "position": 61,
+      "series": "Rand’s Travelogue",
+      "title": "More Moonsea!",
+      "listedDate": "2001-09-12",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010912a",
+      "slug": "more-moonsea"
+    },
+    {
+      "id": "RT-004",
+      "position": 62,
+      "series": "Rand’s Travelogue",
+      "title": "More Dalelands!",
+      "listedDate": "2001-09-17",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a",
+      "slug": "more-dalelands"
+    },
+    {
+      "id": "RT-005",
+      "position": 63,
+      "series": "Rand’s Travelogue",
+      "title": "More Lake of Steam and Dragon Coast!",
+      "listedDate": "2001-11-14",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt",
+      "slug": "more-lake-of-steam-and-dragon-coast"
+    },
+    {
+      "id": "RT-006",
+      "position": 64,
+      "series": "Rand’s Travelogue",
+      "title": "More High Forest, Savage Frontier, and Silver Marches!",
+      "listedDate": "2001-12-19",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt",
+      "slug": "more-high-forest-savage-frontier-and-silver-marches"
+    },
+    {
+      "id": "RT-007",
+      "position": 65,
+      "series": "Rand’s Travelogue",
+      "title": "More Old Empires and Sembia!",
+      "listedDate": "2002-01-16",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt",
+      "slug": "more-old-empires-and-sembia"
+    },
+    {
+      "id": "RT-008",
+      "position": 66,
+      "series": "Rand’s Travelogue",
+      "title": "More of the Shining South!",
+      "listedDate": "2002-02-13",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt",
+      "slug": "more-of-the-shining-south"
+    },
+    {
+      "id": "RT-009",
+      "position": 67,
+      "series": "Rand’s Travelogue",
+      "title": "More of the Unapproachable East!",
+      "listedDate": "2002-03-13",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt",
+      "slug": "more-of-the-unapproachable-east"
+    },
+    {
+      "id": "RT-010",
+      "position": 68,
+      "series": "Rand’s Travelogue",
+      "title": "More of the Underdark and the Vast!",
+      "listedDate": "2002-04-10",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt",
+      "slug": "more-of-the-underdark-and-the-vast"
+    },
+    {
+      "id": "RT-011",
+      "position": 69,
+      "series": "Rand’s Travelogue",
+      "title": "More of the Vilhon Reach!",
+      "listedDate": "2002-05-08",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt",
+      "slug": "more-of-the-vilhon-reach"
+    },
+    {
+      "id": "RT-012",
+      "position": 70,
+      "series": "Rand’s Travelogue",
+      "title": "More of Waterdeep and Lands of Intrigue!",
+      "listedDate": "2002-06-05",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020605rt",
+      "slug": "more-of-waterdeep-and-lands-of-intrigue"
+    },
+    {
+      "id": "RT-013",
+      "position": 71,
+      "series": "Rand’s Travelogue",
+      "title": "More of the Western Heartlands!",
+      "listedDate": "2002-07-03",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020703rt",
+      "slug": "more-of-the-western-heartlands"
+    },
+    {
+      "id": "RT-014",
+      "position": 72,
+      "series": "Rand’s Travelogue",
+      "title": "The Herald’s Holdfast",
+      "listedDate": "2002-07-31",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020731rt",
+      "slug": "the-heralds-holdfast"
+    },
+    {
+      "id": "RT-015",
+      "position": 73,
+      "series": "Rand’s Travelogue",
+      "title": "More Evereska",
+      "listedDate": "2002-10-09",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rt",
+      "slug": "more-evereska"
+    },
+    {
+      "id": "RT-016",
+      "position": 74,
+      "series": "Rand’s Travelogue",
+      "title": "Politics in the Silver Marches",
+      "listedDate": "2003-01-15",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030115rt",
+      "slug": "politics-in-the-silver-marches"
+    },
+    {
+      "id": "RT-017",
+      "position": 75,
+      "series": "Rand’s Travelogue",
+      "title": "Odd and Ends for Silver Marches",
+      "listedDate": "2003-01-29",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030129rt",
+      "slug": "odd-and-ends-for-silver-marches"
+    },
+    {
+      "id": "RT-018",
+      "position": 76,
+      "series": "Rand’s Travelogue",
+      "title": "More of the Conclave of Silverymoon",
+      "listedDate": "2003-02-12",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030212rt",
+      "slug": "more-of-the-conclave-of-silverymoon"
+    },
+    {
+      "id": "RT-019",
+      "position": 77,
+      "series": "Rand’s Travelogue",
+      "title": "Organizations of the Silver Marches",
+      "listedDate": "2003-03-12",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030312rt",
+      "slug": "organizations-of-the-silver-marches"
+    },
+    {
+      "id": "RT-020",
+      "position": 78,
+      "series": "Rand’s Travelogue",
+      "title": "Monks of the Long Death",
+      "listedDate": "2003-04-09",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rt/20030409a",
+      "slug": "monks-of-the-long-death"
+    },
+    {
+      "id": "RT-021",
+      "position": 79,
+      "series": "Rand’s Travelogue",
+      "title": "Personalities of the Silver Marches",
+      "listedDate": "2003-05-07",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rt/20030507a",
+      "slug": "personalities-of-the-silver-marches"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "RU-001": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-SGPQdo",
+    "state": "blocked",
+    "step": "validate",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Intro.html",
+        "title": "Return to Undermountain: An Introduction",
+        "printId": "dnd/ru/20050309a",
+        "sha256": "9724a5c7cd226b635df08d84ea7b96c90e0956eaadf6da5c0134f33b5d189599"
+      }
+    ],
+    "archiveIndex": "originals/wizards-forgotten-realms/index.json",
+    "waybackStatus": "HTTP 429",
+    "capture": "https://web.archive.org/web/20161031221137/http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-SGPQdo\\article-ac684c40241b7e8c5b8762f808db1e43934ef63f740a4fce28c4be4501cbf507.json",
+    "title": "Возвращение в Подгорье. Введение",
+    "glossary": "Return to Undermountain, Elminster, Shadowdale, Elminster of Shadowdale, The Ruins of Undermountain, Forgotten Realms, encounter, PCs, wizard, Halaster Blackcloak, Halaster, Mount Waterdeep, Cradlelands, Kara-Tur, Plains of Purple Dust, the Seven, plane, Underhalls, mithral, Melairkyn, duergar, Outer Planes, dark elves, Durnan, Yawning Portal, Divination, magic item, bard, Rainrun Street, Dock Ward, NG, Ftr, greatsword, everburning torch, gp, Small, Player's Handbook, Tymora, healing potions, Dungeon Master's Guide, Acm, Forgotten Realms Campaign Setting, Epic Level Handbook, teleport cage, City of Splendors: Waterdeep, conjuration, teleportation, teleport, passwall, stoneshape, scrying, detect magic, Climb, run, charge, Balance, hit points, hardness, Break DC, Open Lock, secret door, Search, Listen, Spot, random encounter, darkness curtain, falling wall, Underdark, Dungeon Master's Guide II, Stronghold Builder's Guidebook, Lords of Darkness, Eberron, Sharn, Xen'drik, Sharn: City of Towers, Greyhawk, Castle Greyhawk, Maure Castle, Dragon Magazine",
+    "termUsage": "90 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-SGPQdo\\publication.json",
+    "article": "src/content/posts/forgotten-realms/return-to-undermountain-introduction.mdx",
+    "sourceReview": "Одна страница UTF-8 от 09.03.2005, таблица шириной 590 от эпиграфа до биографии. Варианты URL, ключ dnd/ru/20050309a, заголовок, slug и оба реестра проверены, дубля нет. Подтверждения — ссылка печати и три ссылки из комнаты 1. Автор из подписи. В кеше API Wayback указан снимок [20161031221137](https://web.archive.org/web/20161031221137/http://archive.wizards.com/default.asp?x=dnd/ru/20050309a), прямой запрос вернул 429, HTTPS Wizards привёл на company.wizards.com/en. Текст взят только из локальной копии, адрес очереди сохранён. Доступность исходных ZIP по сети не подтверждалась.",
+    "formatReview": "Две группы по пять пунктов, врезка из девяти строк, девять листов, два формата печати, семь книг и два сеттинга. Адреса приложений проверены относительно вложенного URL. Декоративные полосы, меню и значок серии исключены.",
+    "imageReview": "10 JPEG и копия обложки, проверены декодирование и совпадение байтов. Полные листы 01–09 вместо миниатюр, сетка 3 × 3. Лестницы на листах 2 и 7, легенда на листе 9. Переведены все 19 обозначений, масштаб, направление и уведомление. У каждого ZIP по одной ссылке и одному File, CRC и полное декодирование всех JPEG в обоих архивах проверены. На плакате разрешение только для личного некоммерческого использования. Имена художника и картографа в этом выпуске не указаны.",
+    "fidelity": "Весь текст сопоставлен по абзацам. Сверены 140 футов, 1 зм в каждую сторону, разные условия выкупа за 1 000 и 500 зм, хранение за 5 зм в день, 900 миль, 10 и 5 футов, все КС, хиты и твёрдость. Варианты воздействия Халастера отделены от базового правила. Воспроизведены разные размеры плаката 30 × 22 и 32 × 20 из оригинала.",
+    "independent": "Второй редактор сопоставил снимок, HTML, перевод, обе выборки и карты. Приняты замечания об акрах, прибытии Халастера, скрываемых сделках, пари, спуске, местоположении волшебника, беге, свойствах стен, первых упоминаниях, врезке и стилистике. Убрана реплика от переводчика. Отклонённых замечаний нет. Вне пакета у Гринвуда встречаются Дурнан, Халастер Чёрный Плащ и английское Lords of Darkness, в FTR-016 и FTR-027 — ярус. Здесь для имён принята статья «Зияющий портал», для карт — уровень. The vast dungeon не регион Простор.",
+    "proofreading": "Отдельно прочитаны заголовок, описание, текст, таблицы, подписи, легенда и alt. Уточнены управление и согласование в описании туннелей, устранены неясные местоимения при пари и повтор о факелах. Сохранено обращение на «вы».",
+    "recheck": "Все изменённые фразы сверены в окружении по снимку. Whirled оставлено образом быстрого движения, on the way down не привязано к половине пути, проверка Балансирования относится ко всему бегу. В скобках оставлен break без дублирования DC. Все записи таблицы сверены по ID с общим словарём.",
+    "reason": "Запись в public/files/downloads запрещена Windows. Отсутствуют FRMAP_lores.zip, Undermountain_Pieces.zip. Запрос повышения прав не прошёл (approval request failed).",
+    "retry": "После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.",
+    "draft": "tasks/wizards-forgotten-realms/results/RU-001/return-to-undermountain-introduction.mdx",
+    "technical": "Обе подборки по снимку выполнены. После исправления DC диагностика пуста. Проверка терминов до регистрации дала 0 замечаний, validate подтвердил 10 изображений и остановился на двух ENOENT. Preview, apply, check и финальная проверка терминов отложены."
+  },
+  "RU-002": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX",
+    "state": "blocked",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 1-Bottom of Well.html",
+        "title": "Return to Undermountain: Room 1 -- The Bottom of the Well (EL --)",
+        "printId": "dnd/ru/20050309b",
+        "sha256": "a51dee0b19ae2d2df7472ecd114b81bb20a9acdfe032e846103b4d61bed48ac8"
+      }
+    ],
+    "step": "validate",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050309b",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX\\article-ba000be191650b831f2bcf47c3b3c0f84f6f258f4b6fb420645bec9c1fb18383.json",
+    "assets": 1,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 1. На дне колодца (УС —)",
+    "glossary": "Room 1: The Bottom of the Well, EL, alignment, Knowledge (Geography), Cormyr, DM, Common, Elven, Dwarven, Halfling, Gnome, Orc, Goblin, Gruumsh, Slurg, Hesod, Jayce, she-wolf, night hounds, Sarth, Durembar Ironshanks, Metal Mage, Sorci Laughmantle, Libris Mortis: The Book of Undead, swarm-shifter, sand swarm, undead, Intelligence, ghoul",
+    "termUsage": "45 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well.mdx",
+    "sourceReview": "Одна страница, 09.03.2005, подтверждена по byline, печатной версии dnd/ru/20050309b и указателю в RU-001. Дублей по названию, slug, ключу x, MDX и обеим выборкам нет. Три ссылки на RU-001 проверены по x и заголовку, остаются внешними до его регистрации. Служебная переадресация Adobe сохранена с исходным параметром origin. Веб-доступность не подтверждена, повторного запроса к Wayback не делал. Код U+0092 в биографии соответствует апострофу в RU-001.",
+    "formatReview": "От сводки до About the Author, все восемь полей, пять проверок, карта, два отрывка для чтения вслух, тринадцать надписей с ответами и языками, четыре зацепки и биография. Прочерк в УС сохранён.",
+    "imageReview": "Один JPEG 251 × 251, обложки нет. Оба ZIP проверены по CRC и формату вложений. PDF отрисованы и визуально проверены, по странице в каждом, S в северной стене, диаметр шахты шесть клеток, выход на юг с западного края. Сверены карта, подписи и два File, имён картографа и художника нет.",
+    "fidelity": "Сопоставлены все абзацы. КС 14, превышение на 10, шёпот +15, КС 10 для географии и щита, +10 за подсказку, два разных Поиска с КС 25. Сохранены 40 лет, 10, 30 и более 100 футов, два дня и две недели, 11 орков и прибавка к ПО только для телесной нежити со значением Интеллекта.",
+    "independent": "Независимый редактор сверил полный снимок, перевод, обе подборки, карты и приложения. Учтены все замечания о реплике Мастера, пари и вызове, ожидании возвращения, будущем времени в угрозе, кольце и модификаторе ПО. Sarth — имя, не растение из подборки. Portal входит в имя таверны, Wizards в название издателя. По проекту ghoul уточнён до «упырь», в других текстах есть «гуль».",
+    "proofreading": "Прочитаны вся статья и подписи. Сохранены два регистра в речи Мастера и обращении к игрокам, ритм спуска, рифмы и ответ эльфа. Устранены неясные местоимения и повторы.",
+    "recheck": "После правок вновь сверены оба условия чтения, надписи 2, 8 и 13, описание щитов и зацепки. Не уточняется, где Сорси носит кольцо. Будущее время угрозы восстановлено. Привязка словаря и заголовок проверены.",
+    "reason": "Запись в public/files/downloads запрещена Windows. Отсутствуют map1_rpg.zip, map1_mini.zip. Запрос повышения прав не прошёл (approval request failed).",
+    "retry": "После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.",
+    "draft": "tasks/wizards-forgotten-realms/results/RU-002/undermountain-room-1-the-bottom-of-the-well.mdx",
+    "technical": "Обе подборки по снимку выполнены. Проверка терминов до регистрации дала 0 замечаний. Validate проверил иллюстрации, остановился только на отсутствии ZIP. Preview, apply, check и финальная проверка терминов отложены."
+  },
+  "RU-003": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 2-Down on Their Luck.html",
+        "title": "Return to Undermountain: Room 2 -- Down on Their Luck (EL 2) ",
+        "sha256": "d18adf10e8f058dedd1c20729e17de4a3c919ed29e6f285753e2ded84db70965"
+      }
+    ],
+    "step": "select",
+    "next": "Сверить совпадения в справочниках Гринвуда",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050323a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2\\article-226648723166601a66605637daefa90d760d748426a8f5506044e87d4048c60f.json"
+  }
+}

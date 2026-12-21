@@ -1,0 +1,141 @@
+// Run from the repository root. This helper never changes the journal or publishes files.
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { parseTranslations } from '../../.agents/skills/translate-publish-article/scripts/lookup-registries.mjs';
+import { parseArticle } from '../../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
+import { readSourceSnapshot } from '../../scripts/audit-translation-terms.mjs';
+import { parseGlossary } from '../../scripts/translation-terminology.mjs';
+
+const dir = 'tasks/wizards-forgotten-realms';
+const read = path => readFileSync(path, 'utf8').replace(/^\uFEFF/, '');
+const json = name => JSON.parse(read(dir + '/' + name + '.json'));
+const output = value => console.log(JSON.stringify(value, null, 2));
+const present = path => existsSync(path) && read(path).trim().length > 0;
+const queue = json('queue'), progress = json('progress');
+const { items, category } = queue;
+const groups = [
+  ['RU', 'Return to Undermountain', 28],
+  ['PG', 'Perilous Gateways', 30],
+  ['RT', 'Rand’s Travelogue', 21],
+];
+const state = item => progress[item.id]?.state ?? 'pending';
+const article = item => 'src/content/posts/' + category + '/' + item.slug + '.mdx';
+const glossary = read('translation-glossary.md');
+const section = glossary.split(/^## Забытые Королевства — архив Wizards of the Coast\r?$/m)[1]?.split(/^## /m)[0];
+assert.ok(section, 'Не найден раздел общего глоссария');
+const titles = [...section.matchAll(/^- ([A-Z]{2}-\d{3}) · (.+?) — (.+)$/gm)];
+const terms = parseGlossary(section);
+const ids = new Set(items.map(item => item.id));
+const counts = { pending: 0, working: 0, done: 0, duplicate: 0, blocked: 0 };
+const fields = ['sourceReview', 'formatReview', 'imageReview', 'glossary', 'termUsage',
+  'fidelity', 'independent', 'proofreading', 'recheck', 'technical'];
+const checks = ['select', 'validate', 'preview', 'apply', 'check', 'terms'];
+const [mode = 'check', id, snapshot] = process.argv.slice(2);
+
+function validate() {
+  assert.equal(category, 'forgotten-realms');
+  assert.equal(items.length, 79);
+  assert.equal(titles.length, items.length, 'Проверь названия в общем глоссарии');
+  assert.ok(terms.length, 'Нет терминов в разделе пакета');
+  for (const key of ['id', 'url', 'slug']) assert.equal(new Set(items.map(x => x[key])).size, items.length, key);
+  assert.ok(progress && typeof progress === 'object' && !Array.isArray(progress));
+  for (const key of Object.keys(progress)) assert.ok(ids.has(key), 'Неизвестный ID ' + key);
+  for (const entry of terms) {
+    for (const ref of entry.notes.match(/\b(?:RU|PG|RT)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
+  }
+  let i = 0, registry;
+  for (const [prefix, series, size] of groups) {
+    for (let n = 1; n <= size; n++, i++) {
+      const item = items[i], key = prefix + '-' + String(n).padStart(3, '0');
+      assert.equal(item.id, key);
+      assert.equal(item.position, i + 1, key);
+      assert.equal(item.series, series, key);
+      assert.match(item.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/, key);
+      assert.equal(new Date(item.listedDate).toISOString().slice(0, 10), item.listedDate, key);
+      const route = i < 28 ? 'default.asp?x=dnd/ru/' : i < 48 ? 'dnd/article.asp?x=fr/pg' :
+        i < 58 ? 'default.asp?x=dnd/pg/' : i < 77 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/rt/';
+      const base = 'https://web.archive.org/web/2016/http://archive.wizards.com/' + route;
+      assert.ok(item.url.startsWith(base) && /^\d{8}[a-z]+$/.test(item.url.slice(base.length)), key);
+      const [, ref, original, russian] = titles[i];
+      assert.equal(ref, key);
+      assert.equal(original, item.title, key);
+      const p = progress[key], status = state(item);
+      assert.ok(Object.hasOwn(counts, status) && (!Object.hasOwn(progress, key) || p?.state === status), key);
+      counts[status]++;
+      const requireFields = names => {
+        for (const name of names) assert.ok(typeof p[name] === 'string' && p[name].trim(), key + ' · ' + name);
+      };
+      if (status === 'working') requireFields(['step', 'next']);
+      if (status === 'blocked') requireFields(['step', 'reason', 'retry']);
+      if (!['done', 'duplicate'].includes(status)) continue;
+      assert.ok(russian.trim() && !['…', '—'].includes(russian.trim()), key + ' · нет русского заголовка');
+      assert.ok(present(dir + '/results/' + key + '/report.md'), key + ' · нет отчёта');
+      if (status === 'duplicate') {
+        requireFields(['reason', 'existingUrl']);
+        assert.match(p.existingUrl, /^https:\/\/cyborgsandmages\.com\/posts\/[a-z0-9-]+\/[a-z0-9-]+\/?$/, key);
+        assert.ok(present('src/content' + new URL(p.existingUrl).pathname.replace(/\/$/, '') + '.mdx'), key);
+        continue;
+      }
+      requireFields(fields);
+      for (const name of checks) assert.equal(p.checks?.[name], true, key + ' · ' + name);
+      const post = parseArticle(read(article(item)));
+      assert.equal(post.data.title, russian, key + ' · заголовок');
+      assert.equal(post.data.translator, queue.translator, key);
+      assert.equal(post.original?.url, p.canonicalUrl ?? item.url, key + ' · оригинал');
+      registry ??= parseTranslations(read('translated-articles.md'));
+      const rows = registry.filter(r => 'src/content' + r.internalPath + '.mdx' === article(item));
+      assert.equal(rows.length, 1, key + ' · реестр');
+      assert.equal(rows[0].originalUrl, post.original.url, key);
+      assert.equal(rows[0].title, russian, key);
+    }
+  }
+  assert.ok(counts.working <= 1, 'Несколько активных статей');
+}
+
+function related(item) {
+  const source = readSourceSnapshot(snapshot);
+  assert.equal(source.sourceUrl, item.url, 'Снимок другого выпуска');
+  const normalize = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ');
+  const text = normalize([item.title, source.title, source.text].join('\n'));
+  const matches = name => {
+    const escaped = normalize(name).replace(/[.*+?^$()|[\]{}\\]/g, '\\$&');
+    return new RegExp('(?<![\\p{L}\\p{N}])' + escaped + '(?![\\p{L}\\p{N}])', 'u').test(text);
+  };
+  const result = { id, current: terms.filter(t => t.notes.includes(id) || t.original.split(/[,;/]\s*/).some(matches)) };
+  for (const folder of ['greenwood-translation', 'forging-the-realms']) {
+    result[folder] = read('tasks/' + folder + '/glossary.md').split(/\r?\n/)
+      .filter(row => row.startsWith('| ')).map(row => row.split('|').slice(1, -1).map(s => s.trim()))
+      .filter(row => row.length === 7 && !['Оригинал', '---'].includes(row[0]) && matches(row[0]));
+  }
+  output(result);
+}
+
+validate();
+const active = items.find(x => state(x) === 'working');
+const next = active ?? items.find(x => state(x) === 'pending');
+const blocked = items.filter(x => state(x) === 'blocked').map(x => ({ id: x.id, ...progress[x.id] }));
+const reviewsDue = [];
+function review(name) {
+  const path = dir + '/results/reviews/' + name + '.md';
+  if (!present(path)) reviewsDue.push(path);
+}
+if (counts.done >= 3) review('after-3');
+for (let n = 10; n <= counts.done; n += 10) review('after-' + n);
+for (const [prefix, series] of groups) {
+  if (items.every(x => x.series !== series || !['working', 'pending'].includes(state(x)))) review('series-' + prefix);
+}
+if (!next) review('final');
+const ready = active || !reviewsDue.length ? next : null;
+const describe = x => ({ ...x, article: article(x), progress: progress[x.id] });
+if (mode === 'check' || mode === 'status') {
+  output({ total: items.length, counts, blocked, reviewsDue, next: ready?.id ?? null,
+    titles: titles.length, terms: terms.length,
+    complete: !next && !blocked.length && !reviewsDue.length && present(dir + '/report.md') });
+} else if (mode === 'next') {
+  output(ready ? describe(ready) : { reviewsDue, blocked });
+} else {
+  const item = items.find(x => x.id === id);
+  assert.ok(item && ['show', 'terms'].includes(mode), 'check | next | show ID | terms ID snapshot.json');
+  if (mode === 'show') output(describe(item));
+  else related(item);
+}

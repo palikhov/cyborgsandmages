@@ -10913,7 +10913,7 @@
       "media": "Перенесены все иллюстрации, проверены содержимое, порядок, подписи и декодирование. Отдельных приложений нет.",
       "metadata": "translations. Дата новой версии с часовым поясом. Обложка из проверенной иллюстрации. Перевод и авторство указаны раздельно.",
       "tags": "9 по справочнику с авторским тегом «Євген Мокеєв».",
-      "links": "Ссылки проверены по реестрам и локальным путям. Внешних ссылок в тексте — 5.",
+      "links": "Ссылки проверены по реестрам и локальным путям. Внешних ссылок в тексте — 5. Добавлен и проверен переход к WP-480.",
       "technical": "Проверены итоговый MDX, атрибуты, файлы и ссылки. Снимок сверен, terms, validate, preview, apply и check пройдены, в последнем check список изменений пуст. Таблиц — 0, строк данных — 0, локальных ссылок и вставок — 11. Предупреждений нет."
     },
     "media": [
@@ -11117,7 +11117,7 @@
       "unresolved": 0
     },
     "category": "translations",
-    "sha256": "5f175b04a391f683b6d0462797b8a68e7a80bb688716ccc6713a078e78dc3607",
+    "sha256": "dd6f1e573206bfc431d7121d788ffc2d8b7f1f95dc6d683a659154554465e73b",
     "localFiles": [],
     "postLinks": [],
     "editorialGroup": "Новый перевод",
@@ -11284,28 +11284,13 @@
     "addedExternalUrls": 0
   },
   "WP-483": {
-    "state": "blocked",
-    "title": "Как выбрать нужные пункты из списка Ленивого Мастера",
-    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/06/09/delaya-pravilnyj-vybor-s-chek-listom-le/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1. Проверено файлов 0 из 1. Иллюстрация входит в переход от выбора приёмов к восьми шагам подготовки. Содержание файла с VK не удалось подтвердить. Повторная загрузка не удалась (DNS, ENOTFOUND). Дополнительно недоступен PDF с фрагментом книги Sly Flourish.",
-    "missingImages": 1,
-    "media": [
-      {
-        "order": 1,
-        "url": "https://pp.userapi.com/c850436/v850436690/1335c2/v2Vskjhgmw4.jpg",
-        "position": "Перед перечнем восьми шагов Ленивого Мастера",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Место в статье установлено по соседним абзацам. Служебное назначение не подтверждено.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c850436/v850436690/1335c2/v2Vskjhgmw4.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      }
-    ],
-    "work": "tasks/wordpress-transfer-7/work/WP-483",
-    "rechecked": true,
+    "state": "done",
+    "kind": "translation",
+    "title": "Какие шаги из списка ленивого Мастера пригодятся вам",
+    "author": "Mike Shea",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://slyflourish.com/choosing_the_right_steps.html",
+    "originalTitle": "Choosing the Right Steps from the Lazy DM Checklist",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2019/06/09/delaya-pravilnyj-vybor-s-chek-listom-le/",
@@ -11320,45 +11305,102 @@
         "featured": null,
         "images": 1,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
-    "attachments": [
-      {
-        "url": "http://s3.amazonaws.com/slyflourish_content/return_of_the_lazy_dungeon_master_sample.pdf",
-        "error": "ENOTFOUND"
-      }
+    "description": "ПЕРЕВОД - Майк Ши показывает, как сократить подготовку к игре. Для большой кампании по книге может хватить трёх шагов, а для готового приключения на один вечер — двух.",
+    "tags": [
+      "Перевод",
+      "Sly Flourish",
+      "Советы Мастеру",
+      "Подготовка к игре",
+      "Темп игры",
+      "Игровые сцены",
+      "Адаптация приключений",
+      "Структура приключений"
     ],
-    "imageCounts": {
-      "found": 0,
-      "transferred": 0,
-      "excluded": 0,
-      "unresolved": 1
-    }
-  },
-  "WP-484": {
-    "state": "blocked",
-    "title": "Старик и чаша. Как ограничить доступность «Пира героев»",
-    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/06/14/starik-i-chasha/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1. Проверено файлов 0 из 1. Вставка отделяет притчу от обсуждения правил заклинания. Нет подтверждения, что её можно исключить. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 1,
+    "review": {
+      "source": "Сверены русский репост и авторская публикация на slyflourish.com. Восстановлены иллюстрации на тех же смысловых позициях.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Сверены восемь шагов и порядок их сокращения в пяти случаях.",
+      "proofreading": "Восстановлена оговорка о качестве тестирования коротких приключений.",
+      "recheck": "Два и три шага относятся к разным форматам. Сохранены все примеры кампаний.",
+      "format": "Шесть разделов и разбитые по задачам списки.",
+      "media": "Перенесено и проверено иллюстраций — 1. Пробный фрагмент книги доступен по внешней ссылке. Получить файл PDF из кеша Edge не удалось, ссылка сохранена.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "8 по справочнику с авторским тегом «Sly Flourish».",
+      "links": "Сверено адресов по реестрам — 22. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
     "media": [
       {
         "order": 1,
-        "url": "https://pp.userapi.com/c855536/v855536202/64e58/Fj8FotFpMXM.jpg",
-        "position": "После истории о старике и чаше, перед обсуждением «Пира героев»",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Место в статье установлено по соседним абзацам. Служебное назначение не подтверждено.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c855536/v855536202/64e58/Fj8FotFpMXM.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
+        "url": "https://pp.userapi.com/c850436/v850436690/1335c2/v2Vskjhgmw4.jpg",
+        "file": "public/images/slyflourish-choosing-the-right-steps-1.jpg",
+        "sha256": "d3085c07d1934e06b693d745af7a43572b287eafbbad12cf36283424326305df",
+        "note": "Раскрытая книга с планами и заметками на столе Мастера среди миниатюр, карт и свечей. Визуально проверено по авторской публикации.",
+        "origin": "https://slyflourish.com/images/lazy_dm_workbook_wide.jpg",
+        "alt": "Раскрытая книга с планами и заметками на столе Мастера среди миниатюр, карт и свечей"
       }
     ],
-    "work": "tasks/wordpress-transfer-7/work/WP-484",
-    "rechecked": true,
+    "missingImages": 0,
+    "article": "src/content/posts/translations/slyflourish-choosing-the-right-steps.mdx",
+    "date": "2026-12-21T20:17:19+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Какие шаги из списка ленивого Мастера пригодятся вам",
+      "description": "ПЕРЕВОД - Майк Ши показывает, как сократить подготовку к игре. Для большой кампании по книге может хватить трёх шагов, а для готового приключения на один вечер — двух.",
+      "date": "2026-12-21T20:17:19+02:00",
+      "author": "Mike Shea",
+      "sourceUrl": "https://slyflourish.com/choosing_the_right_steps.html",
+      "translator": "Имя переводчика в архиве не указано",
+      "authorUrl": "https://mikeshea.net/About_Mike_Shea.html",
+      "tags": [
+        "Перевод",
+        "Sly Flourish",
+        "Советы Мастеру",
+        "Подготовка к игре",
+        "Темп игры",
+        "Игровые сцены",
+        "Адаптация приключений",
+        "Структура приключений"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Проверены шесть разделов и все списки по английскому тексту Майка Ши от 20 мая 2019 года. Восстановлена оговорка о качестве разработки, редактуры и тестирования коротких приключений. Для большой опубликованной кампании сохранены три шага, для короткого опубликованного приключения — два. Сверены опрос 2016 года, четыре часа игры, три примера книг и шутка о собственном списке автора. Выправлены обращения к читателю, названия шагов и разметка списков.",
+    "addedExternalUrls": 6,
+    "localFiles": [],
+    "attachments": [],
+    "sha256": "30143e00003528e05607c24cf82ab6f1169235f873fdf960ab38b7c5439a5395",
+    "imageCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0,
+      "unresolved": 0
+    }
+  },
+  "WP-484": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Старик и чаша. Как ограничить доступность «Пира героев»",
+    "author": "Mike Shea",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://slyflourish.com/old_man_and_the_bowls.html",
+    "originalTitle": "The Old Man and the Bowl",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2019/06/14/starik-i-chasha/",
@@ -11373,15 +11415,95 @@
         "featured": null,
         "images": 1,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
+    "description": "ПЕРЕВОД - Одна чаша стоит тысячу золотых, но даже богатому отряду ещё предстоит найти мастера, который её изготовит. Майк Ши объясняет, как превратить поиски компонента заклинания в приключение.",
+    "tags": [
+      "Перевод",
+      "Sly Flourish",
+      "D&D 5e",
+      "Заклинания",
+      "Советы Мастеру",
+      "Баланс столкновений",
+      "Экономика",
+      "Драконы",
+      "Adventurers League"
+    ],
+    "review": {
+      "source": "Сверены русский репост и авторская публикация на slyflourish.com. Восстановлены иллюстрации на тех же смысловых позициях.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Проверены двенадцать рубинов, рана от копья и работа длиной в шесть лун.",
+      "proofreading": "Согласованы вступление и финал о старом мастере. Варианты изменения правил отделены от свойств заклинания.",
+      "recheck": "Вернули 77 единиц урона при ПО 22. Сверены иммунитеты и стоимость компонента.",
+      "format": "Рамочный рассказ выделен курсивом. Иллюстрация отделяет его от разбора правил.",
+      "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "9 по справочнику с авторским тегом «Sly Flourish».",
+      "links": "Сверено адресов по реестрам — 12. Изменены src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://pp.userapi.com/c855536/v855536202/64e58/Fj8FotFpMXM.jpg",
+        "file": "public/images/slyflourish-old-man-and-the-bowls-1.jpg",
+        "sha256": "62b3ca84d4723f6634800bdb9125d3e2f17f218cbfbaf91b1fc85052ef7f0304",
+        "note": "Золотая чаша с крышкой, украшенная самоцветами. Визуально проверено по авторской публикации.",
+        "origin": "https://slyflourish.com/images/gold_bowl.jpg",
+        "alt": "Золотая чаша с крышкой, украшенная самоцветами"
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx",
+    "date": "2026-12-21T20:17:31+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Старик и чаша. Как ограничить доступность «Пира героев»",
+      "description": "ПЕРЕВОД - Одна чаша стоит тысячу золотых, но даже богатому отряду ещё предстоит найти мастера, который её изготовит. Майк Ши объясняет, как превратить поиски компонента заклинания в приключение.",
+      "date": "2026-12-21T20:17:31+02:00",
+      "author": "Mike Shea",
+      "sourceUrl": "https://slyflourish.com/old_man_and_the_bowls.html",
+      "translator": "Имя переводчика в архиве не указано",
+      "authorUrl": "https://mikeshea.net/About_Mike_Shea.html",
+      "tags": [
+        "Перевод",
+        "Sly Flourish",
+        "D&D 5e",
+        "Заклинания",
+        "Советы Мастеру",
+        "Баланс столкновений",
+        "Экономика",
+        "Драконы",
+        "Adventurers League"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 1,
+    "changedFiles": [
+      "src/content/posts/translations/slyflourish-old-man-and-the-bowls.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "По публикации Майка Ши от 3 июня 2019 года сверены пять разделов, вступление и финал. Восстановлены двенадцать рубинов, десять дней после ранения, шесть лун работы и пропущенные 77 единиц урона при ПО 22. Перепроверены эффекты «Пира героев», примеры замен, цена в 1 000 золотых и разница между семью прошедшими сезонами и восьмым. Названия классов и Показателя Опасности приведены к словарю. Разделены авторские советы и правила игры, вычитана история Леавольда.",
+    "addedExternalUrls": 5,
+    "localFiles": [],
     "attachments": [],
+    "sha256": "67875cfd9f1bd1a3a508f04a387eedd1f4b6c68e9f377ad77e8ffdd48248122c",
     "imageCounts": {
-      "found": 0,
-      "transferred": 0,
+      "found": 1,
+      "transferred": 1,
       "excluded": 0,
-      "unresolved": 1
+      "unresolved": 0
     }
   },
   "WP-485": {
@@ -11472,67 +11594,13 @@
     }
   },
   "WP-486": {
-    "state": "blocked",
-    "title": "Зачем игрокам личная заинтересованность в приключении",
-    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/05/24/esli-dm-hochet-chtoby-v-ego-igru-vkladyva/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1, 2, 3, 4. Проверено файлов 0 из 4. Сохранились четыре подписи, напрямую связанные с примерами мотивации. Публикация одних подписей оставит примеры без иллюстраций. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 4,
-    "media": [
-      {
-        "order": 1,
-        "url": "https://pp.userapi.com/c853628/v853628649/47f58/4UIBW4LCvoc.jpg",
-        "position": "Вложение в мотивацию",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c853628/v853628649/47f58/4UIBW4LCvoc.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      },
-      {
-        "order": 2,
-        "url": "https://pp.userapi.com/c853628/v853628649/47f5f/fzCZEmCebZE.jpg",
-        "position": "Похищение дорогого героям человека",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c853628/v853628649/47f5f/fzCZEmCebZE.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      },
-      {
-        "order": 3,
-        "url": "https://pp.userapi.com/c853628/v853628649/47f66/J_s-MWmyn3s.jpg",
-        "position": "Использование сведений от игроков",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c853628/v853628649/47f66/J_s-MWmyn3s.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      },
-      {
-        "order": 4,
-        "url": "https://pp.userapi.com/c853628/v853628649/47f6d/38gWDCfT5Xk.jpg",
-        "position": "Реджинальд, чемпион королевства",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c853628/v853628649/47f6d/38gWDCfT5Xk.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      }
-    ],
-    "work": "tasks/wordpress-transfer-7/work/WP-486",
-    "rechecked": true,
+    "state": "done",
+    "kind": "translation",
+    "title": "Как сделать приключение личным делом каждого героя",
+    "author": "Neal Litherland",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://taking10.blogspot.com/2019/05/if-dm-wants-personal-investment-their.html",
+    "originalTitle": "If A DM Wants Personal Investment, Their Game Needs Personal Stakes",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2019/05/24/esli-dm-hochet-chtoby-v-ego-igru-vkladyva/",
@@ -11547,66 +11615,129 @@
         "featured": null,
         "images": 4,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
-    "attachments": [],
-    "imageCounts": {
-      "found": 0,
-      "transferred": 0,
-      "excluded": 0,
-      "unresolved": 4
-    }
-  },
-  "WP-487": {
-    "state": "blocked",
-    "title": "Падший герой. Как сыграть персонажа с прошлым",
-    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/06/14/padshij-geroj/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1, 2, 3. Проверено файлов 0 из 3. Сохранились три авторские подписи. Без изображений у них пропадает контекст. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 3,
+    "description": "ПЕРЕВОД - Что заставит полуорка отправиться на поиски банды, если награда ему безразлична? Нил Литерленд показывает, как превратить связи героев и заслуженные ими награды в новые сюжетные зацепки.",
+    "tags": [
+      "Перевод",
+      "Neal Litherland",
+      "Советы Мастеру",
+      "Сюжетные зацепки",
+      "Предыстории персонажей",
+      "Награды и опыт",
+      "НИП",
+      "Кампания"
+    ],
+    "review": {
+      "source": "Сверены русский репост и авторская публикация на taking10.blogspot.com. Восстановлены иллюстрации на тех же смысловых позициях.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Возвращён абзац о сборнике разбойников. Сверены все примеры личных мотивов.",
+      "proofreading": "Восстановлены имена героев и подписи, устранены буквальные кальки.",
+      "recheck": "Сверены помилование Рваного Уха, история отца и меч с гербом Кросса.",
+      "format": "Три раздела и четыре иллюстрации с подписями.",
+      "media": "Перенесено и проверено иллюстраций — 4. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "8 по справочнику с авторским тегом «Neal Litherland».",
+      "links": "Сверено адресов по реестрам — 10. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
     "media": [
       {
         "order": 1,
-        "url": "https://pp.userapi.com/c848532/v848532202/1b5c10/Hnn_QZJVFJg.jpg",
-        "position": "Сцена конфликта с солдатами",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c848532/v848532202/1b5c10/Hnn_QZJVFJg.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
+        "url": "https://pp.userapi.com/c853628/v853628649/47f58/4UIBW4LCvoc.jpg",
+        "file": "public/images/improved-initiative-if-dm-wants-personal-investment-their-1.jpg",
+        "sha256": "9d8304ca097fe7c7dda97c0a84ee9400eb0d5b115749793b334d475f11e9c895",
+        "note": "Калькулятор и очки на газете с биржевыми котировками. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1FPOG2nr6FnUrD_B8AL8x7NOXyEqDei6s3G7HNVoxA-JNTaG8desvXqjfS_uwB1aHXNWA_OJXGzL5vBVTa9wta9jvnTLIIC87nl79KPu66KISDZfPVOW0qaKnLp8Vo5eDlb4zfFO0xhE/s400/stocks.jpg",
+        "alt": "Калькулятор и очки на газете с биржевыми котировками"
       },
       {
         "order": 2,
-        "url": "https://pp.userapi.com/c848532/v848532202/1b5c17/m-56bG_oYy8.jpg",
-        "position": "Подпись о победе и падении в грязь",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c848532/v848532202/1b5c17/m-56bG_oYy8.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
+        "url": "https://pp.userapi.com/c853628/v853628649/47f5f/fzCZEmCebZE.jpg",
+        "file": "public/images/improved-initiative-if-dm-wants-personal-investment-their-2.jpg",
+        "sha256": "1c62bb3682861f62cad9a08b6eaa56cb48f069903900b725e089026025d7456a",
+        "note": "Посетитель бара с бокалом пива в облаке дыма. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix-5TOysG6fOopjbWbgknIWwbyE0uG8jS7Q6-z6DSP4jGPnigBCmKuehJpk50l9ViKo0oyCd_VwgNrvzMi3PbVaZ0WWAsxmQkS6WHZhk8GZvQv_V1rAoKBLnbWa0PXEXIOH0GrKKiF8qs/s400/man-2181478_1920.jpg",
+        "alt": "Посетитель бара с бокалом пива в облаке дыма"
       },
       {
         "order": 3,
-        "url": "https://pp.userapi.com/c848532/v848532202/1b5c1e/FfRiS3WvjMU.jpg",
-        "position": "Подпись о помощи и спасении от смерти",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c848532/v848532202/1b5c1e/FfRiS3WvjMU.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
+        "url": "https://pp.userapi.com/c853628/v853628649/47f66/J_s-MWmyn3s.jpg",
+        "file": "public/images/improved-initiative-if-dm-wants-personal-investment-their-3.jpg",
+        "sha256": "103155acc76db669413a60154b7c1a6464282bd202165049c8a67082a3931cff",
+        "note": "Ряды раскрытых книг. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeAnesP1NJiFzquUb7UOYqMthPexIc466-OiBgjsn8ibey9u6IFKqIo5tHWHSHm2DeWee-I4sWQT-UwaNSyoILDrAmY_lJNQCyOHJ3bJICRsvb9lRwCnoJuAuKd-WsY-gVXCPsuyeORrg/s400/books-1245690_1920.jpg",
+        "alt": "Ряды раскрытых книг"
+      },
+      {
+        "order": 4,
+        "url": "https://pp.userapi.com/c853628/v853628649/47f6d/38gWDCfT5Xk.jpg",
+        "file": "public/images/improved-initiative-if-dm-wants-personal-investment-their-4.jpg",
+        "sha256": "d4480a29198967d9ff346cb56973dc035aff658f0070cbcdfb73cbc4a1ff78b0",
+        "note": "Дама посвящает в рыцари преклонившего колено воина. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqjr-q2YqD_JHMeIJutCsysjrNPoTbAz1RrKNQTVWOEAexm44jwj1BOoVOSkPVZqEd_Oe3JQnFW4GYuFAZ2GAGbCYsw1ZjHeR-9JPmrkLOohA72wVBWWb70yQ1S9iJK-rSWR1x-nstz_w/s400/accolade-63001_1920.jpg",
+        "alt": "Дама посвящает в рыцари преклонившего колено воина"
       }
     ],
-    "work": "tasks/wordpress-transfer-7/work/WP-487",
-    "rechecked": true,
+    "missingImages": 0,
+    "article": "src/content/posts/translations/improved-initiative-if-dm-wants-personal-investment-their.mdx",
+    "date": "2026-12-21T20:17:43+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как сделать приключение личным делом каждого героя",
+      "description": "ПЕРЕВОД - Что заставит полуорка отправиться на поиски банды, если награда ему безразлична? Нил Литерленд показывает, как превратить связи героев и заслуженные ими награды в новые сюжетные зацепки.",
+      "date": "2026-12-21T20:17:43+02:00",
+      "author": "Neal Litherland",
+      "sourceUrl": "https://taking10.blogspot.com/2019/05/if-dm-wants-personal-investment-their.html",
+      "translator": "Имя переводчика в архиве не указано",
+      "authorUrl": "https://www.blogger.com/profile/01307649737269196558",
+      "tags": [
+        "Перевод",
+        "Neal Litherland",
+        "Советы Мастеру",
+        "Сюжетные зацепки",
+        "Предыстории персонажей",
+        "Награды и опыт",
+        "НИП",
+        "Кампания"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Сверены все три раздела и четыре подписи. Возвращены абзац о сборнике разбойников, ссылки Литерленда и название рубрики. Восстановлены условия помилования Рваного Уха, поединок с одним противником, имя Банор Фелл и отличие личной награды от общей. После вычитки заново сопоставлены примеры Адана, наёмника, Дока и лорда Кросса. Сохранён разговорный тон, исправлены согласование, управление и кальки.",
+    "addedExternalUrls": 7,
+    "localFiles": [],
+    "attachments": [],
+    "sha256": "a7f455ed51282c48bff830f1dde316abd779add823de1de78dad8a759d6266db",
+    "imageCounts": {
+      "found": 4,
+      "transferred": 4,
+      "excluded": 0,
+      "unresolved": 0
+    }
+  },
+  "WP-487": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Падший герой. Как сыграть персонажа с прошлым",
+    "author": "Neal Litherland",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://taking10.blogspot.com/2019/06/the-fallen-hero.html",
+    "originalTitle": "The Fallen Hero",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2019/06/14/padshij-geroj/",
@@ -11621,15 +11752,108 @@
         "featured": null,
         "images": 3,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
+    "description": "ПЕРЕВОД - Бентон уверяет, что герой, которого ищут солдаты, давно погиб. Нил Литерленд предлагает начать игру с первого уровня за человека, у которого уже были и слава, и падение.",
+    "tags": [
+      "Перевод",
+      "Neal Litherland",
+      "Советы игроку",
+      "Предыстории персонажей",
+      "Отыгрыш",
+      "Создание персонажа",
+      "Развитие персонажа"
+    ],
+    "review": {
+      "source": "Сверены русский репост и авторская публикация на taking10.blogspot.com. Восстановлены иллюстрации на тех же смысловых позициях.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Возвращены пример с Тором и ссылка на Pathfinder. Сверен диалог в таверне.",
+      "proofreading": "Проверены имена и реплики, снят повтор в вопросе о воре.",
+      "recheck": "Перепроверены три этапа, смысл объяснения о развитии героя и последствия применения магии.",
+      "format": "Отделены вводная сцена, два раздела и подписи к трём изображениям.",
+      "media": "Перенесено и проверено иллюстраций — 3. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "7 по справочнику с авторским тегом «Neal Litherland».",
+      "links": "Сверено адресов по реестрам — 12. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://pp.userapi.com/c848532/v848532202/1b5c10/Hnn_QZJVFJg.jpg",
+        "file": "public/images/improved-initiative-the-fallen-hero-1.jpg",
+        "sha256": "defecf8add947f6c15a8f7d82f9a8be7de594004a7c5f5865fab48c14abb246d",
+        "note": "Латная перчатка и меч на кольчуге. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaHOmbCxR8p7efXzMgQo3uIWdc2e8-5ho9zwCZaeoJwQDzzGWLkXtkAowBjidrq1J-u9IdwuaE8J-uk4YFGeFoaTXhE3S-3B_bnkjzFuOzMsAJelnjCloHpIivfgWhWdtPUk4AMyBQahA/s400/middle-ages-2010659_1920.jpg",
+        "alt": "Латная перчатка и меч на кольчуге"
+      },
+      {
+        "order": 2,
+        "url": "https://pp.userapi.com/c848532/v848532202/1b5c17/m-56bG_oYy8.jpg",
+        "file": "public/images/improved-initiative-the-fallen-hero-2.jpg",
+        "sha256": "15a511adacd290e8d7bfcd5c775f4189eba04a7d0b4931acd8529caae0ba9ba4",
+        "note": "Рыцарь в доспехах пытается подняться с земли. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVn_ges01CtBF0gCzUaAWIBV_jTGzjvMNVdANT8zSj5MTlcBaLILeEvlYgNrKxoLT7-HzV5fJXJe8YKBL5hOzx-s5imvLRUMk5-1yHILVgt5ogU9uMhcgYI6deVyKTRHlq_JUMD0SrZhk/s400/knight-321443_1920.jpg",
+        "alt": "Рыцарь в доспехах пытается подняться с земли"
+      },
+      {
+        "order": 3,
+        "url": "https://pp.userapi.com/c848532/v848532202/1b5c1e/FfRiS3WvjMU.jpg",
+        "file": "public/images/improved-initiative-the-fallen-hero-3.jpg",
+        "sha256": "5a47c661421ac7ff4c61cf94e1ce4a252108381c5f43209ea6993c8d7350e14b",
+        "note": "Конная статуя Кусуноки Масасигэ. Визуально проверено по авторской публикации.",
+        "origin": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDqaZa-9ZpwlKkkcZS40bYQyHGd-IlLVnCg-cUMTEvXZ5BZzYAw1PUrVN7zptQPQxIiIPLiHpKYAAgVV7MTvHe1sRhzCux19vqJ8ArC8QDX9EQ5Z0v2SncuZWNHP4vPYd68Vkre_y3140/s400/Kusunoki_masashige.jpg",
+        "alt": "Конная статуя Кусуноки Масасигэ"
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/improved-initiative-the-fallen-hero.mdx",
+    "date": "2026-12-21T20:17:54+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Падший герой. Как сыграть персонажа с прошлым",
+      "description": "ПЕРЕВОД - Бентон уверяет, что герой, которого ищут солдаты, давно погиб. Нил Литерленд предлагает начать игру с первого уровня за человека, у которого уже были и слава, и падение.",
+      "date": "2026-12-21T20:17:54+02:00",
+      "author": "Neal Litherland",
+      "sourceUrl": "https://taking10.blogspot.com/2019/06/the-fallen-hero.html",
+      "translator": "Имя переводчика в архиве не указано",
+      "authorUrl": "https://www.blogger.com/profile/01307649737269196558",
+      "tags": [
+        "Перевод",
+        "Neal Litherland",
+        "Советы игроку",
+        "Предыстории персонажей",
+        "Отыгрыш",
+        "Создание персонажа",
+        "Развитие персонажа"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Сопоставлены сцена в трактире, три этапа создания героя, финальные вопросы и три подписи. Восстановлены время до полудня, действия Бентона и Торана, отрицание в тезисе о линейном развитии и припадок от магии. Возвращены пример с Тором и ссылки на Pathfinder и авторскую рубрику. Вычитаны реплики, повторы и местоимения. Повторно проверены порядок действий, причины ухода и варианты возвращения героя.",
+    "addedExternalUrls": 4,
+    "localFiles": [],
     "attachments": [],
+    "sha256": "acbe97db4c1e68ec9b7e727e4a5a8319dc8c608eaf76073e55dec8b0eecfd830",
     "imageCounts": {
-      "found": 0,
-      "transferred": 0,
+      "found": 3,
+      "transferred": 3,
       "excluded": 0,
-      "unresolved": 3
+      "unresolved": 0
     }
   },
   "WP-488": {
@@ -11959,41 +12183,13 @@
     }
   },
   "WP-492": {
-    "state": "blocked",
+    "state": "done",
+    "kind": "translation",
     "title": "Как договориться о расписании игр",
-    "sourceUrl": "https://adventurersleague.wordpress.com/2019/02/26/%d0%be%d0%b1%d1%8f%d0%b7%d0%b0%d1%82%d0%b5%d0%bb%d1%8c%d1%81%d1%82%d0%b2%d0%b0-%d0%b8-%d1%81%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d1%80%d0%b0%d1%81%d0%bf%d0%b8%d1%81%d0%b0/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1, 2. Проверено файлов 0 из 2. Обе вставки снабжены подписями. Восстановить пару и проверить подписи по файлам не удалось. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 2,
-    "media": [
-      {
-        "order": 1,
-        "url": "https://pp.userapi.com/c850420/v850420912/9ba08/_ExTtKVQNKo.jpg",
-        "position": "Подпись о том, что время идёт",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c850420/v850420912/9ba08/_ExTtKVQNKo.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      },
-      {
-        "order": 2,
-        "url": "https://pp.userapi.com/c850420/v850420912/9ba00/0wwPweD3MTE.jpg",
-        "position": "Подпись о канцелярских принадлежностях и дартсе",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Есть авторская подпись к иллюстрации.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c850420/v850420912/9ba00/0wwPweD3MTE.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      }
-    ],
-    "work": "tasks/wordpress-transfer-7/work/WP-492",
-    "rechecked": true,
+    "author": "Angela Murray",
+    "translator": "Dungeons and Suffering",
+    "sourceUrl": "https://gnomestew.com/commitment-and-scheduling",
+    "originalTitle": "Commitment and Scheduling",
     "archive": [
       {
         "url": "https://adventurersleague.wordpress.com/2019/02/26/%d0%be%d0%b1%d1%8f%d0%b7%d0%b0%d1%82%d0%b5%d0%bb%d1%8c%d1%81%d1%82%d0%b2%d0%b0-%d0%b8-%d1%81%d0%be%d1%81%d1%82%d0%b0%d0%b2%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d1%80%d0%b0%d1%81%d0%bf%d0%b8%d1%81%d0%b0/",
@@ -12013,15 +12209,97 @@
         "featured": "",
         "images": 2,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
+    "description": "ПЕРЕВОД - Как подобрать время для игры, напоминать о встречах и вовремя предупреждать об отмене. Анджела Мюррей даёт по три совета организаторам и участникам группы.",
+    "tags": [
+      "Перевод",
+      "Angela Murray",
+      "Советы Мастеру",
+      "Советы игроку",
+      "Подготовка к игре",
+      "Кампания"
+    ],
+    "review": {
+      "source": "Сверены русский репост и авторская публикация на gnomestew.com. Восстановлены иллюстрации на тех же смысловых позициях.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Сохранены история школьной группы, игры в колледже и примеры двух онлайн-групп.",
+      "proofreading": "Восстановлены авторские подписи, проверены обращения к читателю и повествование от первого лица.",
+      "recheck": "Проверены игра через пятницу, напоминания в начале недели и разница между двумя группами.",
+      "format": "Два раздела по три совета, две иллюстрации с подписями.",
+      "media": "Перенесено и проверено иллюстраций — 2. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "6 по справочнику с авторским тегом «Angela Murray».",
+      "links": "Сверено адресов по реестрам — 7. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://pp.userapi.com/c850420/v850420912/9ba08/_ExTtKVQNKo.jpg",
+        "file": "public/images/gnome-stew-commitment-and-scheduling-1.jpg",
+        "sha256": "47fe8eedeb0b63617378f12e1d348f8d1bdc6500ba5328faba548f30e9c39181",
+        "note": "Силуэт головы из циферблатов и разлетающиеся часы. Визуально проверено по авторской публикации.",
+        "origin": "https://gnomestew.com/wp-content/uploads/2019/01/Time1.jpg",
+        "alt": "Силуэт головы из циферблатов и разлетающиеся часы"
+      },
+      {
+        "order": 2,
+        "url": "https://pp.userapi.com/c850420/v850420912/9ba00/0wwPweD3MTE.jpg",
+        "file": "public/images/gnome-stew-commitment-and-scheduling-2.jpg",
+        "sha256": "bbb37e49285701549ad1506759c64e247f4f547fcff31465447f46d6e4d5bb0d",
+        "note": "Цветные канцелярские кнопки отмечают даты в календаре. Визуально проверено по авторской публикации.",
+        "origin": "https://gnomestew.com/wp-content/uploads/2019/01/Time2.jpg",
+        "alt": "Цветные канцелярские кнопки отмечают даты в календаре"
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/gnome-stew-commitment-and-scheduling.mdx",
+    "date": "2026-12-21T20:20:05+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как договориться о расписании игр",
+      "description": "ПЕРЕВОД - Как подобрать время для игры, напоминать о встречах и вовремя предупреждать об отмене. Анджела Мюррей даёт по три совета организаторам и участникам группы.",
+      "date": "2026-12-21T20:20:05+02:00",
+      "author": "Angela Murray",
+      "sourceUrl": "https://gnomestew.com/commitment-and-scheduling",
+      "translator": "Dungeons and Suffering",
+      "authorUrl": "https://gnomestew.com/author/orikes/",
+      "tags": [
+        "Перевод",
+        "Angela Murray",
+        "Советы Мастеру",
+        "Советы игроку",
+        "Подготовка к игре",
+        "Кампания"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Сверены личные примеры автора, выносная цитата, обе подписи и все шесть советов. Уточнено, что предупредить об отмене нужно как можно раньше, а организатору важно добиться решения. Восстановлены встречи через пятницу, договорённость в конце игры и напоминание в начале недели. Вычитаны женский авторский голос, обращения и списки. Перепроверены ссылки, порядок иллюстраций и различия между двумя онлайн-группами.",
+    "addedExternalUrls": 4,
+    "localFiles": [],
     "attachments": [],
+    "sha256": "215f8c9b448c0612b2e8f1af055919240c300b217eebacf543376ccf9ce86b31",
     "imageCounts": {
-      "found": 0,
-      "transferred": 0,
+      "found": 2,
+      "transferred": 2,
       "excluded": 0,
-      "unresolved": 2
+      "unresolved": 0
     }
   },
   "WP-493": {
@@ -13162,28 +13440,13 @@
     }
   },
   "WP-508": {
-    "state": "blocked",
-    "title": "Как вернуть радость от находки сокровищ в Лиге авантюристов",
-    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/03/19/kak-vernut-volnenie-ot-najdennyh-sok/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1. Проверено файлов 0 из 1. Обе текстовые версии содержат вставку при переходе к примерам риска. Само изображение недоступно. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 1,
-    "media": [
-      {
-        "order": 1,
-        "url": "https://pp.userapi.com/c849324/v849324599/14c849/0hTpNbZnszE.jpg",
-        "position": "Перед разбором того, как награда побуждает персонажей рисковать",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Место в статье установлено по соседним абзацам. Служебное назначение не подтверждено.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c849324/v849324599/14c849/0hTpNbZnszE.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      }
-    ],
-    "work": "tasks/wordpress-transfer-7/work/WP-508",
-    "rechecked": true,
+    "state": "done",
+    "kind": "translation",
+    "title": "Как вернуть в Лигу приключенцев радость от найденных сокровищ",
+    "author": "David Hartlage",
+    "translator": "Dungeons and Suffering",
+    "sourceUrl": "https://dmdavid.com/tag/bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league",
+    "originalTitle": "Bring the Thrill of Finding Treasure Back to the Adventurers League",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2019/03/19/kak-vernut-volnenie-ot-najdennyh-sok/",
@@ -13198,7 +13461,7 @@
         "featured": null,
         "images": 1,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       },
       {
         "url": "https://adventurersleague.wordpress.com/2019/03/19/%d0%ba%d0%b0%d0%ba-%d0%b2%d0%b5%d1%80%d0%bd%d1%83%d1%82%d1%8c-%d0%b2%d0%be%d0%bb%d0%bd%d0%b5%d0%bd%d0%b8%d0%b5-%d0%be%d1%82-%d0%bd%d0%b0%d0%b9%d0%b4%d0%b5%d0%bd%d0%bd%d1%8b%d1%85-%d1%81%d0%be%d0%ba/",
@@ -13219,20 +13482,95 @@
         "featured": "",
         "images": 1,
         "tables": [],
-        "result": "Сверена дополнительная запись. В обеих публикациях подтверждено положение вставки. Сам файл не найден."
+        "result": "Сверены параллельные текстовые версии."
       }
     ],
-    "attachments": [
+    "description": "ПЕРЕВОД - Почему награда за уровень не заменяет сундук с золотом и как Дэвид Хартлейдж предложил изменить правила восьмого сезона Лиги приключенцев D&D.",
+    "tags": [
+      "Перевод",
+      "David Hartlage",
+      "D&D 5e",
+      "Adventurers League",
+      "Награды и опыт",
+      "Экономика",
+      "Магические предметы",
+      "Организованная игра",
+      "Решения игроков"
+    ],
+    "review": {
+      "source": "Архивный перевод сверен с публикацией на DMDavid. Иллюстрация восстановлена по авторской странице. Сохранена ссылка на перевод сообщества.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Возвращены уточнения о зельях и доступе к предметам при достижении подходящего уровня.",
+      "proofreading": "Уточнены термины восьмого сезона и выдержано обращение автора к игрокам.",
+      "recheck": "Сверены две поправки к очкам сокровищ, доля опыта за золото и ссылки на предложения Тома Кристи.",
+      "format": "Восстановлены ссылки на сопутствующие статьи. Убрана метка без сноски у дрейфующих сфер.",
+      "media": "Перенесено и проверено иллюстраций — 1. Внешние рекомендации Тома Кристи упомянуты дважды. PDF открывается в Edge, экспорт и сохранение копии не удались. Обе ссылки на документ сохранены.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "9 по справочнику с авторским тегом «David Hartlage».",
+      "links": "Сверено адресов по реестрам — 21. Изменены src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
       {
-        "url": "http://www.d20play.com/Rplaying/Downloads/Recommendations.pdf",
-        "error": "ENOTFOUND"
+        "order": 1,
+        "url": "https://pp.userapi.com/c849324/v849324599/14c849/0hTpNbZnszE.jpg",
+        "file": "public/images/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league-1.webp",
+        "sha256": "110efdb84a0846e847b880f9710768f87e6ee2cbe9424484894c352c6d2f13df",
+        "note": "Скрудж Макдак и племянники в хранилище монет на обложке Uncle Scrooge № 254. Визуально проверено по авторской публикации.",
+        "origin": "https://i0.wp.com/dmdavid.com/wp-content/uploads/2015/04/Uncle_Scrooge_2541.jpg?resize=196%2C300&ssl=1",
+        "alt": "Скрудж Макдак и племянники в хранилище монет на обложке Uncle Scrooge № 254"
       }
     ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx",
+    "date": "2026-12-21T20:13:34+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как вернуть в Лигу приключенцев радость от найденных сокровищ",
+      "description": "ПЕРЕВОД - Почему награда за уровень не заменяет сундук с золотом и как Дэвид Хартлейдж предложил изменить правила восьмого сезона Лиги приключенцев D&D.",
+      "date": "2026-12-21T20:13:34+02:00",
+      "author": "David Hartlage",
+      "sourceUrl": "https://dmdavid.com/tag/bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league",
+      "translator": "Dungeons and Suffering",
+      "authorUrl": "https://dmdavid.com/tag/author/admin/",
+      "tags": [
+        "Перевод",
+        "David Hartlage",
+        "D&D 5e",
+        "Adventurers League",
+        "Награды и опыт",
+        "Экономика",
+        "Магические предметы",
+        "Организованная игра",
+        "Решения игроков"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 1,
+    "changedFiles": [
+      "src/content/posts/translations/dmdavid-bring-the-thrill-of-finding-treasure-back-to-the-adventurers-league.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Сверены обе русские публикации с английским текстом от 5 марта 2019 года. Восстановлены практически неограниченные зелья до восьмого сезона, условие подходящего уровня и две ссылки на англоязычные статьи. Проверены 80 %, 500 000 зм, одно очко за час, третий этап, 13-й уровень, полгода и «почти 50 лет». Оба варианта ограничения золота и две поправки к выдаче предметов сохранены. У дрейфующей сферы в обеих архивных копиях есть номер сноски без текста, в английском оригинале примечания нет. Вместо оборванной метки дан исходный термин. Вычитаны повторы, переходы между абзацами и шутка о франчайзинге.",
+    "addedExternalUrls": 11,
+    "localFiles": [],
+    "attachments": [],
+    "sha256": "624c598a2ca1c2418ac35a5f175f79a8d07376b067f68736af7dbd3d6679404e",
     "imageCounts": {
-      "found": 0,
-      "transferred": 0,
+      "found": 1,
+      "transferred": 1,
       "excluded": 0,
-      "unresolved": 1
+      "unresolved": 0
     }
   }
 }

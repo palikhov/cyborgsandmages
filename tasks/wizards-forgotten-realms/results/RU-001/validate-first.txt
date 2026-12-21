@@ -1,0 +1,23 @@
+{
+  "ok": false,
+  "errors": [
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\FRMAP_lores.zip'",
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\Undermountain_Pieces.zip'",
+    "src/content/posts/forgotten-realms/return-to-undermountain-introduction.mdx:114 — Проверьте «DC». Словарное сокращение для Difficulty Class — КС. | Оригинал: …Unless otherwise noted, PCs can climb ceilings (hanging from hands) with a DC 25 climb check."
+  ],
+  "warnings": [],
+  "images": 10,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": [
+      {
+        "severity": "error",
+        "line": 114,
+        "excerpt": "У каменных дверей твёрдость 8 и 60 хитов. КС выламывания (Break DC) равна 28, заклинило дверь или она заперта. Во все двери врезаны хорошие з…",
+        "message": "Проверьте «DC». Словарное сокращение для Difficulty Class — КС.",
+        "source": "…Unless otherwise noted, PCs can climb ceilings (hanging from hands) with a DC 25 climb check."
+      }
+    ]
+  },
+  "mode": "validate"
+}
