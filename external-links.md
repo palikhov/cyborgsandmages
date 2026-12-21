@@ -77,6 +77,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103>
 
@@ -123,10 +124,12 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/966990000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/967010000>
 
@@ -2153,6 +2156,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 
 ## <http://www.adventuregamespubs.com>
 

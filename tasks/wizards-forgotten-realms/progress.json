@@ -271,7 +271,7 @@
   },
   "RU-008": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-6bvsD9",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RU/Room 6-Undeath Trap.html",
@@ -280,10 +280,14 @@
         "sha256": "0ba1958d20fa058234aeacdc5d09a60450ac70d549bebd654fc0914bcd629246"
       }
     ],
-    "step": "select",
-    "next": "Сверить совпадения в справочниках Гринвуда",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050518a",
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-6bvsD9\\article-fa406c8e56a16fff54caddb8437e142a4d565ab34653bb3b0114b785af7af39f.json",
@@ -291,6 +295,37 @@
     "attachments": 2,
     "title": "Возвращение в Подгорье. Комната 6. Ловушка нежизни (УС 7)",
     "glossary": "Undeath Trap, human, aristocrat, ghost, transmutation, moderate evil, Ethereal Plane, manifest, adamantine, spiked chain, +1 adamantine spiked chain, Appraise, gnome, Knowledge (nobility and royalty), Laughmantles, heart-shaped ring, Use Rope, Stairs down to Level 2, Abyss, layer, humanoid, puzzle encounter, knock, open/close, telekinesis, concentration, summoned monster, Fire Trap, magical, location trigger, automatic reset, fire damage, Reflex, caster level, targeted dispel, Electricity Trap, electricity damage, Scythe Trap, slashing, Spikes Trap, Ghostly Consort, Spectre, malevolence, incorporeal, rejuvenating, Infernal, chain devil, Hexatron, fiend, shadows",
-    "termUsage": "100 значений, первые употребления и решения в отчёте."
+    "termUsage": "100 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-6bvsD9\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx",
+    "sourceReview": "Одна полная страница от 18.05.2005. Проверены byline, x=dnd/ru/20050518a в ссылке для печати, навигация комнат 5, 7–10, заголовок и текст до биографии. В реестрах и статьях по ключу, slug и названию дубля нет. Вручную поставлены две ссылки на введение и одна на RU-002, где тринадцатая надпись на гномьем называет Сорси, кольцо и молитву. У двух наборов смежные фрагменты ссылок на один товар объединены. Обзорная карта и каталог проверены по x и серии. Доступность старых внешних адресов и конкретный сетевой снимок не подтверждены.",
+    "formatReview": "Восемь полей сводки, девять проверок, три карты, четыре отрывка для игроков с условиями, замысел сцены, общие правила и четыре механизма, параметры и история призрака, два абзаца сокровищ, пять зацепок, две ссылки, биография. Опечатка worth worth снята.",
+    "imageReview": "Два оригинальных JPEG сверены по байтам и SHA-256. На каждом плане проверены вход, останки, колонна и квадрат безопасности. На общей карте переведена подпись о лестнице на второй уровень. Проверены CRC и SHA-256 двух ZIP, обе страницы PDF отрисованы. В HTML 420 и 408 КБ, в архиве 30 729 и 31 018 байт. JPG помечен 340 КБ, по факту 298 771 байт. Роли файлов сохранены по ссылкам оригинала, хотя сетка крупнее у первого плана. По одному File на ZIP, нет подписи картографа и отдельной обложки.",
+    "fidelity": "Проверены все абзацы. УС 7. КС по порядку 12, 25, 14, 15, 15, 20, 10, 26, 14. Ровно одна ловушка в одной клетке обезвреживается изнутри. По к10 за тип, единица, полёт, все в клетке, целый раунд и исключение повтора. Безопасны 5 футов вокруг колонны. Для четырёх независимых костей вероятность хотя бы одной единицы составляет 34,39/41,38/51,77/68,36 % на к10/к8/к6/к4. Сохранены округления автора. ПО 2/2/1/1, обе стихии 4к6 и Реакция 11, направленное рассеивание при уровне 5, косы +8 и 2к4/×4, шипы +10 и 1к4 раз по 1к4, везде 0 и 25. Проверены замены ПО 6 на 7, номера 41/60 и 42/60, оба условия появления, молитва до и после победы, 10 + 20 × 10 + 5 325 = 5 535 зм.",
+    "proofreading": "Вычитаны полные заголовки, описание, алт-текст, ссылки, речь вслух, правила, предыстория, сокровища и зацепки. Убраны повторы о кольце и колонне, исправлены обороты о происхождении Сорси, пыли и её благодарности.",
+    "recheck": "Правки сопоставлены с соседними фразами, надписью из комнаты 1 и картой. Не добавлены обязательные проверки концентрации, не смешаны народ гномов и гномий язык, знак рода и стоимость латунного кольца. После второй сверки заново проверены фраза перед взрывом, смысл одного шанса из трёх, модальность might, контекст Спектра и заливка плана.",
+    "independent": "Второй редактор подтвердил полноту текста и врезок, условия ловушек, проверок, молитвы, связь с RU-002, номера товаров, карты и вложения. Все пять предложений приняты. Убрано мнимое подтверждение сражения и источник грохота, уточнены срабатывание в отличие от попадания, возможность помочь заклинаниями, оттенок заливки и название миниатюры «Спектр».",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. Один JPEG встроен, второй доступен отдельной ссылкой. Оба проверены."
+  },
+  "RU-009": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-u6asEt",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 7-Ghoul Pool.html",
+        "title": "Return to Undermountain: Room 7: Ghoul Pool (EL 7)",
+        "printId": "dnd/ru/20050601a",
+        "sha256": "3af40815c870e702b9d8b8c586c652787eced096b43ca76769afb9610c9f3d4f"
+      }
+    ],
+    "step": "media",
+    "next": "Сверить подписи и легенду, внести термины",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050601a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-u6asEt\\article-c168a41265bf51a2370b0408558b9fb34de696122ad158bd18b30ebff7df409c.json",
+    "assets": 2,
+    "attachments": 2
   }
 }

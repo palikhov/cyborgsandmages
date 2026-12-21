@@ -24,6 +24,7 @@ const groups = [
   ['RP', 'Realms Personalities', 30],
   ['RB', 'Realms by Night', 11],
   ['CV', 'Circle of Vehlarr', 7],
+  ['ES', 'Elminster Speaks', 67],
 ];
 const state = item => progress[item.id]?.state ?? 'pending';
 const article = item => 'src/content/posts/' + category + '/' + item.slug + '.mdx';
@@ -48,7 +49,7 @@ function validate() {
   assert.ok(progress && typeof progress === 'object' && !Array.isArray(progress));
   for (const key of Object.keys(progress)) assert.ok(ids.has(key), 'Неизвестный ID ' + key);
   for (const entry of terms) {
-    for (const ref of entry.notes.match(/\b(?:RU|PG|RT|BK|RL|MC|WN|RP|RB|CV)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
+    for (const ref of entry.notes.match(/\b(?:RU|PG|RT|BK|RL|MC|WN|RP|RB|CV|ES)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
   }
   let i = 0, registry;
   for (const [prefix, series, size] of groups) {
@@ -71,6 +72,7 @@ function validate() {
           n <= 15 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/rp/',
         RB: n <= 10 ? 'forgottenrealms/DnD_RBN_' : 'dnd/article.asp?x=fr/fx',
         CV: 'forgottenrealms/DnD_CoV_',
+        ES: n <= 62 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/es/',
       }[prefix];
       const base = 'https://web.archive.org/web/2016/http://archive.wizards.com/' + route;
       if (prefix === 'BK') {
@@ -103,6 +105,14 @@ function validate() {
         assert.equal(item.url, base + String(n).padStart(3, '0') + '.asp', key);
         assert.equal(item.title, series + ' - Part ' + n, key);
         assert.equal(item.listedDate, '2000-12-20', key);
+      } else if (prefix === 'ES') {
+        if (n <= 16) assert.equal(item.listedDate, '2001-04-04', key);
+        const suffix = n <= 27 ? ([17, 19, 21, 22].includes(n) ? 'b' : 'c') : n <= 62 ? 'es' : 'a';
+        const code = n <= 13 ? '20010403' + 'abcdefghijklm'[n - 1] :
+          n === 14 ? '20001207d' : n === 15 ? '20010207c' : item.listedDate.replaceAll('-', '') + suffix;
+        assert.equal(item.url, base + code, key);
+        if (n <= 66) assert.ok(item.title.startsWith('Part ' + n + ': '), key);
+        else assert.equal(item.title, 'Wrapup Compilation', key);
       } else {
         assert.ok(item.url.startsWith(base) && /^\d{8}[a-z]+$/.test(item.url.slice(base.length)), key);
       }
