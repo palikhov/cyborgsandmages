@@ -347,7 +347,7 @@
   },
   "RU-010": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RU/Room 8-The Grim Statue.html",
@@ -356,19 +356,51 @@
         "sha256": "20d468da920e53f8d103e73ab5fe39a0241b11ad2c60fa0a9106fbf7939b1f71"
       }
     ],
-    "step": "fidelity",
-    "next": "Сверить с оригиналом и передать на независимую проверку",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050615a",
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC\\article-5e2cc0412514f014b4b65c2667a0c7b6ec82e4951a11dd533d510ab1dcce0d99.json",
     "assets": 2,
     "attachments": 2,
     "title": "Возвращение в Подгорье. Комната 8. Мрачная статуя (УС 12)",
-    "glossary": "The Grim Statue, succubus, hezrou, continual flame, evocation, strong evil, bracers of armor +3, Sense Motive, Bluff, demons, telepathically, polymorphed, Abyssal, Celestial, summoning, ogre, initiative modifier, Grim Statue Lightning Trap, spell effect, lightning bolt, initiative order, line, immune to electricity, turn, Dretches, chaos hammer, unholy blight, melee, teleport ability, armor bonus, Evermeet, Evermeet Wizard, Erinyes, cold iron, vrock, noble house, planar ally, behir",
-    "termUsage": "94 значений, первые употребления и решения в отчёте.",
+    "glossary": "The Grim Statue, succubus, hezrou, continual flame, evocation, strong evil, bracers of armor +3, Sense Motive, Bluff, demons, telepathically, polymorphed, Abyssal, Celestial, summoning, ogre, initiative modifier, Grim Statue Lightning Trap, spell effect, lightning bolt, initiative order, line, immune to electricity, turn, Dretches, chaos hammer, unholy blight, melee, teleport ability, armor bonus, Evermeet, Evermeet Wizard, Erinyes, cold iron, vrock, noble house, planar ally, behir, Hasbro, Inc.",
+    "termUsage": "97 значений, первые употребления и решения в отчёте.",
     "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC\\publication.json",
-    "article": "src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx"
+    "article": "src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx",
+    "sourceReview": "Выпуск от 15.06.2005 в одной таблице, от сводки до сведений о Мэттью Сернетте. Сверены byline, заголовок, печатный x=dnd/ru/20050615a и ссылки из комнат 7, 9, 10 и Traps. По slug, реестрам и ключу дубликатов нет. Три ссылки на введение вручную заменены по x, ссылка к изображению добавлена по опубликованным листам. Дубли соседних фрагментов ссылок на наборы объединены. Из перехода leaving.asp взят вложенный адрес Adobe. Внешний каталог, сайт Adobe и страница 20050309c в сети не проверены.",
+    "formatReview": "Восемь полей сводки, три проверки, карты и положение на листах, два чтения вслух с репликой, сведения для Мастера, инициатива, параметры ловушки, тактика хезру и суккуба, снаряжение, четыре зацепки, ссылки и биография. В абзаце о миниатюре эльфийки восстановлен смысл незакрытой скобки.",
+    "imageReview": "Два JPEG, два ZIP с проверенными CRC и SHA-256, оба PDF отрисованы. Двери S в постаменте и на западе, кружки H и S, звезда и прочие выходы сверены. На плане для миниатюр скрыты существа и двери с S. Название видно на карте Мастера. Нет обложки и подписи художника. По одному File на архив. Вторая иллюстрация — оригинальная обзорная карта Wizards um_map_med_06152005.jpg из RU, 600 × 826, SHA-256 f173576911e88b35dac4fe5dc791bc0edb1037f8e39aac0d701dabb66a6586e3. Она заменяет недоступную миниатюру /dnd/images/RUM8_refMark.gif размером 250 × 335. Идентичность не установлена. [API и переадресация](network.json) · [снимок 20161101184400, ответ 429](map-response.json). На карте того же выпуска цифра 8 соответствует комнате на стыке листов 7 и 8 из RU-001. Проверены также указатели 1–7, масштаб, легенда и авторское уведомление по оригиналу плаката. В статье карта прямо названа обзорной.",
+    "fidelity": "Сверены все абзацы и правила. УС 12, 20 футов до комнаты 10 × 10, ещё 80 до уровня 2. Лазание 15 с повтором при уроне, Поиск 25, Проницательность против Обмана, правдивый призыв. Телепатия, три языка хезру, 35 % на призыв. Высоты 10/10/30, инициатива отдельно, две скрытые позиции +0, ПО 6, 5к6 дважды, уровень 5, Реакция 14, Поиск 0, обезвредить невозможно. Линия 100 футов через ближайшего, любая высота. Соблюдены иммунитеты, условия использования ловушки и телепортационной клетки, первый ход, 4к10 дретчей, 55/60, 48/60, 15/60, 33/60. Обе уловки, ветви исхода, бонус доспеха +3 и 9 000 зм.",
+    "independent": "Второй редактор подтвердил полноту и механику, проверил подмену миниатюры обзорной картой, положение на листах и её пригодность. Учтены все замечания. Уточнены грамматический род суккуба, подпись плана, высоты и дверь, невозможность обезвреживания, инициатива, легенда о волшебнице и принадлежность к дому.",
+    "proofreading": "Вычитаны заголовок, описание, карты, обращения к Мастеру, речь эльфийки, ловушка, тактика, зацепки и выходные данные. Убраны повторы о громе и волшебнице, уточнена геометрия сцены.",
+    "recheck": "Сверены соседние предложения у каждого исправления, инициатива и две активации, пол и облик демона, надписи на планах. Словарные подборки повторены после правки, подтверждён тот же заголовок.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-011": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-eNDOhN",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 9-The Lanceboard.html",
+        "title": "Return to Undermountain: Room 9: The Lanceboard (EL 11)",
+        "sha256": "082b1e13c0ccd33bb08d367ca13eba40c97aaed5217ffe9b862c7f15309eadc4"
+      }
+    ],
+    "step": "media",
+    "next": "Сверить подписи и легенду, внести термины",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050713a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-eNDOhN\\article-81034f0ecedff7d13f218e3e75b578df62e851da35dddf7fdbc53fc92f9325e4.json",
+    "assets": 1,
+    "attachments": 2
   }
 }

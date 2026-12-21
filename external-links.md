@@ -79,6 +79,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-7-ghoul-pool.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103>
 
@@ -112,6 +113,7 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/966240000>
 
@@ -121,6 +123,7 @@
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/966250000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/966280000>
 
@@ -132,6 +135,7 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/967010000>
 
@@ -2151,6 +2155,10 @@
 ## <http://www.acq-inc.com/cteam/video/2>
 
 - `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
+
+## <http://www.adobe.com>
+
+- `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 
 ## <http://www.adobe.com/products/acrobat>
 

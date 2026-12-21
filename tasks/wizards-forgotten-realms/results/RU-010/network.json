@@ -1,0 +1,16 @@
+[
+  {
+    "u": "https://www.wizards.com/dnd/images/RUM8_refMark.gif",
+    "target": "https://company.wizards.com/en",
+    "status": 200,
+    "t": "text/html; charset=utf-8",
+    "body": 327522
+  },
+  {
+    "u": "https://archive.org/wayback/available?timestamp=2016&url=archive.wizards.com/dnd/images/RUM8_refMark.gif",
+    "target": "https://archive.org/wayback/available?timestamp=2016&url=archive.wizards.com/dnd/images/RUM8_refMark.gif",
+    "status": 200,
+    "t": "application/json",
+    "body": "{\"url\": \"archive.wizards.com/dnd/images/RUM8_refMark.gif\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20161101184400/http://archive.wizards.com/dnd/images/RUM8_refMark.gif\", \"timestamp\": \"20161101184400\"}}, \"timestamp\": \"2016\"}"
+  }
+]
