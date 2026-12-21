@@ -94,6 +94,10 @@
 
 - `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
 
+## <http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/&origin=dnd_ru_20050309b>
+
+- `src/content/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well.mdx`
+
 ## <http://arsludi.lamemage.com/index.php/81/grand-experiments-west-marches-part-4-death-danger>
 
 - `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`

@@ -44,7 +44,7 @@
   },
   "RU-002": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX",
-    "state": "blocked",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RU/Room 1-Bottom of Well.html",
@@ -53,9 +53,14 @@
         "sha256": "a51dee0b19ae2d2df7472ecd114b81bb20a9acdfe032e846103b4d61bed48ac8"
       }
     ],
-    "step": "validate",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050309b",
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX\\article-ba000be191650b831f2bcf47c3b3c0f84f6f258f4b6fb420645bec9c1fb18383.json",
@@ -66,17 +71,17 @@
     "termUsage": "45 значений, первые употребления и решения в отчёте.",
     "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX\\publication.json",
     "article": "src/content/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well.mdx",
-    "sourceReview": "Одна страница, 09.03.2005, подтверждена по byline, печатной версии dnd/ru/20050309b и указателю в RU-001. Дублей по названию, slug, ключу x, MDX и обеим выборкам нет. Три ссылки на RU-001 проверены по x и заголовку, остаются внешними до его регистрации. Служебная переадресация Adobe сохранена с исходным параметром origin. Веб-доступность не подтверждена, повторного запроса к Wayback не делал. Код U+0092 в биографии соответствует апострофу в RU-001.",
+    "sourceReview": "Одна страница, 09.03.2005, подтверждена по byline, печатной версии dnd/ru/20050309b и указателю в RU-001. Дублей по названию, slug, ключу x, MDX и обеим выборкам нет. Три ссылки на RU-001 сверены с оригиналом по параметру x и заголовку. Все три вручную заменены внутренними до регистрации комнаты, подписи и контекст проверены. Служебная переадресация Adobe сохранена с исходным параметром origin. Веб-доступность не подтверждена, повторного запроса к Wayback не делал. Код U+0092 в биографии соответствует апострофу в RU-001.",
     "formatReview": "От сводки до About the Author, все восемь полей, пять проверок, карта, два отрывка для чтения вслух, тринадцать надписей с ответами и языками, четыре зацепки и биография. Прочерк в УС сохранён.",
     "imageReview": "Один JPEG 251 × 251, обложки нет. Оба ZIP проверены по CRC и формату вложений. PDF отрисованы и визуально проверены, по странице в каждом, S в северной стене, диаметр шахты шесть клеток, выход на юг с западного края. Сверены карта, подписи и два File, имён картографа и художника нет.",
     "fidelity": "Сопоставлены все абзацы. КС 14, превышение на 10, шёпот +15, КС 10 для географии и щита, +10 за подсказку, два разных Поиска с КС 25. Сохранены 40 лет, 10, 30 и более 100 футов, два дня и две недели, 11 орков и прибавка к ПО только для телесной нежити со значением Интеллекта.",
     "independent": "Независимый редактор сверил полный снимок, перевод, обе подборки, карты и приложения. Учтены все замечания о реплике Мастера, пари и вызове, ожидании возвращения, будущем времени в угрозе, кольце и модификаторе ПО. Sarth — имя, не растение из подборки. Portal входит в имя таверны, Wizards в название издателя. По проекту ghoul уточнён до «упырь», в других текстах есть «гуль».",
     "proofreading": "Прочитаны вся статья и подписи. Сохранены два регистра в речи Мастера и обращении к игрокам, ритм спуска, рифмы и ответ эльфа. Устранены неясные местоимения и повторы.",
     "recheck": "После правок вновь сверены оба условия чтения, надписи 2, 8 и 13, описание щитов и зацепки. Не уточняется, где Сорси носит кольцо. Будущее время угрозы восстановлено. Привязка словаря и заголовок проверены.",
-    "reason": "Запись в public/files/downloads запрещена Windows. Отсутствуют map1_rpg.zip, map1_mini.zip. Запрос повышения прав не прошёл (approval request failed).",
-    "retry": "После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.",
-    "draft": "tasks/wizards-forgotten-realms/results/RU-002/undermountain-room-1-the-bottom-of-the-well.mdx",
-    "technical": "Обе подборки по снимку выполнены. Проверка терминов до регистрации дала 0 замечаний. Validate проверил иллюстрации, остановился только на отсутствии ZIP. Preview, apply, check и финальная проверка терминов отложены."
+    "technical": "Проверены оба ZIP и их SHA-256. Все четыре этапа публикации прошли без предупреждений. Снимок оригинала проверен, замечаний по терминологии нет. Итоговая проверка не требует изменений.",
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well",
+    "report": "tasks/wizards-forgotten-realms/results/RU-002/report.md",
+    "publishedAt": "2026-12-21T21:52:57+02:00"
   },
   "RU-003": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2",
@@ -99,6 +104,8 @@
     "attachments": 2,
     "title": "Возвращение в Подгорье. Комната 2. Полоса невезения (УС 2)",
     "glossary": "Room 2: Down on Their Luck, orc warrior, warrior, caltrops, faint evil aura, Spellcraft, rank, Strength, read magic, spell level, arcane spellcasting, spellbook, troll, knucklebones, Monster Manual, Harbinger, arcane eye, binding, hold portal, light, arcane sensitivity, Shining South, V, S, standard action, range, touch, target, duration, instantaneous, Saving Throw, Spell Resistance, Orc Archer, Orc Berserker, Orc Spearfighter, Orc Brute, Giants of Legend, Orc Champion, Archfiends, Orc Raider, Mountain Orc, Aberrations, Orc Sergeant, Orc Savage, Deathknell, Evil descriptor, NPC, Article Reference Map",
-    "termUsage": "71 значений, первые употребления и решения в отчёте."
+    "termUsage": "71 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx"
   }
 }
