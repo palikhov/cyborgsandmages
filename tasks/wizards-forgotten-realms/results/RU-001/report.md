@@ -150,8 +150,12 @@
 - [FRMAP_lores.zip](http://archive.wizards.com/dnd/images/UM_level1/FRMAP_lores.zip) · 13506957 байт · SHA-256 `b0b6ad12d3b5e6d81a48378b28b178174dcc9a3711b7b113d9a93639868b610a`. Содержимое — FRMAP_lores.jpg.
 - [Undermountain_Pieces.zip](http://archive.wizards.com/dnd/images/UM_level1/Undermountain_Pieces.zip) · 7021278 байт · SHA-256 `adbd95eb8d1a1636268ff9fb861218616ca6a6a84f8bff91e6f3ea415b3eb623`. Содержимое — Undermountain_Pieces/FRMAP01.jpg, Undermountain_Pieces/FRMAP02.jpg, Undermountain_Pieces/FRMAP03.jpg, Undermountain_Pieces/FRMAP04.jpg, Undermountain_Pieces/FRMAP05.jpg, Undermountain_Pieces/FRMAP06.jpg, Undermountain_Pieces/FRMAP07.jpg, Undermountain_Pieces/FRMAP08.jpg, Undermountain_Pieces/FRMAP09.jpg.
 
-## Регистрация отложена
+## Публикация в репозитории
 
-Запись в public/files/downloads запрещена Windows. Отсутствуют FRMAP_lores.zip, Undermountain_Pieces.zip. Запрос повышения прав не прошёл (approval request failed). Обе подборки по снимку выполнены. После исправления DC диагностика пуста. Проверка терминов до регистрации дала 0 замечаний, validate подтвердил 10 изображений и остановился на двух ENOENT. Preview, apply, check и финальная проверка терминов отложены. После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.
+Проверены оба ZIP и их SHA-256. Все четыре этапа публикации прошли без предупреждений. Снимок оригинала проверен, замечаний по терминологии нет. Итоговая проверка не требует изменений.
 
-[Полный проверенный перевод](return-to-undermountain-introduction.mdx) · [Проверка MDX](validate.txt) · [Проверка терминов](terms-before.txt). Реестры не изменялись, обратных замен и новых внешних URL нет. Ссылка на публикацию не зарегистрирована.
+[Готовый MDX](../../../../src/content/posts/forgotten-realms/return-to-undermountain-introduction.mdx) · [Ссылка в реестре](https://cyborgsandmages.com/posts/forgotten-realms/return-to-undermountain-introduction) · 2026-12-21T21:51:32+02:00
+
+Заменено ссылок в статье — 0. Обновлённые статьи — нет. Новых внешних URL — 0.
+
+[validate](validate-final.txt) · [preview](preview-final.txt) · [apply](apply-final.txt) · [check](check-final.txt) · [terms](terms-final.txt)

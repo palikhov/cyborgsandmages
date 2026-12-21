@@ -1,8 +1,8 @@
 {
   "RU-001": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-SGPQdo",
-    "state": "blocked",
-    "step": "validate",
+    "state": "done",
+    "step": "check",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RU/Intro.html",
@@ -15,7 +15,12 @@
     "waybackStatus": "HTTP 429",
     "capture": "https://web.archive.org/web/20161031221137/http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-SGPQdo\\article-ac684c40241b7e8c5b8762f808db1e43934ef63f740a4fce28c4be4501cbf507.json",
@@ -31,10 +36,11 @@
     "independent": "Второй редактор сопоставил снимок, HTML, перевод, обе выборки и карты. Приняты замечания об акрах, прибытии Халастера, скрываемых сделках, пари, спуске, местоположении волшебника, беге, свойствах стен, первых упоминаниях, врезке и стилистике. Убрана реплика от переводчика. Отклонённых замечаний нет. Вне пакета у Гринвуда встречаются Дурнан, Халастер Чёрный Плащ и английское Lords of Darkness, в FTR-016 и FTR-027 — ярус. Здесь для имён принята статья «Зияющий портал», для карт — уровень. The vast dungeon не регион Простор.",
     "proofreading": "Отдельно прочитаны заголовок, описание, текст, таблицы, подписи, легенда и alt. Уточнены управление и согласование в описании туннелей, устранены неясные местоимения при пари и повтор о факелах. Сохранено обращение на «вы».",
     "recheck": "Все изменённые фразы сверены в окружении по снимку. Whirled оставлено образом быстрого движения, on the way down не привязано к половине пути, проверка Балансирования относится ко всему бегу. В скобках оставлен break без дублирования DC. Все записи таблицы сверены по ID с общим словарём.",
-    "reason": "Запись в public/files/downloads запрещена Windows. Отсутствуют FRMAP_lores.zip, Undermountain_Pieces.zip. Запрос повышения прав не прошёл (approval request failed).",
-    "retry": "После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.",
     "draft": "tasks/wizards-forgotten-realms/results/RU-001/return-to-undermountain-introduction.mdx",
-    "technical": "Обе подборки по снимку выполнены. После исправления DC диагностика пуста. Проверка терминов до регистрации дала 0 замечаний, validate подтвердил 10 изображений и остановился на двух ENOENT. Preview, apply, check и финальная проверка терминов отложены."
+    "technical": "Проверены оба ZIP и их SHA-256. Все четыре этапа публикации прошли без предупреждений. Снимок оригинала проверен, замечаний по терминологии нет. Итоговая проверка не требует изменений.",
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/return-to-undermountain-introduction",
+    "report": "tasks/wizards-forgotten-realms/results/RU-001/report.md",
+    "publishedAt": "2026-12-21T21:51:32+02:00"
   },
   "RU-002": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-67cbYX",
@@ -82,12 +88,17 @@
         "sha256": "d18adf10e8f058dedd1c20729e17de4a3c919ed29e6f285753e2ded84db70965"
       }
     ],
-    "step": "select",
-    "next": "Сверить совпадения в справочниках Гринвуда",
+    "step": "terminology",
+    "next": "Сверить и внести названия в общий словарь, перевести статью",
     "checks": {
       "select": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050323a",
-    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2\\article-226648723166601a66605637daefa90d760d748426a8f5506044e87d4048c60f.json"
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2\\article-226648723166601a66605637daefa90d760d748426a8f5506044e87d4048c60f.json",
+    "assets": 1,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 2. Полоса невезения (УС 2)",
+    "glossary": "Room 2: Down on Their Luck, orc warrior, warrior, caltrops, faint evil aura, Spellcraft, rank, Strength, read magic, spell level, arcane spellcasting, spellbook, troll, knucklebones, Monster Manual, Harbinger, arcane eye, binding, hold portal, light, arcane sensitivity, Shining South, V, S, standard action, range, touch, target, duration, instantaneous, Saving Throw, Spell Resistance, Orc Archer, Orc Berserker, Orc Spearfighter, Orc Brute, Giants of Legend, Orc Champion, Archfiends, Orc Raider, Mountain Orc, Aberrations, Orc Sergeant, Orc Savage, Deathknell, Evil descriptor, NPC, Article Reference Map",
+    "termUsage": "71 значений, первые употребления и решения в отчёте."
   }
 }
