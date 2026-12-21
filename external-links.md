@@ -71,6 +71,17 @@
 
 - `src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103>
+
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/wn/20011205a>
 
 - `src/content/posts/translations/alexandrian-forgotten-realms-arveiaturace-white-wyrm.mdx`
@@ -85,6 +96,49 @@
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-6-part-1.mdx`
 - `src/content/posts/translations/my-realms-starter-set-sandbox-8-mere-of-dead-men.mdx`
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndacc/886610000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/965800000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/965830000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/966240000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/966250000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/966280000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/966990000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/967010000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/fracc/179290000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/fracc/881620000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 
 ## <http://archive.wizards.com/dnd/Article.aspx?x=dnd/4art/elminster>
 
@@ -2092,6 +2146,13 @@
 ## <http://www.acq-inc.com/cteam/video/2>
 
 - `src/content/posts/translations/carney-bringing-the-streaming-fan-to-the-table.mdx`
+
+## <http://www.adobe.com/products/acrobat>
+
+- `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
 
 ## <http://www.adventuregamespubs.com>
 

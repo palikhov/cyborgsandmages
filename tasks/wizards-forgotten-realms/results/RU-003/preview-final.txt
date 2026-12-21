@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx",
+  "changedFiles": [
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 8,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/undermountain-room-2-down-on-their-luck",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-jG6zR2\\publication.json"

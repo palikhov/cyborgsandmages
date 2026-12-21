@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "errors": [
+    "src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx:98 — Исправьте согласование с «Класс Сложности» (мужской род) или предлог «с КС»."
+  ],
+  "warnings": [],
+  "images": 1,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": [
+      {
+        "severity": "error",
+        "line": 98,
+        "excerpt": "…едите встречную проверку, как описано на с. 79 Книги игрока. В этом случае КС проверки Слуха равна результату проверки Бесшумного передвижения + 10. Если кобольды не услышат…",
+        "message": "Исправьте согласование с «Класс Сложности» (мужской род) или предлог «с КС»."
+      }
+    ]
+  },
+  "mode": "validate"
+}
+$ node scripts/publish-translation.mjs "validate" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-3ipRqF\\publication.json"
+[ELIFECYCLE] Command failed with exit code 1.

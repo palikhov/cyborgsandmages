@@ -1,0 +1,39 @@
+[
+  {
+    "u": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+    "target": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+    "code": 429,
+    "t": "text/html",
+    "size": 1869
+  },
+  {
+    "u": "https://www.wizards.com/dnd/images/um_explore_med.jpg",
+    "target": "https://company.wizards.com/en",
+    "code": 200,
+    "t": "text/html; charset=utf-8",
+    "size": 327522
+  },
+  {
+    "u": "https://www.wizards.com/dnd/images/UndermountainContestRoom.jpg",
+    "target": "https://company.wizards.com/en",
+    "code": 200,
+    "t": "text/html; charset=utf-8",
+    "size": 327522
+  },
+  {
+    "u": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2Fum_explore_med.jpg",
+    "target": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2Fum_explore_med.jpg",
+    "code": 200,
+    "t": "application/json",
+    "size": 114,
+    "body": "{\"url\": \"http://archive.wizards.com/dnd/images/um_explore_med.jpg\", \"archived_snapshots\": {}, \"timestamp\": \"2016\"}"
+  },
+  {
+    "u": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FUndermountainContestRoom.jpg",
+    "target": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FUndermountainContestRoom.jpg",
+    "code": 200,
+    "t": "application/json",
+    "size": 321,
+    "body": "{\"url\": \"http://archive.wizards.com/dnd/images/UndermountainContestRoom.jpg\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20161101183415/http://archive.wizards.com/dnd/images/UndermountainContestRoom.jpg\", \"timestamp\": \"20161101183415\"}}, \"timestamp\": \"2016\"}"
+  }
+]

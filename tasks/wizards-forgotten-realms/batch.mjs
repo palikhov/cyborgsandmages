@@ -17,6 +17,13 @@ const groups = [
   ['RU', 'Return to Undermountain', 28],
   ['PG', 'Perilous Gateways', 30],
   ['RT', 'Rand’s Travelogue', 21],
+  ['BK', 'Border Kingdoms', 32],
+  ['RL', 'Realmslore', 92],
+  ['MC', 'Mintiper’s Chapbook', 10],
+  ['WN', 'Wyrms of the North', 30],
+  ['RP', 'Realms Personalities', 30],
+  ['RB', 'Realms by Night', 11],
+  ['CV', 'Circle of Vehlarr', 7],
 ];
 const state = item => progress[item.id]?.state ?? 'pending';
 const article = item => 'src/content/posts/' + category + '/' + item.slug + '.mdx';
@@ -34,14 +41,14 @@ const [mode = 'check', id, snapshot] = process.argv.slice(2);
 
 function validate() {
   assert.equal(category, 'forgotten-realms');
-  assert.equal(items.length, 79);
+  assert.equal(items.length, groups.reduce((total, [, , size]) => total + size, 0));
   assert.equal(titles.length, items.length, 'Проверь названия в общем глоссарии');
   assert.ok(terms.length, 'Нет терминов в разделе пакета');
   for (const key of ['id', 'url', 'slug']) assert.equal(new Set(items.map(x => x[key])).size, items.length, key);
   assert.ok(progress && typeof progress === 'object' && !Array.isArray(progress));
   for (const key of Object.keys(progress)) assert.ok(ids.has(key), 'Неизвестный ID ' + key);
   for (const entry of terms) {
-    for (const ref of entry.notes.match(/\b(?:RU|PG|RT)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
+    for (const ref of entry.notes.match(/\b(?:RU|PG|RT|BK|RL|MC|WN|RP|RB|CV)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
   }
   let i = 0, registry;
   for (const [prefix, series, size] of groups) {
@@ -52,10 +59,53 @@ function validate() {
       assert.equal(item.series, series, key);
       assert.match(item.slug, /^[a-z0-9]+(-[a-z0-9]+)*$/, key);
       assert.equal(new Date(item.listedDate).toISOString().slice(0, 10), item.listedDate, key);
-      const route = i < 28 ? 'default.asp?x=dnd/ru/' : i < 48 ? 'dnd/article.asp?x=fr/pg' :
-        i < 58 ? 'default.asp?x=dnd/pg/' : i < 77 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/rt/';
+      const route = {
+        RU: 'default.asp?x=dnd/ru/',
+        PG: n <= 20 ? 'dnd/article.asp?x=fr/pg' : 'default.asp?x=dnd/pg/',
+        RT: n <= 19 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/rt/',
+        BK: 'default.asp?x=dnd/frbk/',
+        RL: 'default.asp?x=dnd/rl/',
+        MC: 'dnd/article.asp?x=dnd/mc/mc',
+        WN: n <= 13 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/wn/',
+        RP: n === 6 || n === 7 ? 'dnd/article.asp?x=dnd/we/we' :
+          n <= 15 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/rp/',
+        RB: n <= 10 ? 'forgottenrealms/DnD_RBN_' : 'dnd/article.asp?x=fr/fx',
+        CV: 'forgottenrealms/DnD_CoV_',
+      }[prefix];
       const base = 'https://web.archive.org/web/2016/http://archive.wizards.com/' + route;
-      assert.ok(item.url.startsWith(base) && /^\d{8}[a-z]+$/.test(item.url.slice(base.length)), key);
+      if (prefix === 'BK') {
+        const code = key === 'BK-024' ? '20060930' : item.listedDate.replaceAll('-', '');
+        assert.equal(item.url, base + code + (n <= 28 ? 'a' : ''), key);
+      } else if (prefix === 'RL') {
+        const code = key === 'RL-089' ? '200601004' : item.listedDate.replaceAll('-', '');
+        if (key === 'RL-089') assert.equal(item.listedDate, '2006-10-04', key);
+        assert.equal(item.url, base + code + 'a', key);
+      } else if (prefix === 'MC') {
+        const date = n <= 8 ? '2001-08-29' : n === 9 ? '2001-10-31' : '2002-01-30';
+        const suffix = n <= 8 ? 'abcdefgh'[n - 1] : 'a';
+        assert.equal(item.listedDate, date, key);
+        assert.equal(item.url, base + date.replaceAll('-', '') + suffix, key);
+        assert.ok(item.title.startsWith('Part ' + n + ': '), key);
+      } else if (prefix === 'WN') {
+        assert.equal(item.url, base + item.listedDate.replaceAll('-', '') + (n <= 13 ? 'wn' : 'a'), key);
+      } else if (prefix === 'RP') {
+        const suffix = n <= 7 ? ['b', 'c', 'a', 'a', 'a', 'c', 'b'][n - 1] : n <= 15 ? 'rp' : 'a';
+        if (n === 6 || n === 7) assert.equal(item.listedDate, '2001-11-04', key);
+        assert.equal(item.url, base + item.listedDate.replaceAll('-', '') + suffix, key);
+      } else if (prefix === 'RB') {
+        const part = n - 1;
+        const page = part === 0 ? 'Intro' : String(part).padStart(3, '0');
+        assert.equal(item.url, base + (part === 10 ? '20001220d' : page + '.asp'), key);
+        assert.ok(item.title.startsWith(part === 0 ? 'Intro: ' : 'Part ' + part + ': '), key);
+        if (part <= 1) assert.equal(item.listedDate, '2000-01-07', key);
+        if (part === 10) assert.equal(item.listedDate, '2000-12-20', key);
+      } else if (prefix === 'CV') {
+        assert.equal(item.url, base + String(n).padStart(3, '0') + '.asp', key);
+        assert.equal(item.title, series + ' - Part ' + n, key);
+        assert.equal(item.listedDate, '2000-12-20', key);
+      } else {
+        assert.ok(item.url.startsWith(base) && /^\d{8}[a-z]+$/.test(item.url.slice(base.length)), key);
+      }
       const [, ref, original, russian] = titles[i];
       assert.equal(ref, key);
       assert.equal(original, item.title, key);
@@ -128,7 +178,7 @@ if (!next) review('final');
 const ready = active || !reviewsDue.length ? next : null;
 const describe = x => ({ ...x, article: article(x), progress: progress[x.id] });
 if (mode === 'check' || mode === 'status') {
-  output({ total: items.length, counts, blocked, reviewsDue, next: ready?.id ?? null,
+  output({ total: items.length, last: items.at(-1).id, counts, blocked, reviewsDue, next: ready?.id ?? null,
     titles: titles.length, terms: terms.length,
     complete: !next && !blocked.length && !reviewsDue.length && present(dir + '/report.md') });
 } else if (mode === 'next') {
