@@ -1,0 +1,32 @@
+{
+  "canonicalUrl": "https://www.bastionland.com/2015/01/reaction-and-morale.html",
+  "title": "Reaction and Morale",
+  "terms": [
+    {
+      "original": "Morale",
+      "translation": "Боевой дух",
+      "context": "поведение существ в бою",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 14,
+          "match": "Morale",
+          "excerpt": "Reaction and Morale"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Morale",
+          "excerpt": "Adventure games that lack Reaction and Morale rolls baffle me.<br>"
+        },
+        {
+          "line": 11,
+          "column": 110,
+          "match": "morale",
+          "excerpt": "…ing as a Save, and both \"garnering a good first reaction\" and \"maintaining morale in combat\" require a successful WIL Save. It's made clear that \"a good rea…"
+        }
+      ]
+    }
+  ]
+}

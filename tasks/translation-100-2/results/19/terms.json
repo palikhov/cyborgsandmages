@@ -1,0 +1,68 @@
+{
+  "canonicalUrl": "https://tabletopbuilds.com/hiding-surprise-and-more/",
+  "title": "Rules Refresh: Hiding, Surprise, and More",
+  "terms": [
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 171,
+          "column": 430,
+          "match": "AC",
+          "excerpt": "…antage on the check, making it usually worth the cost to gain the bonus to AC.<br>"
+        }
+      ]
+    },
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 125,
+          "column": 253,
+          "match": "DC",
+          "excerpt": "…ack of All Trades, can be used with initiative. However, it is one with no DC and which you can’t “pass” or “fail”, and thus things like <a href=\" ><em>…"
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 55,
+          "column": 726,
+          "match": "focus",
+          "excerpt": "…ing to see in? However, for the purposes of interpreting this rule we will focus on heavily obscured areas.</p>"
+        }
+      ]
+    },
+    {
+      "original": "CR",
+      "translation": "ПО",
+      "context": "показатель опасности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 178,
+          "column": 70,
+          "match": "CR",
+          "excerpt": "<p>Above is a box plot comparing monster passive Perception to their CR. (Sourced by <a href=\" >Esker</a> from the<em> Monster Manual</em>, <em>Vo…"
+        },
+        {
+          "line": 178,
+          "column": 430,
+          "match": "CR",
+          "excerpt": "…en, passive Perception remains quite low until high levels; it takes until CR 11 for the median passive Perception to reach 16. Meanwhile, the minimum r…"
+        }
+      ]
+    }
+  ]
+}

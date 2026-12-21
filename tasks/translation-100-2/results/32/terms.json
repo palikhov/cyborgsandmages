@@ -1,0 +1,62 @@
+{
+  "canonicalUrl": "https://www.themonstersknow.com/intellect-devourer-tactics/",
+  "title": "Intellect Devourer Tactics",
+  "terms": [
+    {
+      "original": "Armor Class",
+      "translation": "Класс Защиты",
+      "context": "термин",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 592,
+          "match": "armor class",
+          "excerpt": "…lp it make its getaway.) It’s resistant to damage from normal weapons, its armor class isn’t especially high, and it has a high movement speed, so a fleeing inte…"
+        }
+      ]
+    },
+    {
+      "original": "Spellcasting",
+      "translation": "Сотворение заклинаний",
+      "context": "только как игромеханический термин в описании особенностей классов",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 393,
+          "match": "spellcasting",
+          "excerpt": "…ll that. Psionic power is now treated as either a special trait, a form of spellcasting or both. In the 5E intellect devourer, this is encapsulated in its telepat…"
+        }
+      ]
+    },
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 376,
+          "match": "trait",
+          "excerpt": "…dispensed with all that. Psionic power is now treated as either a special trait, a form of spellcasting or both. In the 5E intellect devourer, this is enc…"
+        }
+      ]
+    },
+    {
+      "original": "stat block",
+      "translation": "блок параметров",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 323,
+          "match": "stat block",
+          "excerpt": "…devoured. (By the way, there’s an <a href=\" >error</a> in the <em>MM</em> stat block. It’s not enough to reduce the host body to 0 hp in order to drive the int…"
+        }
+      ]
+    }
+  ]
+}

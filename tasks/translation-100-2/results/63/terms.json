@@ -1,0 +1,311 @@
+{
+  "canonicalUrl": "https://dumpstatadventures.com/blog/deep-dive-the-mimic",
+  "title": "Deep Dive - The Mimic",
+  "terms": [
+    {
+      "original": "Armor Class",
+      "translation": "Класс Защиты",
+      "context": "термин",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 1361,
+          "match": "Armor Class",
+          "excerpt": "…Frequency:</strong> Rare <br><strong>No. Appearing: </strong>1 <br><strong>Armor Class:</strong> 7 <br><strong>Move:</strong> 3\"<br><strong>Hit Dice:</strong> 7-…"
+        },
+        {
+          "line": 6,
+          "column": 4379,
+          "match": "Armor Class",
+          "excerpt": "…<br><strong>No. Appearing: </strong>1 (Common, Greater, Killer)<br><strong>Armor Class: </strong>7 (Common &amp; Killer) / 5 internal, 2 external (Greater)<br><s…"
+        },
+        {
+          "line": 12,
+          "column": 1146,
+          "match": "Armor Class",
+          "excerpt": "…hp)Initiative: +1<strong><br>Speed: </strong>10 ft. (2 squares)<strong><br>Armor Class: </strong>15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 15<stron…"
+        },
+        {
+          "line": 18,
+          "column": 4287,
+          "match": "Armor Class",
+          "excerpt": "…/  </strong><em>Medium monstrosity (shapechanger), neutral<br></em><strong>Armor Class</strong> 12 (Natural Armor)  /  <strong>Hit Points</strong> 58 (9d8 + 18)<…"
+        }
+      ]
+    },
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 30,
+          "match": "AC",
+          "excerpt": "<p>Mimics have a fairly poor AC, as an AC 7 is below average (remember, the lower the AC the better!).  Th…"
+        },
+        {
+          "line": 6,
+          "column": 40,
+          "match": "AC",
+          "excerpt": "<p>Mimics have a fairly poor AC, as an AC 7 is below average (remember, the lower the AC the better!).  They also do…"
+        },
+        {
+          "line": 6,
+          "column": 87,
+          "match": "AC",
+          "excerpt": "…ave a fairly poor AC, as an AC 7 is below average (remember, the lower the AC the better!).  They also don’t do that much damage, as they are limited to…"
+        },
+        {
+          "line": 15,
+          "column": 438,
+          "match": "AC",
+          "excerpt": "…more HP depending on the size, and of course, how vicious your DM is. It’s AC is buffed slightly but not so much as to make them much harder to kill. Th…"
+        },
+        {
+          "line": 15,
+          "column": 1820,
+          "match": "AC",
+          "excerpt": "…ense 5<br><strong>HP</strong> 71; <strong>Bloodied </strong>35 <br><strong>AC</strong> 23; <strong>Fortitude </strong>21, <strong>Reflex </strong>19, <s…"
+        },
+        {
+          "line": 15,
+          "column": 2177,
+          "match": "AC",
+          "excerpt": "…gt;</strong> <strong>Slam </strong>(standard, at-will) • Melee (1) +13 vs. AC; Hit: 2d8 + 7 damage<br><strong>&gt;</strong> <strong>Crushing Tendrils </…"
+        },
+        {
+          "line": 15,
+          "column": 2308,
+          "match": "AC",
+          "excerpt": "…>Crushing Tendrils </strong>(acid) (standard, at-will) • Melee (3) +13 vs. AC Hit: 1d8 + 4 damage, and the mimic grabs the target. The target takes a –5…"
+        },
+        {
+          "line": 15,
+          "column": 2638,
+          "match": "AC",
+          "excerpt": "…<strong>Ravening Maw </strong>(standard, recharge 5-6) • Melee (2) +13 vs. AC Hit: 2d8 + 11 damage, and the target is slowed (save ends). <br><strong>&g…"
+        },
+        {
+          "line": 18,
+          "column": 843,
+          "match": "AC",
+          "excerpt": "…s mimic has been buffed a decent amount. It’s HP is now up to 71, and it’s AC takes a big jump to 23. Though it’s the damage where this mimic really inc…"
+        },
+        {
+          "line": 18,
+          "column": 3373,
+          "match": "AC",
+          "excerpt": "…e mean and nasty, and that is even before we get to their increases in HP, AC and damage output… and the spawns… they have <strong>Mimic Spawns</strong>…"
+        }
+      ]
+    },
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 811,
+          "match": "DC",
+          "excerpt": "when you hit them you must make a DC 16 Reflex save.",
+          "dcValue": 16
+        },
+        {
+          "line": 15,
+          "column": 863,
+          "match": "DC",
+          "excerpt": "Failing that, you have to make a DC 16 Strength check to pull your weapon out.",
+          "dcValue": 16
+        },
+        {
+          "line": 15,
+          "column": 3367,
+          "match": "DC",
+          "excerpt": "In addition, a creature must succeed on a DC 24 Perception check to notice that the mimic is a living creature.",
+          "dcValue": 24
+        },
+        {
+          "line": 18,
+          "column": 990,
+          "match": "DC",
+          "excerpt": "If the mimic surprises the character, which is now a DC 24 perception check, then it deals an extra 2d6 damage on the ambush… So that…",
+          "dcValue": 24
+        },
+        {
+          "line": 18,
+          "column": 5390,
+          "match": "DC",
+          "excerpt": "…reature adhered to the mimic is also <a href=\" >grappled</a> by it (escape DC 13).",
+          "dcValue": 13
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 3248,
+          "match": "focus",
+          "excerpt": "…3>2e</h3><p>There are several different mimics in 2e, we are just going to focus on three of them. The first one brought to life is the <strong>Mimic, Grea…"
+        },
+        {
+          "line": 12,
+          "column": 1837,
+          "match": "Focus",
+          "excerpt": "…, Spot +8<strong><br>Feats: </strong>Alertness, Lightning Reflexes, Weapon Focus (slam<strong>)<br>Environment: </strong>Underground<strong><br>Organizatio…"
+        }
+      ]
+    },
+    {
+      "original": "Challenge Rating",
+      "translation": "Показатель Опасности",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 1949,
+          "match": "Challenge Rating",
+          "excerpt": "…</strong>Underground<strong><br>Organization: </strong>Solitary<strong><br>Challenge Rating: </strong>4<strong><br>Treasure: </strong>1/10th coins; 50% goods; 50% ite…"
+        }
+      ]
+    },
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 1988,
+          "match": "Trait",
+          "excerpt": "…ng> 21  /  <strong>Resist </strong>5 acid <br><strong>Speed </strong>5<br>(Trait) <strong>Ambush </strong>- The object mimic deals 2d6 extra damage against…"
+        },
+        {
+          "line": 18,
+          "column": 5966,
+          "match": "trait",
+          "excerpt": "…e. If the mimic is in object form, the target is subjected to its Adhesive trait.<br><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hi…"
+        }
+      ]
+    },
+    {
+      "original": "Lurker",
+      "translation": "Скрытень",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 1597,
+          "match": "Lurker",
+          "excerpt": "…ong>4e</strong></h3><blockquote><p><strong>Object Mimic - </strong>Level 8 Lurker <br>Medium aberrant magical beast, XP 350 <br><strong>Initiative </strong>…"
+        }
+      ]
+    },
+    {
+      "original": "Darkvision",
+      "translation": "Темнозрение",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 1522,
+          "match": "Darkvision",
+          "excerpt": "…l Attacks: </strong>Adhesive, crush<strong><br>Special Qualities: </strong>Darkvision 60 ft., immunity to acid, mimic shape<strong><br>Saves: </strong>Fort +5,…"
+        },
+        {
+          "line": 15,
+          "column": 1726,
+          "match": "darkvision",
+          "excerpt": "…strong>Initiative </strong>+11  /  <strong>Senses</strong> Perception +14, darkvision, tremorsense 5<br><strong>HP</strong> 71; <strong>Bloodied </strong>35 <br…"
+        },
+        {
+          "line": 18,
+          "column": 4790,
+          "match": "Darkvision",
+          "excerpt": "…nities</strong> <a href=\" >Prone</a><br><strong>Senses</strong> <a href=\" >Darkvision</a> 60 ft., Passive Perception 11  /  <strong>Languages</strong> -- <br><s…"
+        }
+      ]
+    },
+    {
+      "original": "Morale",
+      "translation": "Боевой дух",
+      "context": "поведение существ в бою",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 5127,
+          "match": "Morale",
+          "excerpt": "…</strong>L (Common &amp; Killer) / H: 1,000+ cu. ft. (Greater)<strong><br>Morale: </strong>Common: Champion(15) / Killer: Elite (13) / Greater: Fanatic (17…"
+        }
+      ]
+    },
+    {
+      "original": "statblock",
+      "translation": "блок параметров",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 75,
+          "match": "statblock",
+          "excerpt": "<p>3/3.5e scaled back the craziness of the mimic by only having one mimic statblock in the <strong>Monster Manual </strong>(2000, 2003 for 3.5). No longer are…"
+        }
+      ]
+    },
+    {
+      "original": "melee weapon attack",
+      "translation": "атака оружием в ближнем бою",
+      "context": "вид атаки",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 5786,
+          "match": "Melee Weapon Attack",
+          "excerpt": "…<a href=\" >grappled</a> by it.<br><strong><em>Pseudopod.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) bludge…"
+        },
+        {
+          "line": 18,
+          "column": 6012,
+          "match": "Melee Weapon Attack",
+          "excerpt": "…is subjected to its Adhesive trait.<br><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3) pierci…"
+        }
+      ]
+    },
+    {
+      "original": "melee weapon",
+      "translation": "оружие ближнего боя",
+      "context": "вид оружия",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 5786,
+          "match": "Melee Weapon",
+          "excerpt": "…<a href=\" >grappled</a> by it.<br><strong><em>Pseudopod.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3)…"
+        },
+        {
+          "line": 18,
+          "column": 6012,
+          "match": "Melee Weapon",
+          "excerpt": "…is subjected to its Adhesive trait.<br><strong><em>Bite.</em></strong> <em>Melee Weapon Attack:</em> +5 to hit, reach 5 ft., one target. <em>Hit:</em> 7 (1d8 + 3)…"
+        }
+      ]
+    }
+  ]
+}

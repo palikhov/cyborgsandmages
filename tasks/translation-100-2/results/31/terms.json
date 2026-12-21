@@ -1,0 +1,590 @@
+{
+  "canonicalUrl": "https://thecampaign20xx.blogspot.com/2015/12/rage-of-demons-guide-to-out-of-abyss.html",
+  "title": "Rage of Demons - A Guide to Out of the Abyss",
+  "terms": [
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 158,
+          "column": 52,
+          "match": "AC",
+          "excerpt": "<u>Buppido</u> (Derro, Out of the Abyss page 224): AC 12 HP 13 +2 1(d4-1) or trip target DC 9 STR check or fall prone.<br>"
+        },
+        {
+          "line": 163,
+          "column": 43,
+          "match": "AC",
+          "excerpt": "<u>Prince Derendil</u> (Quaggoth, MM 256) AC 13 HP 45 +5/+5 6 (d6+3)<br>"
+        },
+        {
+          "line": 169,
+          "column": 51,
+          "match": "AC",
+          "excerpt": "<u>Eldeth Feldrun</u> (Dwarf, Scout stats MM 349) AC 12 HP 16 +4/+4 5(d6+2)<br>"
+        },
+        {
+          "line": 174,
+          "column": 36,
+          "match": "AC",
+          "excerpt": "<u>Jimjar</u> (deep gnome, MM 164) AC 12 HP 15 +4 6(d8+2)<br>"
+        },
+        {
+          "line": 181,
+          "column": 27,
+          "match": "AC",
+          "excerpt": "<u>Ront</u> (Orc, MM 246) AC 11 HP 15 +5 9(d12+3)<br>"
+        },
+        {
+          "line": 186,
+          "column": 39,
+          "match": "AC",
+          "excerpt": "<u>Sarith Kzekarit</u> (Drow, MM 128) AC 12 HP 13 +4 5 (d6+2)<br>"
+        },
+        {
+          "line": 192,
+          "column": 48,
+          "match": "AC",
+          "excerpt": "<u>Shuushar the Awakened</u> (Kuo Toa, MM 199) AC 11 HP 18 +3 3(d4+1)<br>"
+        },
+        {
+          "line": 197,
+          "column": 31,
+          "match": "AC",
+          "excerpt": "<u>Stool</u> (Myconid MM 230) AC 10 HP 7 +1 1(d4-1) Speed 10 feet<br>"
+        },
+        {
+          "line": 204,
+          "column": 19,
+          "match": "AC",
+          "excerpt": "Deep Gnome stats: AC 12 HP 15 +4 6(d8+2)<br>"
+        },
+        {
+          "line": 205,
+          "column": 17,
+          "match": "AC",
+          "excerpt": "Wererat Stats:  AC 12 HP 33 +4 4(d4+2) &amp; DC 11 CON save or be cursed with lycanthropy.<br…"
+        },
+        {
+          "line": 234,
+          "column": 200,
+          "match": "AC",
+          "excerpt": "…t's nothing serious. She is WAY too powerful for the PCs to fight, with an AC 16 HP 71 , 2 attacks each doing 5+17 points of damage and she can cast spe…"
+        },
+        {
+          "line": 395,
+          "column": 25,
+          "match": "AC",
+          "excerpt": "<u>Makeshift Rafts</u>: AC 11 HP 25, can hold up to 3 people. Made from the cap of a giant mushroom -…"
+        },
+        {
+          "line": 402,
+          "column": 19,
+          "match": "AC",
+          "excerpt": "<u>Keelboats</u>: AC 15 HP 100 fits 6 people, see DMG page 119. The kuo toa have 6 of these par…"
+        },
+        {
+          "line": 507,
+          "column": 27,
+          "match": "AC",
+          "excerpt": "<i>Awakened Zurkhwood</i> AC 13 HP 59 (reach 10 ft) +6 to hit 14 (3d6+4) dmg Speed 20 <br>"
+        },
+        {
+          "line": 599,
+          "column": 53,
+          "match": "AC",
+          "excerpt": "<li><u>Mage Armor</u>: Lasts 8 hours, he'll have an AC of 16 </li>"
+        },
+        {
+          "line": 600,
+          "column": 72,
+          "match": "AC",
+          "excerpt": "<li><u>Shield</u>: Cast as a reaction during the battle, gives a +5 to AC until the start of his next turn.</li>"
+        }
+      ]
+    },
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 138,
+          "column": 39,
+          "match": "DC",
+          "excerpt": "<li>Slipping out of the manacles is a DC 20 DEX check, breaking them a DC 20 STR check.",
+          "dcValue": 20
+        },
+        {
+          "line": 138,
+          "column": 72,
+          "match": "DC",
+          "excerpt": "<li>Slipping out of the manacles is a DC 20 DEX check, breaking them a DC 20 STR check.",
+          "dcValue": 20
+        },
+        {
+          "line": 142,
+          "column": 48,
+          "match": "DC",
+          "excerpt": "<li>Picking the lock with makeshift tools is a DC 20 DEX check.",
+          "dcValue": 20
+        },
+        {
+          "line": 158,
+          "column": 90,
+          "match": "DC",
+          "excerpt": "…(Derro, Out of the Abyss page 224): AC 12 HP 13 +2 1(d4-1) or trip target DC 9 STR check or fall prone.",
+          "dcValue": 9
+        },
+        {
+          "line": 177,
+          "column": 22,
+          "match": "DC",
+          "excerpt": "<li>Can cast spells, DC 11.",
+          "dcValue": 11
+        },
+        {
+          "line": 189,
+          "column": 19,
+          "match": "DC",
+          "excerpt": "<li>Casts spells, DC 11.",
+          "dcValue": 11
+        },
+        {
+          "line": 205,
+          "column": 46,
+          "match": "DC",
+          "excerpt": "DC 11 CON save or be cursed with lycanthropy.",
+          "dcValue": 11
+        },
+        {
+          "line": 329,
+          "column": 52,
+          "match": "DC",
+          "excerpt": "DC 12 DEX save, 10 damage on a fail.",
+          "dcValue": 12
+        },
+        {
+          "line": 355,
+          "column": 131,
+          "match": "DC",
+          "excerpt": "DC 15 DEX save fail = fall d10 x 10 feet and feet entangled in webs and restrain…",
+          "dcValue": 15
+        },
+        {
+          "line": 397,
+          "column": 207,
+          "match": "DC",
+          "excerpt": "You can make STR (athletics) checks at DC 14 to escape the pull.",
+          "dcValue": 14
+        },
+        {
+          "line": 397,
+          "column": 274,
+          "match": "DC",
+          "excerpt": "Once you enter the whirlpool, you make a DC 14 STR save.",
+          "dcValue": 14
+        },
+        {
+          "line": 410,
+          "column": 215,
+          "match": "DC",
+          "excerpt": "The heroes will have to make DC 13 CHA saves or gain a level of madness.",
+          "dcValue": 13
+        },
+        {
+          "line": 431,
+          "column": 87,
+          "match": "DC",
+          "excerpt": "Every single day, the heroes make a DC 11 CON save or they gain a level of exhaustion due to smog!",
+          "dcValue": 11
+        },
+        {
+          "line": 475,
+          "column": 57,
+          "match": "DC",
+          "excerpt": "DC 12 CON save or you are poisoned for at least one hour.",
+          "dcValue": 12
+        },
+        {
+          "line": 479,
+          "column": 38,
+          "match": "DC",
+          "excerpt": "<li><u>Bigwig</u>: Eat it and make a DC 12 CON save.",
+          "dcValue": 12
+        },
+        {
+          "line": 480,
+          "column": 41,
+          "match": "DC",
+          "excerpt": "<li><u>Pygmywort</u>: Eat it and make a DC 12 CON save.",
+          "dcValue": 12
+        },
+        {
+          "line": 486,
+          "column": 154,
+          "match": "DC",
+          "excerpt": "Any stressful event forces a DC 13 CON save or 5 psychic damage and incapacitated for 1 minute.",
+          "dcValue": 13
+        },
+        {
+          "line": 486,
+          "column": 296,
+          "match": "DC",
+          "excerpt": "Any humanoids within 10 feet must make a DC 10 CON save or they also have the disease.",
+          "dcValue": 10
+        },
+        {
+          "line": 514,
+          "column": 137,
+          "match": "DC",
+          "excerpt": "…elease demon spores in a 10 foot radius that force you to make a CON save (DC is usually around 12). Fail = infected with the spores of Zuggtmoy and rol…"
+        },
+        {
+          "line": 531,
+          "column": 157,
+          "match": "DC",
+          "excerpt": "DC 10 WIS save or gain a level of madness.",
+          "dcValue": 10
+        },
+        {
+          "line": 543,
+          "column": 64,
+          "match": "DC",
+          "excerpt": "<li>If there are any drow in the group, they'll need to make a DC 15 CHA (persuasion) check to get in.",
+          "dcValue": 15
+        },
+        {
+          "line": 606,
+          "column": 173,
+          "match": "DC",
+          "excerpt": "DC 10 Dex save.",
+          "dcValue": 10
+        },
+        {
+          "line": 671,
+          "column": 163,
+          "match": "DC",
+          "excerpt": "If you touch the gem: Make a DC 23 CHA save or gain an indefinite madness (roll on the chart on page 239).",
+          "dcValue": 23
+        },
+        {
+          "line": 752,
+          "column": 63,
+          "match": "DC",
+          "excerpt": "<li>Finding anything (tablets, ancient texts, etc) requires a DC 14 Wisdom check.",
+          "dcValue": 14
+        },
+        {
+          "line": 777,
+          "column": 335,
+          "match": "DC",
+          "excerpt": "The adventure suggests DC 20 skill checks to get these nuggets of information:<br>",
+          "dcValue": 20
+        },
+        {
+          "line": 835,
+          "column": 48,
+          "match": "DC",
+          "excerpt": "<li>Foraging is more difficult here, requiring DC 20 Wisdom (survival) checks.",
+          "dcValue": 20
+        },
+        {
+          "line": 858,
+          "column": 54,
+          "match": "DC",
+          "excerpt": "<li>Taking any strenuous action on a strand causes a DC 10 DEX (acrobatics) check or you fall.",
+          "dcValue": 10
+        },
+        {
+          "line": 902,
+          "column": 34,
+          "match": "DC",
+          "excerpt": "<li><u>Getting Lost is Easy</u>: DC 12 WIS survival check see page 20 for rules on getting lost).",
+          "dcValue": 12
+        },
+        {
+          "line": 915,
+          "column": 22,
+          "match": "DC",
+          "excerpt": "<li>Halfway through, DC 15 WIS (survival).",
+          "dcValue": 15
+        },
+        {
+          "line": 922,
+          "column": 153,
+          "match": "DC",
+          "excerpt": "That's a DC 12 WIS save or gain a level of madness.",
+          "dcValue": 12
+        },
+        {
+          "line": 960,
+          "column": 29,
+          "match": "DC",
+          "excerpt": "<u>Climbing Up or Down</u>: DC 12 STR (athletics) fail = no progress.",
+          "dcValue": 12
+        },
+        {
+          "line": 966,
+          "column": 122,
+          "match": "DC",
+          "excerpt": "The Engine shifts, anyone on it must make a DC 10 DEX save or fall.",
+          "dcValue": 10
+        },
+        {
+          "line": 1022,
+          "column": 139,
+          "match": "DC",
+          "excerpt": "Creatures need to make a DC 20 INT check to get out.",
+          "dcValue": 20
+        }
+      ]
+    },
+    {
+      "original": "Ranger",
+      "translation": "Рейнджер",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 38,
+          "column": 16,
+          "match": "Ranger",
+          "excerpt": "<a href=\" >New Ranger and Warlock Options</a> <br>"
+        }
+      ]
+    },
+    {
+      "original": "Sorcerer",
+      "translation": "Чародей",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 377,
+          "column": 222,
+          "match": "sorcerer",
+          "excerpt": "…the group finding a teleportation circle in each settlement. A wizard/bard/sorcerer can study it for a minute and memorize the sequence (see the teleportation…"
+        }
+      ]
+    },
+    {
+      "original": "Spellcasting",
+      "translation": "Сотворение заклинаний",
+      "context": "только как игромеханический термин в описании особенностей классов",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 597,
+          "column": 330,
+          "match": "spellcasting",
+          "excerpt": "…ve himself a boost. Seeing how he will likely transform himself into a non-spellcasting ooze quickly into the fight, I recommend having him cast buff spells using…"
+        }
+      ]
+    },
+    {
+      "original": "force damage",
+      "translation": "силовой урон",
+      "context": "вид урона",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 667,
+          "column": 155,
+          "match": "force damage",
+          "excerpt": "…these secret doors without the password will probably disintegrate you: 55 force damage, save for half.<br>"
+        }
+      ]
+    },
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 472,
+          "column": 44,
+          "match": "traits",
+          "excerpt": "This place is gigantic. It has some unique traits:<br>"
+        }
+      ]
+    },
+    {
+      "original": "Zhentarim",
+      "translation": "Зентарим",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 109,
+          "column": 56,
+          "match": "Zhentarim",
+          "excerpt": "<li><u>Davra Jassur</u>: She's on page 129. Davra is a Zhentarim agent who has a small role in this adventure. She has goggles of night and…"
+        },
+        {
+          "line": 637,
+          "column": 327,
+          "match": "Zhentarim",
+          "excerpt": "…he demon lords. To get to Gravenhollow, the group will need to meet with a Zhentarim agent in Mantol-Derith.<br>"
+        },
+        {
+          "line": 643,
+          "column": 101,
+          "match": "Zhentarim",
+          "excerpt": "…nor wants the group to enlist the aid of as many factions as possible. The Zhentarim are needed, because their agent in Mantol-Derrith can get the group to Gra…"
+        },
+        {
+          "line": 649,
+          "column": 6,
+          "match": "Zhentarim",
+          "excerpt": "<li>(Zhentarim) <u>Davra Jassur</u>: She is evil and values order and ambition. She wants…"
+        },
+        {
+          "line": 663,
+          "column": 193,
+          "match": "Zhentarim",
+          "excerpt": "…a tunnel in a cave (page 133) that is an underdark trade route used by the Zhentarim. The journey through the Underdark to Mantol-Derith is 200 miles!<br>"
+        },
+        {
+          "line": 665,
+          "column": 171,
+          "match": "Zhentarim",
+          "excerpt": "…oll down, I did 8 sample travel days). At the end of the long journey, the Zhentarim guides lead the group to a secret door that leads to 1a in Mantol-Derrith…"
+        },
+        {
+          "line": 683,
+          "column": 331,
+          "match": "Zhentarim",
+          "excerpt": "…are planning to kill both of them. And there's a crazy drow provoking the Zhentarim into conflict. <br>"
+        },
+        {
+          "line": 714,
+          "column": 99,
+          "match": "Zhentarim",
+          "excerpt": "…line Problem: Loud Argument (does not attract monsters)</i>: Nero Kalvane (Zhentarim) claims that the giant lizard mount of Griswalla (Emerald Enclave) ate a p…"
+        },
+        {
+          "line": 726,
+          "column": 31,
+          "match": "Zhentarim",
+          "excerpt": "<u>Day 7</u>: Saliyra Dalnor (Zhentarim) confides in a hero that she thinks Ghazrim, the agent in Mantol-Derith, h…"
+        }
+      ]
+    },
+    {
+      "original": "Darkvision",
+      "translation": "Темнозрение",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 166,
+          "column": 20,
+          "match": "darkvision",
+          "excerpt": "<li>Immune poison, darkvision 120, climb 30</li>"
+        },
+        {
+          "line": 511,
+          "column": 5,
+          "match": "Darkvision",
+          "excerpt": "<li>Darkvision 120 feet</li>"
+        }
+      ]
+    },
+    {
+      "original": "stat block",
+      "translation": "блок параметров",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 51,
+          "column": 54,
+          "match": "stat blocks",
+          "excerpt": "<a href=\" >Bookrat's Session Recaps - Lots of useful stat blocks</a><br>"
+        },
+        {
+          "line": 505,
+          "column": 143,
+          "match": "stat block",
+          "excerpt": "…ant mushrooms that have a wood-like quality to them). I'm going to put the stat block right here because the book basically gives you a recipe to make them and…"
+        },
+        {
+          "line": 710,
+          "column": 129,
+          "match": "stat blocks",
+          "excerpt": "…the \"off\" days so we can flesh these NPCs out and make them more than just stat blocks. The NPC names are listed back in the faction entries in chapter 8.<br>"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast",
+      "translation": "Побережье Мечей",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 28,
+          "column": 23,
+          "match": "Sword Coast",
+          "excerpt": "<a href=\" >Map of the Sword Coast, High Resolution</a><br>"
+        },
+        {
+          "line": 52,
+          "column": 12,
+          "match": "Sword Coast",
+          "excerpt": "<a href=\" >Sword Coast Junkie Session Recaps </a><br>"
+        }
+      ]
+    },
+    {
+      "original": "dwarf",
+      "translation": "дварф",
+      "context": "",
+      "notes": "Женская форма «дварфийка», прилагательное «дварфийский».",
+      "occurrences": [
+        {
+          "line": 81,
+          "column": 74,
+          "match": "dwarves",
+          "excerpt": "<li>The group either seeks out or is summoned to Gauntlgrym, home of the dwarves.</li>"
+        },
+        {
+          "line": 169,
+          "column": 24,
+          "match": "Dwarf",
+          "excerpt": "<u>Eldeth Feldrun</u> (Dwarf, Scout stats MM 349) AC 12 HP 16 +4/+4 5(d6+2)<br>"
+        },
+        {
+          "line": 184,
+          "column": 52,
+          "match": "dwarves",
+          "excerpt": "<li>A bully. Hates Eldeth. Fled from a battle with dwarves and thinks his god, Gruumsh, is punishing him.</li>"
+        },
+        {
+          "line": 292,
+          "column": 83,
+          "match": "dwarf",
+          "excerpt": "…So You Know</u>: Once the heroes escape the Underdark, they meet with the dwarf king of Gauntgrym. He's worried about the demon lords running around. He a…"
+        },
+        {
+          "line": 647,
+          "column": 162,
+          "match": "dwarf",
+          "excerpt": "…stern and stubborn. She can give the heroes giant lizard mounts and 3 NPC dwarf scouts.</li>"
+        },
+        {
+          "line": 841,
+          "column": 245,
+          "match": "dwarves",
+          "excerpt": "…e searching for a purple worm egg as a gift for their matron) and 4 shield dwarves (prospectors from Mithril Hall). <br>"
+        }
+      ]
+    }
+  ]
+}

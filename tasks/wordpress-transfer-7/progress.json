@@ -10655,107 +10655,13 @@
     "addedExternalUrls": 1
   },
   "WP-480": {
-    "state": "blocked",
-    "title": "Как сделать подземелье интересным",
-    "sourceUrl": "https://yevgenmokeyev.wixsite.com/rpgdesign/post/%D1%81%D1%82%D0%B2%D0%BE%D1%80%D1%8E%D1%94%D0%BC%D0%BE-%D1%86%D1%96%D0%BA%D0%B0%D0%B2%D0%B5-%D0%BF%D1%96%D0%B4%D0%B7%D0%B5%D0%BC%D0%B5%D0%BB%D0%BB%D1%8F",
-    "reason": "Не восстановлены обязательные иллюстрации № 6, 7. Проверено файлов 7 из 9. Обе схемы под заголовком о петлях обязательны. PNG из истории для № 6 и 7 пусты, соседний 070322_1352_8.jpg изображает кубик Рубика и в статью не входит. Повторная загрузка не удалась (DNS, ENOTFOUND). Полный перевод с украинского сохранён в work/WP-480/edited.mdx. Пустые PNG не использованы.",
-    "missingImages": 2,
-    "media": [
-      {
-        "order": 1,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_1.jpg",
-        "position": "Искатели приключений сражаются с чудовищем",
-        "note": "Локальная копия проверена. git:6a0bd95bf772d5989ef5bfccd1bf1b74d56ad520.",
-        "sha256": "4fd3ea8e0a88ae057c2cc2ed062287eb67ef134fc5024291ef3a1dd3e4c6ea9c",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-1.jpeg",
-        "missing": false
-      },
-      {
-        "order": 2,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_2.jpg",
-        "position": "План пещер",
-        "note": "Локальная копия проверена. git:64e4e55725e70f55603920fc8c4a7f26c45fd216.",
-        "sha256": "802182704fae15ffcb512d11de46e41a10f92711d7ecddc012e8c0ad28e9b52a",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-2.jpeg",
-        "missing": false
-      },
-      {
-        "order": 3,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_3-scaled.jpg",
-        "position": "Зелёный лабиринт",
-        "note": "Локальная копия проверена. git:39347cc55a311f0bb88962ce35b066cc80b6765c.",
-        "sha256": "d06a0b554f1be3656a45c30414851dab9c60996f7a6b99986b4aec75eff4c30e",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-3.jpeg",
-        "missing": false
-      },
-      {
-        "order": 4,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_4.jpg",
-        "position": "Руины замка",
-        "note": "Локальная копия проверена. git:b880ce8dc1abc70114a04673e3e108248548075c.",
-        "sha256": "0460ed67bdec183e29a5369aa7b952f6d0ded33e7d8a765fe2ddb96bed423cc3",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-4.jpeg",
-        "missing": false
-      },
-      {
-        "order": 5,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_5.jpg",
-        "position": "Простой план подземелья",
-        "note": "Локальная копия проверена. git:5b47cceff903f8de3153d0d3390539c7ff83ac2f.",
-        "sha256": "9408b3e1d033187c70dbede73c09ee248c7221c8b203377483619b194fb328e3",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-5.jpeg",
-        "missing": false
-      },
-      {
-        "order": 6,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_6.png",
-        "position": "Первая схема в сравнении маршрутов по комнатам",
-        "note": "В истории файл 070322_1352_6.png размера 283 × 324 однороден и не содержит рисунка. Рабочую копию схемы получить не удалось.",
-        "attempts": [
-          {
-            "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_6.png",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      },
-      {
-        "order": 7,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_7.png",
-        "position": "Вторая схема в сравнении маршрутов по комнатам",
-        "note": "В истории файл 070322_1352_7.png размера 283 × 336 однороден и не содержит рисунка. Рабочую копию схемы получить не удалось.",
-        "attempts": [
-          {
-            "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_7.png",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      },
-      {
-        "order": 8,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_9.jpg",
-        "position": "Дверной проём",
-        "note": "Локальная копия проверена. git:684dc21a29137c34aad71280171ab3f05d89541e.",
-        "sha256": "ad7138dca5f98d1ee84b1e9f5be7fd680a7bca1abd0803e36944c5018c82ec60",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-8.jpeg",
-        "missing": false
-      },
-      {
-        "order": 9,
-        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_10.jpg",
-        "position": "Сопоставление риска и награды",
-        "note": "Локальная копия проверена. git:34684ee53f6c6f371e751299e38e0f3c34cf1611.",
-        "sha256": "fdeda5bcc1b7264404911107ac2157af250866d12f0c69ddb8a34a70a918c2f7",
-        "workFile": "tasks/wordpress-transfer-7/work/WP-480/img-9.jpeg",
-        "missing": false
-      }
-    ],
-    "work": "tasks/wordpress-transfer-7/work/WP-480",
-    "rechecked": true,
+    "state": "done",
+    "kind": "translation",
+    "title": "Как создать интересное подземелье",
     "author": "Євген Мокеєв",
     "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
-    "translationFile": "tasks/wordpress-transfer-7/work/WP-480/edited.mdx",
+    "sourceUrl": "https://www.rpgdesign.net/post/%D1%81%D1%82%D0%B2%D0%BE%D1%80%D1%8E%D1%94%D0%BC%D0%BE-%D1%86%D1%96%D0%BA%D0%B0%D0%B2%D0%B5-%D0%BF%D1%96%D0%B4%D0%B7%D0%B5%D0%BC%D0%B5%D0%BB%D0%BB%D1%8F",
+    "originalTitle": "Підземелля: створюємо цікавий ігровий досвід",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2022/07/03/%d0%ba%d1%80%d0%be%d1%81%d1%81%d0%bf%d0%be%d1%81%d1%82-%d1%81%d1%82%d0%b2%d0%be%d1%80%d1%8e%d1%94%d0%bc%d0%be-%d1%86%d1%96%d0%ba%d0%b0%d0%b2%d0%b5-%d0%bf%d1%96%d0%b4%d0%b7%d0%b5%d0%bc%d0%b5%d0%bb/",
@@ -10775,16 +10681,178 @@
         "featured": "",
         "images": 9,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
+    "description": "ПЕРЕВОД - Как петли, тайные двери и дополнительные входы меняют игру и почему в храме под охраной виверн стоит дать героям несколько маршрутов.",
+    "tags": [
+      "Перевод",
+      "Євген Мокеєв",
+      "D&D 5e",
+      "Проектирование подземелий",
+      "Подземелье",
+      "Исследование",
+      "Решения игроков",
+      "Структура приключений"
+    ],
+    "review": {
+      "source": "Репост сопоставлен с публикацией Євгена Мокеєва на RPG Design. Адрес Wix ведёт на новый домен автора.",
+      "language": "Полный перевод с украинского по архиву и авторской странице.",
+      "fidelity": "Все примеры и варианты выбора сохранены.",
+      "proofreading": "Проверены списки и обращения к читателю.",
+      "recheck": "Сверены девять назначений, действия виверн и туннели сороконожек.",
+      "format": "Сохранены все восемь авторских иллюстраций. Схема петель одна. Две следующие вставки WordPress — чисто белые PNG 283 × 324 и 283 × 336. В авторском тексте их нет. Возвращён кубик Рубика к разделу об интерактивности.",
+      "media": "Перенесено и проверено иллюстраций — 8. Обложка ~assets/covers/designing-an-interesting-dungeon.jpg. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, cover, authorUrl, tags.",
+      "tags": "8 по справочнику с авторским тегом «Євген Мокеєв».",
+      "links": "Сверено адресов по реестрам — 7. Изменены external-links.md, translated-articles.md. Указаны предыдущая статья автора и перевод цикла Джастина Александера.",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_1.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-1.jpg",
+        "sha256": "4fd3ea8e0a88ae057c2cc2ed062287eb67ef134fc5024291ef3a1dd3e4c6ea9c",
+        "note": "Герои вступают в бой с красным драконом. Визуально проверено по авторской публикации.",
+        "origin": "git:6a0bd95bf772d5989ef5bfccd1bf1b74d56ad520",
+        "alt": "Герои вступают в бой с красным драконом",
+        "authorUrl": "https://static.wixstatic.com/media/94d2de_d6cfea2caf4c43c8a0a2346f182e901f~mv2.jpeg/v1/fill/w_740,h_511,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/94d2de_d6cfea2caf4c43c8a0a2346f182e901f~mv2.jpeg"
+      },
+      {
+        "order": 2,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_2.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-2.jpg",
+        "sha256": "802182704fae15ffcb512d11de46e41a10f92711d7ecddc012e8c0ad28e9b52a",
+        "note": "Извилистые коридоры связывают пещеры с залами подземелья. Визуально проверено по авторской публикации.",
+        "origin": "git:64e4e55725e70f55603920fc8c4a7f26c45fd216",
+        "alt": "Извилистые коридоры связывают пещеры с залами подземелья",
+        "authorUrl": "https://static.wixstatic.com/media/94d2de_6c618a563e7e4b0eadfd859a84b251a9~mv2.jpeg/v1/fill/w_350,h_252,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/94d2de_6c618a563e7e4b0eadfd859a84b251a9~mv2.jpeg"
+      },
+      {
+        "order": 3,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_3-scaled.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-3.jpg",
+        "sha256": "d06a0b554f1be3656a45c30414851dab9c60996f7a6b99986b4aec75eff4c30e",
+        "note": "Лабиринт из живой изгороди. Визуально проверено по авторской публикации.",
+        "origin": "git:39347cc55a311f0bb88962ce35b066cc80b6765c",
+        "alt": "Лабиринт из живой изгороди",
+        "authorUrl": "https://static.wixstatic.com/media/nsplsh_8cb9a13060b248809cf35a946bfb3456~mv2.jpg/v1/fill/w_350,h_197,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsplsh_8cb9a13060b248809cf35a946bfb3456~mv2.jpg"
+      },
+      {
+        "order": 4,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_4.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-4.jpg",
+        "sha256": "0460ed67bdec183e29a5369aa7b952f6d0ded33e7d8a765fe2ddb96bed423cc3",
+        "note": "Разрушенные стены замка на холме. Визуально проверено по авторской публикации.",
+        "origin": "git:b880ce8dc1abc70114a04673e3e108248548075c",
+        "alt": "Разрушенные стены замка на холме",
+        "authorUrl": "https://static.wixstatic.com/media/nsplsh_2d2d6b54543256756d5977~mv2_d_4288_2848_s_4_2.jpg/v1/fill/w_350,h_232,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsplsh_2d2d6b54543256756d5977~mv2_d_4288_2848_s_4_2.jpg"
+      },
+      {
+        "order": 5,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_5.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-5.jpg",
+        "sha256": "9408b3e1d033187c70dbede73c09ee248c7221c8b203377483619b194fb328e3",
+        "note": "План подземелья с кольцевыми маршрутами между комнатами. Визуально проверено по авторской публикации.",
+        "origin": "git:5b47cceff903f8de3153d0d3390539c7ff83ac2f",
+        "alt": "План подземелья с кольцевыми маршрутами между комнатами",
+        "authorUrl": "https://static.wixstatic.com/media/94d2de_7309b5d51c344a5cbc83a31c0e8863eb~mv2.jpeg/v1/fill/w_350,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/94d2de_7309b5d51c344a5cbc83a31c0e8863eb~mv2.jpeg"
+      },
+      {
+        "order": 6,
+        "url": "https://static.wixstatic.com/media/nsplsh_6c62715a5565664d4c7651~mv2_d_5084_3456_s_4_2.jpg/v1/fill/w_350,h_238,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsplsh_6c62715a5565664d4c7651~mv2_d_5084_3456_s_4_2.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-6.jpg",
+        "sha256": "3647667ed7a3805d7985bfeade61fac2f49e51fc431b1f8fa1e9e940a91a37cc",
+        "note": "Кубик Рубика как пример головоломки. Визуально проверено по авторской публикации.",
+        "origin": "git:cd6a84710bcf30342806612b468c1472b7b9513d",
+        "alt": "Кубик Рубика как пример головоломки",
+        "authorUrl": "https://static.wixstatic.com/media/nsplsh_6c62715a5565664d4c7651~mv2_d_5084_3456_s_4_2.jpg/v1/fill/w_350,h_238,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsplsh_6c62715a5565664d4c7651~mv2_d_5084_3456_s_4_2.jpg"
+      },
+      {
+        "order": 7,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_9.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-7.jpg",
+        "sha256": "ad7138dca5f98d1ee84b1e9f5be7fd680a7bca1abd0803e36944c5018c82ec60",
+        "note": "Вход в каменном своде. Визуально проверено по авторской публикации.",
+        "origin": "git:684dc21a29137c34aad71280171ab3f05d89541e",
+        "alt": "Вход в каменном своде",
+        "authorUrl": "https://static.wixstatic.com/media/nsplsh_51334a634c744543547445~mv2_d_5856_4016_s_4_2.jpg/v1/fill/w_350,h_240,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsplsh_51334a634c744543547445~mv2_d_5856_4016_s_4_2.jpg"
+      },
+      {
+        "order": 8,
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_10.jpg",
+        "file": "public/images/designing-an-interesting-dungeon-8.jpg",
+        "sha256": "fdeda5bcc1b7264404911107ac2157af250866d12f0c69ddb8a34a70a918c2f7",
+        "note": "Сравнение двух вариантов по величине риска и награды. Визуально проверено по авторской публикации.",
+        "origin": "git:34684ee53f6c6f371e751299e38e0f3c34cf1611",
+        "alt": "Сравнение двух вариантов по величине риска и награды",
+        "authorUrl": "https://static.wixstatic.com/media/94d2de_704254ac02f541a2a9db7e779d78b42d~mv2.jpeg/v1/fill/w_350,h_233,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/94d2de_704254ac02f541a2a9db7e779d78b42d~mv2.jpeg"
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/designing-an-interesting-dungeon.mdx",
+    "date": "2026-12-21T19:52:23+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как создать интересное подземелье",
+      "description": "ПЕРЕВОД - Как петли, тайные двери и дополнительные входы меняют игру и почему в храме под охраной виверн стоит дать героям несколько маршрутов.",
+      "date": "2026-12-21T19:52:23+02:00",
+      "author": "Євген Мокеєв",
+      "sourceUrl": "https://www.rpgdesign.net/post/%D1%81%D1%82%D0%B2%D0%BE%D1%80%D1%8E%D1%94%D0%BC%D0%BE-%D1%86%D1%96%D0%BA%D0%B0%D0%B2%D0%B5-%D0%BF%D1%96%D0%B4%D0%B7%D0%B5%D0%BC%D0%B5%D0%BB%D0%BB%D1%8F",
+      "translator": "Codex по инструкциям Антона \"Palant\" Палихова",
+      "cover": "~assets/covers/designing-an-interesting-dungeon.jpg",
+      "authorUrl": "https://www.rpgdesign.net/",
+      "tags": [
+        "Перевод",
+        "Євген Мокеєв",
+        "D&D 5e",
+        "Проектирование подземелий",
+        "Подземелье",
+        "Исследование",
+        "Решения игроков",
+        "Структура приключений"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Новый перевод",
+    "category": "translations",
+    "independentReview": "С украинским текстом сверены все 11 разделов, девять назначений подземелья, четыре примера тайных проходов, три ситуации выбора и обе переделки храма. Проверены развилка с голосами и запахом серы, провал Скрытности под окнами и необходимость одолеть обитателей туннелей. Написание Вотердипа соответствует словарю, Подгорье и Санблайт — другим статьям проекта. Сохранены имя автора и заключительный анонс. Проверка иллюстраций ведётся отдельно.",
+    "addedExternalUrls": 1,
+    "localFiles": [],
     "attachments": [],
+    "sha256": "221df1dc6df28c67e746517545454dcf2efb34519704e41947a480985178a69c",
     "imageCounts": {
-      "found": 7,
-      "transferred": 0,
-      "excluded": 0,
-      "unresolved": 2
-    }
+      "found": 8,
+      "transferred": 8,
+      "excluded": 2,
+      "unresolved": 0
+    },
+    "excludedImages": 2,
+    "excludedMedia": [
+      {
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_6.png",
+        "order": 6,
+        "note": "Белая вставка репоста. В авторском разделе о петлях только один план, он сохранён."
+      },
+      {
+        "url": "https://cyborgsandmages.wordpress.com/wp-content/uploads/2022/07/070322_1352_7.png",
+        "order": 7,
+        "note": "Белая вставка репоста. В авторском разделе о петлях только один план, он сохранён."
+      }
+    ]
   },
   "WP-481": {
     "state": "done",
@@ -12873,28 +12941,13 @@
     }
   },
   "WP-506": {
-    "state": "blocked",
+    "state": "done",
+    "kind": "translation",
     "title": "Почему из D&D исчезли ассасины, а воров переименовали",
-    "sourceUrl": "https://cyborgsandmages.wordpress.com/2019/05/28/pochemu-avtory-dungeon-dragons-izbavilis-ot-assas/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1. Проверено файлов 0 из 1. Внутри сцены предательства Бенедикта есть отдельная иллюстрация. Содержимое недоступно. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 1,
-    "media": [
-      {
-        "order": 1,
-        "url": "https://sun1-85.userapi.com/c848632/v848632690/1976a8/REKGnPjmzfI.jpg",
-        "position": "Между представлением Бенедикта и описанием финальной битвы",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Место в статье установлено по соседним абзацам. Служебное назначение не подтверждено.",
-        "attempts": [
-          {
-            "url": "https://sun1-85.userapi.com/c848632/v848632690/1976a8/REKGnPjmzfI.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
-      }
-    ],
-    "work": "tasks/wordpress-transfer-7/work/WP-506",
-    "rechecked": true,
+    "author": "David Hartlage",
+    "translator": "Имя переводчика в архиве не указано",
+    "sourceUrl": "https://dmdavid.com/tag/why-dungeon-dragons-dropped-assassins-and-renamed-thieves",
+    "originalTitle": "Why Dungeon & Dragons Dropped Assassins and Renamed Thieves",
     "archive": [
       {
         "url": "https://cyborgsandmages.wordpress.com/2019/05/28/pochemu-avtory-dungeon-dragons-izbavilis-ot-assas/",
@@ -12909,40 +12962,103 @@
         "featured": null,
         "images": 1,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
-    "attachments": [],
-    "imageCounts": {
-      "found": 0,
-      "transferred": 0,
-      "excluded": 0,
-      "unresolved": 1
-    }
-  },
-  "WP-507": {
-    "state": "blocked",
-    "title": "Как менялось описание происхождения полуорков в D&D",
-    "sourceUrl": "https://adventurersleague.wordpress.com/2019/03/25/%d0%ba%d0%b0%d0%ba-dd-%d0%b8%d0%b7%d0%b1%d0%b0%d0%b2%d0%b8%d0%bb%d0%be-%d0%bf%d0%be%d0%bb%d1%83%d0%be%d1%80%d0%ba%d0%be%d0%b2-%d0%be%d1%82-%d1%82%d1%80%d0%b5%d0%b2%d0%be%d0%b6%d0%bd%d1%8b%d1%85/",
-    "reason": "Не восстановлены обязательные иллюстрации № 1. Проверено файлов 0 из 1. Иллюстрация разделяет вводный тезис о полуорках и описание правил первой редакции. Подтверждённой копии нет. Повторная загрузка не удалась (DNS, ENOTFOUND).",
-    "missingImages": 1,
+    "description": "ПЕРЕВОД - Как предательство за игровым столом портит кампанию и почему во второй редакции AD&D разработчики пересмотрели список классов.",
+    "tags": [
+      "Перевод",
+      "David Hartlage",
+      "AD&D и BECMI",
+      "История НРИ",
+      "История классов",
+      "Классы",
+      "Отыгрыш",
+      "Решения игроков"
+    ],
+    "review": {
+      "source": "Архивный перевод сверен с публикацией на DMDavid. Иллюстрация восстановлена по авторской странице. Персональная подпись переводчика отсутствует.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "Сохранены история Бенедикта и свидетельства Гайгэкса, Кука и Винтера.",
+      "proofreading": "Уточнены предостережение о конфликтах и роль мировоззрения.",
+      "recheck": "Различены группа классов во второй редакции и класс плута в третьей.",
+      "format": "Цитаты, фотография и подпись к ней, две ссылки для дальнейшего чтения.",
+      "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "8 по справочнику с авторским тегом «David Hartlage».",
+      "links": "Сверено адресов по реестрам — 15. Изменены src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx, external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
     "media": [
       {
         "order": 1,
-        "url": "https://pp.userapi.com/c855016/v855016524/cc44/dyjIVo67XzE.jpg",
-        "position": "Перед разбором ограничений по уровням для полуорков",
-        "note": "Файл не получен по архивной ссылке, совпадений в кеше и истории проекта нет. Место в статье установлено по соседним абзацам. Служебное назначение не подтверждено.",
-        "attempts": [
-          {
-            "url": "https://pp.userapi.com/c855016/v855016524/cc44/dyjIVo67XzE.jpg",
-            "error": "ENOTFOUND"
-          }
-        ],
-        "missing": true
+        "url": "https://sun1-85.userapi.com/c848632/v848632690/1976a8/REKGnPjmzfI.jpg",
+        "file": "public/images/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves-1.webp",
+        "sha256": "2b35c8566481ed201074641bf9dc966bf1b18e2adfef219a2d30b6cedf16222a",
+        "note": "Участники Gen Con в костюмах дроу на фоне гигантской паучихи Лолс. Визуально проверено по авторской публикации.",
+        "origin": "https://i0.wp.com/dmdavid.com/wp-content/uploads/2014/02/Lloth_and_Drow_at_Gen_Con.jpg",
+        "alt": "Участники Gen Con в костюмах дроу на фоне гигантской паучихи Лолс"
       }
     ],
-    "work": "tasks/wordpress-transfer-7/work/WP-507",
-    "rechecked": true,
+    "missingImages": 0,
+    "article": "src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx",
+    "date": "2026-12-21T19:57:29+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Почему из D&D исчезли ассасины, а воров переименовали",
+      "description": "ПЕРЕВОД - Как предательство за игровым столом портит кампанию и почему во второй редакции AD&D разработчики пересмотрели список классов.",
+      "date": "2026-12-21T19:57:29+02:00",
+      "author": "David Hartlage",
+      "sourceUrl": "https://dmdavid.com/tag/why-dungeon-dragons-dropped-assassins-and-renamed-thieves",
+      "translator": "Имя переводчика в архиве не указано",
+      "authorUrl": "https://dmdavid.com/tag/author/admin/",
+      "tags": [
+        "Перевод",
+        "David Hartlage",
+        "AD&D и BECMI",
+        "История НРИ",
+        "История классов",
+        "Классы",
+        "Отыгрыш",
+        "Решения игроков"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 1,
+    "changedFiles": [
+      "src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Сверены английская статья Дэвида Хартлейджа от 21 мая 2019 года и русский репост, включая цитаты Гайгэкса, Винтера и Кука, 1974 и 1985 годы, № 118 Dragon. Уточнены свободное участие в Encounters и условность штрафов за нарушение мировоззрения. Сохранены различия между группой классов второй редакции и названием класса третьей. Восстановлены подпись к фотографии Gen Con и две авторские ссылки. Удалены партнёрские параметры, вычитаны согласование и границы прямой речи.",
+    "addedExternalUrls": 6,
+    "localFiles": [],
+    "attachments": [],
+    "sha256": "f529db45b971439c2c2e6f1f45a19bea25376e9b85a36bc93b9cb65e5f2579fc",
+    "imageCounts": {
+      "found": 1,
+      "transferred": 1,
+      "excluded": 0,
+      "unresolved": 0
+    }
+  },
+  "WP-507": {
+    "state": "done",
+    "kind": "translation",
+    "title": "Как в D&D менялось объяснение происхождения полуорков",
+    "author": "David Hartlage",
+    "translator": "Dungeons and Suffering",
+    "sourceUrl": "https://dmdavid.com/tag/how-dd-shed-the-troubling-implications-of-half-orcs",
+    "originalTitle": "How D&D Shed the Troubling Implications of Half-Orcs",
     "archive": [
       {
         "url": "https://adventurersleague.wordpress.com/2019/03/25/%d0%ba%d0%b0%d0%ba-dd-%d0%b8%d0%b7%d0%b1%d0%b0%d0%b2%d0%b8%d0%bb%d0%be-%d0%bf%d0%be%d0%bb%d1%83%d0%be%d1%80%d0%ba%d0%be%d0%b2-%d0%be%d1%82-%d1%82%d1%80%d0%b5%d0%b2%d0%be%d0%b6%d0%bd%d1%8b%d1%85/",
@@ -12959,15 +13075,90 @@
         "featured": "",
         "images": 1,
         "tables": [],
-        "result": "Основной текст проверен. Сохранён в рабочей папке."
+        "result": "Проверена и перенесена основная запись."
       }
     ],
+    "description": "ПЕРЕВОД - От первого появления полуорков в «Книге игрока» до общин Теска и Чессенты. Как авторы разных редакций D&D пересматривали представления об орках и их детях.",
+    "tags": [
+      "Перевод",
+      "David Hartlage",
+      "Расы",
+      "История НРИ",
+      "Предыстории персонажей",
+      "Миростроение",
+      "Создание персонажа"
+    ],
+    "review": {
+      "source": "Архивный перевод сверен с публикацией на DMDavid. Иллюстрация восстановлена по авторской странице. Сохранена ссылка на перевод сообщества.",
+      "language": "Редактура русского перевода по английскому оригиналу.",
+      "fidelity": "В заключении восстановлена пара из человека и орка. Сохранены оговорки о версиях происхождения.",
+      "proofreading": "Проверены названия фракции и должности в Сигиле, реплики автора и цитаты.",
+      "recheck": "Сверены 1978 год и различия между редакциями, в том числе версия четвёртой редакции.",
+      "format": "Иллюстрация после упоминания AD&D. Отделено примечание переводчика об Алисии Мастерс.",
+      "media": "Перенесено и проверено иллюстраций — 1. Отдельных приложений не выявлено.",
+      "metadata": "translations · title, description, date, author, sourceUrl, translator, authorUrl, tags.",
+      "tags": "7 по справочнику с авторским тегом «David Hartlage».",
+      "links": "Сверено адресов по реестрам — 6. Изменены external-links.md, translated-articles.md. ",
+      "technical": "Пройдены terms, validate, preview, apply, check. Без предупреждений."
+    },
+    "media": [
+      {
+        "order": 1,
+        "url": "https://pp.userapi.com/c855016/v855016524/cc44/dyjIVo67XzE.jpg",
+        "file": "public/images/dmdavid-how-dd-shed-the-troubling-implications-of-half-orcs-1.webp",
+        "sha256": "09568d93f2e3d9c550f4a2dd2beb0af937ffeee897f8869b3882f088b624cdeb",
+        "note": "Две миниатюры полуорков с мечом и боевым молотом. Визуально проверено по авторской публикации.",
+        "origin": "https://i0.wp.com/dmdavid.com/wp-content/uploads/2019/03/half-orcs.jpg?resize=300%2C266&ssl=1",
+        "alt": "Две миниатюры полуорков с мечом и боевым молотом"
+      }
+    ],
+    "missingImages": 0,
+    "article": "src/content/posts/translations/dmdavid-how-dd-shed-the-troubling-implications-of-half-orcs.mdx",
+    "date": "2026-12-21T19:57:39+02:00",
+    "checks": {
+      "terms": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true
+    },
+    "attributes": {
+      "title": "Как в D&D менялось объяснение происхождения полуорков",
+      "description": "ПЕРЕВОД - От первого появления полуорков в «Книге игрока» до общин Теска и Чессенты. Как авторы разных редакций D&D пересматривали представления об орках и их детях.",
+      "date": "2026-12-21T19:57:39+02:00",
+      "author": "David Hartlage",
+      "sourceUrl": "https://dmdavid.com/tag/how-dd-shed-the-troubling-implications-of-half-orcs",
+      "translator": "Dungeons and Suffering",
+      "authorUrl": "https://dmdavid.com/tag/author/admin/",
+      "tags": [
+        "Перевод",
+        "David Hartlage",
+        "Расы",
+        "История НРИ",
+        "Предыстории персонажей",
+        "Миростроение",
+        "Создание персонажа"
+      ]
+    },
+    "updatedBacklinks": [],
+    "internalLinksReplaced": 0,
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "warnings": [],
+    "editorialGroup": "Редактура перевода",
+    "category": "translations",
+    "independentReview": "Сверены абзацы английской статьи от 19 марта 2019 года, включая 1978 год, формулировки о первой и третьей «Книгах игрока», отличие четвёртой редакции и объяснение пятой. Сохранены оговорки о возможном происхождении полуорков, обе цитаты об орках и авторская ирония. В заключении восстановлена пара «человек и орк», в архиве ошибочно было «орк и орк». Пояснение об Алисии Мастерс отделено от авторской речи.",
+    "addedExternalUrls": 2,
+    "localFiles": [],
     "attachments": [],
+    "sha256": "6265c70d6e16e9ac65bd96713e90a0332c0905907c90d30e3b624a0707f3823a",
     "imageCounts": {
-      "found": 0,
-      "transferred": 0,
+      "found": 1,
+      "transferred": 1,
       "excluded": 0,
-      "unresolved": 1
+      "unresolved": 0
     }
   },
   "WP-508": {

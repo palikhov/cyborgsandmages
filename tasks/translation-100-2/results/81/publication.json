@@ -1,0 +1,25 @@
+{
+  "article": "src/content/posts/translations/goblinpunch-what-is-tested.mdx",
+  "canonicalUrl": "https://goblinpunch.blogspot.com/2015/05/what-is-tested.html",
+  "originalTitle": "What Is Tested?",
+  "date": "2026-12-20",
+  "category": "translations",
+  "verifiedAliases": [
+    {
+      "urls": [
+        "https://goblinpunch.blogspot.com/2015/05/what-is-tested.html",
+        "http://goblinpunch.blogspot.com/2015/05/what-is-tested.html"
+      ],
+      "evidence": "В браузере подтверждён переход HTTP → HTTPS, сверены заголовок и начало What Is Tested?."
+    },
+    {
+      "urls": [
+        "http://goblinpunch.blogspot.com/2016/03/1d135-osr-style-challenges.html",
+        "https://goblinpunch.blogspot.com/2016/03/1d135-osr-style-challenges.html"
+      ],
+      "evidence": "Переход HTTP → HTTPS и тождество заголовков подтверждены в манифесте № 82. Адрес 1d135 ведёт к тексту с 124 испытаниями."
+    }
+  ],
+  "excludeExternal": [],
+  "sourceSnapshot": "originals/goblinpunch-what-is-tested/source.json"
+}

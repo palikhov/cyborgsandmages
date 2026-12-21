@@ -89,6 +89,7 @@
 - `Bearded-Devil`
 - `Ben L.`
 - `Ben Robbins`
+- `Beth Ball`
 - `Billiam Bannock`
 - `Bradford C. Walker`
 - `Brandes Stoddard`
@@ -100,6 +101,7 @@
 - `Chris Curran`
 - `Chris Harrison`
 - `Chris Kutalik`
+- `Chris McDowall`
 - `Chris Perkins, Greg Bilsland`
 - `Chris Sampson`
 - `Chris Sniezak`
@@ -126,6 +128,7 @@
 - `Glenn Blacow`
 - `Graham Robert Scott`
 - `Gus L`
+- `Guy Milner`
 - `Harry Menear`
 - `Icebrick1`
 - `Courtney Campbell`
@@ -135,6 +138,7 @@
 - `J.T. Evans`
 - `Jacob Huebsch`
 - `James Haeck`
+- `Jason Morgan`
 - `Dungeons and Suffering`
 - `Paradigm Concepts`
 - `Omer Golan-Joel`
@@ -213,6 +217,7 @@
 - `John Large`
 - `John Laviolette`
 - `Jon Peterson`
+- `Jonathan Ball`
 - `Jonathan Jacobs`
 - `Josh Storey`
 - `Joshua Macy`
@@ -237,6 +242,7 @@
 - `Mark A. Hart`
 - `Mark Kernow`
 - `Martin Ralya`
+- `Dr. Nik`
 - `Matthew Finch`
 - `Melan`
 - `Michael Prescott`
@@ -252,6 +258,7 @@
 - `Orkish Odyssey`
 - `pandaniel`
 - `Patchwork Paladin`
+- `Patrick Benson`
 - `Phenomen`
 - `Phil Vecchione`
 - `Randall Stukey`
@@ -330,6 +337,7 @@
 | `Bearded-Devil` | `Bearded-Devil` |
 | `Ben L.` | `Ben L.` |
 | `Ben Robbins` | `Ben Robbins` |
+| `Beth Ball` | `Beth Ball` |
 | `Billiam Bannock` | `Billiam Bannock` |
 | `Bradford C. Walker` | `Bradford C. Walker` |
 | `Brandes Stoddard` | `Brandes Stoddard` |
@@ -341,9 +349,11 @@
 | `Chris Curran` | `Chris Curran` |
 | `Chris Harrison` | `Chris Harrison` |
 | `Chris Kutalik` | `Chris Kutalik` |
+| `Chris McDowall` | `Chris McDowall` |
 | `Chris Perkins, Greg Bilsland` | `Chris Perkins, Greg Bilsland` |
 | `Chris Sampson` | `Chris Sampson` |
 | `Chris Sniezak` | `Chris Sniezak` |
+| `Christopher Sniezak` | `Chris Sniezak` |
 | `Craig Dedrick` | `Craig Dedrick` |
 | `Connor W.` | `Connor W.` |
 | `Courtney Campbell` | `Courtney Campbell` |
@@ -371,6 +381,7 @@
 | `Glenn Blacow` | `Glenn Blacow` |
 | `Graham Robert Scott` | `Graham Robert Scott` |
 | `Gus L` | `Gus L` |
+| `Guy Milner` | `Guy Milner` |
 | `hackandslash` | `Courtney Campbell` |
 | `hackslashmaster` | `Courtney Campbell` |
 | `Harry Menear` | `Harry Menear` |
@@ -381,6 +392,7 @@
 | `J.T. Evans` | `J.T. Evans` |
 | `Jacob Huebsch` | `Jacob Huebsch` |
 | `James Haeck` | `James Haeck` |
+| `Jason Morgan` | `Jason Morgan` |
 | `Dungeons and Suffering` | `Dungeons and Suffering` |
 | `Paradigm Concepts` | `Paradigm Concepts` |
 | `Omer Golan-Joel` | `Omer Golan-Joel` |
@@ -463,6 +475,7 @@
 | `John Large` | `John Large` |
 | `John Laviolette` | `John Laviolette` |
 | `Jon Peterson` | `Jon Peterson` |
+| `Jonathan Ball` | `Jonathan Ball` |
 | `Jonathan Jacobs` | `Jonathan Jacobs` |
 | `Josh Storey` | `Josh Storey` |
 | `Joshua Macy` | `Joshua Macy` |
@@ -490,6 +503,7 @@
 | `Mark Kernow` | `Mark Kernow` |
 | `Martin Ralya` | `Martin Ralya` |
 | `Martin-TT` | `Martin Ralya` |
+| `Dr. Nik` | `Dr. Nik` |
 | `Matthew Finch` | `Matthew Finch` |
 | `Melan` | `Melan` |
 | `Michael Prescott` | `Michael Prescott` |
@@ -508,6 +522,7 @@
 | `Orkish Odyssey` | `Orkish Odyssey` |
 | `pandaniel` | `pandaniel` |
 | `Patchwork Paladin` | `Patchwork Paladin` |
+| `Patrick Benson` | `Patrick Benson` |
 | `Phenomen` | `Phenomen` |
 | `Phil Vecchione` | `Phil Vecchione` |
 | `Randall Stukey` | `Randall Stukey` |

@@ -1,0 +1,210 @@
+{
+  "canonicalUrl": "https://dumpstatadventures.com/blog/deep-dive-the-owlbear",
+  "title": "Deep Dive - The Owlbear",
+  "terms": [
+    {
+      "original": "Armor Class",
+      "translation": "Класс Защиты",
+      "context": "термин",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 608,
+          "match": "Armor Class",
+          "excerpt": "…/strong></h3><blockquote><p><strong>No. Appearing:</strong> 2-5<br><strong>Armor Class:</strong> 5<br><strong>Move:</strong> 12”<br><strong>Hit Dice: </strong>5<…"
+        },
+        {
+          "line": 12,
+          "column": 73,
+          "match": "Armor Class",
+          "excerpt": "<h3><strong>Basic D&amp;D - Owlbear</strong></h3><blockquote><p><strong>Armor Class: </strong>5<br><strong>Hit Dice: </strong>5<br><strong>Move: </strong>120’…"
+        },
+        {
+          "line": 12,
+          "column": 2746,
+          "match": "Armor Class",
+          "excerpt": "…Frequency: </strong>Rare<br><strong>No. Appearing</strong>: 2-5<br><strong>Armor Class:</strong> 5<br><strong>Move:</strong> 12”<br><strong>Hit Dice:</strong> 5+…"
+        },
+        {
+          "line": 15,
+          "column": 4039,
+          "match": "Armor Class",
+          "excerpt": "…nt: </strong>Neutral<br><strong>No. Appearing: </strong>1 (2-8)<br><strong>Armor Class: </strong>5<br><strong>Movement: </strong>12<strong><br>Hit Dice: </strong…"
+        },
+        {
+          "line": 30,
+          "column": 234,
+          "match": "Armor Class",
+          "excerpt": "…tive: </strong>+1<br><strong>Speed: </strong>30 ft. (6 squares)<br><strong>Armor Class</strong>: 15 (-1 size, +1 Dex, +5 natural), touch 10, flat-footed 14<br><s…"
+        },
+        {
+          "line": 41,
+          "column": 2908,
+          "match": "Armor Class",
+          "excerpt": "…wlbear</strong></h3><blockquote><p>Large monstrosity, unaligned<br><strong>Armor Class </strong>13 (natural armor) <br><strong>Hit Points </strong>59 (7d10 + 21)…"
+        }
+      ]
+    },
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 1991,
+          "match": "AC",
+          "excerpt": "…either, as a White Dragon in this version only has 6 HD. They also have an AC of 5, which is surprisingly decent, especially for a creature that is unab…"
+        },
+        {
+          "line": 38,
+          "column": 1336,
+          "match": "AC",
+          "excerpt": "…g>212; <strong>Bloodied </strong>106; see also stunning screech<br><strong>AC </strong>22; <strong>Fortitude </strong>22, <strong>Reflex </strong>19, <s…"
+        },
+        {
+          "line": 38,
+          "column": 1598,
+          "match": "AC",
+          "excerpt": "…ts </strong>1<br><strong>Claw</strong> (standard; at will) Reach 2; 12 vs. AC; 2d6+5 damage<br><strong>Double Attack </strong>(standard; at will) The ow…"
+        }
+      ]
+    },
+    {
+      "original": "Challenge Rating",
+      "translation": "Показатель Опасности",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 30,
+          "column": 1023,
+          "match": "Challenge Rating",
+          "excerpt": "…<br><strong>Orgnization: </strong>Solitary, pair, or pack (3-8)<br><strong>Challenge Rating:</strong> 4<br><strong>Treasure:</strong> None<br><strong>Alignment:</stro…"
+        },
+        {
+          "line": 44,
+          "column": 2984,
+          "match": "challenge rating",
+          "excerpt": "…they decided to take it away! While the damage is relatively high for its challenge rating, it just isn’t that terrifying. This travesty has yet to be resolved and t…"
+        }
+      ]
+    },
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 1028,
+          "match": "traits",
+          "excerpt": "…ays of augmenting the normal Owlbear and giving it even more, owl and bear traits, this does make a stronger monster but does give it a lot more flavor to i…"
+        }
+      ]
+    },
+    {
+      "original": "Darkvision",
+      "translation": "Темнозрение",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 30,
+          "column": 631,
+          "match": "Darkvision",
+          "excerpt": "…ial Attacks: </strong>Improved Grab<br><strong>Special Qualities: </strong>Darkvision 60 ft., low-light vision, scent<br><strong>Saves:</strong> Fort +9, Ref +5…"
+        },
+        {
+          "line": 41,
+          "column": 3266,
+          "match": "darkvision",
+          "excerpt": "…7 (-2)<br><strong>Skills </strong>Perception +3<br><strong>Senses </strong>darkvision 60 ft., passive Perception 13 <br><strong>Languages </strong>-<br><strong>…"
+        }
+      ]
+    },
+    {
+      "original": "Low-light vision",
+      "translation": "Сумеречное зрение",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 30,
+          "column": 650,
+          "match": "low-light vision",
+          "excerpt": "…ng>Improved Grab<br><strong>Special Qualities: </strong>Darkvision 60 ft., low-light vision, scent<br><strong>Saves:</strong> Fort +9, Ref +5, Will +2<br><strong>Abil…"
+        },
+        {
+          "line": 38,
+          "column": 1223,
+          "match": "low-light vision",
+          "excerpt": "…r><strong>Initiative </strong>+6 / <strong>Senses </strong>Perception +12; low-light vision<br><strong>HP </strong>212; <strong>Bloodied </strong>106; see also stunni…"
+        }
+      ]
+    },
+    {
+      "original": "Morale",
+      "translation": "Боевой дух",
+      "context": "поведение существ в бою",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 336,
+          "match": "Morale",
+          "excerpt": "…Appearing: </strong>1-4<br><strong>Save As: </strong>Fighter 3<br><strong>Morale: </strong>9<br><strong>Treasure Type: </strong>C<br><strong>Alignment: </s…"
+        },
+        {
+          "line": 15,
+          "column": 4420,
+          "match": "Morale",
+          "excerpt": "…Resistance: </strong>Nil<br><strong>Size: </strong>L (8’ tall)<strong><br>Morale: </strong>Steady (11-12) + Special<br><strong>XP Value: </strong>420</p></…"
+        }
+      ]
+    },
+    {
+      "original": "melee weapon attack",
+      "translation": "атака оружием в ближнем бою",
+      "context": "вид атаки",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 41,
+          "column": 3638,
+          "match": "Melee Weapon Attack",
+          "excerpt": "…attacks: one with its beak and one of its claws.<br><strong>Beak. </strong>Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing damage.…"
+        },
+        {
+          "line": 41,
+          "column": 3760,
+          "match": "Melee Weapon Attack",
+          "excerpt": "…e creature. Hit: 10 (1d10 + 5) piercing damage.<br><strong>Claws. </strong>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing damage.</p…"
+        }
+      ]
+    },
+    {
+      "original": "melee weapon",
+      "translation": "оружие ближнего боя",
+      "context": "вид оружия",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 41,
+          "column": 3638,
+          "match": "Melee Weapon",
+          "excerpt": "…attacks: one with its beak and one of its claws.<br><strong>Beak. </strong>Melee Weapon Attack: +7 to hit, reach 5 ft., one creature. Hit: 10 (1d10 + 5) piercing…"
+        },
+        {
+          "line": 41,
+          "column": 3760,
+          "match": "Melee Weapon",
+          "excerpt": "…e creature. Hit: 10 (1d10 + 5) piercing damage.<br><strong>Claws. </strong>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) slashing dam…"
+        }
+      ]
+    }
+  ]
+}

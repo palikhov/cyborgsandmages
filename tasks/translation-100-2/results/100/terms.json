@@ -1,0 +1,417 @@
+{
+  "canonicalUrl": "https://tabletopbuilds.com/complete-guide-to-tools-in-dnd-5e/",
+  "title": "Complete Guide to Tools in DnD 5E",
+  "terms": [
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 73,
+          "column": 117,
+          "match": "AC",
+          "excerpt": "…m this proficiency. You get to apply your proficiency bonus to a vehicle’s AC and saving throws when piloting it, and to checks made to control it in di…"
+        }
+      ]
+    },
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 216,
+          "match": "DC",
+          "excerpt": "…capabilities can only be used while proficient, whereas activities with a DC can be attempted when you have the appropriate tool. Options that are too…"
+        },
+        {
+          "line": 25,
+          "column": 47,
+          "match": "DC",
+          "excerpt": "<p>Besides these options, you can also make a DC 10 check to identify poisons or a DC 15 check for other substances.",
+          "dcValue": 10
+        },
+        {
+          "line": 25,
+          "column": 84,
+          "match": "DC",
+          "excerpt": "…es these options, you can also make a DC 10 check to identify poisons or a DC 15 check for other substances.",
+          "dcValue": 15
+        },
+        {
+          "line": 25,
+          "column": 251,
+          "match": "DC",
+          "excerpt": "A DC 10 check allows you to create a puff of thick smoke.",
+          "dcValue": 10
+        },
+        {
+          "line": 29,
+          "column": 38,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can also make a DC 10 check to detect poison or impurities in a drink.",
+          "dcValue": 10
+        },
+        {
+          "line": 33,
+          "column": 38,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can also make a DC 10 check to identify the writer of nonmagical script or to spot forged text,…",
+          "dcValue": 10
+        },
+        {
+          "line": 33,
+          "column": 124,
+          "match": "DC",
+          "excerpt": "…to identify the writer of nonmagical script or to spot forged text, and a DC 15 check to determine a writer’s mood.",
+          "dcValue": 15
+        },
+        {
+          "line": 36,
+          "column": 154,
+          "match": "DC",
+          "excerpt": "…oor or window with a minute of work and raw materials, which increases the DC to open it by 5. Combine this with <em>arcane lock</em> and you have got y…"
+        },
+        {
+          "line": 37,
+          "column": 38,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can also make a DC 10 check to build a simple wooden structure or a DC 15 check to design a comp…",
+          "dcValue": 10
+        },
+        {
+          "line": 37,
+          "column": 90,
+          "match": "DC",
+          "excerpt": "…s, you can also make a DC 10 check to build a simple wooden structure or a DC 15 check to design a complex one.",
+          "dcValue": 15
+        },
+        {
+          "line": 41,
+          "column": 38,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can also make a DC 15 check to estimate the direction and distance to a landmark.",
+          "dcValue": 15
+        },
+        {
+          "line": 44,
+          "column": 734,
+          "match": "DC",
+          "excerpt": "…nd deep. It can be found with an Intelligence (Investigation) check with a DC equaling an Intelligence check you make using your tool at creation. A lot…"
+        },
+        {
+          "line": 45,
+          "column": 87,
+          "match": "DC",
+          "excerpt": "…this, you can also spot hidden compartments in other people’s shoes with a DC 15 check.",
+          "dcValue": 15
+        },
+        {
+          "line": 49,
+          "column": 64,
+          "match": "DC",
+          "excerpt": "<p>You can also spot poison or other impurities in food with a DC 15 check.",
+          "dcValue": 15
+        },
+        {
+          "line": 53,
+          "column": 63,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can spot disguises used by others with a DC 15 check.",
+          "dcValue": 15
+        },
+        {
+          "line": 53,
+          "column": 103,
+          "match": "DC",
+          "excerpt": "With a DC 20 check you can copy a humanoid’s appearance, which might come up more.",
+          "dcValue": 20
+        },
+        {
+          "line": 56,
+          "column": 413,
+          "match": "DC",
+          "excerpt": "…This fake can be spotted with an Intelligence (Investigation) check with a DC equaling an Intelligence check you make using your tool at creation. Both…"
+        },
+        {
+          "line": 74,
+          "column": 71,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can also navigate rough terrain or waters with a DC 10 check.",
+          "dcValue": 10
+        },
+        {
+          "line": 98,
+          "column": 33,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can make a DC 20 check to determine the effects of a poison, which is a good thing to be ab…",
+          "dcValue": 20
+        },
+        {
+          "line": 99,
+          "column": 172,
+          "match": "DC",
+          "excerpt": "This harvesting takes 1d6 minutes and a DC 20 Intelligence (Nature) check, or a poisoner’s kit check if the character do…",
+          "dcValue": 20
+        },
+        {
+          "line": 102,
+          "column": 65,
+          "match": "DC",
+          "excerpt": "<p>A pseudodragon’s sting attack on a hit has the target make a DC 11 Constitution saving throw.",
+          "dcValue": 11
+        },
+        {
+          "line": 111,
+          "column": 142,
+          "match": "DC",
+          "excerpt": "…traps as part of a short rest. These traps can be found or disabled with a DC equal to the check you make using your tool when the traps are created. Sa…"
+        },
+        {
+          "line": 112,
+          "column": 68,
+          "match": "DC",
+          "excerpt": "<p>Besides this, you can also pick a lock or disable a trap with a DC dependent on the lock and trap. </p>"
+        }
+      ]
+    },
+    {
+      "original": "Cleric",
+      "translation": "Клерик",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 147,
+          "column": 13,
+          "match": "Cleric",
+          "excerpt": "<p>The base Cleric class gains no proficiencies for tools at level one, but the Forge Domain…"
+        },
+        {
+          "line": 175,
+          "column": 6,
+          "match": "Cleric",
+          "excerpt": "<p>A Cleric that has chosen the Peace Domain can use their Emboldening Feature right a…"
+        }
+      ]
+    },
+    {
+      "original": "Spellcasting",
+      "translation": "Сотворение заклинаний",
+      "context": "только как игромеханический термин в описании особенностей классов",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 84,
+          "column": 211,
+          "match": "spellcasting",
+          "excerpt": "…te circumstantial. A Bard has the ability to use a musical instrument as a spellcasting focus, but is not required to be proficient, and neither are they required…"
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 84,
+          "column": 224,
+          "match": "focus",
+          "excerpt": "…tial. A Bard has the ability to use a musical instrument as a spellcasting focus, but is not required to be proficient, and neither are they required to be…"
+        }
+      ]
+    },
+    {
+      "original": "foci",
+      "translation": "фокусы",
+      "context": "D&D, множественное число от focus в значении магического фокуса",
+      "notes": "Литературный вариант — «средоточия».",
+      "occurrences": [
+        {
+          "line": 44,
+          "column": 897,
+          "match": "foci",
+          "excerpt": "…tional than the first one, that is for sure, but you can hide spare arcane foci in your friends’ shoes which is pretty nifty.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 181,
+          "column": 88,
+          "match": "trait",
+          "excerpt": "…ly controversial to add to the list, but all Halflings can use their Lucky trait to improve their average rolls for tool or other ability checks. This one…"
+        }
+      ]
+    },
+    {
+      "original": "Long rest",
+      "translation": "Длительный отдых",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 28,
+          "column": 107,
+          "match": "long rest",
+          "excerpt": "…et from them is the ability to purify water, either 6 gallons as part of a long rest or 1 as part of a short rest. Highly situational stuff, you can probably j…"
+        },
+        {
+          "line": 36,
+          "column": 327,
+          "match": "long rest",
+          "excerpt": "…dy entryway. It also allows you to create a temporary shelter as part of a long rest. It collapses 1d3 days after being assembled, not incredibly useful once y…"
+        },
+        {
+          "line": 44,
+          "column": 128,
+          "match": "long rest",
+          "excerpt": "…o! One allows you to repair up to six of your comrades’ shoes as part of a long rest, allowing them for the next 24 hours to travel up to 10 hours in a day wit…"
+        },
+        {
+          "line": 52,
+          "column": 101,
+          "match": "long rest",
+          "excerpt": "…you get from them is the ability to create disguises, either as part of a long rest or using 10 minutes or 30 minutes for a disguise that changes your appeara…"
+        },
+        {
+          "line": 56,
+          "column": 327,
+          "match": "long rest",
+          "excerpt": "…ery of one page length as part of a short rest, or four pages as part of a long rest. This fake can be spotted with an Intelligence (Investigation) check with…"
+        },
+        {
+          "line": 85,
+          "column": 102,
+          "match": "long rest",
+          "excerpt": "…you get from them is the ability to compose a tune and lyrics as part of a long rest for your instrument. Whether this will ever come up is improbable, but it…"
+        },
+        {
+          "line": 94,
+          "column": 114,
+          "match": "long rest",
+          "excerpt": "…them is the ability to produce a simple work of art as part of a short or long rest. Flavorful, but mechanically it is not strong seeing as you can already pr…"
+        },
+        {
+          "line": 118,
+          "column": 182,
+          "match": "long rest",
+          "excerpt": "…of a short rest, and the other allows you to create an outfit as part of a long rest if you have enough cloth and thread. Neither of the two are very useful, b…"
+        },
+        {
+          "line": 121,
+          "column": 245,
+          "match": "long rest",
+          "excerpt": "…to craft up to five arrows as part of a short rest, or twenty as part of a long rest when you have enough wood on hand to produce them. Arrows are not bolts th…"
+        },
+        {
+          "line": 151,
+          "column": 671,
+          "match": "long rest",
+          "excerpt": "…a; they get to swap a choice of a skill or tool proficiency every short or long rest.</p>"
+        },
+        {
+          "line": 177,
+          "column": 188,
+          "match": "long rest",
+          "excerpt": "…ailed ability check a number of times equal to their proficiency bonus per long rest. Like mentioned before, it is not always very clear when an ability check…"
+        }
+      ]
+    },
+    {
+      "original": "Artificer",
+      "translation": "Искусник",
+      "context": "название класса",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 88,
+          "column": 107,
+          "match": "Artificer",
+          "excerpt": "…you will find them for sure, this tool proficiency is good, but having an Artificer in your party only makes it better. <em>Pipes of haunting</em> are on thei…"
+        },
+        {
+          "line": 145,
+          "column": 92,
+          "match": "Artificer",
+          "excerpt": "…dition to the list of classes in 5E is the king of tool proficiencies. The Artificer starts off with a whopping 3 tool proficiencies right at level one: thieve…"
+        },
+        {
+          "line": 159,
+          "column": 4,
+          "match": "Artificer",
+          "excerpt": "<p>Artificer Initiate gives you proficiency in one type of artisan’s tools.</p>"
+        },
+        {
+          "line": 164,
+          "column": 79,
+          "match": "Artificers",
+          "excerpt": "…The <a href=\" ><em>all purpose tool</em></a>, which can only be attuned by Artificers, can be transformed into any artisan’s tool granting you tool proficiency…"
+        },
+        {
+          "line": 173,
+          "column": 8,
+          "match": "Artificer",
+          "excerpt": "<p>The Artificer gets to use their Flash of Genius starting at 7th level to add their Intel…"
+        }
+      ]
+    },
+    {
+      "original": "Expertise",
+      "translation": "Экспертиза",
+      "context": "D&D, название умения",
+      "notes": "Утверждено.",
+      "occurrences": [
+        {
+          "line": 151,
+          "column": 65,
+          "match": "Expertise",
+          "excerpt": "<p>Rogue obviously gets proficiency in thieves’ tools and using Expertise at level one or six they can add double their proficiency bonus if they ch…"
+        },
+        {
+          "line": 151,
+          "column": 240,
+          "match": "Expertise",
+          "excerpt": "…ols. Keep in mind that this is the only tool that can be chosen with their Expertise feature. At level three, three different roguish archetypes get ways to ad…"
+        }
+      ]
+    },
+    {
+      "original": "dwarf",
+      "translation": "дварф",
+      "context": "",
+      "notes": "Женская форма «дварфийка», прилагательное «дварфийский».",
+      "occurrences": [
+        {
+          "line": 153,
+          "column": 43,
+          "match": "Dwarves",
+          "excerpt": "<p>The short and stout and mostly beloved Dwarves get proficiency in either smith’s tools, brewer’s supplies, or mason’s too…"
+        },
+        {
+          "line": 169,
+          "column": 223,
+          "match": "Dwarves",
+          "excerpt": "…swap them out for other proficiencies, including other tools. Our beloved Dwarves for example can become a jack of all trades instead of combat trained by s…"
+        },
+        {
+          "line": 179,
+          "column": 258,
+          "match": "Dwarf",
+          "excerpt": "…hecks. Some of these include ability checks for tools. The Mark of Warding Dwarf, Mark of Scribing Gnome, Mark of Storm Half-Elf, Mark of Healing Halfling,…"
+        }
+      ]
+    }
+  ]
+}

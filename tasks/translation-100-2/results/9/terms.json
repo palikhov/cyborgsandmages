@@ -1,0 +1,34 @@
+{
+  "canonicalUrl": "https://slyflourish.com/framework_for_one_on_one_dnd.html",
+  "title": "A Framework for One-on-One D&D Games: Sherlock Holmes and Watson",
+  "terms": [
+    {
+      "original": "Spellcasting",
+      "translation": "Сотворение заклинаний",
+      "context": "только как игромеханический термин в описании особенностей классов",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 32,
+          "column": 350,
+          "match": "spellcasting",
+          "excerpt": "…ake place here, particularly Intelligence (Insight) checks, and maybe some spellcasting like <em>zone of truth</em>. We can still play this session just about any…"
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 138,
+          "match": "focus",
+          "excerpt": "…ay to play the game. With one player and one dungeon master, we can truely focus our stories on the character. Playing D&amp;D one-on-one is not a lesser f…"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "canonicalUrl": "https://slyflourish.com/ghosts_of_saltmarsh_session_zero.html",
+  "title": "Ghosts of Saltmarsh Session Zero",
+  "terms": [
+    {
+      "original": "Cleric",
+      "translation": "Клерик",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 101,
+          "match": "cleric",
+          "excerpt": "…ntroduce notable NPCs such as the council members, Wellgar Brinehanded the cleric of Procan, and Ferrin Kastilar the druid with his pet bullfrog Lorys. The…"
+        }
+      ]
+    },
+    {
+      "original": "Waterdeep",
+      "translation": "Вотердип",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 28,
+          "match": "Waterdeep",
+          "excerpt": "<p>With our <a href=\" ><em>Waterdeep Dragon Heist</em> campaign</a> complete, my two groups both began their ad…"
+        }
+      ]
+    }
+  ]
+}

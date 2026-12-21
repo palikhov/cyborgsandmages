@@ -1,0 +1,26 @@
+{
+  "canonicalUrl": "https://gnomestew.com/convention-gming-with-pre-gen-characters/",
+  "title": "Convention GMing with Pre-Gen Characters: Why and How",
+  "terms": [
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 32,
+          "column": 26,
+          "match": "trait",
+          "excerpt": "<ul>1 Positive character trait:</ul>"
+        },
+        {
+          "line": 36,
+          "column": 25,
+          "match": "trait",
+          "excerpt": "<ul>1 Negative characer trait:</ul>"
+        }
+      ]
+    }
+  ]
+}

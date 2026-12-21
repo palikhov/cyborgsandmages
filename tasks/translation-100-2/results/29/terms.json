@@ -1,0 +1,144 @@
+{
+  "canonicalUrl": "https://my-realms.blogspot.com/2014/12/starter-set-sandbox-14-phandalin-redux.html",
+  "title": "Starter Set Sandbox 14 - Phandalin, Redux & The Keep on the Borderlands",
+  "terms": [
+    {
+      "original": "Ranger",
+      "translation": "Рейнджер",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 87,
+          "column": 268,
+          "match": "ranger",
+          "excerpt": "…t-related background), a human fey-pack warlock (noble background), a drow ranger (unknown background), and a human fighter (a former soldier haunted by the…"
+        }
+      ]
+    },
+    {
+      "original": "Cleric",
+      "translation": "Клерик",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 129,
+          "column": 5,
+          "match": "Clerics",
+          "excerpt": "<li>Clerics wear red vestments. When stealth is required, red undergarments are worn.<…"
+        },
+        {
+          "line": 140,
+          "column": 50,
+          "match": "cleric",
+          "excerpt": "I definitely want to include a mummified dwarven cleric that animates at some point, but taking care to ensure that the encounter…"
+        }
+      ]
+    },
+    {
+      "original": "Challenge Rating",
+      "translation": "Показатель Опасности",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 74,
+          "column": 21,
+          "match": "challenge rating",
+          "excerpt": "<li>Idrizraele is a challenge rating 9 blue dragon taken from the <i>Monster Manual</i> with a few small change…"
+        }
+      ]
+    },
+    {
+      "original": "Zhentarim",
+      "translation": "Зентарим",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 70,
+          "column": 40,
+          "match": "Zhentarim",
+          "excerpt": "<li>Halia Thornton is an agent for the Zhentarim who wish to secure the wealth of a rebuilt Phandalin, and a reactivated Ph…"
+        },
+        {
+          "line": 71,
+          "column": 9,
+          "match": "Zhentarim",
+          "excerpt": "<li>The Zhentarim is worried about what the arrival of a blue dragon in the hills outside of…"
+        },
+        {
+          "line": 72,
+          "column": 9,
+          "match": "Zhentarim",
+          "excerpt": "<li>The Zhentarim is also concerned about the Cult of the Dragon coming to the area lured by…"
+        },
+        {
+          "line": 91,
+          "column": 44,
+          "match": "Zhentarim",
+          "excerpt": "Also, the other big change IMC is that the Zhentarim are going to be a lot more evil, even if that evil is fairly subtle. The P…"
+        },
+        {
+          "line": 91,
+          "column": 241,
+          "match": "Zhentarim",
+          "excerpt": "…f money for the mission but that's because, once the mission is completed, Zhentarim assassins will be waiting for them.</div>"
+        }
+      ]
+    },
+    {
+      "original": "stat block",
+      "translation": "блок параметров",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 501,
+          "match": "stat blocks",
+          "excerpt": "…was converted. I'll use the new Monster Manual for the last version of the stat blocks but I'll use the treasure included with the conversion documents.<br>"
+        },
+        {
+          "line": 42,
+          "column": 402,
+          "match": "stat blocks",
+          "excerpt": "…to use a combination of the earlier playtest conversion document plus the stat blocks from the  5E <i>Monster Manual</i>.</div>"
+        }
+      ]
+    },
+    {
+      "original": "dwarf",
+      "translation": "дварф",
+      "context": "",
+      "notes": "Женская форма «дварфийка», прилагательное «дварфийский».",
+      "occurrences": [
+        {
+          "line": 77,
+          "column": 37,
+          "match": "dwarves",
+          "excerpt": "<li>The <a href=\" >Forgebar clan of dwarves</a> were noted as being greedy and evil, unusually so for dwarves. These m…"
+        },
+        {
+          "line": 77,
+          "column": 103,
+          "match": "dwarves",
+          "excerpt": "…clan of dwarves</a> were noted as being greedy and evil, unusually so for dwarves. These mines were dedicated to Abbathor, the neutral evil dwarven deity of…"
+        },
+        {
+          "line": 107,
+          "column": 4,
+          "match": "Dwarves",
+          "excerpt": "04 Dwarves (Forgebar descendants looking for their lost clan mine; neutral evil)<br>"
+        },
+        {
+          "line": 128,
+          "column": 20,
+          "match": "dwarves",
+          "excerpt": "<li>Enemies of the dwarves are sacrificed once a year, with orcs, trolls, and giants being preferred.…"
+        }
+      ]
+    }
+  ]
+}

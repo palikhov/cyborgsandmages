@@ -1,0 +1,56 @@
+{
+  "canonicalUrl": "https://www.themonstersknow.com/mimic-tactics/",
+  "title": "Mimic Tactics",
+  "terms": [
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 457,
+          "match": "DC",
+          "excerpt": "…ge or smaller creature adhered to the mimic is also grappled by it (escape DC 13).",
+          "dcValue": 13
+        },
+        {
+          "line": 15,
+          "column": 299,
+          "match": "DC",
+          "excerpt": "…ith your sword on round 1, but you have to spend round 2 pulling it loose (DC 13 Strength check, disadvantage) before attacking again on round 3.",
+          "dcValue": 13
+        }
+      ]
+    },
+    {
+      "original": "Darkvision",
+      "translation": "Темнозрение",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 225,
+          "match": "darkvision",
+          "excerpt": "…se-range fighting. Yet it also has high proficiency in Stealth, along with darkvision: this is an ambush predator as much at home underground as aboveground. It…"
+        }
+      ]
+    },
+    {
+      "original": "melee weapon",
+      "translation": "оружие ближнего боя",
+      "context": "вид оружия",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 279,
+          "match": "melee weapon",
+          "excerpt": "…”—<em>anything</em>. To me, that means that if you strike the mimic with a melee weapon, <em>the weapon sticks to it!</em> Now, the rest of the description is les…"
+        }
+      ]
+    }
+  ]
+}

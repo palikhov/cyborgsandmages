@@ -1,0 +1,48 @@
+{
+  "canonicalUrl": "https://slyflourish.com/failing_forward_on_a_banshee_tpk.html",
+  "title": "Failing Forward on a Banshee TPK",
+  "terms": [
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 456,
+          "match": "DC",
+          "excerpt": "…shee's wail attack can drop an entire group to 0 hit points if they fail a DC 13 Constitution saving throw, regardless of their hit points.",
+          "dcValue": 13
+        },
+        {
+          "line": 12,
+          "column": 283,
+          "match": "DC",
+          "excerpt": "…to pick the lock on a sturdy door and rolls a thieve's tools check with a DC of 12.",
+          "dcValue": 12
+        }
+      ]
+    },
+    {
+      "original": "Challenge Rating",
+      "translation": "Показатель Опасности",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 116,
+          "match": "challenge ratings",
+          "excerpt": "…ref=\" >Dungeons &amp; Dragons 5th Edition Monster Manual</a> varies within challenge ratings. Monsters such as the beholder and the wraith punch well outside of their…"
+        },
+        {
+          "line": 3,
+          "column": 208,
+          "match": "challenge rating",
+          "excerpt": "…. Monsters such as the beholder and the wraith punch well outside of their challenge rating when compared to equally-rated monsters. The banshee is another such monst…"
+        }
+      ]
+    }
+  ]
+}

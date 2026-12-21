@@ -38,7 +38,13 @@
 ## <http://amzn.to/2AAyMYa>
 
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
 - `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
+- `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
+
+## <http://amzn.to/2v258IV>
+
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 
 ## <http://anydice.com/program/12e6>
 
@@ -67,6 +73,11 @@
 ## <http://archive.wizards.com/default.asp?x=dnd/wn/20011205a>
 
 - `src/content/posts/translations/alexandrian-forgotten-realms-arveiaturace-white-wyrm.mdx`
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/wn/20030129a>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/wn/20040310a>
 
@@ -82,13 +93,13 @@
 
 - `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
 
+## <http://arsludi.lamemage.com/index.php/81/grand-experiments-west-marches-part-4-death-danger>
+
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
+
 ## <http://arsludi.lamemage.com/index.php/94/west-marches-running-your-own>
 
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
-
-## <http://arsludi.lamemage.com/index.php/99/treasure-tells-a-story>
-
-- `src/content/posts/translations/alexandrian-getting-the-players-to-care.mdx`
 
 ## <http://avalon.law.yale.edu/medieval/salic.asp>
 
@@ -146,19 +157,9 @@
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
 
-## <http://blog.trilemma.com/2014/10/gameable-campaign-capital-in.html>
+## <http://blog.trilemma.com/2014/06/the-raid-mirror.html>
 
-- `src/content/posts/translations/trilemma-interesting-and-useful-dungeon-descriptions.mdx`
-- `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
-
-## <http://blog.trilemma.com/2014/10/non-mechanical-difficulty-levels-for.html>
-
-- `src/content/posts/translations/trilemma-interesting-and-useful-dungeon-descriptions.mdx`
-- `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
-
-## <http://blog.trilemma.com/2014/10/what-will-they-do-with-us.html>
-
-- `src/content/posts/translations/trilemma-interesting-and-useful-dungeon-descriptions.mdx`
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
 
 ## <http://blog.trilemma.com/2015/10/the-water-shade.html>
 
@@ -179,6 +180,10 @@
 ## <http://boggswood.blogspot.com/2014/08/turn-undead-are-we-getting-it-wrong.html>
 
 - `src/content/posts/translations/alexandrian-check-this-out-turn-undead-in-blackmoor.mdx`
+
+## <http://burningwheel.org>
+
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
 
 ## <http://cavalrygames.com/ten-candles>
 
@@ -471,6 +476,10 @@
 
 - `src/content/posts/translations/dmdavid-four-annoying-spells.mdx`
 
+## <http://dmdavid.com/tag/the-dungeon-masters-guide-2-remakes-the-skill-challenge>
+
+- `src/content/posts/translations/dmdavid-never-split-the-party-except-when-it-adds-fun.mdx`
+
 ## <http://dmdavid.com/tag/the-dungeons-dragons-spells-gary-gygax-never-meant-for-players>
 
 - `src/content/posts/translations/dmdavid-four-annoying-spells.mdx`
@@ -524,6 +533,14 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://dnd.wizards.com/articles/features/out-abyss-walkthrough-poster>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://dnd.wizards.com/articles/features/over-hill-and-underdark>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://dnd.wizards.com/articles/features/sage-advice-june2015>
 
 - `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
@@ -539,6 +556,10 @@
 ## <http://dnd.wizards.com/articles/unearthed-arcana/artificer>
 
 - `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
+
+## <http://dnd.wizards.com/dungeons-and-dragons/story>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://dnd.wizards.com/dungeons-and-dragons/story/factions>
 
@@ -563,6 +584,26 @@
 ## <http://dnd.wizards.com/products/tabletop-games/rpg-products/hoard-dragon-queen>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://dndadventurersleague.org/amendments-to-out-of-the-abyss>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://dndadventurersleague.org/rage-of-demons-pregens>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://dndadventurersleague.org/the-safety-of-a-shattered-mind>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://dndadventurersleague.org/wp-content/uploads/2015/07/DD-Adventurers-League-Players-Guide-3.0.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://dndadventurersleague.org/wp-content/uploads/2015/07/Hillsfar-Regional-Character-Options.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://dndtools.eu/feats/book-of-exalted-deeds--52/vow-of-poverty--3081>
 
@@ -601,6 +642,10 @@
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-8.mdx`
 
+## <http://dragonmag.com>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://dreamsandfevers.blogspot.com/2019/09/12-marvels-of-science.html>
 
 - `src/content/posts/translations/diyanddragons-landmark-hidden-secret.mdx`
@@ -621,6 +666,10 @@
 
 - `src/content/posts/translations/dreams-lich-house-shell-game-in-the-sandbox.mdx`
 
+## <http://dreamsinthelichhouse.blogspot.com/2016/01/dwimmermount-exploration-and-mapping-as.html>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
 ## <http://dreamsinthelichhouse.blogspot.com/2020/03/revisiting-points-of-light-as-setting.html>
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
@@ -636,6 +685,14 @@
 ## <http://dungeonofsigns.blogspot.com/2014/01/b2-keep-on-borderlands-review.html>
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
+
+## <http://dungeons.wikia.com/wiki/E6_(3.5e_Sourcebook)>
+
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
+
+## <http://dungeonsmaster.com/2015/09/dd-encounters-out-of-the-abyss-episode-1-1>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://dwdstudios.com/node/9158>
 
@@ -688,6 +745,10 @@
 ## <http://en.wikipedia.org/wiki/The_Wood_Beyond_the_World>
 
 - `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
+
+## <http://en.wikipedia.org/wiki/Tor_%28rock_formation%29>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-4-wyvern-tor.mdx`
 
 ## <http://en.wiktionary.org/wiki/moot_point>
 
@@ -854,6 +915,10 @@
 
 - `src/content/posts/translations/alexandrian-roleplaying-games-vs-storytelling.mdx`
 
+## <http://goblinpunch.blogspot.co.uk/2015/01/25-classic-monsters-in-shitty-new-format.html>
+
+- `src/content/posts/translations/bastionland-reaction-and-morale.mdx`
+
 ## <http://goblinpunch.blogspot.co.uk/2016/02/osr-style-challenges-rulings-not-rules.html>
 
 - `src/content/posts/translations/romantic-fantasy-revisited-2.mdx`
@@ -886,14 +951,17 @@
 
 - `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
 
-## <http://goblinpunch.blogspot.com/2015/05/what-is-tested.html>
+## <http://goblinpunch.blogspot.com/2015/05/new-class-bug-collector.html>
 
-- `src/content/posts/translations/goblinpunch-a-comprehensive-guide-to-secret-doors.mdx`
-- `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
 ## <http://goblinpunch.blogspot.com/2015/06/4-legs-of-table-mimic-where-interesting.html>
 
 - `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2015/06/more-bug-collector-ecosystems.html>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
 ## <http://goblinpunch.blogspot.com/2015/07/character-fusion.html>
 
@@ -906,6 +974,10 @@
 ## <http://goblinpunch.blogspot.com/2015/12/graveyard-nymph.html>
 
 - `src/content/posts/translations/goblinpunch-dungeon-checklist.mdx`
+
+## <http://goblinpunch.blogspot.com/2017/10/impact.html>
+
+- `src/content/posts/translations/bastionland-the-ici-doctrine-information-choice.mdx`
 
 ## <http://gregbilsland.wordpress.com/2010/08/12/my-dungeon-has-empty-rooms>
 
@@ -1002,6 +1074,10 @@
 ## <http://hackslashmaster.blogspot.com/2013/04/on-villain-force.html>
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-coda.mdx`
+
+## <http://hackslashmaster.blogspot.com/2013/10/on-theory-defined-player-agency.html>
+
+- `src/content/posts/translations/bastionland-the-ici-doctrine-information-choice.mdx`
 
 ## <http://hackslashmaster.blogspot.com/2014/02/on-magical-1-swords.html>
 
@@ -1129,6 +1205,10 @@
 
 - `src/content/posts/translations/manage-your-information.mdx`
 
+## <http://johnbard.com/2016/02/02/dms-kit-out-of-the-abyss-ch-1-dmsguild-com>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://jramc.bmj.com/content/158/2/123>
 
 - `src/content/posts/translations/delta-falling-revisited.mdx`
@@ -1235,6 +1315,18 @@
 
 - `src/content/posts/translations/alexandrian-skill-systems-complexity-utility.mdx`
 
+## <http://media.wizards.com/2015/downloads/dnd/DDEX31_HarriedHillsfar.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://media.wizards.com/2015/downloads/dnd/DDEX33_OccupationSzithMorcane.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://melancholiesandmirth.blogspot.com/2017/08/dungeonless-osr-gameplay-selling-occult.html>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
 ## <http://mentalfloss.com/article/21918/5-minor-tv-characters-who-hijacked-show>
 
 - `src/content/posts/translations/dmdavid-make-players-care-npcs.mdx`
@@ -1263,6 +1355,10 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <http://mikeschley.zenfolio.com/p497268819>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://monstersandmanuals.blogspot.co.uk/2012/03/being-illustration-of-contents-of-1.html>
 
 - `src/content/posts/translations/pointcrawling-inside-hexes.mdx`
@@ -1274,6 +1370,10 @@
 ## <http://monstersandmanuals.blogspot.com/2017/03/i-got-bad-desire.html>
 
 - `src/content/posts/translations/fistsofcinderandstone-lessons-in-forest-ecology-part-1.mdx`
+
+## <http://monstersandmanuals.blogspot.com/2019/01/towards-adventurer-sage-class.html>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
 ## <http://mxyzplk.wordpress.com/2008/10/22/a-quick-primer-for-old-school-gaming>
 
@@ -1363,6 +1463,10 @@
 ## <http://paizo.com/products/btpy9fkg?Pathfinder-Combat-Pad>
 
 - `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
+## <http://paizo.com/threads/rzs2t6iu?Out-of-the-Abyss-Campaign>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://paleoplanet69529.yuku.com/topic/14119/202lb-yew-warbow?page=12>
 
@@ -1569,9 +1673,17 @@
 
 - `src/content/posts/translations/coinsandscrolls-dont-you-know-theres-war-on.mdx`
 
+## <http://soogagames.blogspot.co.uk/2015/04/an-example-of-delegation-style-play.html>
+
+- `src/content/posts/translations/bastionland-choices-and-consequences-pick-or-push.mdx`
+
 ## <http://soogagames.blogspot.com/2016/01/d100-oddities-for-new-characters.html>
 
 - `src/content/posts/translations/goblin-punch-osr-style-challenges-rulings-not-rules.mdx`
+
+## <http://soogagames.blogspot.com/2018/08/34-good-traps.html>
+
+- `src/content/posts/translations/bastionland-the-ici-doctrine-information-choice.mdx`
 
 ## <http://spellsandsteel.blogspot.ca/search/label/castles>
 
@@ -1596,6 +1708,10 @@
 ## <http://stores.lulu.com/store.php?fAcctID=639005>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
+
+## <http://swordcoastjunkie.blogspot.se/2015/10/oota-ep-1-prisoners-of-drowr.html>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://swordfishislands.com>
 
@@ -1635,6 +1751,10 @@
 
 - `src/content/posts/translations/dmdavid-city-state-weird-questions.mdx`
 
+## <http://thecampaign20xx.blogspot.com/2014/07/the-average-d-monster-hook-horror.html>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://thecampaign20xx.blogspot.com/2014/08/tyranny-of-dragons-hoard-of-dragon.html>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
@@ -1650,6 +1770,10 @@
 ## <http://thecampaign20xx.blogspot.com/2015/07/dungeons-dragons-great-list-of-food.html>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <http://thecampaign20xx.blogspot.com/2015/07/dungeons-dragons-guide-to-drow.html>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://thecampaign20xx.blogspot.com/2016/02/tyranny-of-dragons-frozen-castle.html>
 
@@ -1682,6 +1806,10 @@
 ## <http://theredepic.bigcartel.com/category/hoard-of-the-dragon-queen-digital-downloads>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://theredepic.bigcartel.com/category/out-of-the-abyss-digital-downloads>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://theredepic.bigcartel.com/category/the-rise-of-tiamat-digital-downloads>
 
@@ -2357,6 +2485,10 @@
 
 - `src/content/posts/translations/coinsandscrolls-fast-mapping-part-3.mdx`
 
+## <http://www.candlekeep.com/campaign/nj_main.htm>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://www.candlekeep.com/downloads/yellowrose.zip>
 
 - `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
@@ -2835,6 +2967,10 @@
 
 - `src/content/posts/translations/dmdavid-end-combat-before-grind.mdx`
 
+## <http://www.critical-hits.com/wp-content/uploads/2015/08/Underdark_Outpost_Page.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://www.crydee.com/node/9352>
 
 - `src/content/posts/translations/alexandrian-game-structures-7.mdx`
@@ -2938,6 +3074,10 @@
 ## <http://www.darthsanddroids.net/episodes/0035.html>
 
 - `src/content/posts/translations/alexandrian-xandering-the-dungeon-addendum-dungeon-level-connections.mdx`
+
+## <http://www.dmsguild.com/product/17067/T1-The-Village-of-Hommlet-1e?affiliate_id=70406>
+
+- `src/content/posts/translations/slyflourish-running-danger-at-dunwater.mdx`
 
 ## <http://www.dmsguild.com/product/17172/ODD-Supplement-II-Blackmoor-0e>
 
@@ -3051,6 +3191,10 @@
 
 - `src/content/posts/translations/alexandrian-smart-prep-1.mdx`
 
+## <http://www.dungeonworldsrd.com>
+
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
+
 ## <http://www.dungeonworldsrd.com/classes/bard>
 
 - `src/content/posts/translations/tribality-psionics-part-eight.mdx`
@@ -3119,6 +3263,18 @@
 ## <http://www.enworld.org/forum/showthread.php?331868-Gamehackery-The-Initiative-Initiative>
 
 - `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?469341-Out-of-the-Abyss-Magic-item-distribution>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?469349-OotA-NPCs-Fate-%28Spoilers%29>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?470251-CAMPAIGN-%20%20Out-of-the-Abyss-SPOILERS>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <http://www.enworld.org/forum/showthread.php?t=167628>
 
@@ -3215,6 +3371,10 @@
 
 - `src/content/posts/translations/alexandrian-d20-starting-combat.mdx`
 
+## <http://www.glorantha.com/product/runequest-6th-edition>
+
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
+
 ## <http://www.goblinoidgames.com/ll001.zip>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
@@ -3254,6 +3414,14 @@
 ## <http://www.howlingtower.com/2012/01/to-hit-vs-armor-class.html>
 
 - `src/content/posts/translations/dmdavid-proficiency-and-bounded-accuracy-in-dd-next.mdx`
+
+## <http://www.hplovecraft.com/writings/texts/fiction/d.aspx>
+
+- `src/content/posts/translations/slyflourish-tammerauts-fate.mdx`
+
+## <http://www.hplovecraft.com/writings/texts/fiction/soi.aspx>
+
+- `src/content/posts/translations/slyflourish-gos-chapter-8-the-styes.mdx`
 
 ## <http://www.imdb.com/title/tt0057115>
 
@@ -3743,6 +3911,10 @@
 
 - `src/content/posts/translations/alexandrian-review-isle-of-the-unknown.mdx`
 
+## <http://www.sadtrombone.com>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <http://www.sasquatchgamestudio.com/products/primeval-thule>
 
 - `src/content/posts/translations/gnomestew-factions-as-characters.mdx`
@@ -3819,6 +3991,10 @@
 ## <http://www.treasuretables.org/category/characters/npcs>
 
 - `src/content/posts/translations/gnomestew-two-hooks-for-memorable-npcs.mdx`
+
+## <http://www.tribality.com/2015/07/13/splitting-the-party>
+
+- `src/content/posts/translations/dmdavid-never-split-the-party-except-when-it-adds-fun.mdx`
 
 ## <http://www.tribality.com/2016/12/13/unearthed-arcana-monastic-traditions-breakdown>
 
@@ -3899,6 +4075,14 @@
 ## <http://www.wizards.com/dnd/Article.aspx?x=dnd/toon/G2>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
+
+## <http://www.wizards.com/dnd/TOC.aspx?x=dnd/4new/drtoc/429>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-4-wyvern-tor.mdx`
+
+## <http://www.wizards.com/dndinsider/compendium/item.aspx?id=3135>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-9-crags.mdx`
 
 ## <http://www.wolflair.com/hero_lab>
 
@@ -4404,6 +4588,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://amzn.to/2GnDmM1>
+
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
+
 ## <https://amzn.to/2I4jwtf>
 
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
@@ -4411,6 +4599,17 @@
 ## <https://amzn.to/2L2Va1f>
 
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
+
+## <https://amzn.to/2LIOmdk>
+
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
+- `src/content/posts/translations/slyflourish-gos-chapter-8-the-styes.mdx`
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
+- `src/content/posts/translations/slyflourish-running-danger-at-dunwater.mdx`
+- `src/content/posts/translations/slyflourish-running-salvage-operation.mdx`
+- `src/content/posts/translations/slyflourish-running-the-final-enemy.mdx`
+- `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
+- `src/content/posts/translations/slyflourish-tammerauts-fate.mdx`
 
 ## <https://amzn.to/2LTjkAC>
 
@@ -4428,9 +4627,17 @@
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
+## <https://amzn.to/2OkWql3>
+
+- `src/content/posts/translations/slyflourish-running-danger-at-dunwater.mdx`
+
 ## <https://amzn.to/2OkqGcE>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
+
+## <https://amzn.to/2P4OAZh>
+
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
 
 ## <https://amzn.to/2SzqpEU>
 
@@ -4442,7 +4649,9 @@
 
 ## <https://amzn.to/2n2IqRh>
 
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://amzn.to/2raOyGa>
@@ -4465,6 +4674,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://amzn.to/2y6JZQR>
+
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
+
 ## <https://amzn.to/30dSXvG>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
@@ -4472,6 +4685,10 @@
 ## <https://amzn.to/31Fh1DY>
 
 - `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+
+## <https://amzn.to/34E9V4t>
+
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 
 ## <https://amzn.to/38N5KYv>
 
@@ -4553,6 +4770,10 @@
 ## <https://arsphantasia.wordpress.com/2014/02/20/hexcrawl-resources>
 
 - `src/content/posts/translations/welsh-piper-mapping-your-setting.mdx`
+
+## <https://asakosoh.wordpress.com/2021/06/06/the-owlbear-and-wizards-staff-obaws-2021-september-18th-leamington-spa>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
 
 ## <https://asana.com/resources/what-is-timeboxing>
 
@@ -4672,6 +4893,10 @@
 
 - `src/content/posts/translations/alexandrian-running-castle-blackmoor.mdx`
 
+## <https://bladesinthedark.com/downloads>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
 ## <https://bladesinthedark.com/faction-game>
 
 - `src/content/posts/translations/faction-procedures-comparative-review.mdx`
@@ -4680,13 +4905,93 @@
 
 - `src/content/posts/translations/faction-procedures-comparative-review.mdx`
 
-## <https://blog.d4caltrops.com/2024/12/dungeon-stocking-expanded.html>
+## <https://blog.d4caltrops.com/2019/05/d100-table-three-hundred-smells-scents.html>
 
-- `src/content/posts/translations/d4caltrops-wilderness-stocking-expanded.mdx`
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2019/08/d100-table-dungeon-noises-sounds.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2019/11/d100-table-this-secret-door-opens.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2021/03/d100-jewelry-generator.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2021/05/d100-equipment-with-coin-weight-slot.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2021/07/monster-miens-by-type.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2022/01/d100-fancy-furnishings-fusty-fittings.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2022/03/a-hundred-clues-tells-for-tersely.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2022/08/d100-instigative-scenery-interactive.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2022/09/d100-whats-at-bottom-of-this-pit.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2023/03/d100-handy-hallways-curious-corridors.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2023/03/d100-magical-pools-fountains-or-springs.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2023/03/d100-strange-sculptures-ensorcelled.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2023/07/spoor-sign-or-tracks-traces-by-type.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2023/08/d100-rumored-renown-for-when-reputation.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2023/12/dolmenwood-dozen.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2024/11/d00-peculiar-portals-distinctive-doors.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2024/12/d100-dungeon-fauna.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/2024/12/d100-dungeon-flora.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://blog.d4caltrops.com/p/ose-encounter-activity-tables.html>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
 
 ## <https://blog.d4caltrops.com/search/label/hexes>
 
 - `src/content/posts/translations/d4caltrops-wilderness-encounter-vignette-tables.mdx`
+
+## <https://blog.d4caltrops.com/search/label/magic%20items>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
 
 ## <https://blog.d4caltrops.com/search/label/wilderness%20tier>
 
@@ -4781,6 +5086,54 @@
 
 - `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
+## <https://burnafterrunningrpg.com/2017/04/26/the-ur-plot>
+
+- `src/content/posts/translations/burnafterrunning-the-score-a-one-shot-plot-structure.mdx`
+
+## <https://burnafterrunningrpg.com/2017/08/15/the-collapsible-dungeon-location-based-one-shots>
+
+- `src/content/posts/translations/burnafterrunning-the-score-a-one-shot-plot-structure.mdx`
+
+## <https://burnafterrunningrpg.com/2017/12/29/the-3-session-campaign-part-1-stretching-the-one-shot-format>
+
+- `src/content/posts/translations/burnafterrunning-the-score-a-one-shot-plot-structure.mdx`
+
+## <https://burnafterrunningrpg.com/2017/12/30/the-3-session-campaign-part-2-build-to-the-finish>
+
+- `src/content/posts/translations/burnafterrunning-the-score-a-one-shot-plot-structure.mdx`
+
+## <https://burnafterrunningrpg.com/2018/07/31/railroading-in-one-shots>
+
+- `src/content/posts/translations/burnafterrunning-one-shot-prep-structuring-my-notes.mdx`
+
+## <https://burnafterrunningrpg.com/2018/10/16/gringles-pawnshop-a-13th-age-glorantha-one-shot-adventure>
+
+- `src/content/posts/translations/burnafterrunning-one-shot-prep-structuring-my-notes.mdx`
+
+## <https://burnafterrunningrpg.com/2020/08/26/review-mythic-odysseys-of-theros>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
+
+## <https://burnafterrunningrpg.com/2021/05/17/prep-techniques-the-5-room-non-dungeon>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
+
+## <https://burnafterrunningrpg.com/2021/06/12/prep-techniques-three-places>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
+
+## <https://burnafterrunningrpg.com/2021/06/19/fighting-talk-part-one-know-their-enemies>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
+
+## <https://burnafterrunningrpg.com/2021/07/12/prep-techniques-review-return-of-the-lazy-dungeon-master/comment-page-1>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
+
+## <https://burnafterrunningrpg.com/2021/08/08/making-a-session-out-of-it-unsure-footing-rime-of-the-frostmaiden>
+
+- `src/content/posts/translations/burnafterrunning-prep-techniques-the-con-pitch.mdx`
+
 ## <https://bvwgaming.weebly.com/uncle-figgies-guide-to-gming.html>
 
 - `src/content/posts/translations/uncle-figgy-good-gamemastering.mdx`
@@ -4820,6 +5173,10 @@
 ## <https://cavalrygames.com/ten-candles>
 
 - `src/content/posts/translations/alexandrian-rpg-essential-reading-list.mdx`
+
+## <https://cavegirlgames.blogspot.com/2019/01/class-artist.html>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
 ## <https://ceres.mcu.es/pages/Main>
 
@@ -5262,6 +5619,10 @@
 
 - `src/content/posts/translations/ludusludorum-get-medieval-town.mdx`
 
+## <https://diterlizzi.com/essay/owlbears-rust-monsters-and-bulettes-oh-my>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-owlbear.mdx`
+
 ## <https://diyanddragons.blogspot.com/2018/03/sub-hex-crawling-15-more-pointcrawl-maps.html>
 
 - `src/content/posts/translations/slyflourish-pointcrawls.mdx`
@@ -5283,9 +5644,9 @@
 
 - `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
-## <https://diyanddragons.blogspot.com/2020/08/xp-for-exploration-maps-monster.html>
+## <https://dl.dropboxusercontent.com/u/3269630/dwdotcom/world_of_dungeons_1979_bw.pdf>
 
-- `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
+- `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
 
 ## <https://dmdavid.com>
 
@@ -5310,6 +5671,8 @@
 ## <https://dmdavid.com/tag/author/admin>
 
 - `src/content/posts/translations/dmdavid-better-dnd-fights-home-team.mdx`
+- `src/content/posts/translations/dmdavid-how-dd-shed-the-troubling-implications-of-half-orcs.mdx`
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
 - `src/content/posts/translations/should-charm-person-work-like-a-jedi-mind-trick.mdx`
 
 ## <https://dmdavid.com/tag/basic-and-advanced-dave-arneson-takes-a-job-at-tsr-part-4>
@@ -5417,11 +5780,9 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
-## <https://dmdavid.com/tag/never-split-the-party-except-when-it-adds-fun>
+## <https://dmdavid.com/tag/monsters-that-run-or-surrender-raise-so-many-problems-how-to-cope>
 
-- `src/content/posts/translations/dmdavid-11-dm-tips-winter-fantasy-2020.mdx`
-- `src/content/posts/translations/dmdavid-4-tips-for-when-one-player-scouts-the-dungeon.mdx`
-- `src/content/posts/translations/dmdavid-running-group-roleplaying-scenes.mdx`
+- `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
 
 ## <https://dmdavid.com/tag/nights-dark-terror-1986-greatest-dd-adventures-since-1985-number-1>
 
@@ -5468,6 +5829,10 @@
 
 - `src/content/posts/translations/dmdavid-astral-ethereal-overcomplicated.mdx`
 
+## <https://dmdavid.com/tag/the-thiefs-strange-trip-from-non-combatant-to-battlefield-domination>
+
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
+
 ## <https://dmdavid.com/tag/two-totally-fair-ways-to-foil-metagaming-that-i-lack-the-nerve-to-try>
 
 - `src/content/posts/translations/dmdavid-perception-checks-toolkit.mdx`
@@ -5488,6 +5853,10 @@
 
 - `src/content/posts/translations/dmdavid-descent-into-avernus-flawed-hooks.mdx`
 - `src/content/posts/translations/dmdavid-rumors-secrets-clues-hooks-leads.mdx`
+
+## <https://dmdavid.com/tag/why-second-edition-dungeons-dragons-dropped-thieves-and-assassins>
+
+- `src/content/posts/translations/dmdavid-how-dd-shed-the-troubling-implications-of-half-orcs.mdx`
 
 ## <https://dmdavid.com/tag/would-dungeons-dragons-play-better-if-it-stayed-loyal-to-how-gary-gygax-awarded-hit-points>
 
@@ -5532,6 +5901,7 @@
 ## <https://dnd.wizards.com/articles/features/james-haeck-dd-writing>
 
 - `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
+- `src/content/posts/translations/tabletopbuilds-hiding-surprise-and-more.mdx`
 
 ## <https://dnd.wizards.com/articles/news/oracle-war>
 
@@ -5603,6 +5973,107 @@
 
 - `src/content/posts/translations/slyflourish-lazy-5e-crafting-guidelines.mdx`
 
+## <https://dndduet.com>
+
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
+
+## <https://dndduet.com/10-backstory-questions>
+
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/5-reasons-everyone-should-dm>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+
+## <https://dndduet.com/adding-allies>
+
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/adventuring-companions>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/animal-companions>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/central-party-character-class>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/central-party-character-personality>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+
+## <https://dndduet.com/character-personality-intro>
+
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/collaborative-worldbuilding>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+
+## <https://dndduet.com/cos-duet-revamp>
+
+- `src/content/posts/translations/dndduet-intervention-immersion.mdx`
+
+## <https://dndduet.com/dm-player-preferences>
+
+- `src/content/posts/translations/dndduet-intervention-immersion.mdx`
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/first-blush>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+
+## <https://dndduet.com/how-to-create-dmpcs-for-one-on-one-dd>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/ideas-for-scaling-a-dd-encounter>
+
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
+
+## <https://dndduet.com/mechanics-role-playing>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/primary-character-empowered>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/primary-character-first-steps>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/primary-character-motivation>
+
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
+## <https://dndduet.com/product/adventuring-companions>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/sidekick>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+- `src/content/posts/translations/dndduet-intervention-immersion.mdx`
+
+## <https://dndduet.com/sidekick-best-practices>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/starter-set-or-essentials-kit>
+
+- `src/content/posts/translations/dndduet-companion-types.mdx`
+
+## <https://dndduet.com/the-basic-roles-of-the-dungeon-master>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+
 ## <https://docs.google.com/document/d/1iNureGCB69H_lTcVgpiv4Av2Sj9_sKNmm8QU496V4Zc/edit?usp=sharing>
 
 - `src/content/posts/translations/rjd20-ask-loaded-focused-questions.mdx`
@@ -5623,6 +6094,10 @@
 ## <https://doi.org/10.2972/hesperia.90.4.0747>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+
+## <https://donjon.bin.sh/5e/random>
+
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
 
 ## <https://donjon.bin.sh/d20/dungeon>
 
@@ -5724,10 +6199,6 @@
 ## <https://dumpstatadventures.com/blog/deep-dive-the-lizardfolk>
 
 - `src/content/posts/translations/dumpstat-tactics-surprise.mdx`
-
-## <https://dumpstatadventures.com/blog/deep-dive-the-owlbear>
-
-- `src/content/posts/translations/dumpstat-tactics-outside-the-box.mdx`
 
 ## <https://dumpstatadventures.com/blog/deep-dive-the-purple-worm>
 
@@ -5853,6 +6324,11 @@
 
 - `src/content/posts/translations/alexandrian-avernus-rumors-of-elturel.mdx`
 
+## <https://dysonlogos.blog>
+
+- `src/content/posts/translations/designing-an-interesting-dungeon.mdx`
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
 ## <https://dysonlogos.blog/2016/08/05/the-grand-library-of-coruvon>
 
 - `src/content/posts/translations/alexandrian-visualizing-combat.mdx`
@@ -5860,6 +6336,7 @@
 ## <https://dysonlogos.blog/maps>
 
 - `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
 
 ## <https://earthsky.org/space/what-is-a-dyson-sphere>
 
@@ -6001,6 +6478,14 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-battles-at-the-door.mdx`
 
+## <https://en.wikipedia.org/wiki/Dragon_(magazine)>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-mimic.mdx`
+
+## <https://en.wikipedia.org/wiki/Dungeon_(magazine)>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-mimic.mdx`
+
 ## <https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_(1974)>
 
 - `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
@@ -6109,6 +6594,10 @@
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
 
+## <https://en.wikipedia.org/wiki/MacGuffin>
+
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
+
 ## <https://en.wikipedia.org/wiki/Macuahuitl>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -6192,6 +6681,10 @@
 ## <https://en.wikipedia.org/wiki/Pankration>
 
 - `src/content/posts/translations/acoup-this-isnt-sparta-part-i-spartan-school.mdx`
+
+## <https://en.wikipedia.org/wiki/Paranoia_(role-playing_game)>
+
+- `src/content/posts/translations/dmdavid-never-split-the-party-except-when-it-adds-fun.mdx`
 
 ## <https://en.wikipedia.org/wiki/Peloponnesian_War>
 
@@ -6286,6 +6779,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
 
+## <https://en.wikipedia.org/wiki/Thinking_outside_the_box>
+
+- `src/content/posts/translations/goblinpunch-1d124-osr-style-challenges.mdx`
+
 ## <https://en.wikipedia.org/wiki/Three_Laws_of_Robotics>
 
 - `src/content/posts/translations/five-kinds-of-plot.mdx`
@@ -6326,6 +6823,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/White_Rabbit>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <https://en.wikipedia.org/wiki/William_VIII,_Duke_of_Aquitaine>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
@@ -6364,6 +6865,7 @@
 
 ## <https://errantrpg.carrd.co>
 
+- `src/content/posts/translations/prismaticwasteland-hacking-lockpicking-to-unlock-hacking.mdx`
 - `src/content/posts/translations/prismaticwasteland-hostile-negotiations-a-framework-for-social-combat.mdx`
 
 ## <https://escaperoomtips.com/design/escape-room-puzzle-ideas>
@@ -6404,6 +6906,30 @@
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
 
+## <https://finalfantasy.fandom.com/wiki/Gau>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
+## <https://finalfantasy.fandom.com/wiki/Lore_(Final_Fantasy_VI)>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
+## <https://finalfantasy.fandom.com/wiki/Rage_(Final_Fantasy_VI_command)>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
+## <https://finalfantasy.fandom.com/wiki/Relm_Arrowny>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
+## <https://finalfantasy.fandom.com/wiki/Sketch>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
+## <https://finalfantasy.fandom.com/wiki/Strago_Magus>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
 ## <https://fistsofcinderandstone.blogspot.com/2017/03/the-grandsires-enclave-look-at-automata.html>
 
 - `src/content/posts/translations/fistsofcinderandstone-designing-settlements.mdx`
@@ -6426,11 +6952,16 @@
 
 ## <https://forgottenrealms.fandom.com/wiki/Abbathor>
 
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Besilmer>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Blood_of_Morueme>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Caladorn_Cassalanter>
 
@@ -6444,6 +6975,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Clan_Forgebar>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Delzoun>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
@@ -6456,13 +6991,25 @@
 
 - `src/content/posts/forgotten-realms/emerald-enclave.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Evermoors>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Far_Realm>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Force_Grey>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Gond>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Icewind_Dale>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Knights_in_Silver>
 
@@ -6479,6 +7026,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Lords%27_Alliance>
 
 - `src/content/posts/forgotten-realms/lords-alliance.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Lurkwood>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Maw_demon>
 
@@ -6501,9 +7052,17 @@
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Nesm%C3%A9>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <https://forgottenrealms.fandom.com/wiki/Netherese>
 
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Neverwinter>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Nycoptic_Manuscripts>
 
@@ -6520,6 +7079,14 @@
 ## <https://forgottenrealms.fandom.com/wiki/Phlan>
 
 - `src/content/posts/forgotten-realms/factions-phlan.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Red_Flayers>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Ring_of_Winter>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne>
 
@@ -6545,6 +7112,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Tempus>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Ten_Towns>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/The_Ascension_of_Vlaakith>
 
@@ -6681,6 +7252,10 @@
 
 - `src/content/posts/translations/gnomestew-7-tips-better-ttrpg-player.mdx`
 
+## <https://gnomestew.com/adventure-notes-read-and-share>
+
+- `src/content/posts/translations/gnomestew-one-shots-take-the-gloves-off.mdx`
+
 ## <https://gnomestew.com/author/dnaphil>
 
 - `src/content/posts/translations/gnome-stew-dont-invest-in-your-campaign-at-first.mdx`
@@ -6711,6 +7286,10 @@
 
 - `src/content/posts/translations/manage-your-information.mdx`
 
+## <https://gnomestew.com/convention-gming-on-the-mind-linear-or-loose>
+
+- `src/content/posts/translations/gnomestew-convention-gming-with-pre-gen-characters.mdx`
+
 ## <https://gnomestew.com/difficult-decisions-in-your-game>
 
 - `src/content/posts/translations/gnome-stew-running-a-game-against-your-grain.mdx`
@@ -6734,13 +7313,6 @@
 ## <https://goblinpunch.blogspot.com/2014/11/an-orcish-prayer.html>
 
 - `src/content/posts/translations/goblin-punch-god-hates-orcs.mdx`
-
-## <https://goblinpunch.blogspot.com/2016/03/1d135-osr-style-challenges.html>
-
-- `src/content/posts/translations/goblinpunch-a-comprehensive-guide-to-secret-doors.mdx`
-- `src/content/posts/translations/goblinpunch-how-to-handle-parley-as-osr-dm.mdx`
-- `src/content/posts/translations/goblinpunch-puzzle-dos-and-donts-some-examples.mdx`
-- `src/content/posts/translations/goblinpunch-some-traps.mdx`
 
 ## <https://goblinpunch.blogspot.com/2017/10/impact.html>
 
@@ -7138,6 +7710,22 @@
 
 - `src/content/posts/translations/dump-stat-deep-dive-the-kobold.mdx`
 
+## <https://media.wizards.com/2015/downloads/dnd/02_UA_Underdark_Characters.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <https://media.wizards.com/2015/downloads/dnd/07_UA_That_Old_Black_Magic.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <https://media.wizards.com/2015/downloads/dnd/DDEX32_ShacklesBlood.pdf>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <https://media.wizards.com/2015/downloads/dnd/EE_PlayersCompanion.pdf>
+
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
+
 ## <https://media.wizards.com/2017/dnd/downloads/UAGreyhawkInitiative.pdf>
 
 - `src/content/posts/translations/slyflourish-always-be-learning.mdx`
@@ -7194,9 +7782,17 @@
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
 
+## <https://merricb.com/2017/03/10/morale-when-monsters-run>
+
+- `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
+
 ## <https://merricb.com/2019/01/02/waterdeep-dragon-heist-opening-stages>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
+
+## <https://merricb.com/2019/08/28/running-ghosts-of-saltmarsh-danger-at-dunwater>
+
+- `src/content/posts/translations/slyflourish-running-danger-at-dunwater.mdx`
 
 ## <https://merricb.com/category/descent-into-avernus>
 
@@ -7242,6 +7838,19 @@
 
 - `src/content/posts/forgotten-realms/lost-lore-of-the-realms-36.mdx`
 
+## <https://my-realms.blogspot.com/2014/09/starter-set-sanbox-12-phandalin-wave.html>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
+- `src/content/posts/translations/my-realms-starter-set-sandbox-9-crags.mdx`
+
+## <https://my-realms.blogspot.com/2014/09/stat-blocks-azurls-hoardseekers.html>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
+
+## <https://my-realms.blogspot.com/2014/12/tyranny-of-dragons-not-in-my-realms.html>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
+
 ## <https://nbos.com/products/inspiration-pad-pro>
 
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-x.mdx`
@@ -7268,6 +7877,10 @@
 ## <https://necroticgnome.com/products/old-school-essentials-basic-rules>
 
 - `src/content/posts/translations/old-school-design-principles.mdx`
+
+## <https://neverwinter.fandom.com/wiki/Fallen_Tower_Tavern>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
 
 ## <https://newbiedm.com/2008/11/22/newbiedm-tutorial-counters-tokens-or-pogs>
 
@@ -7320,6 +7933,10 @@
 
 - `src/content/posts/translations/olddungeonmaster-weights-of-materials.mdx`
 
+## <https://oldschoolessentials.necroticgnome.com/srd/index.php/Designing_a_Dungeon>
+
+- `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
 ## <https://one-shot.fandom.com/wiki/Campaign:Leenik_Geelo>
 
 - `src/content/posts/translations/gnomestew-metagaming-well-actually.mdx`
@@ -7357,6 +7974,10 @@
 
 - `src/content/posts/translations/pelgrane-see-page-xx-improv-and-gumshoe-scenario-structure.mdx`
 
+## <https://pelgranepress.com/2017/06/05/cards-on-the-fly-in-one-2-one>
+
+- `src/content/posts/translations/pelgrane-tips-for-adapting-any-scenario-to-the-gumshoe-one-2-one-system.mdx`
+
 ## <https://pelgranepress.com/2018/03/20/playing-to-lift-making-characters-shine>
 
 - `src/content/posts/translations/nordiclarp-how-to-play-to-lift.mdx`
@@ -7364,6 +7985,29 @@
 ## <https://pelgranepress.com/nights-black-agents>
 
 - `src/content/posts/translations/pelgrane-i-know-a-guy-integrating-player-generated-characters-into-adventures.mdx`
+
+## <https://pelgranepress.com/product/cthulhu-confidential>
+
+- `src/content/posts/translations/pelgrane-gumshoe-one-2-one-from-a-players-perspective.mdx`
+- `src/content/posts/translations/pelgrane-tips-for-adapting-any-scenario-to-the-gumshoe-one-2-one-system.mdx`
+
+## <https://pelgranepress.com/product/eternal-lies>
+
+- `src/content/posts/translations/pelgrane-tips-for-adapting-any-scenario-to-the-gumshoe-one-2-one-system.mdx`
+
+## <https://pelgranepress.com/product/mythos-expeditions>
+
+- `src/content/posts/translations/pelgrane-gumshoe-one-2-one-from-a-players-perspective.mdx`
+- `src/content/posts/translations/pelgrane-tips-for-adapting-any-scenario-to-the-gumshoe-one-2-one-system.mdx`
+
+## <https://pelgranepress.com/product/nights-black-agents-solo-ops>
+
+- `src/content/posts/translations/pelgrane-gumshoe-one-2-one-from-a-players-perspective.mdx`
+- `src/content/posts/translations/pelgrane-tips-for-adapting-any-scenario-to-the-gumshoe-one-2-one-system.mdx`
+
+## <https://pelgranepress.com/product/stunning-eldritch-tales>
+
+- `src/content/posts/translations/pelgrane-tips-for-adapting-any-scenario-to-the-gumshoe-one-2-one-system.mdx`
 
 ## <https://pelgranepress.com/product/the-armitage-files>
 
@@ -7569,6 +8213,10 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://preview.drivethrurpg.com/en/product/448975/adventure-crucible-building-stronger-scenarios-for-any-rpg?affiliate_id=70406>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
 ## <https://preview.drivethrurpg.com/en/publisher/11431/disoriented-ranger-publishing>
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
@@ -7682,6 +8330,10 @@
 
 - `src/content/posts/translations/five-kinds-of-plot.mdx`
 
+## <https://recedingrules.blogspot.com/2013/08/procedural-lockpicking-revisited.html>
+
+- `src/content/posts/translations/prismaticwasteland-hacking-lockpicking-to-unlock-hacking.mdx`
+
 ## <https://replit.com/join/botfhoeixo-arnoldkemp>
 
 - `src/content/posts/translations/the-underclock-fixing-random-encounter.mdx`
@@ -7765,6 +8417,10 @@
 ## <https://rpgcharacters.wordpress.com/2016/12/13/the-hall-of-daniau-the-defender>
 
 - `src/content/posts/translations/coinsandscrolls-building-castles.mdx`
+
+## <https://rpgcharacters.wordpress.com/maps>
+
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 
 ## <https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BA%D0%BE%D1%80%D0%B8>
 
@@ -7866,6 +8522,7 @@
 
 ## <https://slyflourish.com/1d100_eberron_factions.html>
 
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
 
 ## <https://slyflourish.com/1d100_forgotten_realms_factions.html>
@@ -7882,6 +8539,7 @@
 
 ## <https://slyflourish.com/5e_encounter_building.html>
 
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 - `src/content/posts/translations/slyflourish-new-dms-guide-to-encounters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
 
@@ -7899,20 +8557,21 @@
 
 ## <https://slyflourish.com/ancient_monuments.html>
 
-- `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
-
-## <https://slyflourish.com/balancing_combat_for_one_on_one.html>
-
-- `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/be_a_great_player.html>
 
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
 
+## <https://slyflourish.com/beats_of_a_dungeon_crawl.html>
+
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
+
 ## <https://slyflourish.com/build_worlds_not_stories.html>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
 
 ## <https://slyflourish.com/choose_monsters_based_on_the_story.html>
 
@@ -7942,6 +8601,15 @@
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
+## <https://slyflourish.com/dragon_heist_chapter_1.html>
+
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
+
+## <https://slyflourish.com/dragon_heist_session_zero.html>
+
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
+
 ## <https://slyflourish.com/facebook_surveys.html>
 
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
@@ -7953,6 +8621,10 @@
 ## <https://slyflourish.com/flow.html>
 
 - `src/content/posts/translations/slyflourish-sharing-secrets.mdx`
+
+## <https://slyflourish.com/flow_of_trap_detection.html>
+
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 
 ## <https://slyflourish.com/fronts_in_dnd.html>
 
@@ -7973,6 +8645,7 @@
 ## <https://slyflourish.com/guide_to_narrative_combat.html>
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 
 ## <https://slyflourish.com/guide_to_published_adventures.html>
@@ -7980,6 +8653,10 @@
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
+
+## <https://slyflourish.com/heist_of_wdh.html>
+
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
 
 ## <https://slyflourish.com/high_level_swarms.html>
 
@@ -8033,17 +8710,28 @@
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
 - `src/content/posts/translations/ludusludorum-low-prep-6-blending-scenarios.mdx`
+- `src/content/posts/translations/slyflourish-failing-forward-on-a-banshee-tpk.mdx`
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
 - `src/content/posts/translations/slyflourish-looking-back-on-fronts.mdx`
 
 ## <https://slyflourish.com/lazydmsworkbook>
 
 - `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/lazydmsworkbook/index.html>
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/letting_go_of_defined_encounters.html>
+
+- `src/content/posts/translations/slyflourish-running-the-final-enemy.mdx`
+- `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
+
+## <https://slyflourish.com/luck.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
 
 ## <https://slyflourish.com/method_npcs.html>
 
@@ -8052,7 +8740,16 @@
 ## <https://slyflourish.com/mob_calculator.html>
 
 - `src/content/posts/translations/slyflourish-always-be-learning.mdx`
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/pimp_my_orcus.html>
+
+- `src/content/posts/translations/slyflourish-failing-forward-on-a-banshee-tpk.mdx`
+
+## <https://slyflourish.com/progress_clocks_in_dnd.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
 
 ## <https://slyflourish.com/quests_for_villains.html>
 
@@ -8064,6 +8761,7 @@
 
 ## <https://slyflourish.com/random_trap_generator.html>
 
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://slyflourish.com/randomness_creativity_and_dnd.html>
@@ -8072,6 +8770,7 @@
 
 ## <https://slyflourish.com/relics.html>
 
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 - `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
@@ -8095,8 +8794,12 @@
 ## <https://slyflourish.com/returnofthelazydm/index.html>
 
 - `src/content/posts/translations/shea-running-downtime-sessions.mdx`
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+- `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
 - `src/content/posts/translations/thinking-two-horizons-out.mdx`
 
 ## <https://slyflourish.com/reusing_secrets_and_clues.html>
@@ -8111,9 +8814,41 @@
 
 - `src/content/posts/translations/slyflourish-the-lazy-encounter-benchmark.mdx`
 
+## <https://slyflourish.com/running_1_to_30.html>
+
+- `src/content/posts/translations/slyflourish-failing-forward-on-a-banshee-tpk.mdx`
+
+## <https://slyflourish.com/running_combat_adventures.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
 ## <https://slyflourish.com/running_curse_of_strahd.html>
 
 - `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
+
+## <https://slyflourish.com/running_defense_adventures.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
+## <https://slyflourish.com/running_dungeon_crawls.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
+## <https://slyflourish.com/running_intrigue_adventures.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
+## <https://slyflourish.com/running_investigations_and_mysteries.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
+## <https://slyflourish.com/running_mashups_and_the_undefined.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
+
+## <https://slyflourish.com/running_missions.html>
+
+- `src/content/posts/translations/slyflourish-running-infiltration-adventures.mdx`
 
 ## <https://slyflourish.com/running_rise_of_tiamat.html>
 
@@ -8123,9 +8858,17 @@
 
 - `src/content/posts/translations/slyflourish-building-1st-level-encounters.mdx`
 
+## <https://slyflourish.com/running_wdh_chapter_3_fireball.html>
+
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
+
 ## <https://slyflourish.com/seven_samurai_dnd.html>
 
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+
+## <https://slyflourish.com/starting_strong.html>
+
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
 
 ## <https://slyflourish.com/starting_strong_at_your_first_dnd_game.html>
 
@@ -8176,6 +8919,10 @@
 - `src/content/posts/translations/slyflourish-facing-insurmountable-foes.mdx`
 - `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 
+## <https://slyflourish.com/two_thugs_in_the_woods.html>
+
+- `src/content/posts/translations/slyflourish-running-the-final-enemy.mdx`
+
 ## <https://slyflourish.com/tying_characters_to_a_campaigns_theme.html>
 
 - `src/content/posts/translations/slyflourish-building-great-dnd-characters.mdx`
@@ -8187,6 +8934,10 @@
 ## <https://slyflourish.com/understanding_streaming_dnd.html>
 
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
+
+## <https://slyflourish.com/wdh_chapter_2.html>
+
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
 
 ## <https://slyflourish.com/what_does_cr_mean.html>
 
@@ -8635,14 +9386,13 @@
 - `src/content/posts/translations/tabletopbuilds-components.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
-## <https://tabletopbuilds.com/complete-guide-to-tools-in-dnd-5e>
-
-- `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
-- `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
-
 ## <https://tabletopbuilds.com/core-tenets>
 
 - `src/content/posts/translations/tabletopbuilds-components.mdx`
+
+## <https://tabletopbuilds.com/flagship-build-oath-of-the-watchers-paladin>
+
+- `src/content/posts/translations/tabletopbuilds-hiding-surprise-and-more.mdx`
 
 ## <https://tabletopbuilds.com/flagship-build-twilight-domain-cleric>
 
@@ -8662,6 +9412,7 @@
 
 ## <https://tabletopbuilds.com/optimized-feat-guide-for-dd-5e>
 
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
 - `src/content/posts/translations/tabletopbuilds-healthy-paranoia.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 - `src/content/posts/translations/tabletopbuilds-the-myth-of-party-roles.mdx`
@@ -8679,6 +9430,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-ability-checks.mdx`
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
+
+## <https://tabletopbuilds.com/spell-spotlight-silvery-barbs>
+
+- `src/content/posts/translations/tabletopbuilds-hiding-surprise-and-more.mdx`
 
 ## <https://tabletopbuilds.com/the-squishy-caster-fallacy>
 
@@ -12452,6 +13207,10 @@
 
 - `src/content/posts/translations/arma-top-myths-renaissance-martial-arts-swords.mdx`
 
+## <https://thecampaign20xx.blogspot.com/2016/08/dungeons-dragons-guide-to-storm-kings.html>
+
+- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`
+
 ## <https://thecoolmama.wordpress.com/2017/10/06/lost-mine-of-phandelver-remix-pt-3-npc-descriptions>
 
 - `src/content/posts/translations/alexandrian-advanced-npc-roleplaying-templates.mdx`
@@ -12834,6 +13593,10 @@
 
 - `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
 
+## <https://vk.com/@dungeonsandsuffering-kak-dd-izbavilo-poluorkov-ot-trevozhnyh-namekov>
+
+- `src/content/posts/translations/dmdavid-how-dd-shed-the-troubling-implications-of-half-orcs.mdx`
+
 ## <https://vk.com/@dungeonsandsuffering-kak-ispolzovat-metageim-igrokov-chtoby-zaputat-ih-i-uluchshi>
 
 - `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
@@ -13118,6 +13881,10 @@
 
 - `src/content/posts/translations/dmdavid-fixing-obnoxious-people-shrank-appeal.mdx`
 
+## <https://web.archive.org/web/20141025000647/http://www.theweem.com/2012/02/01/caves-of-chaos-reimagined-by-weem>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-14-phandalin-redux.mdx`
+
 ## <https://web.archive.org/web/20141222133314/http://www.insideyork.co.uk/what-to-see/shambles.html>
 
 - `src/content/posts/translations/ludusludorum-get-medieval-town.mdx`
@@ -13165,6 +13932,10 @@
 ## <https://web.archive.org/web/20170820163612/http://www.critical-hits.com:80/blog/2011/02/28/the-combat-out>
 
 - `src/content/posts/translations/dmdavid-end-combat-before-grind-2016.mdx`
+
+## <https://web.archive.org/web/20180311033624/http://zzarchov.blogspot.com/2018/03/what-is-neoclassical-geek-revival.html>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
 ## <https://web.archive.org/web/20190402024933/https://www.drivethrurpg.com/product/146862/Hack--Slash-Blog-Compendium-II>
 
@@ -13324,6 +14095,10 @@
 
 - `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
+## <https://www.acast.com/thedungeonsdragonspodcast/2nd-edition-dandd>
+
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
+
 ## <https://www.advancedtissue.com/signs-wound-healing-stages>
 
 - `src/content/posts/translations/delta-healing-through-ages.mdx`
@@ -13338,8 +14113,10 @@
 
 ## <https://www.amazon.com/Dungeon-Masters-Guide-Core-Rulebook/dp/0786965622/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=5UQGH4F76XZIJEU2&creativeASIN=0786965622>
 
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
 - `src/content/posts/translations/slyflourish-running-hordes.mdx`
+- `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
 
 ## <https://www.amazon.com/Dungeons-Dragons-Starter-Set-Fundamentals/dp/0786965592/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=GCSMYQB22BV5VWEK&creativeASIN=0786965592>
 
@@ -13357,8 +14134,11 @@
 
 ## <https://www.amazon.com/Monster-Manual-Core-Rulebook-Wizards/dp/0786965614/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=3IOCHKLMVDQGHXG4&creativeASIN=0786965614>
 
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
+- `src/content/posts/translations/slyflourish-failing-forward-on-a-banshee-tpk.mdx`
 - `src/content/posts/translations/slyflourish-lazy-approach-to-stronger-monsters.mdx`
 - `src/content/posts/translations/slyflourish-mashing-monsters.mdx`
+- `src/content/posts/translations/slyflourish-running-danger-at-dunwater.mdx`
 
 ## <https://www.amazon.com/Pathfinder-Flip-Mat-Basic-Paizo-Publishing/dp/1601255381/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=53WIQO27773RKS63&creativeASIN=1601255381>
 
@@ -13369,9 +14149,12 @@
 - `src/content/posts/translations/slyflourish-fiasco-relationships.mdx`
 - `src/content/posts/translations/slyflourish-making-counterspell-awesome.mdx`
 - `src/content/posts/translations/slyflourish-running-phandelver.mdx`
+- `src/content/posts/translations/slyflourish-sinister-secret-of-saltmarsh.mdx`
+- `src/content/posts/translations/slyflourish-waterdeep-dragon-heist-chapter-4-dragon-season.mdx`
 
 ## <https://www.amazon.com/Princes-Apocalypse-D-Accessory/dp/0786965789/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=CF3Z5JECJQLAXLVD&creativeASIN=0786965789>
 
+- `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
 
 ## <https://www.amazon.com/Sparta-Ultimate-Warriors-Everything-Civilization-ebook/dp/B01F4JXA76>
@@ -13389,6 +14172,10 @@
 ## <https://www.amazon.com/Time-Travelers-Wife-Audrey-Niffenegger/dp/015602943X>
 
 - `src/content/posts/translations/five-kinds-of-plot.mdx`
+
+## <https://www.amazon.com/Xanathars-Guide-Everything-Wizards-Team/dp/0786966114/ref=sr_1_1?dchild=1&keywords=xanathar&qid=1595552290&sr=8-1>
+
+- `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
 
 ## <https://www.amazon.com/dp/0786965592>
 
@@ -13584,6 +14371,14 @@
 
 - `src/content/posts/translations/dmdavid-media-furor-introduced-dd-to-america.mdx`
 
+## <https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Investigator%20Cartographer>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
+## <https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Occultist%20Geomancer>
+
+- `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
+
 ## <https://www.arkenstonepublishing.net/isabout/2021/02/18/the-sacrament-of-death>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
@@ -13679,14 +14474,9 @@
 
 - `src/content/posts/translations/good-generic-wilderness-encounter-tables.mdx`
 
-## <https://www.bastionland.com/2016/01/choices-and-consequences-pick-or-push.html>
+## <https://www.bastionland.com/2018/08/34-good-traps.html>
 
-- `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
-
-## <https://www.bastionland.com/2018/09/the-ici-doctrine-information-choice.html>
-
-- `src/content/posts/translations/prismatic-wasteland-secret-to-realism-in-games.mdx`
-- `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+- `src/content/posts/translations/prismaticwasteland-hacking-lockpicking-to-unlock-hacking.mdx`
 
 ## <https://www.beadleandgrimms.com/store-swag/lulu-plushy>
 
@@ -14179,6 +14969,7 @@
 
 ## <https://www.dmsguild.com/browse.php?author=Eugene%20Mokeiev>
 
+- `src/content/posts/translations/designing-an-interesting-dungeon.mdx`
 - `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
 - `src/content/posts/translations/mokeiev-random-encounters.mdx`
 
@@ -14441,6 +15232,11 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://www.dmsguild.com/product/264021/First-Blush?affiliate_id=1869853>
+
+- `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
+- `src/content/posts/translations/dndduet-player-tips.mdx`
+
 ## <https://www.dmsguild.com/product/269398/Heroes-of-Baldurs-Gate-5e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
@@ -14460,6 +15256,10 @@
 ## <https://www.dmsguild.com/product/290286/Lulus-Guide-to-Hollyphants>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
+
+## <https://www.dmsguild.com/product/292826/The-Mushroom-Plague>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-owlbear.mdx`
 
 ## <https://www.dmsguild.com/product/305891/Palants-Guide-to-Combat>
 
@@ -14537,13 +15337,30 @@
 
 - `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
 
+## <https://www.dndbeyond.com/compendium/rules/basic-rules/appendix-a-conditions>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-mimic.mdx`
+
+## <https://www.dndbeyond.com/compendium/rules/basic-rules/combat>
+
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
+
 ## <https://www.dndbeyond.com/compendium/rules/basic-rules/monsters>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+- `src/content/posts/translations/dumpstat-deep-dive-the-mimic.mdx`
+
+## <https://www.dndbeyond.com/compendium/rules/basic-rules/using-ability-scores>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-mimic.mdx`
 
 ## <https://www.dndbeyond.com/compendium/rules/dmg/dungeon-masters-workshop>
 
 - `src/content/posts/translations/blackcitadel-strongholds-and-sidekicks.mdx`
+
+## <https://www.dndbeyond.com/compendium/rules/phb/combat>
+
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
 
 ## <https://www.dndbeyond.com/equipment/airship>
 
@@ -14863,6 +15680,7 @@
 
 ## <https://www.dndbeyond.com/essentials/continue-the-adventure>
 
+- `src/content/posts/translations/slyflourish-balancing-combat-for-one-on-one.mdx`
 - `src/content/posts/translations/slyflourish-combining-starter-and-essentials.mdx`
 
 ## <https://www.dndbeyond.com/feats/chef>
@@ -14876,6 +15694,10 @@
 ## <https://www.dndbeyond.com/forums/dungeons-dragons-discussion/homebrew-house-rules/14899-house-rules-you-use-in-your-5e-campaign>
 
 - `src/content/posts/translations/house-rules-to-consider.mdx`
+
+## <https://www.dndbeyond.com/magic-items/all-purpose-tool>
+
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
 
 ## <https://www.dndbeyond.com/magic-items/broom-of-flying>
 
@@ -14892,6 +15714,18 @@
 ## <https://www.dndbeyond.com/magic-items/dragon-slayer-longsword>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndbeyond.com/magic-items/living-gloves>
+
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
+
+## <https://www.dndbeyond.com/magic-items/pipes-of-haunting>
+
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
+
+## <https://www.dndbeyond.com/magic-items/pipes-of-the-sewers>
+
+- `src/content/posts/translations/tabletopbuilds-complete-guide-to-tools-in-dnd-5e.mdx`
 
 ## <https://www.dndbeyond.com/magic-items/ring-of-fire-resistance>
 
@@ -15083,6 +15917,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/sources/gos>
+
+- `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
+
 ## <https://www.dndbeyond.com/sources/lmop>
 
 - `src/content/posts/translations/social-encounter-statblocks-dnd-5e.mdx`
@@ -15190,6 +16028,10 @@
 ## <https://www.dndbeyond.com/spells/whirlwind>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dragonsfoot.org/forums/viewtopic.php?f=11&hilit=rust&p=774183&t=37952>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-owlbear.mdx`
 
 ## <https://www.dragonsfoot.org/forums/viewtopic.php?f=11&t=35588&p=789009>
 
@@ -15345,6 +16187,10 @@
 
 - `src/content/posts/translations/nastier-specials.mdx`
 
+## <https://www.drivethrurpg.com/product/118994/13th-Age-Core-Book?affiliate_id=70406>
+
+- `src/content/posts/translations/slyflourish-the-flee-action.mdx`
+
 ## <https://www.drivethrurpg.com/product/11900/Ptolus-Deluxe-City-Map?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-weaving-the-background.mdx`
@@ -15364,6 +16210,10 @@
 ## <https://www.drivethrurpg.com/product/123202/Castle-of-the-Mad-Archmage-Adventure-Book?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
+
+## <https://www.drivethrurpg.com/product/123365/Council-of-Spiders-4e>
+
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
 
 ## <https://www.drivethrurpg.com/product/12643/Ptolus-Deluxe-Map-Pack?affiliate_id=81207>
 
@@ -15398,6 +16248,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-session-9-miscellanea.mdx`
 
+## <https://www.drivethrurpg.com/product/168539/Menzoberranzan-City-of-Intrigue-4e>
+
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
+
 ## <https://www.drivethrurpg.com/product/16937/Battlesystem-Skirmishes-2e?affiliate_id=428743>
 
 - `src/content/posts/translations/dragon-cults.mdx`
@@ -15405,6 +16259,10 @@
 ## <https://www.drivethrurpg.com/product/16975/GAZ3-The-Principalities-of-Glantri-Basic?affiliate_id=428743>
 
 - `src/content/posts/translations/dragon-cults.mdx`
+
+## <https://www.drivethrurpg.com/product/170096/Unearthed-Arcana-1e>
+
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
 
 ## <https://www.drivethrurpg.com/product/170689/Blades-in-the-Dark?affiliate_id=81207>
 
@@ -15421,6 +16279,14 @@
 ## <https://www.drivethrurpg.com/product/17165/DD-Companion-Set-BECMI-Ed-Basic?affiliate_id=428743>
 
 - `src/content/posts/translations/dragon-cults.mdx`
+
+## <https://www.drivethrurpg.com/product/17171/DD-Rules-Cyclopedia-Basic?affiliate_id=8278>
+
+- `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
+
+## <https://www.drivethrurpg.com/product/17552/Dungeon-Master-Guide-Revised-2e?affiliate_id=8278>
+
+- `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
 
 ## <https://www.drivethrurpg.com/product/177116/RuneQuest-2nd-Edition-1980>
 
@@ -15447,6 +16313,10 @@
 ## <https://www.drivethrurpg.com/product/197158/Maze-Rats?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-memorable-npcs.mdx`
+
+## <https://www.drivethrurpg.com/product/224392/Paranoia--First-Edition>
+
+- `src/content/posts/translations/dmdavid-why-dungeon-dragons-dropped-assassins-and-renamed-thieves.mdx`
 
 ## <https://www.drivethrurpg.com/product/225959/SEVEN-VOYAGES-of-ZYLARTHEN-Volume-4-The-Campaign?src=hottest_filtered>
 
@@ -15520,6 +16390,10 @@
 - `src/content/posts/translations/alexandrian-long-term-scenario-hooks.mdx`
 - `src/content/posts/translations/alexandrian-memorable-npcs.mdx`
 
+## <https://www.drivethrurpg.com/product/273816/Lamps-Light-Sanitarium-A-horror-campaign-for-5e?affiliate_id=70406>
+
+- `src/content/posts/translations/slyflourish-gos-chapter-8-the-styes.mdx`
+
 ## <https://www.drivethrurpg.com/product/275220/Crawlthulhu-Issue-2>
 
 - `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
@@ -15587,6 +16461,10 @@
 ## <https://www.drivethrurpg.com/product/333585/Cyberpunk-RED?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-skimming-scenarios.mdx`
+
+## <https://www.drivethrurpg.com/product/335610/The-Anatomy-of-Adventure>
+
+- `src/content/posts/translations/designing-an-interesting-dungeon.mdx`
 
 ## <https://www.drivethrurpg.com/product/337515/The-Majestic-Fantasy-RPG-Basic-Rules>
 
@@ -15748,6 +16626,10 @@
 
 - `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
 
+## <https://www.facebook.com/media/set?set=a.10153752904736071.1073741841.73340321070&type=1&l=63cafc786d>
+
+- `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
 ## <https://www.facebook.com/profile.php?id=100008212307324>
 
 - `src/content/posts/forgotten-realms/emerald-enclave.mdx`
@@ -15804,6 +16686,10 @@
 
 - `src/content/posts/translations/pleasures-of-osr-secrecy-and-discovery.mdx`
 
+## <https://www.geekeratimedia.com/2010/12/d-morale-through-ages.html>
+
+- `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
+
 ## <https://www.giantitp.com/cgi-bin/GiantITP/ootscript>
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
@@ -15819,6 +16705,10 @@
 ## <https://www.gimp.org>
 
 - `src/content/posts/translations/wolfe-fantasy-sandbox-make-a-map.mdx`
+
+## <https://www.gmbinder.com/share/-LbzMgibuX6KJfSl9dx4>
+
+- `src/content/posts/translations/dumpstat-deep-dive-the-mimic.mdx`
 
 ## <https://www.gmbinder.com/share/-M5vnhK3iRLjM-hplMmK>
 
@@ -15940,6 +16830,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-3-people-and-gods.mdx`
 
+## <https://www.judgesguild.com/product>
+
+- `src/content/posts/translations/my-realms-starter-set-sandbox-11-mount-hotenow.mdx`
+
 ## <https://www.keithrobinson.me/thekyngdoms/interviews/garygygax.php>
 
 - `src/content/posts/translations/dmdavid-palace-silver-princess-scandal.mdx`
@@ -15971,6 +16865,10 @@
 ## <https://www.kickstarter.com/projects/modiphius/corvus-bellis-infinity-roleplaying-game>
 
 - `src/content/posts/translations/alexandrian-universal-npc-roleplaying-template.mdx`
+
+## <https://www.kickstarter.com/projects/slyflourish/fantastic-adventures-ruins-of-the-grendleroot-for-5e?ref=40j763>
+
+- `src/content/posts/translations/slyflourish-tammerauts-fate.mdx`
 
 ## <https://www.lastgaspgrimoire.com/do-not-take-me-for-some-turner-of-cheap-tricks>
 
@@ -16348,10 +17246,6 @@
 
 - `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
 
-## <https://www.prismaticwasteland.com/blog/hacking-lockpicking-to-unlock-hacking>
-
-- `src/content/posts/translations/prismaticwasteland-hostile-negotiations-a-framework-for-social-combat.mdx`
-
 ## <https://www.prismaticwasteland.com/blog/my-favorite-trap>
 
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
@@ -16455,6 +17349,10 @@
 ## <https://www.reddit.com/r/characterdrawing/comments/8fi5jh/rf_a_little_angry_halfling_barbearian>
 
 - `src/content/posts/translations/dump-stat-deep-dive-barbarian-class.mdx`
+
+## <https://www.reddit.com/r/dndnext/comments/9szb2i/i_ran_a_false_hydra_this_week_it_was_amazing_if>
+
+- `src/content/posts/translations/slyflourish-gos-chapter-8-the-styes.mdx`
 
 ## <https://www.reddit.com/r/gamedesign/comments/b5qdi0/the_tyranny_of_fun>
 

@@ -1,0 +1,49 @@
+{
+  "canonicalUrl": "https://www.themonstersknow.com/owlbear-tactics/",
+  "title": "Owlbear Tactics",
+  "terms": [
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 458,
+          "match": "DC",
+          "excerpt": "…for maintaining concentration on a sustained spell: a Wisdom check with a DC of 10 or half the damage inflicted by a different melee opponent, whichever is g…",
+          "dcValue": 10
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 152,
+          "match": "focus",
+          "excerpt": "…and until it’s struck by a melee attack, in which case it will switch its focus to the last PC who’s done melee damage to it. (It doesn’t understand range…"
+        }
+      ]
+    },
+    {
+      "original": "Darkvision",
+      "translation": "Темнозрение",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 772,
+          "match": "darkvision",
+          "excerpt": "…s well, able to outrun most player characters. Finally, they have standard darkvision, so we can assume that they’re active primarily at night and/or undergroun…"
+        }
+      ]
+    }
+  ]
+}

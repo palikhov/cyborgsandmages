@@ -1,0 +1,126 @@
+{
+  "canonicalUrl": "https://slyflourish.com/balancing_combat_for_one_on_one.html",
+  "title": "Balancing D&D Combat for One-on-One Play",
+  "terms": [
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 74,
+          "column": 186,
+          "match": "AC",
+          "excerpt": "…ivine word</em> ability. She still has a boatload of hit points and a high AC.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Cleric",
+      "translation": "Клерик",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 69,
+          "column": 75,
+          "match": "cleric",
+          "excerpt": "<p>Area-of-effect spells may be a problem as well. A single fighter and a cleric might be good facing a smaller number of foes but fireball might be a big…"
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 278,
+          "match": "focus",
+          "excerpt": "…n with a single player than with a larger group. The story of the game can focus on that one particular character. The story, maybe the whole world itself,…"
+        }
+      ]
+    },
+    {
+      "original": "Challenge Rating",
+      "translation": "Показатель Опасности",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 29,
+          "column": 368,
+          "match": "challenge rating",
+          "excerpt": "…encounter building guidelines</a> to get a rough gauge for the appropriate challenge rating for a character to face at a given level. We can use the following rough g…"
+        }
+      ]
+    },
+    {
+      "original": "CR",
+      "translation": "ПО",
+      "context": "показатель опасности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 36,
+          "column": 23,
+          "match": "CR",
+          "excerpt": "<li>One creature of a CR 1/4 of the characters level.</li>"
+        },
+        {
+          "line": 37,
+          "column": 24,
+          "match": "CR",
+          "excerpt": "<li>Two creatures of a CR 1/10th of the characters level.</li>"
+        },
+        {
+          "line": 41,
+          "column": 23,
+          "match": "CR",
+          "excerpt": "<li>One creature of a CR 1/2 of the characters level.</li>"
+        },
+        {
+          "line": 42,
+          "column": 24,
+          "match": "CR",
+          "excerpt": "<li>Two creatures of a CR 1/4 of the characters level.</li>"
+        },
+        {
+          "line": 43,
+          "column": 25,
+          "match": "CR",
+          "excerpt": "<li>Four creatures of a CR 1/10th of the characters level.</li>"
+        }
+      ]
+    },
+    {
+      "original": "stat block",
+      "translation": "блок параметров",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 456,
+          "match": "stat block",
+          "excerpt": "…ines</a> to create sidekicks up to 20th level starting with a baseline NPC stat block. One advantage of the UA sidekick rules is that you can apply them to any…"
+        },
+        {
+          "line": 24,
+          "column": 541,
+          "match": "stat block",
+          "excerpt": "…. One advantage of the UA sidekick rules is that you can apply them to any stat block in the <a href=\" >Monster Manual</a>. Thus, a character can have a town gu…"
+        },
+        {
+          "line": 74,
+          "column": 30,
+          "match": "stat block",
+          "excerpt": "<p>We can probably tweak her stat block in other ways, selectively forgetting about her regeneration and <em>divin…"
+        }
+      ]
+    }
+  ]
+}
