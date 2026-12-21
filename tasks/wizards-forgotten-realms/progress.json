@@ -309,7 +309,7 @@
   },
   "RU-009": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-u6asEt",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RU/Room 7-Ghoul Pool.html",
@@ -318,14 +318,57 @@
         "sha256": "3af40815c870e702b9d8b8c586c652787eced096b43ca76769afb9610c9f3d4f"
       }
     ],
-    "step": "media",
-    "next": "Сверить подписи и легенду, внести термины",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050601a",
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-u6asEt\\article-c168a41265bf51a2370b0408558b9fb34de696122ad158bd18b30ebff7df409c.json",
     "assets": 2,
-    "attachments": 2
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 7. Бассейн с упырями (УС 7)",
+    "glossary": "Ghoul Pool, Moving Wall Trap, Camouflaged Pit Trap, Swim, golembane scarab, +1 silvered longsword, detect undead, false door, Well-Hidden Portcullis Trap, Jump, standing Jump, poster map, pinned, multiple targets, blinding sickness, filth fever, stench, Fortitude, sickened, grapple, grapple check, space, underwater combat, off-balance, Dex, total cover, freedom of movement, concealment, concentration, golem",
+    "termUsage": "92 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-u6asEt\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-7-ghoul-pool.mdx",
+    "sourceReview": "01.06.2005. Одна статья, byline подтверждена. Печатная ссылка, соседние комнаты 8–10 и заголовок совпали по x=dnd/ru/20050601a. По slug, x, заголовку и реестрам дубля нет. В одном адресе введения перед путём ошибочно стоит href=%22. Проверены ключ и правильный повтор в конце. Обе ссылки вручную заменены на RU-001. Дважды сохранена обзорная карта. Harbinger 965800000 подтверждён по серии. Доступность внешних Adobe, каталога и обзорной карты в сети, конкретный снимок Wayback не подтверждены.",
+    "formatReview": "Сохранены восемь полей сводки, 13 проверок, в том числе две отдельных проверки Поиска 24, карты и указание на фрагмент 5, два отрывка вслух, общее устройство и три ловушки, упыри, сокровища, четыре зацепки, фрагмент карты после последней, обе ссылки и биография.",
+    "imageReview": "Два JPEG совпали побайтно, ссылки локальные. Проверены CRC и SHA-256 двух архивов, оба одностраничных PDF отрисованы. Сверены шесть G, северная полоса ямы в две клетки, решётка, ложная дверь на юге и красное выделение фрагмента 5. На карте миниатюр название едва видно, нет обозначений ловушек. Заголовок и легенда переведены рядом. В HTML размеры ZIP 417 и 419 КБ, фактически 32 572 и 475 419 байт. По одному File. Обложки и авторства карт нет.",
+    "fidelity": "Сверены все абзацы, УС 7 и ПО 2 каждой ловушки. Для решётки во врезке Поиск 24 и Обезвреживание 20, в параметрах 20 и 29. Несогласованность источника сохранена. Обнаружение только после открытия люка, прыжок и Реакция 15 с помощью +2, при открытии люка Реакция 20. Сила 10/24/30/20, кольцо, удержание и повторная атака проверены. Порог 20 фунтов, 10 футов пола, атака +10 и 3к6. В первом раунде 0 футов, затем 5 в начале, толщина 10. Глубина 30, вода 15, падение 0, обе болезни каждый раунд. Зловоние в 10 футах, Стойкость 15, 1к6+4 минут, 24 часа, исключение для упыря. Плавание должно превысить проверку захвата, это дополнительная проверка. На с. 92–93 бой под водой, штраф −2, половина только естественного урона, Плавание 15, КЗ и +2, укрытие отдельно от маскировки. Поиск 35 отдельно, 2 500 + 2 405 = 4 905 зм.",
+    "independent": "Редактор сверил весь текст, механику и карты, подтвердил расхождение КС и размеров, исправление ссылки. Приняты все замечания о радиусе проверки дварфа, отсутствии гарантии вскрытия, ширине полосы, цепях и перемещении при захвате.",
+    "proofreading": "Отдельно вычитаны все элементы, включая название, описание, ссылки и обе подписи. Убраны повторы и двусмысленности в проверках дварфа, легенде, условиях повторного взвода, заражения и укрытия.",
+    "recheck": "Исправленные места снова сопоставлены с соседними предложениями и планом. Сверены расстояния, направление падения пола, тип двери, ржавые кандалы, кто кого тянет, ограничение по размерам и строгий порог проверки Плавания.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-010": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 8-The Grim Statue.html",
+        "title": "Return to Undermountain: Room 8: The Grim Statue (EL 12)",
+        "printId": "dnd/ru/20050615a",
+        "sha256": "20d468da920e53f8d103e73ab5fe39a0241b11ad2c60fa0a9106fbf7939b1f71"
+      }
+    ],
+    "step": "fidelity",
+    "next": "Сверить с оригиналом и передать на независимую проверку",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050615a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC\\article-5e2cc0412514f014b4b65c2667a0c7b6ec82e4951a11dd533d510ab1dcce0d99.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 8. Мрачная статуя (УС 12)",
+    "glossary": "The Grim Statue, succubus, hezrou, continual flame, evocation, strong evil, bracers of armor +3, Sense Motive, Bluff, demons, telepathically, polymorphed, Abyssal, Celestial, summoning, ogre, initiative modifier, Grim Statue Lightning Trap, spell effect, lightning bolt, initiative order, line, immune to electricity, turn, Dretches, chaos hammer, unholy blight, melee, teleport ability, armor bonus, Evermeet, Evermeet Wizard, Erinyes, cold iron, vrock, noble house, planar ally, behir",
+    "termUsage": "94 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx"
   }
 }

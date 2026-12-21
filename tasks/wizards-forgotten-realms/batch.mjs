@@ -25,6 +25,7 @@ const groups = [
   ['RB', 'Realms by Night', 11],
   ['CV', 'Circle of Vehlarr', 7],
   ['ES', 'Elminster Speaks', 67],
+  ['AL', 'Adventure Locales', 12],
 ];
 const state = item => progress[item.id]?.state ?? 'pending';
 const article = item => 'src/content/posts/' + category + '/' + item.slug + '.mdx';
@@ -49,7 +50,7 @@ function validate() {
   assert.ok(progress && typeof progress === 'object' && !Array.isArray(progress));
   for (const key of Object.keys(progress)) assert.ok(ids.has(key), 'Неизвестный ID ' + key);
   for (const entry of terms) {
-    for (const ref of entry.notes.match(/\b(?:RU|PG|RT|BK|RL|MC|WN|RP|RB|CV|ES)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
+    for (const ref of entry.notes.match(/\b(?:RU|PG|RT|BK|RL|MC|WN|RP|RB|CV|ES|AL)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
   }
   let i = 0, registry;
   for (const [prefix, series, size] of groups) {
@@ -73,6 +74,7 @@ function validate() {
         RB: n <= 10 ? 'forgottenrealms/DnD_RBN_' : 'dnd/article.asp?x=fr/fx',
         CV: 'forgottenrealms/DnD_CoV_',
         ES: n <= 62 ? 'dnd/article.asp?x=fr/fx' : 'default.asp?x=dnd/es/',
+        AL: 'default.asp?x=dnd/al/',
       }[prefix];
       const base = 'https://web.archive.org/web/2016/http://archive.wizards.com/' + route;
       if (prefix === 'BK') {
@@ -113,6 +115,8 @@ function validate() {
         assert.equal(item.url, base + code, key);
         if (n <= 66) assert.ok(item.title.startsWith('Part ' + n + ': '), key);
         else assert.equal(item.title, 'Wrapup Compilation', key);
+      } else if (prefix === 'AL') {
+        assert.equal(item.url, base + item.listedDate.replaceAll('-', '') + 'a', key);
       } else {
         assert.ok(item.url.startsWith(base) && /^\d{8}[a-z]+$/.test(item.url.slice(base.length)), key);
       }
