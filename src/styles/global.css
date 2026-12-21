@@ -76,6 +76,47 @@ a.tag {
 	@apply mb-1 mr-1 whitespace-pre-wrap rounded bg-brand-ivory px-1.5 py-0.5 font-sans text-sm font-medium text-brand-mist no-underline hover:bg-brand-crimson hover:text-white;
 }
 
+/* Метки комнат на обзорной карте первого уровня Подгорья (600 × 826). */
+.prose a[href^="/images/undermountain-room-8-the-grim-statue-2.jpg#room-"] {
+	position: relative;
+	display: block;
+	max-width: 600px;
+	margin-inline: auto;
+
+	& img {
+		display: block;
+		width: 100%;
+		height: auto;
+		margin: 0;
+	}
+
+	&[href$="#room-1"] { --room-x: 67.17%; --room-y: 41.04%; }
+	&[href$="#room-2"] { --room-x: 60.00%; --room-y: 40.68%; }
+	&[href$="#room-3"] { --room-x: 56.83%; --room-y: 42.62%; }
+	&[href$="#room-4"] { --room-x: 52.67%; --room-y: 42.62%; }
+	&[href$="#room-9"] { --room-x: 32.17%; --room-y: 34.14%; }
+
+	&::after {
+		content: "";
+		position: absolute;
+		left: var(--room-x);
+		top: var(--room-y);
+		transform: translate(-50%, -50%);
+		width: 3.7%;
+		aspect-ratio: 1;
+		border: 2px solid #b91c1c;
+		border-radius: 50%;
+		box-shadow: 0 0 0 1px white, inset 0 0 0 1px white;
+		pointer-events: none;
+	}
+
+	&[href$="#room-9"]::after {
+		width: 4.5%;
+		aspect-ratio: 3 / 4;
+		border-radius: 15%;
+	}
+}
+
 .prose table {
 	@apply font-sans text-sm sm:text-base;
 }

@@ -73,6 +73,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c>
 
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors.mdx`
@@ -80,6 +81,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-7-ghoul-pool.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-9-the-lanceboard.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103>
 
@@ -102,7 +104,12 @@
 
 ## <http://archive.wizards.com/default.asp?x=products/dndacc/886610000>
 
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndacc/965820000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/965800000>
 
@@ -111,6 +118,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/965830000>
 
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
@@ -122,6 +130,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/966250000>
 
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 
@@ -133,13 +142,19 @@
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/966990000>
 
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-6-undeath-trap.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-9-the-lanceboard.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/967010000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndmin/967380000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/fracc/179290000>
 
@@ -148,6 +163,10 @@
 ## <http://archive.wizards.com/default.asp?x=products/fracc/881620000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/fracc/965660000>
+
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 
 ## <http://archive.wizards.com/dnd/Article.aspx?x=dnd/4art/elminster>
 
@@ -2158,7 +2177,9 @@
 
 ## <http://www.adobe.com>
 
+- `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-9-the-lanceboard.mdx`
 
 ## <http://www.adobe.com/products/acrobat>
 
