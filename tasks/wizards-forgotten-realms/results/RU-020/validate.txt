@@ -1,0 +1,14 @@
+{
+  "ok": false,
+  "errors": [
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\DRDG.zip'",
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\RtU_DRDG_Descriptions.zip'"
+  ],
+  "warnings": [],
+  "images": 0,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}

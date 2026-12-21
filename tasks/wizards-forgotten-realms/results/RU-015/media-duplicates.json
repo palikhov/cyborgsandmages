@@ -1,0 +1,72 @@
+{
+  "identicalImages": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_rpg_illo.jpg",
+      "filename": "originals\\wizards-forgotten-realms\\RU\\mapCW1_rpg_illo.jpg",
+      "width": 250,
+      "height": 402
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW3_rpg_illo.jpg",
+      "filename": "originals\\wizards-forgotten-realms\\RU\\mapCW3_rpg_illo.jpg",
+      "width": 250,
+      "height": 402
+    }
+  ],
+  "archives": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_rpg.zip",
+      "name": "mapCW1_rpg.zip",
+      "files": [
+        "mapCW1_rpg.pdf"
+      ],
+      "sha256": "75827ad18dbc3e224fc9d7f4f3ad19e44377adb8b852ddc377dad6f8e7f88229",
+      "size": 94500
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_mini.zip",
+      "name": "mapCW1_mini.zip",
+      "files": [
+        "mapCW1_mini.pdf"
+      ],
+      "sha256": "5f34fb7c566a9670f462434e5f95f16e647d1057148e2800e5bd4ae404d03605",
+      "size": 282613
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW2_rpg.zip",
+      "name": "mapCW2_rpg.zip",
+      "files": [
+        "mapCW2_rpg.pdf"
+      ],
+      "sha256": "74153389c941b49cf9dab7e58b138d368dd7502e0c0cd232e33b9b0a728dc51f",
+      "size": 101014
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW2_mini.zip",
+      "name": "mapCW2_mini.zip",
+      "files": [
+        "mapCW2_mini.pdf"
+      ],
+      "sha256": "189709f0d2a3d2935fa3472adabf514276659cd22a6b8349f2814cedb6488581",
+      "size": 291240
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW3_rpg.zip",
+      "name": "mapCW3_rpg.zip",
+      "files": [
+        "mapCW1_rpg.pdf"
+      ],
+      "sha256": "75827ad18dbc3e224fc9d7f4f3ad19e44377adb8b852ddc377dad6f8e7f88229",
+      "size": 94500
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/UM_level1/mapCW3_mini.zip",
+      "name": "mapCW3_mini.zip",
+      "files": [
+        "mapCW1_mini.pdf"
+      ],
+      "sha256": "5f34fb7c566a9670f462434e5f95f16e647d1057148e2800e5bd4ae404d03605",
+      "size": 282613
+    }
+  ]
+}

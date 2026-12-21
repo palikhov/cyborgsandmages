@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx",
+  "changedFiles": [
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 6,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/undermountain-room-12-top-three-rooms",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-n04w2S\\publication.json"

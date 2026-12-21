@@ -190,8 +190,20 @@ for (const [prefix, series] of groups) {
 }
 if (!next) review('final');
 const ready = active || !reviewsDue.length ? next : null;
-const describe = x => ({ ...x, article: article(x), progress: progress[x.id] });
-if (mode === 'check' || mode === 'status') {
+const hasRoom = x => x.id.startsWith('RU-') && (/^Room \d+:/.test(x.title) || x.id === 'RU-028');
+const describe = x => ({ ...x, article: article(x), progress: progress[x.id],
+  ...(hasRoom(x) && { mapTask: 'Проверь второе изображение с расположением комнаты на общей карте. См. подзадачу в TASK.md.' }) });
+if (mode === 'maps') {
+  output(items.filter(x => x.id.startsWith('RU-')).map(x => {
+    const file = state(x) === 'duplicate'
+      ? 'src/content' + new URL(progress[x.id].existingUrl).pathname.replace(/\/$/, '') + '.mdx'
+      : article(x);
+    const images = existsSync(file) ? parseArticle(read(file)).images : [];
+    const image = images[1]?.url ?? null;
+    return { id: x.id, title: x.title, state: state(x), hasRoom: hasRoom(x), image,
+      local: !!image?.startsWith('/images/') && existsSync('public' + decodeURIComponent(image)) };
+  }));
+} else if (mode === 'check' || mode === 'status') {
   output({ total: items.length, last: items.at(-1).id, counts, blocked, reviewsDue, next: ready?.id ?? null,
     titles: titles.length, terms: terms.length,
     complete: !next && !blocked.length && !reviewsDue.length && present(dir + '/report.md') });
@@ -199,7 +211,7 @@ if (mode === 'check' || mode === 'status') {
   output(ready ? describe(ready) : { reviewsDue, blocked });
 } else {
   const item = items.find(x => x.id === id);
-  assert.ok(item && ['show', 'terms'].includes(mode), 'check | next | show ID | terms ID snapshot.json');
+  assert.ok(item && ['show', 'terms'].includes(mode), 'check | next | maps | show ID | terms ID snapshot.json');
   if (mode === 'show') output(describe(item));
   else related(item);
 }

@@ -1,0 +1,42 @@
+---
+import { readFileSync } from "node:fs";
+import BaseLayout from "~layouts/BaseLayout.astro";
+import UndermountainRooms from "~components/UndermountainRooms.astro";
+
+const slug = "forgotten-realms/undermountain-dungeon-room-description-generator";
+const source = readFileSync("src/content/posts/" + slug + ".mdx", "utf8");
+const rooms = source.split("## 100 описаний комнат подземелья")[1]
+	.split("## Материалы на английском языке")[0]
+	.trim().split(/\r?\n(?=\d+\. )/).map((entry, index) => {
+		const prefix = (index + 1) + ". ";
+		if (!entry.startsWith(prefix)) throw new Error("Неверный номер комнаты " + (index + 1));
+		return entry.slice(prefix.length).trim().split(/\r?\n/).map(line =>
+			line.trim().replace(/\\$/, "").replace(/\\([\[\]])/g, "$1").replaceAll("*", "")
+		);
+	});
+if (rooms.length !== 100) throw new Error("Ожидалось 100 описаний комнат");
+---
+
+<BaseLayout
+	title="Генератор описаний комнат подземелья"
+	description="Выберите одно из ста описаний комнат Мэттью Сернетта по номеру или получите случайное."
+	sidebar={false}>
+	<article class="prose mx-auto w-full px-3 py-6 font-serif md:prose-lg">
+		<h1>Генератор описаний комнат подземелья</h1>
+		<p>Выберите номер в списке или нажмите «Сгенерировать», чтобы получить случайную комнату.</p>
+		<UndermountainRooms>
+			<ol hidden>
+				{rooms.map(lines => (
+					<li>{lines.map(line => (
+						line.startsWith("Примечание Мастеру.")
+							? <p><strong>Примечание Мастеру.</strong>{line.slice("Примечание Мастеру.".length)}</p>
+							: <p>{line}</p>
+					))}</li>
+				))}
+			</ol>
+		</UndermountainRooms>
+		<noscript>Для выбора комнаты включите JavaScript или бросьте 1к100 и найдите результат в статье.</noscript>
+		<p><a href={"/posts/" + slug}>Все 100 описаний комнат и примечания Мастеру</a></p>
+		<p>Описания — Мэттью Сернетт. Код и оформление исходного генератора — Марк А. Джиндра.</p>
+	</article>
+</BaseLayout>

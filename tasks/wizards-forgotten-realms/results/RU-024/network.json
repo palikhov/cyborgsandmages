@@ -1,0 +1,23 @@
+[
+  {
+    "u": "https://archive.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg",
+    "status": 404,
+    "url": "https://archive.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg",
+    "t": "image/gif",
+    "body": 78
+  },
+  {
+    "u": "https://www.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg",
+    "status": 200,
+    "url": "https://company.wizards.com/en",
+    "t": "text/html; charset=utf-8",
+    "body": 328537
+  },
+  {
+    "u": "https://archive.org/wayback/available?timestamp=2016&url=archive.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg",
+    "status": 200,
+    "url": "https://archive.org/wayback/available?timestamp=2016&url=archive.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg",
+    "t": "application/json",
+    "body": "{\"url\": \"archive.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg\", \"archived_snapshots\": {\"closest\": {\"status\": \"200\", \"available\": true, \"url\": \"http://web.archive.org/web/20161101184326/http://archive.wizards.com/dnd/images/UM_level1/map20_locationmarker.jpg\", \"timestamp\": \"20161101184326\"}}, \"timestamp\": \"2016\"}"
+  }
+]

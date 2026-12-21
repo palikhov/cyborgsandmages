@@ -371,7 +371,7 @@
     "attachments": 2,
     "title": "Возвращение в Подгорье. Комната 8. Мрачная статуя (УС 12)",
     "glossary": "The Grim Statue, succubus, hezrou, continual flame, evocation, strong evil, bracers of armor +3, Sense Motive, Bluff, demons, telepathically, polymorphed, Abyssal, Celestial, summoning, ogre, initiative modifier, Grim Statue Lightning Trap, spell effect, lightning bolt, initiative order, line, immune to electricity, turn, Dretches, chaos hammer, unholy blight, melee, teleport ability, armor bonus, Evermeet, Evermeet Wizard, Erinyes, cold iron, vrock, noble house, planar ally, behir, Hasbro, Inc.",
-    "termUsage": "97 значений, первые употребления и решения в отчёте.",
+    "termUsage": "98 значений с местами употребления после сверки второй десятки.",
     "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QcpANC\\publication.json",
     "article": "src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx",
     "sourceReview": "Выпуск от 15.06.2005 в одной таблице, от сводки до сведений о Мэттью Сернетте. Сверены byline, заголовок, печатный x=dnd/ru/20050615a и ссылки из комнат 7, 9, 10 и Traps. По slug, реестрам и ключу дубликатов нет. Три ссылки на введение вручную заменены по x, ссылка к изображению добавлена по опубликованным листам. Дубли соседних фрагментов ссылок на наборы объединены. Из перехода leaving.asp взят вложенный адрес Adobe. Внешний каталог, сайт Adobe и страница 20050309c в сети не проверены.",
@@ -446,7 +446,7 @@
     "attachments": 2,
     "title": "Возвращение в Подгорье. Комната 10. Извилистый путь (УС 10)",
     "glossary": "The Winding Way, ophidians, Bane, Cleric of Bane, naga, bright naga, Water Rush Traps, bull rush, causeway, Opposed, Yuan-ti, yuan-ti, Intimidate, surprised, Water Rush Direction, trapped square, banelar naga, Serpent Kingdoms, 5-foot adjust, Tumble, Miniatures Handbook, nonlethal damage, take 10, church of Bane, mercenary adventurers, dark naga, Underdark, area-affecting spell",
-    "termUsage": "90 значений, первые употребления и решения в отчёте.",
+    "termUsage": "92 значений с местами употребления после сверки второй десятки.",
     "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-E2FfSY\\publication.json",
     "article": "src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx",
     "sourceReview": "Одна страница, 27.07.2005. Совпали дата, подпись, номер, название, ключ печати dnd/ru/20050727a и ссылки в Traps и комнате 11. Отдельный ключ rl за тот же день. Дублей в статьях и реестрах не найдено. Две ссылки на введение заменены вручную по x, ссылки на обзорную карту сохранены. Адрес Adobe взят из leaving.asp, в ссылке на Miniatures Handbook снят лишний %20 перед default.asp, сохранён x=products/dndacc/965820000. Адреса сверены по локальным данным, доступность старых внешних страниц и дата снимка в сети не подтверждены.",
@@ -460,7 +460,7 @@
   },
   "RU-013": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-79jHAa",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RU/Traps.html",
@@ -468,17 +468,580 @@
         "sha256": "19ef3a45e85ff08f9646f19997144d4d0dd71f12e38f39d4e82b320dfff2868a"
       }
     ],
-    "step": "terminology",
-    "next": "Сверить и внести названия в общий словарь, перевести статью",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050810b",
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-79jHAa\\article-3799b6fa5ce8c65bd209e159c3d0ae153175fdbdd3fabfdd65137d47eccf4323.json",
     "assets": 0,
     "attachments": 0,
     "title": "Возвращение в Подгорье. Ловушки",
-    "glossary": "Indiana Jones, 10-foot pole, game-pausing trap, game-stopping trap, pit trap, wandering monster, trap keeper, dragon, rogue, Attack Traps, attack roll, scything blades, poisoned darts, cave-in, Blocking Traps, sliding wall, railroad, Capture Traps, paralyzing gas, Saving Throw Traps, Dungeon Master's Guide II, Booby Trap, knockback trap, Fire or Water Summoning Trap, cave-in trap, earth elemental, Haunting Trap, Spell Turret, summoning spells, Falling Door Trap, touch trigger, bludgeoning, False Bait Pit Trap, scything blade trap, Green Slime Door Trap, never miss, green slime, Con, onset delay, Inhabited Pit Trap, swarm, Kissing Maiden Trap, pressure plate, Leghold Trap, hobbling trap, Mobile Pit, portable hole, extradimensional space, mobile, Pit with Bladed Chute Trap, Punishment Pit Trap, moving executioner statue trap, Reverse Gravity Pit Trap, reverse gravity, Snare Trap, Stone Restraints Trap, magic device, no reset, stony grasp, pin, Complete Arcane, Puzzle Traps, levitates",
-    "termUsage": "121 значений, первые употребления и решения в отчёте."
+    "glossary": "Indiana Jones, 10-foot pole, game-pausing trap, game-stopping trap, pit trap, wandering monster, trap keeper, dragon, rogue, Attack Traps, attack roll, scything blades, poisoned darts, cave-in, Blocking Traps, sliding wall, railroad, Capture Traps, paralyzing gas, Saving Throw Traps, Booby Trap, knockback trap, Fire or Water Summoning Trap, cave-in trap, earth elemental, Haunting Trap, Spell Turret, summoning spells, Falling Door Trap, touch trigger, bludgeoning, False Bait Pit Trap, scything blade trap, Green Slime Door Trap, never miss, green slime, Con, onset delay, Inhabited Pit Trap, swarm, Kissing Maiden Trap, pressure plate, Leghold Trap, hobbling trap, Mobile Pit, portable hole, extradimensional space, mobile, Pit with Bladed Chute Trap, Punishment Pit Trap, moving executioner statue trap, Reverse Gravity Pit Trap, reverse gravity, Snare Trap, Stone Restraints Trap, magic device, no reset, stony grasp, pin, Complete Arcane, Puzzle Traps, levitates",
+    "termUsage": "124 значений с местами употребления после сверки второй десятки.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-79jHAa\\publication.json",
+    "article": "src/content/posts/forgotten-realms/return-to-undermountain-traps.mdx",
+    "sourceReview": "Текстовая копия Traps.html в архиве Nijineko. Дата в строке серии 10.08.2005. Ссылка печати с pf=true и два местных оглавления дают dnd/ru/20050810b, подтверждается комнатой 11 с ключом 20050810a за тот же день. Название есть также в Recent Realms Articles. Совпадений по URL, slug и заголовку в переводах нет. Две содержательные ссылки проверены по x, введение заменено вручную, обзорная карта сохранена. Проверка ограничена локальными данными, сетевой снимок не подтверждён.",
+    "formatReview": "От строки 58 до конца биографии в строке 370, автор на строке 54. Восстановлен курсив названий книг вместо разрывов звёздочками и косыми чертами в копии. Шесть вопросов и действие, 5 типов ловушек первой книги и 4 второй, 12 классических ловушек с параметрами и описаниями, отдельный блок из четырёх абзацев о головоломках, две ссылки и биография. Сохранены метафоры кинематографа, приправы и закуски. По другим переводам в проекте встречаются «бродячее чудовище» и «обращение гравитации», выбраны «блуждающее чудовище» и «обратное притяжение».",
+    "imageReview": "Текстовая копия не содержит иллюстраций, подписей, легенд или ссылок на отдельные приложения. Служебный ZIP Download This Article находится за пределами текста. Конкретная комната не описана, карта расположения не требуется, обложки нет. Наличие дополнительных изображений на исходном сайте не установлено.",
+    "fidelity": "Проверены все абзацы и различие между краткой паузой и прекращением игры. Дверь ПО 2, +10 и 4к6, Реакция 15 со свободным местом, Сила или Искусство побега 20, обе КС 20, высота 10. Яма с обходом ПО 2 → 1 и 1, УС 2. Слизь ПО 4, 1к6 Телосложению, раунд, с. 76, 20/20. Рой в яме шириной 10. Дева ПО 2, +12 и 3к6, попытка толчка неизбежна, Средний размер и Сила 18, 22/19. Капкан отсылает ко второй книге. Передвижная яма 30 футов за раунд, ПО +1, +2 или больше. Шахта ПО 3, Реакция 20, глубина 30, 3к6 и 3к6, 20/20. Статуя ПО 5 и таблица 3–1. Обратное притяжение повышает меньший ПО на 1 за каждые 7 пунктов сверх суммы двух средних, затем таблица 3–1. Силок ПО 1, КС 25/15, 3 рубящего, твёрдость 8. Оковы ПО 2, без взвода, уровень 7, +11, 14 раундов, КЗ 18, твёрдость 8, 28 хитов, 28/28. Сохранены различия захвата и удержания и оговорка о нескольких устройствах.",
+    "independent": "Редактор сверил полный текст и 121 исходную пару. Подтвердил параметры и пример головоломки. Все замечания приняты. Исправлены согласование с жертвой ямы, название «Путы», подлежащее в описании силка, запятая, английская форма levitates и запись проверки захвата. Объединено повторное Руководство Мастера II с RU-001 без изменения перевода, уточнено первое употребление location trigger, добавлена ссылка на запись Dungeons & Dragons.",
+    "proofreading": "Отдельно прочитаны заголовок, описание, советы, примеры обеих книг, параметры и описания дюжины ловушек, раздел о головоломках и биография. Сокращены громоздкие конструкции о драконе и ловушке, прояснены движение лезвий, попытка толчка, роль смотрителя и последовательность расчёта УС.",
+    "recheck": "Внесённые правки сверены с абзацами до и после каждой, особенно число клеток двери, прежняя жертва и карта, имена устройств, условия силка, различие между попыткой и результатом, действия четырёх классов. Повторены выборки. В позиции wizard выбран класс, не чёрная фигура из RU-011.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-014": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-VnJQgO",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 11-A Cold Welcome.html",
+        "printId": "dnd/ru/20050810a",
+        "sha256": "cf3e0c25921f3f3b8eb29651ed33c81906dfeb5f8a8b96a19c9264273ef48e18"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050810a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-VnJQgO\\article-96ffd6206295bc37f7e3b784d5161d6156c599ab62bb8125bdcd0c012b8c6e54.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 11. Холодный приём (УС 11)",
+    "glossary": "A Cold Welcome, Red Wizard, Thayan knight, chraal, direguard, brown mold, Thayans, Mulhorandi, his academy, Reven Zhul, spellcaster, Red Wizards, Lost Empires of Faerûn, Monster Manual III, breath weapon, blink, prestige class, Complete Warrior, spiked full plate, +1 arrow catching shields, +1 longswords, longsword, quarterstaff, bracers of armor +2, cloak of resistance +1, headband of intellect +2, scroll of comprehend languages, scroll of mount, mount, Skullport, Lords of Waterdeep, Harper, arcane spellcaster, Small White Dragon, white dragon, Gnoll Skeletons, Red Wizards of Thay, Harpers, Gnoll, Skeletons",
+    "termUsage": "103 значений с местами употребления после сверки второй десятки.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-VnJQgO\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx",
+    "sourceReview": "Текстовая копия страницы от 10.08.2005, заголовок и подпись в строках 53–54. Печать с pf=true и ссылки в Traps и Room 13 дают 20050810a. Отдельный выпуск о ловушках с той же датой оканчивается на b. Дублей в реестрах и MDX нет. Две ссылки на введение проставлены вручную по x. Обе ссылки на обзорную карту и все товарные x сохранены. Дублирующий переход через leaving.asp свёрнут до адреса Adobe из следующей строки. Сеть и точное время снимка не подтверждены, использованы локальные данные.",
+    "formatReview": "Сводка с 58-й строки, две проверки, карты, пять фрагментов для чтения игрокам включая диалог, указания для Мастера, плесень и четыре вида противников, сокровища и семь зацепок. Ссылки и биография до строки 294. Сняты четыре служебных ссылки на всплывающие определения. Тробриан и прозвище сверены с RU-002 и RU-004. Предупреждение о восточных ходах в первой комнате не меняет указания на западную треть уровня для академии. Вне пакета встречается «оружие дыхания», по проекту использовано «дыхательное оружие». Отдельно сверены Красные Волшебники, Тэй, Лорды, Порт Черепа и Арфисты.",
+    "imageReview": "В текстовой копии нет src. Взяты два самостоятельных JPEG из папки RU в архиве Nijineko по номеру, названию, рисунку и метке. Для кеша использован каталог обоих архивов карт с локальными именами файлов map11_rpg_illo.jpg и map11_MarkRef.jpg, сетевые адреса картинок не подтверждены. Второе изображение встроено после плана. Красным отмечена комната в северо-западной части листа 5 из RU-001, совпадают юго-западная и юго-восточная двери, поворот направо от комнаты на север. В обоих коридорах по два D на коричневом фоне, в комнате R между T и северной стеной, C в северо-восточном углу. Легенда переведена. На плане для игроков только стены, двери и сетка. Два ZIP и по одному File, проверены CRC, SHA-256, оба PDF отрисованы. Команда maps подтвердила путь и наличие второй карты. Подписей и обложки нет.",
+    "fidelity": "Проверены все абзацы. УС 11, 8 существ, 22 520 зм. При беге и атаке с разбега на плесени и в 30 футах от неё КС 10, Лазание +5 к КС. Слух 21, Наблюдательность 17, условие дальности, три степени понимания беседы. Фраза начинается с середины, обращение к двум женщинам передано с учётом уверенности мага в сделке. Огонь нужен для роста плесени. Дыхание до боя направлено по плану на запад и на стражей, в бою в свободный от героев коридор. Атака при дистанции до стража в пределах 30 футов или при магии холода против плесени. Второй раунд — двери, третий — чраал, вторая пара стражей и заклинания. Страницы 162 и 76, дважды 38/60 и 37/60 в разных наборах, уровни 7 и 6, таблица 4–22. Сверены 10 позиций имущества и все модификаторы. Сохранены варианты союза, направление портала, 59/60 и 52/60, УС 9 и рост добычи при усилении.",
+    "independent": "Редактор сверил полный текст, 98 исходных пар, медиаданные, обе ветви проверки и диалог, легенду и положение, бой, имущество, семь зацепок. Все замечания учтены. Снята оценка количества влаги, уточнены дальность освещения и условие нападения, качество доспехов, возможность найти школу и термин «заклинатель тайной магии».",
+    "proofreading": "Отдельно вычитаны заголовок, описание, подписи и alt, врезки, разговор, указания, параметры и зацепки. Исправлены порядок слов, звучание голосов, повторы о плесени, согласование, глаголы движения и перегруженные предложения в зацепках.",
+    "recheck": "По соседним абзацам сверены изменения в освещении, разговоре, плане отступления и действиях по раундам, снаряжении и зацепках. Отдельно проверены местоположение академии и характер замысла Волшебника. Добавлены полные названия организаций и значения для гнолла и скелета. Повторены выборки.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-015": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-n04w2S",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 12-The Auditorium#EB7.html",
+        "sha256": "a8d8a5bb651a7d76f1579cb1cd07bdd0366005c903c43171b1df55edee10d2ae"
+      },
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 12-The Temple of #EB8.html",
+        "sha256": "85c3642de73ae012771345ef0d103cbdec7dfb51cbab7f748dee0d8c316c34d3"
+      },
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 12-The Undead Wis#EB9.html",
+        "printId": "dnd/ru/20050824a",
+        "sha256": "3278f07ba44a081cd65b70c4fe8e9069af00110a3e5032762a55c9dd4b27f384"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050824a",
+    "parts": [
+      {
+        "page": 1,
+        "url": "http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=1",
+        "file": "originals/wizards-forgotten-realms/RU/Room 12-The Undead Wis#EB9.html",
+        "by": "Jason Milligan",
+        "title": "The Undead Wish (EL Varies)",
+        "links": [
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=1",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=2",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=3",
+          "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_rpg.zip",
+          "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_mini.zip",
+          "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20050824a",
+          "http://www.adobe.com/products/acrobat/readstep2.html",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+          "http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+          "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050422a"
+        ]
+      },
+      {
+        "page": 2,
+        "url": "http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=2",
+        "file": "originals/wizards-forgotten-realms/RU/Room 12-The Auditorium#EB7.html",
+        "by": "sus323",
+        "title": "The Auditorium (EL 12)",
+        "links": [
+          "http://archive.wizards.com/dnd/images/UM_level1/mapCW2_rpg.zip",
+          "http://archive.wizards.com/dnd/images/UM_level1/mapCW2_mini.zip",
+          "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20050824a",
+          "http://www.adobe.com/products/acrobat/readstep2.html",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+          "http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050422a"
+        ]
+      },
+      {
+        "page": 3,
+        "url": "http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=3",
+        "file": "originals/wizards-forgotten-realms/RU/Room 12-The Temple of #EB8.html",
+        "by": "Ohtar Turinson",
+        "title": "The Temple of Fortune's Rebirth (EL 11)",
+        "links": [
+          "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_rpg.zip",
+          "http://archive.wizards.com/dnd/images/UM_level1/mapCW1_mini.zip",
+          "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20050824a",
+          "http://www.adobe.com/products/acrobat/readstep2.html",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+          "http://archive.wizards.com/default.asp?x=products/fracc/886430000",
+          "http://archive.wizards.com/default.asp?x=products/dndacc/177410000",
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/dx20020801x",
+          "http://archive.wizards.com/default.asp?x=products/dndacc/881690000",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309a",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+          "http://archive.wizards.com/default.asp?x=dnd/ru/20050422a"
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-n04w2S\\article-2c8598d31a6f7328ad6fd50a50f329fef4ead14370c3e6e524fa863f7900dd2e.json",
+    "assets": 3,
+    "attachments": 4,
+    "title": "Возвращение в Подгорье. Комната 12. Три лучшие работы",
+    "glossary": "Top Three Rooms, Jason Milligan, sus323, Ohtar Turinson, The Undead Wish, The Auditorium, The Temple of Fortune's Rebirth, efreeti, curst, Mov'Harath, genie, bright light, shadowy illumination, enchantment, wall of force, chaotic evil, Brelson, lawful evil, breastplate, +2 bastard sword, Knowledge (Local History), Myrkul, wild magic, plane shifting, Plane of Fire, wish, Contest Room, darkwood, mad wizard, Time of Troubles, City Guard, City of the Dead, Wisdom, regenerate, chaotic neutral, leather armor, bastard sword, Lathander, turned, Jacksonville, Florida, stone golem, conductor, abjuration, Otto's irresistible dance, Otto, domination, necromancy, greatsword +1, wand of summon monster I, summon monster I, charges, potions of cure light wounds, cure light wounds, pp, sp, cp, programmed illusion, Musician, Domination Field, Otto's Irresistible Dance Field, Will, proximity trigger, dominate person, soul bind, greater stone golem, lesser geas, geas, Wizards.COMmunity, gouger beholderkin, beholderkin, fateful coin, medium magic item, Decipher Script, Netherese, Knowledge (religion), Beshaba, Tyche, Twisted Rune, Dawn Cataclysm, The Hall of Fortune Reborn, Halruaan, Fortune Favors the Bold, the Lady, Amaunator, Targus, Mystryl, Moander, Lost Gods, Bhaal, minor artifact, beholder, Monsters of Faerûn, luck bonus, atonement, Borem, Borem's Quagheart, Faiths and Pantheons, Lords of Madness, deck of many things, Olidammara, Olidammara's dice, binding circle, Programmed Illusion Pillar Trap, Otto's Irresistible Dance Pillar Trap, Domination Pillar Trap, riddle, Dare all, and see victory through the Lady!, Life is short. Live it as Tyche meant it to be lived., Netheril Empire, d%",
+    "termUsage": "198 значений после сопоставления с RU-023. См. таблицу в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-n04w2S\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx",
+    "sourceReview": "Один выпуск 24.08.2005, три страницы текстовых копий. Ключ dnd/ru/20050824a подтверждён печатью, списками в комнатах 11 и 13 и общей вводкой на всех страницах. В реестрах и статьях по ключу, названию, авторам и персонажам дублей нет. Проверены все переходы вводки к трём вариантам. У первого печатный адрес без номера, у второго и третьего в печати сохранены номера. Локальные копии соответствуют переходам по составу и авторству. Порядок файлов в index.json был 2, 3, 1.\n\n1. [The Undead Wish](http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=1), Jason Milligan, #EB9. От общего объявления и The Undead Wish (EL Varies) до примечания о победителе из Флориды.\n2. [The Auditorium](http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=2), sus323, #EB7. От The Auditorium (EL 12) до примечания о втором месте.\n3. [The Temple of Fortune’s Rebirth](http://archive.wizards.com/default.asp?x=dnd/ru/20050824a&page=3), Ohtar Turinson, #EB8. От The Temple of Fortune’s Rebirth (EL 11) до примечания о третьем месте.\n\nСравнены одинаковые строки 53–67. Вводка приведена один раз, page=1–3 заменены переходами на заголовки. Введение RU-001 подставлено вручную по x в шести ссылках и в упоминании Халастера. Оставлены ссылки на карту 20050309c и на конкурс 20050422a из всех трёх биографий до регистрации RU-006. Обёртки Adobe свёрнуты до адреса назначения. Доступность исходных страниц и адресов в сети не подтверждена.",
+    "formatReview": "Три самостоятельных описания одного места. Сохранены три авторских подписи, все три сводки и раздела проверок, повторяющиеся сведения о картах, чтения вслух, два текста загадок с ответами и три развязки, три ловушки в колоннах, ритуальные надписи, блоки параметров, 7 + 3 + 4 зацепки и три биографии. Регистр sus323 сохранён. Форма Тихэ по статье о верованиях в Королевствах, Тюхе в проекте относится к греческому пантеону. Амаунатор по тегам и прежним публикациям, вне пакета также Амонатор. Сохранены различия programmed illusion и programmed image, обет (также гейс), binding и soul bind.",
+    "imageReview": "[Сопоставление архивов и карт](media-duplicates.json). Текстовые копии без src. Выбраны 3 уникальных JPEG из 4 по имени и визуальной проверке. Имена файлов для кеша привязаны к каталогу планов, сетевые адреса изображений не подтверждены. Всего 6 размещений. За каждым планом встроена одна и та же обзорная карта CWmap_MarkRefIllo.jpg. Визуально подтверждена северо-западная часть листа 4 RU-001 по четырём крупным колоннам, двум группам по шесть малых, потайной двери на востоке, обычной на западе и лестнице на юге. Команда maps подтверждает второе изображение. Файлы CW1 и CW3 с идентичными байтами и одинаковой синей линией. У храма ссылки оригинала на CW1. В тексте храма силовая стена не описана, пояснено отдельно. На CW2 десять X, C, северо-западная D, юго-западная PI и юго-восточная OD, три цвета для четырёх полей. PDF для игроков без цветных меток. Проверены SHA-256 всех пар, CRC шести ZIP и содержимое, просмотрены четыре уникальных PDF. На каждый из четырёх уникальных ZIP один File. У первого и третьего варианта общие локальные ссылки. Размеры по оригиналу. Нет обложки и подписей картографа.",
+    "fidelity": "I. Проверены две трети темноты, 30/60 футов, 10 раундов, КС 20, 25, 27, 27 и 28 с превышением на 5, 12 футов, 6 колонн у входа, 7 учеников, 101 желание, 11 лет, 6 и 2, 50% и 5% за раунд. Две загадки, одна попытка, рассеивание за 3 раунда, атаки 2 раунда и бегство в третьем, 50% при отказе. Хиты 90 и 65, с. 114 и 165, воин 6, поправки к уровню и снаряжению, кузен погиб 15 лет назад. Хаотично-злая аура и «остаётся хаотично-нейтральным» после оживления сохранены по оригиналу.\n\nII. Оба перечня сокровищ на 3 400 зм сверены вплоть до 6 зарядов, цен и 8/43/103/213 монет. Одна фигура в сводке, гости иллюзорны, оркестр реален. Фонари через 10 футов, 85 футов в чтении до больших колонн не согласуются с сеткой, оставлены по автору. Безопасны первые 60 футов. Антимагия 60 × 40, танцы 70, половинная скорость, 1к4 + 1 и раунд перед повтором. Воля 20 и восстановление за раунд в тексте, Воля 33 при взаимодействии в параметрах. ПО 6/8/5, КС 31/33/30 для обнаружения и отключения. Танец без спасброска. Подчинение КС 32 каждый раунд, 30 дней, возможные новые спасброски. КС 15 и −1 за 10 футов, с. 136 и 281, глава 7. Проверены оба способа прекращения эффектов.\n\nIII. КС 20, 20, 15, 30, 5, 15 или 5. Два знака, проход 20 футов, три дня, свод не ниже 90 футов и три скелета не моложе 15 лет. Сверены все имена из книги, буквальный повтор обоих изречений, 2 000 фунтов и прочерк, Воля 20. Все исходы к% — 01, 02–50, 51–99, 00 (1 + 49 + 49 + 1). 110 хитов, с. 24, таблица 7–1 на с. 216, +1 и −1 ко всем спасброскам, два искупления, возврат в храм, уровень 20. Страницы 169, 278 и 152.",
+    "independent": "Редактор подтвердил полноту трёх частей, авторов, 194 словарные пары, проверку планов и файлов, загадки, ритуальные фразы и исходы. Все замечания приняты. Сняты двусмысленность о Вотердипе, тяжёлые обороты о способностях, добавленное «безвылазно», разнобой времён на балу. Уточнены форма капителей и замковый камень, связана с вводящей фразой надпись на монете.",
+    "proofreading": "Отдельно вычитаны заголовок, описание, вводка, подписи, альтернативный текст, все три работы со списками и биографиями. Устранены повторы о загадках и способностях, уточнены стихи, жесты и речь дирижёра, язык описания колонн и монеты.",
+    "recheck": "Повторно сопоставлены все изменения с соседними фразами и картами. Сохранены различия аур и спасбросков, погоня Брелсона, соответствие загадок ответам, форма арки и оба дословных повтора надписей. Ручные HTML-якоря отклонены предварительной проверкой, заменены автоматическими заголовками и прямыми локальными ссылками на ZIP, проверка повторена успешно. Обе выборки повторены.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-016": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-DHvlLn",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 13-Ogre Trouble.html",
+        "printId": "dnd/ru/20050907a",
+        "sha256": "7ffcba7d91668c929ad144e505e5438f3500f4a649808248be162cccec4acb64"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050907a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-DHvlLn\\article-6e6aa7efb58a0bc010538fec0f80b01899acd1a8ef1df3a543336c6bf6865b55.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 13. Беда с ограми (УС 10)",
+    "glossary": "Ogre Trouble, ogre mage, invisible, faint chaos, faint law, Giant, Tharrusk, gate, King Tharrusk, overrun, javelins, Ogre, strike to subdue, lethal damage, polymorphs, cone of cold, hide armor, greatclubs, chain shirt, Ulbaerag Bloodhand, Tethyrian, Blackcloak Hold, Knowledge (history), Ogre Ravager, Skullcrusher Ogre",
+    "termUsage": "77 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-DHvlLn\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-13-ogre-trouble.mdx",
+    "sourceReview": "Локальная текстовая копия HTML, 7 сентября 2005 года. Подпись Мэттью Сернетта, заголовок и печатный x=dnd/ru/20050907a совпали с очередью и ссылками в выпусках о финалистах и комнате 14. Дублей в реестрах и статьях нет. Первая ссылка на введение обрывается на 20050309, во второй есть конечная a. Обе вручную связаны с RU-001 по назначению. Обзорная карта 20050309c, Adobe и товарные x сверены, одинаковые пары ссылок на наборы в первой зацепке объединены. Сетевая доступность и время снимка не подтверждены.",
+    "formatReview": "От сводки до последней строки биографии, включая поправки к проверке, замечание об УС, четыре отрывка для чтения вслух, развилки, параметры и пять зацепок. Непоследовательность автора сохранена. Если никто из прошедших проверку не говорит на великаньем, чтение всё равно начинается с You can understand. Выбор между чтениями оставлен Мастеру по указанному условию.",
+    "imageReview": "В текстовом файле нет src. Два отдельных JPEG Nijineko по номеру и легенде. Для кеша взяты имена map13_RPG_illo.jpg и map13_MarkRefIllo.jpg в каталоге карт, исходные сетевые адреса не установлены. На первом плане 7 O, T немного юго-восточнее центра, на втором красная отметка в верхней половине фрагмента 7 карты RU-001. Сверены северный выход западнее центра и дверь на запад у развилки, южный выход восточнее центра к двери в поперечный коридор. Обе карты встроены, maps видит вторую. Два ZIP, по одному File, CRC и SHA-256, отрисованы оба PDF, на листе для миниатюр нет меток существ. Легенда переведена. Подписей и отдельной обложки нет.",
+    "fidelity": "Сверены все абзацы, сводка и ходы. 8 существ, УС 10 либо 8 или 9, а впоследствии 8. КС Слуха 2, +1 за каждые 10 футов до входа, +5 за дверь. Врата из Кара-Тура закрылись, два месяца скитаний, несколько недель с ограми. Больше половины хитов — захват или несмертельный урон, ровно половина и меньше — попытка убить. Четверо мертвы или бьют насмерть, смена облика невидимым, конус холода. Сверены рассказ, предательство, снаряжение, история гобелена, 1 000 зм, Оценка и Знание (история) КС 25. Миниатюры 46/60, 71/80, 56/60, 41/60. Сохранены возможность возвращения через врата и оба срока встречи с рабом.",
+    "independent": "Редактор сверил полный текст, четыре чтения, пять зацепок, 77 словарных пар, изображения, PDF и архивы. Замечания приняты. Уточнены реакция на сыр, речь спорщиков, уменьшение численного преимущества, момент перехода к смертельным атакам независимо от попадания, смена облика и необходимость двух проверок цены гобелена.",
+    "proofreading": "Вычитаны заголовок, описание, alt, легенда, основной текст, реплики, тактика, снаряжение и зацепки. Устранены перегруженные обороты и повторы в предыстории, сцене спора, рассказе Тарруска и вариантах дальнейшей игры.",
+    "recheck": "По соседним абзацам проверены все правки, включая фразу о понимании, двойной порог в тактике, смену облика, стоимость гобелена и опасность освобождения огра-мага. Огр и одноимённая миниатюра в разных строках. Проверены общие с RU-001 Халастер и название крепости по имени Блэкклока.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-017": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-RL0xCu",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 14-The Morgue.html",
+        "printId": "dnd/ru/20050921a",
+        "sha256": "cfdba041409f8cb80824b0935e39440d7d2523001144b066550ad7ad93ea7e78"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050921a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-RL0xCu\\article-a1066512efe371642458545f12a02b5f87667c916cb725c7fda04177c88eb547.json",
+    "assets": 2,
+    "attachments": 3,
+    "title": "Возвращение в Подгорье. Комната 14. Морг (УС 10)",
+    "glossary": "The Morgue, vampire spawn, vampire aristocrat, vampires, faint evocation, scroll tube, Heal, holy symbol, Torm, Thrent, Headless body, Wrapped body, Coffin, chainmail, gaseous form, bat, children of the night, bat swarms, scroll, Syranna, moon elves, Durgal, Blushing Nymph, Haravven, skeleton reflection, Cecil, silence, alternate form, Wolf, Dire Wolf, Timber Wolf, Dire Bat, dominated, blood drain",
+    "termUsage": "92 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-RL0xCu\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-14-the-morgue.mdx",
+    "sourceReview": "Текстовая копия HTML от 21.09.2005, заголовок и подпись Мэттью Сернетта, x=dnd/ru/20050921a в печатной ссылке и в соседних комнатах 15 и 16. Текст и раздаточный материал целиком в одном снимке, обе подборки повторены после добавления дневника. Дублей нет. Вручную заменены две ссылки на введение по x. Сверены обе ссылки на карту серии, Adobe, наборы и отдельный переход с Dire Bat к dnd/mi/20050915a. Дата снимка и сетевая доступность не подтверждены.",
+    "formatReview": "От сводки до биографии, в том числе две проверки, три отрывка для чтения с разными условиями, тактика, четыре записи двухстраничного приложения, параметры, добыча и пять зацепок. Первый и второй день, третий и четвёртый привал. Зачёркивание tomorrow восстановлено по изображению PDF. Колодец и зал с колоннами названы в дневнике без номеров. Сверены описания в RU-002, RU-004 и RU-005. Упоминание Сиранны в thayan-resurrection использовано для написания имени, без отождествления персонажей. У Underdark здесь значение набора миниатюр, у пешек переносный смысл.",
+    "imageReview": "Текстовая копия не содержит src. Два JPEG из RU, для кеша взяты имена map14_rpg_illo.jpg и map14_MarkRefIllo.jpg в каталоге архивов, точные сетевые адреса не установлены. Обзорная карта встроена второй, maps нашёл файл. По увеличенному фрагменту 7 RU-001 подтверждены северо-восточный вход, длинный зал, переход на юг вдоль западной стены в тупик с гробами. H и W на обоих планах. Только на плане Мастера четыре V, четыре силуэта гробов и A в юго-восточном углу. Легенда переведена. Три ZIP по одному File. UMRUM14ph.zip совпадает по SHA-256 с map14_handout diary.zip из архива, внутри UMRUM14ph.pdf. Проверены CRC, хеши и все четыре страницы трёх PDF. Подписи художника и обложки нет.",
+    "fidelity": "Сверены все абзацы. УС 10, 4 порождения и вампир. Лечение КС 15 определяет, что завёрнутый умер раньше обезглавленного Трента, Поиск КС 10 выявляет символ Торма. Грохот шлема, 1к4 + 1 роёв, вход или нападение роёв, 2 раунда наблюдения. Свет факела, источник на бумаге. Числа из дневника сохранены независимо от числа тел и вампиров. 8 гоблинов на одного больше отряда. Путь на запад, скелет в зеркале, тишина, лезвие, возврат к колодцу и угроза Сесилу. Чтение о потолке только при взгляде вверх и наличии вампиров. Разные места гробов. 59/60, 57/60, примерно 550 зм, 37/80, 25/72, 27/60 и 44/60. Подчинение не завершает игру, вампир останавливается до смерти жертв.",
+    "proofreading": "Отдельно вычитаны все заголовки, alt, описание, сводка, чтения, реплики дневника и рекомендации Мастеру. Исправлены порядок слов и управление в описании тел и бою, лексика автора дневника и переход к описанию гробов. Проверены род, склонение имён и обозначения на планах.",
+    "recheck": "После правки по соседним абзацам сверены символ Торма, шлем, рои, источник света, иллюзия, начало боя, дальность погони тролля, решение о Хараввене, оба варианта чтения и остановка высасывания крови.",
+    "independent": "Независимо проверены весь выпуск, дневник, вложения, изображения и 92 пары в словаре. Учтены все рекомендации. Уточнены успешные проверки и запись числа роёв. Исправлена помета рода скелета в зеркале. Различены аристократка из RU-008 и мужчина-вампир из RU-017, повторены выборки. Для кольчуги отмечены обе формы оригинала. Отдельно отмечено расхождение численности в оригинале, в походе было семеро, а здесь четыре порождения и два тела.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-018": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-yoYhyw",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 15-The Hall of S#EDD5.html",
+        "printId": "dnd/ru/20051005a",
+        "sha256": "65d620468d85a4ff16ca4f806637c9e577d4afdc6abdebe14a81effd657aa6b5"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051005a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-yoYhyw\\article-00843fb6864de0233891d96a66c6d4549202e6dbd94b7ab323d0b5a7a7c40eea.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 15. Зал Спящих Королей (УС 8)",
+    "glossary": "commoner, zombies, human commoner zombies, moderate evocation, faint transmutation, sleeping kings, ring of climbing, noble's outfits, falling floor, zombie animation, Knowledge (local), the North, bardic knowledge, Edge of the pit, Thrones, faerie fire, Mad Mage, desecrate, 5-foot squares, profane penalty, Charisma, turn undead, profane bonus, damage rolls, Zombie (Human Commoner), Zombie, Dexterity, Dexterity bonus, falling damage, damage reduction, spellcasting abilities",
+    "termUsage": "96 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-yoYhyw\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-15-the-hall-of-sleeping-kings.mdx",
+    "sourceReview": "От 05.10.2005, текст внутри файла HTML, подпись Мэттью Сернетта. Печатный x=dnd/ru/20051005a совпадает с очередью и переходами из комнат 14 и 16–18. В реестрах и статьях дублей нет. Обе ссылки на введение по x вручную ведут к RU-001. Сохранены обе ссылки на обзорную карту, Adobe и адреса товаров 967010000 и 965800000, последние восстановлены из незавершённых шаблонов link href и проверены по реестру. Точную дату снимка и доступность сети не подтверждал.",
+    "formatReview": "От сводки до биографии. Шесть проверок, два плана, пять фрагментов для чтения, предупреждение с игрой слов о foundation, ловушка, бой, повтор сокровищ, пять зацепок. Название по Гринвуду в общей таблице. В чтении действительно сказано, что с каждой стороны по 26 тронов. Сводка, предание и параметры говорят о 26 в общей сложности. Оставлены цифры каждого фрагмента, счёт на картах указан в легенде. Общий итог 3 500 зм и 200 зм за наряды не пересчитывались.",
+    "imageReview": "В текстовой копии нет src. По номеру и содержимому взяты оригиналы map15_rpg_illo.jpg и map15_RefIllo.jpg из RU. Сетевой каталог для кеша взят у ZIP без подтверждения URL картинок. Вторая карта встроена, maps видит файл. Проверен фрагмент 5 общей карты RU-001, вытянутый с севера на юг зал к югу от поперечного коридора с дверью у северного края и двумя расходящимися на юге проходами. На плане Мастера два ряда по 13 Z и пунктир края ямы. На плане миниатюр два ряда по 13 T. Оба ZIP проверены по SHA-256 и CRC, по одному File, PDF отрисованы и сверены. Подписей и обложки нет.",
+    "fidelity": "Все абзацы и числа проверены. УС 8, ПО 4. КС 20, 29, 17, 29 и на 5 выше, 21, 12. Тайный Поиск в 10 футах от входа, ограничения дварфа, кольцо на ближайшем теле. Потолок 40 футов, оба эффекта 9-го уровня. Голос при входе или нападении извне. Срабатывание от касания трона или тела при существе крупнее Крошечного в 10 футах от любого трона. Пять футов перед каждым троном. Сохранены краткая и развёрнутая версии условия спасброска Реакции КС 20, в подробной есть и край зала. Штраф −3, 2 хита и +1 к атаке, урону, спасброскам. 40/72 и 58/80. Толчок или захват, следование зомби за жертвой, Лазание при уроне, потеря бонуса Ловкости и снижение урона от падения. Варианты изменения столкновения не внесены в основной сценарий.",
+    "independent": "Редактор проверил весь текст, иллюстрации и 96 пар словаря. Все замечания учтены. Beats this DC передано как успех при указанном дважды КС 29 без нового порога 30. Чутьё на камень даёт проверку, успех не гарантирован. Уточнены превышение на 5, игра слов с опорой, название миниатюры и значение spellcasting abilities. Зафиксировано расхождение числа тронов.",
+    "proofreading": "Отдельно вычитаны заголовок, описание, легенда и alt, сводка, проверки, реплики, тактика, зацепки и биография. Устранены повторы и тяжёлые обороты о нарядах, огне, механизме, створках пола, точках обзора, названии фигурки и уровнях героев.",
+    "recheck": "После правки повторно сверены с окружением оба описания сокровищ, условия проверок, игра слов, возможность избежать падения, оговорки о магии и варианты для клерика и полёта. Повторены подборки, отличены характеристика заклинателя и доступные заклинания, короли и шахматная фигура.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-019": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-4Rn80l",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 16-Drow Camp.html",
+        "title": "Return to Undermountain: Room 16 -- Drow Camp (EL 13)",
+        "sha256": "acb41eb1f757fac2a91832b73ee42631a45161b6c60b83c8a69700c9c5b2e07a"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051019a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-4Rn80l\\article-9c39df95114b07247116159559a962fe5e366593b6ed1f25e8022c97cb7c1631.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 16. Лагерь дроу (УС 13)",
+    "glossary": "Drow Camp, Spiders of Lolth, Lolth, spider swarm, Drow Cleric of Lolth, Drow Wizard, Drow Rogue, Drow Arachnomancer, Mounted Drow Patrol, Lolth's Sting, Drow Arcane Guard, symbol of pain, Braekathra, Salistra, half-fiend, monstrous spiders, Undercommon, Room 12: Drow Camp, Broken Chair, Bags and Bundles, Pack Harness, Lolth Idol, Rathal, Devynar, Harrazen, Ryell, Salista, DR, Year of Serpent, Eryndlyn, Lolth's silence, Selvetarm, Xandra, mount, riding lizard, Swarm of Spiders, Xendra, Spider Queen, artifact",
+    "termUsage": "95 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-4Rn80l\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-16-drow-camp.mdx",
+    "sourceReview": "HTML от 19.10.2005, печатный x=dnd/ru/20051019a, подпись Мэттью Сернетта. Такой же адрес у ссылки из комнат 17–19. Дублей нет. Текст таблицы 590 от сводки до биографии с семью отрывками для чтения. Вручную заменены две ссылки на введение по x. Внешние ссылки на обзорную карту и четыре набора сверены, оставлена прямая ссылка Adobe из leaving.asp. Сеть и точное время снимка не подтверждены.",
+    "formatReview": "Сводка, пять проверок, происхождение, начало боя, комнаты A–F, ловушка, добыча и три зацепки. Salistra в сводке сведена с Salista по карте и комнате F, Xendra из C с Xandra по дозору и E. Характеристики и прозвища не изменены. Эриндлин проверен по «Городу змей», Сельветарм по перечню храмов и Lost Lore 58, Ллос по словарю и тегам. Встречается Лолт. Подземье и набор Underdark разделены. В сводке аур восстановлена закрывающая скобка.",
+    "imageReview": "Два JPEG по src, без дубликатов, подписей и обложки. Обе карты в ZIP и иллюстрация содержат неверный номер 12, он сохранён в переводе легенды. В заголовке HTML, именах файлов, тексте и очереди подтверждена комната 16. Фрагмент 8 RU-001 и красная метка на встроенной второй карте совпадают. Вход с северо-запада, две цепочки дверей, круглая цистерна на юго-востоке и отдельный восточный отвод к F. Сверены буквы A–F, P, R, D, S, SL, H, Ry, Sa, B, четыре стрелки и все обитатели. На плане для миниатюр предметы без меток существ. maps подтвердил второй файл. Оба ZIP прошли CRC и SHA-256, по одному File. В тексте оставлены авторские 155 и 97 КБ, фактически 98 522 и 96 851 байт. Оба PDF проверены по отрисовке.",
+    "fidelity": "Сверены все абзацы. 7 дроу, 3 паука и 1 рой, УС 13. 1359 ЛД, Год Змеи, прошло 14 лет. КС 30, 13, 15, 10 с поправкой, 30. Для боя −10 с поправкой +1 за 10 футов и +5 за дверь. Для срабатывания символа в A −10, в D −5 к проверкам. Дозор 3к4 раунда от входа, три упоминания. A 30 футов, B около 20. Проверены вражда, роман, роли всех дроу и поведение пауков. Сверены 50/60, 47/60, 61/80 дважды у пауков и у клерика из иного набора, 58/60, 42/72, 53/60, 54/60, 46/60. Уровни 4, 2 и 5, 6, 4, 7, 9 и 6, таблицы 4–14, 4–16, 4–20 и 4–22. Ксандра воин, но у автора таблица 4–22 как для волшебника. Символ на полу, КС 20, три исключения, остальные крупнее Маленького, сам символ и соседние клетки. По тексту и карте склад в D, раздел добычи называет B. Сохранены оба обозначения, 1 000 зм, 30 фунтов и 200 зм.",
+    "independent": "Редактор сверил HTML, снимок, все комнаты и 95 словарных пар, планы и файлы. Замечания приняты. Уточнены вероятность услышать бой, бронзовое изваяние, недостаточность записки, описание стола, влияние Брэкатры и развитие отношений в кладовой. Зафиксированы варианты имён, номера, размеры и расхождения в ссылках на комнату и таблицу.",
+    "proofreading": "Вычитаны заголовок и описание, подписи, все семь отрывков, врезки и зацепки. Сняты повторы в сводке, канцеляризмы в предыстории и тяжёлые обороты о соперничестве, погоне за славой и штрафе за отвлечение. Сохранены падежи и обращения, без домысла о поле двоих в кладовой.",
+    "recheck": "По смежным абзацам и планам сверены все правки. Повторно проверены направление прихода, время возвращения из дозора, источник шума, склад, алтарь, отношения дроу и пределы обвинения против влиятельных лиц.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-020": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-LAZ7I3",
+    "state": "blocked",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU-020/DRDG.zip",
+        "sha256": "1eb03a43e312786e33d08c4ea36d7ece57b4f719f5fa3e6adb213c8a31f76177"
+      },
+      {
+        "file": "originals/wizards-forgotten-realms/RU-020/index.htm",
+        "sha256": "e35ebb83da8e385b00105cffc7d8b5a33cfdbc0bbab2f00842c7b1ad11fe4347"
+      },
+      {
+        "file": "originals/wizards-forgotten-realms/RU-020/RtU_drdg_descriptions.pdf",
+        "sha256": "95511063334015889bb87d5dfc732bb6bc0704fde87cdc402f651a262e3b7767"
+      },
+      {
+        "file": "originals/wizards-forgotten-realms/RU-020/RtU_DRDG_Descriptions.zip",
+        "sha256": "96d42d6625a1e314b5cea7f9ecbf6c5bbe96771262f2bdeda8fafdf8fd46390a"
+      }
+    ],
+    "step": "validate",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051026a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-LAZ7I3\\article-ebb8a45c04b681697006bfe22080110bd30d2ea4f35826e0139edc60f9734b12.json",
+    "assets": 0,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Генератор описаний комнат подземелья",
+    "glossary": "Dungeon Room Description Generator, Mark A. Jindra, JavaScript, Generate, Random, Room, 100 Dungeon Room Descriptions, magical beasts, spellcasting, rats, DM Note, deeper darkness, skeleton, hobgoblin, warrior, spear, alchemists, copper coins, Castle Waterdeep, seacat, merfolk, rack, iron maiden, minotaur, black powder, scriptorium, crossbow bolts, schools of magic, Chessenta, lightning bolt, giants, stone giants, monks, gong, d100, Renton, Washington",
+    "termUsage": "78 значений с местами употребления после сверки второй десятки.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-LAZ7I3\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-dungeon-room-description-generator.mdx",
+    "sourceReview": "В отдельном каталоге Tools архива Nijineko сохранены сам инструмент v1.0 и его печатная версия. Параметр dnd/ru/20051026a, дата 26.10.2005 и заголовок подтверждены ссылками из комнат 17–20. В локальном автономном HTML нет печатного x и внешних ссылок. Оболочка архивной веб-страницы, время снимка и прямые сетевые адреса двух ZIP не подтверждены. В перечне файлов дана папка распространения обоих архивов. Проверены URL и варианты, дата, название, slug, MDX и реестры. Дублей нет. Автор описаний в PDF и комментарии HTML — Matthew Sernett. Код и оформление оригинального интерфейса — Mark A. Jindra.",
+    "formatReview": "HTML декодирован как Latin-1 и разобран как данные без запуска. Извлечены вступление, подписи, Generate, Random, Room 1–100, список с 1 по 100 и видимый подвал. Объявление v1.0 даёт © 2005, пользовательский подвал обеих версий — © 1995–2005 и почтовый адрес. Содержимое 11 страниц PDF сопоставлено построчно со всеми пронумерованными описаниями. Различаются только три переноса через дефис в позициях 20, 32 и 33. Заметки Мастеру есть в 5, 17, 42, 45, 55, 60, 75, 77, 79, 81, 86, 90, 95, 99. В 45 после инструкции следует второй фрагмент для чтения.",
+    "imageReview": "Самостоятельных изображений, подписей к ним и обложки нет. Проверены оба ZIP, CRC и соответствие содержимого распакованным файлам. PDF из второго ZIP совпадает с RtU_drdg_descriptions.pdf. cleardot — распорка, fr_bot, fr_top и realms_bg_1 — фон и рамка. Generate заменена русской кнопкой. В печатной шапке небольшой декоративный фрагмент карты. Конкретная комната уровня не задана, постановка метки не требуется.",
+    "fidelity": "По всем 100 номерам проверены подробности, ракурсы, направления, числа и оговорки. В частности, восемь потоков в 21, ямы диаметром 15 и глубиной около 20 футов в 27, противоположные двери в 33 и 64, 12 статуй в 40, пять карт в 49, гора без замка и города в 50, шесть купелей в 54, 15 футов прохода в 63, три ряда в 75, 10 на 10 футов в 78, восемь школ в 81, квадратная и далее прямоугольная яма в 83 как в источнике, Чессента к востоку и югу, размеры в 87–91, срок до обвала в 99, две пары крыльев и шесть ног в 100. Титулов существ по догадке не добавлено. Чёрный порошок не отождествлён с порохом.",
+    "independent": "Редактор прочитал обе версии и перевод целиком, сверил 100 описаний, 14 помет, 75 первоначальных пар, интерфейс и подписи. Приняты все уточнения. В 32 дверь сорвана с петель, 15 футов — ширина. В 35 идол внутри, в 41 только позы покоя, в 46 речь о пользовании оружейной, в 60 сухая чаша, в 88 смещённый шов, в 100 неизвестная причина гибели. Уточнены 19, 37, 67, 72 и запятая в 80. Восстановлены видимое уведомление и адрес, отмечены два отсутствующих вложения в каталоге сайта.",
+    "proofreading": "Отдельно вычитаны заголовок, анонс, подписи, варианты формы, каждый номер, обращения к игрокам, примечания и переходы к Мастеру. Уточнены тон описания усыпальницы, химический стакан, направление ветра и видимые детали, убраны повторы в сценах с оружием, рельефами и дверями.",
+    "recheck": "Исправления сверены с соседними предложениями и PDF. Повторены подборки по снимку с полным подвалом. Добавлены три обозначения для броска и адреса. Новый русский интерфейс на отдельном маршруте, так как процесс публикации разрешает в MDX только File. Русская статья доступна целиком без сценариев. Алгоритм соответствует 1к100 и прямому выбору 1–100, значение Random возвращает случайный результат. Два файла Astro прошли разбор, код нового компонента проверен на модели элементов страницы для всех 100 прямых и 100 случайных вариантов, границ, повторного подключения и всех примечаний. Архивный код не запускался. Сборка и проверка в браузере не проводились.",
+    "reason": "Запись в public/files/downloads запрещена Windows. Отсутствуют DRDG.zip, RtU_DRDG_Descriptions.zip. Запрос повышения прав не прошёл (approval request failed).",
+    "retry": "После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.",
+    "draft": "tasks/wizards-forgotten-realms/results/RU-020/undermountain-dungeon-room-description-generator.mdx",
+    "technical": "Validate подтвердил отсутствие обоих ZIP. Остальных ошибок и предупреждений нет, снимок проверен, terms one — 0 замечаний. Перед повторной проверкой также вернуть два файла Astro по указанным путям."
+  },
+  "RU-021": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-AyuTqH",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 17-The Ice Prision.html",
+        "title": "Return to Undermountain: Room 17 -- The Ice Prison (EL 14)",
+        "printId": "dnd/ru/20051102a",
+        "sha256": "73cc0805e69d7fd2673b9093083fa46992be2beb064be34d65697fe8aaee4182"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051102a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-AyuTqH\\article-000e6017bddbe4a04513b70b9612f806996c12ac36b7551151ab3c9dbd97a9d1.json",
+    "assets": 3,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 17. Ледяная тюрьма (УС 14)",
+    "glossary": "The Ice Prison, helmed horror, severe cold, Frostburn, bright illumination, mindfrost, overwhelming transmutation, Closed Cell Door, Open Cell Door, Ice Wall Squares, Ice Formation, cold damage, flaming, Falling Ice Wall Trap, repair reset, crush, maximum load, Cell Door Trap, weapon power, air walk, Half-Fiend Ogre, Gray Render, Stone Giant, Djinni, Red Slaad, Troll Slasher",
+    "termUsage": "109 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-AyuTqH\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-17-the-ice-prison.mdx",
+    "sourceReview": "Мэттью Сернетт, 02.11.2005. Имя локального файла содержит опечатку Prision. В title, видимом заголовке, ссылке для печати x=dnd/ru/20051102a и переходах из комнат 18–21 подтверждён выпуск The Ice Prison. Проверены исходный адрес и вариант www, ссылки, дата, заголовок, slug и реестры. Дублей нет. Два вхождения ссылки на введение по x вручную заменены на RU-001. Сохранены оба перехода на карту, Adobe и три ссылки на продукты. Сетевые версии статьи и время снимка не проверялись.",
+    "formatReview": "От врезки с планом и сводкой до биографии. Сохранены четыре проверки, карта, четыре фрагмента для чтения, предупреждение на двери, примечание о замке, два подряд описания столба, параметры трёх ловушек, стражи и восемь узников, сокровища, три зацепки, две заключительные ссылки.",
+    "imageReview": "Три встроенных JPEG проверены по содержимому и декодированию. На юго-западе первого уровня квадратный зал на стыке листов 4 и 7. Южная дверь смещена к востоку, рядом коридор со ступенями. Вторая карта map17_locationmarker.jpg подтверждена командой maps. Оба ZIP проверены по SHA-256 и CRC, оба PDF отрисованы. Переведены легенды с цветами, H и зоной у входа. Иллюстрации af_gallery/08.jpg в RU нет, адрес [Wizards](https://archive.wizards.com/dnd/images/af_gallery/08.jpg) дал 404. По каталогу [MinisCollector](https://www.miniscollector.com/dd-miniatures/angelfire/stone-giant) найдена [фотография](https://www.miniscollector.com/sites/default/files/08_0.jpg) той же миниатюры Angelfire № 08/60. Размер 179 × 264 совпадает с HTML. Побайтовое тождество неизвестно. [Протокол](stone-giant.txt). Подписей художника и обложки нет.",
+    "fidelity": "Сверены УС 14, 5 + 8 существ, двойная цена движения, КС +5, час без защиты, лазание 25, бег и атака 10. Дверь 4 дюйма, 8/60, КС 28, замок 15/30, КС 30. ПО ловушек 4, 5 и 2. Каждое касание, 5к6 и 1к4, половина при Стойкости. Толщина столба от 15 футов, стенка 1 фут, проём на высоте 10. Срабатывание стены при выходе из отмеченных клеток, 8к6 и спасбросок только при свободном пути в соседнюю безопасную клетку. Помощь от прижатых исключена. Удвоенная нагрузка, строго больше половины веса снижает КС с 20 до 15, для подъёма достаточно ровно 2 000 фунтов. Дверь камеры 600 фунтов, +10 и 3к6. Эффекты камеры действуют с целой закрытой дверью, уровень 30 при рассеивании. Для 50 градусов принята шкала Фаренгейта по контексту американских мер и жилой температуры. Единица в HTML не названа. Номера всех девяти миниатюр и страницы книг сверены, сохранены сводная и подробная формулировки стоимости, таблица 3–5 для 13-го уровня.",
+    "proofreading": "Вычитаны целиком заголовок, описание, подписи и легенды, речь для игроков, цифры и термины, указания Мастеру, зацепки и биография. Сокращены повторы в описании тюрьмы, дверей и боя. Уточнены порядок освобождения прижатых и рассказ о побеге.",
+    "recheck": "Повторная сверка исправленных мест с соседними предложениями. Уточнены положение замочной скважины, ограничение на чтение, порог подъёма стены, место падения двери на стыке клеток по плану, сохранение голода, высота над полом, условия переговоров и знакомства с чудовищем. В словарной таблице отдельно учтена атака в ближнем бою. Сверены условия location trigger в RU-008, 009, 010, 012 и 013. Их переводы сохраняются, в общий комментарий добавлена оговорка только для RU-021. Проверены обе подборки и повторно прочитаны исправления о Халастере, дверях, свете и движении стражей.",
+    "independent": "Два редактора сверили исходник, перевод, иллюстрации, словарные формы, приложения и механику. Приняты уточнения о выходе из отмеченной зоны, КС выламывания двери, невозможности прочесть предупреждение, беглецах в Подгорье, одушевлённости стражей, движении по льду и определении мировоззрения. Тег Халастера оправдан описанием его целей и обращения с беглецами. Не подтвердился подсчёт семи закрытых камер. На увеличенном плане Мастера и по цветам линий восемь бирюзовых дверей (3 с севера, 2 с востока, 2 с юга и 1 с запада) и девять зелёных. Восемь узников можно рассадить по одному.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-022": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-rMIvnX",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 18-No Place Like Home.html",
+        "title": "Return to Undermountain: Room 18 -- There's No Place Like Home (EL 3)",
+        "sha256": "19945441494de3e758a79f7f336d1f4e12d4dab3d507ba2a910e6900638d0d7f"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051116a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-rMIvnX\\article-afabbf0ecd56e277da895fbf18581cf05f54e56ab6982443ab6a6b1776d8d98d.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 18. Нет места лучше дома (УС 3)",
+    "glossary": "No Place Like Home, Break-Away Ledge, faint illusion, elixir of sneaking, flat-footed, Barricade, Board, Pillar Top, Bedroll, Hide, Goblin Skirmisher, wand of magic missile, magic missile, lair, Goblin Warrior, Snig the Axe, Silent Wolf Goblin, Goblin Adept, acid, sea cat, sublevel",
+    "termUsage": "89 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-rMIvnX\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-18-no-place-like-home.mdx",
+    "sourceReview": "Мэттью Сернетт, 16.11.2005. Внутри HTML видимый заголовок и ссылка списка дают No Place Like Home как в очереди, в title и на картах есть There’s. Перевод един. Печатный x=dnd/ru/20051116a совпадает с переходами из комнат 17, 19–22. Дубли по ссылкам, дате, MDX, slug и реестрам исключены. Введение вручную связано с RU-001 по обоим вхождениям x. Обзорная карта дана дважды, сохранены Adobe и все четыре ссылки на наборы миниатюр. Сетевое содержимое страниц и дату снимка не подтверждал.",
+    "formatReview": "Снимок от плана и сводки до биографии. Все шесть проверок, включая два отдельных Балансирования с разными спасениями, легенда, чтение, история логова и тактика, параметры и пять пунктов зацепок с дополнительными абзацами в первых двух. В оригинале гоблины-ратники в сводке, для игры предложены именно застрельщики, а ратник как другой вариант. Вариант Death Knell нормализован по каталожному написанию Deathknell в словаре. Номера сохранены по источнику.",
+    "imageReview": "Проверены два оригинальных JPEG. На втором map18_locationmarker.jpg выделена комната на юго-западе листа 7, обход вокруг вытянутого простенка, проход с севера и выход через дверь на юго-востоке совпадают. Команда maps находит локальный файл. Проверены CRC и SHA-256 обоих ZIP и отрисовки обоих PDF. HTML обещает 249 и 110 КБ соответственно. Фактически в map18_rpg.zip 112 195 байт, в map18_mini.zip 253 415. В статье даны реальные размеры с округлением до 110 и 248 КБ при делении на 1 024. На плане Мастера восемь G, спальные мешки и полукруг уступа. На обоих видны баррикады, доски и верхушки столбов. Надписи переведены. По одному File на архив. Обложки и подписей художников нет.",
+    "fidelity": "Сверены все абзацы и числа. УС 3, ПО 1/3, 250 зм и выше. Для каждого Балансирования КС 10, порог 5 рангов, провал на 1–4 останавливает движение, на 5 и больше приводит к падению, Реакция 15. Доски 10 дюймов. Лазание 15 и 20, край столба отстоит на фут, прыжок минимум 7, КС с места удвоен. Поиск 12, Наблюдательность 16. Темнозрение 60 футов, по пять копий, приоритеты и оба исключения для пловцов. Падение с 10 футов, шаг на соседний столб без прыжка требует 10 футов движения. Уступ срабатывает без спасброска, Поиск 15, КС обезвреживания не задан. Высота баррикады два с половиной фута, +4 к КЗ, толщина 1, 9/25, КС 11. Проверены номера пяти миниатюр, уровни 3 и 1, пять комнат, глубина 1–2 фута, 1к6 только в варианте с затопленными верхушками. История про морского кота и целый подуровень оставлены возможностями.",
+    "independent": "Редактор сравнил весь текст с оригиналом, проверил обе подборки, 89 пар словаря и карты. Замечания приняты. Уточнено расположение опор в провале, условие начала атаки независимо от способа попадания в воду, отношение к пловцам, возможность падения, путь в другую часть Подгорья. Разница размеров ZIP зафиксирована.",
+    "proofreading": "Отдельно вычитаны описание и заголовок, легенда, alt обоих изображений, две похожие проверки и все остальные, текст для чтения, тактика, игровые параметры, советы и авторская справка. Разделены длинные фразы о Слухе и Темнозрении. Сохранены шутка о качестве воды и разговорный тон советов Мастеру.",
+    "recheck": "Сверены с соседними фразами показания о воде, высоте столбов, времени начала атаки, пловцах и подкреплениях, переправе, обвале, зацепках и географии. Проверены оба значения warrior, бонусы и значение flat-footed. В словаре уточнены варианты Death Knell и 5-foot adjustment, подтверждены прежние формы. Палочка в единственном числе по названию заклинания из статьи. Повторены обе подборки.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-023": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-vB8wUi",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 19-Not a Drop t#1D0A5.html",
+        "title": "Return to Undermountain: Room 19 -- Not a Drop to Drink (EL 9)",
+        "sha256": "826af80d26ed4399f04c20e2c7645884464bdb3053d59bf624faaa4b33cbcc4b"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051130a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-vB8wUi\\article-6f9d5065fdfc3d7e08a1c6d22fd7cb7cc784ec319c321ba03cef4d9f1d690449.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 19. Ни капли для питья (УС 9)",
+    "glossary": "Not a Drop to Drink, moderate illusion, Sasha, City Watch, spectre spawn, curse, discern lies, chimera",
+    "termUsage": "70 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-vB8wUi\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-19-not-a-drop-to-drink.mdx",
+    "sourceReview": "Мэттью Сернетт, 30.11.2005. Заголовок, ссылка для печати x=dnd/ru/20051130a и соседние выпуски о комнатах 20, 21 и первой части пещеры подтверждают номер и дату. Дублей по адресам, названию, дате, slug и реестрам нет. Ссылки на введение (два вхождения) вручную заменены на RU-001, оставлены адреса обзорной карты, Adobe и Harbinger. Доступность исторических URL в сети и точная дата архивирования не подтверждены.",
+    "formatReview": "От плана и сводки до авторской строки в конце. Удалена лишняя вертикальная черта после мировоззрений. Семь проверок, два чтения, тактика, 13 групп реплик со всеми пометами о правде и лжи, запасной обман, колодец, блок спектров, сокровище и шесть зацепок. Упоминание параметров Goblin Skirmisher из Harbinger 31/60 в абзаце о двух спектрах — дословный повтор из RU-022, по всей видимости ошибка оригинала. В переводе сохранено. Миниатюра Spectre 42/60 из RU-008 сюда не подставлена.",
+    "imageReview": "Два JPEG по src, оба декодированы и сверены с копиями. Метка на второй иллюстрации map19_locationmarker.jpg совпадает с планом и восточным краем листа 4. Круглый зал между западным и восточным коридорами, между колоннами колодец. Из двух букв S одна в северо-восточной стене зала, другая на краю соседнего помещения. Дверь в колодце не отмечена. Лист миниатюр не раскрывает секретов. Встроенное второе изображение подтверждено maps. Оба ZIP проверены по SHA-256 и CRC, оба PDF открыты и сверены, два File. Обложки, подписей художника нет.",
+    "fidelity": "УС 9, два спектра, обруч на 4 500 зм. Сверены КС 20, 14 при имени и наличии рангов, 11 при незнании останков орков, 17 с рангами, Слух 12 + 1 за каждые 10 футов, Поиск 20. Саша плачет искренне до обнаружения группы. Проницательность только после того, как её увидят. Обман +2, тайный штраф −5 рекомендован. Вопросы о кукле и полёте допускают КС 20, при подозрениях снятие штрафа оговорено в ответе о падении. Проверены 13 групп, в том числе четыре реплики об одном и том же, смешанные ответы и смена времени в вопросе об иллюзии. В случае нападения второй спектр появляется в следующем раунде. Глубина видимой воды около 10 футов от края. Взаимодействие даёт спасбросок Воли 23, попадание в воду автоматически раскрывает иллюзию. Колодец глубиной 50 футов, урон 5к6. Выгода от укрытия и преимущество высоты у разных сторон. В основном варианте обруч без проклятия. Два вознаграждения 100 и до 500 зм, химера ПО 7 и вместе со спектрами УС 10.",
+    "independent": "Редактор сверил полный текст, карты и их байты, обе подборки, 70 пар, пометы и зацепки. Рекомендации приняты. Уточнены условия проверки Слуха и вероятность доверия, формулировка о тайнике, страх Саши за успех обмана, уход персонажей, момент атаки и тактика, страх ученицы и место первого упоминания проклятия. Независимо подтверждены повтор гоблина из RU-022 и положение второй S.",
+    "proofreading": "Отдельно вычитан весь русский текст, включая заголовок, описание, метки на планах, врезки и слова Мастера. Сохранены детские интонации и повторы при отрицании, уклончивые ответы, обращение к группе и горькая ирония о жалости Халастера. Убраны тяжёлые обороты о мотивах, обмане и ходе боя.",
+    "recheck": "Повторно сверены поправки в соседних абзацах, блоки о Слухе и Проницательности, реакции на угрозу и обнаружение лжи, различия спектра и призрака, укрытие и два варианта проклятия. В словаре уточнены контексты обруча, спектра и умеренной ауры иллюзии. Ранее эта аура была указана у Мов’Харата вместе с двумя другими школами. Дополнена таблица RU-015 и повторены обе выборки, check и аудит RU-008, RU-011 и RU-015 без замечаний. Городская стража по обеим подборкам и law-and-order-in-waterdeep, отлична от Городской гвардии RU-015. В surviving-in-waterdeep есть вариант «Городской дозор».",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-024": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YPmcSp",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 20-Librarium.html",
+        "title": "Return to Undermountain: Room 20 -- Librarium (EL 7)",
+        "printId": "dnd/ru/20051214a",
+        "sha256": "066a94769f3f00a9c0086b6a890745dde616e9b31bb1bab66fe47350f0bfac35"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051214a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YPmcSp\\article-fe99154a6dc88301ac449ebe73298d0fa344803da970d4db13083005ef13474e.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 20. Либрариум (УС 7)",
+    "glossary": "Librarium, Burning Skeleton, nishruu, moderate summoning, moderate necromancy, Company of the Sundered Orc, Table, Chair, Bookcase, spike, surprise round, owlbear skeleton, owlbear, natural weapon, belker, status, obscure object, Halaster's light step, graymantle, Spell Compendium, Grimwald's greymantle, Grimwald, The Skeleton's Diary, manual of bodily health +1, remove curse, Practical Methods of Binding for Beginners, vestiges, pact magic, Tome of Magic, True Dragons and Their Lessers, true dragons, black dragon, Thorass, untrained, Knowledge (arcana), The Rise of Netheril: A History of Our Great Nation, Draconic letters, Loross, Plants of the North and their Uses, Illuskan, plant creatures, Untouchable Dead, Chondathan, bag of holding, Calimshan, Alzhedo, Illuskans, Sultan's Breath, Chessentan, Uthgardt barbarians, roll of years, Augathra the Mad, House Thann, Halarahh, scroll, manifest, summoning, stonework",
+    "termUsage": "148 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YPmcSp\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-20-librarium.mdx",
+    "sourceReview": "Мэттью Сернетт, 14.12.2005. Сверены заглавие, печатная версия x=dnd/ru/20051214a, ссылки из комнат 21–24. Дублей по заголовку, дате, адресам, slug и реестрам не выявлено. Две ссылки на введение приведены вручную к RU-001. Сохранены обе ссылки на обзорную карту, Adobe и набор Death Knell (по каталогу Deathknell). Проверка содержания локальная, доступность исторических страниц по сети не подтверждена.",
+    "formatReview": "Сверены границы от плана до биографии Мэттью Сернетта. Включены сводка, шесть проверок, карта, чтение вслух и предупреждение, параметры двери и ловушки, оба противника и их замены, сокровища, 6 отдельных книг и 13 примеров с языками, все 5 зацепок. Восстановлен пробел после названия набора миниатюр.",
+    "imageReview": "Две иллюстрации. План JPEG из HTML и повторное использование /images/return-to-undermountain-introduction-5.jpg из RU-001 по точному совпадению с Undermountain_Pieces/FRMAP04.jpg. Исходный map20_locationmarker.jpg отсутствует в выгрузке, archive.wizards.com отдаёт 404, www ведёт на корпоративный сайт. API указал 20161101184326, единственное обращение к этому снимку вернуло 429 (см. [поиск](network.json) и [ответ](map-response.json)). Вместо миниатюры с меткой встроен полный лист 4 с пояснением. Сверены место вверху справа, квадрат 3×3 по 10 футов, S у западной стены, дверь на северо-востоке, развилка на юго-востоке. Обе картинки декодированы, вторая проверена maps. Без обложки и подписи художника. Оба ZIP проверены по CRC и SHA-256, оба PDF просмотрены, размеры клеток различены, легенда с мебелью переведена, два File.",
+    "fidelity": "УС 7, ценность около 16 300 зм. КС 25/30 различают закрытие и запирание, Знание 17 с рангами, замок 30, Поиск 24 с отдельными тайными бросками за эльфов и дварфов, Сила 28. Дверь 60 хитов, твёрдость 8, стандартное действие без движения или упор от 30 фунтов. Ловушка ПО 7 с КС 31 для обоих навыков, ручной взвод. Разрешено снимать книги с полок, пользоваться свитками внутри и сдувать пыль. Опасны вынос книги, свитка либо кости и касание дневника. Кость даёт 1к6 и захват. Внезапность до инициативы, нишруу в следующем раунде, за пределами комнаты для продолжения боя достаточно книги либо свитка. В варианте с совомедведем 1к6 также за атаку естественным оружием. 3 500 × 4 = 14 000 зм, при продаже разом возможно всего 10%, Оценка 12. Восемь свитков, штраф −4 за чтение, обрядовая книга за 100, объём знаний и ограничения книг за 100/225/100/100 зм, час и +2 либо 10 минут и +4, до падения Незерила не хватает 50 лет. Сверены даты примеров (1308 ЛД, 100 и 60 лет).",
+    "independent": "Редактор сверил оригинал, снимок, 148 соответствий по обеим подборкам и словарю, оба архива и положение на листе 4. По его замечаниям приведены масштаб, условие проклятия, порядок самосборки скелета и захвата, недосягаемость духов, связывание, проверка без подготовки, родина растений, число походов, курсив названия судна, агитация, первая помета о магических свитках, поручение найти конкретную книгу и условие выноса в словаре. Все замечания учтены.",
+    "proofreading": "Отдельно вычитаны метаданные, подписи и легенда, врезки, выделения, перечни и весь основной текст. Уточнены геометрия прохода, ветхость ковра, гибель отряда, размеры партий при продаже и интонация надписи.",
+    "recheck": "Повторно сопоставлены исправления в контексте. Различены scroll как рукопись и магический предмет, manifest как ведомость и действие призрака, summoning как магия и способность. Нишруу сверено по fantasy-safari-monsters-of-faerun, рудименты и магия договоров по tribality-warlock-class-part-one, Гримвальд по deep-dive-the-named-spells, алзедо по baldurs-gate-outer-city, Перечень лет по calendar-of-harptos, варианты чондатанский и чондатский, иллусканский по материалу о человеческих языках, халруаанский по RU-015. Различены язык Торасс и одноимённый алфавит, лоросс и драконье письмо. Дом Танн по звучанию. Внешняя сверка только написания [Халарахх](https://abeir-toril.ru/geografiya/siyayuschiy-yug/halruaa-1373-g.-ld.html) и [белкер](https://5e14.dnd.su/homebrew/bestiary/19188-belker/), без переноса параметров.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-025": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-FPbDde",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 21-Moving Day.html",
+        "title": "Return to Undermountain: Room 21 -- Moving Day (EL 12)",
+        "sha256": "2200ff17b27e015e573d0c9585210102620239bae6dc875b1d0bcd265d0d7c2c"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051228a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-FPbDde\\article-41498efe4532f63e2b34f79b250deeb6ba023a5054f9b3a5865bb09c483ec00e.json",
+    "assets": 2,
+    "attachments": 2,
+    "title": "Возвращение в Подгорье. Комната 21. Переезд (УС 12)",
+    "glossary": "Moving Day, roper, gems, gem of brightness, single move, threaten, strand, dragging ability, Kobold Miner, Kobold Sorcerer, tentacle, gemstones, ruby, diamond, emeralds, charm, stirge",
+    "termUsage": "79 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-FPbDde\\publication.json",
+    "article": "src/content/posts/forgotten-realms/undermountain-room-21-moving-day.mdx",
+    "sourceReview": "Мэттью Сернетт, 28.12.2005. Заголовок, печать x=dnd/ru/20051228a и ссылки комнат 22, 23, 24 совпадают. Существующего перевода по дате, заголовку, адресам, slug и реестрам нет. Вручную заменены две ссылки на введение RU-001. Обе ссылки на обзорную карту, ссылка на Adobe и адреса пяти наборов миниатюр сохранены. Локальная сверка, работоспособность исторических страниц и точный снимок Wayback не подтверждены.",
+    "formatReview": "От плана до биографии. Сводка, три проверки, два варианта плана и место на общей карте, две сцены для чтения, тактика, семь миниатюр из пяти наборов с номерами и альтернативы из «Бестиария», обе предыстории, переговоры, сокровища, отдельный вариант с восточной дверью и шесть зацепок. Исправлены слипшиеся слова в сводке и согласование PCs recalls.",
+    "imageReview": "Два JPEG из src сверены по байтам и декодированы. Вторая картинка map21_locationmarker.jpg подтверждена maps. Красная область у правого края листа 7 западнее пещеры соответствует плану, включая пару залов на севере, три двери, южный коридор и лестницы. Отмечены 13 позиций K и R на лестнице, легенда переведена. Оба ZIP проверены по CRC и SHA-256, одностраничные PDF открыты, на игровом листе расстановка скрыта. Два File, обложки и подписей художника нет.",
+    "fidelity": "УС 12, предпочтительно группа на 1–3 уровня ниже. Знание 20 при виде верёвочника и наличии ранга, Слух −5 с прибавкой 1 за каждые 10 футов, реплики на драконьем, Поиск 20 после убийства. У автора герои приходят с востока, но на плане и в обоих вариантах действий к восточной двери бегут кобольды, спасаясь через западную. Сохранены исходные направления, без перестановки. При успехе один раунд подготовки. 12 бегут сразу, за ними хромой на ходу верёвочника, инициатива чудовища тайная. Атака нитью позволяет тянуть дверь, толчок требует стандартного действия. На спасение 2 раунда. Сверены сопротивление, исключения, отдельный отказ идти с героями, невозможность различить цвет. 100 + 200 + 4 × 25 + 500 + 2 × 50 = 1 000 зм обычными камнями, дополнительно камень сияния с 35 зарядами. Авторская оценка всего 10 100 зм. Обход примерно за 5 и за 11 раундов, проверка встречная, через 3 раунда без успеха начинается погоня. Семь минотавров взамен кобольдов дают УС 13.",
+    "independent": "Редактор независимо сверил полный снимок, обе подборки, 79 соответствий, оба JPEG, архивы и расстановку. Учтены замечания о Темнозрении, необязательной помощи проводника, отрыве кобольдов от погони, пределе способности нитей, подходе с востока, описании статьи, диапазоне уровней, пути к западной двери, облике кобольда и удержании двери. Сравнение с ящерицей оставлено без уменьшительного, чтобы передать reptilian creature.",
+    "proofreading": "Отдельно вычитаны подписи, описание, текст для игроков, реплики и весь текст Мастера. Сокращены повторы в предложениях о Слухе, коридоре и сопротивлении заклинаниям. Различены решения игроков и шум персонажей за дверью. Сохранена шутка про перекус.",
+    "recheck": "Повторно сопоставлены все изменения с соседними предложениями, включая проверки и время, траекторию погони и границы сведений об обитателях. Кобольды проверены по RU-007, верёвочник по ed-greenwood-realmslore-episode-16 и lost-lore-of-the-realms-10, стирдж по ed-greenwood-playing-in-undermountain-2. Название [камень сияния](https://www.dnd.su/items/81-gem-of-brightness/) сверено только по написанию, параметры из оригинала. Различены набор Underdark и географическое название, два значения rank, дракон и журнал Dragon, заряды и атака с разбега. У charges расширено описание на магический предмет, включая палочку из RU-015.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. "
+  },
+  "RU-026": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-H22aah",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RU/Room 22-Cavern Part 1.html",
+        "title": "Return to Undermountain: Room 22 -- Cavern, Part 1 (EL 2, 12, and 12)",
+        "sha256": "42b01d2ce6d567616af0d146d54b5537e25699aff6f52eb7f1232613d4824c9d"
+      }
+    ],
+    "step": "media",
+    "next": "Сверить подписи и легенду, внести термины",
+    "checks": {
+      "select": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20060125a",
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-H22aah\\article-a82f95b9777d4abfb3dd6b66c8db86172ff45cd3f880bd2f9f61896065f4c236.json",
+    "assets": 2,
+    "attachments": 8
   }
 }
