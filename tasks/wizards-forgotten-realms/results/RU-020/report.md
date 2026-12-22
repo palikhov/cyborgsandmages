@@ -136,10 +136,14 @@ HTML декодирован как Latin-1 и разобран как данны
 - [DRDG.zip](https://www.dropbox.com/scl/fo/7u34rfkahphcjsgmw254l/AMxC9Rk5XNiVV5BDzN6xCGU/Nijineko_Archive/nijinekoArchivePlus_v1-4/WotCArchive_v1-4/%20wizards%20web%20site%20downloads/Tools/RTU-Dungeon%20Room%20Description%20Generator?rlkey=75fmjazfnczrn4rzpp877u7ni&dl=1) · 30852 байт · SHA-256 `1eb03a43e312786e33d08c4ea36d7ece57b4f719f5fa3e6adb213c8a31f76177`. Содержимое — images/cleardot.gif, images/fr_bot.jpg, images/fr_top.jpg, images/generate.jpg, images/realms_bg_1.jpg, index.htm.
 - [RtU_DRDG_Descriptions.zip](https://www.dropbox.com/scl/fo/7u34rfkahphcjsgmw254l/AMxC9Rk5XNiVV5BDzN6xCGU/Nijineko_Archive/nijinekoArchivePlus_v1-4/WotCArchive_v1-4/%20wizards%20web%20site%20downloads/Tools/RTU-Dungeon%20Room%20Description%20Generator?rlkey=75fmjazfnczrn4rzpp877u7ni&dl=1) · 33888 байт · SHA-256 `96d42d6625a1e314b5cea7f9ecbf6c5bbe96771262f2bdeda8fafdf8fd46390a`. Содержимое — drdg_descriptions.pdf.
 
-## Регистрация отложена
+[Страница генератора](../../../../src/pages/undermountain-rooms.astro) · [Компонент](../../../../src/components/UndermountainRooms.astro) · [Результаты теста](retry-room-tests.txt).
 
-Запись в public/files/downloads запрещена Windows. Отсутствуют DRDG.zip, RtU_DRDG_Descriptions.zip. Запрос повышения прав не прошёл (approval request failed). Validate подтвердил отсутствие обоих ZIP. Остальных ошибок и предупреждений нет, снимок проверен, terms one — 0 замечаний. Перед повторной проверкой также вернуть два файла Astro по указанным путям. После восстановления записи скопировать проверенные ZIP, сверить SHA-256, вернуть MDX из results, обновить время и манифест, повторить validate и завершить регистрацию.
+## Публикация в репозитории
 
-[Полный проверенный перевод](undermountain-dungeon-room-description-generator.mdx) · [Проверка MDX](validate.txt) · [Проверка терминов](terms-before.txt). Реестры не изменялись, обратных замен и новых внешних URL нет. Ссылка на публикацию не зарегистрирована.
+Оба ZIP восстановлены в public/files/downloads. Проверены CRC, размеры и SHA-256. Восстановлены страница и компонент генератора. Повторный тест всех 100 описаний и 14 примечаний прошёл.
 
-[Страница генератора](undermountain-rooms.astro) для src/pages/undermountain-rooms.astro · [Компонент](UndermountainRooms.astro) для src/components/UndermountainRooms.astro · [Проверка всех результатов](room-tests.txt). До регистрации MDX оба файла оставлены с переводом вне маршрутов сайта.
+Validate, preview, apply и check выполнены. Повторный план пуст, проверены снимок и терминология. Замечаний нет. В ранее опубликованных статьях замен нет. Новых внешних URL в реестре — 0.
+
+[Готовый MDX](../../../../src/content/posts/forgotten-realms/undermountain-dungeon-room-description-generator.mdx) · [Запись в реестре](https://cyborgsandmages.com/posts/forgotten-realms/undermountain-dungeon-room-description-generator) · 2026-12-22T03:30:54+02:00
+
+[validate](retry-validate.txt) · [preview](retry-preview.txt) · [apply](retry-apply.txt) · [check](retry-check.txt) · [terms](retry-terms.txt)

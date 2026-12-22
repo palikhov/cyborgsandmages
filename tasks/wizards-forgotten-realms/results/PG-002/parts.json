@@ -100,5 +100,29 @@
       "size": 328537
     }
   ],
-  "menu": "Perilous Gateways The Winding Serpent By James Wyatt Delve into the mysteries of all four nodes of The Winding Serpent: 8/01 Hlondeth 7/25 The Black Jungles 7/18 Skullport 7/14 The Serpent Hills 7/14 Introduction Statistics and supplemental information: 8/01 The Serpent Sibyl, yuan-ti prophet 7/25 Ti-Khana, part dinosaur, part snake . . . all evil! 7/18 Zstulkk Ssarmn, slave lord of Skullport 7/14 Ophidians, cursed serpent-folk, slaves of the yuan-ti Recent Gateways Portals of the Moonstars Bandit Lord Portals Portals of the Harvest Gods Moon Portals Dwarven Portals ( ARCHIVE )"
+  "menu": "Perilous Gateways The Winding Serpent By James Wyatt Delve into the mysteries of all four nodes of The Winding Serpent: 8/01 Hlondeth 7/25 The Black Jungles 7/18 Skullport 7/14 The Serpent Hills 7/14 Introduction Statistics and supplemental information: 8/01 The Serpent Sibyl, yuan-ti prophet 7/25 Ti-Khana, part dinosaur, part snake . . . all evil! 7/18 Zstulkk Ssarmn, slave lord of Skullport 7/14 Ophidians, cursed serpent-folk, slaves of the yuan-ti Recent Gateways Portals of the Moonstars Bandit Lord Portals Portals of the Harvest Gods Moon Portals Dwarven Portals ( ARCHIVE )",
+  "portraitRecovered": {
+    "source": {
+      "sourceUrl": "https://www.realmshelps.net/faerun/portals/wastes/pix/wyatt_sm.jpg",
+      "path": "public/images/portals-of-the-frozen-wastes-2.jpg",
+      "url": "/images/portals-of-the-frozen-wastes-2.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 84
+    },
+    "original": "http://archive.wizards.com/dnd/images/Wyatt_sm.jpg",
+    "sha256": "53e1e4020ce6a70bc8ac9021986f41744a77b41ad6b8e164300fc8629a7900f9",
+    "network": {
+      "url": "https://www.realmshelps.net/faerun/portals/wastes/pix/wyatt_sm.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/wastes/pix/wyatt_sm.jpg",
+      "status": 200,
+      "time": "2026-12-22T02:53:49.260Z",
+      "type": "image/jpeg",
+      "size": 3139
+    },
+    "snapshot": "7f7581fe3fc3bc9d0bf68e0e1afcb5e135586b63a105a640b42182a38c84aad3",
+    "previous": "e29537aaf24fe557e491fdfdc86344dc4415f1f97e0be2094d0f7674a300e212"
+  }
 }

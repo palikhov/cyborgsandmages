@@ -42,10 +42,10 @@
   {
     "id": "RU-006",
     "title": "Call to Adventurers Contest",
-    "state": "blocked",
-    "hasRoom": false,
-    "image": null,
-    "local": false
+    "state": "done",
+    "hasRoom": true,
+    "image": "/images/undermountain-room-12-top-three-rooms-2.jpg",
+    "local": true
   },
   {
     "id": "RU-007",
@@ -154,7 +154,7 @@
   {
     "id": "RU-020",
     "title": "Dungeon Room Description Generator",
-    "state": "blocked",
+    "state": "done",
     "hasRoom": false,
     "image": null,
     "local": false

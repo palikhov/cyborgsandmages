@@ -1,0 +1,87 @@
+<undermountain-rooms>
+	<div data-panel hidden>
+		<div class="controls">
+			<label>Выбрать комнату
+				<select>
+					<option value="">Случайная комната</option>
+				</select>
+			</label>
+			<button type="button">Сгенерировать</button>
+		</div>
+		<div role="status" aria-atomic="true"></div>
+	</div>
+	<div data-entries><slot /></div>
+</undermountain-rooms>
+
+<script>
+	class UndermountainRooms extends HTMLElement {
+		connectedCallback() {
+			const panel = this.querySelector<HTMLElement>("[data-panel]");
+			const selector = this.querySelector("select");
+			const button = this.querySelector("button");
+			const output = this.querySelector('[role="status"]');
+			const rooms = this.querySelectorAll("[data-entries] ol > li");
+			if (!panel || !panel.hidden || !selector || !button || !output || rooms.length !== 100) return;
+
+			rooms.forEach((_, index) => {
+				selector.add(new Option("Комната " + (index + 1), String(index + 1)));
+			});
+
+			function showRoom(number: number) {
+				const label = document.createElement("strong");
+				label.textContent = "Комната " + number;
+				const description = document.createElement("div");
+				for (const child of rooms[number - 1].childNodes) {
+					description.append(child.cloneNode(true));
+				}
+				output?.replaceChildren(label, description);
+			}
+
+			const roll = () => {
+				selector.value = "";
+				showRoom(1 + Math.floor(Math.random() * rooms.length));
+			};
+			button.addEventListener("click", roll);
+			selector.addEventListener("change", () => {
+				if (selector.value) showRoom(Number(selector.value));
+				else roll();
+			});
+			panel.hidden = false;
+		}
+	}
+	if (!customElements.get("undermountain-rooms")) {
+		customElements.define("undermountain-rooms", UndermountainRooms);
+	}
+</script>
+
+<style>
+	undermountain-rooms { display: block; }
+	[data-panel] {
+		padding: 1rem;
+		border: 1px solid currentColor;
+		border-radius: .5rem;
+	}
+	.controls, label {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: .65rem;
+	}
+	select, button {
+		color: inherit;
+		background: transparent;
+		border: 1px solid currentColor;
+		border-radius: .3rem;
+		padding: .5rem .75rem;
+		cursor: pointer;
+		max-width: 100%;
+	}
+	option { color: CanvasText; background: Canvas; }
+	button { font-weight: bold; }
+	button:hover { text-decoration: underline; }
+	[role="status"]:not(:empty) {
+		margin-top: 1rem;
+		padding-top: .75rem;
+		border-top: 1px solid currentColor;
+	}
+</style>

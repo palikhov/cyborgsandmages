@@ -127,6 +127,10 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ru/20050422b>
+
+- `src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/wn/20011205a>
 
 - `src/content/posts/translations/alexandrian-forgotten-realms-arveiaturace-white-wyrm.mdx`
@@ -266,6 +270,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=products/fracc/881620000>
 
+- `src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 
@@ -292,6 +297,10 @@
 ## <http://archive.wizards.com/dnd/article.asp?x=dnd/dx20020801x>
 
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
+
+## <http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20020112a>
+
+- `src/content/posts/forgotten-realms/portals-in-ruins.mdx`
 
 ## <http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip>
 
@@ -412,6 +421,10 @@
 ## <http://boards.wizards.com/realms-bin/Ultimate.cgi?action=intro>
 
 - `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+
+## <http://boards1.wizards.com/showthread.php?t=417645>
+
+- `src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx`
 
 ## <http://boggswood.blogspot.com/2011/08/dragon-economics.html>
 
@@ -14219,6 +14232,27 @@
 ## <https://watabou.itch.io/perilous-shores>
 
 - `src/content/posts/translations/top-down-worldbuilding.mdx`
+
+## <https://web.archive.org/web/20010407054735/http://www.wizards.com:80/dnd/DnD_MW_Archive.asp>
+
+- `src/content/posts/forgotten-realms/portals-of-the-frozen-wastes.mdx`
+
+## <https://web.archive.org/web/20020327045251/http://www.andycollins.net:80>
+
+- `src/content/posts/forgotten-realms/one-way-portals-in-amn.mdx`
+
+## <https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169>
+
+- `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+
+## <https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845>
+
+- `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+
+## <https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836>
+
+- `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+- `src/content/posts/forgotten-realms/the-shadow-path.mdx`
 
 ## <https://web.archive.org/web/20030823060503/http://www.wizards.com/dnd/article.asp?x=dnd/dx20020121x7>
 

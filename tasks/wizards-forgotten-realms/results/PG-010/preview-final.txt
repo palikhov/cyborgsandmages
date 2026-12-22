@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/the-dragons-claw-portals.mdx",
+  "changedFiles": [
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 3,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/the-dragons-claw-portals",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-e7hYKK\\publication.json"

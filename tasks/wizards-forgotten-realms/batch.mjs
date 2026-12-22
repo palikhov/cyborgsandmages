@@ -190,7 +190,7 @@ for (const [prefix, series] of groups) {
 }
 if (!next) review('final');
 const ready = active || !reviewsDue.length ? next : null;
-const hasRoom = x => x.id.startsWith('RU-') && (/^Room \d+:/.test(x.title) || x.id === 'RU-028');
+const hasRoom = x => x.id.startsWith('RU-') && (/^Room \d+:/.test(x.title) || ['RU-006', 'RU-028'].includes(x.id));
 const describe = x => ({ ...x, article: article(x), progress: progress[x.id],
   ...(hasRoom(x) && { mapTask: 'Проверь второе изображение с расположением комнаты на общей карте. См. подзадачу в TASK.md.' }) });
 if (mode === 'maps') {

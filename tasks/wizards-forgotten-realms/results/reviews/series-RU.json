@@ -89,6 +89,29 @@
       "terms": 68
     },
     {
+      "id": "RU-006",
+      "title": "Возвращение в Подгорье. Конкурс «Призыв к искателям приключений»",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+      "listed": "2005-05-28",
+      "date": "2026-12-22T03:31:45+02:00",
+      "images": 2,
+      "internal": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-room-12-top-three-rooms",
+        "/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well",
+        "/posts/forgotten-realms/undermountain-room-2-down-on-their-luck",
+        "/posts/forgotten-realms/undermountain-room-3-antimagic-room",
+        "/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "external": [
+        "http://boards1.wizards.com/showthread.php?t=417645",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050422b"
+      ],
+      "terms": 28
+    },
+    {
       "id": "RU-007",
       "title": "Возвращение в Подгорье. Комната 5. Коридор с падающими решётками (УС 6)",
       "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050511a",
@@ -362,6 +385,19 @@
       "terms": 99
     },
     {
+      "id": "RU-020",
+      "title": "Возвращение в Подгорье. Генератор описаний комнат подземелья",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051026a",
+      "listed": "2005-10-26",
+      "date": "2026-12-22T03:30:54+02:00",
+      "images": 0,
+      "internal": [
+        "/undermountain-rooms/"
+      ],
+      "external": [],
+      "terms": 83
+    },
+    {
       "id": "RU-021",
       "title": "Возвращение в Подгорье. Комната 17. Ледяная тюрьма (УС 14)",
       "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20051102a",
@@ -521,11 +557,11 @@
     }
   ],
   "totals": {
-    "new": 37,
-    "zip": 64,
-    "images": 62,
-    "links": 55,
-    "outside": 128,
+    "new": 39,
+    "zip": 66,
+    "images": 64,
+    "links": 63,
+    "outside": 131,
     "cover": 1
   },
   "otherReferences": [

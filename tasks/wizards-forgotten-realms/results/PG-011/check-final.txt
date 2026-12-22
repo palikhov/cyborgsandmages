@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/portals-of-the-frozen-wastes.mdx",
+  "changedFiles": [],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-of-the-frozen-wastes",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "check"
+}
+$ node scripts/publish-translation.mjs "check" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-0ofZ9k\\publication.json"
