@@ -1,0 +1,186 @@
+{
+  "previousArticle": {
+    "id": "PG-024",
+    "link": "http://archive.wizards.com/default.asp?x=dnd/pg/20030716a",
+    "heading": "Perilous Gateways Portals of the Written Word By Robert Wiese The Great Runes In ages long past, elven nations establish",
+    "printId": "dnd/pg/20030716a",
+    "state": "blocked"
+  },
+  "missing": [
+    "http://archive.wizards.com/dnd/images/PG0903_2.jpg",
+    "http://archive.wizards.com/dnd/images/PG0903_2.jpg"
+  ],
+  "captures": [
+    {
+      "url": "archive.wizards.com/dnd/images/PG0903_2.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101194436/http://archive.wizards.com/dnd/images/PG0903_2.jpg",
+          "timestamp": "20161101194436"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/PG0903_2.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602144555/http://www.wizards.com/dnd/images/PG0903_2.jpg",
+          "timestamp": "20090602144555"
+        }
+      },
+      "timestamp": "20030924"
+    },
+    {
+      "url": "archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101195545/http://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+          "timestamp": "20161101195545"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602142029/http://www.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+          "timestamp": "20090602142029"
+        }
+      },
+      "timestamp": "20030924"
+    }
+  ],
+  "actual": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/PG0903_2.jpg",
+      "final": "https://archive.wizards.com/dnd/images/PG0903_2.jpg",
+      "status": 404,
+      "time": "2026-12-22T07:40:03.621Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "final": "https://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "status": 404,
+      "time": "2026-12-22T07:40:06.059Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FPG0903_2.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FPG0903_2.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-22T07:40:02.821Z",
+      "type": "application/json",
+      "size": 286
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FPG0903_2.jpg&timestamp=20030924",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FPG0903_2.jpg&timestamp=20030924",
+      "status": 200,
+      "time": "2026-12-22T07:40:04.781Z",
+      "type": "application/json",
+      "size": 278
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fglobal%2Fimages%2Fdnd_pg_20030924a_pic2_en.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fglobal%2Fimages%2Fdnd_pg_20030924a_pic2_en.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-22T07:40:05.599Z",
+      "type": "application/json",
+      "size": 324
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fglobal%2Fimages%2Fdnd_pg_20030924a_pic2_en.jpg&timestamp=20030924",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fglobal%2Fimages%2Fdnd_pg_20030924a_pic2_en.jpg&timestamp=20030924",
+      "status": 200,
+      "time": "2026-12-22T07:40:06.482Z",
+      "type": "application/json",
+      "size": 316
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/pix/",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/pix/",
+      "status": 200,
+      "time": "2026-12-22T07:39:23.982Z",
+      "type": "text/html;charset=ISO-8859-1",
+      "size": 1240
+    },
+    {
+      "url": "https://web.archive.org/web/20161101194436id_/http://archive.wizards.com/dnd/images/PG0903_2.jpg",
+      "final": "https://web.archive.org/web/20161101194436id_/http://archive.wizards.com/dnd/images/PG0903_2.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:40:14.383Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/index.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/index.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:39:23.471Z",
+      "type": "text/html",
+      "size": 5655
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/maze.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/maze.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:39:36.358Z",
+      "type": "text/html",
+      "size": 10865
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/spirit.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/spirit.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:39:36.941Z",
+      "type": "text/html",
+      "size": 12669
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/pix/pg0903_a.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/pix/pg0903_a.jpg",
+      "status": 200,
+      "time": "2026-12-22T07:39:32.471Z",
+      "type": "image/jpeg",
+      "size": 28764
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/pix/pg0903_1.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/pix/pg0903_1.jpg",
+      "status": 200,
+      "time": "2026-12-22T07:39:33.312Z",
+      "type": "image/jpeg",
+      "size": 60121
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/dwarven/pix/pg0903_3.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/dwarven/pix/pg0903_3.jpg",
+      "status": 200,
+      "time": "2026-12-22T07:39:34.151Z",
+      "type": "image/jpeg",
+      "size": 65363
+    },
+    {
+      "url": "https://web.archive.org/web/20161101195545id_/http://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "final": "https://web.archive.org/web/20161101195545id_/http://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:42:05.590Z",
+      "type": "text/html",
+      "size": 1869
+    }
+  ],
+  "variant": "На зеркале pg0903_a.jpg относится ко II главе о Вотердипе. Размер совпадает с шириной иллюстрации IV о Севере. Принадлежность оригинальной иллюстрации не доказана, нужен снимок."
+}

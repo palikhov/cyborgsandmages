@@ -8222,8 +8222,8 @@
         "sha256": "06d0aed9990f5f6749dfa739cf12199f29fba33a0273ed9b81f841b449541a68"
       }
     ],
-    "step": "terminology",
-    "next": "Сверить и внести названия в общий словарь, перевести статью",
+    "step": "fidelity",
+    "next": "Сверить с оригиналом и передать на независимую проверку",
     "checks": {
       "select": true
     },
@@ -8399,6 +8399,8 @@
     "attachments": 0,
     "title": "Опасные врата. Дварфийские порталы",
     "glossary": "Dwarven Portals, waraxe, The Soggy Dwarf Portal, The Maze Portal, The Rift Gate, The Spirit Portal, D&D, Call of Cthulhu, Ferros Fireforge, Mine Portal, Peggin Quickstone, trapdoor, advanced versions, Acrobatic, thieves’ tools, climber's kit, gray bag of tricks, Uthangol Mountains, Hardcastle, Rift Portal, Rift Portal Malfunction Table, yugoloth, summoned creature, inflict critical wounds, Flemish Bloggid, Whalebones, disembodied spirit, Creating a Disembodied Spirit, Size and Type, skill points, fly speed, maneuverability, Environment, gang, mob, Fugue Plane",
-    "termUsage": "269 значений, первые употребления и решения в отчёте."
+    "termUsage": "269 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YU6u8O\\publication.json",
+    "article": "src/content/posts/forgotten-realms/dwarven-portals.mdx"
   }
 }
