@@ -1,0 +1,47 @@
+[
+  {
+    "u": "https://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+    "target": "https://archive.wizards.com/en/dnd/files/2/fr_downloads/tsr9538.zip",
+    "code": 404,
+    "type": "text/html; charset=utf-8",
+    "size": 52644
+  },
+  {
+    "u": "https://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+    "target": "https://company.wizards.com/en",
+    "code": 200,
+    "type": "text/html; charset=utf-8",
+    "size": 328537
+  },
+  {
+    "u": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Ffiles%2F2%2Ffr_downloads%2Ftsr9538.zip",
+    "target": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Ffiles%2F2%2Ffr_downloads%2Ftsr9538.zip",
+    "code": 200,
+    "type": "application/json",
+    "size": 121,
+    "body": {
+      "url": "http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+      "archived_snapshots": {},
+      "timestamp": "2016"
+    }
+  },
+  {
+    "u": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Ffiles%2F2%2Ffr_downloads%2Ftsr9538.zip",
+    "target": "https://archive.org/wayback/available?timestamp=2016&url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Ffiles%2F2%2Ffr_downloads%2Ftsr9538.zip",
+    "code": 200,
+    "type": "application/json",
+    "size": 307,
+    "body": {
+      "url": "http://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090603205415/http://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+          "timestamp": "20090603205415"
+        }
+      },
+      "timestamp": "2016"
+    }
+  }
+]

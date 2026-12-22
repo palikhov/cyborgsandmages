@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/the-winding-serpent.mdx",
+  "changedFiles": [],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/the-winding-serpent",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "check"
+}
+$ node scripts/publish-translation.mjs "check" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-lEyJvg\\publication.json"

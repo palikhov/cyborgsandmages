@@ -63,6 +63,23 @@
 
 - `src/content/posts/translations/angrygm-monster-building-202.mdx`
 
+## <http://archive.wizards.com/catalog/product.asp?WTC11964>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
+
+## <http://archive.wizards.com/catalog/product.asp?wtc11832>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
+
+## <http://archive.wizards.com/catalog/product.asp?wtc11836>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+
+## <http://archive.wizards.com/catalog/product.asp?wtc11989>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ex/20060802b>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
@@ -91,6 +108,8 @@
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-20-librarium.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-21-moving-day.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-22-cavern-part-1.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-23-cavern-part-2.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-5-gate-fall-hall.mdx`
@@ -98,6 +117,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-7-ghoul-pool.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-8-the-grim-statue.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-9-the-lanceboard.mdx`
+- `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103>
 
@@ -165,6 +185,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-19-not-a-drop-to-drink.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-21-moving-day.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-22-cavern-part-1.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-7-ghoul-pool.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/965830000>
@@ -223,6 +244,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-15-the-hall-of-sleeping-kings.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-16-drow-camp.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-22-cavern-part-1.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndmin/967380000>
 
@@ -230,6 +252,7 @@
 - `src/content/posts/forgotten-realms/undermountain-room-14-the-morgue.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-16-drow-camp.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-21-moving-day.mdx`
+- `src/content/posts/forgotten-realms/undermountain-room-22-cavern-part-1.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/fracc/177380000>
 
@@ -262,13 +285,49 @@
 
 - `src/content/posts/forgotten-realms/forging-the-realms-mirt-strides-out-of-the-mists.mdx`
 
+## <http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20010223a>
+
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+
 ## <http://archive.wizards.com/dnd/article.asp?x=dnd/dx20020801x>
 
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
 
+## <http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip>
+
+- `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
+
+## <http://archive.wizards.com/dnd/main.asp?x=fr/welcome,3>
+
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+
+## <http://archive.wizards.com/forgottenrealms/FR_Bios_RogerM.asp>
+
+- `src/content/posts/forgotten-realms/voices-of-the-lost.mdx`
+
+## <http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
+
 ## <http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/&origin=dnd_ru_20050309b>
 
 - `src/content/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well.mdx`
+
+## <http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060125a>
+
+- `src/content/posts/forgotten-realms/undermountain-room-22-cavern-part-1.mdx`
+
+## <http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060301a>
+
+- `src/content/posts/forgotten-realms/undermountain-room-23-cavern-part-2.mdx`
+
+## <http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060405a>
+
+- `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
+
+## <http://archive.wizards.com/rpga/LG/main.asp?x=lg/welcome>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 
 ## <http://arsludi.lamemage.com/index.php/81/grand-experiments-west-marches-part-4-death-danger>
 
@@ -349,6 +408,10 @@
 ## <http://bloodofprokopius.blogspot.com/2011/12/meditating-on-random-encounter-tables.html>
 
 - `src/content/posts/translations/welsh-piper-encounter-populations.mdx`
+
+## <http://boards.wizards.com/realms-bin/Ultimate.cgi?action=intro>
+
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
 
 ## <http://boggswood.blogspot.com/2011/08/dragon-economics.html>
 
@@ -4299,6 +4362,10 @@
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
 
+## <http://www.wizards.com/d20>
+
+- `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
+
 ## <http://www.wizards.com/default.asp?x=dnd/4ex/20080505a>
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
@@ -4327,9 +4394,17 @@
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-4-wyvern-tor.mdx`
 
+## <http://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip>
+
+- `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
+
 ## <http://www.wizards.com/dndinsider/compendium/item.aspx?id=3135>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-9-crags.mdx`
+
+## <http://www.wizards.com/forgottenrealms>
+
+- `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
 
 ## <http://www.wolflair.com/hero_lab>
 
@@ -6602,6 +6677,10 @@
 ## <https://dungeonsanddragons.ru/5e-monster-manual-%D0%B1%D0%B5%D1%81%D1%82%D0%B8%D0%B0%D1%80%D0%B8%D0%B9>
 
 - `src/content/posts/translations/slyflourish-the-hunger.mdx`
+
+## <https://dungeonsanddragons.ru/modulzip/main.pdf>
+
+- `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 
 ## <https://dungeonsanddragons.ru/sword-coast-adventurers-guide>
 
@@ -17657,6 +17736,18 @@
 ## <https://www.ragingswan.com/gm-essentials/all-that-glimmers>
 
 - `src/content/posts/translations/creighton-gygax-on-treasure.mdx`
+
+## <https://www.realmshelps.net/deities/domain/Evil>
+
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+
+## <https://www.realmshelps.net/deities/domain/Scalykind>
+
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+
+## <https://www.realmshelps.net/monsters/block/Yuan-Ti_Tainted_One*>
+
+- `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
 
 ## <https://www.reddit.com/r/AskHistorians/comments/1j6ssm/are_there_any_indications_of_combat_ptsd_in/cbbvfib>
 

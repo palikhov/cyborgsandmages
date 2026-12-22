@@ -1,0 +1,58 @@
+{
+  "way": {
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20010131b",
+    "final": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20010131b",
+    "status": 429,
+    "time": "2026-12-21T23:42:01.565Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "img": {
+    "url": "https://archive.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg",
+    "final": "https://archive.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg",
+    "status": 404,
+    "time": "2026-12-21T23:43:32.949Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "imgapi": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg&timestamp=2016",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg&timestamp=2016",
+    "status": 200,
+    "time": "2026-12-21T23:43:35.294Z",
+    "type": "application/json",
+    "size": 312,
+    "answer": {
+      "url": "archive.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101224846/http://archive.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg",
+          "timestamp": "20161101224846"
+        }
+      },
+      "timestamp": "2016"
+    }
+  },
+  "imgapiwww": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg&timestamp=2016",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg&timestamp=2016",
+    "status": 200,
+    "time": "2026-12-21T23:43:38.918Z",
+    "type": "application/json",
+    "size": 304,
+    "answer": {
+      "url": "www.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20160411161750/http://www.wizards.com/dnd/images/FR_PerilousGateways_sm1.jpg",
+          "timestamp": "20160411161750"
+        }
+      },
+      "timestamp": "2016"
+    }
+  }
+}
