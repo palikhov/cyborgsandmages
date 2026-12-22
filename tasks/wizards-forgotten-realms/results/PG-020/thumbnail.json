@@ -1,0 +1,65 @@
+{
+  "lanway": {
+    "request": {
+      "url": "https://web.archive.org/web/20161101222025id_/http://archive.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+      "final": "https://web.archive.org/web/20161101222025id_/http://archive.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+      "status": 429,
+      "time": "2026-12-22T05:49:44.084Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    "answer": null
+  },
+  "lanorig": {
+    "request": {
+      "url": "http://archive.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+      "status": 404,
+      "time": "2026-12-22T05:49:17.475Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    "answer": null
+  },
+  "lancd": {
+    "request": {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_0303_Lantan_med.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_0303_Lantan_med.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-22T05:49:18.725Z",
+      "type": "application/json",
+      "size": 306
+    },
+    "answer": {
+      "url": "archive.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101222025/http://archive.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+          "timestamp": "20161101222025"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "lanwww": {
+    "request": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_0303_Lantan_med.jpg&timestamp=20030305",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_0303_Lantan_med.jpg&timestamp=20030305",
+      "status": 200,
+      "time": "2026-12-22T05:49:24.357Z",
+      "type": "application/json",
+      "size": 185
+    },
+    "answer": {
+      "url": "www.wizards.com/dnd/images/pg_0303_Lantan_med.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20030305",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    }
+  }
+}

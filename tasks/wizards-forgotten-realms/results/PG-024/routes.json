@@ -1,0 +1,91 @@
+{
+  "missing": [
+    "http://archive.wizards.com/dnd/images/PGJuly2003_med.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg"
+  ],
+  "captures": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/PGJuly2003_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101222013/http://archive.wizards.com/dnd/images/PGJuly2003_med.jpg",
+          "timestamp": "20161101222013"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/PGJuly2003_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602143636/http://www.wizards.com/dnd/images/PGJuly2003_med.jpg",
+          "timestamp": "20090602143636"
+        }
+      },
+      "timestamp": "20030723"
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101194501/http://archive.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg",
+          "timestamp": "20161101194501"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602143636/http://www.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg",
+          "timestamp": "20090602143636"
+        }
+      },
+      "timestamp": "20030723"
+    }
+  ],
+  "actual": [
+    {
+      "url": "https://web.archive.org/web/20161101222013id_/http://archive.wizards.com/dnd/images/PGJuly2003_med.jpg",
+      "final": "https://web.archive.org/web/20161101222013id_/http://archive.wizards.com/dnd/images/PGJuly2003_med.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:05:49.731Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20161101194501id_/http://archive.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg",
+      "final": "https://web.archive.org/web/20161101194501id_/http://archive.wizards.com/dnd/images/DnD_JulyPG_4_w9xc.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:02:03.725Z",
+      "type": "text/html",
+      "size": 1869
+    }
+  ],
+  "printIds": [
+    "dnd/pg/20030709x",
+    "dnd/pg/20030709a",
+    "dnd/pg/20030712a",
+    "dnd/pg/20030716a",
+    "dnd/pg/20030723a",
+    "dnd/pg/20030730a"
+  ],
+  "toc": [
+    "http://archive.wizards.com/default.asp?x=dnd/pg/20030709a",
+    "http://archive.wizards.com/default.asp?x=dnd/pg/20030712a",
+    "http://archive.wizards.com/default.asp?x=dnd/pg/20030716a",
+    "http://archive.wizards.com/default.asp?x=dnd/pg/20030723a",
+    "http://archive.wizards.com/default.asp?x=dnd/pg/20030723a"
+  ],
+  "fifth": "http://archive.wizards.com/default.asp?x=dnd/pg/20030730a",
+  "june": "src/content/posts/forgotten-realms/portals-of-anauroch.mdx"
+}

@@ -247,6 +247,22 @@
       "size": 291
     },
     {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com/catalog/product.asp%3F88268&timestamp=20021002",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com/catalog/product.asp%3F88268&timestamp=20021002",
+      "status": 200,
+      "time": "2026-12-22T04:06:34.115Z",
+      "type": "application/json",
+      "size": 285
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com/catalog/product.asp%3Fwtc11832&timestamp=20021002",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com/catalog/product.asp%3Fwtc11832&timestamp=20021002",
+      "status": 200,
+      "time": "2026-12-22T04:06:35.591Z",
+      "type": "application/json",
+      "size": 291
+    },
+    {
       "url": "http://archive.wizards.com/catalog/product.asp?TSR11550",
       "final": "https://archive.wizards.com/en/catalog/product.asp?TSR11550",
       "status": 404,
@@ -259,6 +275,22 @@
       "final": "https://archive.wizards.com/en/catalog/product.asp?TSR11550",
       "status": 404,
       "time": "2026-12-22T04:06:30.847Z",
+      "type": "text/html; charset=utf-8",
+      "size": 53651
+    },
+    {
+      "url": "http://archive.wizards.com/catalog/product.asp?88268",
+      "final": "https://archive.wizards.com/en/catalog/product.asp?TSR11550",
+      "status": 404,
+      "time": "2026-12-22T04:06:35.017Z",
+      "type": "text/html; charset=utf-8",
+      "size": 53651
+    },
+    {
+      "url": "http://archive.wizards.com/catalog/product.asp?wtc11832",
+      "final": "https://archive.wizards.com/en/catalog/product.asp?TSR11550",
+      "status": 404,
+      "time": "2026-12-22T04:06:35.694Z",
       "type": "text/html; charset=utf-8",
       "size": 53651
     },
@@ -277,6 +309,22 @@
       "time": "2026-12-22T04:05:45.757Z",
       "type": "text/html",
       "size": 7208
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/undeath/highice.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/undeath/highice.shtml",
+      "status": 200,
+      "time": "2026-12-22T04:07:08.689Z",
+      "type": "text/html",
+      "size": 31467
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/undeath/jungle.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/undeath/jungle.shtml",
+      "status": 200,
+      "time": "2026-12-22T04:07:08.077Z",
+      "type": "text/html",
+      "size": 15036
     },
     {
       "url": "https://www.realmshelps.net/faerun/portals/undeath/pix/pg_highi.jpg",

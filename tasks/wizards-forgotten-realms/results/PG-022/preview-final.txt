@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/portals-of-the-triad.mdx",
+  "changedFiles": [
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 2,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-of-the-triad",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-7bLoOk\\publication.json"

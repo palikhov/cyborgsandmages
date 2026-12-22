@@ -123,10 +123,6 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`
 
-## <http://archive.wizards.com/default.asp?x=dnd/ru/20050422a>
-
-- `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
-
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050422b>
 
 - `src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx`
@@ -14248,15 +14244,96 @@
 ## <https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845>
 
 - `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+
+## <https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/one-way-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
+- `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
+- `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
 
 ## <https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836>
 
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
 - `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+- `src/content/posts/forgotten-realms/one-way-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
+- `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
+- `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
 - `src/content/posts/forgotten-realms/the-shadow-path.mdx`
+
+## <https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/one-way-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
+- `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
+- `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
+
+## <https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
+
+## <https://web.archive.org/web/20021015112146/http://www.wizards.com:80/catalog/product.asp?88643>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+
+## <https://web.archive.org/web/20021015121511/http://www.wizards.com:80/catalog/product.asp?88164>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+
+## <https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
+- `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
+- `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
+
+## <https://web.archive.org/web/20021015140641/http://www.wizards.com:80/catalog/product.asp?wtc11832>
+
+- `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
+
+## <https://web.archive.org/web/20021021062341/http://www.wizards.com:80/catalog/product.asp?wtc11964>
+
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+
+## <https://web.archive.org/web/20021201193514/http://www.wizards.com:80/catalog/product.asp?WTC11840>
+
+- `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+
+## <https://web.archive.org/web/20021201210811/http://www.wizards.com:80/catalog/product.asp?wtc11857>
+
+- `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+
+## <https://web.archive.org/web/20030417192803/http://www.wizards.com:80/catalog/product.asp?wtc11989>
+
+- `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
 
 ## <https://web.archive.org/web/20030823060503/http://www.wizards.com/dnd/article.asp?x=dnd/dx20020121x7>
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
+
+## <https://web.archive.org/web/20031205044425/http://www.wizards.com:80/default.asp?x=products/fracc/885810000>
+
+- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 
 ## <https://web.archive.org/web/20060724133603/http:/shadow.wizards.com/default.asp?x=dnd/dd/20060707a>
 
@@ -14365,6 +14442,10 @@
 ## <https://web.archive.org/web/20150926064945/http:/www.enworld.org/forum/showthread.php?168563-Dungeon-layout-map-flow-and-old-school-game-design>
 
 - `src/content/posts/translations/alexandrian-how-to-use-melan-diagram.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x>
+
+- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 
 ## <https://web.archive.org/web/20160511175527/http://dndadventurersleague.org/rage-of-demons-pregens>
 

@@ -1,0 +1,265 @@
+{
+  "additionalBook": {
+    "url": "www.wizards.com/default.asp?x=products/fracc/885810000",
+    "archived_snapshots": {
+      "closest": {
+        "status": "200",
+        "available": true,
+        "url": "http://web.archive.org/web/20031205044425/http://www.wizards.com:80/default.asp?x=products/fracc/885810000",
+        "timestamp": "20031205044425"
+      }
+    },
+    "timestamp": "20031015"
+  },
+  "redirect": {
+    "url": "http://archive.wizards.com/default.asp?x=products/fracc/885810000",
+    "final": "https://company.wizards.com/en?x=products%2Ffracc%2F885810000",
+    "status": 200,
+    "time": "2026-12-22T06:40:56.497Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537
+  },
+  "pg010": {
+    "link": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x",
+    "state": "blocked",
+    "comparison": "На прежней схеме 5 точек, на новой 6. Переход в Анаурох не подразумевается из каждой точки."
+  },
+  "mirrors": [
+    {
+      "page": {
+        "url": "https://www.realmshelps.net/faerun/portals/anauroch/index.shtml",
+        "final": "https://www.realmshelps.net/faerun/portals/anauroch/index.shtml",
+        "status": 200,
+        "time": "2026-12-22T06:40:05.391Z",
+        "type": "text/html",
+        "size": 5753
+      },
+      "sha256": "e10f54a81b55cc1ac9359e220c319cd09096ad84250a02b1a8584985b956c71c"
+    },
+    {
+      "page": {
+        "url": "https://www.realmshelps.net/faerun/portals/anauroch/hlaungadath.shtml",
+        "final": "https://www.realmshelps.net/faerun/portals/anauroch/hlaungadath.shtml",
+        "status": 200,
+        "time": "2026-12-22T06:40:27.142Z",
+        "type": "text/html",
+        "size": 17694
+      },
+      "sha256": "ddb702389ab1de1e96452f1710eb43ae29620701189758facb1c07c9eb209c1f"
+    },
+    {
+      "page": {
+        "url": "https://www.realmshelps.net/faerun/portals/anauroch/atars.shtml",
+        "final": "https://www.realmshelps.net/faerun/portals/anauroch/atars.shtml",
+        "status": 200,
+        "time": "2026-12-22T06:40:27.728Z",
+        "type": "text/html",
+        "size": 12030
+      },
+      "sha256": "4789bdeddf267b1456c6d305a4102ed334740128f782bf41f2a01e004e29945d"
+    },
+    {
+      "page": {
+        "url": "https://www.realmshelps.net/faerun/portals/anauroch/parched.shtml",
+        "final": "https://www.realmshelps.net/faerun/portals/anauroch/parched.shtml",
+        "status": 200,
+        "time": "2026-12-22T06:40:28.323Z",
+        "type": "text/html",
+        "size": 10819
+      },
+      "sha256": "0cbed7c1c14699f6ec1f02e480640186b50e3fddb29cb5ab387bd7f358ccf695"
+    },
+    {
+      "page": {
+        "url": "https://www.realmshelps.net/faerun/portals/anauroch/sanddragon.shtml",
+        "final": "https://www.realmshelps.net/faerun/portals/anauroch/sanddragon.shtml",
+        "status": 200,
+        "time": "2026-12-22T06:40:28.911Z",
+        "type": "text/html",
+        "size": 11043
+      },
+      "sha256": "1ceed9a889aa5ed0ce1d2b5a2ab4e5597bcd6af6469c810e4aab2cc7e58b6d5d"
+    }
+  ],
+  "variants": [
+    "pic5 = pic7, pic6 = pic8",
+    "Оригинал Ranger 3/Forsaker 6/Rogue 4 с описанием Forsake Magic. Зеркало Fighter 6 и 1d6+1/19-20, masterwork short sword против 1d61 в HTML. Класс по HTML, знак по зеркалу."
+  ],
+  "boundaries": [
+    [
+      1,
+      2,
+      0,
+      2
+    ],
+    [
+      3,
+      7,
+      3,
+      4
+    ],
+    [
+      8,
+      14,
+      5,
+      7
+    ],
+    [
+      16,
+      17,
+      8,
+      9
+    ],
+    [
+      19,
+      21,
+      10,
+      13
+    ],
+    [
+      22,
+      23,
+      14,
+      15
+    ],
+    [
+      24,
+      29,
+      16,
+      18
+    ],
+    [
+      30,
+      30,
+      19,
+      19
+    ],
+    [
+      31,
+      33,
+      20,
+      22
+    ],
+    [
+      34,
+      37,
+      23,
+      26
+    ],
+    [
+      38,
+      39,
+      27,
+      29
+    ],
+    [
+      40,
+      42,
+      30,
+      32
+    ],
+    [
+      43,
+      49,
+      33,
+      39
+    ],
+    [
+      50,
+      51,
+      40,
+      41
+    ],
+    [
+      52,
+      54,
+      42,
+      43
+    ],
+    [
+      58,
+      60,
+      44,
+      47
+    ],
+    [
+      61,
+      64,
+      48,
+      51
+    ],
+    [
+      65,
+      69,
+      52,
+      57
+    ],
+    [
+      70,
+      71,
+      58,
+      69
+    ],
+    [
+      72,
+      76,
+      70,
+      71
+    ],
+    [
+      80,
+      82,
+      72,
+      75
+    ],
+    [
+      83,
+      84,
+      76,
+      77
+    ],
+    [
+      85,
+      86,
+      78,
+      80
+    ],
+    [
+      87,
+      91,
+      81,
+      87
+    ],
+    [
+      92,
+      95,
+      88,
+      89
+    ],
+    [
+      99,
+      102,
+      90,
+      94
+    ],
+    [
+      103,
+      107,
+      95,
+      98
+    ],
+    [
+      108,
+      110,
+      99,
+      101
+    ],
+    [
+      111,
+      115,
+      102,
+      103
+    ]
+  ],
+  "note": "В каждой четвёрке первые два числа — начало и конец фрагмента в HTML (p, li, h2–h6 с 1). Следующие два — блоки MDX с нуля после ссылки на оригинал, граница по пустой строке."
+}

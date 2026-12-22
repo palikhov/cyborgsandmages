@@ -1,0 +1,822 @@
+{
+  "pages": [
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/index.shtml",
+      "sha256": "e7917473e22f1a0006d686205d0e7dd32969f024f6c4d4e8a37db9355b7e4328",
+      "by": "By Dale Donovan",
+      "words": [
+        734,
+        700
+      ],
+      "differences": [
+        [
+          583,
+          [
+            "The",
+            "Mage-Tower"
+          ],
+          [
+            "Mage",
+            "Tower"
+          ]
+        ],
+        [
+          588,
+          [
+            "The"
+          ],
+          []
+        ],
+        [
+          594,
+          [
+            "These"
+          ],
+          [
+            "the"
+          ]
+        ],
+        [
+          596,
+          [
+            "in"
+          ],
+          [
+            "Into"
+          ]
+        ],
+        [
+          598,
+          [
+            "Resources",
+            "Dungeon",
+            "Masters",
+            "who",
+            "wish",
+            "to",
+            "utilize",
+            "these",
+            "portal",
+            "s",
+            "in",
+            "their",
+            "campaign",
+            "may",
+            "want",
+            "to",
+            "have",
+            "these",
+            "books",
+            "on",
+            "hand",
+            "Player's",
+            "Handbook",
+            "Dungeon",
+            "Master",
+            "'s",
+            "Guide",
+            "Monster",
+            "Manual",
+            "Forgotten",
+            "Realms",
+            "Campaign",
+            "Setting"
+          ],
+          []
+        ]
+      ]
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/academy.shtml",
+      "sha256": "d9d43225043ef0ab80cae99158d230fc441aa77b73ae535c543a87c8762d32f5",
+      "by": "By Robert Wiese",
+      "words": [
+        658,
+        658
+      ],
+      "differences": []
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/magetower.shtml",
+      "sha256": "d8ea76939cc1f321ef36ae40f179d890b7d986dc977c4efaa3893f833e1d3343",
+      "by": "By Robert Wiese",
+      "words": [
+        1224,
+        1223
+      ],
+      "differences": [
+        [
+          786,
+          [
+            "Monster",
+            "Manual"
+          ],
+          [
+            "Marilith"
+          ]
+        ]
+      ]
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/kzelter.shtml",
+      "sha256": "2b7fbb81c4661e4b190adfcba256b9375787e080d833b5e14c0dfc3bda76e91d",
+      "by": "By Robert Wiese",
+      "words": [
+        1150,
+        1150
+      ],
+      "differences": []
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/play.shtml",
+      "sha256": "e909bdc9043585357234c0ccb98227bc9ce9da4117c52204d21572d054e75025",
+      "by": "By Robert Wiese",
+      "words": [
+        1165,
+        868
+      ],
+      "differences": [
+        [
+          667,
+          [
+            "bandanas"
+          ],
+          [
+            "bandannas"
+          ]
+        ],
+        [
+          783,
+          [
+            "link"
+          ],
+          []
+        ],
+        [
+          792,
+          [
+            "link"
+          ],
+          []
+        ],
+        [
+          870,
+          [
+            "are",
+            "detailed",
+            "on",
+            "page",
+            "60",
+            "of",
+            "Monsters",
+            "of",
+            "Faerûn",
+            "But",
+            "if",
+            "you",
+            "lack",
+            "that",
+            "product",
+            "brief",
+            "updated",
+            "statistics",
+            "are",
+            "given",
+            "below",
+            "Helmed",
+            "Horror",
+            "CR",
+            "10",
+            "Medium",
+            "construct",
+            "HD",
+            "13d10+20",
+            "hp",
+            "91",
+            "Init",
+            "+1",
+            "Spd",
+            "30",
+            "ft",
+            "air",
+            "walk",
+            "30",
+            "ft",
+            "AC",
+            "19",
+            "touch",
+            "11",
+            "flat-footed",
+            "18",
+            "Base",
+            "Atk",
+            "+9",
+            "Grp",
+            "+12",
+            "Atk",
+            "+9",
+            "melee",
+            "2d6+5",
+            "19-20",
+            "+1",
+            "keen",
+            "greatsword",
+            "or",
+            "+6",
+            "ranged",
+            "1d10",
+            "19-20",
+            "heavy",
+            "crossbow",
+            "Full",
+            "Atk",
+            "+9",
+            "+4",
+            "melee",
+            "2d6+5",
+            "19-20",
+            "+1",
+            "keen",
+            "greatsword",
+            "or",
+            "+6",
+            "ranged",
+            "1d10",
+            "19-20",
+            "heavy",
+            "crossbow",
+            "SQ",
+            "air",
+            "walk",
+            "construct",
+            "traits",
+            "darkvision",
+            "60",
+            "ft",
+            "feather",
+            "fall",
+            "low-light",
+            "vision",
+            "see",
+            "invisibility",
+            "spell",
+            "immunities",
+            "weapon",
+            "power",
+            "AL",
+            "N",
+            "SV",
+            "Fort",
+            "+4",
+            "Ref",
+            "+5",
+            "Will",
+            "+7",
+            "Str",
+            "16",
+            "Dex",
+            "13",
+            "Con",
+            "--",
+            "Int",
+            "--",
+            "Wis",
+            "16",
+            "Cha",
+            "13",
+            "Air",
+            "Walk",
+            "Su",
+            "This",
+            "ability",
+            "is",
+            "as",
+            "the",
+            "spell",
+            "usable",
+            "only",
+            "on",
+            "the",
+            "helmed",
+            "horror",
+            "itself",
+            "Construct",
+            "Traits",
+            "A",
+            "helmed",
+            "horror",
+            "has",
+            "immunity",
+            "to",
+            "poison",
+            "sleep",
+            "effects",
+            "paralysis",
+            "stunning",
+            "disease",
+            "death",
+            "effects",
+            "necromancy",
+            "effects",
+            "mind-affecting",
+            "effects",
+            "charms",
+            "compulsions",
+            "phantasms",
+            "patterns",
+            "and",
+            "morale",
+            "effects",
+            "and",
+            "any",
+            "effect",
+            "that",
+            "requires",
+            "a",
+            "Fortitude",
+            "save",
+            "unless",
+            "it",
+            "also",
+            "works",
+            "on",
+            "objects",
+            "or",
+            "is",
+            "harmless",
+            "It",
+            "is",
+            "not",
+            "subject",
+            "to",
+            "critical",
+            "hits",
+            "subdual",
+            "damage",
+            "ability",
+            "damage",
+            "ability",
+            "drain",
+            "fatigue",
+            "exhaustion",
+            "or",
+            "energy",
+            "drain",
+            "It",
+            "cannot",
+            "heal",
+            "damage",
+            "but",
+            "can",
+            "be",
+            "repaired",
+            "Feather",
+            "Fall",
+            "Sp",
+            "This",
+            "ability",
+            "is",
+            "as",
+            "the",
+            "spell",
+            "usable",
+            "only",
+            "on",
+            "the",
+            "helmed",
+            "horror",
+            "itself",
+            "See",
+            "Invisibility",
+            "Su",
+            "Helmed",
+            "horrors",
+            "always",
+            "have",
+            "this",
+            "ability",
+            "active",
+            "as",
+            "the",
+            "spell",
+            "Spell",
+            "Immunities",
+            "Darkhope's",
+            "helmed",
+            "horrors",
+            "are",
+            "all",
+            "immune",
+            "to",
+            "magic",
+            "missile",
+            "fireball",
+            "lightning",
+            "bolt",
+            "and",
+            "scorching",
+            "ray",
+            "Weapon",
+            "Power",
+            "Darkhope's",
+            "helmed",
+            "horrors",
+            "all",
+            "have",
+            "the",
+            "same",
+            "power",
+            "on",
+            "their",
+            "greatswords",
+            "keen",
+            "The",
+            "power",
+            "comes",
+            "from",
+            "the",
+            "helmed",
+            "horror",
+            "itself",
+            "not",
+            "from",
+            "the",
+            "weapon",
+            "and",
+            "the",
+            "power",
+            "functions",
+            "as",
+            "the",
+            "magic",
+            "ability",
+            "defined",
+            "in",
+            "the",
+            "Dungeon",
+            "Master",
+            "'s",
+            "Guide"
+          ],
+          []
+        ]
+      ]
+    }
+  ],
+  "localTemple": "fc52bff20cff3fc7382fa1b2eb45132700cf1cb0070d52121a51200a2b4f0a49",
+  "mirrorTemple": "fc52bff20cff3fc7382fa1b2eb45132700cf1cb0070d52121a51200a2b4f0a49",
+  "missing": [
+    "http://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg"
+  ],
+  "captures": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101222021/http://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+          "timestamp": "20161101222021"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/pg_aug2003_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602144637/http://www.wizards.com/dnd/images/pg_aug2003_med.jpg",
+          "timestamp": "20090602144637"
+        }
+      },
+      "timestamp": "20030820"
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_AugPG1_g9.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101193318/http://archive.wizards.com/dnd/images/DnD_AugPG1_g9.jpg",
+          "timestamp": "20161101193318"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/DnD_AugPG1_g9.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602142344/http://www.wizards.com/dnd/images/DnD_AugPG1_g9.jpg",
+          "timestamp": "20090602142344"
+        }
+      },
+      "timestamp": "20030820"
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101195317/http://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+          "timestamp": "20161101195317"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602144635/http://www.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+          "timestamp": "20090602144635"
+        }
+      },
+      "timestamp": "20030820"
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101194705/http://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+          "timestamp": "20161101194705"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602145213/http://www.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+          "timestamp": "20090602145213"
+        }
+      },
+      "timestamp": "20030820"
+    },
+    {
+      "url": "http://archive.wizards.com/default.asp?x=dnd/pg/20030820a",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101074254/http://archive.wizards.com/default.asp?x=dnd/pg/20030820a",
+          "timestamp": "20161101074254"
+        }
+      },
+      "timestamp": "20161031"
+    },
+    {
+      "url": "http://www.wizards.com/default.asp?x=dnd/pg/20030820a",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20030828042409/http://www.wizards.com:80/default.asp?x=dnd/pg/20030820a",
+          "timestamp": "20030828042409"
+        }
+      },
+      "timestamp": "20030820"
+    }
+  ],
+  "actual": [
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2Fpg_aug2003_med.jpg&timestamp=20161031",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2Fpg_aug2003_med.jpg&timestamp=20161031",
+      "status": 200,
+      "time": "2026-12-22T07:17:44.252Z",
+      "type": "application/json",
+      "size": 305
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2Fpg_aug2003_med.jpg&timestamp=20030820",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2Fpg_aug2003_med.jpg&timestamp=20030820",
+      "status": 200,
+      "time": "2026-12-22T07:17:47.541Z",
+      "type": "application/json",
+      "size": 297
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG1_g9.jpg&timestamp=20161031",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG1_g9.jpg&timestamp=20161031",
+      "status": 200,
+      "time": "2026-12-22T07:17:48.912Z",
+      "type": "application/json",
+      "size": 303
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG1_g9.jpg&timestamp=20030820",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG1_g9.jpg&timestamp=20030820",
+      "status": 200,
+      "time": "2026-12-22T07:17:49.413Z",
+      "type": "application/json",
+      "size": 295
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG2_f7s.jpg&timestamp=20161031",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG2_f7s.jpg&timestamp=20161031",
+      "status": 200,
+      "time": "2026-12-22T07:17:49.963Z",
+      "type": "application/json",
+      "size": 305
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG2_f7s.jpg&timestamp=20030820",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG2_f7s.jpg&timestamp=20030820",
+      "status": 200,
+      "time": "2026-12-22T07:17:51.033Z",
+      "type": "application/json",
+      "size": 297
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG3_48sa.jpg&timestamp=20161031",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG3_48sa.jpg&timestamp=20161031",
+      "status": 200,
+      "time": "2026-12-22T07:17:54.217Z",
+      "type": "application/json",
+      "size": 307
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG3_48sa.jpg&timestamp=20030820",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdnd%2Fimages%2FDnD_AugPG3_48sa.jpg&timestamp=20030820",
+      "status": 200,
+      "time": "2026-12-22T07:17:56.098Z",
+      "type": "application/json",
+      "size": 299
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Fpg%2F20030820a&timestamp=20161031",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Fpg%2F20030820a&timestamp=20161031",
+      "status": 200,
+      "time": "2026-12-22T07:17:56.605Z",
+      "type": "application/json",
+      "size": 307
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Fpg%2F20030820a&timestamp=20030820",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Fpg%2F20030820a&timestamp=20030820",
+      "status": 200,
+      "time": "2026-12-22T07:17:57.620Z",
+      "type": "application/json",
+      "size": 302
+    },
+    {
+      "url": "https://web.archive.org/web/20161101194705id_/http://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+      "final": "https://web.archive.org/web/20161101194705id_/http://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:23:35.688Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/pix/",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/pix/",
+      "status": 200,
+      "time": "2026-12-22T07:17:04.557Z",
+      "type": "text/html;charset=ISO-8859-1",
+      "size": 1078
+    },
+    {
+      "url": "https://archive.org/download/wotc_website_mirror/wizards_mirror-file_list.txt",
+      "final": "https://dn710907.ca.archive.org/0/items/wotc_website_mirror/wizards_mirror-file_list.txt",
+      "status": 401,
+      "time": "2026-12-22T07:19:02.844Z",
+      "type": null,
+      "size": 172
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+      "status": 404,
+      "time": "2026-12-22T07:17:45.532Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+      "final": "https://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+      "status": 404,
+      "time": "2026-12-22T07:17:50.515Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+      "final": "https://archive.wizards.com/dnd/images/DnD_AugPG3_48sa.jpg",
+      "status": 404,
+      "time": "2026-12-22T07:17:55.002Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/default.asp?x=dnd/pg/20030820a",
+      "final": "https://company.wizards.com/en?x=products%2Ffracc%2F885810000",
+      "status": 200,
+      "time": "2026-12-22T07:17:57.210Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    {
+      "url": "http://www.wizards.com/default.asp?x=dnd/pg/20030820a",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-22T07:17:57.888Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/index.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/index.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:17:04.047Z",
+      "type": "text/html",
+      "size": 8700
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/academy.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/academy.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:17:15.239Z",
+      "type": "text/html",
+      "size": 8334
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/magetower.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/magetower.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:17:15.825Z",
+      "type": "text/html",
+      "size": 11736
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/kzelter.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/kzelter.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:17:16.409Z",
+      "type": "text/html",
+      "size": 11656
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/play.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/play.shtml",
+      "status": 200,
+      "time": "2026-12-22T07:17:16.994Z",
+      "type": "text/html",
+      "size": 9304
+    },
+    {
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030820a",
+      "final": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030820a",
+      "status": 429,
+      "time": "2026-12-22T07:17:35.765Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/pix/dnd_augp.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/pix/dnd_augp.jpg",
+      "status": 200,
+      "time": "2026-12-22T07:17:19.295Z",
+      "type": "image/jpeg",
+      "size": 46517
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/blackgauntlet/pix/temple_o.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/blackgauntlet/pix/temple_o.jpg",
+      "status": 200,
+      "time": "2026-12-22T07:17:20.301Z",
+      "type": "image/jpeg",
+      "size": 110582
+    },
+    {
+      "url": "https://web.archive.org/web/20161101195317id_/http://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+      "final": "https://web.archive.org/web/20161101195317id_/http://archive.wizards.com/dnd/images/DnD_AugPG2_f7s.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:26:48.995Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20161101222021id_/http://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+      "final": "https://web.archive.org/web/20161101222021id_/http://archive.wizards.com/dnd/images/pg_aug2003_med.jpg",
+      "status": 429,
+      "time": "2026-12-22T07:28:20.933Z",
+      "type": "text/html",
+      "size": 1869
+    }
+  ],
+  "layout": "PG-025. III восстановлена из mirror3.html, ключ указан по оглавлению и указателю. В остальном преимущество у локального архива."
+}

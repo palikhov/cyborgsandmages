@@ -93,3 +93,9 @@ Validate, preview, apply и check выполнены. Повторный пла�
 [Готовый MDX](../../../../src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx) · [Запись в реестре](https://cyborgsandmages.com/posts/forgotten-realms/undermountain-call-to-adventurers-contest) · 2026-12-22T03:31:45+02:00
 
 [validate](retry-validate.txt) · [preview](retry-preview.txt) · [apply](retry-apply.txt) · [check](retry-check.txt) · [terms](retry-terms.txt)
+
+## Конкурс и финалисты
+
+Сверка после 40 публикаций. По x=dnd/ru/20050422a и заголовку Call to Adventurers три ссылки в биографиях финалистов RU-015 переведены на RU-006. Проверены все три английские биографии, адреса, место в печатной версии условий, контекст и имена призёров. Правила 20050422b остались отдельным материалом. Состоялась независимая проверка. Все четыре этапа RU-015 и обе выборки повторены. Стандартный помощник изменил только три адреса в статье и исключил один URL из реестра внешних ссылок. Повторный план пуст.
+
+[lookup.json](../RU-015/after40-lookup.json) · [validate.txt](../RU-015/after40-validate.txt) · [preview.txt](../RU-015/after40-preview.txt) · [apply.txt](../RU-015/after40-apply.txt) · [check.txt](../RU-015/after40-check.txt) · [terms.txt](../RU-015/after40-terms.txt) · [check-base.txt](../RU-015/after40-check-base.txt)

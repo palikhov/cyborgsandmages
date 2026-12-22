@@ -1,0 +1,52 @@
+{
+  "article": {
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050824a",
+    "normalizedUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050824a",
+    "translations": [
+      {
+        "line": 2079,
+        "originalTitle": "Return to Undermountain: Room 12: Top Three Rooms",
+        "title": "Возвращение в Подгорье. Комната 12. Три лучшие работы",
+        "originalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050824a",
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/undermountain-room-12-top-three-rooms",
+        "internalPath": "/posts/forgotten-realms/undermountain-room-12-top-three-rooms"
+      }
+    ],
+    "externalReferences": [],
+    "ambiguousTranslation": false,
+    "needsVerification": {
+      "translations": [],
+      "externalReferences": []
+    }
+  },
+  "links": [
+    {
+      "url": "http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+      "normalizedUrl": "http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+      "translations": [
+        {
+          "line": 2070,
+          "originalTitle": "Return to Undermountain: Call to Adventurers",
+          "title": "Возвращение в Подгорье. Конкурс «Призыв к искателям приключений»",
+          "originalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+          "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/undermountain-call-to-adventurers-contest",
+          "internalPath": "/posts/forgotten-realms/undermountain-call-to-adventurers-contest"
+        }
+      ],
+      "externalReferences": [
+        {
+          "line": 126,
+          "url": "http://archive.wizards.com/default.asp?x=dnd/ru/20050422a",
+          "paths": [
+            "src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx"
+          ]
+        }
+      ],
+      "ambiguousTranslation": false,
+      "needsVerification": {
+        "translations": [],
+        "externalReferences": []
+      }
+    }
+  ]
+}
