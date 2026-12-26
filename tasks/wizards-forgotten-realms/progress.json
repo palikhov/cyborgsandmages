@@ -16183,8 +16183,8 @@
         "sha256": "4759405c71188f4f6fe105e7325504584deceb6864ba4fb66cab29930c35fa54"
       }
     ],
-    "step": "select",
-    "next": "Сверить совпадения в справочниках Гринвуда",
+    "step": "fidelity",
+    "next": "Сверить с оригиналом и передать на независимую проверку",
     "checks": {
       "select": true
     },
@@ -16253,6 +16253,13 @@
         ]
       }
     ],
-    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QmLYbo\\article-ab41fdac3516368b11b7aed790e51dc16ab39d0f8c22ae4851ff8fc72c441e3e.json"
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QmLYbo\\article-ab41fdac3516368b11b7aed790e51dc16ab39d0f8c22ae4851ff8fc72c441e3e.json",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Сваха из Сембии, часть 1",
+    "glossary": "The Matchmaker of Sembia, I: Making Matches for Coin, noble class, nobles of Sembia, new money, nobility, hot house, impostors, mountebanks, matchmakers, high family, servants, noble heir, bastard offspring, private revels, suitable matches, disguises, spending money, family elders, matchmaker, hired actors, drugs, Tempestra Glimmerfeather, the busiest lady in all Ordulin, Tempestra, gold-handled cane, socialites",
+    "termUsage": "38 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QmLYbo\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-1.mdx"
   }
 }
