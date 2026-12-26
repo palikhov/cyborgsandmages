@@ -1,11 +1,12 @@
 // node --experimental-strip-types --test scripts/waterdeep-buildings.test.mjs
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { floorPlan, footprint } from "../src/utils/waterdeepPlans.ts";
+
 import {
 	conditions,
 	defaults,
 	estimate,
+	footprint,
 	example,
 	generate,
 	repairRate,
@@ -24,41 +25,19 @@ test("every class can be requested without rolling a district class", () => {
 	}
 });
 
-test("each plan covers its footprint and every room opens onto the same stair hall", () => {
+test("class and use still determine the dimensions used for valuation", () => {
 	for (const grade of Object.keys(uses)) {
-		for (let use = 1; use <= uses[grade].length; use++) {
-			for (let seed = 0; seed < 12; seed++) {
-				const house = { grade, use, cellar: true, floors: 3 };
-				const { width, depth } = footprint(house, seed);
-				const base = floorPlan(house, width, depth, 0, seed);
-				for (let level = 0; level <= house.floors; level++) {
-					const p = floorPlan(house, width, depth, level, seed);
-					for (const key of ["hall", "left", "stair", "mirrored"]) assert.equal(p[key], base[key]);
-					let area = p.hall * depth;
-					for (const r of p.rooms) {
-						assert.ok(r.name && r.w > 0 && r.h > 0);
-						assert.ok(r.door - p.doorSize / 2 >= Math.max(r.y, p.stair));
-						assert.ok(r.door + p.doorSize / 2 <= r.y + r.h);
-						assert.equal(r.right ? r.x : r.x + r.w, r.right ? p.left + p.hall : p.left);
-						area += r.w * r.h;
-					}
-					assert.ok(Math.abs(area - width * depth) < 1e-7);
-				}
-			}
+		const normal = { grade, use: grade === "A" ? 1 : 5 };
+		const wide = { grade, use: grade === "A" ? 2 : 1 };
+		for (let seed = 0; seed < 12; seed++) {
+			const { width, depth } = footprint(normal, seed);
+			const larger = footprint(wide, seed);
+			assert.ok(width > 0 && depth > 0 && larger.width > width && larger.depth > depth);
+			const plot = width * depth;
+			const p = { ...shop, grade, plot, space: plot * shop.floors };
+			assert.ok(estimate(p).purchase > 0);
 		}
 	}
-});
-
-test("the article shop has storage, retail, business and residential levels, independent of its price", () => {
-	const plan = (floor, seed = 6) => floorPlan(shop, 30, 30, floor, seed);
-	assert.deepEqual(
-		[0, 1, 2, 3].map((level) => plan(level).kind),
-		["cellar", "shop", "office", "home"]
-	);
-	assert.deepEqual(plan(2), floorPlan({ ...shop, tax: 4, wear: 1 }, 30, 30, 2, 6));
-	assert.notDeepEqual(plan(2), plan(2, 7));
-	assert.ok(floorPlan(shop, 30, 50, 2, 6).rooms.length > plan(2).rooms.length);
-	assert.equal(floorPlan({ ...shop, cellar: false, floors: 1 }, 30, 30, 1, 6).stair, 0);
 });
 
 test("district rolls, including 3 and 4 in Southern Ward", () => {

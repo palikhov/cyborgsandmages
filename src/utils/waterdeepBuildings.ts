@@ -70,6 +70,16 @@ export const uses = {
 		"Дом с кладовой внаём"
 	]
 };
+export function footprint({ grade, use }: { grade: Grade; use: number }, seed = Math.floor(Math.random() * 12)) {
+	const [span, step] = { A: [50, 10], B: [30, 5], C: [20, 5], D: [15, 3] }[grade];
+	// Temples and warehouses get an extra step in each dimension.
+	const wide = grade === "A" ? use === 2 : use <= { B: 2, C: 1, D: 4 }[grade];
+	return {
+		width: span + step * ((seed % 3) + Number(wide)),
+		depth: span + step * (1 + (Math.floor(seed / 3) % 4) + Number(wide))
+	};
+}
+
 export function business(grade: Grade, use: number) {
 	return grade === "A" ? false : grade === "D" ? use !== 5 && use !== 9 : use <= 8;
 }

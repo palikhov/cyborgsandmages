@@ -7,6 +7,7 @@
 		defaults,
 		estimate,
 		example,
+		footprint,
 		generate,
 		repairRate,
 		sqm,
@@ -14,8 +15,6 @@
 		wards
 	} from "../utils/waterdeepBuildings";
 	import type { Grade } from "../utils/waterdeepBuildings";
-	import { footprint } from "../utils/waterdeepPlans";
-	import WaterdeepPlan from "./WaterdeepPlan.svelte";
 	import { tick } from "svelte";
 
 	const grades = Object.keys(classes) as Grade[];
@@ -27,8 +26,6 @@
 	let custom = false;
 	let priced = false;
 	let generator: HTMLElement;
-	let floor = 1,
-		seed = 6;
 	let widthInput = 30,
 		depthInput = 30;
 	let chosen = false;
@@ -58,11 +55,9 @@
 		}
 		house = sample ? example() : generate(ward, undefined, selected);
 		chosen = !!selected;
-		seed = sample ? 6 : Math.floor(Math.random() * 100000);
-		const dimensions = sample ? { width: 30, depth: 30 } : footprint(house, seed);
+		const dimensions = sample ? { width: 30, depth: 30 } : footprint(house);
 		widthInput = dimensions.width * (metric ? 0.3048 : 1);
 		depthInput = dimensions.depth * (metric ? 0.3048 : 1);
-		floor = 1;
 		billCellar = false;
 		fixedTax = 0;
 		fixed = custom = false;
@@ -80,7 +75,6 @@
 		purpose(1);
 		widthInput = depthInput = classes[grade].side * (metric ? 0.3048 : 1);
 		plotInput = spaceInput = undefined;
-		floor = 1;
 	}
 	function changeUnits() {
 		const multiplier = metric ? 1 / sqm : sqm;
@@ -96,20 +90,15 @@
 	$: plot = plotInput == null ? footprintArea : plotInput / scale;
 	$: units = house.floors + Number(house.cellar && billCellar);
 	$: space = spaceInput == null ? footprintArea * units : spaceInput / scale;
-	$: ratio = Math.sqrt(space / units / footprintArea);
-	$: width = (widthInput / Math.sqrt(scale)) * ratio;
-	$: depth = (depthInput / Math.sqrt(scale)) * ratio;
 	$: geometry =
 		Number.isInteger(house.floors) &&
 		house.floors > 0 &&
 		house.floors <= 100 &&
 		widthInput > 0 &&
 		depthInput > 0 &&
-		Number.isFinite(width + depth) &&
-		width > 0 &&
-		depth > 0 &&
+		Number.isFinite(footprintArea + plot + space) &&
+		space > 0 &&
 		plot > 0;
-	$: if (floor > house.floors || (!house.cellar && floor === 0)) floor = 1;
 	$: result = estimate({
 		...costs,
 		grade: house.grade,
@@ -153,7 +142,7 @@
 			title,
 			description,
 			conditions[house.wear].name,
-			"Размеры этажа " + fmt.format(width) + " × " + fmt.format(depth) + " футов",
+			"Размеры здания " + fmt.format(widthInput) + " × " + fmt.format(depthInput) + (metric ? " м" : " футов"),
 			custom ? "" : house.tower + " " + house.note,
 			"Участок " + fmt.format(plot * scale) + " " + unit + ", все этажи " + fmt.format(space * scale) + " " + unit,
 			"Покупка " + money(result.purchase) + ", включая сборы " + money(result.fee),
@@ -182,7 +171,7 @@
 	<div class="actions">
 		<button
 			aria-pressed={!priced}
-			on:click={() => step(false)}>1. Здание и планы</button>
+			on:click={() => step(false)}>1. Параметры здания</button>
 		<button
 			aria-pressed={priced}
 			disabled={!geometry}
@@ -315,8 +304,8 @@
 						bind:checked={billCellar} /> Оценивать подвал как полноценный этаж</label
 				>{/if}
 			<small
-				>По умолчанию участок равен площади первого этажа. Если ввести общую площадь вручную, планы масштабируются до
-				средней площади этажа с сохранением пропорций фасада и глубины.</small>
+				>По умолчанию участок равен площади первого этажа. Если вы указали общую площадь вручную, генератор использует
+				её без дополнительных поправок на этажность и подвал.</small>
 		</details>
 		<div class="actions">
 			<button on:click={changeUnits}>{metric ? "Перейти к футам" : "Перейти к метрам"}</button>
@@ -327,34 +316,10 @@
 				>{/if}
 		</div>
 		{#if geometry}
-			{#if spaceInput != null}<small
-					>Для планов используется заданная общая площадь · {fmt.format((space * scale) / units)}
-					{unit} на уровень.</small
-				>{/if}
-			<div class="actions">
-				{#each Array.from({ length: house.floors + Number(house.cellar) }, (_, i) => i + Number(!house.cellar)) as level}
-					<button
-						aria-pressed={floor === level}
-						on:click={() => (floor = level)}>{level ? "Этаж " + level : "Подвал"}</button>
-				{/each}
-			</div>
-			{#if Math.min(width, depth) < 10 || Math.max(width / depth, depth / width) > 5}
-				<small
-					>Для очень узких и малых помещений план условный. Проверьте проходы и размеры лестницы перед игрой.</small>
-			{/if}
-			<WaterdeepPlan
-				{house}
-				{width}
-				{depth}
-				{seed}
-				{metric}
-				{floor}
-				{title} />
 			<div class="actions">
 				<button
 					class="roll"
 					on:click={() => step(true)}>Оценить этот дом →</button>
-				<button on:click={() => (seed += 1)}>Другая планировка</button>
 			</div>
 		{:else}
 			<p role="alert">Укажите положительные размеры и площади. Число этажей — целое от 1 до 100.</p>
@@ -464,7 +429,7 @@
 			</div>
 			<div class="actions">
 				<button on:click={save}>Скачать описание и расчёт (.txt)</button>
-				<button on:click={() => step(false)}>← К планам этого дома</button>
+				<button on:click={() => step(false)}>← К параметрам здания</button>
 			</div>
 		{:else}
 			<p role="alert">
