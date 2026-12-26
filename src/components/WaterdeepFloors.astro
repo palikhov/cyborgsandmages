@@ -1,0 +1,112 @@
+---
+const floors = [
+	{
+		title: "Первый этаж · лавка",
+		note: "Покупатели входят слева. Справа отдельная дверь на лестницу. Из кладовой товар выносят в переулок.",
+		labels: ["Кладовая", "Касса", "Лавка", "Вход"]
+	},
+	{
+		title: "Второй этаж · контора",
+		note: "Из приёмной дверь ведёт в кабинет. Ключ от архива хранит хозяин. Писцы могут встретить посетителей у лестницы.",
+		labels: ["Кабинет", "Архив", "Приёмная", "Холл"]
+	},
+	{
+		title: "Третий этаж · квартира",
+		note: "Хозяин ночует в задней комнате над кабинетом. Окна общей комнаты выходят на улицу, спальни — в переулок.",
+		labels: ["Спальня", "Умывальня", "Общая", "Холл"]
+	},
+	{
+		title: "Подвал · запас товара",
+		note: "С лестницы попадают в погреб. В дальней части за двумя дверями устроен тайник. Запереть вход в погреб можно и со стороны лестницы.",
+		labels: ["Припасы", "Тайник", "Погреб", "Холл"]
+	}
+];
+---
+<div id="waterdeep-plans" class="not-prose font-sans">
+	{floors.map(({title,note,labels}, i) => (
+		<figure>
+			<figcaption>{title}</figcaption>
+			<svg viewBox="-14 -28 328 360" role="img" aria-label={title + ". " + note}>
+				<defs>
+					<pattern id={"squares"+i} width="50" height="50" patternUnits="userSpaceOnUse">
+						<path d="M50 0H0V50" fill="none" stroke="#b3a388" stroke-width="1.2" stroke-dasharray="3 3"/>
+					</pattern>
+					<g id={"door"+i} fill="none" stroke="#694626">
+						<path d="M0 0v35" stroke-width="2.5"/><path d="M35 0A35 35 0 0 1 0 35" stroke-width="1.2"/>
+					</g>
+					<g id={"crate"+i}><rect width="26" height="26"/><path d="M0 0l26 26M0 26L26 0"/></g>
+				</defs>
+				<rect width="300" height="300" fill="#f7f0de"/>
+				<path d="M0 0H300V100H200V110H0Z" fill="#eadabe"/>
+				<path d="M200 100H300V300H200Z" fill="#e0e8db"/>
+				<rect width="300" height="300" fill={"url(#squares"+i+")"}/>
+				<g fill="#c9ac7d" stroke="#725335" stroke-width="1.5">
+					{i === 0 && <>
+						<path d="M10 160H120V182H32V236H10Z"/><rect x="165" y="142" width="22" height="85"/>
+						<rect x="215" y="10" width="65" height="19"/><rect x="240" y="14" width="18" height="11"/>
+						{[10,40,70].map(x=><use href={"#crate"+i} x={x} y="76"/>)}
+					</>}
+					{i === 1 && <>
+						<rect x="55" y="22" width="82" height="23"/><rect x="86" y="5" width="19" height="14" rx="4"/>
+						{[18,156].map(x=><><rect x={x} y="133" width="25" height="76"/><circle cx={x===18?56:143} cy="198" r="9"/></>)}
+						{[8,73].map(y=><rect x="218" y={y} width="71" height="17"/>)}
+						<rect x="12" y="235" width="18" height="53"/>
+					</>}
+					{i === 2 && <>
+						<rect x="12" y="12" width="54" height="81" rx="3"/><rect x="17" y="16" width="44" height="18" fill="#fff7e1"/>
+						<ellipse cx="251" cy="27" rx="28" ry="15" fill="#bdd3ce"/>
+						<path d="M9 121H91V140H30V182H9Z"/><circle cx="48" cy="130" r="7"/>
+						<ellipse cx="98" cy="233" rx="39" ry="22"/>
+						{[47,149].map(x=><circle cx={x} cy="233" r="9"/>)}
+						<rect x="163" y="134" width="23" height="70"/>
+					</>}
+					{i === 3 && <>
+						{[12,43,74,105,136].map(x=><use href={"#crate"+i} x={x} y="10"/>)}
+						{[140,185,230,275].map(y=>(y>185?[26]:[26,170]).map(x=><g><circle cx={x} cy={y} r="16"/><path d={"M"+(x-13)+" "+(y-8)+"h26m-26 16h26"}/></g>))}
+						<rect x="225" y="13" width="52" height="26" rx="4"/><path d="M225 24H277"/>
+					</>}
+				</g>
+				<g stroke="#3d372f" stroke-width="6" fill="none" stroke-linecap="square">
+					<path d={i===0?"M35 0H0V300H65M100 300H230M265 300H300V0H70":"M0 0H300V300H0Z"}/>
+					<path d="M0 110H118M153 110H200M200 0V38M200 73V245M200 280V300M200 100H300" stroke-width="4"/>
+				</g>
+				<use href={"#door"+i} transform="translate(118 110) scale(1 -1)"/>
+				<use href={"#door"+i} transform="translate(200 38) rotate(90)"/>
+				<use href={"#door"+i} transform="translate(200 245) rotate(90)"/>
+				{i===0 && <>
+					<use href={"#door"+i} transform="translate(35 0)"/>
+					{[65,230].map(x=><use href={"#door"+i} transform={"translate("+x+" 300) scale(1 -1)"}/>)}
+				</>}
+				{i!==3 && <g stroke="#4d706b" fill="#def3f0">
+					{[15,133].map(x=><rect x={x} y="298" width="40" height="4"/>)}
+					<rect x="110" y="-2" width="45" height="4"/>
+				</g>}
+				<g stroke="#526258" fill="#f7f4e5">
+					<rect x="210" y="112" width="80" height="122"/><path d="M250 140V234" stroke-width="3"/>
+					{Array.from({length:10},(_,n)=><path d={"M210 "+(140+10*n)+"h80"}/>)}
+					<path d="M230 223V155H270V223" stroke-width="2.5" fill="none"/>
+					<path d="M264 214L270 225L276 214" fill="#526258"/>
+				</g>
+				<g text-anchor="middle" fill="#312c28">
+					<g font-size="14" letter-spacing="2">
+						<text x="150" y="-10">ПЕРЕУЛОК</text><text x="150" y="322">УЛИЦА</text>
+					</g>
+					<g font-size="16" font-weight="600" stroke="#f7f0de" stroke-width="4" paint-order="stroke">
+						<text x={i===2?116:97} y="65">{labels[0]}</text>
+						<text x="250" y="61" font-size="14">{labels[1]}</text>
+						<text x="97" y={[224,178,180,204][i]}>{labels[2]}</text>
+						<text x="250" y="272">{labels[3]}</text>
+					</g>
+				</g>
+			</svg>
+			<p>{note}</p>
+		</figure>
+	))}
+</div>
+<style>
+	#waterdeep-plans {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap:1.4rem; scroll-margin-top:5rem}
+	figure {margin:0; break-inside:avoid}
+	figcaption {font-size:1.05rem; font-weight:600; color:rgb(var(--brand-heading))}
+	svg {display:block; width:100%; background:#f7f0de; border-radius:.3rem; margin:.6rem 0}
+	p {font-size:.95rem; line-height:1.55; margin:0}
+</style>
