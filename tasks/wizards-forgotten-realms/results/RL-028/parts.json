@@ -1,0 +1,86 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 3.html",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Three",
+      "printId": "dnd/rl/20040707a",
+      "sha256": "8a794162efa5b57cdf38d336b2cae86849216827378798669754b0f3948c7683",
+      "encoding": "windows-1252",
+      "type": "html",
+      "headline": "Storm Silverhand's Quieter Days III: On the Boil, Part 1 By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040707a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040707a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040707a&pf=true",
+      "date": "2004-07-07",
+      "by": "Ed Greenwood",
+      "first": "Storm's status as a Chosen, one of the Seven Sisters, and position among Harpers as a much-love",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040707a\">Storm Silverhand’s Quieter Days</a> (2004-07-07)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040707a\">Realmslore: Storm Silverhand’s Quieter Days, Part Three</a> (2004-07-07)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-026",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part One",
+      "x": "dnd/rl/20040609a",
+      "date": "2004-06-09",
+      "heading": "Storm Silverhand's Quieter Days I: A Quiet Storm By Ed Greenwood",
+      "start": "There was a time, decades ago, when the Bard of Shadowdale travel"
+    },
+    {
+      "id": "RL-027",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Two",
+      "x": "dnd/rl/20040623a",
+      "date": "2004-06-23",
+      "heading": "Storm Silverhand's Quieter Days II: Allies and Contacts By Ed Greenwood",
+      "start": "Though she is known for her pleasant manner and reveals disapprov"
+    },
+    {
+      "id": "RL-028",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Three",
+      "x": "dnd/rl/20040707a",
+      "date": "2004-07-07",
+      "heading": "Storm Silverhand's Quieter Days III: On the Boil, Part 1 By Ed Greenwood",
+      "start": "Storm's status as a Chosen, one of the Seven Sisters, and positio"
+    },
+    {
+      "id": "RL-029",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Four",
+      "x": "dnd/rl/20040728a",
+      "date": "2004-07-28",
+      "heading": "Storm Silverhand's Quieter Days IV: On the Boil, Part 2 By Ed Greenwood",
+      "start": "Storm's little-known projects of a recent year continue: Sun elve"
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20040707a",
+    "realmslore-storm-silverhands-quieter-days-part-3",
+    "Realmslore: Storm Silverhand's Quieter Days, Part Three",
+    "Storm Silverhand’s Quieter Days",
+    "Storm Silverhand's Quieter Days III: On the Boil, Part 1 By Ed Greenwood",
+    "Storm's status as a Chosen, one of the Seven Sisters, and position amo",
+    "extent of Storm's \"quiet time\" doings. Check the next installment for more!",
+    "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 3"
+  ],
+  "hits": [],
+  "snapshot": "266ae9481f548ef4edd64f90e83a0d4a17d35606648c35ce4ba2e63e59b5f725",
+  "draft": "a09386482d87fe297be8434abdd003fc163223ab0600e1cc7561d0d12a298407",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 6,
+    "ul": 1,
+    "li": 3,
+    "br": 12,
+    "i": 3,
+    "b": 4,
+    "img": 1
+  },
+  "articleBlocks": 9
+}

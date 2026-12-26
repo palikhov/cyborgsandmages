@@ -144,3 +144,13 @@
 ## Файлы
 
 - `public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg` · 288 × 163 · image/jpeg.
+
+## Публикация в репозитории
+
+Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Подтверждены четвёртая часть и каноническая ссылка, обратных замен нет.
+
+[Готовый MDX](../../../../src/content/posts/forgotten-realms/realmslore-moon-doors-of-silverymoon-part-4.mdx) · [Запись в реестре](https://cyborgsandmages.com/posts/forgotten-realms/realmslore-moon-doors-of-silverymoon-part-4) · 2026-12-26T16:43:11+02:00
+
+Автоматических замен в статье — 0. Старые публикации с заменами — нет. Новых внешних URL — 0.
+
+[validate](validate-final.txt) · [preview](preview-final.txt) · [apply](apply-final.txt) · [check](check-final.txt) · [terms](terms-final.txt)

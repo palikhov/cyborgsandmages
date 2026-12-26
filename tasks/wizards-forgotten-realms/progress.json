@@ -18279,7 +18279,7 @@
   },
   "RL-025": {
     "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-025",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 4.html",
@@ -18291,10 +18291,14 @@
       }
     ],
     "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-025\\article-78e6c4900ec5673a4cf9aa955818a39634027af603db5712ad11188b50c12911.json",
-    "step": "validate",
-    "next": "Проверить MDX, файлы и ссылки",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "parts": [
       {
@@ -18352,6 +18356,342 @@
     "recheck": "[Все 11 блоков, уровни и размеры](numbers.json), [94 пары](glossary-cross.json), 38 новых значений. Подборки 117 и 105/57/61, после обновления 155 и 152/57/61. [Правки](editorial-diff.json) в контексте № 2–5, шесть тегов, словарь и файл JPEG повторно сверены с редактором, замечаний нет.",
     "sourceReview": "Приёмка handoff, draft и [снимка](parts.json) по HTML из Nijineko Windows-1252. Печатный x=dnd/rl/20040512a, шапка 05/12/2004 и ES-reference дают 12 мая 2004 года. Эд Гринвуд, Part Four и IV. Проверены три выпуска очереди, оба реестра, адреса и фрагменты. В реестре только части 1 и 2. Часть 3 от 28 апреля вне пакета.",
     "formatReview": "Шапка с рубрикой и 10 абзацев, совпадение всей таблицы 590 и вложенной 570. Сохранены выделения, книга курсивом и биография, без анонса. Гиперссылок и приложений в тексте нет, кнопка скачивания относится к самой статье.",
-    "imageReview": "Общая для RL-023–025 [иллюстрация](routes.json) перед № 3, после вводного абзаца. [Сверены записи WAF](waf.json) из RL-024, адрес /dnd/images/rl_silverymoon_med.jpg и SHA-256, JPEG 288 × 163 полностью декодирован. Арки, черепичные крыши, окна в дереве проверены визуально. Подписи, текста для перевода, ссылки на увеличенный вариант и обложки нет. Служебные элементы исключены. Сетевых запросов не потребовалось. Побайтно подтверждено совпадение с /images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg, повторно использован тот же файл."
+    "imageReview": "Общая для RL-023–025 [иллюстрация](routes.json) перед № 3, после вводного абзаца. [Сверены записи WAF](waf.json) из RL-024, адрес /dnd/images/rl_silverymoon_med.jpg и SHA-256, JPEG 288 × 163 полностью декодирован. Арки, черепичные крыши, окна в дереве проверены визуально. Подписи, текста для перевода, ссылки на увеличенный вариант и обложки нет. Служебные элементы исключены. Сетевых запросов не потребовалось. Побайтно подтверждено совпадение с /images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg, повторно использован тот же файл.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Подтверждены четвёртая часть и каноническая ссылка, обратных замен нет."
+  },
+  "RL-026": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-026",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 1.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part One",
+        "printId": "dnd/rl/20040609a",
+        "sha256": "4f5462e2fb374dc3153706d10c6e5dd47f50bbb2e092551e28647df9598582a2",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-026\\article-dd13daa75e63fda2910f4422ee7e9ea5bf5695c1eccbd340f67f05a7d5cdec5d.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 1.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part One",
+        "printId": "dnd/rl/20040609a",
+        "sha256": "4f5462e2fb374dc3153706d10c6e5dd47f50bbb2e092551e28647df9598582a2",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Storm Silverhand's Quieter Days I: A Quiet Storm By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040609a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040609a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040609a&pf=true",
+        "date": "2004-06-09",
+        "by": "Ed Greenwood",
+        "first": "There was a time, decades ago, when the Bard of Shadowdale traveled the Realms performing like ",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040609a\">Storm Silverhand’s Quieter Days</a> (2004-06-09)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040609a\">Realmslore: Storm Silverhand’s Quieter Days, Part One</a> (2004-06-09)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/b397b4d58b5ce0a4ce793414ff6f6dcc5acfaca6db677380daf4f209377c8a3c.jpg",
+            "sourceUrl": "https://web.archive.org/web/20161101203509id_/http://archive.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg",
+            "sha256": "b397b4d58b5ce0a4ce793414ff6f6dcc5acfaca6db677380daf4f209377c8a3c",
+            "width": 212,
+            "height": 210,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg",
+            "alt": null,
+            "html": [
+              "212",
+              "210"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040609a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 1",
+    "glossary": "Storm Silverhand's Quieter Days, Part One, Storm Silverhand's Quieter Days, Storm Silverhand, Storm, Silverhand, I: A Quiet Storm, Bard of Shadowdale, strolling minstrel, Harper forays, farmer, farmhouse, dalefolk, farm, haunted, quieter days, tarsardar, pursuivants arcane, weavespinners, avowed servants of Mystra, servants of Mystra, magical scrying, horncalls, Tower of Ashaba, Ashaba, Storm's summons, ascending triad of notes, Dove, Mourngrym, the Knights, the Tower, guardian beasts, long hours, festhall dancer",
+    "termUsage": "66 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-storm-silverhands-quieter-days-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-026\\publication.json",
+    "fidelity": "Сопоставлены странствия и вылазки, репутация, помощь жителям, молва и исключение для защиты Арфистов, обычное пресечение слежки и подмена картин. Проверены вызов гонцом или рогом, порядок и повторы сигнала, подмога, три причины контроля связи и реакция семи Избранных. Сверены ночные визиты, лесные подходы, звери, Плетение, насмешки и опасения за других.",
+    "independent": "[Редактор](independent.md) проверил полную версию, [хеши совпали](intake.json). Приняты уточнения о постоянной слежке, занятии соседей, длительности труда и равной работе ночью и днём. Разведены уход и утешение, farmhouse передано как дом на ферме.",
+    "proofreading": "Перечитаны название и игра слов, описание, alt, весь текст и биография. Шторм Сильверхэнд по статьям Гринвуда, в других текстах встречаются Серебряная Рука и Сереброрукая. Storm здесь имя. Башня Ашабы отделена от башни Данчилаэра. Для pursuivants arcane выбраны вестники тайной магии, указания на ранг герольда нет. Бард Тенистой Долины — прозвание.",
+    "recheck": "[14 блоков](numbers.json), [66 пар](glossary-cross.json), 33 новых значения. Обе подборки 102 и 91/66/53 при приёмке, после дополнений 135 и 127/66/53. [Правки](editorial-diff.json) № 3, 6, 10 и 11 сверены в контексте. Повторная независимая проверка подтвердила все изменения, 66 соответствий, описание и расположение портрета.",
+    "sourceReview": "По handoff, draft и [проверке источника](parts.json) сверены Nijineko Windows-1252, снимок, автор Эд Гринвуд, Part One и I, 06/09/2004, печать x=dnd/rl/20040609a и ES-reference, 9 июня 2004 года. Realmslore есть в title и над шапкой. Проверены четыре выпуска цикла, исходные адреса, slug, оба реестра и текст, дубликатов нет.",
+    "formatReview": "Проверены 14 фрагментов с шапкой, соответствие таблиц 570 и 590, выделение very, анонс без ссылки и полная биография. В авторском тексте нет ссылок и приложений, ZIP относится к служебной кнопке скачивания страницы.",
+    "imageReview": "[Портрет](routes.json) перед № 3. [JPEG](https://web.archive.org/web/20161101203509id_/http://archive.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg) 212 × 210 из ahead, без повторной загрузки. Проверены SHA-256, полное декодирование и видимые детали, светлые волосы, обруч, доспехи. Подписи, значимых надписей, крупной версии и обложки нет. Дублей не найдено. Локализован штатным помощником в /images/realmslore-storm-silverhands-quieter-days-part-1-1.jpg.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверены единственная новая запись в реестре и хеш портрета."
+  },
+  "RL-027": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-027",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 2.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part Two",
+        "printId": "dnd/rl/20040623a",
+        "sha256": "fc5f68f87a60b4b51ff30e43bd9df6eda8a67099b5838c689de60d46e5b6cf96",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-027\\article-976ab16e67eb8c81b1637f27559042ff1b484b652826276cc367f7cfe01e6d9f.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 2.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part Two",
+        "printId": "dnd/rl/20040623a",
+        "sha256": "fc5f68f87a60b4b51ff30e43bd9df6eda8a67099b5838c689de60d46e5b6cf96",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Storm Silverhand's Quieter Days II: Allies and Contacts By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040623a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040623a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040623a&pf=true",
+        "date": "2004-06-23",
+        "by": "Ed Greenwood",
+        "first": "Though she is known for her pleasant manner and reveals disapproval to most folk only by the de",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040623a\">Storm Silverhand’s Quieter Days</a> (2004-06-23)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040623a\">Realmslore: Storm Silverhand’s Quieter Days, Part Two</a> (2004-06-23)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040623a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 2",
+    "glossary": "Storm Silverhand's Quieter Days, Part Two, II: Allies and Contacts, hard looks, reed-in-the-wind, marching fate, messengers, talks with Storm, mission of mercy, headstone, Roajaer, Stelokh, Roajaer Stelokh, scourge of the ladies, Astel, Rolmmaereon, Astel Rolmmaereon, self-styled nobility, mercantile investor, Shanandra, Longtree, Shanandra Longtree, lute, harp, Athangrae, Hathgraunt, Athangrae Hathgraunt, female half-elves, romances, Tarlammar, the Silent, Belthor, Tarlammar \"the Silent\" Belthor, non-Harper experts, Dragonreach, Dragonreach lands, Darth, Thantokh, Darth Thantokh, locksmith, maker-of-chain, Thorn, Rondreth, Thorn Rondreth, calligrapher, forger, signatures, Selmur, Helgrash, Selmur Helgrash, antidotes, Alaemo, Thriddyk, Alaemo Thriddyk, abilities, Master, Albruth, Thallow, \"Master\" Albruth Thallow, fence of stolen goods, Rhoegantle, Malyth, Rhoegantle Malyth, Highknight, Alusair, Alusair's regency, rightful, used",
+    "termUsage": "140 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-storm-silverhands-quieter-days-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-027\\publication.json",
+    "fidelity": "Вручную по списку и отдельно программно сопоставлены пол, народ, мировоззрение, классы и 19 уровней пяти Арфистов и шести других помощников. Сверены надгробие, три действия с посланником, переезды рода Шанандры, два ремесла Дарта, ограничение подделок Торн, запас противоядий Селмура, сдержанность Албрута, происхождение Рогантла и его служба при регентстве Алусейр. Сохранены оговорки о влиянии на других и ответной помощи.",
+    "independent": "[Полная сверка](independent.md) подтверждена [контрольными суммами](intake.json). Приняты все четыре замечания. Добавлен оригинал параметра range, исправлен акцент на самом выборе, убраны повторы в характеристике бывшего наёмника и перестроен вывод о взаимности.",
+    "proofreading": "Отдельно вычитаны описание, речь Шторм, все пункты, вывод, анонс и биография. Бард как прозвание и как класс разведены, warrior в параметрах — ратник, при описании службы — воин. Торн здесь личное имя, «Мастер» — прозвание, abilities — способности чудовищ. Алусейр по статьям Гринвуда, вариант Алусайр Обарскир в справочнике тегов, упоминание не требует тега.",
+    "recheck": "[Числа и профили](numbers.json), [140 соответствий](glossary-cross.json), 67 новых. Подборки 140 и 112/75/87 при приёмке, затем 207 и 184/75/87. [Изменения](editorial-diff.json) № 3, 4, 12, 18 перечитаны в контексте. Повторно проверены независимым редактором по фактическому MDX и свежим подборкам, расхождений нет.",
+    "sourceReview": "По handoff, draft и [проверке оригинала](parts.json) подтверждены Nijineko Windows-1252, печатный x=dnd/rl/20040623a, дата 23 июня 2004 года по шапке и ES-reference, Эд Гринвуд, II и Part Two. Сверены все четыре выпуска, адреса, оба реестра, slug и фрагменты. В реестре первая часть, дублей нет.",
+    "formatReview": "В 21 блоке учтены шапка, все абзацы и 12 пунктов из таблицы 570 внутри 590. Пятый и шестой персонажи разделены самостоятельным пунктом об окружении Шторм. Сохранены квадратные скобки и выделения. В тексте и анонсе нет ссылок, ZIP вне текста служит для скачивания самой статьи.",
+    "imageReview": "[Маршруты](routes.json) и разметка сверены. Портрета из части 1 здесь нет. Единственная картинка в теле — разделитель DnD_cb_line.jpg. Заставка rl_sm1.jpg и элементы страницы служебные. Иллюстраций, подписей, карт и приложений нет, ссылки на отсутствующие файлы не добавлены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Проверена запись второй части, старые статьи и внешние ссылки не затронуты."
+  },
+  "RL-028": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-028",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 3.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part Three",
+        "printId": "dnd/rl/20040707a",
+        "sha256": "8a794162efa5b57cdf38d336b2cae86849216827378798669754b0f3948c7683",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-028\\article-06495fd240ef03e54b6f538ce13752619ed0207523f97e33fc9d9796f08847e2.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 3.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part Three",
+        "printId": "dnd/rl/20040707a",
+        "sha256": "8a794162efa5b57cdf38d336b2cae86849216827378798669754b0f3948c7683",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Storm Silverhand's Quieter Days III: On the Boil, Part 1 By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040707a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040707a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040707a&pf=true",
+        "date": "2004-07-07",
+        "by": "Ed Greenwood",
+        "first": "Storm's status as a Chosen, one of the Seven Sisters, and position among Harpers as a much-love",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040707a\">Storm Silverhand’s Quieter Days</a> (2004-07-07)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040707a\">Realmslore: Storm Silverhand’s Quieter Days, Part Three</a> (2004-07-07)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040707a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 3",
+    "glossary": "Storm Silverhand's Quieter Days, Part Three, III: On the Boil, Part 1, On the Boil, epitome of what it is to Harp, to Harp, wakes, mother figure, spy on, small goods, armed outriders, Harper scouts, local eyes, mountain mines, delves, War Wizards of Cormyr, Harper agents, cities of the Moonsea, cabal, Xulla, hidden refuge, ring, drow tunnels, mind-reaming, Network, Rowanmantle, country mansion, forces of Shade, near-magical powers, Syluné, Alsrace, Alsrace Rowanmantle, riding, Harper escorts, quiet time",
+    "termUsage": "89 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-storm-silverhands-quieter-days-part-3.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-028\\publication.json",
+    "fidelity": "Сохранены различия громких дел, быта и тайных забот, год не уточнён. Сверены направление караванов, численность охраны относительно повозок, Глистер, две версии движения войска и вопросы о выгоде. В истории Ксуллы переданы три версии её судьбы, шестеро или больше сообщников, вопрос о потомстве, четыре места поиска и отсутствие результатов. Сверены инсценировка исчезновения, оба пола и последствия допроса. Алсрейс бежала в разорённые земли, Силунэ помогла сестре, девушка сама выбирает дальнейший путь.",
+    "independent": "[Полная независимая проверка](independent.md), [суммы совпали](intake.json). Приняты четыре замечания. Повседневные дела никто не описывает. Уточнён вопрос о завоевании городов для Зентарима. Снято предположение о намеренной лжи, внутренняя весть остаётся непроверенной. Арфистам поручено решить, как отделить мага от остальных.",
+    "proofreading": "Вычитаны метаданные, весь рассказ, вопросы, отступы и курсив. Ксулла и её род подтверждены в zhentarim.mdx, строки 384 и 410. Упомянутая там база в Шэдоудейле противоречит этому тексту, где укрытие в Тенистой Долине прямо названо ложным слухом. Сохранено содержание RL-028. Мулмастер по общему словарю, в справочнике FTR встречается Малмастер. Силунэ и Роуэнмантл по Гринвуду.",
+    "recheck": "[Девять блоков, по 8 и 7 вопросов](numbers.json), [89 пар](glossary-cross.json), 34 новых. Подборки 136 и 110/78/74, после обновления 170 и 150/78/74. [Правки](editorial-diff.json) № 2, 4, 5 проверены вместе с соседними абзацами. Повторная независимая сверка по обеим свежим подборкам подтвердила все исправления и 89 пар, замечаний нет.",
+    "sourceReview": "По handoff, draft и [сверке снимка](parts.json) подтверждены Nijineko Windows-1252, печатный x=dnd/rl/20040707a, 7 июля 2004 года по шапке и ES-reference, Эд Гринвуд. Это часть III цикла и первая из двух частей «Дела кипят». Сверены четыре оригинала, адреса, заголовки, фрагменты и реестры, ранее зарегистрированы только части 1 и 2.",
+    "formatReview": "Таблица 590 сверена целиком, 9 блоков с шапкой, в списке 3 пункта с делением на 3, 3 и 1 абзац. Включены выделения, анонс и биография. Содержательных ссылок и приложений нет, служебная загрузка относится к копии статьи.",
+    "imageReview": "[Сверены](routes.json) HTML и снимок. В статье только декоративная линейка DnD_cb_line.jpg перед биографией. Иллюстраций, подписей и карт нет, оформление и заставка исключены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Проверены заглавие части 3 и адрес. Ссылки в прежних публикациях не менялись."
+  },
+  "RL-029": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-029",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 4.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part Four",
+        "printId": "dnd/rl/20040728a",
+        "sha256": "e24f1daffe7caf9e712ed70b69bc7e955facc4a5ff5972ea10ccc9d084b50ad1",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-029\\article-9c94a3fdbaab641a980d108885bb914d6dced1496d388fbacf0d6bb3373fb824.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 4.html",
+        "title": "Realmslore: Storm Silverhand's Quieter Days, Part Four",
+        "printId": "dnd/rl/20040728a",
+        "sha256": "e24f1daffe7caf9e712ed70b69bc7e955facc4a5ff5972ea10ccc9d084b50ad1",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Storm Silverhand's Quieter Days IV: On the Boil, Part 2 By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040728a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040728a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040728a&pf=true",
+        "date": "2004-07-28",
+        "by": "Ed Greenwood",
+        "first": "Storm's little-known projects of a recent year continue:",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040728a\">Storm Silverhand’s Quieter Days</a> (2004-07-28)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040728a\">Realmslore: Storm Silverhand’s Quieter Days, Part Four</a> (2004-07-28)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040728a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 4",
+    "glossary": "Storm Silverhand's Quieter Days, Part Four, IV: On the Boil, Part 2, trap-magics, harping, baelnorn, strange and slumbrous magics, ride, Zhent slaver, Rauthan, Zarass, Rauthan Zarass, clawed arm, fiendish graft, Zhent agents, Thunder Gap, false gold coins, Daggerdale, Tesh-vale, Zhent magelings, foxes, martens, porcupines, otters, servitor monsters, weirs, Steel Regent, Mage Royal, Dowager Queen, Azoun, Tanalasta, Princess Tanalasta, Bright Helm, royal houses, Crownsilver, Huntsilver, Truesilver, puppet king, Royal House, Council of Lords-Protector, Lords-Protector, moot, Caladnei, Dragon Throne, Alaphondar, Alaphondar the Sage, wolf, peddler, Moonsea shore, upland Sembia, Immersea, the Rift, Old Glowfist, Old Glowfist of the Rift, Sarrukh, Roldikant, Sarrukh Roldikant, Cala, Forgefather, pendant, Old Skull, Harper's Hill, Syluné's Hut, flagstones, the dale, invisible spying",
+    "termUsage": "172 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-storm-silverhands-quieter-days-part-4.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-029\\publication.json",
+    "fidelity": "Сверены возвращение эльфов и помощь Арфистов, подмена на ферме на декаду, Раутан Зарасс LE плут 6, двое сторожевых призраков и маршрут бегства. Проверены металл монет, замысел Шторм и роль анклавов, причины убыли зверей и рыбы, четыре вида животных. Сопоставлены планы изгнанников, два возможных короля, три рода, подмена одного участника, места наблюдения и слова Алафондара. Сохранены маршрут коробейника, два ночлега в год, имена, повтор удачи, клятва и степень уверенности в действии подвески. Сверены обе возвышенности и ограничение проявления Силунэ.",
+    "independent": "[Проверка](independent.md) всей статьи по [подтверждённой версии](intake.json). Приняты все пять замечаний. Хижина Силунэ с прописной по справочнику и статье о Доув. Уточнены «агенты Зентарима», весть Арфистов и притворная болезнь с усилием припоминания. Словарь приведён к форме «фальшивые золотые монеты».",
+    "proofreading": "Отдельно вычитаны рассказ, список и отступы, обе прямые речи, цитаты, описание и биография. Различены ride как декада и навык Ride, две личности по имени Азун, Саррукх как имя дварфа и название народа, «начинающие маги» по общему словарю и «ученик мага» из справочных подборок. Алусейр и Рогантл Малит по RL-027.",
+    "recheck": "[10 блоков и 18 абзацев внутри списка](numbers.json), [172 пары](glossary-cross.json), 65 новых. Обе подборки 203 и 176/158/121 при приёмке, после уточнений 268 и 251/158/121. [Исправления](editorial-diff.json) № 4, 7 и 8 и запись № 5 повторно проверены в окружении. Редактор повторно подтвердил изменения, форму Хижина Силунэ и все 172 пары.",
+    "sourceReview": "Приняты handoff, draft и [снимок](parts.json) из локального архива Nijineko. HTML UTF-8, проверены три Syluné, подпись Эда Гринвуда, печать x=dnd/rl/20040728a, дата 28 июля 2004 года по шапке и ES-reference. Part Four, IV и часть 2 «Дела кипят» согласованы с предыдущими частями. Поиск по адресам, реестрам, slug и тексту нашёл в реестре предыдущие выпуски, этого перевода нет.",
+    "formatReview": "Вся таблица 590, шапка, вводная фраза, шесть пунктов по 1, 2, 2, 3, 5 и 5 абзацев и биография. Последние два эпизода до биографии входят в шестой пункт. Выделены порталы, Fiend Folio и телепортация. Авторских ссылок и самостоятельных приложений нет.",
+    "imageReview": "По [разметке и снимку](parts.json) единственный рисунок в теле — декоративный разделитель. Заставка, реклама и кнопка ZIP вне авторского текста. Содержательных иллюстраций, карт и подписей нет.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Подтверждена одна строка перевода четвёртой части без изменений ссылок."
+  },
+  "RL-030": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-030",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 1.html",
+        "title": "Realmslore: The Realm of Nimbral, Part One",
+        "printId": "dnd/rl/20040811a",
+        "sha256": "ff3b2da6bafa55b4ff194567f1ec261ffda6c30a6a1b9bf4a2b22c7ab5ccc60f",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-030\\article-fb437d4e4fed0738ea2ba74e89f3e2b34a188a7a18bcc179942baa510d6ee611.json",
+    "step": "preview",
+    "next": "Вручную сверить план перед регистрацией",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 1.html",
+        "title": "Realmslore: The Realm of Nimbral, Part One",
+        "printId": "dnd/rl/20040811a",
+        "sha256": "ff3b2da6bafa55b4ff194567f1ec261ffda6c30a6a1b9bf4a2b22c7ab5ccc60f",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "The Realm of Nimbral, Part One Legends, Mysteries, and History By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040811a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040811a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040811a&pf=true",
+        "date": "2004-08-11",
+        "by": "Ed Greenwood",
+        "first": "Some Faerûnian mainlanders say that human-sized and larger versions of the fey, many possessing",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040811a\">The Realm of Nimbral, Part One</a> (2004-08-11)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040811a\">Realmslore: The Realm of Nimbral, Part One</a> (2004-08-11)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040811a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 1",
+    "glossary": "The Realm of Nimbral, Part One, The Realm of Nimbral, Legends, Mysteries, and History, mainlanders, elflike beings, thrusts from nowhere, fell women, innate magical abilities, hags, arcane casters, spell-commanded monsters, shadowtops, oaks, elms, Flying Hunt, glass-armored knights, pegasi, the Realm of the Flying Hunt, the Sea Haven, harbors, shipping lanes, Year of the Shield, pirate ships, Nelanther Isles, the Hunt, Flying ships, mage-land of Halruaa, the Land of the Skyships, Nimbrese, aerial pirate, coastal raider, Nimbrese garrisons, pegasi pens, star charts, Calishite slavers, strange ills, slave-raiding, monks of Candlekeep, Nimbran, Nimbrian, Knight of the Flying Hunt, Nimbran, Nimbrian armor, Leira, illusions, goddess of illusions, Intermarriages, pureblood elves",
+    "termUsage": "97 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-030\\publication.json",
+    "fidelity": "Проверены четыре версии обитателей Нимбрала и врождённые способности. В their races form пропущен притяжательный знак, речь об изменении облика расы. Сверены два общих мотива, четыре породы деревьев, прозвания, снос к западу, Год Щита, налёт на пиратов и опасения в Халруаа. Исход переговоров неизвестен. Сохранены оговорки о гарнизонах, очередность заселения, Лейра, смешанные браки и предположение о причинах мирного соседства.",
+    "independent": "[Независимый редактор](independent.md) сверил весь текст, [суммы совпали](intake.json). Принято замечание о местоимении. В № 4 прямо указано, что рыцари оставили дрейфовать горящие корабли у берегов Тетира.",
+    "proofreading": "Прочитаны заголовок, описание, предания, разъяснение терминов, анонс и биография. Нимбрал по BK-017. Nimbrese — нимбральцы, Nimbran — нимбранский для занятий и обычаев, также нимбран в примере с рыцарем, Nimbrian — нимбрийский для изделий. Авторские отступления в частях 2 и 3 сверять по собственным оригиналам. Лейра отделена от Ллииры.",
+    "recheck": "[Десять блоков](numbers.json), [97 соответствий](glossary-cross.json), 48 новых. Обе подборки 108 и 91/71/69, затем 156 и 148/71/69. [Правка](editorial-diff.json) сопоставлена с налётом и реакцией прибрежных жителей. Редактор повторно проверил № 4 с окружением и все 97 пар по свежим подборкам и словарю, расхождений нет.",
+    "sourceReview": "Приёмка handoff, draft и [снимка](parts.json) по локальному HTML Nijineko Windows-1252. Эд Гринвуд, Part One, x=dnd/rl/20040811a в печатной ссылке, 11 августа 2004 года по шапке и ES-reference. Сопоставлены [все восемь оригиналов](nimbral.json), заголовки, адреса, slug, фрагменты и оба реестра, дублей нет.",
+    "formatReview": "Шапка, шесть абзацев тела из таблицы 590, анонс и биография. Выделения телепортации и порталов сохранены. Авторских ссылок и приложений нет, служебная кнопка ZIP относится к самой статье.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены."
   }
 }

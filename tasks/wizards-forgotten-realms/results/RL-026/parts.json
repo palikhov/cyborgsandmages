@@ -1,0 +1,101 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Storm Silverhand 1.html",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part One",
+      "printId": "dnd/rl/20040609a",
+      "sha256": "4f5462e2fb374dc3153706d10c6e5dd47f50bbb2e092551e28647df9598582a2",
+      "encoding": "windows-1252",
+      "type": "html",
+      "headline": "Storm Silverhand's Quieter Days I: A Quiet Storm By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040609a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040609a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040609a&pf=true",
+      "date": "2004-06-09",
+      "by": "Ed Greenwood",
+      "first": "There was a time, decades ago, when the Bard of Shadowdale traveled the Realms performing like ",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040609a\">Storm Silverhand’s Quieter Days</a> (2004-06-09)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040609a\">Realmslore: Storm Silverhand’s Quieter Days, Part One</a> (2004-06-09)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/b397b4d58b5ce0a4ce793414ff6f6dcc5acfaca6db677380daf4f209377c8a3c.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101203509id_/http://archive.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg",
+          "sha256": "b397b4d58b5ce0a4ce793414ff6f6dcc5acfaca6db677380daf4f209377c8a3c",
+          "width": 212,
+          "height": 210,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/DnD_realmslorestorm_med1.jpg",
+          "alt": null,
+          "html": [
+            "212",
+            "210"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-026",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part One",
+      "x": "dnd/rl/20040609a",
+      "date": "2004-06-09",
+      "heading": "Storm Silverhand's Quieter Days I: A Quiet Storm By Ed Greenwood",
+      "start": "There was a time, decades ago, when the Bard of Shadowdale travel"
+    },
+    {
+      "id": "RL-027",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Two",
+      "x": "dnd/rl/20040623a",
+      "date": "2004-06-23",
+      "heading": "Storm Silverhand's Quieter Days II: Allies and Contacts By Ed Greenwood",
+      "start": "Though she is known for her pleasant manner and reveals disapprov"
+    },
+    {
+      "id": "RL-028",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Three",
+      "x": "dnd/rl/20040707a",
+      "date": "2004-07-07",
+      "heading": "Storm Silverhand's Quieter Days III: On the Boil, Part 1 By Ed Greenwood",
+      "start": "Storm's status as a Chosen, one of the Seven Sisters, and positio"
+    },
+    {
+      "id": "RL-029",
+      "title": "Realmslore: Storm Silverhand's Quieter Days, Part Four",
+      "x": "dnd/rl/20040728a",
+      "date": "2004-07-28",
+      "heading": "Storm Silverhand's Quieter Days IV: On the Boil, Part 2 By Ed Greenwood",
+      "start": "Storm's little-known projects of a recent year continue: Sun elve"
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20040609a",
+    "realmslore-storm-silverhands-quieter-days-part-1",
+    "Realmslore: Storm Silverhand's Quieter Days, Part One",
+    "Storm Silverhand’s Quieter Days",
+    "Storm Silverhand's Quieter Days I: A Quiet Storm By Ed Greenwood",
+    "There was a time, decades ago, when the Bard of Shadowdale traveled th",
+    "me of the people Storm deals with in her endeavors in the next installment.",
+    "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 1"
+  ],
+  "hits": [],
+  "snapshot": "faafaefa84e531c995284485ff869b5088c1c0eb187f9cc8da773a7d26dfebf3",
+  "draft": "d6243fa0938e34a9d028f8f42d5690d260e73732bcd3a56cb2eb9ed6f707b67c",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 14,
+    "img": 2,
+    "i": 3,
+    "b": 4
+  },
+  "articleBlocks": 14
+}

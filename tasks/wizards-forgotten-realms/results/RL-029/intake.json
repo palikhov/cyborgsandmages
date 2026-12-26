@@ -1,0 +1,35 @@
+{
+  "id": "RL-029",
+  "slug": "realmslore-storm-silverhands-quieter-days-part-4",
+  "hashes": {
+    "draft": "3943b78bb5105e4233e060d44b30c5ae2074e0f0d28705cb0c6f1e149a1c81b6",
+    "snapshot": "00d203da6a01e9652ebd49343af59d98cadf3a463b19a421a53d58bf167c860d",
+    "glossary": "94014c8029432b09e640aa7b4f88ec13f9387cb913fc4803091c23fd06c509a6"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "ride",
+      "proposed": "декада",
+      "current": [
+        "Верховая езда"
+      ]
+    },
+    {
+      "name": "wolf",
+      "proposed": "волк",
+      "current": [
+        "волк"
+      ]
+    },
+    {
+      "name": "the dale",
+      "proposed": "долина",
+      "current": [
+        "Долина"
+      ]
+    }
+  ]
+}

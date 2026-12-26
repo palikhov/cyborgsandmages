@@ -1,0 +1,28 @@
+{
+  "id": "RL-026",
+  "slug": "realmslore-storm-silverhands-quieter-days-part-1",
+  "hashes": {
+    "draft": "d6243fa0938e34a9d028f8f42d5690d260e73732bcd3a56cb2eb9ed6f707b67c",
+    "snapshot": "faafaefa84e531c995284485ff869b5088c1c0eb187f9cc8da773a7d26dfebf3",
+    "glossary": "ad1fae318df53d5e0c3857613cc3cd3d442e1058e60e387e86fe74209d234b46"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Storm",
+      "proposed": "Шторм",
+      "current": [
+        "Буря"
+      ]
+    },
+    {
+      "name": "the Tower",
+      "proposed": "башня",
+      "current": [
+        "башня"
+      ]
+    }
+  ]
+}

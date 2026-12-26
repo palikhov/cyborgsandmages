@@ -1,0 +1,42 @@
+<figure class="article-illustrations">
+	<slot />
+</figure>
+
+<style>
+	.article-illustrations {
+		margin: 2em 0;
+	}
+
+	/* Markdown places adjacent linked images in a single paragraph. */
+	.article-illustrations > :global(p) {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: clamp(0.25rem, 1.5vw, 1rem);
+		margin: 0;
+	}
+
+	.article-illustrations > :global(p > a) {
+		min-width: 0;
+	}
+
+	.article-illustrations > :global(p:has(> a:nth-child(2):last-child) > a) {
+		flex: 1 1 0;
+		max-width: max-content;
+	}
+
+	.article-illustrations :global(img) {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		margin: 0 auto;
+	}
+
+	.article-illustrations :global(figcaption) {
+		margin: 0.75rem auto 0;
+		max-width: 74ch;
+		text-align: center;
+		font-size: 0.875em;
+		line-height: 1.5;
+	}
+</style>

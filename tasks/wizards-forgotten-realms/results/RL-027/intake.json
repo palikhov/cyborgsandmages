@@ -1,0 +1,35 @@
+{
+  "id": "RL-027",
+  "slug": "realmslore-storm-silverhands-quieter-days-part-2",
+  "hashes": {
+    "draft": "b82504db6bd76c6db868dde53dd1388e50c1569b0e77d0f0504d03f8e4a10a90",
+    "snapshot": "32351687ebb92c0ea2481434bc2444740f50ab3f16bbc34df42f730f3ef03dd3",
+    "glossary": "635f934e1f4cb34601fe24cec740880929bb759f65d380ed550c645886ab1e65"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Thorn",
+      "proposed": "Торн",
+      "current": [
+        "Торн"
+      ]
+    },
+    {
+      "name": "abilities",
+      "proposed": "способности",
+      "current": [
+        "характеристики"
+      ]
+    },
+    {
+      "name": "Master",
+      "proposed": "Мастер",
+      "current": [
+        "«хозяин»"
+      ]
+    }
+  ]
+}
