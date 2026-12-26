@@ -28,10 +28,6 @@ export const SITE_NAVIGATION = [
 		href: "/forgotten-realms/1/"
 	},
 	{
-		label: "Семь гексов",
-		href: "/seven-hexes/"
-	},
-	{
 		label: "Ресурсы",
 		href: "/resources/"
 	}

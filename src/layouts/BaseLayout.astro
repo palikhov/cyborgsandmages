@@ -36,7 +36,7 @@ const { title, description, headings, sidebar = true, links } = Astro.props;
 				const url = new URL(anchor.href);
 				if (url.pathname === location.pathname && url.search === location.search) return;
 				// Only known static pages, never API calls, file downloads or the random redirect.
-				if (!/^\/(?:posts\/|tags\/|[\w-]+\/\d+\/?$|(?:search|resources|seven-hexes)\/?$|$)/.test(url.pathname)) return;
+				if (!/^\/(?:posts\/|tags\/|[\w-]+\/\d+\/?$|(?:search|resources)\/?$|$)/.test(url.pathname)) return;
 
 				// Match ClientRouter's fetch so it can consume this response without revalidation.
 				url.hash = "";
