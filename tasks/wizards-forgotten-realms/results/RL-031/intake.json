@@ -1,0 +1,21 @@
+{
+  "id": "RL-031",
+  "slug": "realmslore-the-realm-of-nimbral-part-2",
+  "hashes": {
+    "draft": "b7bcfb08cf4e01be8c30ead9275d8313df98617575a60666357867091e64d642",
+    "snapshot": "afd6f07be174387349297956a39a9733d68f9aa819699bf68aea33b321ddc22d",
+    "glossary": "74cf29c8d026379a79fb68b02dfc923438e1a662ecaf8aa04577bdff0a75b71c"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "rod",
+      "proposed": "жезл",
+      "current": [
+        "жезл"
+      ]
+    }
+  ]
+}

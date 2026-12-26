@@ -1,0 +1,28 @@
+{
+  "id": "RL-034",
+  "slug": "realmslore-the-realm-of-nimbral-part-5",
+  "hashes": {
+    "draft": "d7eeed0d321bbe6c7bfdf39f117c4978d5b739c8178ebc0abf52301385901dbf",
+    "snapshot": "40fa5600ee17ff0ba08e3a9f51426c2610d27e99bdf47e3020b9d38cae282da7",
+    "glossary": "e99bc9850d0a85eb187e20b7da9144843d8a424884d020020b8f07c8162ce4af"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Lord",
+      "proposed": "Лорд",
+      "current": [
+        "лорд"
+      ]
+    },
+    {
+      "name": "imprisonment",
+      "proposed": "тюремное заключение",
+      "current": [
+        "заточение"
+      ]
+    }
+  ]
+}

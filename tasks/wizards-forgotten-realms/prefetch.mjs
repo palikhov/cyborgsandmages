@@ -22,8 +22,8 @@ const args = argv.filter(a => a !== '--offline');
 const start = args[0]?.includes('-') ? args.shift() : null;
 const count = Number(args.shift() ?? 12);
 const pos = start ? items.findIndex(i => i.id === start) : 0;
-if (pos < 0 || args.length || !Number.isInteger(count) || count < 1 || count > 20)
-  throw Error('Expected [first ID] [count from 1 to 20] [--offline]');
+if (pos < 0 || args.length || !Number.isInteger(count) || count < 1 || count > items.length)
+  throw Error('Expected [first ID] [count up to queue length] [--offline]');
 const window = items.slice(pos).filter(i => start || !progress[i.id] || progress[i.id].state === 'pending').slice(0, count);
 mkdirSync(cache, { recursive: true });
 
@@ -52,7 +52,9 @@ const known = new Map(), pending = new Map();
 function assetKey(url) {
   const u = new URL(url.replace(/^https?:\/\/web\.archive\.org\/web\/\d+(?:im_|id_)?\//, ''));
   if (!['www.wizards.com','archive.wizards.com','wizards.com'].includes(u.hostname) || u.port || u.search) return null;
-  return u.pathname;
+  // Two case variants in the surviving Wizards captures.
+  return u.pathname.replace('/dnd/images/Dragon_72dpi.gif', '/dnd/images/dragon_72dpi.gif')
+    .replace('/ForgottenRealms/images/author_schend_1.jpg','/forgottenrealms/images/author_schend_1.jpg');
 }
 for (const dir of [root + '/results', cache]) {
   for (const entry of readdirSync(dir)) {
@@ -60,7 +62,7 @@ for (const dir of [root + '/results', cache]) {
     const restored = dir === cache ? dir + '/' + entry : dir + '/' + entry + '/restored-images.json';
     if (!existsSync(restored)) continue;
     const obj = json(restored);
-    for (const m of Array.isArray(obj) ? obj : obj.images ?? []) {
+    for (const m of Array.isArray(obj) ? obj : [...(obj.images ?? []), ...(obj.linkedImages ?? [])]) {
       if (!m.sha256 || !(m.path || m.file)) continue;
       const key = assetKey(m.sourceUrl ?? m.url);
       if (key) known.set(key, { file: m.path ?? m.file, sha256: m.sha256, sourceUrl: m.sourceUrl ?? m.url });
@@ -101,7 +103,7 @@ async function lookup(path) {
   throw Error('No matching snapshot');
 }
 
-const ui = /^(?:lights2004\.gif|box_(?:seperator|bullet)|spacer|dnd_(?:r_1a|fr_|s\d|bl2|l1|cb_line|nav_|red_|terminator)|cleardot|new_red_dot|lower_dot|(?:printerfriendly|download|email|boards)_tiny|d20_sm|(?:rl|rp|advloc)_sm1|fp_logotest|search\.gif|yod_bug|sx\.jpg|menuarrow|topnav_|s\.gif)/i;
+const ui = /^(?:ectppswizards\.gif|lights2004\.gif|box_(?:seperator|bullet)|spacer|dnd_(?:r_1a|fr_|s\d|bl2|l1|cb_line|nav_|red_|terminator)|cleardot|new_red_dot|lower_dot|(?:printerfriendly|download|email|boards)_tiny|d20_sm|(?:rl|rp|advloc)_sm1|fp_logotest|search\.gif|yod_bug|sx\.jpg|menuarrow|topnav_|s\.gif)/i;
 function references(html, base) {
   const result = [];
   for (const [tag] of html.matchAll(/<img\b[^>]*>/gi)) {
@@ -146,6 +148,16 @@ if (window.some(i => /^RL-02[345]$/.test(i.id))) {
     index['RL-024'] = [unpack(bytes, src, 'http://www.wizards.com/default.asp?x=dnd/rl/20040414a')];
 }
 
+// Files saved under the chapter title in the original collection.
+const localArt = {
+  '/forgottenrealms/images/Turnst_1.jpg': "MC/Mintiper's Chapbook-Part 1.jpg",
+  '/forgottenrealms/images/Mint3_2.jpg': "MC/Mintiper's Chapbook-Part 3.jpg",
+  '/forgottenrealms/images/Mint_4.jpg': "MC/Mintiper's Chapbook-Part 4.jpg",
+  '/forgottenrealms/images/mint5.JPG': "MC/Mintiper's Chapbook-Part 5.JPG",
+  '/dnd/images/grandfather_tree.jpg': "MC/Mintiper's Chapbook-Part 8.jpg",
+  '/dnd/images/hall_of_mists.jpg': "MC/Mintiper's Chapbook-Part 9.jpg",
+  '/dnd/images/Wyrms_North_territories.jpg': 'WN/By Dragons Ruled & Divided.jpg'
+};
 async function obtain(url, series) {
   const path = assetKey(url), name = basename(path);
   const old = known.get(path);
@@ -157,12 +169,16 @@ async function obtain(url, series) {
   } else if (existsSync(originals + '/' + series + '/' + name)) {
     file = originals + '/' + series + '/' + name;
     bytes = verified(file, originals);
-  } else if (existsSync(cache + '/' + name + '.url') && existsSync(cache + '/' + name)
-    && assetKey(readFileSync(cache + '/' + name + '.url','utf8').trim()) === path) {
-    sourceUrl = readFileSync(cache + '/' + name + '.url','utf8').trim();
-    bytes = verified(cache + '/' + name, cache);
+  } else if (localArt[path]) {
+    file = originals + '/' + localArt[path];
+    bytes = verified(file, originals);
   } else {
-    ({ bytes, sourceUrl } = await lookup(path));
+    const local = [path.slice(1).replaceAll('/', '_'), name].map(n => cache + '/' + n)
+      .find(f => existsSync(f) && existsSync(f + '.url') && assetKey(readFileSync(f + '.url','utf8').trim()) === path);
+    if (local) {
+      sourceUrl = readFileSync(local + '.url','utf8').trim();
+      bytes = verified(local, cache);
+    } else ({ bytes, sourceUrl } = await lookup(path));
   }
   const image = sharp(bytes, { limitInputPixels: 32e6 });
   const { width, height, format } = await image.metadata();
@@ -172,28 +188,32 @@ async function obtain(url, series) {
   return { file, sourceUrl, sha256: sha(bytes), width, height, format };
 }
 
+const recovered = json(root + '/recovered-sources.json');
+
 async function prepare(item) {
   const { id, url } = item;
-  const sources = [], images = [], issues = [];
+  const sources = [], images = [], linkedImages = [], issues = [];
   const list = index[id] ?? [];
   const refs = new Map();
   const base = url.replace(/^https:\/\/web\.archive\.org\/web\/2016\/http:\/\/archive\./, 'http://www.');
-  if (!list.length) {
-    const f = originals + '/' + id + (id === 'RB-010' ? '-www' : '') + '-availability.json';
-    const closest = existsSync(f) && json(f).archived_snapshots?.closest;
-    const candidate = closest?.url?.split(/\/web\/\d+\//)[1];
-    if (!candidate || !/^\d{14}$/.test(closest.timestamp) || new URL(candidate).href.replace('archive.', 'www.').toLowerCase() !== base.toLowerCase())
-      issues.push('No verified local source or exact snapshot URL');
-    else {
-      const sourceUrl = 'https://web.archive.org/web/' + closest.timestamp + 'id_/' + candidate;
-      try {
-        const body = await request(sourceUrl);
-        if (!/<html[\s>]/i.test(body.toString('latin1'))) throw Error('Expected archive HTML');
-        list.push({ file: blob(body, 'html'), sha256: sha(body), sourceUrl });
-        issues.push('Archived candidate needs title and article boundary verification');
-      } catch (e) { issues.push(e.message); }
-    }
-  }
+  const recovery = recovered[id];
+  if (recovery) {
+    const { sourceUrl, sha256 } = recovery;
+    try {
+      const candidate = sourceUrl.match(/^https:\/\/web\.archive\.org\/web\/\d{14}id_\/(https?:\/\/.+)$/)?.[1];
+      if (!candidate || new URL(candidate).href.replace('archive.', 'www.').toLowerCase() !== base.toLowerCase())
+        throw Error('Source URL mismatch');
+      const local = cache + '/' + id + '.html';
+      const saved = cache + '/' + sha256 + '.html';
+      const body = existsSync(saved) ? verified(saved, cache, sha256)
+        : existsSync(local) ? verified(local, cache, sha256) : await request(sourceUrl);
+      if (sha(body) !== sha256 || !/<html[\s>]/i.test(body.toString('latin1'))) throw Error('Unexpected archive response');
+      const prior = list[0];
+      if (prior) verified(prior.file, originals, prior.sha256);
+      list.splice(0, list.length, { file: blob(body, 'html'), sourceUrl, sha256, title: prior?.title ?? item.title,
+        printId: base.split('?x=')[1] ?? null, ...(prior ? { textCopy: prior } : {}) });
+    } catch (e) { issues.push(e.message); }
+  } else if (!list.length) issues.push('No verified local source or exact snapshot URL');
   for (const src of list) {
     try {
       if (!/^[a-f0-9]{64}$/.test(src.sha256)) throw Error('Missing checksum: ' + src.file);
@@ -202,22 +222,29 @@ async function prepare(item) {
       const text = new TextDecoder(encoding, { fatal:true }).decode(body);
       sources.push({ ...src, encoding, type: /<(html|body|table)[\s>]/i.test(text) ? 'html' : 'text' });
       for (const ref of references(text, base)) refs.set(ref.url, ref);
+      for (const [, href] of text.matchAll(/<a\b[^>]*?\bhref\s*=\s*["']?([^"'\s<>]+\.(?:jpe?g|png|gif))(?=["' >])/gi)) {
+        const url = new URL(href, base).href;
+        if (assetKey(url) && !refs.has(url)) refs.set(url, { url, linked: true });
+      }
     } catch (e) { issues.push(e.message); }
   }
   for (const ref of refs.values()) {
+    const target = ref.linked ? linkedImages : images;
     try {
       const key = assetKey(ref.url);
       if (!pending.has(key)) pending.set(key, obtain(ref.url, id.slice(0,2)));
       const media = await pending.get(key);
-      const mismatch = ['width','height'].some(k => ref[k] && ref[k] !== media[k]);
+      const scaled = key === '/dnd/images/3E_Dragon_Wall_sm.jpg' && media.width === 88 &&
+        media.height === 76 && ref.width === 87 && ref.height === 76;
+      const mismatch = !scaled && ['width','height'].some(k => ref[k] && ref[k] !== media[k]);
       if (mismatch) issues.push('Verify displayed size of ' + ref.url);
-      images.push({ url: ref.url, ...media, status: mismatch ? 'review' : 'ready' });
+      target.push({ url: ref.url, ...media, ...(scaled ? { displayWidth: 87, displayHeight: 76 } : {}), status: mismatch ? 'review' : 'ready' });
     } catch (e) {
       issues.push(ref.url + ': ' + e.message);
-      images.push({ ...ref, file:null, status:'missing' });
+      target.push({ ...ref, file:null, status:'missing' });
     }
   }
-  save(cache + '/' + id + '.json', { id, url, sources, images, issues });
+  save(cache + '/' + id + '.json', { id, url, sources, images, linkedImages, issues });
   console.log(id, sources.length, 'source(s),', images.length, 'image(s)', issues.join(' '));
 }
 

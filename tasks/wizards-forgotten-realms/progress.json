@@ -18635,7 +18635,7 @@
   },
   "RL-030": {
     "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-030",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 1.html",
@@ -18647,12 +18647,14 @@
       }
     ],
     "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-030\\article-fb437d4e4fed0738ea2ba74e89f3e2b34a188a7a18bcc179942baa510d6ee611.json",
-    "step": "preview",
-    "next": "Вручную сверить план перед регистрацией",
+    "step": "check",
     "checks": {
       "select": true,
       "validate": true,
-      "preview": true
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "parts": [
       {
@@ -18692,6 +18694,315 @@
     "recheck": "[Десять блоков](numbers.json), [97 соответствий](glossary-cross.json), 48 новых. Обе подборки 108 и 91/71/69, затем 156 и 148/71/69. [Правка](editorial-diff.json) сопоставлена с налётом и реакцией прибрежных жителей. Редактор повторно проверил № 4 с окружением и все 97 пар по свежим подборкам и словарю, расхождений нет.",
     "sourceReview": "Приёмка handoff, draft и [снимка](parts.json) по локальному HTML Nijineko Windows-1252. Эд Гринвуд, Part One, x=dnd/rl/20040811a в печатной ссылке, 11 августа 2004 года по шапке и ES-reference. Сопоставлены [все восемь оригиналов](nimbral.json), заголовки, адреса, slug, фрагменты и оба реестра, дублей нет.",
     "formatReview": "Шапка, шесть абзацев тела из таблицы 590, анонс и биография. Выделения телепортации и порталов сохранены. Авторских ссылок и приложений нет, служебная кнопка ZIP относится к самой статье.",
-    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены."
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверена запись первой части о Нимбрале в translated-articles.md. Ссылки других статей не менялись."
+  },
+  "RL-031": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-031",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 2.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Two",
+        "printId": "dnd/rl/20040825a",
+        "sha256": "8144f2f85169cb7a3ec2a5fc064d7787057eb1973ff79f983f43157f6acb7ead",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-031\\article-be636789dbe11f8844f99a4a66058342e53f2c5ab12a40d1ab6e56562864b0fc.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 2.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Two",
+        "printId": "dnd/rl/20040825a",
+        "sha256": "8144f2f85169cb7a3ec2a5fc064d7787057eb1973ff79f983f43157f6acb7ead",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore The Realm of Nimbral, Part Two What the Eye First Sees By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040825a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040825a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040825a&pf=true",
+        "date": "2004-08-25",
+        "by": "Ed Greenwood",
+        "first": "The rare visitor to Nimbral today is a curiosity and does not receive hostile treatment (unless",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040825a\">The Realm of Nimbral, Part Two</a> (2004-08-25)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040825a\">Realmslore: The Realm of Nimbral, Part Two</a> (2004-08-25)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040825a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 2",
+    "glossary": "The Realm of Nimbral, Part Two, What the Eye First Sees, slaving ship, slaving, the Summer Land, herald, herald of the realm, steed, rod, rod of white carved bone, the Folk of Summer, the Land of the Summer Seas, Calendar of Harptos, Harptos, Hammer, local lore, shipwrecks, Draconic alphabet, Espruar, Espruar script, rhyming tales, childrens' ditties, narrative ballads, love letters, ferns, fireflies, the Ormarr, Maern Prestarr, Prestarr, the Seirsardar, Great Waves, Maern, Nimbran naming, Thorl, offshore rocks, Nimbran fishing boats, shellfish, Wood, Forest, marshes, dirt lanes, high meadows, the Vaerael, ports, towns, terraced lanes, fishing-net frames, shops",
+    "termUsage": "79 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-031\\publication.json",
+    "fidelity": "Сверены исключения при приёме чужеземцев, оба конца жезла, доли людей и полуэльфов, названия острова и народа, Хаммер и ещё около месяца туманов. Различены языки для бесед и обрядов, две системы письма, жанры и примеры переписки. По контексту principles latter читается как principles matter, shellfish many как shellfish may. Проверены граница судоходства, защита с запада, рельеф, значения маэрна и торла, островные и материковые представления о размерах городов.",
+    "independent": "[Редактор](independent.md) проверил оригинал и черновик, [контрольные суммы совпали](intake.json). Оба предложения приняты. В № 4 согласовано число в двух частях перечисления, в № 7 указано, что отдельные поляны занимают фермы.",
+    "proofreading": "Перечитаны анонс, описание, рассказ о приёме гостей, быте и местности и биография. Тройное повторение деревьев и шутка Гринвуда сохранены. У автора Nimbran fishing boats, сохранено «нимбранские» вопреки разграничению в части 1. Жезл герольда отдельно от магического предмета бэйнлара.",
+    "recheck": "[11 блоков](numbers.json), [79 пар](glossary-cross.json), 48 новых. Подборки 92 и 83/43/33, затем 140 и 135/43/33. Сверены [изменения](editorial-diff.json) с рассказом о семейной памяти и противопоставлением ферм и болот. Второй редактор независимо подтвердил обе правки с окружением и новые подборки по контрольным суммам снимка и MDX. Замечаний нет.",
+    "sourceReview": "Проверены handoff, снимок и [оригинал](parts.json) из локального архива Nijineko. Эд Гринвуд, часть 2, x=dnd/rl/20040825a в печатной ссылке, 25 августа 2004 по шапке и ES-reference. Сверены [части 1–8](nimbral.json) и анонс первой. Поиск по обоим реестрам, slug, заглавиям и фрагментам текста дублей не выявил.",
+    "formatReview": "Таблица 590, шапка с подзаголовком, семь абзацев основного текста с пояснениями в скобках, четыре строки песенки разделены косыми чертами, анонс и биография. Нет ссылок внутри текста и файлов.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Запись второй части проверена в translated-articles.md, на соседние статьи изменений нет."
+  },
+  "RL-032": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-032",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 3.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Three",
+        "printId": "dnd/rl/20040908a",
+        "sha256": "7d99a93640096b35cf473c952b24dc76007793f494e6798d7717f065f9c83726",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-032\\article-30976fb91ecc32cf4a49838f9af193fcd18e415da974679616d65a6430d80813.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 3.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Three",
+        "printId": "dnd/rl/20040908a",
+        "sha256": "7d99a93640096b35cf473c952b24dc76007793f494e6798d7717f065f9c83726",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "The Realm of Nimbral, Part Three What the Eye Next Sees By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040908a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040908a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040908a&pf=true",
+        "date": "2004-09-08",
+        "by": "Ed Greenwood",
+        "first": "For most Nimbrese, life is simple, and one that remains harmoniously close to the cycles and wa",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040908a\">The Realm of Nimbral, Part Three</a> (2004-09-08)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040908a\">Realmslore: The Realm of Nimbral, Part Three</a> (2004-09-08)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040908a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 3",
+    "glossary": "The Realm of Nimbral, Part Three, What the Eye Next Sees, craftwork, weaving, gemcutting, wood carving, cookery, storytellers, publishing industry, Nimbrese chapbooks, short, lurid romantic tales, stone houses, slate, growing thatch, log lodges, platforms, Tangled Trees, market-moots, wings, spired rooms, hops, backwoods lanes, forest giant, upland Turmish, spires, fairytale, Nimbrese castles, fairylike, the Knights, glass armor, the Tour, take the Tour, home farm, tenant families, Knights of Nimbral, magical attributes, code of chivalry, laws of Nimbral, Nimbrian crops, shade roses, creeping forest vines, mint-ferns, seaweeds, Nimbrian medicines, grubs, elf bloodlines, berries, Nimbrian life, coin, and livings",
+    "termUsage": "94 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-3.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-032\\publication.json",
+    "fidelity": "Сопоставлены ремёсла и формы рассказов, крыши и жилища на деревьях, постоялые дворы, западное и другие побережья, два отличия от Турмиша. Проверены Странствие и оба исключения, цитата вернувшихся, арендаторы, зачарованный доспех, задачи дозора, способы обработки растений и пределы действия лекарств для своих и чужеземцев.",
+    "independent": "[Независимое заключение](independent.md) для [той же версии](intake.json). Приняты все четыре замечания. № 5 теперь охватывает любую дальнюю перевозку в стране, зимой исключены оба случая из общего правила. № 7 сохранено настоящее время, в № 8 видна специализация ферм, в № 11 neutralize означает полное действие и на яд, и на болезнь.",
+    "proofreading": "Перечитаны описание, переходы между темами, оговорки, скобки, цитата, анонс и биография. Авторские Nimbrese и Nimbrian переданы как в подлиннике, включая нимбральские замки и нимбрийский уклад. Рыцари отделены от Рыцарей Миф Драннора, «лесные великаны» здесь деревья. Сплетённые Деревья сверены с другими переводами.",
+    "recheck": "[14 блоков](numbers.json), [94 соответствия](glossary-cross.json), 48 новых. Подборки 112 и 87/37/39, затем 160 и 146/37/39. Повторно сверены [все четыре правки](editorial-diff.json) с оговорками и соседними фразами. Редактор подтвердил по SHA-256 итоговый текст, правки с окружением, обе подборки и 94 пары в словаре без замечаний.",
+    "sourceReview": "Проверены handoff, [снимок и локальный HTML](parts.json) Nijineko. Эд Гринвуд, часть 3, x=dnd/rl/20040908a в печатной ссылке, 8 сентября 2004 года по шапке и ES-reference. Сопоставлены [восемь частей](nimbral.json), оба реестра, slug, заглавия, адреса и фрагменты. Дублей нет. Рубрика в title и над датой, подзаголовок продолжает тему второй части.",
+    "formatReview": "Шапка, десять абзацев из таблицы 590, анонс части 4 с тремя темами, биография и выделения. Лексика правил дана с оригиналом при первом употреблении. Авторских гиперссылок и приложений нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверены оба адреса и заголовок третьей части в реестре. Смежные файлы не изменялись."
+  },
+  "RL-033": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-033",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 4.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Four",
+        "printId": "dnd/rl/20040922a",
+        "sha256": "c583c3b7b074e02453eb4a4c155562244c20b123679911d54c3d4c0e997d52b0",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-033\\article-1eb393972da3bbd0c824241ab27bff500f49792ab4d5a6be81cb17166a265c56.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 4.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Four",
+        "printId": "dnd/rl/20040922a",
+        "sha256": "c583c3b7b074e02453eb4a4c155562244c20b123679911d54c3d4c0e997d52b0",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore The Realm of Nimbral, Part Four Nimbrian Life, Coin, and Livings By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040922a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040922a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040922a&pf=true",
+        "date": "2004-09-22",
+        "by": "Ed Greenwood",
+        "first": "The occasional mainlander visiting the Sea Haven is bewildered as to how Nimbrese earn livings ",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040922a\">The Realm of Nimbral, Part Four</a> (2004-09-22)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040922a\">Realmslore: The Realm of Nimbral, Part Four</a> (2004-09-22)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040922a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 4",
+    "glossary": "The Realm of Nimbral, Part Four, Nimbrian Life, Coin, and Livings, books, statuettes, art objects, free foraging, port-dwelling Nimbrese, driftwood, stone blocks, Nimbran shore, tidal pools, beach wash, fisherfolk, wavefarers, crab-pots, oyster-scoops, sea-slake, smelt, silvereye, hansrae, shull, basking turtle, sea-turtle, harpoons, throw-nets, shaurrak, fishing nets, water-repellent oil, sealing gum, trading caravels, coastal ships, navy, cogs, merchant cogs, boar, deer, nyths, trained horses, Nimbrian copper, stone debts, IOU's, Herald, obverse face, the Lords, Heralds of Nimbral",
+    "termUsage": "92 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-4.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-033\\publication.json",
+    "fidelity": "Сверены занятия в портах и лесах, времена года, размеры, вкус, окраска и хранение улова, использование перьев. Каравелл не менее двух, каботажных судов вдвое больше, коггов около дюжины, лодок от четырёх дюжин. Удорожание обученных лошадей на 20% возможно относительно цен «Книги игрока». Сопоставлены три металла, самоцветы, форма местной монеты, меновая торговля, свидетельство обеих сторон, бумага, знак на лицевой стороне камня, уплата и наследники. Сверены причины фатализма.",
+    "independent": "[Независимый редактор](independent.md) сверил [принятую версию](intake.json). Все четыре предложения приняты. В № 4 и 5 ясны прозвища корюшки и шауррака, в № 6 указаны именно размеры коггов. В № 10 слова жителей переданы прямой речью с настоящим временем protect.",
+    "proofreading": "Отдельно перечитаны описание, шапка, названия рыб и птиц, длинные перечисления, анонс и биография. Ниты отделены от города Нит. Уточнение back для другой монеты из подборки к obverse face не относится. В словаре отмечена связь титула Герольд с должностью во второй части, Лорды Нимбрала отличены от правителей из BK-030.",
+    "recheck": "[13 блоков](numbers.json), [92 пары](glossary-cross.json), 45 новых. Подборки 125 и 95/41/50, затем 169 и 147/41/50. Повторно сверены [все правки](editorial-diff.json) с описанием улова, количеством судов и словами жителей. Редактор подтвердил по SHA-256 итоговый текст с исправлениями, обе обновлённые подборки и все 92 пары без замечаний.",
+    "sourceReview": "Проверены handoff, [снимок и локальный HTML](parts.json) Nijineko. Эд Гринвуд, часть 4, x=dnd/rl/20040922a в печатной ссылке, 22 сентября 2004 года по шапке и ES-reference. Сопоставлены [восемь частей](nimbral.json), оба реестра, slug, заглавия, адреса и фрагменты. Дублей нет. Подзаголовок совпадает с анонсом в части 3, анонс указывает на законы и Герольдов из части 5.",
+    "formatReview": "Шапка, девять абзацев основного текста из таблицы 590, анонс и биография. Сохранены авторские скобки и курсив книги. Местные виды и снаряжение даны с исходными названиями. Авторских ссылок и приложений нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Адреса, автор и название части 4 сверены с реестром переводов. Обратные ссылки не менялись."
+  },
+  "RL-034": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-034",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 5.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Five",
+        "printId": "dnd/rl/20041013a",
+        "sha256": "435756852371b41e0b7eacd6a3599e4af7f86469d817c6f79a7972f08c0bfb2a",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-034\\article-e8135a6e8da56e995b1617aa090a2e7c536228cdb8176dec15aa273b52db05ea.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 5.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Five",
+        "printId": "dnd/rl/20041013a",
+        "sha256": "435756852371b41e0b7eacd6a3599e4af7f86469d817c6f79a7972f08c0bfb2a",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "The Realm of Nimbral, Part Five Laws and Heralds By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20041013a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20041013a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20041013a&pf=true",
+        "date": "2004-10-13",
+        "by": "Ed Greenwood",
+        "first": "The laws of Nimbral, known as \"the Tellings,\" are, simply put, the wills and decrees of the mys",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041013a\">The Realm of Nimbral, Part Five</a> (2004-10-13)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041013a\">Realmslore: The Realm of Nimbral, Part Five</a> (2004-10-13)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041013a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 5",
+    "glossary": "The Realm of Nimbral, Part Five, Laws and Heralds, Heralds, the Tellings, decrees, Nimbral Lords, port offices, Lords' judgments, Thaldon, Immertree, Thaldon Immertree, boundary post, Faerond, Mallow, Faerond Mallow, silver coins, Knight, Lord, imprisonment, citizens, fines, gardening, mining, shafts, crawl-tunnels, harnesses, prybars, glowstones, Nimbrese citizens, self-defense, Nimbrese naval journey, punishments fitting crimes, tale-spinning, power of illusions, things that matter, organized worship, state religion, organized priesthoods, exile, rings of truth telling, Ring of Truth Telling, Faint, enforcers, peacemakers, voices in their minds, mental contact, Nimbrese character",
+    "termUsage": "91 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-5.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-034\\publication.json",
+    "fidelity": "Проверены доступ к Велениям, запреты, полномочия, наказание за каждый столб, оба вида работ, сроки и смягчающие обстоятельства, примеры воздаяния. Сопоставлены падение Лейры, религиозные запреты, ложь и способность её выявлять. Сохранены обе формулировки — совокупный эффект заклинаний и одна функция за заряд на 5 минут, без домысла о совместном расходе. Запас 50, обе школы, уровень 5, Ковка колец, цена 15 750 зм. Герольдов около шестнадцати, отвечать Лорду могут, вызвать его сами не могут.",
+    "independent": "[Независимая сверка](independent.md) по [этой версии](intake.json). Принято единственное предложение в № 3 — граждан Нимбрала вместо сограждан, поскольку Веления обязательны и для гостей, см. часть 3.",
+    "proofreading": "Отдельно вычитаны речь закона, сроки, история о жрецах, терминология кольца, пояснения и биография. Тюремное заключение отделено от заклинания заточение, Герольды от тайного общества, Лорд и Рыцарь от других титулов и шахмат. Сверены имена Талдона Иммертри и Фаэронда Мэллоу.",
+    "recheck": "[13 блоков и числа](numbers.json), [91 пара](glossary-cross.json), 47 новых. Подборки 112 и 99/55/44, затем 159 и 151/55/44. Повторно сопоставлены [правка](editorial-diff.json), запреты до неё и наказание после. Другой редактор сверил исправленный абзац, обе подборки, 91 пару и SHA-256 результата, замечаний нет.",
+    "sourceReview": "Проверены handoff, [снимок и локальный HTML](parts.json) Nijineko. Эд Гринвуд, часть 5, x=dnd/rl/20041013a в печатной ссылке, 13 октября 2004 года по шапке и ES-reference. Сопоставлены [восемь частей](nimbral.json), оба реестра, slug, заглавия, адреса и фрагменты. Дублей нет. Рубрика отдельно в шапке страницы. Анонсы в четвёртой и пятой частях согласуются с темами продолжений.",
+    "formatReview": "Таблица 590 с отдельным блоком предмета и строкой характеристик, шапка, анонс, биография. Проверены полужирное название кольца, курсив, английские формы механик. Авторских гиперссылок и приложений нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверена строка пятой части в реестре. Правок ранее зарегистрированных публикаций нет."
+  },
+  "RL-035": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 6.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Six",
+        "printId": "dnd/rl/20041027a",
+        "sha256": "7ec2f218e594ac330f167ba5e6670f83bb5a83094c1038ee7fb9d624030339e6",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035\\article-78ccd633b7111033b5cd9d05c03641676d13c1b7826fc5ad3fb9f7ada9599311.json",
+    "step": "fidelity",
+    "next": "Сверить текст и передать независимому редактору",
+    "checks": {
+      "select": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 6.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Six",
+        "printId": "dnd/rl/20041027a",
+        "sha256": "7ec2f218e594ac330f167ba5e6670f83bb5a83094c1038ee7fb9d624030339e6",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Realm of Nimbral, Part Six Of Heralds and of the Nimbrese Character By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20041027a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20041027a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20041027a&pf=true",
+        "date": "2004-10-27",
+        "by": "Ed Greenwood",
+        "first": "Heralds of Nimbral wear distinctive black-with-white-piping \"triangular\" tabards over black bre",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041027a\">The Realm of Nimbral, Part Six</a> (2004-10-27)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041027a\">Realmslore: The Realm of Nimbral, Part Six</a> (2004-10-27)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041027a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 6",
+    "glossary": "The Realm of Nimbral, Part Six, Of Heralds and of the Nimbrese Character, tabards, triangular tabards, white piping, high boots, belt, Leira's holy symbol, winged shield, Sign of the Realm, white three-pointed star, human left hand, stationary Heralds, forest cottages, names of office, heraldic offices, Fyrefelen, Ormen, Ohndivur, Tethmor, Ramrath, Curstallyon, Durlance, Nimsur, Mhanrued, Esdul, Lyaparce, Bromtor, Skannajh, Rauthaven, Hoathal, Sombor, Statharn, Nimith, Ultaunt, Vindal, Taerash, Suthhaven, Thuldroun, Arevar, wanderers, Maunthar, Vorlmaer, Culree, Honthallow, Voyagers, human skulls, To Be Nimbrese, and How Things Got This Way, Church of Leira, the Deceiver, Priests of the Deceiver, spell-workshops, enclave, Selpir, fortress towers, Loss of Leira, fishing, forestry, dream deceptions, hallucinatory drugs, Master Dreamweavers, the Fall, trompe l'oeil, cloaks, A life lost in dreams is a life wasted, Time spent deceiving could better be spent achieving",
+    "termUsage": "106 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-6.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035\\publication.json"
   }
 }

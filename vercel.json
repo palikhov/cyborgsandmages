@@ -10,7 +10,26 @@
 		},
 		{
 			"source": "/rss.xml",
-			"headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }]
+			"headers": [
+				{ "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+				{ "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }
+			]
+		},
+		{
+			"source": "/rss/pretty-feed-v3.xsl",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" }]
+		},
+		{
+			"source": "/sitemap-:part([0-9]+).xml",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }]
+		},
+		{
+			"source": "/sitemap-index.xml",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
+		},
+		{
+			"source": "/robots.txt",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
 		},
 		{
 			"source": "/images/:file([A-Za-z0-9_.-]+[.](?:jpg|jpeg|webp|png|gif))",
@@ -44,14 +63,65 @@
 	],
 	"redirects": [
 		{
+			"source": "/:section(articles|translations|core-d20|forgotten-realms|sage-advice|srd){/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/:section/1/",
+			"permanent": true
+		},
+		{
+			"source": "/seven-hexes{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/articles/index-hexcrawl/",
+			"permanent": false
+		},
+		{
+			"source": "/tags/Cormyr{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/%D0%9A%D0%BE%D1%80%D0%BC%D0%B8%D1%80/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/Waterdeep{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%8C%D0%B5/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/Forgotten(%20| )Realms{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D1%8B%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%B0/",
+			"permanent": true
+		},
+		{
 			"source": "/:path(.*)",
 			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
 			"destination": "https://cyborgsandmages.com/:path*",
 			"permanent": true
 		},
-		{ "source": "/seven-hexes{/}?", "destination": "/posts/articles/index-hexcrawl/", "permanent": false },
-		{ "source": "/core-d20", "destination": "/core-d20/1", "permanent": true },
-		{ "source": "/articles", "destination": "/articles/1", "permanent": true },
-		{ "source": "/translations", "destination": "/translations/1", "permanent": true }
+		{
+			"source": "/:section(articles|translations|core-d20|forgotten-realms|sage-advice|srd){/}?",
+			"destination": "/:section/1/",
+			"permanent": true
+		},
+		{
+			"source": "/seven-hexes{/}?",
+			"destination": "/posts/articles/index-hexcrawl/",
+			"permanent": false
+		},
+		{
+			"source": "/tags/Cormyr{/}?",
+			"destination": "/tags/%D0%9A%D0%BE%D1%80%D0%BC%D0%B8%D1%80/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/Waterdeep{/}?",
+			"destination": "/tags/%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%8C%D0%B5/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/Forgotten(%20| )Realms{/}?",
+			"destination": "/tags/%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D1%8B%D0%B5%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%B0/",
+			"permanent": true
+		}
 	]
 }

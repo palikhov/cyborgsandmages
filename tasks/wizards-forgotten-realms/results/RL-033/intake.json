@@ -1,0 +1,35 @@
+{
+  "id": "RL-033",
+  "slug": "realmslore-the-realm-of-nimbral-part-4",
+  "hashes": {
+    "draft": "5fab7d5cad2876e0c08be38e9140fd1d1cd8337baa5362b71f19f4b823b92702",
+    "snapshot": "b33de0b0829eac8870320ca56a9eb583be76af037d23f23eba4c6c085eccf60d",
+    "glossary": "6a1c2f6fe19a54eab77d98e7bec1765f257c4b2b21e9576f085e0f608304230a"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Nimbrian Life, Coin, and Livings",
+      "proposed": "Нимбрийский уклад жизни, монеты и заработки",
+      "current": [
+        "нимбрийский уклад жизни, монеты и заработки"
+      ]
+    },
+    {
+      "name": "Herald",
+      "proposed": "Герольд",
+      "current": [
+        "герольд"
+      ]
+    },
+    {
+      "name": "the Lords",
+      "proposed": "Лорды",
+      "current": [
+        "лорды"
+      ]
+    }
+  ]
+}

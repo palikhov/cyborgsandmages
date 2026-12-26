@@ -146,3 +146,12 @@
 
 ## Файлы
 
+## Публикация в репозитории
+
+Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверена запись первой части о Нимбрале в translated-articles.md. Ссылки других статей не менялись.
+
+[Готовый MDX](../../../../src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-1.mdx) · [Запись в реестре](https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-1) · 2026-12-26T16:59:45+02:00
+
+Автоматических замен в статье — 0. Старые публикации с заменами — нет. Новых внешних URL — 0.
+
+[validate](validate-final.txt) · [preview](preview-final.txt) · [apply](apply-final.txt) · [check](check-final.txt) · [terms](terms-final.txt)

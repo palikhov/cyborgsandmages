@@ -1,0 +1,2404 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040825a",
+  "title": "Realmslore: The Realm of Nimbral, Part Two",
+  "terms": [
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 57,
+          "match": "Forgotten Realms",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 288,
+          "match": "small",
+          "excerpt": "…asked to describe the Realm of the Flying Hunt. One never strays far from small brooks and ponds when in Nimbral, though it has only one river: the Ormarr…"
+        }
+      ]
+    },
+    {
+      "original": "Climb",
+      "translation": "Лазание",
+      "context": "навык D&D 3.5",
+      "notes": "По проверке на потолке, ср. · RU-001, RU-010, RU-012, RU-014, RU-018, RU-021, RU-022, RU-023, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-011, PG-014, PG-015, PG-017, PG-019, PG-020, PG-025, PG-026, PG-029, PG-030, RT-021, RL-006",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 148,
+          "match": "climb",
+          "excerpt": "…hem are large enough to even be towns, to mainland eyes. These settlements climb steep, rocky slopes up from the sea in a series of terraced lanes that lin…"
+        }
+      ]
+    },
+    {
+      "original": "Listen",
+      "translation": "Слух",
+      "context": "навык D&D 3.5",
+      "notes": "По восприятию звуков, м. · RU-001, RU-002, RU-003, RU-007, RU-012, RU-014, RU-016, RU-019, RU-022, RU-023, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030, RT-021, RL-020",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 660,
+          "match": "listen",
+          "excerpt": "…ely finds an unlettered inhabitant of the Sea Haven, though many prefer to listen and speak little, writing when haste is unnecessary and strong emotions or…"
+        }
+      ]
+    },
+    {
+      "original": "Common",
+      "translation": "Общий",
+      "context": "язык",
+      "notes": "Гринвуд, м. · RU-002, RU-004, RU-005, RU-010, RU-012, RU-016, RU-018, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-011, PG-013, PG-014, PG-024, PG-026, PG-027, RT-018, RL-006, RL-011, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 24,
+          "match": "Common",
+          "excerpt": "<p>All Nimbrese speak Common and Halruaan. (The former is used in daily speech, and the latter in praye…"
+        },
+        {
+          "line": 7,
+          "column": 833,
+          "match": "common",
+          "excerpt": "…r. (For example, love letters and notes to state positions in disputes are common.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "Elven",
+      "translation": "эльфийский",
+      "context": "язык",
+      "notes": "По названию народа, м. · RU-002, RU-028, PG-001, PG-013, PG-024, PG-026, PG-027, PG-030, RT-018, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 264,
+          "match": "elven",
+          "excerpt": "…moon elf blood), with the tenth Nimbrese being a half-elf of obvious moon elven descent. No social stigma is attached in the Summer Land to being one or t…"
+        },
+        {
+          "line": 7,
+          "column": 235,
+          "match": "Elven",
+          "excerpt": "…ch.) Most use the Draconic alphabet daily, and many are also familiar with Elven and the Espruar script. Song, rhyming tales (from simple childrens' dittie…"
+        }
+      ]
+    },
+    {
+      "original": "range",
+      "translation": "дистанция",
+      "context": "параметр заклинания",
+      "notes": "Гринвуд, ж. · RU-003, RU-027, PG-005, PG-012, PG-014, PG-019, PG-021, PG-023, PG-028, PG-029, RL-027",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 554,
+          "match": "range",
+          "excerpt": "…arr, which is the largest and highest peak of the Seirsardar. This central range of mountains provides a rampart for the island against the occasional \"Gre…"
+        },
+        {
+          "line": 9,
+          "column": 408,
+          "match": "range",
+          "excerpt": "…side of the Seirsardar and the southern face of the Vaerael (the mountain range at the northern tip of the island).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 81,
+          "match": "large",
+          "excerpt": "…ll of the sizable settlements in Nimbral are ports, though few of them are large enough to even be towns, to mainland eyes. These settlements climb steep,…"
+        }
+      ]
+    },
+    {
+      "original": "hostile",
+      "translation": "враждебный",
+      "context": "отношение НИП D&D 3.5",
+      "notes": "По шкале отношений, согласуется с существом · RU-005, RU-015, PG-020, PG-026",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 162,
+          "match": "hostile",
+          "excerpt": "…> <p>The rare visitor to Nimbral today is a curiosity and does not receive hostile treatment (unless armed and aboard a slaving ship, or engaged in the act o…"
+        }
+      ]
+    },
+    {
+      "original": "Draconic",
+      "translation": "драконий",
+      "context": "язык",
+      "notes": "Гринвуд, на драконьем · RU-007, RU-010, RU-025, RU-028, PG-002, PG-010, PG-018, PG-023, RT-018, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 178,
+          "match": "Draconic",
+          "excerpt": "…yers, family and community lore, ballads, and formal speech.) Most use the Draconic alphabet daily, and many are also familiar with Elven and the Espruar scri…"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024, RL-025, RL-027, RL-029, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 504,
+          "match": "human",
+          "excerpt": "…d, and bearing a rod of white carved bone fashioned with a spread-fingered human hand at either end), he or she can freely roam the island at will and migh…"
+        },
+        {
+          "line": 5,
+          "column": 66,
+          "match": "humans",
+          "excerpt": "<p>Nine out of ten Nimbrese today are dark-haired, fair-skinned humans (apt to be slender and tall of build, sometimes with blue-tinged skin arou…"
+        }
+      ]
+    },
+    {
+      "original": "open/close",
+      "translation": "открыть/закрыть",
+      "context": "заклинание D&D 3.5",
+      "notes": "По двум действиям, не склоняется · RU-008, RU-028, PG-005, PG-007, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, RT-018, RL-020",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 977,
+          "match": "open",
+          "excerpt": "…ingly, Nimbrese have no word for \"Wood\" or \"Forest,\" because, despite some open meadows and cleared farmlands, they regard all of Nimbral as a place of tr…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 353,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "knight",
+      "translation": "рыцарь",
+      "context": "белая фигура W и фигура в местной игре",
+      "notes": "По описанию миниатюры и врезке, м., в обычных шахматах конь · RU-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 345,
+          "match": "knights",
+          "excerpt": "…illaging the Summer Land). So long as that visitor obeys any glass-armored knights he or she sees, or any herald of the realm (any person flying without a st…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 478,
+          "match": "dragon",
+          "excerpt": "…ar with extensive local lore (events down the years, including shipwrecks, dragon arrivals and slayings, births and deaths of important citizens as well as…"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 571,
+          "match": "will",
+          "excerpt": "…ingered human hand at either end), he or she can freely roam the island at will and might well observe some of facts and specifics that follow. </p>"
+        },
+        {
+          "line": 7,
+          "column": 374,
+          "match": "will",
+          "excerpt": "…hildrens' ditties such as \"Oh, if you go down to the sea today/The merfolk will call: come away/Heed not their pleas if you would stay/Alive, alive-o!\" to…"
+        }
+      ]
+    },
+    {
+      "original": "Halruaan",
+      "translation": "халруаанский язык",
+      "context": "язык Халруаа",
+      "notes": "По названию страны в проекте, м. · RU-015, RU-024, RT-018, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 35,
+          "match": "Halruaan",
+          "excerpt": "<p>All Nimbrese speak Common and Halruaan. (The former is used in daily speech, and the latter in prayers, family an…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 329,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "merfolk",
+      "translation": "морской народ",
+      "context": "изображения морских жителей",
+      "notes": "Forging the Realms, м. · RU-020, RT-012, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 366,
+          "match": "merfolk",
+          "excerpt": "…simple childrens' ditties such as \"Oh, if you go down to the sea today/The merfolk will call: come away/Heed not their pleas if you would stay/Alive, alive-o…"
+        }
+      ]
+    },
+    {
+      "original": "Table",
+      "translation": "стол",
+      "context": "круг на плане Мастера",
+      "notes": "По легенде, м. · RU-019, RU-024, RU-028, RL-008",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 2,
+          "match": "table",
+          "excerpt": "<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\"> <tr…"
+        },
+        {
+          "line": 14,
+          "column": 16,
+          "match": "table",
+          "excerpt": "</td> </tr> </table>"
+        }
+      ]
+    },
+    {
+      "original": "roll of years",
+      "translation": "Перечень лет",
+      "context": "названия годов",
+      "notes": "По calendar-of-harptos, м. · RU-024, RT-008, RT-013, RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 360,
+          "match": "Roll of Years",
+          "excerpt": "…ear-blinding fogs), and summers long and gentle. They embrace the standard Roll of Years, and many Nimbrese are familiar with extensive local lore (events down the…"
+        }
+      ]
+    },
+    {
+      "original": "Fog",
+      "translation": "туман",
+      "context": "План комнаты 24 и легенда, D&D 3.5",
+      "notes": "По обозначениям на плане Мастера · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 298,
+          "match": "fogs",
+          "excerpt": "…wed by another month or so of warming weather accompanied by near-blinding fogs), and summers long and gentle. They embrace the standard Roll of Years, an…"
+        }
+      ]
+    },
+    {
+      "original": "cold",
+      "translation": "холод",
+      "context": "B, Ауриовос, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-014, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, BK-021, BK-023, BK-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 197,
+          "match": "cold",
+          "excerpt": "…y blow gently over it, make winters a short, mild month (Hammer) of rains, cold mists, and mud (followed by another month or so of warming weather accompa…"
+        }
+      ]
+    },
+    {
+      "original": "range",
+      "translation": "дистанция",
+      "context": "дальность взрыва иртака",
+      "notes": "По описанию способности, ж. · RU-028, PG-015",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 554,
+          "match": "range",
+          "excerpt": "…arr, which is the largest and highest peak of the Seirsardar. This central range of mountains provides a rampart for the island against the occasional \"Gre…"
+        },
+        {
+          "line": 9,
+          "column": 408,
+          "match": "range",
+          "excerpt": "…side of the Seirsardar and the southern face of the Vaerael (the mountain range at the northern tip of the island).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Face",
+      "translation": "занимаемая площадь",
+      "context": "две стороны занимаемого пространства в 3.0",
+      "notes": "По размерности, ж., площади · PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 374,
+          "match": "face",
+          "excerpt": "…s, in particular along the eastern side of the Seirsardar and the southern face of the Vaerael (the mountain range at the northern tip of the island).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Port",
+      "translation": "Порт",
+      "context": "район в два яруса",
+      "notes": "По функции, м., Порта · PG-002",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 51,
+          "match": "ports",
+          "excerpt": "<p>All of the sizable settlements in Nimbral are ports, though few of them are large enough to even be towns, to mainland eyes. T…"
+        }
+      ]
+    },
+    {
+      "original": "at will",
+      "translation": "по желанию",
+      "context": "частота применения",
+      "notes": "По Гринвуду, без лимита применений · PG-002, PG-005, PG-011, PG-012, PG-014, PG-015, PG-019, PG-022, BK-021, RL-030",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 568,
+          "match": "at will",
+          "excerpt": "…d-fingered human hand at either end), he or she can freely roam the island at will and might well observe some of facts and specifics that follow. </p>"
+        }
+      ]
+    },
+    {
+      "original": "familiar",
+      "translation": "фамильяр",
+      "context": "магический спутник волшебника",
+      "notes": "По D&D, м., фамильяра · PG-003, PG-022, PG-024, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 397,
+          "match": "familiar",
+          "excerpt": "…and gentle. They embrace the standard Roll of Years, and many Nimbrese are familiar with extensive local lore (events down the years, including shipwrecks, dr…"
+        },
+        {
+          "line": 7,
+          "column": 221,
+          "match": "familiar",
+          "excerpt": "…nd formal speech.) Most use the Draconic alphabet daily, and many are also familiar with Elven and the Espruar script. Song, rhyming tales (from simple childr…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 11,
+          "match": "About the Author",
+          "excerpt": "<p><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "web",
+      "translation": "паутина",
+      "context": "заклинание",
+      "notes": "По эффекту, ж. · PG-003, PG-015, PG-017, PG-019, PG-025, PG-029, BK-023",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 236,
+          "match": "web",
+          "excerpt": "…nsignposted labyrinth of dirt lanes that crisscrosses the realm in a great web). High meadows exist only on the rising slopes of the maerns, in particula…"
+        }
+      ]
+    },
+    {
+      "original": "haste",
+      "translation": "ускорение",
+      "context": "заклинание",
+      "notes": "По эффекту, ср. · PG-003, PG-010, PG-011, PG-012, PG-015, PG-017, PG-019, PG-025, RT-018, RL-020",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 698,
+          "match": "haste",
+          "excerpt": "…the Sea Haven, though many prefer to listen and speak little, writing when haste is unnecessary and strong emotions or principles latter. (For example, lov…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 67,
+          "match": "Realms",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "prayer",
+      "translation": "молитва",
+      "context": "заклинание",
+      "notes": "По форме обращения к богу, ж., молитвы · PG-005, PG-016, PG-022",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 100,
+          "match": "prayers",
+          "excerpt": "…ommon and Halruaan. (The former is used in daily speech, and the latter in prayers, family and community lore, ballads, and formal speech.) Most use the Drac…"
+        }
+      ]
+    },
+    {
+      "original": "half-elf",
+      "translation": "полуэльф",
+      "context": "народ Фарсуна",
+      "notes": "По Гринвуду, м., полуэльфа · PG-009, PG-020, PG-021, PG-025, RT-009, RT-011, BK-021, BK-032, RL-027, RL-031",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 239,
+          "match": "half-elf",
+          "excerpt": "…nd throats from traces of moon elf blood), with the tenth Nimbrese being a half-elf of obvious moon elven descent. No social stigma is attached in the Summer…"
+        }
+      ]
+    },
+    {
+      "original": "Shade",
+      "translation": "Город Теней",
+      "context": "столица шейдов",
+      "notes": "По Гринвуду и City of Shade в PG-006, м., Города Теней, также сокращение названия державы · PG-011, PG-015, PG-023, RL-028",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 116,
+          "match": "shade",
+          "excerpt": "…well-watered land of lush forests. Knee-deep ferns, sun-dappled blue-green shade, damp air, and fireflies by night are the elements that come to the minds…"
+        }
+      ]
+    },
+    {
+      "original": "Cold",
+      "translation": "холод",
+      "context": "подтип пришельца",
+      "notes": "По резистентности джинна, м., холода · PG-011",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 197,
+          "match": "cold",
+          "excerpt": "…y blow gently over it, make winters a short, mild month (Hammer) of rains, cold mists, and mud (followed by another month or so of warming weather accompa…"
+        }
+      ]
+    },
+    {
+      "original": "range",
+      "translation": "дальность",
+      "context": "зона действия темнозрения",
+      "notes": "По контексту, ж., дальности, отдельно от дистанции заклинания · PG-014, PG-016, PG-017, PG-019, PG-020, PG-021, RT-021",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 554,
+          "match": "range",
+          "excerpt": "…arr, which is the largest and highest peak of the Seirsardar. This central range of mountains provides a rampart for the island against the occasional \"Gre…"
+        },
+        {
+          "line": 9,
+          "column": 408,
+          "match": "range",
+          "excerpt": "…side of the Seirsardar and the southern face of the Vaerael (the mountain range at the northern tip of the island).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Death",
+      "translation": "Смерть",
+      "context": "домен клерика",
+      "notes": "По домену, ж., Смерти · PG-015, PG-019",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 519,
+          "match": "deaths",
+          "excerpt": "…the years, including shipwrecks, dragon arrivals and slayings, births and deaths of important citizens as well as their own kin, and so on).</p>"
+        }
+      ]
+    },
+    {
+      "original": "emotion",
+      "translation": "эмоция",
+      "context": "заклинание в параметрах персонажа",
+      "notes": "По названию и действию, ж., эмоции · PG-019, PG-022",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 730,
+          "match": "emotions",
+          "excerpt": "…r to listen and speak little, writing when haste is unnecessary and strong emotions or principles latter. (For example, love letters and notes to state positi…"
+        }
+      ]
+    },
+    {
+      "original": "knights",
+      "translation": "рыцарь",
+      "context": "рыцари, включая служителей Хельма и героя книги Рорала",
+      "notes": "По контексту, м., рыцаря. Отдельно от шахмат · PG-022, PG-025, BK-003, BK-011, BK-014, BK-017, BK-019, BK-021, BK-027, BK-032, RL-011, RL-013, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 345,
+          "match": "knights",
+          "excerpt": "…illaging the Summer Land). So long as that visitor obeys any glass-armored knights he or she sees, or any herald of the realm (any person flying without a st…"
+        }
+      ]
+    },
+    {
+      "original": "rock",
+      "translation": "камень",
+      "context": "фамильяр и игра слов",
+      "notes": "По контексту и созвучию rock с roc в оригинале, м., камня · PG-022",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 753,
+          "match": "rock",
+          "excerpt": "…est of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or…"
+        },
+        {
+          "line": 8,
+          "column": 787,
+          "match": "rocks",
+          "excerpt": "…ntain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where…"
+        },
+        {
+          "line": 8,
+          "column": 856,
+          "match": "rocks",
+          "excerpt": "…shore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where shellfish many be found). Interestingly, Nimbrese have no word for \"…"
+        }
+      ]
+    },
+    {
+      "original": "elven",
+      "translation": "эльфийский",
+      "context": "дом и древние королевства",
+      "notes": "От эльф, прил., не язык · PG-023, PG-024, PG-027, PG-030, RT-004, RT-012, RT-015, RT-017, BK-004, BK-021, RL-015, RL-016, RL-018",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 264,
+          "match": "elven",
+          "excerpt": "…moon elf blood), with the tenth Nimbrese being a half-elf of obvious moon elven descent. No social stigma is attached in the Summer Land to being one or t…"
+        },
+        {
+          "line": 7,
+          "column": 235,
+          "match": "Elven",
+          "excerpt": "…ch.) Most use the Draconic alphabet daily, and many are also familiar with Elven and the Espruar script. Song, rhyming tales (from simple childrens' dittie…"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 300,
+          "match": "long",
+          "excerpt": "…ngaged in the act of slaving or raiding and pillaging the Summer Land). So long as that visitor obeys any glass-armored knights he or she sees, or any her…"
+        },
+        {
+          "line": 6,
+          "column": 317,
+          "match": "long",
+          "excerpt": "…h or so of warming weather accompanied by near-blinding fogs), and summers long and gentle. They embrace the standard Roll of Years, and many Nimbrese are…"
+        },
+        {
+          "line": 7,
+          "column": 454,
+          "match": "long",
+          "excerpt": "…call: come away/Heed not their pleas if you would stay/Alive, alive-o!\" to long, intricate narrative ballads), and romantic tales of true love, sacrifice,…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 174,
+          "match": "up",
+          "excerpt": "…en be towns, to mainland eyes. These settlements climb steep, rocky slopes up from the sea in a series of terraced lanes that link a dock front strip of…"
+        },
+        {
+          "line": 13,
+          "column": 372,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 440,
+          "match": "down",
+          "excerpt": "…of Years, and many Nimbrese are familiar with extensive local lore (events down the years, including shipwrecks, dragon arrivals and slayings, births and…"
+        },
+        {
+          "line": 7,
+          "column": 340,
+          "match": "down",
+          "excerpt": "…Song, rhyming tales (from simple childrens' ditties such as \"Oh, if you go down to the sea today/The merfolk will call: come away/Heed not their pleas if…"
+        },
+        {
+          "line": 8,
+          "column": 439,
+          "match": "down",
+          "excerpt": "…marr. This river is navigable from its mouth to the cascades that bring it down from the high slopes of Maern Prestarr, which is the largest and highest p…"
+        }
+      ]
+    },
+    {
+      "original": "Link",
+      "translation": "связь",
+      "context": "способность спутника",
+      "notes": "По связи с хозяйкой, ж., связи · PG-029",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 225,
+          "match": "link",
+          "excerpt": "…imb steep, rocky slopes up from the sea in a series of terraced lanes that link a dock front strip of warehouses and fishing-net frames with a few shops a…"
+        }
+      ]
+    },
+    {
+      "original": "You",
+      "translation": "вы",
+      "context": "цель заклинания",
+      "notes": "По обращению к заклинателю, местоимение · PG-029",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 333,
+          "match": "you",
+          "excerpt": "…cript. Song, rhyming tales (from simple childrens' ditties such as \"Oh, if you go down to the sea today/The merfolk will call: come away/Heed not their p…"
+        },
+        {
+          "line": 7,
+          "column": 419,
+          "match": "you",
+          "excerpt": "…to the sea today/The merfolk will call: come away/Heed not their pleas if you would stay/Alive, alive-o!\" to long, intricate narrative ballads), and rom…"
+        }
+      ]
+    },
+    {
+      "original": "rod",
+      "translation": "жезл",
+      "context": "магический предмет бэйнлара",
+      "notes": "По Craft Rod, м., жезла · PG-030, RT-015, RT-018, BK-024, BK-030",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 446,
+          "match": "rod",
+          "excerpt": "…any herald of the realm (any person flying without a steed, and bearing a rod of white carved bone fashioned with a spread-fingered human hand at either…"
+        }
+      ]
+    },
+    {
+      "original": "the Eye",
+      "translation": "Око",
+      "context": "отдел Железного Трона",
+      "notes": "По образу частей тела, ср., Ока · RT-002",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 68,
+          "match": "the Eye",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "the West",
+      "translation": "Запад",
+      "context": "запад Фаэруна",
+      "notes": "По разделу о достопримечательностях, м., Запада · RT-013",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 673,
+          "match": "the west",
+          "excerpt": "…e island against the occasional \"Great Waves\" that sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is roc…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 97,
+          "match": "Ed Greenwood",
+          "excerpt": "…<b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 13,
+          "column": 8,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "net",
+      "translation": "сетка",
+      "context": "для груза на сфере",
+      "notes": "По функции, ж., сетки · RT-017",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 275,
+          "match": "net",
+          "excerpt": "…s of terraced lanes that link a dock front strip of warehouses and fishing-net frames with a few shops and a scattering of garden-bedecked homes.</p>"
+        }
+      ]
+    },
+    {
+      "original": "death",
+      "translation": "смерть",
+      "context": "предмет изучения ордена",
+      "notes": "По контексту, ж., смерти, отдельно от домена · RT-020, BK-007, BK-008, BK-010, BK-014, BK-015, BK-016, BK-018, RL-017",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 519,
+          "match": "deaths",
+          "excerpt": "…the years, including shipwrecks, dragon arrivals and slayings, births and deaths of important citizens as well as their own kin, and so on).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 97,
+          "match": "Ed",
+          "excerpt": "…<b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 13,
+          "column": 8,
+          "match": "Ed",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 100,
+          "match": "Greenwood",
+          "excerpt": "…The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 13,
+          "column": 11,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "settlements",
+      "translation": "поселения",
+      "context": "поле описания владений",
+      "notes": "По содержанию списка, мн., поселений · RU-019, RU-026, RU-027, PG-005, PG-013, PG-019, PG-023, PG-024, PG-027, RT-012, RT-017, RT-019, BK-001, BK-002, BK-006, BK-007, BK-008, BK-013, BK-015, BK-020, BK-022, BK-027, BK-030, BK-031, BK-032, RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 24,
+          "match": "settlements",
+          "excerpt": "<p>All of the sizable settlements in Nimbral are ports, though few of them are large enough to even be towns…"
+        },
+        {
+          "line": 10,
+          "column": 136,
+          "match": "settlements",
+          "excerpt": "…ugh few of them are large enough to even be towns, to mainland eyes. These settlements climb steep, rocky slopes up from the sea in a series of terraced lanes th…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <…"
+        },
+        {
+          "line": 13,
+          "column": 262,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 13,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 13,
+          "column": 295,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "hostile",
+      "translation": "враждебный",
+      "context": "потенциальный враг правителей",
+      "notes": "По смыслу, прил., шкала отношения НИП не указана · PG-002, PG-023, BK-002, BK-024, BK-030, RL-025, RL-029",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 162,
+          "match": "hostile",
+          "excerpt": "…> <p>The rare visitor to Nimbral today is a curiosity and does not receive hostile treatment (unless armed and aboard a slaving ship, or engaged in the act o…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Moderate",
+      "translation": "сносное качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам отдельно · BK-010, BK-011, BK-012, BK-013, BK-015, BK-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 53,
+          "match": "fair",
+          "excerpt": "<p>Nine out of ten Nimbrese today are dark-haired, fair-skinned humans (apt to be slender and tall of build, sometimes with blue-t…"
+        }
+      ]
+    },
+    {
+      "original": "Fair",
+      "translation": "сносное качество",
+      "context": "оценка заведения",
+      "notes": "Промежуточная оценка, ср., качества · BK-010, BK-011, BK-012, BK-013, BK-015, BK-019, BK-021, BK-022, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 53,
+          "match": "fair",
+          "excerpt": "<p>Nine out of ten Nimbrese today are dark-haired, fair-skinned humans (apt to be slender and tall of build, sometimes with blue-t…"
+        }
+      ]
+    },
+    {
+      "original": "Well, he’s taken in his last chuteful",
+      "translation": "«Ну вот, принял он свой последний жёлоб»",
+      "context": "поговорка о последней порции",
+      "notes": "По последней порции при погрузке, устойчивая фраза · BK-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 586,
+          "match": "well",
+          "excerpt": "…and at either end), he or she can freely roam the island at will and might well observe some of facts and specifics that follow. </p>"
+        },
+        {
+          "line": 6,
+          "column": 551,
+          "match": "well",
+          "excerpt": "…, dragon arrivals and slayings, births and deaths of important citizens as well as their own kin, and so on).</p>"
+        },
+        {
+          "line": 8,
+          "column": 41,
+          "match": "well",
+          "excerpt": "<p>Nimbral itself is a gently-rolling, well-watered land of lush forests. Knee-deep ferns, sun-dappled blue-green shad…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Cheap",
+      "translation": "сносное качество, низкие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам BK-007 и BK-010 · BK-011, BK-019, BK-021, BK-022, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 53,
+          "match": "fair",
+          "excerpt": "<p>Nine out of ten Nimbrese today are dark-haired, fair-skinned humans (apt to be slender and tall of build, sometimes with blue-t…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Expensive",
+      "translation": "сносное качество, высокие цены",
+      "context": "оценка таверны",
+      "notes": "По шкале BK-010 · BK-013",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 53,
+          "match": "fair",
+          "excerpt": "<p>Nine out of ten Nimbrese today are dark-haired, fair-skinned humans (apt to be slender and tall of build, sometimes with blue-t…"
+        }
+      ]
+    },
+    {
+      "original": "Halruaan",
+      "translation": "халруаанец",
+      "context": "уроженец Халруаа",
+      "notes": "По «Легендарным персонажам Королевств», м., халруаанца, отдельно от языка · BK-015, BK-023",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 35,
+          "match": "Halruaan",
+          "excerpt": "<p>All Nimbrese speak Common and Halruaan. (The former is used in daily speech, and the latter in prayers, family an…"
+        }
+      ]
+    },
+    {
+      "original": "Halruaan",
+      "translation": "халруаанский",
+      "context": "прилагательное от Халруаа",
+      "notes": "По названию страны в словаре, прил., отдельно от языка и жителя · BK-015",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 35,
+          "match": "Halruaan",
+          "excerpt": "<p>All Nimbrese speak Common and Halruaan. (The former is used in daily speech, and the latter in prayers, family an…"
+        }
+      ]
+    },
+    {
+      "original": "warehouses",
+      "translation": "склад",
+      "context": "недвижимость Тарналара",
+      "notes": "По Гринвуду, м., склада · PG-001, PG-003, PG-019, PG-030, BK-015, BK-016, RL-004, RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 252,
+          "match": "warehouses",
+          "excerpt": "…from the sea in a series of terraced lanes that link a dock front strip of warehouses and fishing-net frames with a few shops and a scattering of garden-bedecke…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbral",
+      "translation": "Нимбрал",
+      "context": "островное государство",
+      "notes": "По «Утраченным преданиям» 31 и 37, м., Нимбрала · BK-017, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 26,
+          "match": "Nimbral",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 38,
+          "match": "Nimbral",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 4,
+          "column": 112,
+          "match": "Nimbral",
+          "excerpt": "…lpadding=\"0\" cellspacing=\"0\" width=\"590\"> <tr> <td> <p>The rare visitor to Nimbral today is a curiosity and does not receive hostile treatment (unless armed…"
+        },
+        {
+          "line": 6,
+          "column": 5,
+          "match": "Nimbral",
+          "excerpt": "<p>Nimbral uses the Calendar of Harptos, though the latitude of the island, plus the…"
+        },
+        {
+          "line": 8,
+          "column": 5,
+          "match": "Nimbral",
+          "excerpt": "<p>Nimbral itself is a gently-rolling, well-watered land of lush forests. Knee-deep f…"
+        },
+        {
+          "line": 8,
+          "column": 319,
+          "match": "Nimbral",
+          "excerpt": "…the Flying Hunt. One never strays far from small brooks and ponds when in Nimbral, though it has only one river: the Ormarr. This river is navigable from it…"
+        },
+        {
+          "line": 8,
+          "column": 685,
+          "match": "Nimbral",
+          "excerpt": "…inst the occasional \"Great Waves\" that sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually…"
+        },
+        {
+          "line": 8,
+          "column": 1032,
+          "match": "Nimbral",
+          "excerpt": "…cause, despite some open meadows and cleared farmlands, they regard all of Nimbral as a place of trees.</p>"
+        },
+        {
+          "line": 9,
+          "column": 25,
+          "match": "Nimbral",
+          "excerpt": "<p>The visitor roaming Nimbral can see trees, trees, and more trees. Marshes are few and so are farms (wh…"
+        },
+        {
+          "line": 10,
+          "column": 39,
+          "match": "Nimbral",
+          "excerpt": "<p>All of the sizable settlements in Nimbral are ports, though few of them are large enough to even be towns, to mainla…"
+        },
+        {
+          "line": 11,
+          "column": 80,
+          "match": "Nimbral",
+          "excerpt": "…<i>In the next article, find out more about what visitors can see while in Nimbral.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "fishing boats",
+      "translation": "рыбацкая лодка",
+      "context": "небольшая лодка без палубы",
+      "notes": "По применению, ж., лодки · BK-020, RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 815,
+          "match": "fishing boats",
+          "excerpt": "…d \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where shellfish many be found). Interesti…"
+        }
+      ]
+    },
+    {
+      "original": "ballads",
+      "translation": "баллада",
+      "context": "песни о городе",
+      "notes": "По Гринвуду, ж., баллады · PG-011, BK-006, BK-011, BK-019, BK-021, BK-027, BK-031, BK-032, RL-016, RL-028, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 136,
+          "match": "ballads",
+          "excerpt": "…sed in daily speech, and the latter in prayers, family and community lore, ballads, and formal speech.) Most use the Draconic alphabet daily, and many are al…"
+        },
+        {
+          "line": 7,
+          "column": 480,
+          "match": "ballads",
+          "excerpt": "…heir pleas if you would stay/Alive, alive-o!\" to long, intricate narrative ballads), and romantic tales of true love, sacrifice, and loyalty are favorites of…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <…"
+        },
+        {
+          "line": 13,
+          "column": 262,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 13,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 13,
+          "column": 295,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "II: The Real Tempestra, Part Two",
+      "translation": "II. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок второй части",
+      "notes": "По шапке и title, в RL-005 Part Two повторено, заголовок не склоняется · RL-004",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "III: The Real Tempestra, Part Two",
+      "translation": "III. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок третьей части",
+      "notes": "В title Part Three, в шапке III и Part Two как в RL-004, не склоняется · RL-005",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 478,
+          "match": "dragon",
+          "excerpt": "…ar with extensive local lore (events down the years, including shipwrecks, dragon arrivals and slayings, births and deaths of important citizens as well as…"
+        }
+      ]
+    },
+    {
+      "original": "IV: Know Thy Sources, Part Two",
+      "translation": "IV. Знай свои источники, часть 2",
+      "context": "подзаголовок четвёртой части",
+      "notes": "Продолжение прогулки из RL-009, ч. 2 · RL-010",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part Two",
+      "translation": "Малые печатни Вотердипа, часть 2",
+      "context": "заглавие второй части",
+      "notes": "По RL-011, мн., печатен · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "III: Titles of Note, Part Two",
+      "translation": "III. Примечательные книжки, часть 2",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По подзаголовку RL-012, мн., книжек · RL-013",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part Two",
+      "translation": "Рассветное Древо, часть 2",
+      "context": "о Тасаре и его мечте",
+      "notes": "По RL-015, ср., Рассветного Древа · RL-016",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part Two",
+      "translation": "Новый возлюбленный Алустриэль, часть 2",
+      "context": "второй выпуск о Ларлейке",
+      "notes": "По шапке и нумерации, м., нового возлюбленного · RL-020",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "moon",
+      "translation": "луна",
+      "context": "светило в названии и легендах Сильверимуна",
+      "notes": "По FTR-021, ж., луны · RL-023, RL-024, RL-025, RL-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 190,
+          "match": "moon",
+          "excerpt": "…times with blue-tinged skin around their cheeks and throats from traces of moon elf blood), with the tenth Nimbrese being a half-elf of obvious moon elven…"
+        },
+        {
+          "line": 5,
+          "column": 259,
+          "match": "moon",
+          "excerpt": "…es of moon elf blood), with the tenth Nimbrese being a half-elf of obvious moon elven descent. No social stigma is attached in the Summer Land to being on…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part Two",
+      "translation": "Лунные двери Сильверимуна, часть 2",
+      "context": "вторая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "farm",
+      "translation": "ферма",
+      "context": "хозяйство Шторм",
+      "notes": "По ed-greenwood-elminsters-mysterious-drow-apprentice, ж., фермы · RL-026, RL-029, RL-031",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 98,
+          "match": "farms",
+          "excerpt": "…g Nimbral can see trees, trees, and more trees. Marshes are few and so are farms (which tend to be individual clearings strung along the unsignposted labyr…"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part Two",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 2",
+      "context": "название второй части цикла",
+      "notes": "По заглавию HTML и первой части, мн., Тихих дней · RL-027",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "used",
+      "translation": "те, кем воспользовались",
+      "context": "о людях, которым полагается ответная помощь",
+      "notes": "По ироническим кавычкам автора, передано глаголом · RL-027",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 60,
+          "match": "used",
+          "excerpt": "<p>All Nimbrese speak Common and Halruaan. (The former is used in daily speech, and the latter in prayers, family and community lore, bal…"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part One",
+      "translation": "Островное государство Нимбрал, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию, описанию island realm и названию в BK-017, ср., Островного государства Нимбрал · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Realm of Nimbral",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Realm of Nimbral",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral",
+      "translation": "Островное государство Нимбрал",
+      "context": "название цикла",
+      "notes": "По описанию island realm в тексте и общей статье Nimbral, ср., Островного государства Нимбрал · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Realm of Nimbral",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Realm of Nimbral",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Flying Hunt",
+      "translation": "Летучая Охота",
+      "context": "рыцари Нимбрала верхом на пегасах",
+      "notes": "По заглавным буквам и полётам, ж., Летучей Охоты · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 249,
+          "match": "Flying Hunt",
+          "excerpt": "…hat come to the minds of most folk when asked to describe the Realm of the Flying Hunt. One never strays far from small brooks and ponds when in Nimbral, though…"
+        }
+      ]
+    },
+    {
+      "original": "glass-armored knights",
+      "translation": "рыцари в стеклянных доспехах",
+      "context": "всадники Летучей Охоты",
+      "notes": "По материалу доспехов, мн., рыцарей · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 331,
+          "match": "glass-armored knights",
+          "excerpt": "…raiding and pillaging the Summer Land). So long as that visitor obeys any glass-armored knights he or she sees, or any herald of the realm (any person flying without a st…"
+        }
+      ]
+    },
+    {
+      "original": "the Realm of the Flying Hunt",
+      "translation": "Страна Летучей Охоты",
+      "context": "самое известное на материке прозвание Нимбрала",
+      "notes": "По названию рыцарей, ж., Страны Летучей Охоты · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 232,
+          "match": "the Realm of the Flying Hunt",
+          "excerpt": "…re the elements that come to the minds of most folk when asked to describe the Realm of the Flying Hunt. One never strays far from small brooks and ponds when in Nimbral, though…"
+        }
+      ]
+    },
+    {
+      "original": "the Sea Haven",
+      "translation": "Морское Пристанище",
+      "context": "второе прозвание Нимбрала",
+      "notes": "По убежищу для моряков, ср., Морского Пристанища · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 623,
+          "match": "the Sea Haven",
+          "excerpt": "…e favorites of most Nimbrese. One rarely finds an unlettered inhabitant of the Sea Haven, though many prefer to listen and speak little, writing when haste is unne…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbrese",
+      "translation": "нимбральцы",
+      "context": "народ Нимбрала, также прилагательное нимбральский",
+      "notes": "По Нимбралу, нимбральским чародеям в «Утраченных преданиях» 31 и разграничению в № 6, мн., нимбральцев · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 21,
+          "match": "Nimbrese",
+          "excerpt": "<p>Nine out of ten Nimbrese today are dark-haired, fair-skinned humans (apt to be slender and tall of…"
+        },
+        {
+          "line": 5,
+          "column": 222,
+          "match": "Nimbrese",
+          "excerpt": "…nd their cheeks and throats from traces of moon elf blood), with the tenth Nimbrese being a half-elf of obvious moon elven descent. No social stigma is attach…"
+        },
+        {
+          "line": 5,
+          "column": 354,
+          "match": "Nimbrese",
+          "excerpt": "…No social stigma is attached in the Summer Land to being one or the other. Nimbrese refer to themselves as \"the Folk of Summer\" and their land as either (very…"
+        },
+        {
+          "line": 6,
+          "column": 384,
+          "match": "Nimbrese",
+          "excerpt": "…summers long and gentle. They embrace the standard Roll of Years, and many Nimbrese are familiar with extensive local lore (events down the years, including s…"
+        },
+        {
+          "line": 7,
+          "column": 9,
+          "match": "Nimbrese",
+          "excerpt": "<p>All Nimbrese speak Common and Halruaan. (The former is used in daily speech, and the la…"
+        },
+        {
+          "line": 7,
+          "column": 568,
+          "match": "Nimbrese",
+          "excerpt": "…romantic tales of true love, sacrifice, and loyalty are favorites of most Nimbrese. One rarely finds an unlettered inhabitant of the Sea Haven, though many p…"
+        },
+        {
+          "line": 8,
+          "column": 909,
+          "match": "Nimbrese",
+          "excerpt": "…he sea-lashed coastal rocks where shellfish many be found). Interestingly, Nimbrese have no word for \"Wood\" or \"Forest,\" because, despite some open meadows an…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbran",
+      "translation": "нимбранский",
+      "context": "о занятиях, учёбе, верованиях и обычаях островитян",
+      "notes": "По авторскому разграничению, прил., нимбранского, отдельно от нимбрийских изделий · RL-030, RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 722,
+          "match": "Nimbran",
+          "excerpt": "…t sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endang…"
+        },
+        {
+          "line": 8,
+          "column": 807,
+          "match": "Nimbran",
+          "excerpt": "…ming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where shellfish many be fou…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbran",
+      "translation": "нимбран",
+      "context": "название островитянина по роду занятий",
+      "notes": "По авторскому примеру с рыцарем, м., нимбрана, ж. нимбранка, отдельно от прилагательного · RL-030",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 722,
+          "match": "Nimbran",
+          "excerpt": "…t sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endang…"
+        },
+        {
+          "line": 8,
+          "column": 807,
+          "match": "Nimbran",
+          "excerpt": "…ming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where shellfish many be fou…"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part Two",
+      "translation": "Островное государство Нимбрал, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По HTML и заглавию первой части, ср., Островного государства Нимбрал · RL-031",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Realm of Nimbral",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Realm of Nimbral",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 1,
+          "column": 35,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Realm of Nimbral, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 47,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "What the Eye First Sees",
+      "translation": "Что первым бросается в глаза",
+      "context": "подзаголовок второй части",
+      "notes": "По анонсу первой части и подзаголовку третьей, оборот с глаголом · RL-031",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 63,
+          "match": "What the Eye First Sees",
+          "excerpt": "<p><b>Realmslore</b> <b>The Realm of Nimbral, Part Two</b> <b>What the Eye First Sees</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "slaving ship",
+      "translation": "невольничий корабль",
+      "context": "судно работорговцев",
+      "notes": "По назначению, м., корабля · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 207,
+          "match": "slaving ship",
+          "excerpt": "…uriosity and does not receive hostile treatment (unless armed and aboard a slaving ship, or engaged in the act of slaving or raiding and pillaging the Summer Land…"
+        }
+      ]
+    },
+    {
+      "original": "slaving",
+      "translation": "захват рабов",
+      "context": "причина враждебного приёма",
+      "notes": "По упоминанию нападений и набегов за рабами в первой части, м., захвата · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 207,
+          "match": "slaving",
+          "excerpt": "…uriosity and does not receive hostile treatment (unless armed and aboard a slaving ship, or engaged in the act of slaving or raiding and pillaging the Summer…"
+        },
+        {
+          "line": 4,
+          "column": 246,
+          "match": "slaving",
+          "excerpt": "…reatment (unless armed and aboard a slaving ship, or engaged in the act of slaving or raiding and pillaging the Summer Land). So long as that visitor obeys a…"
+        }
+      ]
+    },
+    {
+      "original": "the Summer Land",
+      "translation": "Страна Лета",
+      "context": "обычное название Нимбрала у жителей",
+      "notes": "По переводу названий острова в первой части, ж., Страны Лета · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 279,
+          "match": "the Summer Land",
+          "excerpt": "…a slaving ship, or engaged in the act of slaving or raiding and pillaging the Summer Land). So long as that visitor obeys any glass-armored knights he or she sees,…"
+        },
+        {
+          "line": 5,
+          "column": 311,
+          "match": "the Summer Land",
+          "excerpt": "…a half-elf of obvious moon elven descent. No social stigma is attached in the Summer Land to being one or the other. Nimbrese refer to themselves as \"the Folk of Su…"
+        },
+        {
+          "line": 5,
+          "column": 509,
+          "match": "the Summer Land",
+          "excerpt": "…ery formally or poetically) \"the Land of the Summer Seas\" or, more often, \"the Summer Land.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "herald",
+      "translation": "герольд",
+      "context": "представитель власти Нимбрала",
+      "notes": "По Гринвуду и дальнейшим частям, м., герольда, отдельно от герольдов Алустриэль · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 376,
+          "match": "herald",
+          "excerpt": "…ong as that visitor obeys any glass-armored knights he or she sees, or any herald of the realm (any person flying without a steed, and bearing a rod of whit…"
+        }
+      ]
+    },
+    {
+      "original": "herald of the realm",
+      "translation": "герольд государства",
+      "context": "представитель власти на острове",
+      "notes": "По функции и заглавию, м., герольда государства · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 376,
+          "match": "herald of the realm",
+          "excerpt": "…ong as that visitor obeys any glass-armored knights he or she sees, or any herald of the realm (any person flying without a steed, and bearing a rod of white carved bone…"
+        }
+      ]
+    },
+    {
+      "original": "steed",
+      "translation": "скакун",
+      "context": "верховое животное рыцаря",
+      "notes": "По описанию полёта герольда, м., скакуна · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 425,
+          "match": "steed",
+          "excerpt": "…ts he or she sees, or any herald of the realm (any person flying without a steed, and bearing a rod of white carved bone fashioned with a spread-fingered h…"
+        }
+      ]
+    },
+    {
+      "original": "rod",
+      "translation": "жезл",
+      "context": "знак власти герольда",
+      "notes": "По форме и назначению, м., жезла, отдельно от магического предмета бэйнлара · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 446,
+          "match": "rod",
+          "excerpt": "…any herald of the realm (any person flying without a steed, and bearing a rod of white carved bone fashioned with a spread-fingered human hand at either…"
+        }
+      ]
+    },
+    {
+      "original": "rod of white carved bone",
+      "translation": "резной жезл из белой кости",
+      "context": "отличительный знак герольда",
+      "notes": "По материалу, м., жезла · RL-031",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 446,
+          "match": "rod of white carved bone",
+          "excerpt": "…any herald of the realm (any person flying without a steed, and bearing a rod of white carved bone fashioned with a spread-fingered human hand at either end), he or she can…"
+        }
+      ]
+    },
+    {
+      "original": "the Folk of Summer",
+      "translation": "народ Лета",
+      "context": "самоназвание нимбральцев",
+      "notes": "По смыслу и общему ряду местных названий, м., народа Лета · RL-031",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 387,
+          "match": "the Folk of Summer",
+          "excerpt": "…he Summer Land to being one or the other. Nimbrese refer to themselves as \"the Folk of Summer\" and their land as either (very formally or poetically) \"the Land of the S…"
+        }
+      ]
+    },
+    {
+      "original": "the Land of the Summer Seas",
+      "translation": "Страна Летних Морей",
+      "context": "торжественное или поэтическое название Нимбрала",
+      "notes": "По названию морей в образном имени страны, ж., Страны Летних Морей · RL-031",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 463,
+          "match": "the Land of the Summer Seas",
+          "excerpt": "…he Folk of Summer\" and their land as either (very formally or poetically) \"the Land of the Summer Seas\" or, more often, \"the Summer Land.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "Calendar of Harptos",
+      "translation": "календарь Харптоса",
+      "context": "календарь, принятый на Нимбрале",
+      "notes": "По calendar-of-harptos и Гринвуду, м., календаря Харптоса · RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 22,
+          "match": "Calendar of Harptos",
+          "excerpt": "<p>Nimbral uses the Calendar of Harptos, though the latitude of the island, plus the cooling sea breezes that cust…"
+        }
+      ]
+    },
+    {
+      "original": "Harptos",
+      "translation": "Харптос",
+      "context": "имя в названии календаря",
+      "notes": "По calendar-of-harptos, м., Харптоса · RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 34,
+          "match": "Harptos",
+          "excerpt": "<p>Nimbral uses the Calendar of Harptos, though the latitude of the island, plus the cooling sea breezes that cust…"
+        }
+      ]
+    },
+    {
+      "original": "Hammer",
+      "translation": "Хаммер",
+      "context": "зимний месяц",
+      "notes": "По Гринвуду и dwarven-priesthood, м., Хаммера · RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 179,
+          "match": "Hammer",
+          "excerpt": "…es that customarily blow gently over it, make winters a short, mild month (Hammer) of rains, cold mists, and mud (followed by another month or so of warming…"
+        }
+      ]
+    },
+    {
+      "original": "local lore",
+      "translation": "местные предания",
+      "context": "память о событиях разных лет",
+      "notes": "По перечислению местных событий, мн., преданий · RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 421,
+          "match": "local lore",
+          "excerpt": "…the standard Roll of Years, and many Nimbrese are familiar with extensive local lore (events down the years, including shipwrecks, dragon arrivals and slayings…"
+        }
+      ]
+    },
+    {
+      "original": "shipwrecks",
+      "translation": "кораблекрушения",
+      "context": "события из преданий",
+      "notes": "По морской тематике, мн., кораблекрушений · RL-031",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 466,
+          "match": "shipwrecks",
+          "excerpt": "…e are familiar with extensive local lore (events down the years, including shipwrecks, dragon arrivals and slayings, births and deaths of important citizens as…"
+        }
+      ]
+    },
+    {
+      "original": "Draconic alphabet",
+      "translation": "драконий алфавит",
+      "context": "обычное письмо нимбральцев",
+      "notes": "По Draconic и способу записи, м., алфавита · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 178,
+          "match": "Draconic alphabet",
+          "excerpt": "…yers, family and community lore, ballads, and formal speech.) Most use the Draconic alphabet daily, and many are also familiar with Elven and the Espruar script. Song,…"
+        }
+      ]
+    },
+    {
+      "original": "Espruar",
+      "translation": "Эспруар",
+      "context": "эльфийская письменность",
+      "notes": "По статье о человеческих языках и алфавитах Фаэруна, м., Эспруара · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 249,
+          "match": "Espruar",
+          "excerpt": "…the Draconic alphabet daily, and many are also familiar with Elven and the Espruar script. Song, rhyming tales (from simple childrens' ditties such as \"Oh, i…"
+        }
+      ]
+    },
+    {
+      "original": "Espruar script",
+      "translation": "алфавит Эспруар",
+      "context": "второе письмо многих островитян",
+      "notes": "По chelovecheskie-yazyki-alfavity-i-frazy-zabytyh-korolevstv, м., алфавита Эспруар · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 249,
+          "match": "Espruar script",
+          "excerpt": "…the Draconic alphabet daily, and many are also familiar with Elven and the Espruar script. Song, rhyming tales (from simple childrens' ditties such as \"Oh, if you g…"
+        }
+      ]
+    },
+    {
+      "original": "rhyming tales",
+      "translation": "стихотворные сказания",
+      "context": "любимый жанр нимбральцев",
+      "notes": "По ритму и рифме, мн., сказаний · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 271,
+          "match": "rhyming tales",
+          "excerpt": "…daily, and many are also familiar with Elven and the Espruar script. Song, rhyming tales (from simple childrens' ditties such as \"Oh, if you go down to the sea tod…"
+        }
+      ]
+    },
+    {
+      "original": "childrens' ditties",
+      "translation": "детские песенки",
+      "context": "малые формы народной поэзии",
+      "notes": "По примеру автора, мн., песенок · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 298,
+          "match": "childrens' ditties",
+          "excerpt": "…miliar with Elven and the Espruar script. Song, rhyming tales (from simple childrens' ditties such as \"Oh, if you go down to the sea today/The merfolk will call: come a…"
+        }
+      ]
+    },
+    {
+      "original": "narrative ballads",
+      "translation": "сюжетные баллады",
+      "context": "длинные повествования в стихах",
+      "notes": "По жанру, мн., баллад · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 470,
+          "match": "narrative ballads",
+          "excerpt": "…Heed not their pleas if you would stay/Alive, alive-o!\" to long, intricate narrative ballads), and romantic tales of true love, sacrifice, and loyalty are favorites of…"
+        }
+      ]
+    },
+    {
+      "original": "love letters",
+      "translation": "любовные письма",
+      "context": "обычай нимбральцев",
+      "notes": "По назначению и примерам, мн., писем · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 775,
+          "match": "love letters",
+          "excerpt": "…ste is unnecessary and strong emotions or principles latter. (For example, love letters and notes to state positions in disputes are common.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "ferns",
+      "translation": "папоротники",
+      "context": "растения в лесах Нимбрала",
+      "notes": "По названию, мн., папоротников · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 86,
+          "match": "ferns",
+          "excerpt": "…l itself is a gently-rolling, well-watered land of lush forests. Knee-deep ferns, sun-dappled blue-green shade, damp air, and fireflies by night are the el…"
+        }
+      ]
+    },
+    {
+      "original": "fireflies",
+      "translation": "светлячки",
+      "context": "насекомые ночного леса",
+      "notes": "По названию, мн., светлячков · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 137,
+          "match": "fireflies",
+          "excerpt": "…lush forests. Knee-deep ferns, sun-dappled blue-green shade, damp air, and fireflies by night are the elements that come to the minds of most folk when asked t…"
+        }
+      ]
+    },
+    {
+      "original": "the Ormarr",
+      "translation": "Ормарр",
+      "context": "единственная река на Нимбрале",
+      "notes": "По звучанию с удвоенной р, ж., реки Ормарр · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 358,
+          "match": "the Ormarr",
+          "excerpt": "…from small brooks and ponds when in Nimbral, though it has only one river: the Ormarr. This river is navigable from its mouth to the cascades that bring it down…"
+        }
+      ]
+    },
+    {
+      "original": "Maern Prestarr",
+      "translation": "Маэрн Престарр",
+      "context": "самая высокая вершина Сейрсардара",
+      "notes": "По написанию с аэ и удвоенной р, м., Маэрна Престарра · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 468,
+          "match": "Maern Prestarr",
+          "excerpt": "…from its mouth to the cascades that bring it down from the high slopes of Maern Prestarr, which is the largest and highest peak of the Seirsardar. This central ran…"
+        }
+      ]
+    },
+    {
+      "original": "Prestarr",
+      "translation": "Престарр",
+      "context": "собственное имя горы",
+      "notes": "По полному названию, м., Престарра · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 474,
+          "match": "Prestarr",
+          "excerpt": "…its mouth to the cascades that bring it down from the high slopes of Maern Prestarr, which is the largest and highest peak of the Seirsardar. This central ran…"
+        }
+      ]
+    },
+    {
+      "original": "the Seirsardar",
+      "translation": "Сейрсардар",
+      "context": "центральный хребет острова",
+      "notes": "По звучанию с ей, м., Сейрсардара · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 525,
+          "match": "the Seirsardar",
+          "excerpt": "…he high slopes of Maern Prestarr, which is the largest and highest peak of the Seirsardar. This central range of mountains provides a rampart for the island against…"
+        },
+        {
+          "line": 9,
+          "column": 342,
+          "match": "the Seirsardar",
+          "excerpt": "…n the rising slopes of the maerns, in particular along the eastern side of the Seirsardar and the southern face of the Vaerael (the mountain range at the northern t…"
+        }
+      ]
+    },
+    {
+      "original": "Great Waves",
+      "translation": "Великие Волны",
+      "context": "редкие волны к западу от Нимбрала",
+      "notes": "По выделенному местному названию, мн., Великих Волн · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 631,
+          "match": "Great Waves",
+          "excerpt": "…nge of mountains provides a rampart for the island against the occasional \"Great Waves\" that sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain…"
+        }
+      ]
+    },
+    {
+      "original": "Maern",
+      "translation": "маэрн",
+      "context": "гора в нимбранских названиях",
+      "notes": "По звучанию с аэ, м., маэрна, в начале имени с прописной · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 468,
+          "match": "Maern",
+          "excerpt": "…from its mouth to the cascades that bring it down from the high slopes of Maern Prestarr, which is the largest and highest peak of the Seirsardar. This ce…"
+        },
+        {
+          "line": 8,
+          "column": 695,
+          "match": "Maern",
+          "excerpt": "…ccasional \"Great Waves\" that sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied…"
+        },
+        {
+          "line": 9,
+          "column": 294,
+          "match": "maerns",
+          "excerpt": "…realm in a great web). High meadows exist only on the rising slopes of the maerns, in particular along the eastern side of the Seirsardar and the southern f…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbran naming",
+      "translation": "нимбранские названия",
+      "context": "местные названия и их образование",
+      "notes": "По правилам учёных в первой части, мн., названий · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 722,
+          "match": "Nimbran naming",
+          "excerpt": "…t sweep across the sea to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimb…"
+        }
+      ]
+    },
+    {
+      "original": "Thorl",
+      "translation": "торл",
+      "context": "скала в нимбранских названиях",
+      "notes": "По звучанию с т на месте th, м., торла · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 743,
+          "match": "Thorl",
+          "excerpt": "…a to the west of Nimbral. \"Maern\" means \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing…"
+        }
+      ]
+    },
+    {
+      "original": "offshore rocks",
+      "translation": "скалы в море",
+      "context": "опасность для лодок",
+      "notes": "По расположению, мн., скал · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 778,
+          "match": "offshore rocks",
+          "excerpt": "…eans \"mountain\" in Nimbran naming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbran fishing boats",
+      "translation": "нимбранские рыбацкие лодки",
+      "context": "лодки вблизи острова",
+      "notes": "Сохранено авторское Nimbran вопреки общему правилу о Nimbrian для изделий, мн., лодок · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 807,
+          "match": "Nimbran fishing boats",
+          "excerpt": "…ming, and \"Thorl\" is rock (usually applied to offshore rocks that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where shellfish many be found). Interesti…"
+        }
+      ]
+    },
+    {
+      "original": "shellfish",
+      "translation": "моллюски",
+      "context": "обитатели прибрежных скал",
+      "notes": "По месту сбора, мн., моллюсков · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 868,
+          "match": "shellfish",
+          "excerpt": "…that endanger Nimbran fishing boats, or the sea-lashed coastal rocks where shellfish many be found). Interestingly, Nimbrese have no word for \"Wood\" or \"Forest…"
+        }
+      ]
+    },
+    {
+      "original": "Wood",
+      "translation": "роща",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По различению меньшего и большего массива деревьев, ж., рощи · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 936,
+          "match": "Wood",
+          "excerpt": "…where shellfish many be found). Interestingly, Nimbrese have no word for \"Wood\" or \"Forest,\" because, despite some open meadows and cleared farmlands, th…"
+        }
+      ]
+    },
+    {
+      "original": "Forest",
+      "translation": "лес",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По противопоставлению Wood и Forest, м., леса · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 67,
+          "match": "forests",
+          "excerpt": "<p>Nimbral itself is a gently-rolling, well-watered land of lush forests. Knee-deep ferns, sun-dappled blue-green shade, damp air, and fireflies by…"
+        },
+        {
+          "line": 8,
+          "column": 946,
+          "match": "Forest",
+          "excerpt": "…llfish many be found). Interestingly, Nimbrese have no word for \"Wood\" or \"Forest,\" because, despite some open meadows and cleared farmlands, they regard al…"
+        }
+      ]
+    },
+    {
+      "original": "marshes",
+      "translation": "болота",
+      "context": "редкие на острове угодья",
+      "notes": "По рельефу, мн., болот · RL-031",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 71,
+          "match": "Marshes",
+          "excerpt": "<p>The visitor roaming Nimbral can see trees, trees, and more trees. Marshes are few and so are farms (which tend to be individual clearings strung alo…"
+        }
+      ]
+    },
+    {
+      "original": "dirt lanes",
+      "translation": "просёлочные дороги",
+      "context": "сеть дорог без указателей",
+      "notes": "По виду дорог, мн., дорог · RL-031",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 186,
+          "match": "dirt lanes",
+          "excerpt": "…tend to be individual clearings strung along the unsignposted labyrinth of dirt lanes that crisscrosses the realm in a great web). High meadows exist only on th…"
+        }
+      ]
+    },
+    {
+      "original": "high meadows",
+      "translation": "горные луга",
+      "context": "луга на склонах маэрнов",
+      "notes": "По расположению, мн., лугов · RL-031",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 242,
+          "match": "High meadows",
+          "excerpt": "…osted labyrinth of dirt lanes that crisscrosses the realm in a great web). High meadows exist only on the rising slopes of the maerns, in particular along the eas…"
+        }
+      ]
+    },
+    {
+      "original": "the Vaerael",
+      "translation": "Ваэраэль",
+      "context": "хребет на северной оконечности острова",
+      "notes": "По звучанию и передаче сочетания ae через аэ, м., Ваэраэля · RL-031",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 382,
+          "match": "the Vaerael",
+          "excerpt": "…rticular along the eastern side of the Seirsardar and the southern face of the Vaerael (the mountain range at the northern tip of the island).</p>"
+        }
+      ]
+    },
+    {
+      "original": "ports",
+      "translation": "порты",
+      "context": "все сколько-нибудь крупные поселения Нимбрала",
+      "notes": "По функции, мн., портов, отдельно от района Порт · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 51,
+          "match": "ports",
+          "excerpt": "<p>All of the sizable settlements in Nimbral are ports, though few of them are large enough to even be towns, to mainland eyes. T…"
+        }
+      ]
+    },
+    {
+      "original": "towns",
+      "translation": "городки",
+      "context": "размер поселений на взгляд жителей материка",
+      "notes": "По сравнению с масштабами материка, мн., городков, отдельно от категории поселений · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 105,
+          "match": "towns",
+          "excerpt": "…ments in Nimbral are ports, though few of them are large enough to even be towns, to mainland eyes. These settlements climb steep, rocky slopes up from the…"
+        }
+      ]
+    },
+    {
+      "original": "terraced lanes",
+      "translation": "улочки, идущие террасами",
+      "context": "улицы портов на склонах",
+      "notes": "По устройству рельефа, мн., улочек · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 205,
+          "match": "terraced lanes",
+          "excerpt": "…These settlements climb steep, rocky slopes up from the sea in a series of terraced lanes that link a dock front strip of warehouses and fishing-net frames with a f…"
+        }
+      ]
+    },
+    {
+      "original": "fishing-net frames",
+      "translation": "рамы для рыболовных сетей",
+      "context": "оснастка у причалов",
+      "notes": "По назначению, мн., рам · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 267,
+          "match": "fishing-net frames",
+          "excerpt": "…a series of terraced lanes that link a dock front strip of warehouses and fishing-net frames with a few shops and a scattering of garden-bedecked homes.</p>"
+        }
+      ]
+    },
+    {
+      "original": "shops",
+      "translation": "лавки",
+      "context": "торговые заведения в портах",
+      "notes": "По характеру поселений, мн., лавок · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 297,
+          "match": "shops",
+          "excerpt": "…at link a dock front strip of warehouses and fishing-net frames with a few shops and a scattering of garden-bedecked homes.</p>"
+        }
+      ]
+    }
+  ]
+}
