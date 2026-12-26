@@ -54,16 +54,17 @@ interface Props {
 
 const { post, guide, relatedPosts } = Astro.props;
 
-const { Content, headings } = await post.render();
+const { Content, headings, remarkPluginFrontmatter } = await post.render();
 ---
 
 <ArticleLayout
 	{...post}
+	sharedCover={remarkPluginFrontmatter.sharedCover}
 	{headings}>
 	<AIQA
 		title={post.data.title}
 		author={post.data.author}
-		client:visible
+		client:summary
 	/>
 
 	<div data-article-body data-pagefind-body={isPlaceholder(post.slug) ? undefined : ""}>

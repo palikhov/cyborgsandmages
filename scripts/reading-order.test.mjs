@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
 import { createReadingGuides, lostLore } from "../src/utils/readingOrder.ts";
 import { tagSegment, tagPath } from "../src/utils/tagPath.ts";
+import { pageHref } from "../src/utils/pageHref.ts";
 
 import { createRequire } from "node:module";
 import { posix } from "node:path";
@@ -48,11 +49,11 @@ test("tag links resolve to unique single-segment Astro routes", () => {
 	for (const tag of tags) {
 		const segment = tagSegment(tag);
 		assert.match(segment, /^[^/\\?#%]+$/, tag);
-		assert.equal(decodeURIComponent(tagPath(tag)), "/tags/" + segment);
+		assert.equal(decodeURIComponent(tagPath(tag)), "/tags/" + segment + "/");
 		assert.ok(!routes.has(segment), tag);
 		routes.add(segment);
 	}
-	assert.equal(tagPath("D&D 5e"), "/tags/D%26D%205e");
+	assert.equal(tagPath("D&D 5e"), "/tags/D&D%205e/");
 });
 
 test("series follow published reading order, with reciprocal steps and no loops", () => {
@@ -251,7 +252,9 @@ test("Astro renders accessible navigation and real links for every article", asy
 		resolvePath: async specifier => specifier
 	});
 	assert.deepEqual(diagnostics, []);
-	const js = ts.transpileModule(code, {
+	// The test imports a data URL outside Vite, so resolve the component's runtime alias here.
+	const helper = new URL("../src/utils/pageHref.ts", import.meta.url).href;
+	const js = ts.transpileModule(code.replaceAll("~utils/pageHref", helper), {
 		compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ESNext }
 	}).outputText;
 	const component = (await import("data:text/javascript;base64," + Buffer.from(js).toString("base64"))).default;
@@ -259,15 +262,16 @@ test("Astro renders accessible navigation and real links for every article", asy
 		const guide = guides.get(slug);
 		const html = await container.renderToString(component, { props: { guide, slug } });
 		const { series } = guide;
-		const urls = Array.from(html.matchAll(/href="([^"]+)"/g), m => m[1].replaceAll("&amp;", "&"));
-		assert.ok(!urls.includes("/posts/" + slug), slug);
-		for (const { href } of guide.collections) assert.ok(urls.includes(href), slug + " → " + href);
+		const urls = Array.from(html.matchAll(/href="([^"]+)"/g), m => m[1].replace(/&(?:amp|#38);/g, "&"));
+		assert.ok(!urls.includes("/posts/" + slug + "/"), slug);
+		for (const url of urls) assert.ok(url.split("#")[0].endsWith("/"), url);
+		for (const { href } of guide.collections) assert.ok(urls.includes(pageHref(href)), slug + " → " + href);
 		assert.equal(html.includes("Оглавление"), !!series, slug);
-		if (series?.contents) assert.ok(urls.includes(series.contents), slug);
+		if (series?.contents) assert.ok(urls.includes(pageHref(series.contents)), slug);
 		if (series?.chapters) assert.ok(html.includes("<details") && html.includes('aria-current="step"'), slug);
 		for (const [rel, link] of [["prev", series?.previous], ["next", series?.next]]) {
 			assert.equal(html.includes('rel="' + rel + '"'), !!link, slug);
-			if (link) assert.ok(urls.includes(link.href), slug);
+			if (link) assert.ok(urls.includes(pageHref(link.href)), slug);
 		}
 	}
 });

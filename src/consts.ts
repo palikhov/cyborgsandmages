@@ -17,15 +17,15 @@ export const SITE_NAVIGATION = [
 	},
 	{
 		label: "Статьи",
-		href: "/articles/1"
+		href: "/articles/1/"
 	},
 	{
 		label: "Переводы",
-		href: "/translations/1"
+		href: "/translations/1/"
 	},
 	{
 		label: "Забытые Королевства",
-		href: "/forgotten-realms/1"
+		href: "/forgotten-realms/1/"
 	},
 	{
 		label: "Семь гексов",
@@ -33,7 +33,7 @@ export const SITE_NAVIGATION = [
 	},
 	{
 		label: "Ресурсы",
-		href: "/resources"
+		href: "/resources/"
 	}
 ];
 

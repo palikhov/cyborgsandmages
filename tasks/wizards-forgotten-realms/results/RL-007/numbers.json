@@ -1,0 +1,202 @@
+{
+  "enNumbers": [],
+  "ruNumbers": [
+    "3",
+    "2003"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "Broadcryers of Waterdeep",
+    "I: News for Sale"
+  ],
+  "rubrics": [
+    "I. Новости на продажу"
+  ],
+  "cycle": [
+    {
+      "id": "RL-007",
+      "x": "dnd/rl/20030903a",
+      "name": "Realmslore Broadcryers of Waterdeep I: News for Sale By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part One"
+    },
+    {
+      "id": "RL-008",
+      "x": "dnd/rl/20030917a",
+      "name": "Realmslore Broadcryers of Waterdeep II: Perils and Presses By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Two"
+    },
+    {
+      "id": "RL-009",
+      "x": "dnd/rl/20031001a",
+      "name": "Realmslore Broadcryers of Waterdeep III: Know Thy Sources, Part One By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Three"
+    },
+    {
+      "id": "RL-010",
+      "x": "dnd/rl/20031015a",
+      "name": "Realmslore Broadcryers of Waterdeep IV: Know Thy Sources, Part Two By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Four"
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg"
+  ],
+  "rhDiff": [
+    "- Traditonal",
+    "+ Traditional",
+    "- clientele)",
+    "+ clientèle)"
+  ],
+  "checks": {
+    "2": [
+      "вотердипцам",
+      "на вершине горы Вотердип",
+      "политике",
+      "торговле",
+      "несколько зачитанных",
+      "коротких свитков"
+    ],
+    "3": [
+      "две человеческие ладони",
+      "в три",
+      "керамические",
+      "тридцати",
+      "дюжина",
+      "гильдии",
+      "черепицы",
+      "хозяек",
+      "парней"
+    ],
+    "4": [
+      "с одной стороны",
+      "гроссбухи",
+      "заклинания",
+      "от руки"
+    ],
+    "5": [
+      "человеческого роста",
+      "с обеих сторон",
+      "просохнуть",
+      "растительного происхождения",
+      "в печи",
+      "на растопку",
+      "broadsheets",
+      "Haumbroad",
+      "Скромник"
+    ],
+    "6": [
+      "Высокой дороги",
+      "клюв",
+      "один медяк",
+      "вдвое"
+    ],
+    "7": [
+      "от тридцати до сорока",
+      "Хорта Шаларка",
+      "Акулий Рёв",
+      "Рынке",
+      "Мир слов Берендарра",
+      "к северу от Веймута",
+      "гобелены",
+      "от двух до пяти",
+      "золотого дракона"
+    ],
+    "8": [
+      "три-четыре дня",
+      "экстренные выпуски",
+      "раз в декаду"
+    ],
+    "9": [
+      "печатники",
+      "глашатаями",
+      "маской",
+      "Тайного лорда"
+    ],
+    "10": [
+      "настоящих новостей"
+    ],
+    "11": [
+      "рабство",
+      "сапогах",
+      "самозванец"
+    ],
+    "12": [
+      "нежить",
+      "не отличишь",
+      "в домах увеселений"
+    ]
+  },
+  "quantities": [
+    "two human-handwidths",
+    "three handwidths",
+    "thirty pages",
+    "a dozen",
+    "thrice as broad",
+    "twice that",
+    "thirty to forty",
+    "two to five",
+    "a dragon each",
+    "three or four days",
+    "once-a-tenday"
+  ],
+  "paragraphs": [
+    [
+      2,
+      "Only the most wealthy and powerful Waterdhavi",
+      "Собрать у себя дома целую библиотеку фолианто"
+    ],
+    [
+      3,
+      "Chapbooks are pamphlets about two human-handw",
+      "Книжка — это брошюра шириной примерно в две ч"
+    ],
+    [
+      4,
+      "Traditonal or \"long\" scrolls tend to have wri",
+      "На обычных, или «длинных», свитках пишут, как"
+    ],
+    [
+      5,
+      "\"Short scrolls\" or broadsheets are what we ca",
+      "«Короткие свитки», они же газетные листки, — "
+    ],
+    [
+      6,
+      "Older Waterdhavians remember Haumbroad as a w",
+      "Вотердипцы постарше помнят Хомброуда сморщенн"
+    ],
+    [
+      7,
+      "Haumbroad certainly started something popular",
+      "Положил же Хомброуд начало повальному увлечен"
+    ],
+    [
+      8,
+      "Many Waterdhavians are fans of particular bro",
+      "У многих вотердипцев есть свои любимые листки"
+    ],
+    [
+      9,
+      "Broadsheet vendors are usually young street c",
+      "Газетными листками обычно торгуют уличные реб"
+    ],
+    [
+      10,
+      "Other favorites used in place of \"real news\" ",
+      "Вот ещё пара излюбленных криков, которыми обх"
+    ],
+    [
+      11,
+      "\"Noble lord kidnapped into slavery years ago;",
+      "«Знатного лорда много лет назад похитили и об"
+    ],
+    [
+      12,
+      "\"New undead among us! They don't stink, you c",
+      "«Среди нас новая нежить! Не воняет, от живых "
+    ]
+  ]
+}

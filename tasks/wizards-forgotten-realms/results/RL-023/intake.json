@@ -1,0 +1,35 @@
+{
+  "id": "RL-023",
+  "slug": "realmslore-moon-doors-of-silverymoon-part-1",
+  "hashes": {
+    "draft": "c10f7479c9098eebb1127d810fdb136a34c42564678effe31fee2a2e1b534625",
+    "snapshot": "ee70a6913879c8d157b27703491e8f53642e55cd9b53a113415da982c60fc589",
+    "glossary": "5c336009d908ba21248cd84cff53e737b4b2b6477b6e9fc6b8c01618177a9237"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "the Market",
+      "proposed": "Рынок",
+      "current": [
+        "Рынок"
+      ]
+    },
+    {
+      "name": "chutes",
+      "proposed": "полосы",
+      "current": [
+        "жёлоб"
+      ]
+    },
+    {
+      "name": "moon door",
+      "proposed": "лунная дверь",
+      "current": [
+        "Лунная дверь"
+      ]
+    }
+  ]
+}

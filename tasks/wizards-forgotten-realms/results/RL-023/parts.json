@@ -1,0 +1,93 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 1.html",
+      "title": "Realmslore: Moon Doors of Silverymoon, Part One",
+      "printId": "dnd/rl/20040407a",
+      "sha256": "09800c1b077afbe858736b41431f766b9924fb9c04f317e63386fee76230978a",
+      "encoding": "windows-1252",
+      "type": "html",
+      "headline": "Realmslore Moon Doors of Silverymoon I: Doors Within Doors By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040407a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040407a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040407a&pf=true",
+      "date": "2004-04-07",
+      "by": "Ed Greenwood",
+      "first": "As humans measure such things, Silverymoon is a surprisingly old city. In its oldest parts (tho",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040407a\">Moon Doors of Silverymoon</a> (2004-04-07)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040407a\">Realmslore: Moon Doors of Silverymoon, Part One</a> (2004-04-07)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690.jpg",
+          "sourceUrl": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+          "sha256": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+          "width": 288,
+          "height": 163,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+          "alt": null,
+          "html": [
+            "288",
+            "163"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-023",
+      "title": "Realmslore: Moon Doors of Silverymoon, Part One",
+      "x": "dnd/rl/20040407a",
+      "date": "2004-04-07",
+      "heading": "Realmslore Moon Doors of Silverymoon I: Doors Within Doors By Ed Greenwood",
+      "start": "As humans measure such things, Silverymoon is a surprisingly old "
+    },
+    {
+      "id": "RL-024",
+      "title": "Realmslore: Moon Doors of Silverymoon, Part Two",
+      "x": "dnd/rl/20040414a",
+      "date": "2004-04-14",
+      "heading": "Realmslore Moon Doors of Silverymoon II: Beyond Yon Little Door By Ed Greenwood",
+      "start": "Some moon doors are no more than clever adornments that permit th"
+    },
+    {
+      "id": "RL-025",
+      "title": "Realmslore: Moon Doors of Silverymoon, Part Four",
+      "x": "dnd/rl/20040512a",
+      "date": "2004-05-12",
+      "heading": "Moon Doors of Silverymoon IV: Haunted Hatches By Ed Greenwood",
+      "start": "Trunstral lives elsewhere in the city, leaving stewardship of his"
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20040407a",
+    "realmslore-moon-doors-of-silverymoon-part-1",
+    "Realmslore: Moon Doors of Silverymoon, Part One",
+    "Moon Doors of Silverymoon",
+    "Realmslore Moon Doors of Silverymoon I: Doors Within Doors By Ed Greenwood",
+    "As humans measure such things, Silverymoon is a surprisingly old city.",
+    "he types of moon doors you can find in Silverymoon in the next installment.",
+    "Предания Королевств. Лунные двери Сильверимуна, часть 1"
+  ],
+  "hits": [],
+  "snapshot": "ee70a6913879c8d157b27703491e8f53642e55cd9b53a113415da982c60fc589",
+  "draft": "c10f7479c9098eebb1127d810fdb136a34c42564678effe31fee2a2e1b534625",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 13,
+    "img": 2,
+    "i": 2,
+    "b": 5
+  },
+  "articleBlocks": 13
+}

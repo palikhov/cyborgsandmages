@@ -1,0 +1,336 @@
+{
+  "PG-010": {
+    "title": "Опасные врата. Порталы Драконьей Лапы",
+    "date": "2002-05-01",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x",
+    "snapshot": "ff97d1112393ab34ab46058896890ad1fc4a4160ffd1a18d5e8cb3b6b8be7833",
+    "images": [
+      {
+        "alt": "Пять красных точек на карте Фаэруна намечают контуры драконьей лапы",
+        "path": "/images/the-dragons-claw-portals-1.jpg",
+        "sha256": "8e068d4b5a2eba8214f8758ec24b74e1f63c1b2c50bed45cc887618e24a62a1f"
+      },
+      {
+        "alt": "Ретильд к востоку от Халруаа и Драконьи Кости далеко на северо-западе",
+        "path": "/images/the-dragons-claw-portals-2.jpg",
+        "sha256": "43905fd1d2bf244d8c1ec10beea45b92de64d99c9ebea5b1e4949c8cdacc1a40"
+      },
+      {
+        "alt": "Дороги Амна от Аткатлы до Эсмелтарана и южнее Малых Зубов",
+        "path": "/images/the-dragons-claw-portals-3.jpg",
+        "sha256": "79bd5b3446f9450c8fee17fdf5bdb8bed82ea6f82488ac83e0f80846011ab335"
+      },
+      {
+        "alt": "Лес Змиев между ручьём Змеиный Хвост и холмами Триэлта",
+        "path": "/images/the-dragons-claw-portals-4.jpg",
+        "sha256": "11e2f9cc59dbe556832c1785a8bbf122179a4e8bbf56d353da542119eaeece0c"
+      },
+      {
+        "alt": "Цитадель Ворона на Драконьем Хребте и река Теш у Зентильской твердыни",
+        "path": "/images/the-dragons-claw-portals-5.jpg",
+        "sha256": "ec589c8f0d897478817229c4ae011e9a33e26d2ba289b6dd323ebc0f10d1bf72"
+      },
+      {
+        "alt": "Горы Драконьей Челюсти между Теском и Агларондом",
+        "path": "/images/the-dragons-claw-portals-6.jpg",
+        "sha256": "8ab6ad8700dd02022201448c82cd61373752d33b545722e474baf879cc653eae"
+      },
+      {
+        "alt": "Валраксаксат, чёрный дракон",
+        "path": "/images/the-dragons-claw-portals-7.jpg",
+        "sha256": "03c0b1b27b214d0a81fe6e25a58fb8ae62e114c7bbab2031e5c1765ff19811f8"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/the-dragons-claw-portals.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/the-dragons-claw-portals",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-001": {
+    "title": "Предания Королевств. Как в Сюзейле ввели и отменили налог на окна, часть 1",
+    "date": "2003-06-11",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030611a",
+    "snapshot": "254a3ca11cc12d542d792b04e567261a4135e7103a048a7ce94d2f26d87e3f57",
+    "images": [
+      {
+        "alt": "Окно с распахнутыми деревянными ставнями",
+        "path": "/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg",
+        "sha256": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-2"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-1.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-1",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-002": {
+    "title": "Предания Королевств. Как в Сюзейле ввели и отменили налог на окна, часть 2",
+    "date": "2003-06-25",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030625a",
+    "snapshot": "e3bb8ab753e0a4449a20bea81a60f2726390cff1f8e03580d5099f7178c0f03b",
+    "images": [
+      {
+        "alt": "Окно с распахнутыми деревянными ставнями",
+        "path": "/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg",
+        "sha256": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-2.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-2",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-003": {
+    "title": "Предания Королевств. Сваха из Сембии, часть 1",
+    "date": "2003-07-09",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030709a",
+    "snapshot": "7b219e96aea9dd6853709c422c6808a8072655a8f8ed1478ea54f3b8c7e59f59",
+    "images": [
+      {
+        "alt": "Два золотых кольца, перевязанные розовой лентой",
+        "path": "/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg",
+        "sha256": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-1.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-1",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-004": {
+    "title": "Предания Королевств. Сваха из Сембии, часть 2",
+    "date": "2003-07-23",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+    "snapshot": "b5d417b310a97c494a96b83c5fa70dae75dec8f847a96caae6eca250b6288ee9",
+    "images": [
+      {
+        "alt": "Два золотых кольца, перевязанные розовой лентой",
+        "path": "/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg",
+        "sha256": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-005": {
+    "title": "Предания Королевств. Сваха из Сембии, часть 3",
+    "date": "2003-08-06",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+    "snapshot": "c0df89e44c048347fd24bec966ccd4d92621f46135b9c497756a2aebf6fa545f",
+    "images": [
+      {
+        "alt": "Два золотых кольца, перевязанные розовой лентой",
+        "path": "/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg",
+        "sha256": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-3.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-3",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-006": {
+    "title": "Предания Королевств. Сваха из Сембии, часть 4",
+    "date": "2003-08-20",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+    "snapshot": "1a261f062399dcc0094ae5236859b4ba50f4a5050889b50626e00f87f79e93a9",
+    "images": [
+      {
+        "alt": "Два золотых кольца, перевязанные розовой лентой",
+        "path": "/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg",
+        "sha256": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-4.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-4",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-007": {
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 1",
+    "date": "2003-09-03",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+    "snapshot": "946bd0d1dd6a8a6e0916ea50d9738fca2082c4ef4206547be29872f08b6b6d09",
+    "images": [
+      {
+        "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск",
+        "path": "/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg",
+        "sha256": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-1.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-1",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-008": {
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 2",
+    "date": "2003-09-17",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+    "snapshot": "053cb61e92d07d84fde5282cebc9e4ce53b77850279986d4c1c6acac4e73338a",
+    "images": [
+      {
+        "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск",
+        "path": "/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg",
+        "sha256": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-2.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-2",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "RL-009": {
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 3",
+    "date": "2003-10-01",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+    "snapshot": "74594b2b2b18290f31e313b901c14a75072b6accdffb5674d3ce66c01bb64a93",
+    "images": [
+      {
+        "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск",
+        "path": "/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg",
+        "sha256": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-3.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-3",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  }
+}

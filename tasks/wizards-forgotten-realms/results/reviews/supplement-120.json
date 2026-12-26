@@ -1,0 +1,2238 @@
+{
+  "group": {
+    "PG-010": {
+      "id": "PG-010",
+      "state": "done",
+      "title": "Опасные врата. Порталы Драконьей Лапы",
+      "originalTitle": "The Dragons’ Claw Portals",
+      "author": "Robert Wiese",
+      "listedDate": "2002-05-01",
+      "date": "2026-12-26T13:33:29+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x",
+          "fr/pg20020529x",
+          "Perilous Gateways - The Dragons' Claw Portals"
+        ],
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020501a",
+          "fr/pg20020501a",
+          "Perilous Gateways - The Dragons' Claw Portals: The Great Swamp Portals"
+        ],
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020508a",
+          "fr/pg20020508a",
+          "Perilous Gateways - The Dragons' Claw Portals: The Small Teeth Portal"
+        ],
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020515a",
+          "fr/pg20020515a",
+          "Perilous Gateways - The Dragons' Claw Portals: The Forest of Wyrms Portal"
+        ],
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020522a",
+          "fr/pg20020522a",
+          "Perilous Gateways - The Dragons' Claw Portals: The Dragonspine Mountains Portal"
+        ],
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529a",
+          "fr/pg20020529a",
+          "Perilous Gateways - The Dragons' Claw Portals: The Dragonjaw Mountains Portal"
+        ],
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/pg20020501b",
+          "fr/pg20020501b",
+          "Perilous Gateways - The Dragons' Claw Portals: Valraxaxath (Black Dragon)"
+        ]
+      ],
+      "local": 7,
+      "checksum": "ff97d1112393ab34ab46058896890ad1fc4a4160ffd1a18d5e8cb3b6b8be7833",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 7
+      },
+      "diag": [],
+      "anchors": [
+        "#порталы-великого-болота",
+        "#портал-в-малых-зубах",
+        "#портал-в-лесу-змиев",
+        "#портал-в-горах-драконьего-хребта",
+        "#портал-в-горах-драконьей-челюсти",
+        "#валраксаксат-чёрный-дракон"
+      ],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169",
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845"
+      ],
+      "count": 3,
+      "files": {
+        "public/images/the-dragons-claw-portals-1.jpg": {
+          "sha": "8e068d4b5a2eba8214f8758ec24b74e1f63c1b2c50bed45cc887618e24a62a1f",
+          "width": 225,
+          "height": 242,
+          "alt": "Пять красных точек на карте Фаэруна намечают контуры драконьей лапы"
+        },
+        "public/images/the-dragons-claw-portals-2.jpg": {
+          "sha": "43905fd1d2bf244d8c1ec10beea45b92de64d99c9ebea5b1e4949c8cdacc1a40",
+          "width": 366,
+          "height": 383,
+          "alt": "Ретильд к востоку от Халруаа и Драконьи Кости далеко на северо-западе"
+        },
+        "public/images/the-dragons-claw-portals-3.jpg": {
+          "sha": "79bd5b3446f9450c8fee17fdf5bdb8bed82ea6f82488ac83e0f80846011ab335",
+          "width": 365,
+          "height": 322,
+          "alt": "Дороги Амна от Аткатлы до Эсмелтарана и южнее Малых Зубов"
+        },
+        "public/images/the-dragons-claw-portals-4.jpg": {
+          "sha": "11e2f9cc59dbe556832c1785a8bbf122179a4e8bbf56d353da542119eaeece0c",
+          "width": 343,
+          "height": 264,
+          "alt": "Лес Змиев между ручьём Змеиный Хвост и холмами Триэлта"
+        },
+        "public/images/the-dragons-claw-portals-5.jpg": {
+          "sha": "ec589c8f0d897478817229c4ae011e9a33e26d2ba289b6dd323ebc0f10d1bf72",
+          "width": 363,
+          "height": 239,
+          "alt": "Цитадель Ворона на Драконьем Хребте и река Теш у Зентильской твердыни"
+        },
+        "public/images/the-dragons-claw-portals-6.jpg": {
+          "sha": "8ab6ad8700dd02022201448c82cd61373752d33b545722e474baf879cc653eae",
+          "width": 361,
+          "height": 280,
+          "alt": "Горы Драконьей Челюсти между Теском и Агларондом"
+        },
+        "public/images/the-dragons-claw-portals-7.jpg": {
+          "sha": "03c0b1b27b214d0a81fe6e25a58fb8ae62e114c7bbab2031e5c1765ff19811f8",
+          "width": 303,
+          "height": 161,
+          "alt": "Валраксаксат, чёрный дракон"
+        }
+      },
+      "terms": 453,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе",
+        "порталы-великого-болота",
+        "как-ввести-порталы-великого-болота-в-кампанию",
+        "портал-в-малых-зубах",
+        "как-ввести-портал-в-малых-зубах-в-кампанию",
+        "портал-в-лесу-змиев",
+        "как-ввести-портал-в-лесу-змиев-в-кампанию",
+        "портал-в-горах-драконьего-хребта",
+        "как-ввести-портал-в-горах-драконьего-хребта-в-кампанию",
+        "портал-в-горах-драконьей-челюсти",
+        "как-ввести-портал-в-горах-драконьей-челюсти-в-кампанию",
+        "валраксаксат-чёрный-дракон"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\PG-010\\after120-recheck.txt",
+      "select": [
+        "Словарь: 562",
+        "Выборки: {'current': 653, 'greenwood-translation': 219, 'forging-the-realms': 194}"
+      ]
+    },
+    "RL-001": {
+      "id": "RL-001",
+      "state": "done",
+      "title": "Предания Королевств. Как в Сюзейле ввели и отменили налог на окна, часть 1",
+      "originalTitle": "The Rise and Fall of the Window Tax",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-06-11",
+      "date": "2026-12-26T13:54:32+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030611a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030611a",
+          "dnd/rl/20030611a",
+          "Realmslore: The Rise and Fall of the Window Tax, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "254a3ca11cc12d542d792b04e567261a4135e7103a048a7ce94d2f26d87e3f57",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-2"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg": {
+          "sha": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d",
+          "width": 187,
+          "height": 165,
+          "alt": "Окно с распахнутыми деревянными ставнями"
+        }
+      },
+      "terms": 60,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-введение-налога-и-доходы-казны"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-001\\after120-recheck.txt",
+      "select": [
+        "Словарь: 124",
+        "Выборки: {'current': 117, 'greenwood-translation': 75, 'forging-the-realms': 54}"
+      ]
+    },
+    "RL-002": {
+      "id": "RL-002",
+      "state": "done",
+      "title": "Предания Королевств. Как в Сюзейле ввели и отменили налог на окна, часть 2",
+      "originalTitle": "The Rise and Fall of the Window Tax",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-06-25",
+      "date": "2026-12-26T14:02:08+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030625a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030625a",
+          "dnd/rl/20030625a",
+          "Realmslore: The Rise and Fall of the Window Tax, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e3bb8ab753e0a4449a20bea81a60f2726390cff1f8e03580d5099f7178c0f03b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg": {
+          "sha": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d",
+          "width": 187,
+          "height": 165,
+          "alt": "Окно с распахнутыми деревянными ставнями"
+        }
+      },
+      "terms": 60,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-споры-и-отмена-налога"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-002\\after120-recheck.txt",
+      "select": [
+        "Словарь: 125",
+        "Выборки: {'current': 122, 'greenwood-translation': 74, 'forging-the-realms': 56}"
+      ]
+    },
+    "RL-003": {
+      "id": "RL-003",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 1",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-07-09",
+      "date": "2026-12-26T15:45:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030709a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030709a",
+          "dnd/rl/20030709a",
+          "Realmslore: The Matchmaker of Sembia, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7b219e96aea9dd6853709c422c6808a8072655a8f8ed1478ea54f3b8c7e59f59",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 38,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-сватовство-за-деньги"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-003\\after120-recheck.txt",
+      "select": [
+        "Словарь: 76",
+        "Выборки: {'current': 76, 'greenwood-translation': 42, 'forging-the-realms': 32}"
+      ]
+    },
+    "RL-004": {
+      "id": "RL-004",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 2",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-07-23",
+      "date": "2026-12-26T15:46:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+          "dnd/rl/20030723a",
+          "Realmslore: The Matchmaker of Sembia, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b5d417b310a97c494a96b83c5fa70dae75dec8f847a96caae6eca250b6288ee9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 49,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-кто-такая-темпестра-на-самом-деле-часть-2"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-004\\after120-recheck.txt",
+      "select": [
+        "Словарь: 98",
+        "Выборки: {'current': 101, 'greenwood-translation': 45, 'forging-the-realms': 32}"
+      ]
+    },
+    "RL-005": {
+      "id": "RL-005",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 3",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-08-06",
+      "date": "2026-12-26T15:46:46+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+          "dnd/rl/20030806a",
+          "Realmslore: The Matchmaker of Sembia, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c0df89e44c048347fd24bec966ccd4d92621f46135b9c497756a2aebf6fa545f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 74,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-кто-такая-темпестра-на-самом-деле-часть-2"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-005\\after120-recheck.txt",
+      "select": [
+        "Словарь: 137",
+        "Выборки: {'current': 132, 'greenwood-translation': 50, 'forging-the-realms': 47}"
+      ]
+    },
+    "RL-006": {
+      "id": "RL-006",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 4",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-08-20",
+      "date": "2026-12-26T15:47:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+          "dnd/rl/20030820a",
+          "Realmslore: The Matchmaker of Sembia, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1a261f062399dcc0094ae5236859b4ba50f4a5050889b50626e00f87f79e93a9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-темпестра-во-всём-блеске"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-006\\after120-recheck.txt",
+      "select": [
+        "Словарь: 126",
+        "Выборки: {'current': 134, 'greenwood-translation': 56, 'forging-the-realms': 33}"
+      ]
+    },
+    "RL-007": {
+      "id": "RL-007",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 1",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-09-03",
+      "date": "2026-12-26T15:47:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+          "dnd/rl/20030903a",
+          "Realmslore: Broadcryers of Waterdeep, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "946bd0d1dd6a8a6e0916ea50d9738fca2082c4ef4206547be29872f08b6b6d09",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 51,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-новости-на-продажу"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-007\\after120-recheck.txt",
+      "select": [
+        "Словарь: 93",
+        "Выборки: {'current': 93, 'greenwood-translation': 40, 'forging-the-realms': 37}"
+      ]
+    },
+    "RL-008": {
+      "id": "RL-008",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 2",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-09-17",
+      "date": "2026-12-26T15:48:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+          "dnd/rl/20030917a",
+          "Realmslore: Broadcryers of Waterdeep, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "053cb61e92d07d84fde5282cebc9e4ce53b77850279986d4c1c6acac4e73338a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 57,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-опасности-и-печатные-станки"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-008\\after120-recheck.txt",
+      "select": [
+        "Словарь: 123",
+        "Выборки: {'current': 109, 'greenwood-translation': 55, 'forging-the-realms': 52}"
+      ]
+    },
+    "RL-009": {
+      "id": "RL-009",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 3",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-10-01",
+      "date": "2026-12-26T15:48:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+          "dnd/rl/20031001a",
+          "Realmslore: Broadcryers of Waterdeep, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "74594b2b2b18290f31e313b901c14a75072b6accdffb5674d3ce66c01bb64a93",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 56,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-знай-свои-источники-часть-1"
+      ],
+      "log": "tasks\\wizards-forgotten-realms\\results\\RL-009\\after120-recheck.txt",
+      "select": [
+        "Словарь: 115",
+        "Выборки: {'current': 115, 'greenwood-translation': 60, 'forging-the-realms': 33}"
+      ]
+    }
+  },
+  "scope": {
+    "RU-001": {
+      "pairs": 127,
+      "package": 123,
+      "files": 10,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "2e723df06a65b3ac0d52bfb69e6a372b74ff5acc25fc8e78250470c9006458f1"
+    },
+    "RU-002": {
+      "pairs": 68,
+      "package": 65,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/&origin=dnd_ru_20050309b"
+      ],
+      "snapshot": "eb55fd72332b42e8f09799ba575785e1c8b36d917caa565c9bbd1f4e2000a2e3"
+    },
+    "RU-003": {
+      "pairs": 97,
+      "package": 92,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/179290000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "06ea8e8b52d3ff01447bb1de67903d23600f4095ff0191b2efd82234e1c69ac9"
+    },
+    "RU-004": {
+      "pairs": 73,
+      "package": 70,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/886610000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "bc549becf3fb73a47a6f0f5cae63870b8992e6ab91c6851eea1fde1315f73431"
+    },
+    "RU-005": {
+      "pairs": 76,
+      "package": 72,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "fb6818b4138977f5e1dfee61a67564bb90274c5e7f0322863df7f86fc6ba389f"
+    },
+    "RU-006": {
+      "pairs": 28,
+      "package": 27,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-room-12-top-three-rooms",
+        "/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well",
+        "/posts/forgotten-realms/undermountain-room-2-down-on-their-luck",
+        "/posts/forgotten-realms/undermountain-room-3-antimagic-room",
+        "/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://boards1.wizards.com/showthread.php?t=417645",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050422b"
+      ],
+      "snapshot": "755c59482c07ae9ff0509cd2a77cd8eaa56ae8f9bb6828ee0d02f9b50a8b2709"
+    },
+    "RU-007": {
+      "pairs": 103,
+      "package": 100,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "bfc09581166dd6ad0072227a8c1fa93830d9d380928966021ffc94ff6438f97c"
+    },
+    "RU-008": {
+      "pairs": 116,
+      "package": 113,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "fcdba52040170a061eaea8f0641ec95dde2b6604bf6276e76213f43d34b5c3a1"
+    },
+    "RU-009": {
+      "pairs": 103,
+      "package": 99,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "snapshot": "e2040d08cc90a98811d782fbd8c5c984403da768977758f6e65816367e1d11f8"
+    },
+    "RU-010": {
+      "pairs": 105,
+      "package": 101,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000"
+      ],
+      "snapshot": "c123c979bf4d91b33410e7c6bc48b8bbaa9e83219c976e769ec5bd827bd66938"
+    },
+    "RU-011": {
+      "pairs": 75,
+      "package": 73,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000"
+      ],
+      "snapshot": "42fa12a058cd16d90d8116e774f3b338206b59950373816f5889f412e7233aeb"
+    },
+    "RU-012": {
+      "pairs": 103,
+      "package": 96,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/fracc/965660000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/886610000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/965820000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000"
+      ],
+      "snapshot": "e0c48278c9bf3a0bbb6de6b2ec5cd470bb39641237d1c8331e921a23521b1c72"
+    },
+    "RU-013": {
+      "pairs": 134,
+      "package": 128,
+      "files": 0,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "fae5def2a9a80c65db9d8098cdfab7effb1ed353ce4e9d2ea01d3f7b8480788c"
+    },
+    "RU-014": {
+      "pairs": 117,
+      "package": 113,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/179210000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/176640000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000"
+      ],
+      "snapshot": "2b1da5f2d474818b2e50b2383cee51815321576e54376c95caffa8d2385b83e1"
+    },
+    "RU-015": {
+      "pairs": 222,
+      "package": 217,
+      "files": 3,
+      "anchors": 3,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-call-to-adventurers-contest",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-call-to-adventurers-contest",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-call-to-adventurers-contest"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/886430000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/177410000",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/dx20020801x",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/881690000"
+      ],
+      "snapshot": "1251ddbe0ddf51ec0d917052580dc75e4ae6335e86ce4a84ec07388d7c5a7eb9"
+    },
+    "RU-016": {
+      "pairs": 86,
+      "package": 84,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000"
+      ],
+      "snapshot": "153e99b46bb116877538307b163ac49549c8e3c5c5eb6a776116d9f8a21c81ab"
+    },
+    "RU-017": {
+      "pairs": 103,
+      "package": 100,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=dnd/mi/20050915a",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000"
+      ],
+      "snapshot": "cecbbb0cfba4a48bdb831019356d12ce7a5ca6dbb110371bf54f5c028827fff7"
+    },
+    "RU-018": {
+      "pairs": 104,
+      "package": 99,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "snapshot": "60ff1f7d04248bed92220fd2d872e243b31538ad0834a0f54cd4fc41c05d135b"
+    },
+    "RU-019": {
+      "pairs": 111,
+      "package": 108,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "snapshot": "b484273c7c7891b4d88f23d5a4cd2b2cd172da4b627400848aa66370b918fb2a"
+    },
+    "RU-020": {
+      "pairs": 111,
+      "package": 108,
+      "files": 0,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "54324dcb6060c8a1d9103b23a6d2ded709027c024cdc84f68ebaa48e380531ba"
+    },
+    "RU-021": {
+      "pairs": 122,
+      "package": 120,
+      "files": 3,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/177580000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000"
+      ],
+      "snapshot": "f28c634acecd8cfc128e847bccb59f970283d929d4a80093808d37a94181f409"
+    },
+    "RU-022": {
+      "pairs": 94,
+      "package": 90,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000"
+      ],
+      "snapshot": "aab75cb60bf097043e32b9bae806c01be2f0c992e69aa2debac9da5fd82374ff"
+    },
+    "RU-023": {
+      "pairs": 79,
+      "package": 76,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "snapshot": "7f53655e6d4b75d946acdd73a7326890ab60f17ebab681122efdb87892bd3d3a"
+    },
+    "RU-024": {
+      "pairs": 165,
+      "package": 160,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000"
+      ],
+      "snapshot": "9f99ea906d82c9b61dee0843884d1f3a35c99aa030c60033b6b0d83f7d837324"
+    },
+    "RU-025": {
+      "pairs": 87,
+      "package": 84,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000"
+      ],
+      "snapshot": "3c3f0eb1a26f5d3e5ee7c0c761e86b2c302aa5ea7c6dcf6d9305680696ca0f3a"
+    },
+    "RU-026": {
+      "pairs": 141,
+      "package": 138,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060125a",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000"
+      ],
+      "snapshot": "ecc5ed756d728bea7846fe6923320647dfbec2ab2a07c508028c3881ec151ef4"
+    },
+    "RU-027": {
+      "pairs": 103,
+      "package": 100,
+      "files": 4,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060301a",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "snapshot": "a06656b52af34939122f0da7eae9b76270adce586764d27a19bdd668138abf31"
+    },
+    "RU-028": {
+      "pairs": 593,
+      "package": 583,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "externalUrls": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060405a",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://www.wizards.com/d20",
+        "http://www.wizards.com/forgottenrealms",
+        "http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+        "http://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip"
+      ],
+      "snapshot": "2cfcd07e3f29d9bbb337f945b284fc83451e6f71d6f25547292fe99454b6508a"
+    },
+    "PG-001": {
+      "pairs": 144,
+      "package": 139,
+      "files": 0,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_RogerM.asp"
+      ],
+      "snapshot": "5815db966ec65ac8a1c3cac50e1183fa93ac6abbc8e7bd5990946f8fd1bb0134"
+    },
+    "PG-002": {
+      "pairs": 423,
+      "package": 411,
+      "files": 6,
+      "anchors": 15,
+      "internalLinks": [],
+      "externalUrls": [
+        "http://archive.wizards.com/catalog/product.asp?wtc11836",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20010223a",
+        "http://archive.wizards.com/dnd/main.asp?x=fr/welcome,3",
+        "http://boards.wizards.com/realms-bin/Ultimate.cgi?action=intro",
+        "https://www.realmshelps.net/monsters/block/Yuan-Ti_Tainted_One*",
+        "https://www.realmshelps.net/deities/domain/Evil",
+        "https://www.realmshelps.net/deities/domain/Scalykind"
+      ],
+      "snapshot": "7f7581fe3fc3bc9d0bf68e0e1afcb5e135586b63a105a640b42182a38c84aad3"
+    },
+    "PG-003": {
+      "pairs": 323,
+      "package": 316,
+      "files": 5,
+      "anchors": 8,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "8c2c175565a92a29b88bd1bf4aeeccd8735f9582e2772d46cbdcbf117a5a1575"
+    },
+    "PG-004": {
+      "pairs": 186,
+      "package": 184,
+      "files": 5,
+      "anchors": 4,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "c55aad14d2048fbc84ba08f1a5eb36c72ed58d3c7e4fb6df89818f8d730f5d90"
+    },
+    "PG-005": {
+      "pairs": 707,
+      "package": 696,
+      "files": 6,
+      "anchors": 23,
+      "internalLinks": [],
+      "externalUrls": [
+        "http://archive.wizards.com/rpga/LG/main.asp?x=lg/welcome",
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+        "https://dungeonsanddragons.ru/modulzip/main.pdf#page=11",
+        "http://archive.wizards.com/catalog/product.asp?wtc11832",
+        "http://archive.wizards.com/catalog/product.asp?wtc11836",
+        "http://archive.wizards.com/catalog/product.asp?wtc11989",
+        "http://archive.wizards.com/catalog/product.asp?WTC11964"
+      ],
+      "snapshot": "11b6c52368953ad589c1526567083f3027e22413266afdd6c8b413fd4c6ed4b1"
+    },
+    "PG-006": {
+      "pairs": 158,
+      "package": 154,
+      "files": 6,
+      "anchors": 4,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "0f426a13b91bc08dc766bbc3342c51ea22eb9f5521bc43e9d3bc6ebfe7779b89"
+    },
+    "PG-007": {
+      "pairs": 335,
+      "package": 325,
+      "files": 8,
+      "anchors": 4,
+      "internalLinks": [],
+      "externalUrls": [
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20020112a"
+      ],
+      "snapshot": "960009c71c3f80b433ca9482ee74adfc65b783439c5e2f032c50b807e64d5a77"
+    },
+    "PG-008": {
+      "pairs": 126,
+      "package": 123,
+      "files": 2,
+      "anchors": 4,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "ba4b20b26afb779bc7969054a559208c4c5b2e628db34e23e040261ed590fcac"
+    },
+    "PG-009": {
+      "pairs": 314,
+      "package": 308,
+      "files": 3,
+      "anchors": 4,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020327045251/http://www.andycollins.net:80/"
+      ],
+      "snapshot": "3ad4dbe10ce91619845cf7ee03dc6d33bd7ff84f75513fee079c114a8c9e1576"
+    },
+    "PG-010": {
+      "pairs": 453,
+      "package": 444,
+      "files": 7,
+      "anchors": 6,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169",
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845"
+      ],
+      "snapshot": "ff97d1112393ab34ab46058896890ad1fc4a4160ffd1a18d5e8cb3b6b8be7833"
+    },
+    "PG-011": {
+      "pairs": 455,
+      "package": 447,
+      "files": 15,
+      "anchors": 21,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20010407054735/http://www.wizards.com:80/dnd/DnD_MW_Archive.asp"
+      ],
+      "snapshot": "d067b74a683e106d05c352b3696647a0229ae32e5fe55d72422222b6f1e48989"
+    },
+    "PG-012": {
+      "pairs": 391,
+      "package": 381,
+      "files": 3,
+      "anchors": 6,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845",
+        "https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "3ac31f5b49ac5cf07f63d1bfdfc87ff1d906a92f353bf943ab95a0ad63a7f45e"
+    },
+    "PG-013": {
+      "pairs": 186,
+      "package": 181,
+      "files": 5,
+      "anchors": 5,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20161101074822/http://archive.wizards.com/default.asp?x=dnd/rp/20020717a"
+      ],
+      "snapshot": "4ad65df0cf607f5b04cd17cd04744e6fea088ae4e6e5c6655202ad649e6ffcb7"
+    },
+    "PG-014": {
+      "pairs": 462,
+      "package": 452,
+      "files": 8,
+      "anchors": 22,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "f7cabec445947534576fad305adac189dece3ce15d31d7e3bfe9036b8668a4ff"
+    },
+    "PG-015": {
+      "pairs": 570,
+      "package": 560,
+      "files": 4,
+      "anchors": 6,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021015140641/http://www.wizards.com:80/catalog/product.asp?wtc11832"
+      ],
+      "snapshot": "becee16a2fca517f71f33f4c21d3e048cc4db15eef4ceaac2a6c0caeb3472a29"
+    },
+    "PG-016": {
+      "pairs": 380,
+      "package": 373,
+      "files": 5,
+      "anchors": 7,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021015140641/http://www.wizards.com:80/catalog/product.asp?wtc11832",
+        "https://web.archive.org/web/20021015112146/http://www.wizards.com:80/catalog/product.asp?88643",
+        "https://web.archive.org/web/20021015121511/http://www.wizards.com:80/catalog/product.asp?88164"
+      ],
+      "snapshot": "889f8da37c7e8d672f8f9cf23ff047f1c5918b4c1202eee65b9c32da9fe78cac"
+    },
+    "PG-017": {
+      "pairs": 473,
+      "package": 465,
+      "files": 5,
+      "anchors": 5,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021201193514/http://www.wizards.com:80/catalog/product.asp?WTC11840",
+        "https://web.archive.org/web/20021201210811/http://www.wizards.com:80/catalog/product.asp?wtc11857"
+      ],
+      "snapshot": "11b37944188b02a7091cda9bd2a3baf4e2e5ae98fb7de7e73732b4aa671c71dd"
+    },
+    "PG-018": {
+      "pairs": 195,
+      "package": 189,
+      "files": 5,
+      "anchors": 5,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "0b7d8c79fb939da60a1e8c283aa46bb3bfe04ebd4f6b90f1a866be839fde82b5"
+    },
+    "PG-019": {
+      "pairs": 621,
+      "package": 614,
+      "files": 2,
+      "anchors": 10,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845"
+      ],
+      "snapshot": "ca58f1e35a1cf5f6d3db1dae858e127b19135f03b2100d8dc091699a1ed5cd75"
+    },
+    "PG-020": {
+      "pairs": 315,
+      "package": 311,
+      "files": 5,
+      "anchors": 5,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "f6a1715600739d3d76e0bd3bf854f289360b28bccd4a86b8be17180b37562989"
+    },
+    "PG-021": {
+      "pairs": 288,
+      "package": 281,
+      "files": 3,
+      "anchors": 6,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+        "https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp"
+      ],
+      "snapshot": "86859bc9a994894e661e258e88879c78d53b3a90992aaf96871ea019ab2a18c1"
+    },
+    "PG-022": {
+      "pairs": 553,
+      "package": 545,
+      "files": 5,
+      "anchors": 5,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021015112146/http://www.wizards.com:80/catalog/product.asp?88643",
+        "https://web.archive.org/web/20030417192803/http://www.wizards.com:80/catalog/product.asp?wtc11989",
+        "https://web.archive.org/web/20021021062341/http://www.wizards.com:80/catalog/product.asp?wtc11964",
+        "https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268"
+      ],
+      "snapshot": "f1afcb91049af7ea735486f9925f7f4a13ebb24a7614b698860a51ed0b602bb9"
+    },
+    "PG-023": {
+      "pairs": 396,
+      "package": 385,
+      "files": 6,
+      "anchors": 5,
+      "internalLinks": [
+        "/posts/forgotten-realms/the-dragons-claw-portals"
+      ],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20031205044425/http://www.wizards.com:80/default.asp?x=products/fracc/885810000"
+      ],
+      "snapshot": "27cf5edaf071a4db50bb6d21e8919e66893e0283ee1b32d1e59803a004681787"
+    },
+    "PG-024": {
+      "pairs": 405,
+      "package": 395,
+      "files": 7,
+      "anchors": 6,
+      "internalLinks": [
+        "/posts/forgotten-realms/portals-of-anauroch#создание-подвижных-порталов-создание-предметов"
+      ],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "4bab9b81fcd554f16a736ae4d133c46d65bbba6e4e14b9f92346aad5dc848470"
+    },
+    "PG-025": {
+      "pairs": 451,
+      "package": 444,
+      "files": 5,
+      "anchors": 8,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "9f9b51f9c6c2ac89fd696232bfe669bcac16653ebb589595ccbdc8fb754e06d8"
+    },
+    "PG-026": {
+      "pairs": 331,
+      "package": 319,
+      "files": 5,
+      "anchors": 5,
+      "internalLinks": [
+        "/posts/forgotten-realms/portals-of-the-written-word#великие-руны"
+      ],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "74b0eef95cb71009f95668d6aa43859cc353fc13efdef9c67c2db95758b0f04e"
+    },
+    "PG-027": {
+      "pairs": 308,
+      "package": 303,
+      "files": 1,
+      "anchors": 8,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "33e835a3a770af5a7caf0b45fa30e5a1a59b2636fe5e488ef5d8771b73c80d88"
+    },
+    "PG-028": {
+      "pairs": 178,
+      "package": 174,
+      "files": 4,
+      "anchors": 6,
+      "internalLinks": [
+        "/posts/forgotten-realms/portals-of-anauroch#похищение-портала"
+      ],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "ea0cb5ba44a7b5bf46193b498d149055cb3eab97fadbab5fd06e38041ccb388e"
+    },
+    "PG-029": {
+      "pairs": 437,
+      "package": 428,
+      "files": 1,
+      "anchors": 8,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "9f115267660f5d353af42e9ce6c54348f4288adf2a2e3757f56d15aa5b80550d"
+    },
+    "PG-030": {
+      "pairs": 394,
+      "package": 382,
+      "files": 7,
+      "anchors": 5,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "dd0d752b9833abddcd4bd5a3413f1244b597b5a19caf56b5eb6100f044b19a66"
+    },
+    "RT-001": {
+      "pairs": 79,
+      "package": 76,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "bbf404d33e8857837b2563c20fc3f61735de30ade3242d35de359aa3744651a4"
+    },
+    "RT-002": {
+      "pairs": 81,
+      "package": 78,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "5bf01c0346b9ef4d928a79c02d0b4d22ef11b409b2afd8e8266579928756ad1d"
+    },
+    "RT-003": {
+      "pairs": 110,
+      "package": 107,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "77d3cf9e89a922bd3a0a77c8074c89b53cd6baa6cd36446956c7ef15885a1b92"
+    },
+    "RT-004": {
+      "pairs": 131,
+      "package": 130,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "14e39c5e7a1bf2385a767bec7e86efcfe65c8cd7c4f6fc105615b80851b56956"
+    },
+    "RT-005": {
+      "pairs": 106,
+      "package": 105,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "8ea38f4a53c23fa43831698548b7ec54e0b4e5dec46a25053a833d06dc991d4c"
+    },
+    "RT-006": {
+      "pairs": 103,
+      "package": 97,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "d7c453cbe323188edb7f51539ddc83769b98b66e43cadf4d089f2650a14a921f"
+    },
+    "RT-007": {
+      "pairs": 101,
+      "package": 100,
+      "files": 3,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "4270c070876e20d6b13f44f19acd81ba0290579f753dab0db86a82114c05252e"
+    },
+    "RT-008": {
+      "pairs": 87,
+      "package": 87,
+      "files": 3,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "b9f5af94cc36ef552d3198bbbd013e37ab5f6781c43457bb1bcebbb8f427fdb5"
+    },
+    "RT-009": {
+      "pairs": 156,
+      "package": 155,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "snapshot": "4365cf8242ab10a6df182d90017c8d55cbb5ab8abd7f883e6418627cc347a195"
+    },
+    "RT-010": {
+      "pairs": 124,
+      "package": 121,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "f5f22bf0133f62e2c284e068986205579dfd0d2e3f8934e0e67ec2d77dd03b09"
+    },
+    "RT-011": {
+      "pairs": 159,
+      "package": 158,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "b91e5201605216cc80733ae2ebd57f796e936c5d9931f05378235be6a1ce047e"
+    },
+    "RT-012": {
+      "pairs": 135,
+      "package": 130,
+      "files": 3,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "dea3c0ff1fead90125bf067db6e71af64aeefdbaf707e4011e25937c9766947e"
+    },
+    "RT-013": {
+      "pairs": 137,
+      "package": 133,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "fb05fc123e306c4a5b0ff82746197cd1e4d1b2de0ae9227226fdf75093f3b91c"
+    },
+    "RT-014": {
+      "pairs": 123,
+      "package": 118,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "46d0f12e8693aca77ffdc263498121d7d31904abb0c71a5e7ffe5a3bdf2a133f"
+    },
+    "RT-015": {
+      "pairs": 99,
+      "package": 98,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "01a4fe9c6aae2c94582396adb375b01e30cd84b996957fd0a30c7a9a080df752"
+    },
+    "RT-016": {
+      "pairs": 127,
+      "package": 125,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "9f6398a7af8fcf997bb305f71651aee431516865c0fbede555e95e6c7cd0ec3b"
+    },
+    "RT-017": {
+      "pairs": 165,
+      "package": 160,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "f4c86ab63499ab911e86022d1a34435d546b57c5c018e593adeafed35f10de18"
+    },
+    "RT-018": {
+      "pairs": 340,
+      "package": 333,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "7989c7fa1781e9e7e76de1044032daf4345bf5cd6fb9d4d7be18af3b4914487d"
+    },
+    "RT-019": {
+      "pairs": 131,
+      "package": 129,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "75397c6ebd9e623e5c0909c8c9cfadb5016da874e6dbf8e633040be33d51fa04"
+    },
+    "RT-020": {
+      "pairs": 90,
+      "package": 90,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "snapshot": "30f1869c8446f2c869cb53d3635f1a779ec29d90cc54c69dfc15fcf7abcaf6e6"
+    },
+    "RT-021": {
+      "pairs": 237,
+      "package": 231,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+        "https://web.archive.org/web/20030421231844/http://www.wizards.com:80/default.asp?x=books/fr/conflict"
+      ],
+      "snapshot": "f442c8a04664169c0e68661d46c65e41a171da314f87f564b613cfae4b9d4253"
+    },
+    "BK-001": {
+      "pairs": 225,
+      "package": 224,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "snapshot": "262afc6c8b76450e9a355d36c973362ae0cb9678a9c2e60a734d254677d176c3"
+    },
+    "BK-002": {
+      "pairs": 118,
+      "package": 116,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "snapshot": "028aecdafdf1c2ad8ae2ed02839fa6450e5022ee9072f0da863cb2cf6120fb32"
+    },
+    "BK-003": {
+      "pairs": 102,
+      "package": 102,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "snapshot": "dc850b25478053aa5c51e31ace826aab378bee3bc059e8880843b3305cb529ae"
+    },
+    "BK-004": {
+      "pairs": 42,
+      "package": 42,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "0e0bd380cec9f073500fabca22bf27cd9ee547796cd390a2dab0fd77dfefe97f"
+    },
+    "BK-005": {
+      "pairs": 69,
+      "package": 68,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "e4c75ddcf3a43989e8a993ac819e9f32ef3ee763b6ca85834f86819f0c84761f"
+    },
+    "BK-006": {
+      "pairs": 125,
+      "package": 124,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "a3a67890f18351222dfee92bff020a51757815bde006abc4075587c29e7e1447"
+    },
+    "BK-007": {
+      "pairs": 130,
+      "package": 128,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "e251bc7ea8b892c42c30df3662147f069ac0f469c032665a703d506ebb878b97"
+    },
+    "BK-008": {
+      "pairs": 78,
+      "package": 78,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "f591f9ac3edf77cc7c7b14d8a794ed8b55ddb7c7092c37f82b99a0d16f8f1b97"
+    },
+    "BK-009": {
+      "pairs": 133,
+      "package": 132,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "feb268acef496a16e3f20c2dafd62f0c7fcd5bb9ee80fd3ae7c98dbf2215da5f"
+    },
+    "BK-010": {
+      "pairs": 184,
+      "package": 184,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "4df42fe99affc995d91c2cdcd09b088dfe0809c115bd13b496e1d276b8f50910"
+    },
+    "BK-011": {
+      "pairs": 158,
+      "package": 157,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "68a6236c67540895cad2fd0d7fdce704d97e5dd55e81183c5ee86bb0b9fd9abc"
+    },
+    "BK-012": {
+      "pairs": 104,
+      "package": 104,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "2f15d76a28fa59faea557b3416bfe4a6003030609001b0d3d7fbaa5b8753c1ab"
+    },
+    "BK-013": {
+      "pairs": 217,
+      "package": 214,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "04562648480d66afe89b23744d5ecad59b22b81f346860e314f0bad20eb33132"
+    },
+    "BK-014": {
+      "pairs": 65,
+      "package": 64,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "00c1b8ad55776f0dfe3fe2d7a31ff4d45fa10a3b5481070742f291c12f3b4d20"
+    },
+    "BK-015": {
+      "pairs": 153,
+      "package": 152,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "927fbc48f857e3893648f316d4f0d055226b58f4e3dfd95be72779725f5baafd"
+    },
+    "BK-016": {
+      "pairs": 187,
+      "package": 185,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "30dec12a2b0e2e11423591713769ab68b6874520191c38a03df42bfea03794cb"
+    },
+    "BK-017": {
+      "pairs": 186,
+      "package": 183,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "89883bc7b50b52024b6daf549f712a403eb0247733c3aefe08bbea3680bddd5f"
+    },
+    "BK-018": {
+      "pairs": 126,
+      "package": 125,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "fa90c93a79597bd809e460f96b357afa998cbed5cd7b4b89d9c31d34145a34ba"
+    },
+    "BK-019": {
+      "pairs": 226,
+      "package": 224,
+      "files": 0,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "9834065ecacff3924cb4078fe99672eb909c4d79b61f4e71e2547fa4f696707d"
+    },
+    "BK-020": {
+      "pairs": 68,
+      "package": 68,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "a13557356792d7dee67166afc12d63f4f8427b2394a744a5307431345ee002b8"
+    },
+    "BK-021": {
+      "pairs": 395,
+      "package": 389,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "275a8a77f8186d03ff30bf52cb5b0ac51ece4f5da16301e7b52246bdf6e1f693"
+    },
+    "BK-022": {
+      "pairs": 224,
+      "package": 222,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "440adf5ae31b1f23be6990db45d64ffe1189294cce4e17a8ee7c19c44a09b650"
+    },
+    "BK-023": {
+      "pairs": 190,
+      "package": 188,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "ba7aab9593a487bd2edabd696a5c9f56ddd576e5f7ede7c8d66c6a96bf8d4aba"
+    },
+    "BK-024": {
+      "pairs": 151,
+      "package": 151,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "5c104d3417c6c2bd53060896228f24dfcea71bedc9b8bba6ec6b0a1bd18463af"
+    },
+    "BK-025": {
+      "pairs": 133,
+      "package": 132,
+      "files": 2,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/border-kingdoms-bowshot"
+      ],
+      "externalUrls": [],
+      "snapshot": "4fc1fd0f2267defe3ad7dd3127cb9d14cedabd9300cd4098a5bed7337b89557c"
+    },
+    "BK-026": {
+      "pairs": 157,
+      "package": 156,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "def89d16ce8f1dbfcf170e8f1c2bccf8dbff1a511c92eee06369758d9e2444b2"
+    },
+    "BK-027": {
+      "pairs": 192,
+      "package": 190,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "cb16c6fa87ecfa049cb45bdc0afbdadb33ba634b898c180fc9d576a7eeb53936"
+    },
+    "BK-028": {
+      "pairs": 141,
+      "package": 141,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "ac0a9e685e77fd108e5226dc4f0ca24adf4e9cec593b797921b63636e4f4ed0a"
+    },
+    "BK-029": {
+      "pairs": 207,
+      "package": 207,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1"
+      ],
+      "externalUrls": [],
+      "snapshot": "d08e02ec8430f6ed8f85d92ad9375275df41b57187873965c28a65bfc071cc2f"
+    },
+    "BK-030": {
+      "pairs": 134,
+      "package": 133,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1",
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2",
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2"
+      ],
+      "externalUrls": [],
+      "snapshot": "acdc2855db958b9ea944e5b6473387ca8fae250d6985d8b572af8876e844b686"
+    },
+    "BK-031": {
+      "pairs": 249,
+      "package": 248,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "d051d4d3086d1554e6e9357f05ce70bf1ee9bdfeaf893ecf1ed3a298d4158498"
+    },
+    "BK-032": {
+      "pairs": 182,
+      "package": 181,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "4f02a255744a3e17ee51406a40e4c9bfe61a6ea98309e938a81e0beb01877ad0"
+    },
+    "RL-001": {
+      "pairs": 60,
+      "package": 60,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-2"
+      ],
+      "externalUrls": [],
+      "snapshot": "254a3ca11cc12d542d792b04e567261a4135e7103a048a7ce94d2f26d87e3f57"
+    },
+    "RL-002": {
+      "pairs": 60,
+      "package": 60,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "e3bb8ab753e0a4449a20bea81a60f2726390cff1f8e03580d5099f7178c0f03b"
+    },
+    "RL-003": {
+      "pairs": 38,
+      "package": 37,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [
+        "/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2"
+      ],
+      "externalUrls": [],
+      "snapshot": "7b219e96aea9dd6853709c422c6808a8072655a8f8ed1478ea54f3b8c7e59f59"
+    },
+    "RL-004": {
+      "pairs": 49,
+      "package": 49,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "b5d417b310a97c494a96b83c5fa70dae75dec8f847a96caae6eca250b6288ee9"
+    },
+    "RL-005": {
+      "pairs": 74,
+      "package": 74,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "c0df89e44c048347fd24bec966ccd4d92621f46135b9c497756a2aebf6fa545f"
+    },
+    "RL-006": {
+      "pairs": 92,
+      "package": 90,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "1a261f062399dcc0094ae5236859b4ba50f4a5050889b50626e00f87f79e93a9"
+    },
+    "RL-007": {
+      "pairs": 51,
+      "package": 50,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "946bd0d1dd6a8a6e0916ea50d9738fca2082c4ef4206547be29872f08b6b6d09"
+    },
+    "RL-008": {
+      "pairs": 57,
+      "package": 55,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "053cb61e92d07d84fde5282cebc9e4ce53b77850279986d4c1c6acac4e73338a"
+    },
+    "RL-009": {
+      "pairs": 56,
+      "package": 55,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "74594b2b2b18290f31e313b901c14a75072b6accdffb5674d3ce66c01bb64a93"
+    },
+    "RL-010": {
+      "pairs": 102,
+      "package": 101,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "e6e218c488a8d8573d7bbe50f5ae23813478eef9aeaea6b3d8bf12f510033ea6"
+    },
+    "RL-011": {
+      "pairs": 102,
+      "package": 101,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "0b9831a37dca355131c818f5f67498c80df9566528cd849491164a80d3ede26d"
+    },
+    "RL-012": {
+      "pairs": 65,
+      "package": 63,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "c797d58063765b1a7c3f390da80e945dac8607b7ceb14a87de63b4ef1a4305b8"
+    },
+    "RL-013": {
+      "pairs": 68,
+      "package": 67,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "18e7d69471cfd1c07fb7e31b2c0af063d7c447fa665eb8a16258ce54efa541ee"
+    },
+    "RL-014": {
+      "pairs": 89,
+      "package": 87,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "d00b3546c13ac2ad832f3aa2a82aa99b41ac0b4f9f91a148d16374df8c99325e"
+    },
+    "RL-015": {
+      "pairs": 59,
+      "package": 57,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "5dd38f122f543800dcab238a27f2b7bc931fb151810971f62cc6b1c85e65bf61"
+    },
+    "RL-016": {
+      "pairs": 76,
+      "package": 74,
+      "files": 1,
+      "anchors": 0,
+      "internalLinks": [],
+      "externalUrls": [],
+      "snapshot": "d838ea26455b019a29171111ca5e36f223d6499f546816684bb0c371013410d0"
+    }
+  },
+  "incoming": {
+    "PG-010": [
+      "src/content/posts\\forgotten-realms\\portals-of-anauroch.mdx"
+    ],
+    "RL-001": [],
+    "RL-002": [
+      "src/content/posts\\forgotten-realms\\realmslore-the-rise-and-fall-of-the-window-tax-part-1.mdx"
+    ],
+    "RL-003": [],
+    "RL-004": [
+      "src/content/posts\\forgotten-realms\\realmslore-the-matchmaker-of-sembia-part-1.mdx"
+    ],
+    "RL-005": [],
+    "RL-006": [],
+    "RL-007": [],
+    "RL-008": [],
+    "RL-009": []
+  },
+  "pairs": 990
+}

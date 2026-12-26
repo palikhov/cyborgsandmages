@@ -1,0 +1,115 @@
+{
+  "enNumbers": [
+    "6",
+    "9",
+    "30",
+    "30",
+    "33",
+    "000",
+    "180",
+    "7"
+  ],
+  "ruNumbers": [
+    "14",
+    "2004",
+    "6",
+    "9",
+    "30",
+    "30",
+    "33",
+    "000",
+    "180",
+    "7"
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690.jpg",
+      "sourceUrl": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+      "sha256": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+      "width": 288,
+      "height": 163,
+      "format": "jpeg",
+      "status": "ready",
+      "original": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+      "alt": null,
+      "html": [
+        "288",
+        "163"
+      ],
+      "linked": false,
+      "altRu": "Улица Сильверимуна с арками, черепичными крышами и окнами в стволе огромного дерева",
+      "path": "/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg"
+    }
+  ],
+  "links": [],
+  "sourceLinks": [],
+  "rubrics": [
+    "## II. Что за той дверцей?",
+    "## Об авторе"
+  ],
+  "original": "Realmslore Moon Doors of Silverymoon II: Beyond Yon Little Door By Ed Greenwood",
+  "figures": 1,
+  "frozen": "50e09a5cfd4b9c4b410f085c51bec52b5744142da25090dd53c629467db55f54",
+  "paragraphs": [
+    [
+      2,
+      "Some moon doors are no more than clever ado",
+      "Иные лунные двери — всего лишь затейливое у"
+    ],
+    [
+      3,
+      "Moon door traps also exist. They admit hand",
+      "Встречаются и лунные двери с ловушками (*tr"
+    ],
+    [
+      4,
+      "Teleport Trap: CR 6; magic device; touch tr",
+      "**Ловушка с *телепортацией*.** ПО (*CR*) 6,"
+    ],
+    [
+      5,
+      "A few of these translocational moon doors o",
+      "Некоторые из таких лунных дверей переносят "
+    ],
+    [
+      6,
+      "A few moon doors are set not within regular",
+      "Кое-где лунные двери врезаны в стену рядом "
+    ],
+    [
+      7,
+      "Other moon doors are false features intende",
+      "Бывают и фальшивые лунные двери, исключител"
+    ],
+    [
+      8,
+      "Of the surviving moon doors of Silverymoon ",
+      "Из уцелевших в Сильверимуне лунных дверей, "
+    ],
+    [
+      9,
+      "Aumartha Stanmyr's moon door (built to her ",
+      "Лунная дверь Аумарты Станмир (сработанная п"
+    ],
+    [
+      10,
+      "Find out more about specific moon doors in ",
+      "***Подробнее о некоторых лунных дверях Силь"
+    ],
+    [
+      11,
+      "About the Author",
+      "## Об авторе"
+    ],
+    [
+      12,
+      "Ed Greenwood is the man who unleashed the F",
+      "**Эд Гринвуд** — тот самый человек, который"
+    ]
+  ],
+  "trap": [
+    "Teleport Trap: CR 6; magic device; touch trigger; automatic reset; spell effect ( teleport , 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to a locale set at the time the trap was built, no saving throw; Search DC 30; Disable Device DC 30. Cost: 33,000 gp, 180 XP.",
+    "**Ловушка с *телепортацией*.** ПО (*CR*) 6, магическое устройство (*magic device*). Срабатывание от прикосновения (*touch trigger*), автоматический взвод (*automatic reset*). Эффект заклинания (*spell effect*) — *телепортация*, волшебник (*wizard*) 9-го уровня [настроенный на мифал]. Тот, кто просунет руку в дверцу, телепортируется в место, выбранное при создании ловушки, без спасброска (*saving throw*). Поиск (*Search*), КС (*DC*) 30. Обезвреживание устройств (*Disable Device*), КС 30. *Затраты* (*Cost*) — 33 000 зм (*gp*), 180 очков опыта (*XP*)."
+  ]
+}

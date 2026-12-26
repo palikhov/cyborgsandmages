@@ -4,5 +4,6 @@ export function tagSegment(tag: string) {
 }
 
 export function tagPath(tag: string) {
-	return "/tags/" + encodeURIComponent(tagSegment(tag));
+	// tagSegment already escapes path separators. Match Astro's URLs for D&D, commas and spaces.
+	return "/tags/" + encodeURI(tagSegment(tag)) + "/";
 }

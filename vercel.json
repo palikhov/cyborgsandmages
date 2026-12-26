@@ -1,8 +1,21 @@
 {
 	"headers": [
 		{
+			"source": "/:section(articles|translations|forgotten-realms|core-d20|cored20rpg|srd|sage-advice|marwang)/:page([1-9][0-9]*){/}?",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }]
+		},
+		{
+			"source": "/tags/:tag{/}?",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }]
+		},
+		{
 			"source": "/rss.xml",
 			"headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }]
+		},
+		{
+			"source": "/images/:file([A-Za-z0-9_.-]+[.](?:jpg|jpeg|webp|png|gif))",
+			"has": [{ "type": "query", "key": "img", "value": "[a-f0-9]{32}" }],
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
 		},
 		{
 			"source": "/article-images/:image(v[0-9]+-[0-9a-f]{32}-[0-9]+).webp",
@@ -14,6 +27,14 @@
 		},
 		{
 			"source": "/pagefind/index/:name([a-z-]+_[0-9a-f]{7,}).pf_index",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
+		},
+		{
+			"source": "/pagefind/pagefind-worker.js",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+		},
+		{
+			"source": "/pagefind/filter/:name([a-z-]+_[0-9a-f]{7,}).pf_filter",
 			"headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
 		},
 		{

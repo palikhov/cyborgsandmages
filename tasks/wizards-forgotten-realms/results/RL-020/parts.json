@@ -1,0 +1,102 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 2.html",
+      "title": "Realmslore: Alustriel's Latest Consort, Part Two",
+      "printId": "dnd/rl/20040303a",
+      "sha256": "1fcd9ea56baec21388d63755d373d2eaa56270812ae743c0020749efb6b13383",
+      "encoding": "windows-1252",
+      "type": "html",
+      "headline": "Realmslore Alustriel's Latest Consort II: The Soft Sword By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040303a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040303a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040303a&pf=true",
+      "date": "2004-03-03",
+      "by": "Ed Greenwood",
+      "first": "So who is Alustriel's consort, really?",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040303a\">Alustriel’s Latest Consort</a> (2004-03-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040303a\">Realmslore: Alustriel’s Latest Consort, Part Two</a> (2004-03-03)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+          "sha256": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+          "width": 234,
+          "height": 359,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+          "alt": null,
+          "html": [
+            "234",
+            "359"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-019",
+      "title": "Realmslore: Alustriel's Latest Consort, Part One",
+      "x": "dnd/rl/20040218a",
+      "date": "2004-02-18",
+      "heading": "Realmslore Alustriel's Latest Consort I: The High Lady's Mystery By Ed Greenwood",
+      "start": "The High Lady Alustriel is beloved by many in the Sword Coast Nor"
+    },
+    {
+      "id": "RL-020",
+      "title": "Realmslore: Alustriel's Latest Consort, Part Two",
+      "x": "dnd/rl/20040303a",
+      "date": "2004-03-03",
+      "heading": "Realmslore Alustriel's Latest Consort II: The Soft Sword By Ed Greenwood",
+      "start": "So who is Alustriel's consort, really? Morngard Delbrar Larlake i"
+    },
+    {
+      "id": "RL-021",
+      "title": "Realmslore: Alustriel's Latest Consort, Part Three",
+      "x": "dnd/rl/20040324a",
+      "date": "2004-03-24",
+      "heading": "Realmslore Alustriel's Latest Consort III: Soft Sword, Busy Hands By Ed Greenwood",
+      "start": "Although Taern, Laeral, and Alustriel's sons have satisfied thems"
+    },
+    {
+      "id": "RL-022",
+      "title": "Realmslore: Alustriel's Latest Consort, Part Four",
+      "x": "dnd/rl/20040331a",
+      "date": "2004-03-31",
+      "heading": "Realmslore Alustriel's Latest Consort IV: Behind Blue Eyes By Ed Greenwood",
+      "start": "Larlake dislikes wearing robes and adopting the \"grandly wise, my"
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20040303a",
+    "realmslore-alustriels-latest-consort-part-2",
+    "Realmslore: Alustriel's Latest Consort, Part Two",
+    "Alustriel’s Latest Consort",
+    "Realmslore Alustriel's Latest Consort II: The Soft Sword By Ed Greenwood",
+    "So who is Alustriel's consort, really?",
+    "Find out more about Larlake in the next installment.",
+    "Предания Королевств. Новый возлюбленный Алустриэль, часть 2"
+  ],
+  "hits": [],
+  "snapshot": "5f11c60cc2c58407eafd9b73f4ed95a3be16e94e0c41f010983b4b7dedb55dd4",
+  "draft": "1ae25bcc3a6c91bf9c97f08cf2347017164d092ceef3b0eb24f6b313c20069c9",
+  "elements": {
+    "tr": 2,
+    "td": 2,
+    "p": 16,
+    "img": 2,
+    "i": 36,
+    "table": 1,
+    "b": 6
+  },
+  "articleBlocks": 16
+}

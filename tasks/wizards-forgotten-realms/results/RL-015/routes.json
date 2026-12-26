@@ -1,0 +1,83 @@
+{
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+    "final": "https://archive.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+    "status": 404,
+    "time": "2026-12-26T13:30:12.837Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FRL_Dawntree_hd932_med.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FRL_Dawntree_hd932_med.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T13:30:09.199Z",
+    "type": "application/json",
+    "size": 192,
+    "sha256": "7c3bd22610cf1298f0782b6f2213f02144ad613fa76799da518f9e9706ef9f98",
+    "response": {
+      "url": "archive.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20161101",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FRL_Dawntree_hd932_med.jpg&timestamp=20031224",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FRL_Dawntree_hd932_med.jpg&timestamp=20031224",
+    "status": 200,
+    "time": "2026-12-26T13:30:14.833Z",
+    "type": "application/json",
+    "size": 307,
+    "sha256": "9247c72f5995a6cbae1e9bd98ebe258792090be3c4fa7a46a8e58883635993a7",
+    "response": {
+      "url": "www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20041212153313/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg",
+          "timestamp": "20041212153313"
+        }
+      },
+      "timestamp": "20031224"
+    }
+  },
+  "rh": {
+    "url": "https://realmshelps.net/faerun/lore/dawntree1.shtml",
+    "final": "https://realmshelps.net/faerun/lore/dawntree1.shtml",
+    "status": 200,
+    "time": "2026-12-26T13:30:35.599Z",
+    "type": "text/html",
+    "size": 7453,
+    "sha256": "1201c59cf45b962abcb64a076248aa11745de7e4d8753aeca6713d2139d6d751"
+  },
+  "rhpic": {
+    "url": "https://realmshelps.net/faerun/lore/pix/RL_Dawntree_hd932_med.jpg",
+    "final": "https://realmshelps.net/faerun/lore/pix/RL_Dawntree_hd932_med.jpg",
+    "status": 404,
+    "time": "2026-12-26T13:30:36.190Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "wa": {
+    "url": "https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg",
+    "final": "https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg",
+    "status": 429,
+    "time": "2026-12-26T13:30:35.076Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "www": {
+    "url": "https://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+    "final": "https://company.wizards.com/en",
+    "status": 200,
+    "time": "2026-12-26T13:30:36.382Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537,
+    "sha256": "c2b2aa3093c730b491fd27b03a5a1c6b0db55ea8bf8002a9d6d5941d3db8b96a"
+  }
+}

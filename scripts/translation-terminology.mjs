@@ -16,14 +16,57 @@ export function parseGlossary(markdown) {
   return entries;
 }
 
-function englishPattern(term) {
-  if (/^[A-Z]{2,}$/.test(term)) return escape(term) + 's?';
-  const spellings = [term, term.replace(/([a-z]+)$/i, (_, word) => {
+function englishSpellings(term) {
+  return [term, term.replace(/([a-z]+)$/i, (_, word) => {
     if (/dwarf$/i.test(word)) return 'dwarves';
     if (/[^aeiou]y$/i.test(word)) return word.slice(0, -1) + 'ies';
     return word + (/(?:s|x|z|ch|sh)$/i.test(word) ? 'es' : 's');
   })];
-  return spellings.map(s => escape(s).replace(/['’]/g, "['’]").replace(/\s+/g, '\\s+')).join('|');
+}
+
+function englishPattern(term) {
+  if (/^[A-Z]{2,}$/.test(term)) return escape(term) + 's?';
+  return englishSpellings(term).map(s => escape(s).replace(/['’]/g, "['’]").replace(/\s+/g, '\\s+')).join('|');
+}
+
+// A necessary (never sufficient) condition for a match. Preserve entries
+// without a usable ASCII key, plus both spellings of irregular plurals.
+// /iu folds long s and Kelvin sign to ASCII too.
+export function glossaryIndex(entries) {
+  const buckets = Object.create(null);
+  const fallback = [];
+  entries.forEach(({ original }, i) => {
+    const keys = new Set();
+    for (const name of original.split(/\s*[,;/]\s*/).filter(Boolean)) {
+      for (const variant of englishSpellings(name)) {
+        const key = variant.match(/[a-zA-Z]{3}/)?.[0].toLowerCase();
+        if (!key) { fallback.push(i); return; }
+        keys.add(key);
+      }
+    }
+    for (const key of keys) (buckets[key] ??= []).push(i);
+  });
+  return { buckets, fallback };
+}
+
+export function candidates(text, entries, index) {
+  const hits = new Set(index.fallback);
+  const words = sourceLines(text).join('\n').replace(/ſ/g, 's').replace(/K/g, 'k').toLowerCase();
+  const seen = new Set();
+  for (let i = 0; i + 3 <= words.length; i++) {
+    const key = words.slice(i, i + 3);
+    if (seen.has(key)) continue;
+    seen.add(key);
+    for (const n of index.buckets[key] ?? []) hits.add(n);
+  }
+  // Verify literal presence before compiling thousands of boundary regexes.
+  // Leave non-ASCII spellings to the exact matcher (Unicode case folding).
+  const plain = words.replace(/’/g, "'").replace(/\s+/g, ' ');
+  return entries.filter(({ original }, i) => hits.has(i) &&
+    original.split(/\s*[,;/]\s*/).some(name => englishSpellings(name).some(variant => {
+      const literal = variant.replace(/’/g, "'").replace(/\s+/g, ' ');
+      return /[^\x00-\x7F]/.test(literal) || plain.includes(literal.toLowerCase());
+    })));
 }
 
 function sourceLines(source) {

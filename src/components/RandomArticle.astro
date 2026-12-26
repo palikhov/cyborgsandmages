@@ -68,22 +68,41 @@ const { post, total } = Astro.props;
 		if (card && cover && title && author && description && read && reroll && error && reroll.hidden) {
 			const total = Number(card.dataset.total);
 			if (total < 2) return;
+			// Reuse just the last successful draw's shard for this card's lifetime.
+			let last: { part: number; data: PreviewPart } | undefined;
 			const loadPart = async (part: number): Promise<PreviewPart> => {
+				if (last?.part === part) return last.data;
 				const response = await fetch(previewPath(part), { signal: AbortSignal.timeout(8000) });
 				if (!response.ok) throw new Error("Article preview unavailable");
-				return response.json();
+				const data: PreviewPart = await response.json();
+				if (data.total === total && Array.isArray(data.articles) && data.articles.length) {
+					last = { part, data };
+				}
+				return data;
 			};
 			let loading = false;
+			let observer: IntersectionObserver | undefined;
+			let fallbackTimer: number | undefined;
+			const revealCover = () => {
+				window.clearTimeout(fallbackTimer);
+				cover.removeAttribute("srcset");
+				window.removeEventListener("beforeprint", revealCover);
+			};
+			const stopWatching = () => {
+				observer?.disconnect();
+				observer = undefined;
+			};
 			const showRandomArticle = async (requested: boolean) => {
 				if (loading) return;
+				stopWatching();
 				loading = true;
 				reroll.disabled = true;
 				error.textContent = "";
+				if (cover.srcset) fallbackTimer = window.setTimeout(revealCover, 200);
 				try {
 					const article = await pickPreview(total, card.dataset.randomArticle ?? null, loadPart);
-					if (!article) return;
+					if (!article || !card.isConnected) return;
 					card.dataset.randomArticle = article.slug;
-					cover.removeAttribute("srcset");
 					cover.src = article.cover;
 					cover.dataset.placeholderCover = article.isPlaceholderCover ? "true" : "false";
 					title.textContent = article.title;
@@ -91,10 +110,12 @@ const { post, total } = Astro.props;
 					description.textContent = article.description;
 					read.href = article.href;
 				} catch {
+					last = undefined;
 					if (requested) {
 						error.textContent = "Не удалось загрузить другую статью. Попробуйте ещё раз.";
 					}
 				} finally {
+					revealCover();
 					loading = false;
 					reroll.disabled = false;
 				}
@@ -102,7 +123,27 @@ const { post, total } = Astro.props;
 
 			reroll.hidden = false;
 			reroll.addEventListener("click", () => void showRandomArticle(true));
-			void showRandomArticle(false);
+			// The build-time article remains readable while the next one is loading.
+			if (typeof IntersectionObserver === "undefined") {
+				void showRandomArticle(false);
+			} else {
+				const margin = 560;
+				// Only defer distant covers. Replacing an image already loading in
+				// the browser's lazy-load range can cancel and restart its request.
+				const distance = card.getBoundingClientRect().top - innerHeight;
+				if (distance > 1500 && !cover.complete && !cover.currentSrc && !cover.srcset) {
+					cover.srcset = "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=";
+					window.addEventListener("beforeprint", revealCover);
+				}
+				observer = new IntersectionObserver(entries => {
+					if (observer && entries.some(entry => entry.isIntersecting)) void showRandomArticle(false);
+				}, { rootMargin: `${margin}px 0px` });
+				observer.observe(card);
+				document.addEventListener("astro:before-swap", () => {
+					stopWatching();
+					window.removeEventListener("beforeprint", revealCover);
+				}, { once: true });
+			}
 		}
 	});
 </script>

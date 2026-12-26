@@ -1,10 +1,12 @@
 ---
+import "@astrojs/tailwind/base.css";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/lora";
 
 import { ViewTransitions } from "astro:transitions";
 
 import BaseHead from "~components/BaseHead.astro";
+import Analytics from "~components/Analytics.astro";
 import Footer from "~components/Footer.astro";
 import Header from "~components/Header.astro";
 import Sidebar from "~components/Sidebar.astro";
@@ -22,7 +24,51 @@ const { title, description, headings, sidebar = true, links } = Astro.props;
 			title={title}
 			description={description}
 		/>
+		<Analytics />
 		<ViewTransitions />
+		<script>
+			function preloadPage(target: EventTarget | null) {
+				const anchor = target instanceof Element && target.closest("a[href]");
+				if (!(anchor instanceof HTMLAnchorElement) || anchor.origin !== location.origin) return;
+				if (anchor.target && anchor.target !== "_self") return;
+				if (anchor.matches("[download], [data-astro-reload], [data-astro-prefetch=false]")) return;
+
+				const url = new URL(anchor.href);
+				if (url.pathname === location.pathname && url.search === location.search) return;
+				// Only known static pages, never API calls, file downloads or the random redirect.
+				if (!/^\/(?:posts\/|tags\/|[\w-]+\/\d+\/?$|(?:search|resources|seven-hexes)\/?$|$)/.test(url.pathname)) return;
+
+				// Match ClientRouter's fetch so it can consume this response without revalidation.
+				url.hash = "";
+				const link = document.createElement("link");
+				link.rel = "preload";
+				link.as = "fetch";
+				link.crossOrigin = "anonymous";
+				link.href = url.href;
+				link.onload = link.onerror = () => link.remove();
+				document.head.append(link);
+			}
+
+			// A touch may start a scroll. Leave modified clicks and new tabs to the browser.
+			document.addEventListener("pointerdown", (event) => {
+				if (event.pointerType !== "mouse" || event.button !== 0 || event.defaultPrevented) return;
+				if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+				preloadPage(event.target);
+			});
+
+			// Skip links passed quickly with Tab. Keep a head start for keyboard activation.
+			let pending: number;
+			document.addEventListener("focusin", ({ target }) => {
+				if (!(target instanceof HTMLAnchorElement) || !target.matches(":focus-visible")) return;
+				const { connection } = navigator as Navigator & {
+					connection?: { saveData?: boolean; effectiveType?: string };
+				};
+				if (connection?.saveData || /2g/.test(connection?.effectiveType ?? "")) return;
+				pending = window.setTimeout(() => preloadPage(target), 220);
+			});
+			document.addEventListener("focusout", () => clearTimeout(pending));
+			document.addEventListener("astro:before-preparation", () => clearTimeout(pending));
+		</script>
 	</head>
 
 	<body class="mx-auto flex h-full min-h-full w-full max-w-7xl flex-col sm:px-6 lg:px-8">

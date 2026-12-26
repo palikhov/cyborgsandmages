@@ -1,0 +1,188 @@
+{
+  "enNumbers": [],
+  "ruNumbers": [
+    "1",
+    "2003",
+    "1"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "Broadcryers of Waterdeep",
+    "III: Know Thy Sources, Part One"
+  ],
+  "rubrics": [
+    "III. Знай свои источники, часть 1"
+  ],
+  "cycle": [
+    {
+      "id": "RL-007",
+      "x": "dnd/rl/20030903a",
+      "name": "Realmslore Broadcryers of Waterdeep I: News for Sale By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part One"
+    },
+    {
+      "id": "RL-008",
+      "x": "dnd/rl/20030917a",
+      "name": "Realmslore Broadcryers of Waterdeep II: Perils and Presses By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Two"
+    },
+    {
+      "id": "RL-009",
+      "x": "dnd/rl/20031001a",
+      "name": "Realmslore Broadcryers of Waterdeep III: Know Thy Sources, Part One By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Three"
+    },
+    {
+      "id": "RL-010",
+      "x": "dnd/rl/20031015a",
+      "name": "Realmslore Broadcryers of Waterdeep IV: Know Thy Sources, Part Two By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Four"
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg"
+  ],
+  "rhDiff": [],
+  "checks": {
+    "2": [
+      "Веймуте",
+      "Южных ворот",
+      "Рынке",
+      "Высокой дороги",
+      "Вотердипского проспекта",
+      "северный",
+      "Пути Дракона",
+      "Город Мёртвых",
+      "полуденный пир",
+      "парк"
+    ],
+    "3": [
+      "постоялых дворов",
+      "таверн",
+      "выкрикивать не будут",
+      "по виллам",
+      "заголовки"
+    ],
+    "4": [
+      "офицеру Стражи",
+      "соседнюю улицу",
+      "примерно полчаса",
+      "всё утро или весь вечер",
+      "наперерез",
+      "вдогонку",
+      "до рассвета",
+      "пост Стражи",
+      "не предъявив обвинений"
+    ],
+    "5": [
+      "летний день",
+      "от Южных ворот",
+      "главных улиц"
+    ],
+    "6": [
+      "Городская гвардия",
+      "движению",
+      "разрушения ворот",
+      "полдюжины",
+      "Одноногий Алрам",
+      "повязкой",
+      "сапоги",
+      "Вся правда из доков",
+      "трибуна моряков",
+      "Что видели на улицах",
+      "Вотердипский Вазу"
+    ],
+    "7": [
+      "Чудесная Вазарра",
+      "Мирандра и её приключения в высшем свете",
+      "Армагус Зул",
+      "из Амна",
+      "коврами и гобеленами",
+      "Семь лет",
+      "трясучей лихорадки",
+      "Сартрара Зул",
+      "через день"
+    ],
+    "8": [
+      "от Веймута до Форсбара",
+      "Астел Турджан",
+      "Трубы Турджана",
+      "молодой светский хлыщ",
+      "хорошеньких и сговорчивых",
+      "обоего пола",
+      "всех возрастов"
+    ],
+    "9": [
+      "религиозными",
+      "к северу",
+      "к Плинту"
+    ]
+  },
+  "paragraphs": [
+    [
+      2,
+      "The most aggressive broadcryers take up stati",
+      "Самые напористые глашатаи занимают места с вн"
+    ],
+    [
+      3,
+      "Some broadcryers strike deals with inns and t",
+      "Иным глашатаям удаётся договориться с хозяева"
+    ],
+    [
+      4,
+      "As a result, any citizen can complain to any ",
+      "А потому любой горожанин вправе пожаловаться "
+    ],
+    [
+      5,
+      "Due to this set up, any survey of broadcryers",
+      "При таких порядках о каждом глашатае можно ск"
+    ],
+    [
+      6,
+      "The City Guard keeps the immediate vicinity o",
+      "Городская гвардия следит, чтобы прямо у ворот"
+    ],
+    [
+      7,
+      "The Wazoo was named for both its founder and ",
+      "Своим названием *«Вазу»* обязан и основательн"
+    ],
+    [
+      8,
+      "Proceeding up the High Road, the stretch betw",
+      "Пойдём дальше по Высокой дороге. На отрезке о"
+    ],
+    [
+      9,
+      "A few broadcryers along this stretch sell rel",
+      "На этом отрезке пути несколько глашатаев торг"
+    ]
+  ],
+  "emphasis": [
+    "Straight Talk from the Docks",
+    "Waterdeep Wazoo",
+    "Wazoo",
+    "Wazoo",
+    "Turjan's Trumpet",
+    "Trumpet"
+  ],
+  "italic": [
+    "«Вся правда из доков»",
+    "«Вотердипский Вазу»",
+    "«Вазу»",
+    "«Вазу»",
+    "«Трубы Турджана»",
+    "«Трубу»"
+  ],
+  "quantity": [
+    "half an hour",
+    "half a dozen",
+    "seven summers ago",
+    "every second day"
+  ]
+}

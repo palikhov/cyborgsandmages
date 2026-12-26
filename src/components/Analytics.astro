@@ -1,0 +1,51 @@
+---
+const insights = import.meta.env.DEV
+	? "https://cdn.vercel-insights.com/v1/script.debug.js"
+	: "/_vercel/insights/script.js";
+---
+
+<script is:inline>
+	(() => {
+		if (window.siteAnalyticsStarted) return;
+		window.siteAnalyticsStarted = true;
+
+		window.dataLayer = window.dataLayer || [];
+		window.gtag = function () { window.dataLayer.push(arguments); };
+		window.gtag("js", new Date());
+		window.gtag("config", "G-ND6YW3GY5W", { send_page_view: false });
+
+		window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+		// The SDK reads location when it drains its queue. Keep each original URL,
+		// including the query string, even if several swaps happened before it loaded.
+		const urls = [];
+		window.va("beforeSend", event => {
+			if (event.type !== "pageview" || !urls.length) return event;
+			return { ...event, url: urls.shift() };
+		});
+
+		let lastPath;
+		let referrer = document.referrer;
+		function pageView() {
+			if (location.pathname === lastPath) return;
+			lastPath = location.pathname;
+			urls.push(location.href);
+			window.va("pageview", {});
+
+			// Match GA's default page_location, which excludes the fragment.
+			const url = location.href.split("#", 1)[0];
+			window.gtag("event", "page_view", {
+				page_location: url,
+				page_title: document.title,
+				page_referrer: referrer
+			});
+			referrer = url;
+		}
+
+		// The head already has its title. A successful swap updates both title
+		// and URL, including on back/forward, without waiting for page scripts.
+		pageView();
+		document.addEventListener("astro:after-swap", pageView);
+	})();
+</script>
+<script is:inline async data-disable-auto-track="true" src={insights}></script>
+<script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-ND6YW3GY5W"></script>

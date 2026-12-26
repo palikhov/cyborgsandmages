@@ -1,6 +1,7 @@
 ---
 import { cardCover } from "~utils/cardCover";
 import { getPostCatalog } from "~utils/publicPosts";
+import { pageHref } from "~utils/pageHref";
 
 import { SITE_FRIENDS } from "../consts";
 
@@ -44,7 +45,7 @@ const { latest: posts } = await getPostCatalog();
 				<ul class="list-disc text-sm">
 					{links.flatMap((link) => (
 						<li class="py-1">
-							<a href={link.href}>{link.label}</a>
+							<a href={pageHref(link.href)}>{link.label}</a>
 						</li>
 					))}
 				</ul>
@@ -61,7 +62,7 @@ const { latest: posts } = await getPostCatalog();
 					const cover = post.data.cover && await cardCover(post.data.cover);
 					return (
 					<a
-						href={`/posts/${post.slug}`}
+						href={`/posts/${post.slug}/`}
 						class="group mb-1 flex flex-col gap-1 rounded-md bg-brand-mist p-2 ring-2 ring-transparent hover:ring-brand-gold">
 						{cover && (
 							<img
@@ -93,7 +94,7 @@ const { latest: posts } = await getPostCatalog();
 						{friend.iconClass ? (
 							<span aria-hidden="true" class:list={["mr-2 h-6 w-6", friend.iconClass]} />
 						) : (
-							<img src={friend.favicon} alt="" class="mr-2 h-6 w-6" />
+							<img src={friend.favicon} alt="" loading="lazy" width="24" height="24" class="mr-2 h-6 w-6" />
 						)}
 						<a
 							href={friend.href}

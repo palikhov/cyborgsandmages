@@ -1,0 +1,281 @@
+{
+  "enNumbers": [
+    "1",
+    "1244"
+  ],
+  "ruNumbers": [
+    "7",
+    "2004",
+    "1",
+    "1244"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "Dawntree, Part Two",
+    "II: First Flowerings",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "II. Первые цветы",
+    "Об авторе"
+  ],
+  "cycle": [
+    {
+      "id": "RL-015",
+      "x": "dnd/rl/20031224a",
+      "name": "Realmslore Dawntree, Part One I: Bold Dreams By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part One"
+    },
+    {
+      "id": "RL-016",
+      "x": "dnd/rl/20040107a",
+      "name": "Realmslore Dawntree, Part Two II: First Flowerings By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part Two"
+    },
+    {
+      "id": "RL-017",
+      "x": "dnd/rl/20040114a",
+      "name": "Realmslore Dawntree, Part Three III: Unfolding Lives, Unfolding Dreams By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part Three"
+    },
+    {
+      "id": "RL-018",
+      "x": "dnd/rl/20040204a",
+      "name": "Realmslore Dawntree, Part Four IV: Four Find Adventure By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part Four"
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg"
+  ],
+  "rhDiff": [
+    "- installment.",
+    "+ installment",
+    "+ ."
+  ],
+  "bio": {
+    "english": "Ed Greenwood is the man who unleashed the Forgotten Realms on an unsuspecting world. He works in libraries, writes fantasy, sf, horror, mystery, and even romance stories (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+    "russian": "**Эд Гринвуд** — тот самый человек, который выпустил **Забытые Королевства** на ничего не подозревавший мир. Он работает в библиотеках, пишет фэнтези, научную фантастику, ужасы, детективы и даже любовные истории (иной раз всё в одном романе), но по-прежнему нет для него большей радости, чем выдавать на-гора предания Королевств, предания Королевств и ещё раз предания Королевств. В его доме ещё осталось несколько комнат, где есть место для новых груд бумаги…"
+  },
+  "paragraphs": [
+    [
+      2,
+      "Sages -- like the proverbial man in the taver",
+      "Мудрецы, как и любой завсегдатай таверны, пол"
+    ],
+    [
+      3,
+      "In most intelligent races of Faerûn, the youn",
+      "У большинства разумных рас Фаэруна молодёжь г"
+    ],
+    [
+      4,
+      "So who are the four \"Founders of Dawntree\"? T",
+      "Так кто же они, эти четверо «основателей Расс"
+    ],
+    [
+      5,
+      "Tasar Taurntyrith (CG male elf War1) was born",
+      "Тасар Торнтирит (хаотично-добрый (*CG*) мужчи"
+    ],
+    [
+      6,
+      "Tasar grew up as a dreamy child, who was tale",
+      "Тасар рос мечтательным ребёнком. Уже в раннем"
+    ],
+    [
+      7,
+      "As I walked that grim battlefield forlorn I h",
+      "*По мрачному полю битвы брёл я одинок,*\\\n*И д"
+    ],
+    [
+      8,
+      "Tasar befriended irascible old Thorauntur Sza",
+      "Тасар подружился со вспыльчивым стариком Торо"
+    ],
+    [
+      9,
+      "When the old shopkeeper died and creditors lo",
+      "Когда старый лавочник умер и кредиторы разгра"
+    ],
+    [
+      10,
+      "New creations are what Tasar lives to do. He ",
+      "А ради того, чтобы творить новое, Тасар и жив"
+    ],
+    [
+      11,
+      "Find out more about the would-be founders of ",
+      "*Подробнее о тех, кто задумал основать Рассве"
+    ],
+    [
+      12,
+      "About the Author",
+      "## Об авторе"
+    ],
+    [
+      13,
+      "Ed Greenwood is the man who unleashed the For",
+      "**Эд Гринвуд** — тот самый человек, который в"
+    ]
+  ],
+  "checks": {
+    "2": [
+      "Мудрецы",
+      "таверны",
+      "полководцу",
+      "верховному жрецу",
+      "четверым",
+      "звёзды"
+    ],
+    "3": [
+      "рас Фаэруна",
+      "десятилетия",
+      "века",
+      "Асмрара Глубинного Топора",
+      "бородачишка",
+      "огонь"
+    ],
+    "4": [
+      "основателей Рассветного Древа",
+      "Тасар Торнтирит",
+      "Ровелор Бефел",
+      "Нремин Сарсантир",
+      "Оэнел Мрулейдир",
+      "давние друзья"
+    ],
+    "5": [
+      "хаотично-добрый (*CG*) мужчина, эльф, ратник (*War*) 1-го уровня",
+      "Год Непокорной Цитадели (1244 ЛД)",
+      "Фелорна и Тейрист Торнтириты",
+      "Ардипе",
+      "Украшения Торнтиритов",
+      "Медной улице",
+      "Северном районе Вотердипа",
+      "меди",
+      "эмали",
+      "кислотой",
+      "сине-зелёных",
+      "серебром",
+      "шесть-семь",
+      "закалённого металла",
+      "ногтем, кольцом или монетой",
+      "волшебный"
+    ],
+    "6": [
+      "бард",
+      "менестрелей",
+      "стропила",
+      "монеты",
+      "баллады",
+      "затейливых нот",
+      "Рога далёкого эльфийского царства"
+    ],
+    "8": [
+      "Сзалмаст",
+      "Высокой дороге",
+      "Карты суши и моря",
+      "эльфов, дварфов, гномов и полуросликов",
+      "Огненная Челюсть",
+      "Браселдор"
+    ],
+    "9": [
+      "кредиторы",
+      "Тасару Торнтириту",
+      "двадцать",
+      "Лунного моря",
+      "творение"
+    ],
+    "10": [
+      "на вкус",
+      "должно быть",
+      "не должно"
+    ],
+    "11": [
+      "в следующем выпуске"
+    ]
+  },
+  "verse": [
+    [
+      "As I walked that grim battlefield forlorn",
+      "*По мрачному полю битвы брёл я одинок,*"
+    ],
+    [
+      "I heard a distant, haunting elven horn",
+      "*И душу мне растревожил дальний эльфийский рог.*"
+    ],
+    [
+      "Calling o'er high hills beyond the moon",
+      "*Он звал над высокими холмами за луной,*"
+    ],
+    [
+      "Calling from a land I'll find soon",
+      "*Он звал из страны, что скоро найду я.*"
+    ],
+    [
+      "Braceldaur, where elves still stand proud",
+      "*Браселдор, где эльфы горды, как встарь,*"
+    ],
+    [
+      "Blowing their horns, sounding them loud",
+      "*И громко трубят в рога,*"
+    ],
+    [
+      "Calling to thee, calling to me",
+      "*Зовут тебя, зовут меня,*"
+    ],
+    [
+      "Calling to all who burn to be free",
+      "*Зовут всех, в ком жажда воли жарче огня.*"
+    ],
+    [
+      "Braceldaur, where the lost trails run",
+      "*Браселдор, где бегут затерянные пути,*"
+    ],
+    [
+      "Lost in mists, in shadow, in sun",
+      "*Ни в тумане, ни в тени, ни на солнце следа не найти.*"
+    ],
+    [
+      "Land of beauty, land so green",
+      "*Край зелёный, край красы,*"
+    ],
+    [
+      "Bright and far in dreams I've seen",
+      "*Светлым и далёким мне являлся ты во сне.*"
+    ],
+    [
+      "Braceldaur, fore'er awaiting me",
+      "*Браселдор, ты вечно ждёшь меня,*"
+    ],
+    [
+      "Reached by paths I cannot see",
+      "*А троп к тебе не вижу я.*"
+    ],
+    [
+      "Soft blue mists, dark standing trees",
+      "*Нежна голубая дымка, темны деревья,*"
+    ],
+    [
+      "Darker eyes watching through leaves",
+      "*Ещё темнее взор из-за листвы.*"
+    ],
+    [
+      "Find it I must",
+      "*Я должен тебя найти,*"
+    ],
+    [
+      "In it I trust",
+      "*Я верю в тебя,*"
+    ],
+    [
+      "Braceldaur, my life I bind to thee.",
+      "*Браселдор, с тобой связую жизнь мою.*"
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RL-022",
+  "slug": "realmslore-alustriels-latest-consort-part-4",
+  "hashes": {
+    "draft": "0bd90264a46da9785a5226e9d986245179b0182c552840fdcff77c1a275c9608",
+    "snapshot": "4076242699c1e42099bd9be2ab43088825cac32bee6cb123f64de7c2a363cac1",
+    "glossary": "402666fd2f8432ba8cdabe5a87979980accf1c4bc144dbbd308343d0ad4072ee"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "forester",
+      "proposed": "лесничий",
+      "current": [
+        "Лесничий"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 ---
 import type { ReadingGuide } from "~utils/readingOrder";
+import { pageHref } from "~utils/pageHref";
 
 interface Props {
 	guide?: ReadingGuide;
@@ -17,8 +18,8 @@ const current = "/posts/" + (series?.alternativeOf ?? Astro.props.slug);
 				<>
 					<strong>{series.name} · {series.current}</strong>
 					<div class="mt-2 flex flex-wrap items-start gap-x-5 gap-y-2">
-						{series.first && <a href={series.first.href}>К началу</a>}
-						{series.previous && <a href={series.previous.href} rel="prev" title={series.previous.label}>← Предыдущая часть</a>}
+						{series.first && <a href={pageHref(series.first.href)}>К началу</a>}
+						{series.previous && <a href={pageHref(series.previous.href)} rel="prev" title={series.previous.label}>← Предыдущая часть</a>}
 						{series.chapters ? (
 							<details class="open:w-full">
 								<summary class="cursor-pointer underline">Оглавление</summary>
@@ -26,19 +27,19 @@ const current = "/posts/" + (series?.alternativeOf ?? Astro.props.slug);
 									{series.chapters.map(({ href, label }) => (
 										<li>{href === current
 											? <strong aria-current="step">{label}</strong>
-											: <a href={href}>{label}</a>}</li>
+											: <a href={pageHref(href)}>{label}</a>}</li>
 									))}
 								</ul>
 							</details>
-						) : <a href={series.contents}>Оглавление</a>}
-						{series.next && <a href={series.next.href} rel="next" title={series.next.label}>Следующая часть →</a>}
+						) : <a href={pageHref(series.contents)}>Оглавление</a>}
+						{series.next && <a href={pageHref(series.next.href)} rel="next" title={series.next.label}>Следующая часть →</a>}
 					</div>
 				</>
 			)}
 			{collections.length > 0 && (
 				<div class:list={["flex flex-wrap gap-x-4 gap-y-1", { "mt-3": series }]}>
 					<strong>По теме</strong>
-					{collections.map(({ href, label }) => <a href={href}>{label}</a>)}
+					{collections.map(({ href, label }) => <a href={pageHref(href)}>{label}</a>)}
 				</div>
 			)}
 		</nav>

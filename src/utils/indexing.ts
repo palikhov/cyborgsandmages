@@ -12,8 +12,16 @@ export function isPlaceholder(slug: string) {
 	return placeholders.has(slug);
 }
 
+export const legacyTags = {
+	"Forgotten Realms": "Забытые Королевства",
+	Cormyr: "Кормир",
+	Waterdeep: "Глубоководье"
+};
+
+const redirectPaths = new Set(Object.keys(legacyTags).map(tag => "/tags/" + encodeURIComponent(tag)));
+
 export function isIndexablePath(pathname: string) {
 	const path = pathname.replace(/\/$/, "");
-	if (path === "/search") return false;
+	if (path === "/search" || redirectPaths.has(path)) return false;
 	return !path.startsWith("/posts/") || !isPlaceholder(path.slice("/posts/".length));
 }

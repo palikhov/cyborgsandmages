@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /_vercel/insights/
 Allow: /
 
 Sitemap: https://cyborgsandmages.com/sitemap-index.xml

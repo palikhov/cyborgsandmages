@@ -1,4 +1,5 @@
 import { defineConfig, envField } from "astro/config";
+import { readdirSync } from "node:fs";
 
 import Icons from "unplugin-icons/vite";
 import mdx from "@astrojs/mdx";
@@ -10,16 +11,29 @@ import tailwind from "@astrojs/tailwind";
 import vercel from "@astrojs/vercel";
 
 import { isIndexablePath } from "./src/utils/indexing.ts";
+import { pageHref } from "./src/utils/pageHref.ts";
 import { partCount, previewPath } from "./src/utils/randomArticles.ts";
 import { reportRenderSize } from "./scripts/report-render-size.mjs";
 import { articleImages } from "./scripts/article-images.mjs";
 import { sitemapCopier } from "./sitemap-copier.ts";
 
 const illustrations = articleImages();
+const singlePages = new Set(
+	readdirSync(new URL("./src/content/singles/", import.meta.url))
+		.filter(name => name.endsWith(".mdx"))
+		.map(name => "/" + name.slice(0, -4))
+);
 
-// Static MDX bypasses the JSX conversion of Markdown table alignment to inline CSS.
-function preserveTableAlignment() {
+function prepareStaticMarkup() {
 	return function visit(node) {
+		if (node.tagName === "a" && typeof node.properties?.href === "string" && node.properties.download == null) {
+			node.properties.href = pageHref(node.properties.href, singlePages);
+		}
+		// Open static files directly. ClientRouter would fetch them as HTML first.
+		if (node.tagName === "a" && /^\/(?:files\/|images\/|rss\.xml(?:[?#]|$))/.test(node.properties?.href)) {
+			node.properties["data-astro-reload"] = "";
+		}
+		// Static MDX bypasses the JSX conversion of Markdown table alignment to inline CSS.
 		if ((node.tagName === "th" || node.tagName === "td") && node.properties?.align) {
 			const { align, style } = node.properties;
 			if (!style && ["left", "center", "right"].includes(align)) {
@@ -35,11 +49,11 @@ function preserveTableAlignment() {
 export default defineConfig({
 	site: "https://cyborgsandmages.com",
 	output: "static",
+	// Preload on a mouse press in BaseLayout. Hover prefetch causes a second HTML request on click.
+	prefetch: false,
 	adapter: vercel({
-		includeFiles: Array.from({ length: partCount }, (_, part) => `dist/client${previewPath(part)}`),
-		webAnalytics: {
-			enabled: true
-		}
+		// Analytics.astro owns both the script and pageviews, including client navigation.
+		includeFiles: Array.from({ length: partCount }, (_, part) => `dist/client${previewPath(part)}`)
 	}),
 	env: {
 		schema: {
@@ -74,7 +88,7 @@ export default defineConfig({
 			},
 			rehypePlugins: [
 				illustrations.rehype,
-				preserveTableAlignment,
+				prepareStaticMarkup,
 				rehypeSlug,
 				[
 					rehypeAutolinkHeadings,
@@ -87,7 +101,16 @@ export default defineConfig({
 			extendDefaultPlugins: true,
 			syntaxHighlight: false
 		}),
-		tailwind(),
+		// Import Tailwind alongside the other shared styles in BaseLayout.
+		tailwind({ applyBaseStyles: false }),
+		{
+			name: "summary-on-submit",
+			hooks: {
+				"astro:config:setup": ({ addClientDirective }) => {
+					addClientDirective({ name: "summary", entrypoint: "./src/utils/summaryOnSubmit.ts" });
+				}
+			}
+		},
 		sitemap({ filter: (page) => isIndexablePath(new URL(page).pathname) }),
 		sitemapCopier(),
 		{
@@ -99,6 +122,16 @@ export default defineConfig({
 	],
 	vite: {
 		plugins: [
+			{
+				name: "lora-arrow-fallback",
+				enforce: "pre",
+				transform(css, id) {
+					if (!id.endsWith("/@fontsource-variable/lora/index.css")) return;
+					// Lora 5.1.1 advertises both arrows in math and symbols, but neither
+					// WOFF2 contains them. Use the existing fallback without two downloads.
+					return css.replaceAll("U+2190,U+2192,", "");
+				}
+			},
 			Icons({
 				compiler: "astro",
 				scale: 1.5

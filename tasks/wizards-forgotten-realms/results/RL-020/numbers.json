@@ -1,0 +1,919 @@
+{
+  "enNumbers": [
+    "100",
+    "2",
+    "16",
+    "16",
+    "16",
+    "4",
+    "32",
+    "72",
+    "3",
+    "30",
+    "17",
+    "13",
+    "14",
+    "8",
+    "8",
+    "8",
+    "3",
+    "1",
+    "4",
+    "19",
+    "20",
+    "8",
+    "3",
+    "1",
+    "4",
+    "19",
+    "20",
+    "7",
+    "8",
+    "11",
+    "11",
+    "17",
+    "15",
+    "22",
+    "13",
+    "15",
+    "5",
+    "21",
+    "7",
+    "2",
+    "25",
+    "8",
+    "8",
+    "11",
+    "5",
+    "27",
+    "6",
+    "5",
+    "3",
+    "8",
+    "4",
+    "6",
+    "6",
+    "5",
+    "5",
+    "5",
+    "4",
+    "3",
+    "2",
+    "16",
+    "0",
+    "1",
+    "4",
+    "2",
+    "2",
+    "3",
+    "2",
+    "4",
+    "5",
+    "2",
+    "6",
+    "7",
+    "8",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "16",
+    "4",
+    "9",
+    "29",
+    "4",
+    "10",
+    "11"
+  ],
+  "ruNumbers": [
+    "3",
+    "2004",
+    "100",
+    "2",
+    "16",
+    "16",
+    "16",
+    "4",
+    "32",
+    "72",
+    "3",
+    "30",
+    "17",
+    "13",
+    "14",
+    "8",
+    "8",
+    "8",
+    "3",
+    "1",
+    "4",
+    "19",
+    "20",
+    "8",
+    "3",
+    "1",
+    "4",
+    "19",
+    "20",
+    "7",
+    "8",
+    "11",
+    "11",
+    "17",
+    "15",
+    "22",
+    "13",
+    "15",
+    "5",
+    "21",
+    "7",
+    "2",
+    "25",
+    "8",
+    "8",
+    "11",
+    "5",
+    "27",
+    "6",
+    "5",
+    "3",
+    "8",
+    "4",
+    "6",
+    "6",
+    "5",
+    "5",
+    "5",
+    "4",
+    "3",
+    "2",
+    "16",
+    "0",
+    "1",
+    "4",
+    "2",
+    "2",
+    "3",
+    "2",
+    "4",
+    "5",
+    "2",
+    "6",
+    "7",
+    "8",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "16",
+    "4",
+    "4",
+    "9",
+    "29",
+    "4",
+    "10",
+    "11"
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+      "sha256": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+      "width": 234,
+      "height": 359,
+      "format": "jpeg",
+      "status": "ready",
+      "original": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+      "alt": null,
+      "html": [
+        "234",
+        "359"
+      ],
+      "linked": false,
+      "altRu": "Алустриэль в светлом платье и сером плаще, с посохом, увенчанным золотым единорогом",
+      "path": "/images/realmslore-alustriels-latest-consort-part-1-1.jpg"
+    }
+  ],
+  "links": [],
+  "sourceLinks": [],
+  "rubrics": [
+    "## II. Мягкий Меч",
+    "## Об авторе"
+  ],
+  "original": "Realmslore Alustriel's Latest Consort II: The Soft Sword By Ed Greenwood",
+  "figures": 1,
+  "frozen": "a8da3ff85b56ea31eed4f08d25b11490221ffb5a7a98d8f23588cee27a9c8dc8",
+  "extraNumber": "В скобках повторён английский термин bracers of armor +4, второе 4",
+  "skills": [
+    [
+      "Balance",
+      "5"
+    ],
+    [
+      " Concentration",
+      "21"
+    ],
+    [
+      " Diplomacy",
+      "7"
+    ],
+    [
+      " Jump",
+      "2"
+    ],
+    [
+      " Knowledge (arcana)",
+      "25"
+    ],
+    [
+      " Listen",
+      "8"
+    ],
+    [
+      " Move Silently",
+      "8"
+    ],
+    [
+      " Search",
+      "11"
+    ],
+    [
+      " Sense Motive",
+      "5"
+    ],
+    [
+      " Spellcraft",
+      "27"
+    ],
+    [
+      " Spot",
+      "6"
+    ],
+    [
+      " Survival",
+      "5"
+    ],
+    [
+      " Swim",
+      "3"
+    ],
+    [
+      " Tumble",
+      "8"
+    ]
+  ],
+  "feats": [
+    "Combat Casting",
+    "Craft Wand",
+    "Craft Wondrous Item",
+    "Empower Spell",
+    "Enlarge Spell",
+    "Forge Ring",
+    "Maximize Spell",
+    "Quicken Spell",
+    "Scribe Scroll",
+    "Silent Spell",
+    "Still Spell"
+  ],
+  "prepared": {
+    "counts": [
+      4,
+      6,
+      6,
+      5,
+      5,
+      5,
+      4,
+      3,
+      2
+    ],
+    "levels": [
+      [
+        [
+          "dancing lights",
+          "*пляшущие огоньки* (*dancing lights*)"
+        ],
+        [
+          "ghost sound",
+          "*призрачный звук* (*ghost sound*)"
+        ],
+        [
+          "mage hand",
+          "*рука мага* (*mage hand*)"
+        ],
+        [
+          "open/close",
+          "*открыть/закрыть* (*open/close*)"
+        ]
+      ],
+      [
+        [
+          "expeditious retreat",
+          "*поспешное отступление* (*expeditious retreat*)"
+        ],
+        [
+          "feather fall",
+          "*падение пёрышком* (*feather fall*)"
+        ],
+        [
+          "magic missile (4)",
+          "*волшебная стрела* (*magic missile*) (4)"
+        ]
+      ],
+      [
+        [
+          "detect thoughts (2)",
+          "*обнаружение мыслей* (*detect thoughts*) (2)"
+        ],
+        [
+          "locate object",
+          "*поиск предмета* (*locate object*)"
+        ],
+        [
+          "scorching ray",
+          "*палящий луч* (*scorching ray*)"
+        ],
+        [
+          "spectral hand",
+          "*призрачная рука* (*spectral hand*)"
+        ],
+        [
+          "spider climb",
+          "*паучье лазание* (*spider climb*)"
+        ]
+      ],
+      [
+        [
+          "dispel magic",
+          "*рассеивание магии* (*dispel magic*)"
+        ],
+        [
+          "hold person",
+          "*удержание личности* (*hold person*)"
+        ],
+        [
+          "lightning bolt (2)",
+          "*молния* (*lightning bolt*) (2)"
+        ],
+        [
+          "nondetection",
+          "*необнаружимость* (*nondetection*)"
+        ]
+      ],
+      [
+        [
+          "arcane eye",
+          "*магический глаз* (*arcane eye*)"
+        ],
+        [
+          "detect scrying",
+          "*обнаружение магического наблюдения* (*detect scrying*)"
+        ],
+        [
+          "greater invisibility",
+          "*высшая невидимость* (*greater invisibility*)"
+        ],
+        [
+          "locate creature",
+          "*поиск существа* (*locate creature*)"
+        ],
+        [
+          "shout",
+          "*крик* (*shout*)"
+        ]
+      ],
+      [
+        [
+          "hold monster",
+          "*удержание чудовища* (*hold monster*)"
+        ],
+        [
+          "major creation",
+          "*большое сотворение* (*major creation*)"
+        ],
+        [
+          "prying eyes",
+          "*любопытные глаза* (*prying eyes*)"
+        ],
+        [
+          "teleport (2)",
+          "*телепортация* (*teleport*) (2)"
+        ]
+      ],
+      [
+        [
+          "chain lightning",
+          "*цепная молния* (*chain lightning*)"
+        ],
+        [
+          "mislead",
+          "*введение в заблуждение* (*mislead*)"
+        ],
+        [
+          "repulsion",
+          "*отталкивание* (*repulsion*)"
+        ],
+        [
+          "true seeing",
+          "*истинное зрение* (*true seeing*)"
+        ]
+      ],
+      [
+        [
+          "delayed blast fireball",
+          "*огненный шар с задержкой* (*delayed blast fireball*)"
+        ],
+        [
+          "greater teleport",
+          "*высшая телепортация* (*greater teleport*)"
+        ],
+        [
+          "mass hold person",
+          "*массовое удержание личности* (*mass hold person*)"
+        ]
+      ],
+      [
+        [
+          "greater prying eyes",
+          "*высшие любопытные глаза* (*greater prying eyes*)"
+        ],
+        [
+          "polar ray",
+          "*полярный луч* (*polar ray*)"
+        ]
+      ]
+    ]
+  },
+  "spellbook": {
+    "counts": [
+      19,
+      12,
+      13,
+      10,
+      10,
+      9,
+      10,
+      6,
+      4
+    ],
+    "levels": [
+      [
+        [
+          "acid splash",
+          "*брызги кислоты* (*acid splash*)"
+        ],
+        [
+          "arcane mark",
+          "*магическая метка* (*arcane mark*)"
+        ],
+        [
+          "dancing lights",
+          "*пляшущие огоньки*"
+        ],
+        [
+          "daze",
+          "*ошеломление* (*daze*)"
+        ],
+        [
+          "detect magic",
+          "*обнаружение магии* (*detect magic*)"
+        ],
+        [
+          "detect poison",
+          "*обнаружение яда* (*detect poison*)"
+        ],
+        [
+          "disrupt undead",
+          "*разрушение нежити* (*disrupt undead*)"
+        ],
+        [
+          "flare",
+          "*вспышка* (*flare*)"
+        ],
+        [
+          "ghost sound",
+          "*призрачный звук*"
+        ],
+        [
+          "light",
+          "*свет* (*light*)"
+        ],
+        [
+          "mage hand",
+          "*рука мага*"
+        ],
+        [
+          "mending",
+          "*починка* (*mending*)"
+        ],
+        [
+          "message",
+          "*сообщение* (*message*)"
+        ],
+        [
+          "open/close",
+          "*открыть/закрыть*"
+        ],
+        [
+          "prestidigitation",
+          "*фокусы* (*prestidigitation*)"
+        ],
+        [
+          "ray of frost",
+          "*луч холода* (*ray of frost*)"
+        ],
+        [
+          "read magic",
+          "*чтение магии* (*read magic*)"
+        ],
+        [
+          "resistance",
+          "*сопротивление* (*resistance*)"
+        ],
+        [
+          "touch of fatigue",
+          "*прикосновение усталости* (*touch of fatigue*)"
+        ]
+      ],
+      [
+        [
+          "burning hands",
+          "*огненные ладони* (*burning hands*)"
+        ],
+        [
+          "color spray",
+          "*цветные брызги* (*color spray*)"
+        ],
+        [
+          "disguise self",
+          "*маскировка* (*disguise self*)"
+        ],
+        [
+          "expeditious retreat",
+          "*поспешное отступление*"
+        ],
+        [
+          "feather fall",
+          "*падение пёрышком*"
+        ],
+        [
+          "hold portal",
+          "*удержание портала* (*hold portal*)"
+        ],
+        [
+          "magic missile",
+          "*волшебная стрела*"
+        ],
+        [
+          "protection from evil",
+          "*защита от зла* (*protection from evil*)"
+        ],
+        [
+          "shield",
+          "*щит* (*shield*)"
+        ],
+        [
+          "sleep",
+          "*сон* (*sleep*)"
+        ],
+        [
+          "true strike",
+          "*верный удар* (*true strike*)"
+        ],
+        [
+          "unseen servant",
+          "*невидимый слуга* (*unseen servant*)"
+        ]
+      ],
+      [
+        [
+          "bull's strength",
+          "*бычья сила* (*bull's strength*)"
+        ],
+        [
+          "cat's grace",
+          "*кошачья грация* (*cat's grace*)"
+        ],
+        [
+          "detect thoughts",
+          "*обнаружение мыслей*"
+        ],
+        [
+          "glitterdust",
+          "*блёстки* (*glitterdust*)"
+        ],
+        [
+          "hypnotic pattern",
+          "*гипнотический узор* (*hypnotic pattern*)"
+        ],
+        [
+          "invisibility",
+          "*невидимость* (*invisibility*)"
+        ],
+        [
+          "knock",
+          "*стук* (*knock*)"
+        ],
+        [
+          "locate object",
+          "*поиск предмета*"
+        ],
+        [
+          "misdirection",
+          "*ложные сведения* (*misdirection*)"
+        ],
+        [
+          "scorching ray",
+          "*палящий луч*"
+        ],
+        [
+          "see invisibility",
+          "*видение невидимого* (*see invisibility*)"
+        ],
+        [
+          "spectral hand",
+          "*призрачная рука*"
+        ],
+        [
+          "spider climb",
+          "*паучье лазание*"
+        ]
+      ],
+      [
+        [
+          "dispel magic",
+          "*рассеивание магии*"
+        ],
+        [
+          "fireball",
+          "*огненный шар* (*fireball*)"
+        ],
+        [
+          "fly",
+          "*полёт* (*fly*)"
+        ],
+        [
+          "haste",
+          "*ускорение* (*haste*)"
+        ],
+        [
+          "hold person",
+          "*удержание личности*"
+        ],
+        [
+          "lightning bolt",
+          "*молния*"
+        ],
+        [
+          "nondetection",
+          "*необнаружимость*"
+        ],
+        [
+          "slow",
+          "*замедление* (*slow*)"
+        ],
+        [
+          "suggestion",
+          "*внушение* (*suggestion*)"
+        ],
+        [
+          "tongues",
+          "*языки* (*tongues*)"
+        ]
+      ],
+      [
+        [
+          "arcane eye",
+          "*магический глаз*"
+        ],
+        [
+          "detect scrying",
+          "*обнаружение магического наблюдения*"
+        ],
+        [
+          "dimension door",
+          "*пространственная дверь* (*dimension door*)"
+        ],
+        [
+          "fear",
+          "*страх* (*fear*)"
+        ],
+        [
+          "greater invisibility",
+          "*высшая невидимость*"
+        ],
+        [
+          "locate creature",
+          "*поиск существа*"
+        ],
+        [
+          "polymorph",
+          "*превращение* (*polymorph*)"
+        ],
+        [
+          "scrying",
+          "*магическое наблюдение* (*scrying*)"
+        ],
+        [
+          "shout",
+          "*крик*"
+        ],
+        [
+          "stoneskin",
+          "*каменная кожа* (*stoneskin*)"
+        ]
+      ],
+      [
+        [
+          "cloudkill",
+          "*смертоносное облако* (*cloudkill*)"
+        ],
+        [
+          "cone of cold",
+          "*конус холода* (*cone of cold*)"
+        ],
+        [
+          "dominate person",
+          "*подчинение личности* (*dominate person*)"
+        ],
+        [
+          "hold monster",
+          "*удержание чудовища*"
+        ],
+        [
+          "major creation",
+          "*большое сотворение*"
+        ],
+        [
+          "prying eyes",
+          "*любопытные глаза*"
+        ],
+        [
+          "sending",
+          "*послание* (*sending*)"
+        ],
+        [
+          "teleport",
+          "*телепортация*"
+        ],
+        [
+          "wall of force",
+          "*силовая стена* (*wall of force*)"
+        ]
+      ],
+      [
+        [
+          "antimagic field",
+          "*область антимагии* (*antimagic field*)"
+        ],
+        [
+          "chain lightning",
+          "*цепная молния*"
+        ],
+        [
+          "disintegrate",
+          "*распад* (*disintegrate*)"
+        ],
+        [
+          "eyebite",
+          "*разящий взгляд* (*eyebite*)"
+        ],
+        [
+          "greater dispel magic",
+          "*высшее рассеивание магии* (*greater dispel magic*)"
+        ],
+        [
+          "legend lore",
+          "*знание легенд* (*legend lore*)"
+        ],
+        [
+          "mislead",
+          "*введение в заблуждение*"
+        ],
+        [
+          "permanent image",
+          "*постоянный образ* (*permanent image*)"
+        ],
+        [
+          "repulsion",
+          "*отталкивание*"
+        ],
+        [
+          "true seeing",
+          "*истинное зрение*"
+        ]
+      ],
+      [
+        [
+          "delayed blast fireball",
+          "*огненный шар с задержкой*"
+        ],
+        [
+          "greater teleport",
+          "*высшая телепортация*"
+        ],
+        [
+          "mass hold person",
+          "*массовое удержание личности*"
+        ],
+        [
+          "plane shift",
+          "*перемещение между планами* (*plane shift*)"
+        ],
+        [
+          "sequester",
+          "*сокрытие* (*sequester*)"
+        ],
+        [
+          "vanish",
+          "*исчезновение* (*vanish*)"
+        ]
+      ],
+      [
+        [
+          "greater prying eyes",
+          "*высшие любопытные глаза*"
+        ],
+        [
+          "iron body",
+          "*железное тело* (*iron body*)"
+        ],
+        [
+          "polar ray",
+          "*полярный луч*"
+        ],
+        [
+          "prismatic wall",
+          "*радужная стена* (*prismatic wall*)"
+        ]
+      ]
+    ]
+  },
+  "permanent": [
+    [
+      "arcane sight",
+      138
+    ],
+    [
+      "darkvision",
+      176
+    ],
+    [
+      "see invisibility",
+      206
+    ],
+    [
+      "tongues",
+      229
+    ]
+  ],
+  "scrolls": [
+    [
+      "break enchantment",
+      234
+    ],
+    [
+      "discern location",
+      274
+    ],
+    [
+      "Evard's black tentacles",
+      325
+    ],
+    [
+      "flesh to stone",
+      379
+    ],
+    [
+      "forcecage",
+      416
+    ],
+    [
+      "major creation",
+      448
+    ],
+    [
+      "mending",
+      470
+    ],
+    [
+      "prismatic wall",
+      481
+    ],
+    [
+      "undeath to death",
+      499
+    ]
+  ]
+}

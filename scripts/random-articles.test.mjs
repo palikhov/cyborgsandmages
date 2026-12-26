@@ -28,16 +28,21 @@ test("every preview is reachable, including the uneven last row", async () => {
 });
 
 // Execute the production handler with only its declared JSON files available.
-function run(source, globals = {}) {
+function run(source, globals = {}, random = Math.random) {
 	const { code } = transformSync(source, {
 		loader: "ts", format: "cjs", target: "node22", define: { "import.meta.env.DEV": "false" }
 	});
 	assert.doesNotMatch(code, /utils\/previewCatalog|astro:content|publicPosts|astro:assets/);
 	const module = { exports: {} };
 	runInNewContext(code, {
-		module, Response, AbortSignal, URL, ...globals,
+		module, Response, AbortSignal, URL,
+		window: { setTimeout, clearTimeout, addEventListener() {}, removeEventListener() {} },
+		...globals,
 		require(name) {
-			if (name === "../utils/randomArticles") return catalog;
+			if (name === "../utils/randomArticles") return {
+				...catalog,
+				pickPreview: (total, current, load) => catalog.pickPreview(total, current, load, random)
+			};
 			if (name === "node:fs/promises") return { readFile: async path => {
 				const match = path.match(/^dist\/client\/random-articles\/(\d+)\.json$/);
 				assert.ok(match);
@@ -69,7 +74,7 @@ test("the old address still redirects and supports uncached JSON previews", asyn
 
 test("homepage card initializes again after navigation and keeps its link on network failure", async () => {
 	const source = read("../src/components/RandomArticle.astro").split("<script>")[1].split("</script>")[0];
-	let init, click, card, elements, offline = false;
+	let init, click, card, elements, offline = false, index = 0;
 	run(source, {
 		document: {
 			addEventListener(event, fn) { assert.equal(event, "astro:page-load"); init = fn; },
@@ -80,7 +85,7 @@ test("homepage card initializes again after navigation and keeps its link on net
 			assert.match(path, /^\/random-articles\/\d+\.json$/);
 			return Response.json(parts[Number(path.split("/").pop().split(".")[0])]);
 		}
-	});
+	}, () => (++index + 0.5) / articles.length);
 	for (let visit = 0; visit < 2; visit++) {
 		elements = {
 			"img": { dataset: {}, removeAttribute() {} },
@@ -88,7 +93,7 @@ test("homepage card initializes again after navigation and keeps its link on net
 			"[data-error]": {}, "[data-read]": {},
 			"[data-reroll]": { hidden: true, addEventListener(_, fn) { click = fn; } }
 		};
-		card = { dataset: { total: String(articles.length), randomArticle: "test/0" }, querySelector: key => elements[key] };
+		card = { isConnected: true, dataset: { total: String(articles.length), randomArticle: "test/0" }, querySelector: key => elements[key] };
 		init();
 		await new Promise(resolve => setImmediate(resolve));
 		const first = elements["[data-read]"].href;
@@ -106,4 +111,72 @@ test("homepage card initializes again after navigation and keeps its link on net
 		assert.equal(elements["[data-reroll]"].disabled, false);
 		offline = false;
 	}
+});
+
+test("random card waits for proximity, reuses one part and cancels pending draws on click or swap", async () => {
+	const source = read("../src/components/RandomArticle.astro").split("<script>")[1].split("</script>")[0];
+	const events = {}, requests = [];
+	let notify, click, disconnected, index = 1;
+	const button = { hidden: true, addEventListener(_, fn) { click = fn; } };
+	const link = {};
+	const cover = { dataset: {}, src: "original", removeAttribute(key) { delete this[key]; } };
+	const elements = { "img": cover, "[data-reroll]": button, "[data-read]": link };
+	const card = {
+		isConnected: true, dataset: { total: String(articles.length), randomArticle: "test/0" },
+		querySelector: key => elements[key] ?? {}, getBoundingClientRect: () => ({ top: 3200 })
+	};
+	const flush = () => new Promise(resolve => setImmediate(resolve));
+	run(source, {
+		innerHeight: 844,
+		document: {
+			addEventListener(event, fn) { events[event] = fn; },
+			querySelector: () => card
+		},
+		IntersectionObserver: class {
+			constructor(fn) { notify = isIntersecting => fn([{ isIntersecting }]); }
+			observe(target) { assert.equal(target, card); disconnected = false; }
+			disconnect() { disconnected = true; }
+		},
+		fetch: async path => {
+			requests.push(path);
+			return Response.json(parts[Number(path.match(/(\d+)\.json$/)[1])]);
+		}
+	}, () => (index + 0.5) / articles.length);
+	const init = events["astro:page-load"];
+	init();
+	notify(false);
+	assert.equal(cover.src, "original");
+	assert.match(cover.srcset, /^data:image/);
+	assert.equal(button.hidden, false);
+	assert.equal(requests.length, 0);
+	events["astro:before-swap"]();
+	assert.equal(disconnected, true);
+	notify(true);
+	assert.equal(requests.length, 0);
+
+	button.hidden = true;
+	init();
+	notify(true);
+	await flush();
+	assert.equal(disconnected, true);
+	assert.equal(link.href, articles[1].href);
+	assert.equal(cover.srcset, undefined);
+	assert.equal(cover.src, articles[1].cover);
+	index += catalog.partCount;
+	click();
+	await flush();
+	assert.equal(link.href, articles[index].href);
+	assert.deepEqual(requests, [catalog.previewPath(1)]);
+
+	button.hidden = true;
+	init();
+	index = 1;
+	click();
+	await flush();
+	assert.equal(disconnected, true);
+	index = 2;
+	notify(true);
+	await flush();
+	assert.equal(link.href, articles[1].href);
+	assert.deepEqual(requests, [catalog.previewPath(1), catalog.previewPath(1)]);
 });

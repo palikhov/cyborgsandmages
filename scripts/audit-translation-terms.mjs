@@ -5,7 +5,8 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseTranslations } from '../.agents/skills/translate-publish-article/scripts/lookup-registries.mjs';
 import { articlePath, equivalentUrls, parseArticle, safePath } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
-import { checkTerms, parseGlossary, selectTerms } from './translation-terminology.mjs';
+import { cached, digest } from './translation-cache.mjs';
+import { glossaryIndex, candidates, checkTerms, parseGlossary, selectTerms } from './translation-terminology.mjs';
 
 const require = createRequire(import.meta.url);
 const { parse: parseYaml } = createRequire(require.resolve('@astrojs/mdx'))('yaml');
@@ -110,7 +111,15 @@ function main(args) {
   const root = process.cwd();
   if (mode === 'select' && input && !rest.length) {
     const source = readSourceSnapshot(input);
-    const terms = selectTerms(`${source.title}\n\n${source.text}`, glossary(root));
+    const text = source.title + '\n\n' + source.text;
+    const raw = readFileSync(safePath(root, 'translation-glossary.md'), 'utf8');
+    const version = digest(process.version, raw, readFileSync(fileURLToPath(import.meta.url)),
+      readFileSync(new URL('./translation-terminology.mjs', import.meta.url)));
+    const terms = cached('select:' + source.canonicalUrl, digest(version, text), () => {
+      const entries = parseGlossary(raw);
+      const index = cached('glossary-index', version, () => glossaryIndex(entries));
+      return selectTerms(text, candidates(text, entries, index));
+    });
     console.log(JSON.stringify({ canonicalUrl: source.canonicalUrl, title: source.title, terms }, null, 2));
     return;
   }

@@ -1,0 +1,3 @@
+$ node scripts/publish-translation.mjs "apply" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-i2u3Tg\\publication.json"
+{"ok":false,"errors":["UNKNOWN: unknown error, open 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\external-links.md'; files already written: src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-1.mdx. Re-run preview to reconcile."]}
+[ELIFECYCLE] Command failed with exit code 1.

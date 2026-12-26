@@ -1,0 +1,179 @@
+{
+  "enNumbers": [],
+  "ruNumbers": [
+    "23",
+    "2003",
+    "2"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "The Matchmaker of Sembia",
+    "II: The Real Tempestra, Part Two"
+  ],
+  "rubrics": [
+    "II. Кто такая Темпестра на самом деле, часть 2"
+  ],
+  "cycle": [
+    {
+      "id": "RL-003",
+      "x": "dnd/rl/20030709a",
+      "name": "Realmslore The Matchmaker of Sembia I: Making Matches for Coin By Ed Greenwood",
+      "page": "Realmslore: The Matchmaker of Sembia, Part One"
+    },
+    {
+      "id": "RL-004",
+      "x": "dnd/rl/20030723a",
+      "name": "Realmslore The Matchmaker of Sembia II: The Real Tempestra, Part Two By Ed Greenwood",
+      "page": "Realmslore: The Matchmaker of Sembia, Part Two"
+    },
+    {
+      "id": "RL-005",
+      "x": "dnd/rl/20030806a",
+      "name": "Realmslore The Matchmaker of Sembia III: The Real Tempestra, Part Two By Ed Greenwood",
+      "page": "Realmslore: The Matchmaker of Sembia, Part Three"
+    },
+    {
+      "id": "RL-006",
+      "x": "dnd/rl/20030820a",
+      "name": "Realmslore The Matchmaker of Sembia IV: Tempestra in Her Glory By Ed Greenwood",
+      "page": "Realmslore: The Matchmaker of Sembia, Part Four"
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg"
+  ],
+  "rhMatching": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "paragraphs": [
+    [
+      2,
+      "Ask a Sembian if they know of the Glimmerfeat",
+      "Спросите любого сембийца, знает ли он семью Г"
+    ],
+    [
+      3,
+      "Didn't the Glimmerfeathers come from Amn, gen",
+      "Разве Глиммерфезеры не из Амна перебрались сю"
+    ],
+    [
+      4,
+      "All of this looks and sounds wonderful, becau",
+      "Выглядит и звучит всё это превосходно. Так Те"
+    ],
+    [
+      5,
+      "Tempestra soon tired of laundering sheets and",
+      "Стирать простыни Темпестре скоро наскучило. С"
+    ],
+    [
+      6,
+      "Alone in a strange city, Anthea did two thing",
+      "Оставшись одна в чужом городе, Антея сделала "
+    ],
+    [
+      7,
+      "Eventually, the hue and cry died away, and th",
+      "Наконец шум улёгся. Покупателю из Марсембера "
+    ],
+    [
+      8,
+      "Anthea attended the rooftop of that revel, bu",
+      "Антея тоже побывала на этом пиру. Правда, на "
+    ],
+    [
+      9,
+      "She fell over a snoring drunkard in an alley ",
+      "На обратном пути к складу, где она пряталась,"
+    ],
+    [
+      10,
+      "It was time to leave fish-stinking Marsember ",
+      "Пора было покинуть пропахший рыбой Марсембер "
+    ]
+  ],
+  "checks": {
+    "2": [
+      "сембийца",
+      "семью Глиммерфезер",
+      "не помнят"
+    ],
+    "3": [
+      "Амна",
+      "Тетира",
+      "рогатом щите",
+      "золотом",
+      "влево вниз",
+      "вправо вверх",
+      "голова единорога",
+      "ананас",
+      "Оэторуд",
+      "Гонтаэриной"
+    ],
+    "4": [
+      "Антея Скракелар",
+      "из Вестгейта",
+      "Берлея",
+      "Муж бросил"
+    ],
+    "5": [
+      "простыни",
+      "торговцем оружием",
+      "десять лет",
+      "Марсембер",
+      "зарезали"
+    ],
+    "6": [
+      "две вещи",
+      "письмо",
+      "поверенной",
+      "пряжку",
+      "выгодную сделку",
+      "за бесценок",
+      "барже",
+      "воровки"
+    ],
+    "7": [
+      "Вестгейт",
+      "поддел",
+      "служанки",
+      "примерке",
+      "тот вечер",
+      "богатым",
+      "последнюю минуту"
+    ],
+    "8": [
+      "на крыше",
+      "воры",
+      "И Антея смотрела. И Антея видела."
+    ],
+    "9": [
+      "складу",
+      "пьяницу и упала",
+      "сапоги и штаны",
+      "вывески",
+      "мужскую одежду"
+    ],
+    "10": [
+      "рыбой Марсембер",
+      "Сюзейл",
+      "Пора было"
+    ]
+  },
+  "blazon": {
+    "blade": "point to the lower left and hilt to the upper right",
+    "upper": "unicorn's head",
+    "lower": "pineapple"
+  }
+}

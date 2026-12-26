@@ -1,0 +1,58 @@
+---
+import type { CollectionEntry } from "astro:content";
+import PostCard from "./PostCard.astro";
+
+interface Props {
+	posts: CollectionEntry<"posts">[];
+	eagerFirst?: boolean;
+}
+
+const { posts, eagerFirst = true } = Astro.props;
+---
+
+<div class="mt-12 flex flex-col" data-post-list>
+	{posts.map((post, i) => <PostCard {post} eager={eagerFirst && i === 0} />)}
+</div>
+
+{
+	posts.some((post, i) => i >= 2 && post.data.cover) && (
+		<script is:inline data-astro-rerun>
+			(() => {
+				const connection = navigator.connection;
+				if (!window.IntersectionObserver || connection?.saveData || /[23]g/.test(connection?.effectiveType)) return;
+				if (window.matchMedia("print").matches) return;
+				const list = document.querySelector("[data-post-list]");
+				if (!list) return;
+
+				// Preserve the real src, dimensions and alt. Without JS the browser handles lazy loading.
+				const pending = new Set();
+				function reveal(img) {
+					if (!pending.delete(img)) return;
+					observer.unobserve(img);
+					img.removeAttribute("srcset");
+				}
+				const observer = new IntersectionObserver(entries => {
+					for (const entry of entries) if (entry.isIntersecting) reveal(entry.target);
+				}, { rootMargin: "720px 0px" });
+
+				// Keep the first two cards and the shared placeholder on the native path.
+				const images = list.querySelectorAll("img");
+				for (let i = 2; i < images.length; i++) {
+					const img = images[i];
+					if (img.complete || img.currentSrc || img.hasAttribute("srcset") || img.dataset.placeholderCover) continue;
+					observer.observe(img);
+					pending.add(img);
+					img.srcset = "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=";
+				}
+				if (!pending.size) return;
+				const showAll = () => pending.forEach(reveal);
+				list.addEventListener("focusin", event => reveal(event.target.querySelector("img")));
+				window.addEventListener("beforeprint", showAll);
+				document.addEventListener("astro:before-swap", () => {
+					observer.disconnect();
+					window.removeEventListener("beforeprint", showAll);
+				}, { once: true });
+			})();
+		</script>
+	)
+}

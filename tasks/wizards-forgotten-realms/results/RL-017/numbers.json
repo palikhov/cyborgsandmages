@@ -1,0 +1,239 @@
+{
+  "enNumbers": [
+    "1",
+    "1246",
+    "1",
+    "1247",
+    "1",
+    "16",
+    "1245"
+  ],
+  "ruNumbers": [
+    "14",
+    "2004",
+    "1",
+    "1246",
+    "1",
+    "1247",
+    "1",
+    "16",
+    "1245"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+      "width": "204",
+      "height": "224",
+      "alt": null,
+      "context": "The dream of Dawntree couldn't have begun without Tasar Taurntyrith, but it would alm",
+      "linked": false,
+      "file": "C:/Users/Anton/AppData/Local/Temp/article-work-UH1iql/realmslore-dawntree-part-1-1.jpg",
+      "sha256": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e",
+      "bytes": 19802,
+      "path": "/images/realmslore-dawntree-part-1-1.jpg",
+      "label": "Лесная поляна с белыми цветами в лучах солнца",
+      "actual": [
+        204,
+        224
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "Dawntree, Part Three",
+    "III: Unfolding Lives, Unfolding Dreams",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "III. Как складывались судьбы, как складывались мечты",
+    "Об авторе"
+  ],
+  "cycle": [
+    {
+      "id": "RL-015",
+      "x": "dnd/rl/20031224a",
+      "name": "Realmslore Dawntree, Part One I: Bold Dreams By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part One"
+    },
+    {
+      "id": "RL-016",
+      "x": "dnd/rl/20040107a",
+      "name": "Realmslore Dawntree, Part Two II: First Flowerings By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part Two"
+    },
+    {
+      "id": "RL-017",
+      "x": "dnd/rl/20040114a",
+      "name": "Realmslore Dawntree, Part Three III: Unfolding Lives, Unfolding Dreams By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part Three"
+    },
+    {
+      "id": "RL-018",
+      "x": "dnd/rl/20040204a",
+      "name": "Realmslore Dawntree, Part Four IV: Four Find Adventure By Ed Greenwood",
+      "page": "Realmslore: Dawntree, Part Four"
+    }
+  ],
+  "rhDiff": [],
+  "bio": {
+    "english": "Ed Greenwood is the man who unleashed the Forgotten Realms on an unsuspecting world. He works in libraries, writes fantasy, sf, horror, mystery, and even romance stories (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+    "russian": "**Эд Гринвуд** — тот самый человек, который выпустил **Забытые Королевства** на ничего не подозревавший мир. Он работает в библиотеках, пишет фэнтези, научную фантастику, ужасы, детективы и даже любовные истории (иной раз всё в одном романе), но по-прежнему нет для него большей радости, чем выдавать на-гора предания Королевств, предания Королевств и ещё раз предания Королевств. В его доме ещё осталось несколько комнат, где есть место для новых груд бумаги…"
+  },
+  "paragraphs": [
+    [
+      2,
+      "The dream of Dawntree couldn't have begun wi",
+      "Без Тасара Торнтирита мечта о Рассветном Дре"
+    ],
+    [
+      3,
+      "Rauvelore (\"Rauve\") Bhephel (CN male elf War",
+      "Ровелор («Ров») Бефел (хаотично-нейтральный "
+    ],
+    [
+      4,
+      "Although he likes his parents and the shop w",
+      "Ровелор неплохо ладит с родителями, да и раб"
+    ],
+    [
+      5,
+      "Nremyn (\"Nemmer\") Sarsantyr (CN male elf Rog",
+      "Нремин («Неммер») Сарсантир (хаотично-нейтра"
+    ],
+    [
+      6,
+      "Find it he did, in a series of pranks that s",
+      "И ведь нашёл! Одна проказа вела к другой. Сл"
+    ],
+    [
+      7,
+      "Oenel Mrhulaedir (LN male elf War1, Str 16) ",
+      "Оэнел Мрулейдир (законно-нейтральный (*LN*) "
+    ],
+    [
+      8,
+      "It was years after that before he learned hi",
+      "Прошли ещё годы, прежде чем он узнал, что от"
+    ],
+    [
+      9,
+      "Read more about the beginning of adventure o",
+      "*О том, как началось приключение четверых ос"
+    ],
+    [
+      10,
+      "About the Author",
+      "## Об авторе"
+    ],
+    [
+      11,
+      "Ed Greenwood is the man who unleashed the Fo",
+      "**Эд Гринвуд** — тот самый человек, который "
+    ]
+  ],
+  "checks": {
+    "2": [
+      "Тасара Торнтирита",
+      "почти наверняка",
+      "эльфа"
+    ],
+    "3": [
+      "Ровелор",
+      "Ров",
+      "Бефел",
+      "хаотично-нейтральный (*CN*) мужчина, эльф, ратник (*War*) 1-го уровня",
+      "Год Пылающей Стали (1246 ЛД)",
+      "Сюдлорма и Влорн Бефелы",
+      "Ардипе",
+      "Бутылки Бефела. Диковинные вина и наливки",
+      "улице Сулмор",
+      "Северном районе Вотердипа",
+      "бочонков",
+      "тремя гномками",
+      "Стеклянная посуда Таммербунда",
+      "Мендевер",
+      "Морском районе",
+      "*очень*",
+      "графинами",
+      "наполняют",
+      "лавочник",
+      "чернорабочий",
+      "пир или свадьбу"
+    ],
+    "4": [
+      "куда большего",
+      "Рова",
+      "силой плуга",
+      "Только смерть"
+    ],
+    "5": [
+      "Нремин",
+      "Неммер",
+      "Сарсантир",
+      "хаотично-нейтральный мужчина, эльф, плут (*Rog*) 1-го уровня",
+      "Год Пурпурного Василиска (1247 ЛД)",
+      "Эмбре и Рострил Сарсантиры",
+      "Ардипе",
+      "Гобелены и портьеры Сарсантира",
+      "улице Вондил",
+      "Северном районе Вотердипа",
+      "спальню",
+      "крышам",
+      "оба родителя"
+    ],
+    "6": [
+      "наживы",
+      "купец",
+      "из Амна",
+      "свёл счета",
+      "ларец",
+      "монетами",
+      "портьеру",
+      "за шеи",
+      "карнизу",
+      "перемирие",
+      "яростью на Нремина",
+      "приключение ради правого дела",
+      "сдержал слово",
+      "тремя",
+      "не воровал",
+      "приключение"
+    ],
+    "7": [
+      "Оэнел Мрулейдир",
+      "законно-нейтральный (*LN*) мужчина, эльф, ратник 1-го уровня, Сила (*Str*) 16",
+      "Год Боли (1245 ЛД)",
+      "Джанейте и Ормсиир Мрулейдиры",
+      "Ардипе",
+      "Неустанно крутящееся колесо. Караванные диковины со всех дальних концов Фаэруна",
+      "улице Джултун",
+      "Северном районе Вотердипа",
+      "хрупких",
+      "незаменимых",
+      "Ардипа",
+      "отлучек отца"
+    ],
+    "8": [
+      "Арфист",
+      "часто",
+      "Лаэраль",
+      "леди-магом Вотердипа",
+      "сестрой Килуэ Веладорн",
+      "тёмной эльфийкой",
+      "Ардипе"
+    ],
+    "9": [
+      "четверых",
+      "четвёртой части"
+    ]
+  },
+  "statblocks": [
+    "(CN male elf War1)",
+    "(CN male elf Rog1)",
+    "(LN male elf War1, Str 16)"
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "enNumbers": [
+    "66",
+    "25"
+  ],
+  "ruNumbers": [
+    "15",
+    "2003",
+    "2",
+    "66",
+    "25"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "Broadcryers of Waterdeep",
+    "IV: Know Thy Sources, Part Two"
+  ],
+  "rubrics": [
+    "IV. Знай свои источники, часть 2"
+  ],
+  "cycle": [
+    {
+      "id": "RL-007",
+      "x": "dnd/rl/20030903a",
+      "name": "Realmslore Broadcryers of Waterdeep I: News for Sale By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part One"
+    },
+    {
+      "id": "RL-008",
+      "x": "dnd/rl/20030917a",
+      "name": "Realmslore Broadcryers of Waterdeep II: Perils and Presses By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Two"
+    },
+    {
+      "id": "RL-009",
+      "x": "dnd/rl/20031001a",
+      "name": "Realmslore Broadcryers of Waterdeep III: Know Thy Sources, Part One By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Three"
+    },
+    {
+      "id": "RL-010",
+      "x": "dnd/rl/20031015a",
+      "name": "Realmslore Broadcryers of Waterdeep IV: Know Thy Sources, Part Two By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Four"
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg"
+  ],
+  "rhDiff": [
+    "- satrical",
+    "+ satirical"
+  ],
+  "checks": {
+    "2": [
+      "Веймута на север",
+      "Форсбара",
+      "Воя Ветра",
+      "Речной улицы",
+      "Речным воротам",
+      "погонщики",
+      "охранников",
+      "повозки",
+      "упряжь",
+      "тягловый скот",
+      "верховых лошадей",
+      "по суше и по воде"
+    ],
+    "3": [
+      "Вотердипского проспекта",
+      "десятки",
+      "дюжине",
+      "Свечного переулка",
+      "жрецы и миряне",
+      "благочестивыми листками"
+    ],
+    "4": [
+      "Тиморе",
+      "азартным играм",
+      "Вокин",
+      "Латандера",
+      "организациях",
+      "золочёные листки",
+      "от трёх клювов до осколка"
+    ],
+    "5": [
+      "моряков",
+      "клочья",
+      "Портовом районе",
+      "Рубку Ралагута",
+      "западной стороне Улиточной улицы",
+      "в полуквартале к югу от улицы Шестры"
+    ],
+    "6": [
+      "Рынке",
+      "Купеческом пути",
+      "Базарной улице",
+      "Высокой дороге",
+      "Сазерлейне",
+      "Джултун",
+      "Поющего Дельфина",
+      "Стормстара",
+      "Копий",
+      "Взглядов"
+    ],
+    "7": [
+      "Шёпотов",
+      "молчаливых",
+      "домов увеселений",
+      "книжечки погорячее"
+    ],
+    "8": [
+      "северной половине",
+      "ничего, кроме фактов",
+      "Счастливчик",
+      "66 зм",
+      "25 драконов"
+    ],
+    "9": [
+      "достойным особам",
+      "когти",
+      "охоте",
+      "кутежи",
+      "в чём",
+      "с кем"
+    ],
+    "10": [
+      "вчерашние деньги",
+      "старой знати",
+      "новой знатью"
+    ],
+    "11": [
+      "зажигательные листки",
+      "Лордах",
+      "дворцовых чиновниках"
+    ],
+    "12": [
+      "тщеславие",
+      "похоти",
+      "взаправду",
+      "каждом районе",
+      "посмеяться над Вотердипом"
+    ]
+  },
+  "paragraphs": [
+    [
+      2,
+      "Our tour of broadcryers continues north up th",
+      "Продолжим нашу прогулку по местам, где торгую"
+    ],
+    [
+      3,
+      "At the moot of the High Road and Waterdeep Wa",
+      "На перекрёстке Высокой дороги и Вотердипского"
+    ],
+    [
+      4,
+      "The most popular are Thy Daily Luck , dedicat",
+      "Самые ходовые из них — *«Удача твоя насущная»"
+    ],
+    [
+      5,
+      "The tendency of many sailors to make rough sp",
+      "У многих моряков в обычае грубо подшучивать н"
+    ],
+    [
+      6,
+      "In the rest of the city, broadcryers work in ",
+      "В остальных частях города глашатаи торгуют на"
+    ],
+    [
+      7,
+      "On pleasant evenings, the Street of Whispers ",
+      "Погожими вечерами на улице Шёпотов можно встр"
+    ],
+    [
+      8,
+      "Most popular in the northern half of the city",
+      "В северной половине города наибольшим успехом"
+    ],
+    [
+      9,
+      "Those nobles and ambitious coin-rich social c",
+      "У этих самых дворян и у честолюбивых богачей,"
+    ],
+    [
+      10,
+      "The wealthy who want to become nobles read as",
+      "Богачи, мечтающие получить дворянство, читают"
+    ],
+    [
+      11,
+      "Waterdeep also sports a variety of short-live",
+      "Есть в Вотердипе и всевозможные недолговечные"
+    ],
+    [
+      12,
+      "One satrical broadsheet that mocks well-known",
+      "А есть ещё печально знаменитый *«Синий единор"
+    ]
+  ],
+  "emphasis": [
+    "Calagar's Caravans",
+    "Thaeler's Coinwatch",
+    "Thy Daily Luck",
+    "Merchants' True Friend",
+    "The Eternal Dawn",
+    "Vigilant Citizen",
+    "The North Wind",
+    "Lady Amaranth's Falcon",
+    "The Anklet",
+    "Burnstel's Oracular",
+    "The Sword in the Sun",
+    "Hulbrant's Record",
+    "The New Waterdhavian",
+    "Halivar's Lords and Ladies",
+    "Mouth of True Waterdeep",
+    "The Mocking Minstrel",
+    "The Blue Unicorn"
+  ],
+  "italic": [
+    "«Караваны Калагара»",
+    "«Монетный дозор Тейлера»",
+    "«Удача твоя насущная»",
+    "«Верный друг купцов»",
+    "«Вечный рассвет»",
+    "«Бдительный горожанин»",
+    "«Северный ветер»",
+    "«Сокол леди Амарант»",
+    "«Браслет на щиколотке»",
+    "«Оракул Бёрнстела»",
+    "«Меч на солнце»",
+    "«Хроника Халбранта»",
+    "«Новый вотердипец»",
+    "«Лордов и леди Халивара»",
+    "«Уста истинного Вотердипа»",
+    "«Менестрель-насмешник»",
+    "«Синий единорог»"
+  ],
+  "prices": [
+    "three nibs to a shard",
+    "66 gp",
+    "25 dragons"
+  ],
+  "map": [
+    "Singing Dolphin Branch",
+    "Waterdeep Way",
+    "River Gate",
+    "River Gate",
+    "SHESSTRA’S STREET",
+    "CANDLE LANE",
+    "THE FORCEBAR",
+    "STREET OF LANCES",
+    "STORMSTAR’S RIDE",
+    "STREET OF GLANCES",
+    "THE SUTHERLANE",
+    "STREET OF WHISPERS",
+    "SNAIL STREET",
+    "SNAIL STREET",
+    "RIVER STREET",
+    "THE HIGH ROAD",
+    "THE WAY OF THE DRAGON",
+    "THE HIGH ROAD",
+    "THE HIGH ROAD",
+    "THE HIGH ROAD",
+    "THE HIGH ROAD",
+    "TRADER’S WAY",
+    "BAZAAR STREET",
+    "JULTHOON STREET",
+    "THE STREET OF THE SINGING DOLPHIN",
+    "WATERDEEP WAY",
+    "THE HIGH ROAD (4mi)",
+    "WAYMOOT"
+  ]
+}

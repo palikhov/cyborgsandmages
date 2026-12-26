@@ -1,0 +1,914 @@
+{
+  "type": "paragraph",
+  "children": [
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "По мрачному полю битвы брёл я одинок,",
+          "position": {
+            "start": {
+              "line": 32,
+              "column": 2,
+              "offset": 3582
+            },
+            "end": {
+              "line": 32,
+              "column": 39,
+              "offset": 3619
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 32,
+          "column": 1,
+          "offset": 3581
+        },
+        "end": {
+          "line": 32,
+          "column": 40,
+          "offset": 3620
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 32,
+          "column": 40,
+          "offset": 3620
+        },
+        "end": {
+          "line": 33,
+          "column": 1,
+          "offset": 3622
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "И душу мне растревожил дальний эльфийский рог.",
+          "position": {
+            "start": {
+              "line": 33,
+              "column": 2,
+              "offset": 3623
+            },
+            "end": {
+              "line": 33,
+              "column": 48,
+              "offset": 3669
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 33,
+          "column": 1,
+          "offset": 3622
+        },
+        "end": {
+          "line": 33,
+          "column": 49,
+          "offset": 3670
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 33,
+          "column": 49,
+          "offset": 3670
+        },
+        "end": {
+          "line": 34,
+          "column": 1,
+          "offset": 3672
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Он звал над высокими холмами за луной,",
+          "position": {
+            "start": {
+              "line": 34,
+              "column": 2,
+              "offset": 3673
+            },
+            "end": {
+              "line": 34,
+              "column": 40,
+              "offset": 3711
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 34,
+          "column": 1,
+          "offset": 3672
+        },
+        "end": {
+          "line": 34,
+          "column": 41,
+          "offset": 3712
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 34,
+          "column": 41,
+          "offset": 3712
+        },
+        "end": {
+          "line": 35,
+          "column": 1,
+          "offset": 3714
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Он звал из страны, что скоро найду я.",
+          "position": {
+            "start": {
+              "line": 35,
+              "column": 2,
+              "offset": 3715
+            },
+            "end": {
+              "line": 35,
+              "column": 39,
+              "offset": 3752
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 35,
+          "column": 1,
+          "offset": 3714
+        },
+        "end": {
+          "line": 35,
+          "column": 40,
+          "offset": 3753
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 35,
+          "column": 40,
+          "offset": 3753
+        },
+        "end": {
+          "line": 36,
+          "column": 1,
+          "offset": 3755
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Браселдор, где эльфы горды, как встарь,",
+          "position": {
+            "start": {
+              "line": 36,
+              "column": 2,
+              "offset": 3756
+            },
+            "end": {
+              "line": 36,
+              "column": 41,
+              "offset": 3795
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 36,
+          "column": 1,
+          "offset": 3755
+        },
+        "end": {
+          "line": 36,
+          "column": 42,
+          "offset": 3796
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 36,
+          "column": 42,
+          "offset": 3796
+        },
+        "end": {
+          "line": 37,
+          "column": 1,
+          "offset": 3798
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "И громко трубят в рога,",
+          "position": {
+            "start": {
+              "line": 37,
+              "column": 2,
+              "offset": 3799
+            },
+            "end": {
+              "line": 37,
+              "column": 25,
+              "offset": 3822
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 37,
+          "column": 1,
+          "offset": 3798
+        },
+        "end": {
+          "line": 37,
+          "column": 26,
+          "offset": 3823
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 37,
+          "column": 26,
+          "offset": 3823
+        },
+        "end": {
+          "line": 38,
+          "column": 1,
+          "offset": 3825
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Зовут тебя, зовут меня,",
+          "position": {
+            "start": {
+              "line": 38,
+              "column": 2,
+              "offset": 3826
+            },
+            "end": {
+              "line": 38,
+              "column": 25,
+              "offset": 3849
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 38,
+          "column": 1,
+          "offset": 3825
+        },
+        "end": {
+          "line": 38,
+          "column": 26,
+          "offset": 3850
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 38,
+          "column": 26,
+          "offset": 3850
+        },
+        "end": {
+          "line": 39,
+          "column": 1,
+          "offset": 3852
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Зовут всех, в ком жажда воли жарче огня.",
+          "position": {
+            "start": {
+              "line": 39,
+              "column": 2,
+              "offset": 3853
+            },
+            "end": {
+              "line": 39,
+              "column": 42,
+              "offset": 3893
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 39,
+          "column": 1,
+          "offset": 3852
+        },
+        "end": {
+          "line": 39,
+          "column": 43,
+          "offset": 3894
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 39,
+          "column": 43,
+          "offset": 3894
+        },
+        "end": {
+          "line": 40,
+          "column": 1,
+          "offset": 3896
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Браселдор, где бегут затерянные пути,",
+          "position": {
+            "start": {
+              "line": 40,
+              "column": 2,
+              "offset": 3897
+            },
+            "end": {
+              "line": 40,
+              "column": 39,
+              "offset": 3934
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 40,
+          "column": 1,
+          "offset": 3896
+        },
+        "end": {
+          "line": 40,
+          "column": 40,
+          "offset": 3935
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 40,
+          "column": 40,
+          "offset": 3935
+        },
+        "end": {
+          "line": 41,
+          "column": 1,
+          "offset": 3937
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Ни в тумане, ни в тени, ни на солнце следа не найти.",
+          "position": {
+            "start": {
+              "line": 41,
+              "column": 2,
+              "offset": 3938
+            },
+            "end": {
+              "line": 41,
+              "column": 54,
+              "offset": 3990
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 41,
+          "column": 1,
+          "offset": 3937
+        },
+        "end": {
+          "line": 41,
+          "column": 55,
+          "offset": 3991
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 41,
+          "column": 55,
+          "offset": 3991
+        },
+        "end": {
+          "line": 42,
+          "column": 1,
+          "offset": 3993
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Край зелёный, край красы,",
+          "position": {
+            "start": {
+              "line": 42,
+              "column": 2,
+              "offset": 3994
+            },
+            "end": {
+              "line": 42,
+              "column": 27,
+              "offset": 4019
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 42,
+          "column": 1,
+          "offset": 3993
+        },
+        "end": {
+          "line": 42,
+          "column": 28,
+          "offset": 4020
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 42,
+          "column": 28,
+          "offset": 4020
+        },
+        "end": {
+          "line": 43,
+          "column": 1,
+          "offset": 4022
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Светлым и далёким мне являлся ты во сне.",
+          "position": {
+            "start": {
+              "line": 43,
+              "column": 2,
+              "offset": 4023
+            },
+            "end": {
+              "line": 43,
+              "column": 42,
+              "offset": 4063
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 43,
+          "column": 1,
+          "offset": 4022
+        },
+        "end": {
+          "line": 43,
+          "column": 43,
+          "offset": 4064
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 43,
+          "column": 43,
+          "offset": 4064
+        },
+        "end": {
+          "line": 44,
+          "column": 1,
+          "offset": 4066
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Браселдор, ты вечно ждёшь меня,",
+          "position": {
+            "start": {
+              "line": 44,
+              "column": 2,
+              "offset": 4067
+            },
+            "end": {
+              "line": 44,
+              "column": 33,
+              "offset": 4098
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 44,
+          "column": 1,
+          "offset": 4066
+        },
+        "end": {
+          "line": 44,
+          "column": 34,
+          "offset": 4099
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 44,
+          "column": 34,
+          "offset": 4099
+        },
+        "end": {
+          "line": 45,
+          "column": 1,
+          "offset": 4101
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "А троп к тебе не вижу я.",
+          "position": {
+            "start": {
+              "line": 45,
+              "column": 2,
+              "offset": 4102
+            },
+            "end": {
+              "line": 45,
+              "column": 26,
+              "offset": 4126
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 45,
+          "column": 1,
+          "offset": 4101
+        },
+        "end": {
+          "line": 45,
+          "column": 27,
+          "offset": 4127
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 45,
+          "column": 27,
+          "offset": 4127
+        },
+        "end": {
+          "line": 46,
+          "column": 1,
+          "offset": 4129
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Нежна голубая дымка, темны деревья,",
+          "position": {
+            "start": {
+              "line": 46,
+              "column": 2,
+              "offset": 4130
+            },
+            "end": {
+              "line": 46,
+              "column": 37,
+              "offset": 4165
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 46,
+          "column": 1,
+          "offset": 4129
+        },
+        "end": {
+          "line": 46,
+          "column": 38,
+          "offset": 4166
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 46,
+          "column": 38,
+          "offset": 4166
+        },
+        "end": {
+          "line": 47,
+          "column": 1,
+          "offset": 4168
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Ещё темнее взор из-за листвы.",
+          "position": {
+            "start": {
+              "line": 47,
+              "column": 2,
+              "offset": 4169
+            },
+            "end": {
+              "line": 47,
+              "column": 31,
+              "offset": 4198
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 47,
+          "column": 1,
+          "offset": 4168
+        },
+        "end": {
+          "line": 47,
+          "column": 32,
+          "offset": 4199
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 47,
+          "column": 32,
+          "offset": 4199
+        },
+        "end": {
+          "line": 48,
+          "column": 1,
+          "offset": 4201
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Я должен тебя найти,",
+          "position": {
+            "start": {
+              "line": 48,
+              "column": 2,
+              "offset": 4202
+            },
+            "end": {
+              "line": 48,
+              "column": 22,
+              "offset": 4222
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 48,
+          "column": 1,
+          "offset": 4201
+        },
+        "end": {
+          "line": 48,
+          "column": 23,
+          "offset": 4223
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 48,
+          "column": 23,
+          "offset": 4223
+        },
+        "end": {
+          "line": 49,
+          "column": 1,
+          "offset": 4225
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Я верю в тебя,",
+          "position": {
+            "start": {
+              "line": 49,
+              "column": 2,
+              "offset": 4226
+            },
+            "end": {
+              "line": 49,
+              "column": 16,
+              "offset": 4240
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 49,
+          "column": 1,
+          "offset": 4225
+        },
+        "end": {
+          "line": 49,
+          "column": 17,
+          "offset": 4241
+        }
+      }
+    },
+    {
+      "type": "break",
+      "position": {
+        "start": {
+          "line": 49,
+          "column": 17,
+          "offset": 4241
+        },
+        "end": {
+          "line": 50,
+          "column": 1,
+          "offset": 4243
+        }
+      }
+    },
+    {
+      "type": "emphasis",
+      "children": [
+        {
+          "type": "text",
+          "value": "Браселдор, с тобой связую жизнь мою.",
+          "position": {
+            "start": {
+              "line": 50,
+              "column": 2,
+              "offset": 4244
+            },
+            "end": {
+              "line": 50,
+              "column": 38,
+              "offset": 4280
+            }
+          }
+        }
+      ],
+      "position": {
+        "start": {
+          "line": 50,
+          "column": 1,
+          "offset": 4243
+        },
+        "end": {
+          "line": 50,
+          "column": 39,
+          "offset": 4281
+        }
+      }
+    }
+  ],
+  "position": {
+    "start": {
+      "line": 32,
+      "column": 1,
+      "offset": 3581
+    },
+    "end": {
+      "line": 50,
+      "column": 39,
+      "offset": 4281
+    }
+  }
+}

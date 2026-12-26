@@ -1,0 +1,17 @@
+$ node scripts/publish-translation.mjs "check" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2LODsC\\publication.json"
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-3.mdx",
+  "changedFiles": [],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-3",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "check"
+}

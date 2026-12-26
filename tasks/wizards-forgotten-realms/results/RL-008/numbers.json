@@ -1,0 +1,219 @@
+{
+  "enNumbers": [],
+  "ruNumbers": [
+    "17",
+    "2003"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Realmslore",
+    "Broadcryers of Waterdeep",
+    "II: Perils and Presses"
+  ],
+  "rubrics": [
+    "II. Опасности и печатные станки"
+  ],
+  "cycle": [
+    {
+      "id": "RL-007",
+      "x": "dnd/rl/20030903a",
+      "name": "Realmslore Broadcryers of Waterdeep I: News for Sale By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part One"
+    },
+    {
+      "id": "RL-008",
+      "x": "dnd/rl/20030917a",
+      "name": "Realmslore Broadcryers of Waterdeep II: Perils and Presses By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Two"
+    },
+    {
+      "id": "RL-009",
+      "x": "dnd/rl/20031001a",
+      "name": "Realmslore Broadcryers of Waterdeep III: Know Thy Sources, Part One By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Three"
+    },
+    {
+      "id": "RL-010",
+      "x": "dnd/rl/20031015a",
+      "name": "Realmslore Broadcryers of Waterdeep IV: Know Thy Sources, Part Two By Ed Greenwood",
+      "page": "Realmslore: Broadcryers of Waterdeep, Part Four"
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg"
+  ],
+  "rhDiff": [
+    "- doppleganger!",
+    "+ doppelganger!"
+  ],
+  "checks": {
+    "2": [
+      "магистры",
+      "оскорблении",
+      "Стражи",
+      "Гвардии",
+      "чиновников",
+      "ложь"
+    ],
+    "3": [
+      "гильдии",
+      "дворянские семьи",
+      "длинные ручищи",
+      "печатные станки",
+      "кисти",
+      "рёбра",
+      "Обычно."
+    ],
+    "4": [
+      "вымышленных",
+      "двух неожиданных"
+    ],
+    "5": [
+      "спесивые",
+      "лорд Пиргерон",
+      "точностью",
+      "чужеземца",
+      "рвением",
+      "целый год",
+      "расходы"
+    ],
+    "6": [
+      "подставить",
+      "соперников",
+      "Несколько месяцев",
+      "во всех красках",
+      "следующий"
+    ],
+    "7": [
+      "гномы",
+      "полурослики",
+      "Хомброуду",
+      "подражателям",
+      "преемникам",
+      "несколько тысяч",
+      "раздвижная рама",
+      "зажимами",
+      "форму",
+      "клиньев",
+      "топорика"
+    ],
+    "8": [
+      "молотка",
+      "чеканов",
+      "зеркальном",
+      "поверхностью",
+      "валик",
+      "пергамента",
+      "лопаткам"
+    ],
+    "9": [
+      "просушки",
+      "несколько наборов",
+      "словоковы",
+      "дважды за год",
+      "*непременно*",
+      "стричь монету"
+    ],
+    "10": [
+      "Ирбрит Отамон",
+      "Северном районе",
+      "северной стороне",
+      "улицы Саштар",
+      "напротив виллы",
+      "Танн",
+      "обеих сторонах",
+      "бумаги",
+      "свитки"
+    ],
+    "11": [
+      "крики глашатаев",
+      "Северного района"
+    ],
+    "12": [
+      "дома увеселений",
+      "доппельгангером",
+      "муж"
+    ],
+    "13": [
+      "А ещё"
+    ],
+    "14": [
+      "хранилищ Замка",
+      "тысячи золотых драконов",
+      "Тайных лордов"
+    ]
+  },
+  "paragraphs": [
+    [
+      2,
+      "Although magisters of the city have firmly ap",
+      "Городские магистры во всей строгости применяю"
+    ],
+    [
+      3,
+      "However, both guilds and noble families have ",
+      "Впрочем, случалось, что и гильдии, и дворянск"
+    ],
+    [
+      4,
+      "Interestingly, attempts to intimidate broadcr",
+      "Глашатаев пытались так запугать, чтобы впредь"
+    ],
+    [
+      5,
+      "First, the haughty broadsheets (those read by",
+      "Во-первых, самые спесивые листки (те, что чит"
+    ],
+    [
+      6,
+      "This edict caused an uproar in the city (and ",
+      "Указ этот поднял в городе страшный переполох "
+    ],
+    [
+      7,
+      "Though they prefer to churn out endless short",
+      "Многие гномы и полурослики Вотердипа больше в"
+    ],
+    [
+      8,
+      "The rows of script are formed in thin metal b",
+      "Строки делают из тонких металлических полосок"
+    ],
+    [
+      9,
+      "A good printing establishment has lots of cle",
+      "В хорошей печатне вдоволь чистого места, где "
+    ],
+    [
+      10,
+      "The sage Irbryth Authamaun (his home and offi",
+      "Мудрец Ирбрит Отамон (живёт и принимает посет"
+    ],
+    [
+      11,
+      "Most Waterdhavians would agree with that defi",
+      "Большинство вотердипцев с этим определением с"
+    ],
+    [
+      12,
+      "\"Festhall lady revealed as doppleganger! Make",
+      "«Красотка из дома увеселений оказалась доппел"
+    ],
+    [
+      13,
+      "and:",
+      "А ещё вот такой."
+    ],
+    [
+      14,
+      "\"Thousands of dragons missing from Castle vau",
+      "«Из хранилищ Замка пропали тысячи золотых дра"
+    ]
+  ],
+  "emphasis": [
+    "will",
+    "непременно"
+  ]
+}

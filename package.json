@@ -9,7 +9,7 @@
 		"dev": "astro dev",
 		"start": "astro dev",
 		"build": "astro build && pnpm run search:index",
-		"search:index": "pagefind --site .vercel/output/static --glob \"posts/**/*.html\"",
+		"search:index": "pagefind --site .vercel/output/static --glob \"posts/**/*.html\" && node scripts/bundle-pagefind.mjs",
 		"preview": "astro preview",
 		"astro": "astro",
 		"translation:publish": "node scripts/publish-translation.mjs",

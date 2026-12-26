@@ -6,19 +6,21 @@ import FormattedDate from '~components/FormattedDate.astro';
 
 interface Props {
 	post: CollectionEntry<'posts'>;
+	eager?: boolean;
 }
 
-const { post } = Astro.props;
+const { post, eager = false } = Astro.props;
 const cover = await cardCover(post.data.cover);
+const attributes = eager ? { ...cover.attributes, loading: "eager" as const } : cover.attributes;
 ---
 
 <div
 	class="prose mb-6 flex w-full max-w-none flex-col items-center font-serif sm:prose-lg sm:flex-row">
 	<a
-		href={`/posts/${post.slug}`}
+		href={`/posts/${post.slug}/`}
 		class="w-full sm:w-64 sm:min-w-max">
 		<img
-			{...cover.attributes}
+			{...attributes}
 			src={cover.src}
 			data-placeholder-cover={!post.data.cover ? "true" : undefined}
 			alt={post.data.title}
@@ -27,7 +29,7 @@ const cover = await cardCover(post.data.cover);
 	</a>
 	<div class="mt-4 sm:ml-6 sm:mt-0">
 		<a
-			href={`/posts/${post.slug}`}
+			href={`/posts/${post.slug}/`}
 			class="no-underline"
 			><h2 class="!my-1">{post.data.title}</h2></a
 		>
@@ -49,7 +51,7 @@ const cover = await cardCover(post.data.cover);
 
 		<p>
 			{post.data.description}<span>&nbsp;</span>
-			<a href={`/posts/${post.slug}`}>Читать &rarr;</a>
+			<a href={`/posts/${post.slug}/`}>Читать &rarr;</a>
 		</p>
 	</div>
 </div>

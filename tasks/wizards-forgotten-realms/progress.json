@@ -16174,7 +16174,7 @@
   },
   "RL-003": {
     "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QmLYbo",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 1.html",
@@ -16183,10 +16183,14 @@
         "sha256": "4759405c71188f4f6fe105e7325504584deceb6864ba4fb66cab29930c35fa54"
       }
     ],
-    "step": "fidelity",
-    "next": "Сверить с оригиналом и передать на независимую проверку",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030709a",
     "parts": [
@@ -16254,12 +16258,2100 @@
       }
     ],
     "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QmLYbo\\article-ab41fdac3516368b11b7aed790e51dc16ab39d0f8c22ae4851ff8fc72c441e3e.json",
-    "assets": 0,
+    "assets": 1,
     "attachments": 0,
     "title": "Предания Королевств. Сваха из Сембии, часть 1",
     "glossary": "The Matchmaker of Sembia, I: Making Matches for Coin, noble class, nobles of Sembia, new money, nobility, hot house, impostors, mountebanks, matchmakers, high family, servants, noble heir, bastard offspring, private revels, suitable matches, disguises, spending money, family elders, matchmaker, hired actors, drugs, Tempestra Glimmerfeather, the busiest lady in all Ordulin, Tempestra, gold-handled cane, socialites",
     "termUsage": "38 значений, первые употребления и решения в отчёте.",
     "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-QmLYbo\\publication.json",
-    "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-1.mdx"
+    "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-1.mdx",
+    "fidelity": "Проверены три места, происхождение новой знати, имущественные льготы, убийства слуг, две возможные участи детей, пиры, сопротивление молодых и способ скрыть расходы. Сохранены обе стороны брака, незаметный осмотр, испытания по заказу и средства принуждения. Сверены положение Ордулина, внешность, цвет волос и прядь именно у левого виска, слух о краске, причёска, духи, косметика, походка, трость, платные спутники и ирония насчёт славы.",
+    "independent": "review_fidelity проверил весь выпуск, 38 пар, переход и отсутствие файла. Учтены замечания к географии описания, широте arranged events, причёске, походке и one of the few. Уточнено, что Темпестра одна из немногих среди сембийцев, кто обходится без оплаты слухов.",
+    "proofreading": "Отдельно вычитаны заголовок, описание, все абзацы и приглашение читателю. Облегчены обороты о подражании аристократии, выборе партии и наружности свахи. Передана игра work with … or to через «работает… или которых обрабатывает». Слово drugs по контексту передано как «снадобья», вид не назван.",
+    "sourceReview": "[Шапки и границы четырёх частей](parts.json), архив Nijineko. Windows-1252, x=dnd/rl/20030709a в ссылке для печати и в ES-reference, 9 июля 2003 года. В имени файла Sembria с лишним r, в шапке и тексте Sembia. Автор Эд Гринвуд. Part One в title, I: Making Matches for Coin в шапке. Дублей нет, повторные заголовки относятся к другим частям.",
+    "formatReview": "Проверены шапка 550 и таблица 570 между разделителями, десять абзацев. Сохранены курсив other и смысл выделенного The, последняя ссылка на RL-004 ведёт к 20030723a. На [зеркале](https://realmshelps.net/faerun/lore/matchmaker1.shtml) совпали все девять основных абзацев, заключение со ссылкой есть только в HTML Wizards. Врезок, биографии и приложений нет.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "recheck": "[Проверка абзацев, выделений и продолжений](numbers.json). Вычитанные фрагменты сопоставлены с оригиналом в контексте. Выборки 44 и 41/42/32, затем 70 и 68/42/32. 38 пар, 27 новых. Фамилия сверена с рассказом о семье в RL-004 и выбором имени в RL-006. Одинаковое Part Two в подзаголовках RL-004 и RL-005 при разных номерах II и III и разных текстах. Проверить со следующими частями. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 1, обратных замен 0. Повторный план пуст."
+  },
+  "RL-004": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-i2u3Tg",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 2.html",
+        "title": "Realmslore: The Matchmaker of Sembia, Part Two",
+        "printId": "dnd/rl/20030723a",
+        "sha256": "a5983142826bcff66fa98cb3f77d360e28ac4e213fb82aefb761a3375ecaaabc"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 2.html",
+        "title": "Realmslore: The Matchmaker of Sembia, Part Two",
+        "printId": "dnd/rl/20030723a",
+        "sha256": "a5983142826bcff66fa98cb3f77d360e28ac4e213fb82aefb761a3375ecaaabc",
+        "headline": "The Matchmaker of Sembia",
+        "subtitle": "II: The Real Tempestra, Part Two",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20030723a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20030723a&pf=true",
+        "date": "2003-07-23",
+        "by": "Ed Greenwood",
+        "first": "Ask a Sembian if they know of the Glimmerfeather family, and they'll immediately name Tempestra (often with a smile that is part s",
+        "last": "er any mannish clothes. It was time to leave fish-stinking Marsember and see gleaming Suzail. It was time to start becoming noble.",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030723a\">The Matchmaker of Sembia</a> (2003-07-23)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030723a\">Realmslore: The Matchmaker of Sembia, Part Two</a> (2003-07-23)</li>"
+        ],
+        "related": [
+          "Matchmaker of Sembria 1.html",
+          "Matchmaker of Sembria 2.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20030723a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg",
+            "width": "191",
+            "height": "176",
+            "alt": null,
+            "context": "Ask a Sembian if they know of the Glimmerfeather family, and they'll immediately name",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-i2u3Tg\\article-3c83b653f2a9ffca2250ab06fddeb487f9a187036a68ea705db7c884a5319518.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Сваха из Сембии, часть 2",
+    "glossary": "II: The Real Tempestra, Part Two, Glimmerfeather family, the Glimmerfeathers, royal family, gilded crest, horned shield, bared sword, pineapple, Oethorood, a bit of a dragon, Gaunthaereena, Anthea Skrakelar, launderer, \"Mother\" Berlea, Anthea, weapons-merchant, agent, Marsemban, cut a buckle, sweet deal, slave-barge, the Marsemban, forgers, gown, Marsembans, boots, breeches",
+    "termUsage": "49 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-i2u3Tg\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2.mdx",
+    "fidelity": "Проверены имена обеих семей, Амн и Тетир, давность отъезда и гибель королевской семьи. На щите остриё влево вниз, рукоять вправо вверх, голова единорога вверху, ананас внизу. Проверены время смерти возлюбленной, два действия Антеи, полномочия, цена, покупатель в роли обвинителя и планы перепродажи, различие примерок, поведение воров и Антеи на крыше, сапоги, штаны и платье с вывески.",
+    "independent": "review_fidelity независимо сверил выпуск, 49 пар, герб и соседние заголовки. Приняты замечания к согласованию в рассказе о Гонтаэрине, подделке документов, заказу подгонки по фигуре и падению в переулке. Исправлены пунктуация в первом абзаце и оборот о Берлее.",
+    "proofreading": "Прочитаны описание и заголовки, легенда о семье, рассказ о прачке, обе авторские скобки и концовка. Разбиты длинные фразы, уточнено, кто кого искал, сохранены ирония о «заимствовании» сапог, дважды повторённые имя Антеи и «пора было».",
+    "sourceReview": "Архив Nijineko, Matchmaker of Sembria 2.html, Windows-1252. [Шапка и все четыре выпуска](parts.json). Проверены x=dnd/rl/20030723a, печать, дата 23 июля 2003 года по ES-reference, Ed Greenwood. В файле Sembria, в тексте и заголовке Sembia. Переход из первого выпуска, Part Two в title, номер II и подзаголовок The Real Tempestra, Part Two. Повтор Part Two в шапке III не делает тексты дублями.",
+    "formatReview": "В шапке и таблице 570 проверены все девять абзацев, в том числе герб, земное пояснение сделки и отступление о платьях. Основной текст совпал с [Realms Helps](https://realmshelps.net/faerun/lore/matchmaker2.shtml) по словам. Нет ссылок внутри текста, таблиц данных, врезок, приложений и анонса. В RL-005 следующим утром Антея отправляется в Сюзейл.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "recheck": "[Проверка абзацев, нумерации, герба и связи](numbers.json). Повторно сопоставлены отредактированные места с оригиналом и соседними фразами. До перевода 61 и 62/45/32, после словаря 88 и 91/45/32, 49 пар, 27 новых. Shield в геральдическом значении, warrior как характеристика, не класс. Cut a buckle передано с сохранением образа пряжки и пояснения автора. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-005": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2LODsC",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 3.html",
+        "title": "Realmslore: The Matchmaker of Sembia, Part Three",
+        "printId": "dnd/rl/20030806a",
+        "sha256": "051bdc8694557793646e645b9d5c83386550fd4a7990704823a88ec3f2154625"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 3.html",
+        "title": "Realmslore: The Matchmaker of Sembia, Part Three",
+        "printId": "dnd/rl/20030806a",
+        "sha256": "051bdc8694557793646e645b9d5c83386550fd4a7990704823a88ec3f2154625",
+        "headline": "The Matchmaker of Sembia",
+        "subtitle": "III: The Real Tempestra, Part Two",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20030806a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20030806a&pf=true",
+        "date": "2003-08-06",
+        "by": "Ed Greenwood",
+        "first": "Anthea Skrakelar left Marsember on the first coach for Suzail the next morning, looking (and smelling) like the fattest woman in a",
+        "last": "city of Sembia to another. Even as his love for Anthea deepened, \"accidents\" began to befall his most loyal and watchful servants.",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030806a\">The Matchmaker of Sembia</a> (2003-08-06)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030806a\">Realmslore: The Matchmaker of Sembia, Part Three</a> (2003-08-06)</li>"
+        ],
+        "related": [
+          "Matchmaker of Sembria 3.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20030806a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg",
+            "width": "191",
+            "height": "176",
+            "alt": null,
+            "context": "Anthea Skrakelar left Marsember on the first coach for Suzail the next morning, looki",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2LODsC\\article-2b0874487abc0e7e361a18168cdb39ee0cfa807b2862991dedb8b6c120e5e372.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Сваха из Сембии, часть 3",
+    "glossary": "III: The Real Tempestra, Part Two, purse, evenfeast, sneak-thieves, Thurnock's Cloaks & Gowns, Pendle Street, Thurnock, moneychanger, Royal Gardens, guard, Brender Sarrask, Raraedo's Old Gold and Silver Curios Shop, Raraedo, Crownever Lane, overnight house, Maerevvo's, Maerevvo, Seawind Lane, Pelumbra's Harborview, Pelumbra, eel, Mare's Tail, Blackbuck Lane, Sharaedra's Shimmerfall, Sharaedra, Sharaedra's, Stallion Street, Falconfeather's Fine Conveyances, Falconfeather, the Land of Fat Rich Merchants, Hansible Orsombar, titles, coat of arms, Hansible, Gryphgarposts, Asumbrar's Street, Asumbrar, Falconfeather's, deeds, contracts, scribes-for-hire, little love lass",
+    "termUsage": "74 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2LODsC\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-3.mdx",
+    "fidelity": "Сопоставлены первая карета, тряпицы и дорожный кошелёк, две разные ночёвки, купание в водостоке и решётка, лавки и расположение комнат. Проверены юго-запад от Рынка, две крыши, две трубы, две двери и два платья, удар колоколов, покупки и путь в Саэрлун. Сохранены тетирское и амнское происхождение титулов, двоякое «положить глаз», Грифгарпостс, условие ухудшения здоровья и намёк на судьбу слуг.",
+    "independent": "review_fidelity сверил всю статью, 74 пары, номера частей и медиа. Учтены уточнения к описанию денег в одежде, относительной лёгкости ношения денег после обмена, ассортименту лавки Шараэдры и тому, что героиня попала в дом Хансибла. Две доступные крыши соотнесены с ночлежкой Маэревво и соседним зданием до упоминания Пелумбры.",
+    "proofreading": "Вычитаны заголовки, описание и весь русский текст. Упрощены обороты о купании, обмене денег, выборе ночлега, открытии лавки и поездке с караваном. Проверены падежи, названия на вывесках и момент смены места действия.",
+    "sourceReview": "Nijineko, Windows-1252, Matchmaker of Sembria 3.html. [Сопоставление](parts.json) печатного x=dnd/rl/20030806a и ES-reference от 6 августа 2003 года, шапки, соседних текстов, заголовка, slug и реестров. Эд Гринвуд. В имени файла Sembria, в публикации Sembia. Номер III и Part Three определяют место в серии, повтор Part Two относится к подзаголовку The Real Tempestra и воспроизведён точно. Это продолжение RL-004, не дубль.",
+    "formatReview": "Сверены шапка и таблица 570, все восемь абзацев до «несчастных случаев» со слугами. Текст совпал с [зеркалом](https://realmshelps.net/faerun/lore/matchmaker3.shtml) по словам. Сохранены скобки автора и кавычки. Ссылок внутри статьи, анонса, врезок, сносок, таблиц данных и приложений нет.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "recheck": "[Сопоставление абзацев и четырёх пар предметов](numbers.json) повторено после правок. Выборки 87 и 81/50/47, затем 128 и 123/50/47. 74 пары, 42 новые. Улица Пендла, улица Жеребца, Королевские сады и переулок Морского Ветра по Гринвуду. [Blackbuck](https://www.mnhn.fr/en/blackbuck) — антилопа, название переулка переведено по значению. Оставлено созвучие Фалконфезер и Глиммерфезер для игры в RL-006. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-006": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-6tqlbv",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 4.html",
+        "title": "Realmslore: The Matchmaker of Sembia, Part Four",
+        "printId": "dnd/rl/20030820a",
+        "sha256": "4e0256a6c0fa9298c098bb8be1dcc8e32f4b37084b1f9a5cd1acbefc670b2810"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Matchmaker of Sembria 4.html",
+        "title": "Realmslore: The Matchmaker of Sembia, Part Four",
+        "printId": "dnd/rl/20030820a",
+        "sha256": "4e0256a6c0fa9298c098bb8be1dcc8e32f4b37084b1f9a5cd1acbefc670b2810",
+        "headline": "The Matchmaker of Sembia",
+        "subtitle": "IV: Tempestra in Her Glory",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20030820a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20030820a&pf=true",
+        "date": "2003-08-20",
+        "by": "Ed Greenwood",
+        "first": "Hansible Orsombar's love for his Anthea reached its height one moonlit night on a meadow of one of his farms in backcountry Sembia",
+        "last": "rvant to his, preferably not in his presence, and is always a personal request for his presence at such-and-such a time and place.",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030820a\">The Matchmaker of Sembia</a> (2003-08-20)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030820a\">Realmslore: The Matchmaker of Sembia, Part Four</a> (2003-08-20)</li>"
+        ],
+        "related": [
+          "Matchmaker of Sembria 4.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20030820a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg",
+            "width": "191",
+            "height": "176",
+            "alt": null,
+            "context": "Hansible Orsombar's love for his Anthea reached its height one moonlit night on a mea",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-6tqlbv\\article-b7f3df71c2be10142d00ab5c039e0f2ce27798d289865f8d17ee22e2a020b2f5.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Сваха из Сембии, часть 4",
+    "glossary": "IV: Tempestra in Her Glory, seal, creditors, Glimmerfeather, 3d6, 1d4+1, 19-20, Deceitful, Skill Focus (Appraise), Skill Focus (Diplomacy), assets, right match, flame society, etiquette, grandsirs, ladies, flying falcons, stallion races",
+    "termUsage": "92 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-6tqlbv\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-4.mdx",
+    "fidelity": "Проверены обстоятельства смерти, перепись дюжины самых дешёвых владений, десять лет в Сембии, выбор фамилии. Блок D&D 3.5 сверен по отдельным строкам от класса до 160 000 зм прочего имущества. Проверены 11 владений в четырёх городах, стоимость каждого более 20 000 зм, девять сдаются, средний доход 4 000 зм в месяц. Плата от 5 000 зм, впятеро больше для самых богатых, около 25 000 зм за большинство удачных браков, 1 000 зм при неудаче. Проверены ливрея, передача через слуг, отсутствие подарков, зрители, родные или спутник, развлечения, место и время.",
+    "independent": "review_fidelity проверил весь текст, 92 пары и параметры. Приняты уточнения о непроданном гербе из запаса Хансибла, дрожи в руках, споре кредиторов, продолжающихся поисках мужа, КЗ врасплох, пятикратной плате и о приглашении родных в дополнение к самой даме. Правки перепроверены.",
+    "proofreading": "Отдельно вычитаны заголовки, описание, рассказ, статистика и этикет. Проверены смена имён и созвучие Фалконфезер и Глиммерфезер, оформление денежных сумм и реплик, сохранены ирония начала и последняя оговорка об отсутствии грандсира при передаче приглашения.",
+    "sourceReview": "Nijineko, Matchmaker of Sembria 4.html, Windows-1252. [Шапки и границы четырёх частей](parts.json). Дата 20 августа 2003 года из ES-reference, печатный x=dnd/rl/20030820a. Автор Эд Гринвуд. Название страны в имени файла с лишним r. Part Four и IV в шапке и заголовке, совпадений с публикациями кроме связанных материалов нет.",
+    "formatReview": "Шапка и таблица 570, все 13 абзацев от развязки истории Хансибла до обратного приглашения грандсиру совпали по словам с [зеркалом Realms Helps](https://realmshelps.net/faerun/lore/matchmaker4.shtml). Сохранены курсив, выделение имени, четыре абзаца параметров, расценки, оба направления приглашения. В шапке зеркала ошибочный номер, взято авторское IV. Нет содержательных ссылок и вложений.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "recheck": "[Сопоставление чисел, знаков, атак и перечней](numbers.json). После правок проверены все значения, обе атаки и полные атаки, 12 навыков, три черты, три языка и семь сумм в зм. Выборки 107 и 105/56/33, затем 125 и 133/56/33. 92 пары, 18 новых. Deceitful — «Мошенник» по [русскому «Руководству игрока»](https://djvu.online/file/jD0mVlO7gWGxV). Дамарский — язык. Грандсир — местное обозначение мужчины из высшего общества. Проверен переход по смыслу от последней фразы RL-005. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101193146id_/http://archive.wizards.com/dnd/images/DnD_RealmsloreJuly3.jpg). Два золотых кольца, перевязанные розовой лентой. Размер 191 × 176. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-007": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-3SWsTK",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 1.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part One",
+        "printId": "dnd/rl/20030903a",
+        "sha256": "2902ffd5f1c690d095d7b8a2392691e3d97477d4808b70206a0fcf5c2ee9412a"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 1.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part One",
+        "printId": "dnd/rl/20030903a",
+        "sha256": "2902ffd5f1c690d095d7b8a2392691e3d97477d4808b70206a0fcf5c2ee9412a",
+        "headline": "Broadcryers of Waterdeep",
+        "subtitle": "I: News for Sale",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20030903a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20030903a&pf=true",
+        "date": "2003-09-03",
+        "by": "Ed Greenwood",
+        "first": "Only the most wealthy and powerful Waterdhavians can afford large private libraries of bound tomes. Though the majority of citizen",
+        "last": "is boots!\" \"New undead among us! They don't stink, you can't tell, they stay alive by taking part in the activities at festhalls!\"",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030903a\">Broadcryers of Waterdeep</a> (2003-09-03)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030903a\">Realmslore: Broadcryers of Waterdeep, Part One</a> (2003-09-03)</li>"
+        ],
+        "related": [
+          "Broadcryers of Waterdeep 1.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20030903a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+            "width": "146",
+            "height": "213",
+            "alt": null,
+            "context": "Only the most wealthy and powerful Waterdhavians can afford large private libraries o",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-3SWsTK\\article-b428f11ee56f1bc2f261a4a30a55f448ad5c54bda26b8271d3fa0dae7c4870df.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 1",
+    "glossary": "Broadcryers of Waterdeep, I: News for Sale, Waterdhavians, on top of Mount Waterdeep, short scroll, broadsheet, handwidth, pamphlet, parchment, goodwives, jacks, long scroll, ledger, newspaper, vegetable inks, Haumbroad, Haumbroad “the Humble”, High Road, nib, copper coin, Sharkroar, Horth Shalark, Berendarr’s World of Words, Berendarr, Waymoot, dragon, extras, printer, broadcryer, hidden Lord",
+    "termUsage": "51 значение с учётом дополнения при RL-014, первые употребления в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-3SWsTK\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-1.mdx",
+    "fidelity": "Сверены отсылка к горе, размеры книжки в две ладони на три, 30 страниц или дюжина, виды повестей, односторонняя рукопись и порядок двусторонней печати, ширина до трёх книжек, запах краски, этимология с сохранением *Haumbroad* и *broadsheets*, цены, обе лавки, периодичность, покупатели, все зазывные крики и авторские оговорки.",
+    "independent": "review_fidelity проверил шапку, все абзацы по обеим копиям, 50 пар, соседние части и медиа. Приняты уточнения о старых выпусках, частоте коротких книжек, торговле, цене, переводе похищения в рабство, написании заклинаний и названии самозванца. К северу от Веймута подтверждено первой фразой IV. После второго чтения призыв Хомброуда встроен в авторскую речь.",
+    "proofreading": "Вычитаны описание, заголовки и текст целиком. Уточнено значение поговорки без ограничения городскими новостями, устранены повторы о счетах и черепице, смягчена формулировка о прогреве красок, уточнены оба названия монет и кличка уличных продавцов.",
+    "sourceReview": "Nijineko, Windows-1252, Broadcryers of Waterdeep 1.html. [Сопоставление](parts.json) исходника с RL.zip, x=dnd/rl/20030903a печатной версии, датой в ES-reference (3 сентября 2003 года), заголовком страницы и шапкой Эда Гринвуда. Нумерация Part One и I согласуется с тремя следующими разными текстами. Поиск по URL, slug, имени, фрагментам и терминам не выявил дубля. «Все новости» описывает ту же тему, текст другой.",
+    "formatReview": "Шапка и 11 абзацев в таблице 570 до выкрика о нежити включительно. Сверка по словам с [Realms Helps](https://realmshelps.net/faerun/lore/broadcryers1.shtml) показала лишь две разницы написания, Traditonal и Traditional, clientele и clientèle. Сохранены скобки и все три выкрика. Нет врезок, таблиц данных, анонса, приложений, ссылок внутри статьи и подписей.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Повтор по исправленным абзацам и количествам](numbers.json). Выборки 57 и 45/40/37, после пополнения 86 и 82/40/37, после повторной вычитки 86 и 83/40/37. 50 соответствий, 30 новых. По getting-around-waterdeep улица в городе — Высокая дорога, перекрёсток — Веймут. По таблице и тексту surviving-in-waterdeep клюв (в других переводах также клин), дракон и Тайный лорд. При RL-014 отмечено прежнее употребление collectors в № 7. Теперь 51 значение, 30 новых в первом проходе. Текст без изменений. Повторены обе выборки и проверка по снимку. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-008": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-74NREF",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 2.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part Two",
+        "printId": "dnd/rl/20030917a",
+        "sha256": "a2ebb8208e07c7d449284769b1d1ba202b9162a9ef73bf9d0e602173f75fdea5"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 2.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part Two",
+        "printId": "dnd/rl/20030917a",
+        "sha256": "a2ebb8208e07c7d449284769b1d1ba202b9162a9ef73bf9d0e602173f75fdea5",
+        "headline": "Broadcryers of Waterdeep",
+        "subtitle": "II: Perils and Presses",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20030917a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20030917a&pf=true",
+        "date": "2003-09-17",
+        "by": "Ed Greenwood",
+        "first": "Although magisters of the city have firmly applied the \"blasphemy against\" laws to broadcryers who misquote Watch, Guard, and city",
+        "last": "r! Make sure your husband is truly your own!\" and: \"Thousands of dragons missing from Castle vaults! Masked Lords to be arrested!\"",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030917a\">Broadcryers of Waterdeep</a> (2003-09-17)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030917a\">Realmslore: Broadcryers of Waterdeep, Part Two</a> (2003-09-17)</li>"
+        ],
+        "related": [
+          "Broadcryers of Waterdeep 2.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20030917a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+            "width": "146",
+            "height": "213",
+            "alt": null,
+            "context": "Although magisters of the city have firmly applied the \"blasphemy against\" laws to br",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-74NREF\\article-1aacecedb2ba39660fafbe336fc1d04ed292ad2818babc19985afcd96472210e.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 2",
+    "glossary": "II: Perils and Presses, magisters, “blasphemy against” laws, Watch, Guard, city officials, thugs, long hard arms, press, Lord Piergeiron, outlander, edict, frame press, adjustable frame, clamps, cast, layout, shims, wedges, punching, metal punches, paddles, printing establishment, hammerwords, coin skimming, Irbryth Authamaun, Sashtar Street, Thann, North Ward, broad cries, doppleganger, Castle, Masked Lords",
+    "termUsage": "57 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-74NREF\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-2.mdx",
+    "fidelity": "Проверены пределы свободы печати, наниматели, оговорка «Обычно», оба препятствия, точность цитирования как условие, подозреваемые, год оплаты расходов сверх наказания, провокации и рост продаж. Сверены тысячи станков, сборка и крепление формы, зеркальное расположение букв, рельеф, краска и пергамент на лопатках, сушка, повтор дважды за год, расположение дома напротив виллы, бумага в цитате и обе новости.",
+    "independent": "review_fidelity проверил 13 абзацев, шапку, 57 соответствий, иллюстрацию, зеркало и продолжения. Уточнены предмет расследования, связь подозреваемых с конкретным листком и соперниками, обе стороны бумаги, время выкриков и монеты. Новая редакция принята.",
+    "proofreading": "Весь русский текст, включая описание и заголовок, прочитан отдельно. Исправлены двусмысленности о нанимателях и намёках, уточнено, как давно печатали книжки, смягчена конструкция о наборщиках. Сохранён образ прозвища мастеров и выражение о жульничестве.",
+    "sourceReview": "Nijineko, Windows-1252, Broadcryers of Waterdeep 2.html. [Сверка](parts.json) с RL.zip, шапкой Эда Гринвуда, x=dnd/rl/20030917a, ссылкой печати, ES-reference от 17 сентября 2003 года, всеми четырьмя заголовками, границами и реестрами. Part Two и II. Другого перевода по названию, slug, URL и фрагментам не обнаружено.",
+    "formatReview": "Сверены шапка и 13 абзацев таблицы 570, начиная с магистров и до выкрика об аресте. Сохранены курсив will, отдельная связка и обе реплики, скобки. В [копии Realms Helps](https://realmshelps.net/faerun/lore/broadcryers2.shtml) исправлено написание doppleganger на doppelganger, остальной текст совпал по словам. Врезок, таблиц данных, приложений, переходов в тексте, сносок нет.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Сверка после правок](numbers.json), включая авторский курсив. Подборки 85 и 62/55/52, затем 117 и 102/55/52. 57 значений, 33 новых. По словарю Пиргерон, в тегах вне статьи встречается Пиргейрон Паладинсон. В статье не ставился персональный тег. Службы и статья об оскорблении по law-and-order-in-waterdeep, Саштар по lost-lore-of-the-realms-14. Masked Lords — Тайные лорды, отдельно от титула Ваэрауна. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-009": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-mCccXm",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 3.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part Three",
+        "printId": "dnd/rl/20031001a",
+        "sha256": "24883b9113182769c9fb0e0f46f752f2b0edc67a2c62e4fe1d20859450f64179"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 3.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part Three",
+        "printId": "dnd/rl/20031001a",
+        "sha256": "24883b9113182769c9fb0e0f46f752f2b0edc67a2c62e4fe1d20859450f64179",
+        "headline": "Broadcryers of Waterdeep",
+        "subtitle": "III: Know Thy Sources, Part One",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031001a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031001a&pf=true",
+        "date": "2003-10-01",
+        "by": "Ed Greenwood",
+        "first": "The most aggressive broadcryers take up stations inside the city gates (Waymoot near the South Gate being the busiest), places man",
+        "last": "ew broadcryers along this stretch sell religious broadsheets, but these hit their real stride farther north, closer to the Plinth.",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031001a\">Broadcryers of Waterdeep</a> (2003-10-01)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031001a\">Realmslore: Broadcryers of Waterdeep, Part Three</a> (2003-10-01)</li>"
+        ],
+        "related": [
+          "Broadcryers of Waterdeep 3.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031001a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+            "width": "146",
+            "height": "213",
+            "alt": null,
+            "context": "The most aggressive broadcryers take up stations inside the city gates (Waymoot near ",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-mCccXm\\article-45550e5004b458480fec7737649223a49d607e3c6b36960f2bfffb6e2ad2fb86.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 3",
+    "glossary": "III: Know Thy Sources, Part One, Know Thy Sources, South Gate, Waterdeep Way, Way of the Dragon, highsunfest, villa, Watch officer, street vendor, Watchpost, street urchins, One-Legged Alram, Alram, eyepatch, seaboots, Straight Talk from the Docks, the seafarers’ forum, where all dirty truths are told, Seen on the Streets, Waterdeep Wazoo, Wazoo, the Wondrous Wazarra, Wazarra, Myrandra and Her Adventures Among the Nobles, Myrandra, Armagus Zool, Zool, carpet, shaking fever, Sartrara Zool, Forcebar, Astel Turjan, Turjan, Turjan’s Trumpet, young blade about town, Trumpet",
+    "termUsage": "56 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-mCccXm\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-3.mdx",
+    "fidelity": "Сверены места торговли, время обеда, условия работы в помещениях, содержание жалобы, соседняя улица, полчаса и последствия нарушения, задержание без штрафа, разные обязанности Гвардии и Стражи. Проверены полдюжины продавцов, одежда Алрама, обе его публикации, Ва и Зу, происхождение капитала, болезнь, семь лет, родство, печать через день, советы Турджана и религиозные листки севернее.",
+    "independent": "review_fidelity прочёл всю статью и сверил 56 значений, соседние части, часы, количества, выделения и иллюстрацию. Учтены правки к описанию границ маршрута, действию распоряжения, сумеркам, временному найму, эвфемизму о гостеприимстве. В описании не создаётся впечатления, что прогулка уже дошла до Плинта.",
+    "proofreading": "Вычитаны заголовки, описание и весь рассказ. Упрощены обороты о торговле в помещениях и на улице, расположении у ворот, сборе сведений о глашатаях и возможном нападении, устранены повторы и уточнены светские советы.",
+    "sourceReview": "Nijineko, Windows-1252, Broadcryers of Waterdeep 3.html. [Сопоставлены](parts.json) RL.zip, шапка, автор Эд Гринвуд, x=dnd/rl/20031001a, ссылка печати, ES-reference от 1 октября 2003 года, все четыре страницы и реестры. Part Three и III — номер в цикле. Part One относится к Know Thy Sources, прогулка продолжается в RL-010. По URL, фрагментам, заголовкам и slug другого перевода не найдено.",
+    "formatReview": "Шапка и восемь абзацев от городских ворот до Плинта совпадают по словам с [зеркалом](https://realmshelps.net/faerun/lore/broadcryers3.shtml). Все шесть курсивных названий сохранены. В таблице 570 нет ссылок, подписей, приложений, врезок, табличных данных и сносок.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Повтор по исправленным абзацам, числам и выделениям](numbers.json). Подборки 75 и 70/60/33, затем 110 и 108/60/33. 56 соответствий, 35 новых. Путь Дракона и Вотердипский проспект по getting-around-waterdeep, за пределами пакета также встречается «Драконий путь». Плинт по RT-012, в lost-lore-of-the-realms-14 «Постамент». [Форсбар](https://www.gameedu.eu/explore/forgotten-realms/term/the-forcebar/) — улица. Продолжение от неё подтверждено в начале RL-010. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-010": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-gXwdD3",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 4.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part Four",
+        "printId": "dnd/rl/20031015a",
+        "sha256": "e9d057f471a76f67a768bfd358c6476087d5d3ac0759b3faede496dfb68124f1"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031015a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Broadcryers of Waterdeep 4.html",
+        "title": "Realmslore: Broadcryers of Waterdeep, Part Four",
+        "printId": "dnd/rl/20031015a",
+        "sha256": "e9d057f471a76f67a768bfd358c6476087d5d3ac0759b3faede496dfb68124f1",
+        "headline": "Broadcryers of Waterdeep",
+        "subtitle": "IV: Know Thy Sources, Part Two",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031015a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031015a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031015a&pf=true",
+        "date": "2003-10-15",
+        "by": "Ed Greenwood",
+        "first": "Our tour of broadcryers continues north up the High Road from Waymoot. From the Forcebar to the Windhowl (the moot of River Street",
+        "last": "very ward and social stratum of the city; old copies even sell well as sheer \"laugh at Waterdeep\" entertainment in distant cities.",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031015a\">Broadcryers of Waterdeep</a> (2003-10-15)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031015a\">Realmslore: Broadcryers of Waterdeep, Part Four</a> (2003-10-15)</li>"
+        ],
+        "related": [
+          "Broadcryers of Waterdeep 4.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031015a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+            "width": "146",
+            "height": "213",
+            "alt": null,
+            "context": "Our tour of broadcryers continues north up the High Road from Waymoot. From the Force",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-gXwdD3\\article-582d4da02a3733897752c71f0e7fcbfec4c0737dd10ec9de27e93a8dff89d0cb.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Глашатаи Вотердипа, часть 4",
+    "glossary": "IV: Know Thy Sources, Part Two, Windhowl, River Street, River Gate, Calagar’s Caravans, Calagar, harness, draft beasts, Thaeler’s Coinwatch, Thaeler, those with big coin, pushcarts, Candle Lane, lay worshipers, devout broadsheets, Thy Daily Luck, gambling, Merchants’ True Friend, Waukeen, The Eternal Dawn, Lathanderite, gilded broadsheets, shard, sailors, Ralagut’s Wheelhouse, Ralagut, sundries shop, Snail Street, Shesstra’s Street, Shesstra, Trader’s Way, Bazaar Street, Sutherlane, Julthoon Street, Street of the Singing Dolphin, Stormstar’s Ride, Stormstar, Street of Lances, Street of Glances, Street of Whispers, silent broadcryers, Vigilant Citizen, The North Wind, lucky winner, Lady Amaranth’s Falcon, Lady Amaranth, The Anklet, Burnstel’s Oracular, Burnstel, The Sword in the Sun, Hulbrant’s Record, Hulbrant, The New Waterdhavian, Halivar’s Lords and Ladies, Halivar, Old Nobility, New Nobility, flaming broadsheets, Lords, Palace, Palace officials, Mouth of True Waterdeep, The Mocking Minstrel, The Blue Unicorn",
+    "termUsage": "102 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-gXwdD3\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-broadcryers-of-waterdeep-part-4.mdx",
+    "fidelity": "Сопоставлены направление от Веймута, граница торговли у Речных ворот, список объявлений, дюжина изданий и более, три культа, диапазон цены, западная сторона Улиточной улицы в полуквартале к югу от улицы Шестры, границы Рынка и маршруты. Сверены две цели молчаливых глашатаев, 66 зм и около 25 драконов, темы и аудитории всех газет, противопоставление старой и новой знати и происхождение реплик.",
+    "independent": "review_fidelity независимо сверил выпуск, улицы, 102 значения, все 17 изданий, числа и медиа. Исправлены двусмысленность о торговле книжками, отнесение литературных вкусов к старшим родственницам и намеренное использование подлинных реплик в чужом контексте.",
+    "proofreading": "Вычитаны все абзацы, заголовок, подзаголовок и описание. Облегчены перечисления о двух храмовых изданиях, улицах и пяти дворянских листках, переданы авторские насмешки, выправлена речь старших о трате денег.",
+    "sourceReview": "Nijineko, Windows-1252, Broadcryers of Waterdeep 4.html. [Сверены](parts.json) SHA с RL.zip, x=dnd/rl/20031015a печатной страницы, дата 15 октября 2003 года в ES-reference, шапка и автор Эд Гринвуд, четыре части и реестры. Part Four и IV, продолжение Know Thy Sources из RL-009. По URL, slug, названиям и фрагментам дублей нет.",
+    "formatReview": "Шапка и 11 абзацев в таблице 570, от продолжения прогулки до старых номеров в других городах. В [копии Realms Helps](https://realmshelps.net/faerun/lore/broadcryers4.shtml) одно исправление satrical → satirical. Сохранены скобки, вложенные кавычки и 17 выделенных названий. Нет врезок, таблиц данных, сносок, ссылок в тексте и приложений.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Повтор по числам, абзацам и порядку названий](numbers.json). Подборки 108 и 94/67/58, затем 171 и 167/67/58, 102 значения, 64 новых. [Подписи улиц](map-check.json) по текстовому слою [карты Вотердипа](https://adventurersleague.wordpress.com/wp-content/uploads/2018/08/waterdeep_map1.pdf#page=1). Вой Ветра определён в самом выпуске, на карте как Windhowl не найден. Одноимённый район Саэрлуна в Melvos Hammerstars 3 — другое место. Названия Улиточной улицы и улицы Шестры по eyes-of-the-dragon-part-3, улицы Поющего Дельфина по getting-around-waterdeep. Клюв, осколок и дракон по surviving-in-waterdeep. По последнему замечанию независимой вычитки обе части перечня о модницах и их матушках согласованы во множественном числе. Прежние проверки сохранены в validate-before-plural.txt и preview-before-plural.txt. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg). Глашатай с пачкой листков поднимает над головой свежий выпуск. Размер 146 × 213. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-011": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-ZTvpuL",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 1.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part One",
+        "printId": "dnd/rl/20031029a",
+        "sha256": "05b6725842b63f0e6f9a5148ab7f14d22585eb2883be682e2955f9bc83aa8b1d"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031029a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 1.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part One",
+        "printId": "dnd/rl/20031029a",
+        "sha256": "05b6725842b63f0e6f9a5148ab7f14d22585eb2883be682e2955f9bc83aa8b1d",
+        "headline": "Small Presses of Waterdeep, Part One",
+        "subtitle": "I: Endless Chapbooks",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031029a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031029a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031029a&pf=true",
+        "date": "2003-10-29",
+        "by": "Ed Greenwood",
+        "first": "The boom in broadsheets that has befallen the City of Splendors over the last thirty years was spurred by the tireless efforts of ",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031029a\">Small Presses of Waterdeep, Part One</a> (2003-10-29)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031029a\">Realmslore: Small Presses of Waterdeep, Part One</a> (2003-10-29)</li>"
+        ],
+        "related": [
+          "Small Presses of Waterdeep 1.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031029a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/Realmslore11_14_med.jpg",
+            "width": "175",
+            "height": "132",
+            "alt": null,
+            "context": "The boom in broadsheets that has befallen the City of Splendors over the last thirty ",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-ZTvpuL\\article-89b3acb9fcdc59b11f05650ef92296cba9cfa3fb7fcf399b3b300cb797d166ba.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Малые печатни Вотердипа, часть 1",
+    "glossary": "Small Presses of Waterdeep, Part One, Small Presses of Waterdeep, I: Endless Chapbooks, Emberstone Haumbroad, Emberstone, calligraphers, woodcut artists, spines, serials, religious tracts, feel the wonder, the True Secrets of, bestsellers, Whisper-Secrets of the Lords and Ladies of Waterdeep, Skullport: the Lurking Evil Below, Lashes of Loviatar: Beloved Pain and Those Who Seek It, The Exploits of Roral Readysword, Knight-Adventurer, Roral Readysword, Roral, Readysword, Knight-Adventurer, Engelvaer’s Poison and Sickness Remedies, Engelvaer, Herbs of the North and How to Recognize Them, Trade-Roads and Tavern-Notes: A Wayfarer’s Guide to Inns, Wells, Taverns, and Perils in the North, highcoin, Beyond the Dark Door: Sewers, Cellars, and Secret Passages of Castle Ward, sewers, cellars, Castle Ward, Broad Beneath My Back: Sixty Summers of Mattress-Making in Snail Street, Feuds of the Founders: Old Quarrels and Disputes of Early Waterdeep, Hunting Haurauthadoar: The Slaying of a Great Green Dragon, Haurauthadoar, Jossra’s Sayings: Mind-Governing Advice for All Social Occasions, Jossra, Lady Naga, and Why I Loved Her, Lord Malavar’s Moustache: A Mirthful Mystery of Old Waterdeep, Lord Malavar, Malavar, Malpurth’s Catalogue of Lances, Pendants, and Banners of Fallen Houses, Malpurth, Pendants, Banners, Fallen Houses, Moonfall: The Tragic Tale of a Dancer of Waterdeep, Moonfall, Songs on the Wind: Ghosts of the Old City, and What They Whisper to Me, Old City, That Old Cask: A Drinker’s Tales, old tome shops, bookshops, tomes",
+    "termUsage": "102 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-ZTvpuL\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-small-presses-of-waterdeep-part-1.mdx",
+    "fidelity": "Сверены 30 лет газетного дела и несколько столетий промысла, дюжина и 36 страниц, две ладони на три, толщина, кожа ротэ и плитки, разбухание обложек, разные вкусы читателей и все жанры. Проверены Общий язык, Фаэрун, все 18 названий по порядку, 60 лет, отсутствие наказания за копирование, саги по 20–40 книг, анонс и биография с тремя повторами.",
+    "independent": "review_fidelity сверил 26 фрагментов, шапку, обе выборки, 102 соответствия, факты, числа, выделения и иллюстрацию. Учтены замечания по рыцарю, томам, слугам, путеводителю и советам Джоссры. Исправления текста перечитаны. Последнее уточнение к knights учтено в общем словаре, где теперь прямо указано значение для героя книги.",
+    "proofreading": "Вычитан весь выпуск вместе со списком, биографией и описанием. Облегчено начало, уточнены перечни жанров и переход к неожиданным успехам, способы копирования, диапазон длины саг. Биография сверена с BK-001, местный контекст рубрики отличён от имени нарицательного.",
+    "sourceReview": "Nijineko, Windows-1252, Small Presses of Waterdeep 1.html. [Сопоставление](parts.json) с RL.zip, ES-reference от 29 октября 2003 года и печатной версией x=dnd/rl/20031029a. Заголовок, часть I, автор Эд Гринвуд, начало и конец, соседние три текста и реестры проверены. По URL, slug, фрагментам и названиям другого перевода нет.",
+    "formatReview": "Шапка и таблица 570, четыре предсказуемых и три полезных бестселлера, список из 11 других книжек, оставшиеся абзацы, анонс продолжения и биография за внутренним разделителем. Пустые элементы курсива и декоративная полоса не переданы. В [копии Realms Helps](https://realmshelps.net/faerun/lore/smallpress1.shtml) отсутствует анонс второй части, остальной текст совпал по словам. В оригинале нет ссылки из анонса, врезок, таблиц данных, сносок, приложений и ссылок в тексте.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Проверены акценты, названия, числа, список и биография](numbers.json), [двусторонняя сверка со словарём](glossary-cross.json), [сверка употреблений рыцаря](knights.json). Подборки 97 и 85/59/53, затем 148 и 147/59/53, после уточнений дважды 149 и 149/59/53. 102 значения, 53 новых. Рорал отдельно от шахматной фигуры. Пол танцора и рассказчика о леди Наге из заглавий не известен, выбран мужской род. Pendants интерпретировано как вымпелы рядом со знамёнами. Имена и книги сверены с продолжениями RL-012 и RL-013. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-012": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-91sZ1n",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 2.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part Two",
+        "printId": "dnd/rl/20031112a",
+        "sha256": "5d73a89e914f3b0bcfd4fe0562f760dde608997aa7b79a7ac0f66fdf2a7b99a9"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031112a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 2.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part Two",
+        "printId": "dnd/rl/20031112a",
+        "sha256": "5d73a89e914f3b0bcfd4fe0562f760dde608997aa7b79a7ac0f66fdf2a7b99a9",
+        "headline": "Small Presses of Waterdeep, Part Two",
+        "subtitle": "II: Titles of Note, Part One",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031112a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031112a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031112a&pf=true",
+        "date": "2003-11-12",
+        "by": "Ed Greenwood",
+        "first": "Any roster of the most popular, important, and useful chapbook titles published in Waterdeep will inevitably be subjective and hot",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031112a\">Small Presses of Waterdeep, Part Two</a> (2003-11-12)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031112a\">Realmslore: Small Presses of Waterdeep, Part Two</a> (2003-11-12)</li>"
+        ],
+        "related": [
+          "Small Presses of Waterdeep 2.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031112a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/Realmslore11_14_med.jpg",
+            "width": "175",
+            "height": "132",
+            "alt": null,
+            "context": "Any roster of the most popular, important, and useful chapbook titles published in Wa",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-91sZ1n\\article-fb975ce2c199ce1a293c633a13ebab53357af0d13fba16c26ca53be7239df1aa.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Малые печатни Вотердипа, часть 2",
+    "glossary": "Small Presses of Waterdeep, Part Two, II: Titles of Note, Part One, Titles of Note, alchemical preparations, folk medicines, Coderium, Format, dusty blue, Typical Resale Price, Sample Passage, salath, Dragonfire Weed, Common Thrubweed, Bootspice, Rust-Tassel, Brownshar, tassel, Sword Coast North, Trusty Guide, caravan rider, wayfires, Drowned Lady Well, Calling Horns, ring-fires",
+    "termUsage": "65 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-91sZ1n\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-small-presses-of-waterdeep-part-2.mdx",
+    "fidelity": "Сверены предел цены 2–4 зм, 1 000 зм за Кодериум, 80 лет, неизвестность судьбы автора и портала, 12/34/20 страниц и 4/3/3 зм. Проверены обрыв рецепта, пять названий растения, оговорки о недоказанной пользе и вреде, условие ношения вместо одежды и доспеха, все приписанные эффекты. В путеводителе сохранены отсутствие карт, реплика о десятке костров, латинская T на переплёте, день пути на восток, три сосны, западная оконечность, баранья голова, волки и тролли.",
+    "independent": "review_fidelity сверил три очерка и оговорки по оригиналу. Исправлены степень уверенности при оценке читательского опыта, формулировка об опровержении советов, слово «рецепты», нейтральное исчезновение героя и расстояние до колодца.",
+    "proofreading": "Вычитаны шапка, названия, три описания, все выдержки, анонс и биография. Смягчены повторы в первом абзаце, упрощены переходы к содержанию травника и предупреждениям о путеводителе. Сохранены старинная манера лечебника, краткость дорожной записи и шутка караванщика.",
+    "sourceReview": "Nijineko, Windows-1252, Small Presses of Waterdeep 2.html. [Сопоставлены](parts.json) исходник и RL.zip, x=dnd/rl/20031112a в печатной ссылке, ES-reference от 12 ноября 2003 года, серия, заголовки, автор Эд Гринвуд и три соседних выпуска, URL и реестры. Part Two и II, первая половина обзора Titles of Note. Совпадения названий книг с RL-011 не дублируют текст.",
+    "formatReview": "Таблица 570 включает три очерка, в каждом заглавие, описание, оформление, цена при перепродаже, отрывок. Переданы выделения, анонс третьей части и биография после внутреннего разделителя. В [копии Realms Helps](https://realmshelps.net/faerun/lore/smallpress2.shtml) отсутствуют анонс и биография, остальное совпало по словам. Содержательных ссылок, врезок, приложений, табличных данных и подписей нет.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Абзацы, цены, оформление, заглавия из RL-011, анонс и биография](numbers.json), [связь со словарём](glossary-cross.json). Выборки 111 и 97/52/51, затем 135 и 125/52/51. 65 значений, 24 новых. Зовущие Рога по forging-the-realms-thaelon-morgyrs-map, тракт Вечных топей по RT-019, трясучая лихорадка по RL-008. Салатх передан по написанию названия вымышленного растения. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-013": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YhroRm",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 3.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part Three",
+        "printId": "dnd/rl/20031126a",
+        "sha256": "6e835c604c46c1e21fb571178ffa7dc6120e2ef7aaecc4e01cfb14282440f723"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031126a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 3.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part Three",
+        "printId": "dnd/rl/20031126a",
+        "sha256": "6e835c604c46c1e21fb571178ffa7dc6120e2ef7aaecc4e01cfb14282440f723",
+        "headline": "Small Presses of Waterdeep, Part Three",
+        "subtitle": "III: Titles of Note, Part Two",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031126a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031126a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031126a&pf=true",
+        "date": "2003-11-26",
+        "by": "Ed Greenwood",
+        "first": "Our roster of notable chapbooks continues: That Old Cask: A Drinker's Tales That Old Cask: A Drinker's Tales is a compendium of co",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031126a\">Small Presses of Waterdeep, Part Three</a> (2003-11-26)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031126a\">Realmslore: Small Presses of Waterdeep, Part Three</a> (2003-11-26)</li>"
+        ],
+        "related": [
+          "Small Presses of Waterdeep 3.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031126a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/Realmslore11_14_med.jpg",
+            "width": "175",
+            "height": "132",
+            "alt": null,
+            "context": "Our roster of notable chapbooks continues:",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YhroRm\\article-1c6fc4c8be4a79c021d2f7f3a1ad3b031bef1e37f92f1ec4e4561c6672d1e123.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Малые печатни Вотердипа, часть 3",
+    "glossary": "Small Presses of Waterdeep, Part Three, III: Titles of Note, Part Two, claw-stamped, miller, ROAR-all, RR, Baron of the Black Jaws, Black Jaws, The Ramath Saga, Ramath, men of action, sorcerers, cowl, serpent, Ramath the Rake, Volume the First: Young Ramath, Ramath the Rake, the Rake, Young Ramath, Ramath the Rake, Volume the Twelfth: Slaying Six Kings, Slaying Six Kings, Ramath the Rake, Volume the Sixteenth: The Skull Beneath the Crown, The Skull Beneath the Crown, Ramath the Rake, Volume the Twentieth: Reigning Over Three Empires, Reigning Over Three Empires, Ramath the Rake, Volume the Thirtieth: Castles Burning, Castles Burning, Ramath the Rake, Volume the Thirty-Second and Last: Ramath’s Waiting Grave, Ramath’s Waiting Grave",
+    "termUsage": "68 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-YhroRm\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-small-presses-of-waterdeep-part-3.mdx",
+    "fidelity": "Сверены три переплёта, зубцы и краска на эмблеме, тиснение латиницей RR, 28/36/22 страницы, 4/4/3 зм и 3–6 см. Мельник и трое друзей, сравнение с молотьбой, авторская подсказка произношения, клинок и кинжал, движения барона, два десятилетия и популярность саги, семеро чародеев, один шаг, исчезновение врага. Проверены тома 1, 12, 16, 20, 30 и 32 с пометой о последнем.",
+    "independent": "review_fidelity независимо сопоставил 28 элементов, отрывки, названия томов, 68 пар, обе выборки, медиа и ссылки. Исправлены время чтения в описании, намерение мельника, лёгкость побед Рамата, продолжающееся нападение и формулировка о мече без домысла о его владельце. Правки приняты.",
+    "proofreading": "Вычитаны все очерки, описание, список и биография. Сохранены нарочитая патетика, звукоподражание, сравнение с пирожками и повтор «люди дела». Подправлены обороты о популярности серии и исчезновении врага.",
+    "sourceReview": "Nijineko, Windows-1252, Small Presses of Waterdeep 3.html. [Сверены](parts.json) архив RL.zip, дата ES-reference 26 ноября 2003 года, печатная ссылка x=dnd/rl/20031126a, автор Эд Гринвуд, заголовки и границы четырёх частей, реестры. Третий выпуск содержит вторую половину обзора. Заглавия «Бочонка» и «Подвигов» из RL-011 не дублируют статью.",
+    "formatReview": "Шапка, таблица 570, три очерка с оформлением, ценами и выдержками. В п. 19 обёртка ul, внутри 20–25 ровно шесть элементов. Пустые курсивные элементы и перенос в конце последнего заглавия не создают ещё одной записи. Сохранены курсив, анонс четвёртой части и биография после декоративной полосы. В [копии Realms Helps](https://realmshelps.net/faerun/lore/smallpress3.shtml) нет анонса и биографии, остальное совпало по словам. В тексте нет ссылок, таблиц данных, врезок и приложений.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Сверены исправления, номера, названия и цены](numbers.json) и [двусторонние ссылки на словарь](glossary-cross.json). Выборки 103 и 91/49/44, затем 131 и 124/49/44. 68 значений, 28 новых. Прозвище Повеса не относится к боевой атаке Rake, sp означает серебряные монеты. Рорал по RL-011 с дополнительной подсказкой о произношении. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-014": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-HbOxew",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 4.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part Four",
+        "printId": "dnd/rl/20031210a",
+        "sha256": "267b5df1fa29eba7fa7958825234d8705e22e570369993bd3b2d749a58a35730"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031210a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Small Presses of Waterdeep 4.html",
+        "title": "Realmslore: Small Presses of Waterdeep, Part Four",
+        "printId": "dnd/rl/20031210a",
+        "sha256": "267b5df1fa29eba7fa7958825234d8705e22e570369993bd3b2d749a58a35730",
+        "headline": "Small Presses of Waterdeep, Part Four",
+        "subtitle": "IV: Printers of Splendors",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031210a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031210a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031210a&pf=true",
+        "date": "2003-12-10",
+        "by": "Ed Greenwood",
+        "first": "Our roster of notable chapbooks concludes: The Dark Dragon The Dark Dragon is a frankly lewd tome that is notorious for the vivid ",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031210a\">Small Presses of Waterdeep, Part Four</a> (2003-12-10)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031210a\">Realmslore: Small Presses of Waterdeep, Part Four</a> (2003-12-10)</li>"
+        ],
+        "related": [
+          "Small Presses of Waterdeep 4.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031210a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/Realmslore11_14_med.jpg",
+            "width": "175",
+            "height": "132",
+            "alt": null,
+            "context": "Our roster of notable chapbooks concludes:",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-HbOxew\\article-dc9450a608823f6197038ff4a4cc93f5cb935e3dc543dde50cccd5ff29f9aa25.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Малые печатни Вотердипа, часть 4",
+    "glossary": "Small Presses of Waterdeep, Part Four, IV: Printers of Splendors, The Dark Dragon, Dark Dragon, binding-closed loop, tunic, Nargeth’s Roving Eye, and the Wonders It Witnessed, Nargeth, buckskin, The Rose of Neverwinter: Love Conquers Darkness, Darkness, the Rose, seventy lovelorn ladies of Neverwinter, wolf-howling night, finger-weaving courtesy, Prince Haundrath, Haundrath, highsunfeast, chambermaids, Prince Murnlarreo, Murnlarreo, The Mystery of The Black Spur, The Black Spur, collectors, spell incantations, Spur, Blackstaff Tower, hanging, doom spell, Walking Statues, Production of Chapbooks, flat fee, royalties, woodcuts, Nanalo’s, Nanalo Druen, Nanalo, Keltarn Street, Street of Silver, The House of Sharp Quills, Speakers, Immarsk Tanthuulen, Blaela Murrowind, Gothal Street, upcastle, downcastle, Malikho’s Maw, Malikho, doorguards",
+    "termUsage": "89 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-HbOxew\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-small-presses-of-waterdeep-part-4.mdx",
+    "fidelity": "Сверены три описания переплёта, 36/34/36 страниц, 7/5/4 зм, волшебник и заклинание, 70 дам, 6 соперников, оба принца и авторские повторы про глаза. Сохранены домыслы о «Шпоре», не менее двух тысяч экземпляров, 24 зимы, больше дюжины в башне, три других слуха. Сопоставлены все ставки авторов, художников и продавцов, повторное использование гравюр и направление от Рынка.",
+    "independent": "review_fidelity сопоставил выпуск с оригиналом и зеркалом. Уточнены закрытая дверь, жесты в сцене романа, различия отдельных строк и абзацев, всё живое в Подгорье, счёт дверей по двум адресам, выплаты за работу над книгой. Приоритет шапки Wizards подтверждён.",
+    "proofreading": "Перечитаны заголовки, описание, полный текст с образцами прозы, включая обрывы цитат и пародийные повторы, тайна книги, гонорары и биография. Исправлены синтаксис и повторы в сценах с Наргетом и Хондратом, точнее передана граница между ценой и наценкой.",
+    "sourceReview": "Nijineko, Windows-1252, Small Presses of Waterdeep 4.html. [Сверены](parts.json) RL.zip, x=dnd/rl/20031210a печатной ссылки, ES-reference от 10 декабря 2003 года, шапка Эда Гринвуда, slug, соседние статьи и реестры. Дублей нет. В HTML Wizards заголовок IV: Printers of Splendors, на [зеркале](https://realmshelps.net/faerun/lore/smallpress4.shtml) II: Titles of Note, Part Three. Принят первый по шапке, названию страницы Part Four, порядку и заключительному разделу.",
+    "formatReview": "Шапка, 29 фрагментов таблицы 570 с биографией. Зеркало дословно совпало по словам основной части, там нет биографии. Сохранены три рубрики с ценами, четыре абзаца цитаты из «Розы», тайна четвёртой книги, раздел о печати и биография после декоративной полосы. Анонса, ссылок в статье, приложений, врезок или таблиц данных нет.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "recheck": "[Сверка после исправлений](numbers.json), [связь со словарём](glossary-cross.json), [сопоставление четырёх улиц](map-check.json) с [планом Вотердипа](https://adventurersleague.wordpress.com/wp-content/uploads/2018/08/waterdeep_map1.pdf#page=1). Выборки 108 и 97/69/63, затем 156 и 152/69/63. 89 соответствий, 49 новых. Коллекционеры книжек — собиратели, добавлена связь с [RL-007](../RL-007/rl014-usage.json), ранее book collectors в BK-016. Doom здесь общее обозначение бедствия, не заклинание «рок». Улица Келтарн и Серебряная улица по lost-lore-of-the-realms-14, Джултун по RL-010. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20161101194509id_/http://archive.wizards.com/dnd/images/Realmslore11_14_med.jpg). Раскрытая книга с текстом в две колонки. Размер 175 × 132. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-015": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-OlsqEY",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 1.html",
+        "title": "Realmslore: Dawntree, Part One",
+        "printId": "dnd/rl/20031224a",
+        "sha256": "8b860a14e53e46019f8c04a3d2d05dd28f48f65f75641d02f3e1621c25a57f6f"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031224a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 1.html",
+        "title": "Realmslore: Dawntree, Part One",
+        "printId": "dnd/rl/20031224a",
+        "sha256": "8b860a14e53e46019f8c04a3d2d05dd28f48f65f75641d02f3e1621c25a57f6f",
+        "headline": "Dawntree, Part One",
+        "subtitle": "I: Bold Dreams",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20031224a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20031224a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20031224a&pf=true",
+        "date": "2003-12-24",
+        "by": "Ed Greenwood",
+        "first": "Wider Faerûn doesn't know it yet, but a few members of the youngest generation of elves are attempting something different from th",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031224a\">Dawntree, Part One</a> (2003-12-24)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031224a\">Realmslore: Dawntree, Part One</a> (2003-12-24)</li>"
+        ],
+        "related": [
+          "Dawntree 1.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20031224a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+            "width": "204",
+            "height": "224",
+            "alt": null,
+            "context": "Wider Faerûn doesn't know it yet, but a few members of the youngest generation of elv",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-OlsqEY\\article-0a8ae5ab9780891879c852c4c4cda8a5e28e957962c44f6562ccabeff8fa2333.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Рассветное Древо, часть 1",
+    "glossary": "Dawntree, Part One, Dawntree, I: Bold Dreams, Year of the Tankard, mintberry, mintberry jelly, Oenel, hardshar cheese, blackslake wine, Almaeko’s Imports, Almaeko, Ardeep, Maiden’s Tomb Tor, Rassalantar, Serpent, Elaith, blackslake, Tasar Taurntyrith, Tasar, Taurntyrith, saurot, taint-rot, Rauvelore Bhephel, Rauvelore, Bhephel, Maethe, blesséd, most-close-blesséd-kin, aethen, Nremyn Sarsantyr, Nremyn, Sarsantyr, Rauve, Oenel Mrhulaedir, Mrhulaedir",
+    "termUsage": "59 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-OlsqEY\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-dawntree-part-1.mdx",
+    "fidelity": "Сверены тысяча лет, весна, Год Кружки, перечень занятий в Городе Мёртвых, четверо друзей, еда, её происхождение, вино и общий приговор. Проверены три вылазки, образ волн, четыре повтора shoving, мягкий морской туман, единственная мечта, Змей и Элайт, говорящие, бутылка, сленг, вопросы лавочников, жесты и название страны. Биография полностью совпадает с текстом BK-001.",
+    "independent": "review_fidelity проверил 14 фрагментов, четыре вставки, имена, топонимы и 59 соответствий. Уточнены значение «мейте», объяснения жаргонизмов, момент передачи бутылки, оговорка о местах для бегства и пауза Нремина. Заключительные замечания о зарождающихся страхах и повторе у Оэнела учтены.",
+    "proofreading": "Весь рассказ прочитан отдельно, упрощены вводная фраза, перечень занятий, описание толкотни и прямая речь, отработаны вложенные кавычки, ударные слова, сдержанность ответов Оэнела и Нремина. Выбран канонический тег Расы.",
+    "sourceReview": "Nijineko, Windows-1252, Dawntree 1.html. [Проверены](parts.json) RL.zip, печатный x=dnd/rl/20031224a, ES-reference от 24 декабря 2003 года, заголовок Part One, I и автор Эд Гринвуд. Сопоставлены соседние страницы, URL, slug, имена и варианты названия в материалах и реестрах. Дублей нет.",
+    "formatReview": "Шапка, таблица 570, четыре квадратные авторские вставки, курсив, реплики, анонс и биография после разделителя. Расхождения с [копией Realms Helps](https://realmshelps.net/faerun/lore/dawntree1.shtml) только в разделении slumbertime, everpresent и ссылки на второй выпуск в анонсе с точкой после неё. В HTML Wizards сам анонс без ссылки. Нет других ссылок, таблиц данных, приложений или сносок.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg). Лесная поляна с белыми цветами в лучах солнца. Размер 204 × 224. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-dawntree-part-1-1.jpg`.",
+    "recheck": "[Абзацы, четыре пояснения и повтор](numbers.json), [ссылки на словарь](glossary-cross.json). Выборки 66 и 59/45/38, затем 101 и 97/45/38. 59 соответствий, 35 новых. Название страны переведено по смыслу. Год Кружки, Ардип, Рассалантар, Элайт и Змей по переводам проекта. Локализация Maiden’s Tomb Tor по смыслу, [Dragon № 128](https://media.wizards.com/2018/dnd/dragon/20/DRA20_DRA128.pdf#page=4) подтверждает топоним. Путь Дракона по RL-009. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg). Лесная поляна с белыми цветами в лучах солнца. Размер 204 × 224. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-dawntree-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-016": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2T2zHX",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 2.html",
+        "title": "Realmslore: Dawntree, Part Two",
+        "printId": "dnd/rl/20040107a",
+        "sha256": "257f43f2a99c34c993bbd55eb1d02e66e56c9be237827291a9fde9cc2debde18"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040107a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 2.html",
+        "title": "Realmslore: Dawntree, Part Two",
+        "printId": "dnd/rl/20040107a",
+        "sha256": "257f43f2a99c34c993bbd55eb1d02e66e56c9be237827291a9fde9cc2debde18",
+        "headline": "Dawntree, Part Two",
+        "subtitle": "II: First Flowerings",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040107a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040107a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040107a&pf=true",
+        "date": "2004-01-07",
+        "by": "Ed Greenwood",
+        "first": "Sages -- like the proverbial man in the tavern -- expect a new kingdom to be founded by a heroic war-leader, or perhaps a tyrannic",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040107a\">Dawntree, Part Two</a> (2004-01-07)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040107a\">Realmslore: Dawntree, Part Two</a> (2004-01-07)</li>"
+        ],
+        "related": [
+          "Dawntree 2.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20040107a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+            "width": "204",
+            "height": "224",
+            "alt": null,
+            "context": "Sages -- like the proverbial man in the tavern -- expect a new kingdom to be founded ",
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2T2zHX\\article-cdc72f52305407d077908decb2481894e0b6bd61a6fd8a61d7d54f11ec623733.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Рассветное Древо, часть 2",
+    "glossary": "Dawntree, Part Two, II: First Flowerings, war-leader, overpriest, Asmrar Deepaxe, Asmrar, Deepaxe, beardling, firebelly, Founders of Dawntree, Year of the Defiant Keep, Phelorna and Teirist Taurntyrith, Phelorna, Teirist, Taurntyrith Adornments, Copper Street, Taurntyrith panels, fey, The Horns of the Far Elf Realm, Braceldaur, Thorauntur Szalmast, Thorauntur, Szalmast, Old Winding Road Maps and Charts, Firejaw, bard, ring, keeper, bells",
+    "termUsage": "76 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-2T2zHX\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-dawntree-part-2.mdx",
+    "fidelity": "Проверены четыре характеристики друзей, реплика дварфа, CG male elf War1 (ратник, класс НИП, как в BK-017), 1244 ЛД, имена родителей, адрес лавки, разновидности панно, шесть-семь лет, три способа вызвать звон и слова отца. Сопоставлены все строки баллады, включая четыре повтора имени страны, четыре народа в ругани Сзалмаста, прозвище, надпись и утраченная долина. Восстановить старую страну невозможно, создать новую на том же месте можно при вмешательстве бога или великой магии. Биография совпадает с BK-001.",
+    "independent": "review_fidelity сверил 13 фрагментов, 19 строк баллады и 75 пар, при повторной проверке все 76. Уточнены причины роста продаж, оценка заслуг Тасара как превышающих двадцатикратные, условие осушения или переноса моря, вид глагола в описании молодёжи и высота холмов. Приняты тег «Торговля и ремесло» и предложение дополнить словарь колокольчиками по FTR-044.",
+    "proofreading": "Отдельно вычитаны метаданные, проза, строки баллады и биография. Исправлены синтаксис реплики дварфа, детские увлечения Тасара, знакомство с хозяином лавки и повторы в песне. Снова проверены соседние фразы и все правки по английскому тексту, сохранены повторы призыва, образ троп и клятва.",
+    "sourceReview": "Архив Nijineko, Dawntree 2.html в Windows-1252. [Установлены](parts.json) печатный x=dnd/rl/20040107a, дата по ES-reference, заголовок Part Two, II, автор Эд Гринвуд и состав четырёх выпусков. Сопоставлены RL.zip, местные файлы, имена, варианты заголовка, URL, slug, статьи и реестры. Дубликатов нет.",
+    "formatReview": "Таблица 570, заголовки, основной текст, девятнадцать строк курсивом, анонс без ссылки и биография после разделителя. [Realms Helps](https://realmshelps.net/faerun/lore/dawntree2.shtml) выделяет ссылкой слово installment в анонсе, точка стоит отдельно. Других различий в тексте не найдено. В исходной статье нет содержательных ссылок, сносок, таблиц данных и приложений.",
+    "imageReview": "Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg). Лесная поляна с белыми цветами в лучах солнца. Размер 204 × 224. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-dawntree-part-1-1.jpg`.",
+    "recheck": "[Проверка абзацев, параметров и стихов](numbers.json), [связь со словарём](glossary-cross.json). Выборки 95 и 86/64/46, 120 и 117/64/46, 123 и 120/64/46. Лунное море здесь озеро, не книга. Уточнены контексты музыканта, украшения и владельца лавки. Firebelly относится к нраву. Медная улица по eyes-of-the-dragon-part-3. Год Непокорной Цитадели переведён по смыслу, Браселдор по звучанию. Подтверждений устойчивого русского варианта не найдено. После добавления bells 124 и 121/64/46, 76 соответствий, 29 новых. Пересчитан glossary-cross. После [отказа validate для JSX](validate-jsx.txt) заменены 18 тегов переноса на явные переносы Markdown. Заново сопоставлены все 19 строк и выделения. Оригинал восстановлен из [архивного снимка](https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg). Лесная поляна с белыми цветами в лучах солнца. Размер 204 × 224. Вставка сверена с HTML перед первым абзацем, описание вычитано. Общий файл серии `/images/realmslore-dawntree-part-1-1.jpg`.",
+    "technical": "Проверки validate, preview, apply, check и terms one пройдены. Новых внешних ссылок 0, обратных замен 0. Повторный план пуст."
+  },
+  "RL-017": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-UH1iql",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 3.html",
+        "title": "Realmslore: Dawntree, Part Three",
+        "printId": "dnd/rl/20040114a",
+        "sha256": "7c51d4d5839e2657a6368f07348ca45658d4dd32fdedce3724221df6a1774469"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040114a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 3.html",
+        "title": "Realmslore: Dawntree, Part Three",
+        "printId": "dnd/rl/20040114a",
+        "sha256": "7c51d4d5839e2657a6368f07348ca45658d4dd32fdedce3724221df6a1774469",
+        "headline": "Dawntree, Part Three",
+        "subtitle": "III: Unfolding Lives, Unfolding Dreams",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040114a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040114a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040114a&pf=true",
+        "date": "2004-01-14",
+        "by": "Ed Greenwood",
+        "first": "The dream of Dawntree couldn't have begun without Tasar Taurntyrith, but it would almost certainly have never been more than one e",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040114a\">Dawntree, Part Three</a> (2004-01-14)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040114a\">Realmslore: Dawntree, Part Three</a> (2004-01-14)</li>"
+        ],
+        "related": [
+          "Dawntree 3.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20040114a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+            "width": "204",
+            "height": "224",
+            "alt": null,
+            "context": "The dream of Dawntree couldn't have begun without Tasar Taurntyrith, but it would alm",
+            "linked": false,
+            "file": "C:/Users/Anton/AppData/Local/Temp/article-work-UH1iql/realmslore-dawntree-part-1-1.jpg",
+            "sha256": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e"
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-UH1iql\\article-ee786a4b10491aa9711866ef0919b289fd6c10e196d1fb787b6e14f50ccb8afc.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Рассветное Древо, часть 3",
+    "glossary": "Dawntree, Part Three, III: Unfolding Lives, Unfolding Dreams, Year of Burning Steel, Suedlaurma and Vlorn Bhephel, Suedlaurma, Vlorn, Bhephel’s Bottles/Exotic Wines and Cordials, Sulmor Street, glassblowing, Tammerbund’s Glasswares, Tammerbund, Mendever Street, Sea Ward, decanters, laborer, Nemmer, Year of the Purple Basilisk, Embre and Raustril Sarsantyr, Embre, Raustril, Sarsantyr’s Tapestries & Draperies, Vondil Street, rage, tapestry gathers, window-pole, lawful neutral, Year of Pain, Jhanaethe and Ormsiir Mrhulaedir, Jhanaethe, Ormsiir, Tirelessly Turning Wheel/Caravan Curios from All Far Faerûn, Lady Mage of Waterdeep, Qilué Veladorn, Qilué, Veladorn, dark elf, cordials, travel kegs and casks, coffer, rightful adventure",
+    "termUsage": "90 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-UH1iql\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-dawntree-part-3.mdx",
+    "fidelity": "Сверены одиннадцать фрагментов. Ровелор, Нремин и Оэнел родились в 1246, 1247 и 1245 ЛД соответственно. Проверены мировоззрения, ратник, плут, ратник, везде первый уровень, Сила Оэнела 16. Сопоставлены родители, товары, имена и адреса четырёх лавок, повторное использование бутылок, метафора плуга, скрытые побеги, обман купца, ларец, кражи и исключение для троих друзей, условие обещания, отлучки отца, две временные паузы, разная частота встреч с сёстрами. Биография совпадает с BK-001.",
+    "independent": "review_fidelity проверил весь перевод, включая иллюстрацию и параметры, 87, затем 90 пар. Исправлены представление купца, повторы о друзьях, сохранение обещания именно благодаря уходу, «приключение ради правого дела» и сравнение телосложения Оэнела с человеческим. Устранено указание на зачинщика драки, прояснён повтор «добиться куда большего». Включены ларец по FTR-015, 031 и 062, наливки по FTR-032, тара в отличие от меры пива и выражение Неммера. Повторная проверка без замечаний.",
+    "proofreading": "Прочитаны отдельно описание, заглавия, все три истории, подпись и текст об авторе. Упрощены фразы о стеклодувах и о ссоре, исправлена привязка уточняющей скобки к трём гномкам, восстановлены шутка об обещании и ритм речи. Заново проверены все изменённые места по исходнику и в соседних фразах.",
+    "sourceReview": "Архив Nijineko, [проверены](parts.json) RL.zip, Dawntree 3.html в Windows-1252, x=dnd/rl/20040114a у печатной версии, дата по ES-reference, заголовки Part Three, III и автор Эд Гринвуд. Проверка заглавий, имён, ключа, URL, slug, публикаций и реестров выявила только предыдущие выпуски об этих героях.",
+    "formatReview": "Заголовок, подзаголовок, подпись, текст в таблице 570, три биографии, курсив, анонс четвёртой части и биография автора после разделителя. Сверено с [Realms Helps](https://realmshelps.net/faerun/lore/dawntree3.shtml), текст совпадает. В оригинале нет содержательных ссылок, таблиц данных, примечаний и приложений.",
+    "imageReview": "В начале текста один JPEG 204 × 224, без alt и подписи у автора, на всех четырёх страницах одинаковый путь. [Копия из RL-015](../RL-015/restored-images.json) получена со [снимка](https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg) после раннего ответа 429. [Сверка](routes.json) с адресом HTML, отдельный кеш, декодирование, визуальный просмотр, точное совпадение хеша с public/images/realmslore-dawntree-part-1-1.jpg, повторное использование без дубля. Белые цветы на лесной поляне, надписей нет. Обложки нет. Значок рубрики см. RL-001.",
+    "recheck": "[Абзацы и параметры](numbers.json), [обновлённая сверка словаря](glossary-cross.json). Выборки 93 и 86/43/40, 127 и 133/43/40, 131 и 136/43/40. 90 соответствий, 40 новых. Морской район и Мендевер по the-sardolphyn-gambit, Вондил по forging-the-realms-vraunt-of-the-masked-princess, Сулмор по eyes-of-the-dragon-part-3, Джултун по RL-010, Килуэ Веладорн и титул Лаэраль по Гринвуду. Названия лет переведены по исходнику.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. Один рисунок общий с RL-015, чистый план затронул только translated-articles.md."
+  },
+  "RL-018": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-y6ORx3",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 4.html",
+        "title": "Realmslore: Dawntree, Part Four",
+        "printId": "dnd/rl/20040204a",
+        "sha256": "e8b04e466f7cf07bd538d62466f420971c8fe8a15d55608cf679d952f08162da"
+      }
+    ],
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040204a",
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Dawntree 4.html",
+        "title": "Realmslore: Dawntree, Part Four",
+        "printId": "dnd/rl/20040204a",
+        "sha256": "e8b04e466f7cf07bd538d62466f420971c8fe8a15d55608cf679d952f08162da",
+        "headline": "Dawntree, Part Four",
+        "subtitle": "IV: Four Find Adventure",
+        "encoding": "windows-1252",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040204a",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040204a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040204a&pf=true",
+        "date": "2004-02-04",
+        "by": "Ed Greenwood",
+        "first": "Ormsiir Mrhulaedir gently refused to answer his son's excited questions about nocturnal trips and meetings, but just knowing his f",
+        "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040204a\">Dawntree, Part Four</a> (2004-02-04)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040204a\">Realmslore: Dawntree, Part Four</a> (2004-02-04)</li>"
+        ],
+        "related": [
+          "Dawntree 4.html"
+        ],
+        "menu": [
+          [
+            "Moon Doors of Silverymoon, Part Two",
+            "/default.asp?x=dnd/rl/20040414a"
+          ],
+          [
+            "Moon Doors of Silverymoon, Part One",
+            "/default.asp?x=dnd/rl/20040407a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Four",
+            "/default.asp?x=dnd/rl/20040331a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Three",
+            "/default.asp?x=dnd/rl/20040324a"
+          ],
+          [
+            "Alustriel's Latest Consort, Part Two",
+            "/default.asp?x=dnd/rl/20040303a"
+          ],
+          [
+            "",
+            "http://www.wizards.com/default.asp?x=dnd/rl/20040204a&pf=true"
+          ]
+        ],
+        "links": [],
+        "art": [
+          {
+            "original": "http://www.wizards.com/dnd/images/RL_Dawntree_hd932_med.jpg",
+            "width": "204",
+            "height": "224",
+            "alt": null,
+            "context": "Ormsiir Mrhulaedir gently refused to answer his son's excited questions about nocturn",
+            "linked": false,
+            "file": "C:/Users/Anton/AppData/Local/Temp/article-work-y6ORx3/realmslore-dawntree-part-1-1.jpg",
+            "sha256": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e"
+          }
+        ]
+      }
+    ],
+    "snapshot": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-y6ORx3\\article-5360efedb9bc76ebcf39996a107eff6b5681da5394fb80c4c17f2312a57959b6.json",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Рассветное Древо, часть 4",
+    "glossary": "Dawntree, Part Four, IV: Four Find Adventure, Ormsiir Mrhulaedir, cart, sword, glowing sword, Dawntree four, spreading unrest, Silver Wood, Moon Wood, fastness, tyrant, priestess of Eilistraee, dreamer, strategist, disputer, tactical thinker",
+    "termUsage": "74 значений, первые употребления и решения в отчёте.",
+    "manifest": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-y6ORx3\\publication.json",
+    "article": "src/content/posts/forgotten-realms/realmslore-dawntree-part-4.mdx",
+    "fidelity": "Сопоставлены отказ Ормсиира, встреча после полудня, телега, плащ и меч, тайна, реакция Стражи, приказы Городской гвардии, положение Ардипа и Высокого Леса, Бег Единорога, восемь вопросов о лесах и два о достоверности сведений. Сверены выживание и устройство твердыни, опасности извне и изнутри, роли друзей, заклинания дроу, кем призвана Килуэ, кому рассказали мечту и что обещано в открытом финале. Биография совпадает с BK-001.",
+    "independent": "review_fidelity проверил 13 фрагментов и 70, затем 74 пары, рубрики и файл. Исключено неподтверждённое указание на первую вылазку, поскольку в RL-015 уже упомянута опушка. Уточнены реакция Оэнела, четверо друзей как действующие лица, срок и условия выживания, вопрос Рова. Добавлены spells и четыре роли. После вычитки замечания сняты. Обновлена ожидаемая форма «твердыню» при повторном запуске проверки.",
+    "proofreading": "Весь русский текст с описанием и alt прочитан отдельно. Перестроены условие о Страже, пояснение о близости города, вопрос о Лунном Лесу и фраза спорщика. Повторно сопоставлены все правки в абзацах, знаки вопроса, курсив и оба многоточия.",
+    "sourceReview": "Nijineko, Dawntree 4.html, Windows-1252. [Проверены](parts.json) RL.zip, печатный x=dnd/rl/20040204a, ES-reference, обе формы заглавия, автор Эд Гринвуд, Part Four и IV. Варианты заголовка и имён привели к первым трём частям по той же теме. Иного перевода этого текста, совпадения URL или slug не найдено.",
+    "formatReview": "Заголовок, подзаголовок, таблица 570, авторские скобки и курсив, десять абзацев рассказа, два фрагмента биографии. Между финалом и биографией разделитель. Сверено с [Realms Helps](https://realmshelps.net/faerun/lore/dawntree4.shtml), текст совпадает. Содержательных ссылок, анонса, таблиц данных, сносок и приложений нет.",
+    "imageReview": "В начале текста один JPEG 204 × 224, без alt и подписи у автора, на всех четырёх страницах одинаковый путь. [Копия из RL-015](../RL-015/restored-images.json) получена со [снимка](https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg) после раннего ответа 429. [Сверка](routes.json) с адресом HTML, отдельный кеш, декодирование, визуальный просмотр, точное совпадение хеша с public/images/realmslore-dawntree-part-1-1.jpg, повторное использование без дубля. Белые цветы на лесной поляне, надписей нет. Обложки нет. Значок рубрики см. RL-001.",
+    "recheck": "[Проверки](numbers.json), [сверка со словарём](glossary-cross.json). Отобрано 108 и 92/74/50, затем 121 и 113/74/50, окончательно 125 и 117/74/50. 74 соответствия, 17 новых. Silver Wood и Moon Wood по Silverwood и Moonwood в RT-019 и PG-026. Корред по BK-012, Килуэ по RL-017. Мечтатель по роли в планировании будущего, в FTR-058 слово обозначало сновидца.",
+    "technical": "Validate, preview, apply и check прошли без замечаний, проверен снимок. Повторный план пуст. Итог terms one — 0 замечаний. Во всех четырёх частях один и тот же проверенный JPEG из RL-015. Изменён только translated-articles.md."
+  },
+  "RL-019": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-019",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 1.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part One",
+        "printId": "dnd/rl/20040218a",
+        "sha256": "1b1134b31ea5484c2b406b1fab7b1554a54efa13632c4fe8d25f55fd0b0598ab",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-019\\article-7d260e144b5f40395c419d3b866267302594d94fdce8254f72be6befc10f2c7e.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 1.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part One",
+        "printId": "dnd/rl/20040218a",
+        "sha256": "1b1134b31ea5484c2b406b1fab7b1554a54efa13632c4fe8d25f55fd0b0598ab",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Alustriel's Latest Consort I: The High Lady's Mystery By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040218a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040218a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040218a&pf=true",
+        "date": "2004-02-18",
+        "by": "Ed Greenwood",
+        "first": "The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal ch",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040218a\">Alustriel’s Latest Consort</a> (2004-02-18)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040218a\">Alustriel’s Latest Consort, Part One</a> (2004-02-18)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac.jpg",
+            "sourceUrl": "https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "sha256": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+            "width": 234,
+            "height": 359,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "alt": null,
+            "html": [
+              "234",
+              "359"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040218a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 1",
+    "glossary": "Alustriel's Latest Consort, Part One, Alustriel's Latest Consort, consort, I: The High Lady's Mystery, Queen of Courtly Love, Silvaeren, Larlake, the Soft Sword, Sword, investigator, spy, Gem of the North, And so the wind blows, I fear so., Strike me!, Wiser and more wonderful, I'd stroll so far., power groups, envoys",
+    "termUsage": "53 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-alustriels-latest-consort-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-019\\publication.json",
+    "fidelity": "Сверены все 18 фрагментов, достижения верховной леди, шутливое прозвище, предположение о защите, визит двух делегаций, сведения, которые Арфисты сочли благоразумным раскрыть, догадки о целях группировок. Установлены оба наблюдателя и обе группы, встречная слежка, неуверенность в происхождении, отсутствие признаков предательства, переход от бесплатной работы к 2 зм в день. Проверены все пять присказок и продолжения первой, четвёртой и пятой. Анонс и биография полны.",
+    "independent": "Независимый редактор independent сопоставил 18 фрагментов, 51 пару, присказки, JPEG, оформление и теги. Приняты замечания об охране как предположении, влиятельных группировках и согласии на применение магии. Исправлены повторы, реакции горожан и Ларлейка, оборот о репутации, пометы о монетах и Красных Волшебниках Тэя. По предложению редактора добавлены envoys и power groups.",
+    "proofreading": "Отдельно прочитаны шапка, описание, портрет, весь русский текст со списком и биографией. Уточнены формулировки о Лиге, наблюдателях, работе сыщика, расследованиях и оплате. В прозвище сохранена игра с остротой ума. Проверены в контексте все изменённые предложения.",
+    "recheck": "[Абзацы, варианты присказок, числа и рисунок](numbers.json), [пары и ID](glossary-cross.json). Сверены 53 значения, 19 новых. Consort здесь возлюбленный, lover в № 8. В BK-023 иное значение. Сильверимунцы по городу, Самоцвет Севера по справочнику Гринвуда и ed-greenwood-realmslore-episode-10. Первые и обновлённые подборки 97 и 82/66/41, 114 и 102/66/41, 116 и 104/66/41.",
+    "sourceReview": "Принят законченный черновик и handoff RL-019. [Проверены](parts.json) Nijineko, Windows-1252, контрольная сумма HTML, печатный dnd/rl/20040218a, дата в ES-reference, заглавие Part One, римская I, автор Эд Гринвуд, соответствие соседним выпускам. Проверены вложенный и печатный адреса, реестры, названия, slug, начало и окончание. Совпадающих переводов нет.",
+    "formatReview": "Шапка, всё содержимое таблицы 570, пять пунктов списка, анонс курсивом без ссылки, биография за разделителем. Текст снимка совпал с оригиналом. Содержательных ссылок, приложений и таблиц данных нет.",
+    "imageReview": "[Портрет Алустриэль](routes.json) перед первым абзацем общий для четырёх выпусков. [Архивный JPEG](https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg) из ahead, 234 × 359. Проверены полное декодирование, SHA-256 и соответствие HTML, без повторного обращения к сети. Светлое платье, серый плащ, посох с золотым единорогом. Подписи, надписей, ссылки на крупную версию и обложки нет. Общий значок и линейки не перенесены. В момент подготовки точного дубля в public/images не было. Из кеша штатным помощником записан один файл.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Новая запись проверена, старые статьи и внешний реестр не менялись. Один портрет."
+  },
+  "RL-020": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-020",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 2.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part Two",
+        "printId": "dnd/rl/20040303a",
+        "sha256": "1fcd9ea56baec21388d63755d373d2eaa56270812ae743c0020749efb6b13383",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-020\\article-ebda60e30f04df4ce1f03f25b653bdc200589a34191c0d25e0ced495f95bb1cb.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 2.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part Two",
+        "printId": "dnd/rl/20040303a",
+        "sha256": "1fcd9ea56baec21388d63755d373d2eaa56270812ae743c0020749efb6b13383",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Alustriel's Latest Consort II: The Soft Sword By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040303a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040303a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040303a&pf=true",
+        "date": "2004-03-03",
+        "by": "Ed Greenwood",
+        "first": "So who is Alustriel's consort, really?",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040303a\">Alustriel’s Latest Consort</a> (2004-03-03)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040303a\">Realmslore: Alustriel’s Latest Consort, Part Two</a> (2004-03-03)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac.jpg",
+            "sourceUrl": "https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "sha256": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+            "width": 234,
+            "height": 359,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "alt": null,
+            "html": [
+              "234",
+              "359"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040303a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 2",
+    "glossary": "Alustriel's Latest Consort, Part Two, II: The Soft Sword, Morngard, Delbrar, Morngard Delbrar Larlake, sword scabbards, half-cloak, gorget, spell focus, rope belt, climbing cord, scroll case, tinder box, Mornbrar, Mornbrar Delbrar Larlake, hp, Init, Spd, SV, Fort, Ref, Full Atk, mass hold person, greater prying eyes, hypnotic pattern, prismatic wall, Permanent Spells, bracers of armor +4, major ring of energy resistance (fire), wand of cure critical wounds, wand of hold person, wand of neutralize poison, heightened, class",
+    "termUsage": "226 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-alustriels-latest-consort-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-020\\publication.json",
+    "fidelity": "Сопоставлены повадки, одежда и пять мест для кинжалов, ножны, по две палочки в каждых, четвёртая ненастоящая, шнур в 100 футов с узлами через 2 фута, футляр, трутница и маскировка. Сверены 72 хита, обе атаки +8/+3, 14 навыков, 11 черт, 40 подготовленных ячеек 4/6/6/5/5/5/4/3/2, 93 позиции книги по уровням, четыре постоянных эффекта на 16-м уровне, девять свитков и три палочки с остатками 29, 10 и 11 зарядов. Удержание личности повышено до 4-го уровня. Необычное vanish и написания Morngard в тексте, Mornbrar в блоке оставлены как у автора. Сверены методы и память шпиона.",
+    "independent": "Редактор independent сверил 16 фрагментов, 225 соответствий до добавления Эварда, файл, параметры и порядок заклинаний. По замечаниям выбран горжет по FTR-030 и FTR-093, исправлены обороты о походке и футляре, описание, подписи DC, charges и heightened, пояснения к consort и silver. Короткий плащ оставлен по покрою, полуплащ в справочнике относится к Кормиру.",
+    "proofreading": "Вычитаны описание, заголовки, портрет, повествование, блок параметров, перечни по уровням, анонс и биография. Убрано усиление «догола». Исправлены наручи по редакции 3.5 и оформление кинжала. Разделены названия палочек, уровни и остатки зарядов. Перечитаны изменённые фразы вместе с соседними и повторно сопоставлены с исходником.",
+    "recheck": "[Строки, числа и порядок заклинаний](numbers.json), [связи со словарём](glossary-cross.json). Все числа совпадают после исключения даты и повторения +4 в английском названии. Наручи защиты +4 по 3.5, отдельно от наручей брони в PG-005. Проверены 226 пар, 34 новых, в том числе оба варианта имени одного Ларлейка. Подборки 307 и 297/103/90, после дополнений 341 и 341/103/90. При записи журнала остался лишний хвост после JSON. Резервная копия в кеше, сохранены все 131 записи, повторены check журнала и подборки.",
+    "sourceReview": "Приняты handoff и полный draft.mdx RL-020. [Проверен](parts.json) HTML Nijineko, Windows-1252, печатный x=dnd/rl/20040303a, дата 3 марта 2004 года по ES-reference, Part Two и II в шапке, Эд Гринвуд. Сопоставлены четыре выпуска, slug, заголовок, фрагменты начала и конца, все формы URL и оба реестра, дубликатов нет.",
+    "formatReview": "Проверены 16 фрагментов, включая текст вложенной таблицы 95% внутри таблицы 570, шапку, параметры, списки заклинаний, заключение о шпионаже, анонс без ссылки и биографию. В сквозном сравнении снимка и HTML пропусков нет. Содержательных ссылок и приложений нет.",
+    "imageReview": "[Портрет Алустриэль](routes.json) перед первым абзацем общий для четырёх выпусков. [Архивный JPEG](https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg) из ahead, 234 × 359. Проверены полное декодирование, SHA-256 и соответствие HTML, без повторного обращения к сети. Светлое платье, серый плащ, посох с золотым единорогом. Подписи, надписей, ссылки на крупную версию и обложки нет. Общий значок и линейки не перенесены. Установлено побайтное совпадение с /images/realmslore-alustriels-latest-consort-part-1-1.jpg. Использован тот же файл.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). После правок редактор независимо перепроверил все 226 пар. Портрет общий с RL-019. Изменился только реестр переводов."
+  },
+  "RL-021": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-021",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 3.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part Three",
+        "printId": "dnd/rl/20040324a",
+        "sha256": "a78b16a5569b04d106dcbfc276be99ac1855f6b54f9cbcfc468e512e1e56f63f",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-021\\article-31dace43881a9bc50f037ee68a46173026a56f98f20f9e48be38cff6e742f71a.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 3.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part Three",
+        "printId": "dnd/rl/20040324a",
+        "sha256": "a78b16a5569b04d106dcbfc276be99ac1855f6b54f9cbcfc468e512e1e56f63f",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Alustriel's Latest Consort III: Soft Sword, Busy Hands By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040324a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040324a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040324a&pf=true",
+        "date": "2004-03-24",
+        "by": "Ed Greenwood",
+        "first": "Although Taern, Laeral, and Alustriel's sons have satisfied themselves as to Larlake's lack of ",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040324a\">Alustriel’s Latest Consort</a> (2004-03-24)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040324a\">Realmslore: Alustriel’s Latest Consort, Part Three</a> (2004-03-24)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac.jpg",
+            "sourceUrl": "https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "sha256": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+            "width": 234,
+            "height": 359,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "alt": null,
+            "html": [
+              "234",
+              "359"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040324a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 3",
+    "glossary": "Alustriel's Latest Consort, Part Three, III: Soft Sword, Busy Hands, influential local groups, heralds, mind-reading spells, King Harbromm, emperor, Silver Throne, protectorates, Dessarin uplands, Delimbiyr valley, Lord Helm, armed host, King Battlehammer, High Mage Taern, High Marshal Aerasumé, High Marshal, Aerasumé, First Elder Moorwalker, rumor, illusion spell, man of masks",
+    "termUsage": "71 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-alustriels-latest-consort-part-3.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-021\\publication.json",
+    "fidelity": "Сверены добровольная охрана, наблюдение за дипломатами, опасения герольдов и чтение мыслей без сопротивления. Отличены суждения Ларлейка от планов Харбромма, сохранены оба условия о портах, обе долины, союзники, три противника и последствия раскола. Сверены роль Мурволкера, оговорка о смерти любого из двоих, потребность в близости, большинство сыновей, все коллеги по совету и три средства убеждения.",
+    "independent": "[Независимая сверка](independent.md) охватывает весь текст и иллюстрацию. [Обе суммы совпали](intake.json). Приняты все три предложения по № 8–9. Уточнён цинизм замечаний, упрощён оборот о дружбе, предположительность распространена на наблюдение и скрытое влияние.",
+    "proofreading": "Перечитаны заголовок с игрой слов, описание, подпись автора, alt, текст и биография. Сохранены интонация рассказчика и вопрос Арфиста. Lord Helm относится к правителю Сандабара, rumor к средству влияния в отличие от рубрики Rumor. Заклинания без собственных имён.",
+    "recheck": "[Правки](editorial-diff.json) перечитаны с № 7–10 и повторно проверены независимым редактором по обеим свежим подборкам. Все адресаты предупреждений, оговорки, приёмы и смысл cynical переданы верно. [Сверены 13 блоков](numbers.json), [71 соответствие](glossary-cross.json), 22 новых. Подборки при приёмке 105 и 99/75/51, после дополнений 127 и 125/75/51.",
+    "sourceReview": "Принята третья часть «Нового возлюбленного Алустриэль» по handoff, draft и [сверке источников](parts.json). Оригинал Nijineko Windows-1252 совпал со снимком, печатный x=dnd/rl/20040324a и ES-reference дают 24 марта 2004 года. Эд Гринвуд, Part Three и III. Проверены четыре заголовка и начала цикла, адреса оригинала, slug, фрагменты и оба реестра. Дублей нет.",
+    "formatReview": "13 содержательных блоков с шапкой, полная таблица 570, курсив анонса четвёртой части без ссылки и биография с тройным Realmslore. Декоративные линейки и кнопка скачивания копии страницы исключены. Приложений и авторских ссылок нет.",
+    "imageReview": "[Портрет Алустриэль](routes.json) перед первым абзацем общий для четырёх выпусков. [Архивный JPEG](https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg) из ahead, 234 × 359. Проверены полное декодирование, SHA-256 и соответствие HTML, без повторного обращения к сети. Светлое платье, серый плащ, посох с золотым единорогом. Подписи, надписей, ссылки на крупную версию и обложки нет. Общий значок и линейки не перенесены. Установлено побайтное совпадение с /images/realmslore-alustriels-latest-consort-part-1-1.jpg. Использован тот же файл.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Совпала одна новая запись перевода, иных замен нет."
+  },
+  "RL-022": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-022",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 4.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part Four",
+        "printId": "dnd/rl/20040331a",
+        "sha256": "9c21c97f8966e27d77cd88cf645911899cb01f67952870cc9fee727fdcdf22f6",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-022\\article-66c2ccf53a680b6d450e936c0a704f350daec862d28813606b7e00ca5ffe4147.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Alustriel's Latest Consort 4.html",
+        "title": "Realmslore: Alustriel's Latest Consort, Part Four",
+        "printId": "dnd/rl/20040331a",
+        "sha256": "9c21c97f8966e27d77cd88cf645911899cb01f67952870cc9fee727fdcdf22f6",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Alustriel's Latest Consort IV: Behind Blue Eyes By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040331a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040331a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040331a&pf=true",
+        "date": "2004-03-31",
+        "by": "Ed Greenwood",
+        "first": "Larlake dislikes wearing robes and adopting the \"grandly wise, mysterious\" manner many wizards ",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040331a\">Alustriel’s Latest Consort</a> (2004-03-31)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040331a\">Realmslore: Alustriel’s Latest Consort, Part Four</a> (2004-03-31)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac.jpg",
+            "sourceUrl": "https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "sha256": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+            "width": 234,
+            "height": 359,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg",
+            "alt": null,
+            "html": [
+              "234",
+              "359"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040331a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 4",
+    "glossary": "Alustriel's Latest Consort, Part Four, IV: Behind Blue Eyes, robes, following his own stars, mantled, senior apprentice, goddess, forester, Zarasper Ormit Nyritarr, Zarasper, Ormit, Nyritarr, enclaves, minor magic, The Night Flame, Tethyrians, boltholes, Silvaeren, mindblasting, Zarasper the Ghoul, the Ghoul, souls, blades, Baerlon Amrathtar, Baerlon, Amrathtar, compulsion spells, Thayan",
+    "termUsage": "68 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-alustriels-latest-consort-part-4.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-022\\publication.json",
+    "fidelity": "Сверены привычки Ларлейка, звёзды, повторное завоевание любви, ребёнок на празднике, обе угрозы слияния разумов. Сохранены назначение и мятеж, происхождение, торговля до основания анклавов, возможность существования общества и цели Ниритарра. Сверены границы власти над нежитью, гибель Бэрлона, узы принуждения, краткая проверка верности, путь по суше, остаточное влияние и возможность прикосновения.",
+    "independent": "[Полная независимая сверка](independent.md), [совпадение версий](intake.json). Приняты замечания к описанию и № 6 о тайне без приписанного умысла, к смыслу boltholes (запасные пристанища с жильём и вторым ремеслом), будущей должности в № 9. Приняты стилистические уточнения № 2, 4, 5 и 13. Для teleports использовано название заклинания teleport. Silvaeren здесь прилагательное.",
+    "proofreading": "Отдельно перечитаны заголовок, описание, весь текст и alt. Соединены фразы о путеводных звёздах, уточнены близость и слияние умов, снят избыточно разговорный оборот в финале. Сверены Морнгард в прозе RL-020 и здесь, Упырь как прозвище мага, лесничий как занятие в отличие от члена службы в BK-021.",
+    "recheck": "[Все изменения](editorial-diff.json) с окружением повторно проверены координатором и редактором по № 2, 4–6, 8–9 и 13. Замечаний нет. [15 блоков, числа и портрет](numbers.json), [68 пар](glossary-cross.json), 28 новых значений. Подборки при приёмке 86 и 76/57/49, после обновления 114 и 111/57/49.",
+    "sourceReview": "Приняты handoff, draft и [отдельный снимок](parts.json) четвёртой части «Нового возлюбленного Алустриэль». Сверены Windows-1252 HTML архива Nijineko, печатный x=dnd/rl/20040331a, дата 31 марта 2004 года по ES-reference, шапка IV и Part Four, Эд Гринвуд. Проверены соседние части, оба реестра, URL и фрагменты. Дублей нет.",
+    "formatReview": "Сопоставлены шапка, 12 абзацев рассказа и двухчастная биография в таблице 570. Сохранены курсив названия заклинания и три повтора Realmslore. Авторских ссылок, приложений и анонса следующей части нет.",
+    "imageReview": "[Портрет Алустриэль](routes.json) перед первым абзацем общий для четырёх выпусков. [Архивный JPEG](https://web.archive.org/web/20161101203756id_/http://archive.wizards.com/dnd/images/rl_20040218_alustriel_med.jpg) из ahead, 234 × 359. Проверены полное декодирование, SHA-256 и соответствие HTML, без повторного обращения к сети. Светлое платье, серый плащ, посох с золотым единорогом. Подписи, надписей, ссылки на крупную версию и обложки нет. Общий значок и линейки не перенесены. Установлено побайтное совпадение с /images/realmslore-alustriels-latest-consort-part-1-1.jpg. Использован тот же файл.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Запись части 4 сверена, изменён только реестр переводов."
+  },
+  "RL-023": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-023",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 1.html",
+        "title": "Realmslore: Moon Doors of Silverymoon, Part One",
+        "printId": "dnd/rl/20040407a",
+        "sha256": "09800c1b077afbe858736b41431f766b9924fb9c04f317e63386fee76230978a",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-023\\article-9d09d7ba1d34804509a0ff348103daaf7e0f62dbd986172d1342fd88801fdf1a.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 1.html",
+        "title": "Realmslore: Moon Doors of Silverymoon, Part One",
+        "printId": "dnd/rl/20040407a",
+        "sha256": "09800c1b077afbe858736b41431f766b9924fb9c04f317e63386fee76230978a",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Moon Doors of Silverymoon I: Doors Within Doors By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040407a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040407a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040407a&pf=true",
+        "date": "2004-04-07",
+        "by": "Ed Greenwood",
+        "first": "As humans measure such things, Silverymoon is a surprisingly old city. In its oldest parts (tho",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040407a\">Moon Doors of Silverymoon</a> (2004-04-07)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040407a\">Realmslore: Moon Doors of Silverymoon, Part One</a> (2004-04-07)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690.jpg",
+            "sourceUrl": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "sha256": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+            "width": 288,
+            "height": 163,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "alt": null,
+            "html": [
+              "288",
+              "163"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040407a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Лунные двери Сильверимуна, часть 1",
+    "glossary": "Moon Doors of Silverymoon, Part One, Moon Doors of Silverymoon, I: Doors Within Doors, Northbank, the Market, old Silverymoon, log buildings, arrowslit, snow shield, shoulder-wall, buttress, slate-shingle, ribs, fins, chutes, drain channels, moon doors, moon, moonlight, hatches, cat doors, a door within a door, latches, drops, civic notices, moon door, sculpted beasts, pillars, columns, relief carvings, storage cavity, spyhole, knock and fire",
+    "termUsage": "55 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-moon-doors-of-silverymoon-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-023\\publication.json",
+    "fidelity": "Сверены расположение старых кварталов и почти шесть веков, направление лестницы, стороны света, две функции щита, кровля и рёбра, до трёх этажей и один-два жилых. Переданы происхождение названия, вероятность использования ночью, риски для жильцов и припасов, исключения по назначению зданий, все виды передач. Проверены столбы и выступающие колонны, ниша, замок и дополнительный запор, оба материала глазка, направление выстрела и положение цели.",
+    "independent": "[Сверка](independent.md) и [проверка версий](intake.json). Приняты три рекомендации. В № 5 восстановлена оговорка could, в № 3 уточнены заделка щелей и подсыпка земли, в № 9 убран повтор двери, при этом сохранено слово «атака» по attack. Установлена проверенная иллюстрация.",
+    "proofreading": "Отдельно прочитаны весь рассказ, описание, alt, анонс, биография и изменённые места с соседними фразами. Лунная дверь рудника и нарицательное название дверцы разведены. Рынок Сильверимуна записан отдельно от двух других. Chutes здесь полосы снега. «Постучи и стреляй» описывает способ атаки, не магию.",
+    "recheck": "[13 блоков](numbers.json), [55 соответствий](glossary-cross.json), 33 новых. Подборки 84 и 71/36/29 при приёмке, затем 117 и 109/36/29. [Различия](editorial-diff.json) в № 3, 5, 9 и дата проверены по контексту. Второй редактор подтвердил правки и место установленного JPEG, совпадение суммы MDX и отсутствие новых замечаний.",
+    "sourceReview": "Сопоставлены [шапки, снимок и оригинал](parts.json) Nijineko Windows-1252 после приёмки handoff и draft. Эд Гринвуд, I и Part One. Печать x=dnd/rl/20040407a и ES-reference подтверждают 7 апреля 2004 года. Далее в очереди II и IV, третья часть dnd/rl/20040428a только в указателе. Проверены адреса, заглавия, slug, фрагменты и оба реестра. Дублей нет.",
+    "formatReview": "Шапка и 12 фрагментов из таблицы 570. Сверены скобки в перечне доставок, двойное выделение анонса и биография. В тексте нет гиперссылок и отдельных приложений. ZIP в панели инструментов относится к копии статьи.",
+    "imageReview": "Общая для RL-023–025 [иллюстрация](routes.json) перед № 3, после вводного абзаца. [Сверены записи WAF](waf.json) из RL-024, адрес /dnd/images/rl_silverymoon_med.jpg и SHA-256, JPEG 288 × 163 полностью декодирован. Арки, черепичные крыши, окна в дереве проверены визуально. Подписи, текста для перевода, ссылки на увеличенный вариант и обложки нет. Служебные элементы исключены. Сетевых запросов не потребовалось. Штатным помощником установлен один новый файл /images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Обновлён только реестр переводов, проверено соответствие записи и локального JPEG."
+  },
+  "RL-024": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-024",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": ".agent-tmp/wizards-fr-job/ahead/559caef093d9426d219fdd739b4cbfa3f06c15255b758cd525e923f57c1ae192.html",
+        "title": "Realmslore: Moon Doors of Silverymoon, Part Two",
+        "printId": "dnd/rl/20040414a",
+        "sha256": "559caef093d9426d219fdd739b4cbfa3f06c15255b758cd525e923f57c1ae192",
+        "container": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 2.html",
+        "containerSha256": "416d7c8191c50e566e03b31f01ac272d53425154228161ed2dd3518760536918",
+        "sourceUrl": "http://www.wizards.com/default.asp?x=dnd/rl/20040414a",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-024\\article-155f2d67106bf073229c9896cc88b591fea63cbb2f6e598af4340cdba0b6fe2d.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": ".agent-tmp/wizards-fr-job/ahead/559caef093d9426d219fdd739b4cbfa3f06c15255b758cd525e923f57c1ae192.html",
+        "title": "Realmslore: Moon Doors of Silverymoon, Part Two",
+        "printId": "dnd/rl/20040414a",
+        "sha256": "559caef093d9426d219fdd739b4cbfa3f06c15255b758cd525e923f57c1ae192",
+        "container": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 2.html",
+        "containerSha256": "416d7c8191c50e566e03b31f01ac272d53425154228161ed2dd3518760536918",
+        "sourceUrl": "http://www.wizards.com/default.asp?x=dnd/rl/20040414a",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Moon Doors of Silverymoon II: Beyond Yon Little Door By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040414a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040414a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040414a&pf=true",
+        "date": "2004-04-14",
+        "by": "Ed Greenwood",
+        "first": "Some moon doors are no more than clever adornments that permit the opener to view a shallow, fo",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040414a\">Moon Doors of Silverymoon</a> (2004-04-14)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040414a\">Realmslore: Moon Doors of Silverymoon, Part Two</a> (2004-04-14)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690.jpg",
+            "sourceUrl": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "sha256": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+            "width": 288,
+            "height": 163,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "alt": null,
+            "html": [
+              "288",
+              "163"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040414a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Лунные двери Сильверимуна, часть 2",
+    "glossary": "Moon Doors of Silverymoon, Part Two, II: Beyond Yon Little Door, painted scene, magical glows, moon door traps, keys, paralyze, catch-wire nooses, release-latch, Spellguards, Spellguard, attuned to the mythal, dungeon-cells, barracks, Knights in Silver, Teleport Trap, teleported, translocational moon doors, ward-token ring, favored disturbers, bedchambers, guest apartments, bathrooms, robing rooms, Silvaeren ladies, evening escort lasses, shady characters, tunnels, dovecotes, cellar pens, message-birds or -beasts, lever, delivery-hatch, Thereld, Thereld the ranger, Stormgates House, Northwind Lane, Justelle, Justelle the shadowdancer, pupils, bellpull, The blue bellpull, The crimson bellpull, The flame bellpull, Neivarra, Nine Lanterns, Neivarra of the Nine Lanterns, Lhanghras, the Loremaster, Lhanghras the Loremaster, scrip, blackstick, Three Sentinels, Aumartha, Stanmyr, Aumartha Stanmyr, Starstill Lane, Hunters' Hearth, Hunters' Hearth Boot and Cloak Shop, Standstag Alley, Trunstral, Trunstral's Resthouse, mansion, Five Flagons Way, stained glass, hinges, thumb-catch, fire-fused oils",
+    "termUsage": "119 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-moon-doors-of-silverymoon-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-024\\publication.json",
+    "fidelity": "Проверены обманка, ловушки для рук, предупреждение, четыре места переноса. ПО 6, прикосновение, автоматический взвод, волшебник 9-го уровня настроен на мифал, место задано при изготовлении, спасброска нет. Поиск и Обезвреживание устройств с КС 30, затраты 33 000 зм и 180 очков опыта. В HTML у эффекта нет закрывающей скобки. Условия переданы отдельными предложениями. Сверены шёпот либо кольцо на просунутой руке, четыре вида комнат, алиби, ходы, рычаг, оба объявления, три звонка и направления лестниц, три адреса и устройство витража.",
+    "independent": "[Редактор](independent.md) сверил полную версию, [суммы совпали](intake.json). По двум основным замечаниям исключена приписанная нарушителю злонамеренность и восстановлено единство абзаца с двумя объявлениями. Приняты уточнения места снаружи казармы, иронического прозвания посетителей и возвращения дамы. В № 9 сохранено «рука женщины из людского рода», чтобы передать оба признака feminine human и не потерять указание на расу.",
+    "proofreading": "Вычитаны описание, alt, числовой блок, рассказ, объявления и биография. Проверено различие латуни и меди, высота 7 футов у большой двери, направление открывания и работа защёлки. Рынок Сильверимуна подтверждён по третьей записи the Market. Рыцари в серебре по профильной статье knights-in-silver. Вне пакета встречаются «Серебряные рыцари» и «Рыцари Серебра» в lost-lore-of-the-realms-29 и sphere-of-influence-silverymoon.",
+    "recheck": "[Все числа, сопоставление блоков и ловушка](numbers.json), [119 пар со словарём](glossary-cross.json), 68 новых значений. Подборки при приёмке 120 и 110/54/61, затем 187 и 183/54/61. [Изменения № 3–5 и 7](editorial-diff.json) перечитаны вместе с окружением. Редактор повторно подтвердил правки, включая отсутствие условия о намерении и исходную структуру объявлений, все 119 пар и совпадение JPEG с WAF.",
+    "sourceReview": "Принят [отдельный снимок](parts.json) по handoff и draft. Исходный .html в архиве Nijineko содержит WAF. Сверены контейнер и извлечённая страница UTF-8 из ahead по смещениям, адресам и SHA-256. Печать x=dnd/rl/20040414a и ES-reference дают 14 апреля 2004 года, Эд Гринвуд, Part Two и II. По обоим реестрам, ссылкам, slug и тексту совпала только общая часть названия с RL-023, дубля нет.",
+    "formatReview": "Шапка и 11 абзацев таблицы 570, в том числе параметры ловушки и оба объявления в одном авторском абзаце. Сохранены разделители в объявлении, выделения и анонс без ссылки. Часть III dnd/rl/20040428a вне очереди. Гиперссылок в статье и приложений нет.",
+    "imageReview": "Общая для RL-023–025 [иллюстрация](routes.json) перед № 3, после вводного абзаца. [Сверены записи WAF](waf.json) из RL-024, адрес /dnd/images/rl_silverymoon_med.jpg и SHA-256, JPEG 288 × 163 полностью декодирован. Арки, черепичные крыши, окна в дереве проверены визуально. Подписи, текста для перевода, ссылки на увеличенный вариант и обложки нет. Служебные элементы исключены. Сетевых запросов не потребовалось. Побайтно подтверждено совпадение с /images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg, повторно использован тот же файл.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Проверена строка части 2, замен и новых внешних ссылок нет."
+  },
+  "RL-025": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-025",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 4.html",
+        "title": "Realmslore: Moon Doors of Silverymoon, Part Four",
+        "printId": "dnd/rl/20040512a",
+        "sha256": "426822a8116def565f4d84f68928babcf9d95016482aa7b571d5905d72fa083c",
+        "encoding": "windows-1252",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-025\\article-78e6c4900ec5673a4cf9aa955818a39634027af603db5712ad11188b50c12911.json",
+    "step": "validate",
+    "next": "Проверить MDX, файлы и ссылки",
+    "checks": {
+      "select": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Moon Doors of Silverymoon 4.html",
+        "title": "Realmslore: Moon Doors of Silverymoon, Part Four",
+        "printId": "dnd/rl/20040512a",
+        "sha256": "426822a8116def565f4d84f68928babcf9d95016482aa7b571d5905d72fa083c",
+        "encoding": "windows-1252",
+        "type": "html",
+        "headline": "Realmslore Moon Doors of Silverymoon IV: Haunted Hatches By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20040512a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20040512a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20040512a&pf=true",
+        "date": "2004-05-12",
+        "by": "Ed Greenwood",
+        "first": "Trunstral lives elsewhere in the city, leaving stewardship of his rental-rooms mansion to a fea",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040512a\">Moon Doors of Silverymoon</a> (2004-05-12)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040512a\">Realmslore: Moon Doors of Silverymoon, Part Four</a> (2004-05-12)</li>"
+        ],
+        "links": [],
+        "art": [
+          {
+            "url": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "file": ".agent-tmp/wizards-fr-job/ahead/79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690.jpg",
+            "sourceUrl": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "sha256": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+            "width": 288,
+            "height": 163,
+            "format": "jpeg",
+            "status": "ready",
+            "original": "http://www.wizards.com/dnd/images/rl_silverymoon_med.jpg",
+            "alt": null,
+            "html": [
+              "288",
+              "163"
+            ],
+            "linked": false
+          }
+        ]
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040512a",
+    "assets": 1,
+    "attachments": 0,
+    "title": "Предания Королевств. Лунные двери Сильверимуна, часть 4",
+    "glossary": "Moon Doors of Silverymoon, Part Four, IV: Haunted Hatches, rental-rooms mansion, retired adventurer, Gorith, Harsimmur, Gorith Harsimmur, sentinel-adorned front door, Narmathros, the Artificer, Narmathros the Artificer, Windhammer Lane, limners, plaisterers, Amnor, Amnor Narmathros, Lilleth, Lalantra, Lilleth Lalantra, keyhole, pay-slot, message-drop, snakeskin shoulder-cloak, Reeme, helpless, cut-and-hinge jobs, Harper agent, Company of the Shattered Sword, the Company, noble manor, The Sphere in Hand, the Sphere, smoke-pot, reduced, window fanlights, wraithform, lightning-bursts, moon-governed nights",
+    "termUsage": "94 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-moon-doors-of-silverymoon-part-4.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-025\\publication.json",
+    "fidelity": "Сверены место проживания управляющего, рост чуть меньше семи футов и добрых три фута в плечах. Три профиля LN, CG, CN с уровнями 7/17, 2/6 и 4. Сохранены срок от месяца, двойная или тройная плата, четыре назначения дверок и три повода для помощи Рим, дюжина мастеров, предположение об Арфисте и приговор Алустриэль. В истории отряда проверены оба города, три вида отпора, ложный пожар, эффект рассеивания, переломы, атака змеями, фрамуги и встречные молнии. Фаза луны для порталов не указана.",
+    "independent": "[Полная проверка](independent.md) подтверждена [хешами](intake.json). Приняты замечания о предупреждении заказчиков как факте, вводной фразе о Нарматросе и трёх условиях защиты Лиллет. Исключён тег «Скрытность и проникновение» по определению справочника, вылазка описана в рассказе без отдельных правил скрытности.",
+    "proofreading": "Отдельно вычитаны текст, alt, заголовок, описание, характеристики и книга. Уточнены повторы и указания на действующих лиц. Искусник — прозвище, исходная диагностика по классу устранена. Limners здесь живописцы, отдельно от иллюстраторов в BK-016. Helpless передаёт впечатление змеи. Jump употреблено образно.",
+    "recheck": "[Все 11 блоков, уровни и размеры](numbers.json), [94 пары](glossary-cross.json), 38 новых значений. Подборки 117 и 105/57/61, после обновления 155 и 152/57/61. [Правки](editorial-diff.json) в контексте № 2–5, шесть тегов, словарь и файл JPEG повторно сверены с редактором, замечаний нет.",
+    "sourceReview": "Приёмка handoff, draft и [снимка](parts.json) по HTML из Nijineko Windows-1252. Печатный x=dnd/rl/20040512a, шапка 05/12/2004 и ES-reference дают 12 мая 2004 года. Эд Гринвуд, Part Four и IV. Проверены три выпуска очереди, оба реестра, адреса и фрагменты. В реестре только части 1 и 2. Часть 3 от 28 апреля вне пакета.",
+    "formatReview": "Шапка с рубрикой и 10 абзацев, совпадение всей таблицы 590 и вложенной 570. Сохранены выделения, книга курсивом и биография, без анонса. Гиперссылок и приложений в тексте нет, кнопка скачивания относится к самой статье.",
+    "imageReview": "Общая для RL-023–025 [иллюстрация](routes.json) перед № 3, после вводного абзаца. [Сверены записи WAF](waf.json) из RL-024, адрес /dnd/images/rl_silverymoon_med.jpg и SHA-256, JPEG 288 × 163 полностью декодирован. Арки, черепичные крыши, окна в дереве проверены визуально. Подписи, текста для перевода, ссылки на увеличенный вариант и обложки нет. Служебные элементы исключены. Сетевых запросов не потребовалось. Побайтно подтверждено совпадение с /images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg, повторно использован тот же файл."
   }
 }

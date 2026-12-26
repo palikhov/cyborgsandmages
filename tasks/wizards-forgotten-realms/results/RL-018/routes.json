@@ -1,0 +1,23 @@
+{
+  "restore": {
+    "sourceUrl": "https://web.archive.org/web/20041212153313id_/http://www.wizards.com:80/dnd/images/RL_Dawntree_hd932_med.jpg",
+    "path": "public/images/realmslore-dawntree-part-1-1.jpg",
+    "url": "/images/realmslore-dawntree-part-1-1.jpg",
+    "cached": false,
+    "ext": "jpg",
+    "mime": "image/jpeg",
+    "width": 204,
+    "height": 224,
+    "sha256": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e"
+  },
+  "rh": {
+    "url": "https://realmshelps.net/faerun/lore/dawntree4.shtml",
+    "final": "https://realmshelps.net/faerun/lore/dawntree4.shtml",
+    "status": 200,
+    "time": "2026-12-26T14:01:01.561Z",
+    "type": "text/html",
+    "size": 7327,
+    "sha256": "9c7d5c9f9f889a45d1eeee59042d4116acb17a8aa1b3e2c50b907627b1ba9e39"
+  },
+  "sharedWith": "RL-015"
+}

@@ -1,5 +1,6 @@
 ---
 import { getPostCatalog } from "~utils/publicPosts";
+import { pageHref } from "~utils/pageHref";
 import { tagPath } from "~utils/tagPath";
 import { Image } from "astro:assets";
 import Books from "~icons/tabler/books";
@@ -151,9 +152,9 @@ const projects = [
 					</p>
 				</div>
 				<div class="flex flex-wrap gap-3">
-					<a class="rounded bg-brand-crimson px-4 py-2 font-semibold text-white hover:bg-brand-gold hover:text-brand-night" href="/articles/1">Читать статьи</a>
-					<a class="rounded border border-brand-gold px-4 py-2 font-semibold text-brand-gold hover:bg-brand-gold hover:text-brand-night" href="/translations/1">Переводы</a>
-					<a class="rounded border border-brand-wave px-4 py-2 font-semibold text-brand-wave hover:bg-brand-wave hover:text-brand-night" href="/cored20rpg">Core d20 RPG</a>
+					<a class="rounded bg-brand-crimson px-4 py-2 font-semibold text-white hover:bg-brand-gold hover:text-brand-night" href="/articles/1/">Читать статьи</a>
+					<a class="rounded border border-brand-gold px-4 py-2 font-semibold text-brand-gold hover:bg-brand-gold hover:text-brand-night" href="/translations/1/">Переводы</a>
+					<a class="rounded border border-brand-wave px-4 py-2 font-semibold text-brand-wave hover:bg-brand-gold hover:text-brand-night" href="/cored20rpg/">Core d20 RPG</a>
 				</div>
 			</div>
 			<Image
@@ -168,7 +169,7 @@ const projects = [
 			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
 				{
 					collections.map((item) => (
-						<a href={item.href} class="site-card block p-4">
+						<a href={pageHref(item.href)} class="site-card block p-4">
 							<h2 class="font-serif text-2xl font-bold">{item.title}</h2>
 							<p class="mt-2 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
 						</a>
@@ -182,7 +183,7 @@ const projects = [
 		<nav aria-labelledby="topics-heading" class="py-4 sm:py-5">
 			<div class="mb-5 flex flex-wrap items-center justify-between gap-2">
 				<h2 id="topics-heading" class="font-serif text-2xl font-bold sm:text-3xl">Статьи по темам</h2>
-				<a href="/tags" class="section-link py-2">
+				<a href="/tags/" class="section-link py-2">
 					Все теги <span aria-hidden="true">→</span>
 				</a>
 			</div>
@@ -209,7 +210,7 @@ const projects = [
 				<div class="grid gap-2 sm:grid-cols-2 sm:gap-2.5">
 					{
 						startingPoints.map(({ href, label, description, icon: Icon }) => (
-							<a href={href} class="site-card flex items-center gap-2.5 p-3">
+							<a href={pageHref(href)} class="site-card flex items-center gap-2.5 p-3">
 								<Icon class="h-5 w-5 shrink-0 text-brand-gold" aria-hidden="true" />
 								<span>
 									<span class="block font-serif text-base font-bold leading-5">{label}</span>
@@ -226,7 +227,7 @@ const projects = [
 				<div class="space-y-3">
 					{
 						projects.map((item) => (
-							<a href={item.href} class="site-card flex items-center gap-4 p-4">
+						<a href={pageHref(item.href)} class="site-card flex items-center gap-4 p-4">
 								<div>
 									<h3 class="font-serif text-xl font-bold">{item.title}</h3>
 									<p class="mt-1 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
@@ -251,7 +252,7 @@ const projects = [
 					<p class="text-sm font-semibold uppercase tracking-wide text-brand-gold">Новое</p>
 					<h2 class="font-serif text-3xl font-bold text-brand-ivory">Последние материалы</h2>
 				</div>
-				<a href="/articles/1" class="section-link">Архив статей</a>
+				<a href="/articles/1/" class="section-link">Архив статей</a>
 			</div>
 			<div class="space-y-6">
 				{latestPosts.map((post) => <PostCard post={post} />)}

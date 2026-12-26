@@ -1,9 +1,9 @@
 ---
-import type { CollectionEntry } from "astro:content";
 import { getPostCatalog } from "~utils/publicPosts";
+import { legacyTags } from "~utils/indexing";
 import { tagPath, tagSegment } from "~utils/tagPath";
 import BaseLayout from "~layouts/BaseLayout.astro";
-import PostCard from "~components/PostCard.astro";
+import PostList from "~components/PostList.astro";
 
 export async function getStaticPaths() {
 	const { byTag } = await getPostCatalog();
@@ -13,11 +13,6 @@ export async function getStaticPaths() {
 			props: { tag, posts: filteredPosts, redirectTo: null as string | null }
 		};
 	});
-	const legacyTags = {
-		"Forgotten Realms": "Забытые Королевства",
-		Cormyr: "Кормир",
-		Waterdeep: "Глубоководье"
-	};
 	return [...paths, ...Object.entries(legacyTags)
 		.filter(([, tag]) => byTag.has(tag))
 		.map(([legacy, tag]) => ({
@@ -43,8 +38,6 @@ const description = `Статьи с тэгом «${tag}»`;
 			<h1>{description}</h1>
 		</div>
 
-		<div class="mt-12 flex flex-col">
-			{posts.flatMap((post: CollectionEntry<"posts">) => <PostCard post={post} />)}
-		</div>
+		<PostList {posts} />
 	</div>
 </BaseLayout>

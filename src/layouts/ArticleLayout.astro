@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { Image } from "astro:assets";
+import { getImage } from "astro:assets";
 import { tagPath } from "~utils/tagPath";
 import { isPlaceholder } from "~utils/indexing";
 import { SITE_POST_CATEGORIES } from "src/consts";
@@ -11,18 +11,20 @@ import Share from "~components/Share.astro";
 import BaseLayout from "~layouts/BaseLayout.astro";
 
 type Props = CollectionEntry<"posts"> & {
+	sharedCover?: string;
 	headings?: { depth: number; slug: string; text: string }[];
 };
 
-const { data, headings, slug, id } = Astro.props;
+const { data, headings, slug, id, sharedCover } = Astro.props;
 
 const { title, description, date, updatedAt, cover, author, authorUrl, translator, sourceUrl, tags, links } = data;
+const coverSrc = cover && (sharedCover ?? (await getImage({ src: cover, width: 1024, format: "webp" })).src);
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
 const category = SITE_POST_CATEGORIES.find((entry) => entry.path === id.split("/")[0]);
 const indexBody = isPlaceholder(slug) ? undefined : "";
 const breadcrumbs = [
 	{ name: "Главная", url: new URL("/", Astro.site).href },
-	...(category ? [{ name: category.title, url: new URL(`/${category.path}/1`, Astro.site).href }] : []),
+	...(category ? [{ name: category.title, url: new URL(`/${category.path}/1/`, Astro.site).href }] : []),
 	{ name: title, url: canonicalURL }
 ];
 ---
@@ -40,10 +42,12 @@ const breadcrumbs = [
 		<Breadcrumbs items={breadcrumbs} />
 		{
 			cover && (
-				<Image
+				<img
 					width={1024}
-					format={"webp"}
-					src={cover}
+					height={Math.round(1024 * cover.height / cover.width)}
+					src={coverSrc}
+					loading="eager"
+					decoding="async"
 					alt={title}
 					class="aspect-video h-auto w-full rounded-md object-cover object-center"
 				/>

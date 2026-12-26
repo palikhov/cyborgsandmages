@@ -1,0 +1,2284 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040218a",
+  "title": "Realmslore: Alustriel's Latest Consort, Part One",
+  "terms": [
+    {
+      "original": "Spellcasting",
+      "translation": "Сотворение заклинаний",
+      "context": "только как игромеханический термин в описании особенностей классов",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 349,
+          "match": "spellcasting",
+          "excerpt": "…said little to help such inquisitors, but willingly cooperated with their spellcasting. Most of them now know little more about the man than these points: Larlak…"
+        }
+      ]
+    },
+    {
+      "original": "Laeral",
+      "translation": "Лаэраль",
+      "context": "Имя персонажа, Забытые Королевства",
+      "notes": "Женское имя, не склоняется.",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 69,
+          "match": "Laeral",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to pr…"
+        }
+      ]
+    },
+    {
+      "original": "Silverymoon",
+      "translation": "Сильверимун",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 374,
+          "match": "Silverymoon",
+          "excerpt": "…dedly brought to the \"civilized\" heart of the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        },
+        {
+          "line": 9,
+          "column": 60,
+          "match": "Silverymoon",
+          "excerpt": "<p align=\"left\">The Harpers took careful notes of those in Silverymoon and the wider Marches who were showing a continuing interest in finding ou…"
+        },
+        {
+          "line": 12,
+          "column": 230,
+          "match": "Silverymoon",
+          "excerpt": "…him, or any dark shadow in his mind of coming betrayal of her or her work (Silverymoon and the Marches). The Soft Sword said little to help such inquisitors, but…"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast",
+      "translation": "Побережье Мечей",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 129,
+          "match": "Sword Coast",
+          "excerpt": "…ight=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds,…"
+        }
+      ]
+    },
+    {
+      "original": "Thay",
+      "translation": "Тэй",
+      "context": "Забытые Королевства, регион",
+      "notes": "Forging the Realms · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, PG-030, RT-002, RT-009, RT-020, BK-023, BK-024, BK-030, BK-031, BK-032, RL-019",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 399,
+          "match": "Thay",
+          "excerpt": "…y sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the League)…"
+        }
+      ]
+    },
+    {
+      "original": "Silver Marches",
+      "translation": "Серебряные Пределы",
+      "context": "Забытые Королевства, регион",
+      "notes": "Forging the Realms · PG-024, PG-026, PG-027, PG-030, RT-006, RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, RL-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 416,
+          "match": "Silver Marches",
+          "excerpt": "…the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        },
+        {
+          "line": 8,
+          "column": 582,
+          "match": "Silver Marches",
+          "excerpt": "…ot a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "класс D&D",
+      "notes": "Гринвуд, Wiz, м. · RU-001, RU-003, RU-005, RU-010, RU-013, RU-014, RU-015, RU-019, RU-020, RU-021, RU-027, RU-028, PG-001, PG-002, PG-003, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-002, RT-005, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-017, BK-002, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-030, BK-031, RL-014",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 388,
+          "match": "Wizards",
+          "excerpt": "…nd that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the…"
+        }
+      ]
+    },
+    {
+      "original": "gp",
+      "translation": "зм",
+      "context": "золотая монета",
+      "notes": "Гринвуд, без точки · RU-001, RU-002, RU-005, RU-008, RU-009, RU-010, RU-011, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-028, PG-003, PG-005, PG-009, PG-012, PG-013, PG-014, PG-015, PG-022, PG-023, PG-025, PG-026, PG-027, PG-028, PG-029, RT-014, RT-017, RT-021, BK-016, BK-021, BK-023, RL-006, RL-010, RL-012, RL-013, RL-014, RL-019",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 596,
+          "match": "gp",
+          "excerpt": "…, at first for free and, once his reputation was established, for a flat 2 gp daily fee; he's always alert and watchful, curious about certain persons a…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "s",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "s",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 3,
+          "column": 76,
+          "match": "s",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 5,
+          "column": 107,
+          "match": "s",
+          "excerpt": "…th the added incentive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws inter…"
+        },
+        {
+          "line": 6,
+          "column": 232,
+          "match": "s",
+          "excerpt": "…ith her in public and usually visits her only in private. Increasingly, he's suspected of watching protectively over her during some of her public appe…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "s",
+          "excerpt": "…rough paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him flared -- particularly after sh…"
+        },
+        {
+          "line": 9,
+          "column": 290,
+          "match": "s",
+          "excerpt": "…lly fascinated many women who were interested in anyone who held Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brothe…"
+        },
+        {
+          "line": 9,
+          "column": 557,
+          "match": "s",
+          "excerpt": "…ted to speak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 10,
+          "column": 60,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves…"
+        },
+        {
+          "line": 10,
+          "column": 103,
+          "match": "s",
+          "excerpt": "…(Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by…"
+        },
+        {
+          "line": 10,
+          "column": 307,
+          "match": "s",
+          "excerpt": "…the same time to launch their own thorough investigations of the High Lady's mysterious lover.</p>"
+        },
+        {
+          "line": 12,
+          "column": 30,
+          "match": "s",
+          "excerpt": "<p align=\"left\">What Larlake's investigators have made certain of is that whatever probing magic they use…"
+        },
+        {
+          "line": 12,
+          "column": 613,
+          "match": "s",
+          "excerpt": "…ee and, once his reputation was established, for a flat 2 gp daily fee; he's always alert and watchful, curious about certain persons and events to the…"
+        },
+        {
+          "line": 19,
+          "column": 46,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>Read more about Alustriel's consort in the next article.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "reach",
+      "translation": "досягаемость",
+      "context": "параметр атаки",
+      "notes": "Гринвуд, ж. · RU-004, RU-011, RU-025, RU-026, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-029, PG-030, BK-009",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 214,
+          "match": "reach",
+          "excerpt": "…orked to protect Larlake from attacks by the dark organizations seeking to reach him, and at the same time to launch their own thorough investigations of t…"
+        }
+      ]
+    },
+    {
+      "original": "Track",
+      "translation": "Выслеживание",
+      "context": "черта D&D 3.5",
+      "notes": "По примерам в проекте, ср. · RU-005, RU-027, RU-028, PG-005, PG-007, PG-016, PG-022, PG-023, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 198,
+          "match": "track",
+          "excerpt": "…out things (either by magic or through paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him fl…"
+        }
+      ]
+    },
+    {
+      "original": "friendly",
+      "translation": "дружелюбный",
+      "context": "отношение НИП D&D 3.5",
+      "notes": "По шкале отношений, согласуется с существом · RU-003, RU-005, PG-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 179,
+          "match": "friendly",
+          "excerpt": "…s beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds, and for the relative peace, prosperity, and sop…"
+        }
+      ]
+    },
+    {
+      "original": "open/close",
+      "translation": "открыть/закрыть",
+      "context": "заклинание D&D 3.5",
+      "notes": "По двум действиям, не склоняется · RU-008, RU-028, PG-005, PG-007, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, RT-018",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 377,
+          "match": "open",
+          "excerpt": "…c appearances (in a variety of disguises), as a subtle backup for her more open protectors -- who are usually a handful of her sons.</p>"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 365,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 125,
+          "match": "Queen",
+          "excerpt": "…tive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws interested eyes wherever sh…"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "чёрная фигура W",
+      "notes": "По описанию статуи, м., отдельно от класса · RU-011",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 388,
+          "match": "Wizards",
+          "excerpt": "…nd that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the…"
+        }
+      ]
+    },
+    {
+      "original": "Red Wizard",
+      "translation": "Красный Волшебник",
+      "context": "представитель организации и фигурка Archfiends 37/60",
+      "notes": "Гринвуд, м., R на плане · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, RT-003, RT-009, RT-012, BK-010, BK-016, BK-019, BK-021, BK-023, BK-024, BK-032",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 384,
+          "match": "Red Wizards",
+          "excerpt": "…y, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the…"
+        }
+      ]
+    },
+    {
+      "original": "Red Wizards",
+      "translation": "Красные Волшебники",
+      "context": "организация Красных Волшебников Тэя",
+      "notes": "По Гринвуду, мн., полная форма в тегах · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, RT-001, RT-002, RT-009, RT-012, BK-002, BK-003, BK-019, BK-021, BK-024, BK-030, RL-019",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 384,
+          "match": "Red Wizards",
+          "excerpt": "…y, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the…"
+        }
+      ]
+    },
+    {
+      "original": "Harper",
+      "translation": "Арфист",
+      "context": "представитель организации",
+      "notes": "Гринвуд, м., мн. Арфисты · RU-014, PG-006, PG-030, BK-017, BK-020, BK-021, BK-023, BK-027, BK-032, RL-017",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 21,
+          "match": "Harpers",
+          "excerpt": "<p align=\"left\">The Harpers got to some truths about the mystery man before most curious Silvaeren did…"
+        },
+        {
+          "line": 9,
+          "column": 21,
+          "match": "Harpers",
+          "excerpt": "<p align=\"left\">The Harpers took careful notes of those in Silverymoon and the wider Marches who were…"
+        },
+        {
+          "line": 10,
+          "column": 118,
+          "match": "Harpers",
+          "excerpt": "…de and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by the dark organizatio…"
+        }
+      ]
+    },
+    {
+      "original": "Red Wizards of Thay",
+      "translation": "Красные Волшебники Тэя",
+      "context": "канонический тег организации",
+      "notes": "Гринвуд и tag-system.md, мн., в оригинале короткая форма Red Wizards · RU-014, PG-017, PG-020, RT-002, BK-024, BK-030, RL-019",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 384,
+          "match": "Red Wizards of Thay",
+          "excerpt": "…y, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the League)…"
+        }
+      ]
+    },
+    {
+      "original": "Harpers",
+      "translation": "Арфисты",
+      "context": "организация",
+      "notes": "Тег и Гринвуд, мн., в тексте названы через агентов · RU-014, PG-005, PG-006, PG-025, PG-030, RT-001, RT-013, RT-014, BK-015, BK-017, BK-021, BK-023, BK-032, RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 21,
+          "match": "Harpers",
+          "excerpt": "<p align=\"left\">The Harpers got to some truths about the mystery man before most curious Silvaeren did…"
+        },
+        {
+          "line": 9,
+          "column": 21,
+          "match": "Harpers",
+          "excerpt": "<p align=\"left\">The Harpers took careful notes of those in Silverymoon and the wider Marches who were…"
+        },
+        {
+          "line": 10,
+          "column": 118,
+          "match": "Harpers",
+          "excerpt": "…de and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by the dark organizatio…"
+        }
+      ]
+    },
+    {
+      "original": "Tethyrian",
+      "translation": "тетирский",
+      "context": "из Тетира",
+      "notes": "Гринвуд, согласуется с существительным · RU-016, PG-025, BK-003, BK-006, BK-007, BK-017, RL-005, RL-015, RL-019",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 127,
+          "match": "Tethyrian",
+          "excerpt": "…right back, revealing little. His skin seems a shade too dusky in hue for Tethyrian bloodlines (though he might well have been born there) and his early histo…"
+        },
+        {
+          "line": 12,
+          "column": 505,
+          "match": "Tethyrian",
+          "excerpt": "…Larlake investigated a variety of thefts, murders, and disputes in several Tethyrian cities, at first for free and, once his reputation was established, for a…"
+        }
+      ]
+    },
+    {
+      "original": "the North",
+      "translation": "Север",
+      "context": "регион Фаэруна",
+      "notes": "Гринвуд, м., по Северу · RU-018, RU-024, PG-001, PG-004, PG-006, PG-007, PG-020, PG-024, PG-026, PG-030, RT-021, RL-011, RL-012",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 565,
+          "match": "the North",
+          "excerpt": "…weapon. He was not a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 341,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "spellcasting",
+      "translation": "сотворение заклинаний",
+      "context": "действие заклинателя и его символы",
+      "notes": "По общему словарю, ср., не классовая особенность · RU-012, RU-013, RU-020, PG-002, PG-010, PG-023, BK-024, RL-019",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 349,
+          "match": "spellcasting",
+          "excerpt": "…said little to help such inquisitors, but willingly cooperated with their spellcasting. Most of them now know little more about the man than these points: Larlak…"
+        }
+      ]
+    },
+    {
+      "original": "charm",
+      "translation": "очаровать",
+      "context": "магически склонить на свою сторону",
+      "notes": "Гринвуд, очаровать кого, без указания на конкретное заклинание · RU-025, PG-017",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 172,
+          "match": "charm",
+          "excerpt": "…triel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds, and for the relative peace, prosperit…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 384,
+          "match": "waters",
+          "excerpt": "…smilingly deflected all direct queries about him and was seen enjoying the waters with him by moonlight in a forest pool (by envoys from Sundabar and Citade…"
+        }
+      ]
+    },
+    {
+      "original": "Disguise",
+      "translation": "Маскировка",
+      "context": "H, черты и навыки, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-009, PG-011, PG-014, PG-016, PG-017, PG-019, PG-020, PG-029, RT-021, RL-006",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 333,
+          "match": "disguises",
+          "excerpt": "…otectively over her during some of her public appearances (in a variety of disguises), as a subtle backup for her more open protectors -- who are usually a han…"
+        }
+      ]
+    },
+    {
+      "original": "charm",
+      "translation": "очарование",
+      "context": "эффект воздействия на разум",
+      "notes": "По бонусу наги к спасброскам, ср. · RU-028, PG-007, PG-013, PG-017, PG-025, PG-029",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 172,
+          "match": "charm",
+          "excerpt": "…triel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds, and for the relative peace, prosperit…"
+        }
+      ]
+    },
+    {
+      "original": "Sundabar",
+      "translation": "Сандабар",
+      "context": "город к северу",
+      "notes": "По Гринвуду, м., Сандабара · PG-001, PG-026, PG-027, RT-006, RT-014, RT-015, RT-016, RT-017, RT-019, RL-019",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 446,
+          "match": "Sundabar",
+          "excerpt": "…enjoying the waters with him by moonlight in a forest pool (by envoys from Sundabar and Citadel Adbar who'd almost come to blows over a trade dispute and then…"
+        }
+      ]
+    },
+    {
+      "original": "Heart",
+      "translation": "Сердце",
+      "context": "район в три яруса",
+      "notes": "По плану, ср., Сердца · PG-002",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 332,
+          "match": "heart",
+          "excerpt": "…d sophistication she has almost single-handedly brought to the \"civilized\" heart of the region through her rule over Silverymoon and her nascent League of…"
+        }
+      ]
+    },
+    {
+      "original": "Attacks",
+      "translation": "атаки",
+      "context": "поле параметров существ",
+      "notes": "По названию графы, мн. · RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 169,
+          "match": "attacks",
+          "excerpt": "…lustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by the dark organizations seeking to reach him, and at the same time to la…"
+        }
+      ]
+    },
+    {
+      "original": "Organization",
+      "translation": "организация",
+      "context": "численность групп в D&D 3.0",
+      "notes": "По назначению графы, ж. · RU-028, PG-002, PG-011, PG-012, PG-014, PG-015, PG-026",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 189,
+          "match": "organizations",
+          "excerpt": "…the Harpers themselves) worked to protect Larlake from attacks by the dark organizations seeking to reach him, and at the same time to launch their own thorough in…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Tethyr",
+      "translation": "Тетир",
+      "context": "страна на побережье",
+      "notes": "По Гринвуду, м., Тетира · PG-003, PG-004, PG-006, PG-012, PG-014, PG-025, RT-012, BK-007, BK-011, BK-013, BK-017, BK-032, RL-004, RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 338,
+          "match": "Tethyr",
+          "excerpt": "…o consult her about something and stayed by mutual agreement. He came from Tethyr, where he'd acquired the nickname \"the Soft Sword.\" There, he'd been an in…"
+        },
+        {
+          "line": 11,
+          "column": 405,
+          "match": "Tethyr",
+          "excerpt": "…seek it, often escape all notice (particularly in lands torn by strife, as Tethyr has been).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "fear",
+      "translation": "страх",
+      "context": "заклинание из книги Кетота",
+      "notes": "По названию и функции в D&D, м. · PG-005, PG-011, PG-015, PG-019, PG-022, PG-023, PG-025, RL-012",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 9,
+          "match": "fear",
+          "excerpt": "<li> \"I fear so.\" </li>"
+        }
+      ]
+    },
+    {
+      "original": "Lady Alustriel",
+      "translation": "леди Алустриэль",
+      "context": "правительница, к которой обращаются посланники",
+      "notes": "Гринвуд и тег Алустриэль Сильверхэнд, ж., нескл., также Алустриэль · PG-006, RT-016, RT-020",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 88,
+          "match": "Lady Alustriel",
+          "excerpt": "…ft\"><img border=\"0\" src=\"  width=\"234\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm…"
+        }
+      ]
+    },
+    {
+      "original": "The Sword",
+      "translation": "Меч",
+      "context": "южный край Анауроха",
+      "notes": "По значению, м., Меча · PG-006, PG-023",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 125,
+          "match": "the Sword",
+          "excerpt": "…\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful d…"
+        }
+      ]
+    },
+    {
+      "original": "Fear",
+      "translation": "Страх",
+      "context": "сверхъестественная способность Джингарнда",
+      "notes": "По эффекту, м., Страха, не запись о заклинании · PG-007",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 9,
+          "match": "fear",
+          "excerpt": "<li> \"I fear so.\" </li>"
+        }
+      ]
+    },
+    {
+      "original": "gem",
+      "translation": "самоцвет",
+      "context": "слово для перехода в горы Драконьей Челюсти",
+      "notes": "По словарю gems, м., самоцвета, произносится на драконьем · PG-010, PG-019, PG-023",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 558,
+          "match": "Gem",
+          "excerpt": "…, not a weapon. He was not a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 384,
+          "match": "waters",
+          "excerpt": "…smilingly deflected all direct queries about him and was seen enjoying the waters with him by moonlight in a forest pool (by envoys from Sundabar and Citade…"
+        }
+      ]
+    },
+    {
+      "original": "Shade",
+      "translation": "Город Теней",
+      "context": "столица шейдов",
+      "notes": "По Гринвуду и City of Shade в PG-006, м., Города Теней, также сокращение названия державы · PG-011, PG-015, PG-023",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 100,
+          "match": "shade",
+          "excerpt": "…y, Larlake watched them all right back, revealing little. His skin seems a shade too dusky in hue for Tethyrian bloodlines (though he might well have been…"
+        }
+      ]
+    },
+    {
+      "original": "track",
+      "translation": "выслеживать",
+      "context": "способность бафитавра",
+      "notes": "По глаголу, без добавления черты Track в параметры · PG-014, PG-023, PG-027, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 198,
+          "match": "track",
+          "excerpt": "…out things (either by magic or through paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him fl…"
+        }
+      ]
+    },
+    {
+      "original": "Citadel Adbar",
+      "translation": "цитадель Адбар",
+      "context": "родина родителя Говорящего",
+      "notes": "По Гринвуду, ж., цитадели Адбар · PG-014, PG-026, RT-006, RT-015, RT-016, RT-017, RT-019, RL-019",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 459,
+          "match": "Citadel Adbar",
+          "excerpt": "…waters with him by moonlight in a forest pool (by envoys from Sundabar and Citadel Adbar who'd almost come to blows over a trade dispute and then gone together to…"
+        }
+      ]
+    },
+    {
+      "original": "Red",
+      "translation": "Красный Волшебник",
+      "context": "престиж-класс в параметрах",
+      "notes": "По Red Wizard, м., Красного Волшебника · PG-015",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 384,
+          "match": "Red",
+          "excerpt": "…y, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city ruler…"
+        }
+      ]
+    },
+    {
+      "original": "Height",
+      "translation": "рост",
+      "context": "параметры персонажей",
+      "notes": "По паре рост и вес, м., роста · PG-017, PG-021, PG-022, PG-023, PG-029, RT-021",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 52,
+          "match": "height",
+          "excerpt": "<p align=\"left\"><img border=\"0\" src=\"  width=\"234\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Swor…"
+        }
+      ]
+    },
+    {
+      "original": "silver",
+      "translation": "серебро",
+      "context": "металл",
+      "notes": "В PG-019 материал оружия против снижения урона, в RT-008 добыча в рудниках, ср., серебра · PG-019, RT-008, RT-010, RT-011, RT-013, RT-014, BK-019, BK-021, BK-022, RL-005, RL-013, RL-014",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 416,
+          "match": "Silver",
+          "excerpt": "…the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        },
+        {
+          "line": 8,
+          "column": 582,
+          "match": "Silver",
+          "excerpt": "…ot a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "s",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "s",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 3,
+          "column": 76,
+          "match": "s",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 5,
+          "column": 107,
+          "match": "s",
+          "excerpt": "…th the added incentive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws inter…"
+        },
+        {
+          "line": 6,
+          "column": 232,
+          "match": "s",
+          "excerpt": "…ith her in public and usually visits her only in private. Increasingly, he's suspected of watching protectively over her during some of her public appe…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "s",
+          "excerpt": "…rough paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him flared -- particularly after sh…"
+        },
+        {
+          "line": 9,
+          "column": 290,
+          "match": "s",
+          "excerpt": "…lly fascinated many women who were interested in anyone who held Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brothe…"
+        },
+        {
+          "line": 9,
+          "column": 557,
+          "match": "s",
+          "excerpt": "…ted to speak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 10,
+          "column": 60,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves…"
+        },
+        {
+          "line": 10,
+          "column": 103,
+          "match": "s",
+          "excerpt": "…(Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by…"
+        },
+        {
+          "line": 10,
+          "column": 307,
+          "match": "s",
+          "excerpt": "…the same time to launch their own thorough investigations of the High Lady's mysterious lover.</p>"
+        },
+        {
+          "line": 12,
+          "column": 30,
+          "match": "s",
+          "excerpt": "<p align=\"left\">What Larlake's investigators have made certain of is that whatever probing magic they use…"
+        },
+        {
+          "line": 12,
+          "column": 613,
+          "match": "s",
+          "excerpt": "…ee and, once his reputation was established, for a flat 2 gp daily fee; he's always alert and watchful, curious about certain persons and events to the…"
+        },
+        {
+          "line": 19,
+          "column": 46,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>Read more about Alustriel's consort in the next article.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Personal",
+      "translation": "на себя",
+      "context": "дистанция заклинания",
+      "notes": "По Гринвуду, предложная форма · PG-021",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 163,
+          "match": "personal",
+          "excerpt": "…Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds, and for the relative peace, pro…"
+        },
+        {
+          "line": 5,
+          "column": 62,
+          "match": "personal",
+          "excerpt": "<p align=\"left\">As such, and with the added incentive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Lov…"
+        }
+      ]
+    },
+    {
+      "original": "helpful",
+      "translation": "готовый помочь",
+      "context": "ступень отношения НИП",
+      "notes": "По действию Дипломатии, прил. · PG-024",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 200,
+          "match": "helpful",
+          "excerpt": "…the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds, and for the relative peace, prosperity, and sophistication she has…"
+        }
+      ]
+    },
+    {
+      "original": "Wizards",
+      "translation": "Wizards",
+      "context": "сокращённое название издателя в биографии",
+      "notes": "По полному названию, нескл. · PG-025, PG-027, PG-030",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 388,
+          "match": "Wizards",
+          "excerpt": "…nd that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of some city rulers in the…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 384,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 204,
+          "match": "down",
+          "excerpt": "…ings (either by magic or through paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him flared…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "s",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "s",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 3,
+          "column": 76,
+          "match": "s",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 5,
+          "column": 107,
+          "match": "s",
+          "excerpt": "…th the added incentive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws inter…"
+        },
+        {
+          "line": 6,
+          "column": 232,
+          "match": "s",
+          "excerpt": "…ith her in public and usually visits her only in private. Increasingly, he's suspected of watching protectively over her during some of her public appe…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "s",
+          "excerpt": "…rough paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him flared -- particularly after sh…"
+        },
+        {
+          "line": 9,
+          "column": 290,
+          "match": "s",
+          "excerpt": "…lly fascinated many women who were interested in anyone who held Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brothe…"
+        },
+        {
+          "line": 9,
+          "column": 557,
+          "match": "s",
+          "excerpt": "…ted to speak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 10,
+          "column": 60,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves…"
+        },
+        {
+          "line": 10,
+          "column": 103,
+          "match": "s",
+          "excerpt": "…(Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by…"
+        },
+        {
+          "line": 10,
+          "column": 307,
+          "match": "s",
+          "excerpt": "…the same time to launch their own thorough investigations of the High Lady's mysterious lover.</p>"
+        },
+        {
+          "line": 12,
+          "column": 30,
+          "match": "s",
+          "excerpt": "<p align=\"left\">What Larlake's investigators have made certain of is that whatever probing magic they use…"
+        },
+        {
+          "line": 12,
+          "column": 613,
+          "match": "s",
+          "excerpt": "…ee and, once his reputation was established, for a flat 2 gp daily fee; he's always alert and watchful, curious about certain persons and events to the…"
+        },
+        {
+          "line": 19,
+          "column": 46,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>Read more about Alustriel's consort in the next article.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "fascinated",
+      "translation": "заворожённый",
+      "context": "состояние жертвы барда",
+      "notes": "По Завораживанию, прил. · PG-029, BK-007",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 219,
+          "match": "fascinated",
+          "excerpt": "…out more about Larlake, and they discovered two things: that he personally fascinated many women who were interested in anyone who held Alustriel's interest so…"
+        }
+      ]
+    },
+    {
+      "original": "Arcane Brotherhood",
+      "translation": "Тайное Братство",
+      "context": "объединение лусканских магов",
+      "notes": "Гринвуд, ср., Братства · PG-030, BK-021, RL-019",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 353,
+          "match": "Arcane Brotherhood",
+          "excerpt": "…d Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of…"
+        }
+      ]
+    },
+    {
+      "original": "Brotherhood",
+      "translation": "Братство",
+      "context": "короткое название организации Лускана",
+      "notes": "Гринвуд, ср., Братства · PG-030",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 360,
+          "match": "Brotherhood",
+          "excerpt": "…riel's interest so deeply, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but also representatives of…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "преодоление снижения урона",
+      "notes": "По типу СУ, ж., магии, отдельно от домена · PG-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 145,
+          "match": "magic",
+          "excerpt": "…aily meat and drink, and some have the means to find out things (either by magic or through paying others to whisper secrets or track down lore). Once Alus…"
+        },
+        {
+          "line": 12,
+          "column": 92,
+          "match": "magic",
+          "excerpt": "…What Larlake's investigators have made certain of is that whatever probing magic they use, they can find no hostility toward Alustriel in him, or any dark…"
+        }
+      ]
+    },
+    {
+      "original": "Magic",
+      "translation": "Магия",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Магии · PG-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 145,
+          "match": "magic",
+          "excerpt": "…aily meat and drink, and some have the means to find out things (either by magic or through paying others to whisper secrets or track down lore). Once Alus…"
+        },
+        {
+          "line": 12,
+          "column": 92,
+          "match": "magic",
+          "excerpt": "…What Larlake's investigators have made certain of is that whatever probing magic they use, they can find no hostility toward Alustriel in him, or any dark…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 384,
+          "match": "waters",
+          "excerpt": "…smilingly deflected all direct queries about him and was seen enjoying the waters with him by moonlight in a forest pool (by envoys from Sundabar and Citade…"
+        }
+      ]
+    },
+    {
+      "original": "Lady",
+      "translation": "леди",
+      "context": "титул командира",
+      "notes": "По Гринвуду, ж., не склоняется · RT-005, RT-016, RT-020, BK-001, RL-010, RL-011",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 71,
+          "match": "Lady",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 4,
+          "column": 88,
+          "match": "Lady",
+          "excerpt": "…ft\"><img border=\"0\" src=\"  width=\"234\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her pers…"
+        },
+        {
+          "line": 6,
+          "column": 75,
+          "match": "Lady",
+          "excerpt": "<p align=\"left\">In recent months, her watchers have noticed that the High Lady has acquired a mysterious companion -- mysterious in that he is seldom see…"
+        },
+        {
+          "line": 10,
+          "column": 302,
+          "match": "Lady",
+          "excerpt": "…d at the same time to launch their own thorough investigations of the High Lady's mysterious lover.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Silver March",
+      "translation": "Серебряные Пределы",
+      "context": "единичная форма названия региона",
+      "notes": "По контексту и заголовку Silver Marches, мн., Пределов · RT-006",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 416,
+          "match": "Silver Marches",
+          "excerpt": "…the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        },
+        {
+          "line": 8,
+          "column": 582,
+          "match": "Silver Marches",
+          "excerpt": "…ot a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel",
+      "translation": "Алустриэль",
+      "context": "одна из Семи Сестёр",
+      "notes": "По Гринвуду и Lady Alustriel, ж., Алустриэль · RT-006, RT-016, RT-020, RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Alustriel",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Alustriel",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood<…"
+        },
+        {
+          "line": 4,
+          "column": 93,
+          "match": "Alustriel",
+          "excerpt": "…img border=\"0\" src=\"  width=\"234\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm…"
+        },
+        {
+          "line": 5,
+          "column": 162,
+          "match": "Alustriel",
+          "excerpt": "…for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws interested eyes wherever she goes and whatever she does.</p>"
+        },
+        {
+          "line": 7,
+          "column": 221,
+          "match": "Alustriel",
+          "excerpt": "…agic or through paying others to whisper secrets or track down lore). Once Alustriel's silent shadow was noticed, interest in him flared -- particularly after…"
+        },
+        {
+          "line": 8,
+          "column": 196,
+          "match": "Alustriel",
+          "excerpt": "…hey deemed it most politic for the city to know: He was \"an old friend\" of Alustriel from years ago, Larlake by name, who'd come to her side to consult her abo…"
+        },
+        {
+          "line": 9,
+          "column": 280,
+          "match": "Alustriel",
+          "excerpt": "…he personally fascinated many women who were interested in anyone who held Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brot…"
+        },
+        {
+          "line": 9,
+          "column": 547,
+          "match": "Alustriel",
+          "excerpt": "…eague) wanted to speak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 10,
+          "column": 50,
+          "match": "Alustriel",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselv…"
+        },
+        {
+          "line": 10,
+          "column": 93,
+          "match": "Alustriel",
+          "excerpt": "…wo persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks…"
+        },
+        {
+          "line": 12,
+          "column": 142,
+          "match": "Alustriel",
+          "excerpt": "…is that whatever probing magic they use, they can find no hostility toward Alustriel in him, or any dark shadow in his mind of coming betrayal of her or her wo…"
+        },
+        {
+          "line": 19,
+          "column": 36,
+          "match": "Alustriel",
+          "excerpt": "<p align=\"left\"><i>Read more about Alustriel's consort in the next article.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "колдовство чужеземцев",
+      "notes": "По контексту, ж., магии, не тип снижения урона · PG-008, RT-001, RT-005, RT-009, RT-010, RT-011, RT-012, RT-013, RT-015, RT-018, BK-001, BK-002, BK-006, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-023, BK-024, BK-026, BK-029, BK-030, BK-031, BK-032, RL-011, RL-016, RL-019",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 145,
+          "match": "magic",
+          "excerpt": "…aily meat and drink, and some have the means to find out things (either by magic or through paying others to whisper secrets or track down lore). Once Alus…"
+        },
+        {
+          "line": 12,
+          "column": 92,
+          "match": "magic",
+          "excerpt": "…What Larlake's investigators have made certain of is that whatever probing magic they use, they can find no hostility toward Alustriel in him, or any dark…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 96,
+          "match": "Ed Greenwood",
+          "excerpt": "…<b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 22,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Silver Marches",
+      "translation": "Серебряные Пределы",
+      "context": "книга о регионе",
+      "notes": "По Гринвуду, мн., Серебряных Пределов. В кавычках · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 416,
+          "match": "Silver Marches",
+          "excerpt": "…the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        },
+        {
+          "line": 8,
+          "column": 582,
+          "match": "Silver Marches",
+          "excerpt": "…ot a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "High Lady Alustriel",
+      "translation": "верховная леди Алустриэль",
+      "context": "глава союза",
+      "notes": "По what-it-is-to-be-a-dwarf, ж., верховной леди Алустриэль · RT-016, RL-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 83,
+          "match": "High Lady Alustriel",
+          "excerpt": "…n=\"left\"><img border=\"0\" src=\"  width=\"234\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm…"
+        }
+      ]
+    },
+    {
+      "original": "High Lady",
+      "translation": "верховная леди",
+      "context": "титул главы союза",
+      "notes": "По Гринвуду, ж., верховной леди · RT-016, RL-019",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 66,
+          "match": "High Lady",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 4,
+          "column": 83,
+          "match": "High Lady",
+          "excerpt": "…n=\"left\"><img border=\"0\" src=\"  width=\"234\" height=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her pers…"
+        },
+        {
+          "line": 6,
+          "column": 70,
+          "match": "High Lady",
+          "excerpt": "<p align=\"left\">In recent months, her watchers have noticed that the High Lady has acquired a mysterious companion -- mysterious in that he is seldom see…"
+        },
+        {
+          "line": 10,
+          "column": 297,
+          "match": "High Lady",
+          "excerpt": "…m, and at the same time to launch their own thorough investigations of the High Lady's mysterious lover.</p>"
+        }
+      ]
+    },
+    {
+      "original": "League",
+      "translation": "Лига",
+      "context": "союз Серебряных Пределов",
+      "notes": "По Гринвуду, ж., Лиги · RT-016, RT-019, RL-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 402,
+          "match": "League",
+          "excerpt": "…zed\" heart of the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        },
+        {
+          "line": 9,
+          "column": 471,
+          "match": "League",
+          "excerpt": "…of Thay in particular, but also representatives of some city rulers in the League) wanted to speak to -- and presumably try to subvert or influence -- Alust…"
+        }
+      ]
+    },
+    {
+      "original": "Taern Hornblade",
+      "translation": "Таэрн Хорнблейд",
+      "context": "верховный маг Сильверимуна",
+      "notes": "По lords-alliance, м., Таэрна Хорнблейда · RT-016, RL-019",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 30,
+          "match": "Taern Hornblade",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Ha…"
+        }
+      ]
+    },
+    {
+      "original": "Taern",
+      "translation": "Таэрн",
+      "context": "имя Хорнблейда",
+      "notes": "По lost-lore-of-the-realms-29, м., Таэрна · RT-016, RL-019",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 30,
+          "match": "Taern",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons…"
+        }
+      ]
+    },
+    {
+      "original": "Hornblade",
+      "translation": "Хорнблейд",
+      "context": "фамилия Таэрна",
+      "notes": "По lords-alliance, м., Хорнблейда · RT-016, RL-019",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 36,
+          "match": "Hornblade",
+          "excerpt": "<p align=\"left\">Two persons (Taern Hornblade and Alustriel's sister Laeral) and two groups (Alustriel's sons and the Ha…"
+        }
+      ]
+    },
+    {
+      "original": "Adbar",
+      "translation": "Адбар",
+      "context": "краткое название цитадели",
+      "notes": "По Citadel Adbar, м., Адбара · PG-014, RT-016, RT-019, RL-019",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 467,
+          "match": "Adbar",
+          "excerpt": "…ith him by moonlight in a forest pool (by envoys from Sundabar and Citadel Adbar who'd almost come to blows over a trade dispute and then gone together to…"
+        }
+      ]
+    },
+    {
+      "original": "the Marches",
+      "translation": "Пределы",
+      "context": "краткое название Серебряных Пределов",
+      "notes": "По полному названию, мн., Пределов · RT-016, RL-019",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 246,
+          "match": "the Marches",
+          "excerpt": "…shadow in his mind of coming betrayal of her or her work (Silverymoon and the Marches). The Soft Sword said little to help such inquisitors, but willingly coope…"
+        }
+      ]
+    },
+    {
+      "original": "Citadel",
+      "translation": "Цитадель",
+      "context": "сокращённо о Цитадели Фелбарр",
+      "notes": "По полному названию, ж., Цитадели · RT-017",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 459,
+          "match": "Citadel",
+          "excerpt": "…waters with him by moonlight in a forest pool (by envoys from Sundabar and Citadel Adbar who'd almost come to blows over a trade dispute and then gone togeth…"
+        }
+      ]
+    },
+    {
+      "original": "league of the Silver Marches",
+      "translation": "Лига Серебряных Пределов",
+      "context": "объединение городов",
+      "notes": "По RT-016 и региону, ж., Лиги · RT-019, RL-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 402,
+          "match": "League of the Silver Marches",
+          "excerpt": "…zed\" heart of the region through her rule over Silverymoon and her nascent League of the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 96,
+          "match": "Ed",
+          "excerpt": "…<b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 22,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 99,
+          "match": "Greenwood",
+          "excerpt": "…>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 22,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i…"
+        },
+        {
+          "line": 22,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 22,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 22,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Well, he’s taken in his last chuteful",
+      "translation": "«Ну вот, принял он свой последний жёлоб»",
+      "context": "поговорка о последней порции",
+      "notes": "По последней порции при погрузке, устойчивая фраза · BK-011",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 165,
+          "match": "well",
+          "excerpt": "…n seems a shade too dusky in hue for Tethyrian bloodlines (though he might well have been born there) and his early history seems almost absent from all r…"
+        }
+      ]
+    },
+    {
+      "original": "Dusky",
+      "translation": "сумеречная",
+      "context": "порода лошадей",
+      "notes": "По оттенку смысла и местным названиям, ж., сумеречной · BK-021",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 110,
+          "match": "dusky",
+          "excerpt": "…watched them all right back, revealing little. His skin seems a shade too dusky in hue for Tethyrian bloodlines (though he might well have been born there…"
+        }
+      ]
+    },
+    {
+      "original": "Watchers",
+      "translation": "Дозорные",
+      "context": "ответственные за сигнальные огни",
+      "notes": "По функции в описанной системе, мн., Дозорных · BK-021",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 39,
+          "match": "watchers",
+          "excerpt": "<p align=\"left\">In recent months, her watchers have noticed that the High Lady has acquired a mysterious companion -- mys…"
+        }
+      ]
+    },
+    {
+      "original": "sinister",
+      "translation": "геральдически влево",
+      "context": "направление выступа",
+      "notes": "По Гринвуду, справа для зрителя, наречие · BK-022",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 326,
+          "match": "sinister",
+          "excerpt": "…nterested in anyone who held Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in pa…"
+        }
+      ]
+    },
+    {
+      "original": "consort",
+      "translation": "супруга",
+      "context": "прежняя спутница Арканауха",
+      "notes": "По Гринвуду и «Могуществу Фаэруна», ж., супруги · BK-023",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 32,
+          "match": "Consort",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 44,
+          "match": "Consort",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 9,
+          "column": 566,
+          "match": "consort",
+          "excerpt": "…eak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 19,
+          "column": 48,
+          "match": "consort",
+          "excerpt": "<p align=\"left\"><i>Read more about Alustriel's consort in the next article.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 125,
+          "match": "Queen",
+          "excerpt": "…tive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws interested eyes wherever sh…"
+        }
+      ]
+    },
+    {
+      "original": "attack",
+      "translation": "атака",
+      "context": "нападение и игровой удар",
+      "notes": "По действию, ж., атаки · RU-022, PG-001, PG-008, PG-018, PG-027, PG-028, RT-001, RT-005, RT-007, RT-010, RT-011, RT-012, RT-015, BK-006, BK-007, BK-008, BK-017, BK-019, BK-023, BK-026, BK-027, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 169,
+          "match": "attacks",
+          "excerpt": "…lustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by the dark organizations seeking to reach him, and at the same time to la…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i…"
+        },
+        {
+          "line": 22,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 22,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 22,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "disguises",
+      "translation": "средства для изменения внешности",
+      "context": "доступные наследникам ухищрения",
+      "notes": "По контексту покупок, мн., средств, отдельно от навыка · RL-003",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 333,
+          "match": "disguises",
+          "excerpt": "…otectively over her during some of her public appearances (in a variety of disguises), as a subtle backup for her more open protectors -- who are usually a han…"
+        }
+      ]
+    },
+    {
+      "original": "deeds",
+      "translation": "купчие",
+      "context": "документы на имущество",
+      "notes": "По занятию торговца, мн., купчих · RL-005",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 208,
+          "match": "deeds",
+          "excerpt": "…d Coast North -- both for her personal charm, friendly manner, and helpful deeds, and for the relative peace, prosperity, and sophistication she has almost…"
+        }
+      ]
+    },
+    {
+      "original": "III: Know Thy Sources, Part One",
+      "translation": "III. Знай свои источники, часть 1",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По форме обращения, первая половина прогулки, ч. 1 · RL-009",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 41,
+          "match": "Part One",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part One",
+      "translation": "Малые печатни Вотердипа, часть 1",
+      "context": "первый выпуск о печатнях",
+      "notes": "По printing establishment из RL-008, мн., печатен · RL-011",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 41,
+          "match": "Part One",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        }
+      ]
+    },
+    {
+      "original": "II: Titles of Note, Part One",
+      "translation": "II. Примечательные книжки, часть 1",
+      "context": "подзаголовок второго выпуска",
+      "notes": "По обзору изданий, мн., книжек · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 41,
+          "match": "Part One",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast North",
+      "translation": "северное Побережье Мечей",
+      "context": "северная область",
+      "notes": "По Гринвуду, ср., северного Побережья Мечей · RL-012, RL-018, RL-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 129,
+          "match": "Sword Coast North",
+          "excerpt": "…ight=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful deeds, and fo…"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part One",
+      "translation": "Рассветное Древо, часть 1",
+      "context": "первый выпуск о замысле эльфов",
+      "notes": "По имени королевства, ср., Рассветного Древа · RL-015",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 41,
+          "match": "Part One",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        }
+      ]
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "оружие под плащом Ормсиира",
+      "notes": "По Гринвуду, м., меча · RL-018",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 129,
+          "match": "Sword",
+          "excerpt": "…ight=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful d…"
+        },
+        {
+          "line": 8,
+          "column": 389,
+          "match": "Sword",
+          "excerpt": "…agreement. He came from Tethyr, where he'd acquired the nickname \"the Soft Sword.\" There, he'd been an investigator of crimes, and the \"Sword\" referred to…"
+        },
+        {
+          "line": 8,
+          "column": 450,
+          "match": "Sword",
+          "excerpt": "…ame \"the Soft Sword.\" There, he'd been an investigator of crimes, and the \"Sword\" referred to his sharp wits, not a weapon. He was not a spy for anyone, an…"
+        },
+        {
+          "line": 12,
+          "column": 269,
+          "match": "Sword",
+          "excerpt": "…coming betrayal of her or her work (Silverymoon and the Marches). The Soft Sword said little to help such inquisitors, but willingly cooperated with their…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part One",
+      "translation": "Новый возлюбленный Алустриэль, часть 1",
+      "context": "первый выпуск о Ларлейке",
+      "notes": "По сюжетному пояснению lover, м., нового возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Alustriel's Latest Consort",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Alustriel's Latest Consort",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 9,
+          "column": 547,
+          "match": "Alustriel's latest consort",
+          "excerpt": "…eague) wanted to speak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 1,
+          "column": 41,
+          "match": "Part One",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort",
+      "translation": "Новый возлюбленный Алустриэль",
+      "context": "заглавие четырёх выпусков",
+      "notes": "Latest указывает на новизну, м., нового возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Alustriel's Latest Consort",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Alustriel's Latest Consort",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 9,
+          "column": 547,
+          "match": "Alustriel's latest consort",
+          "excerpt": "…eague) wanted to speak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        }
+      ]
+    },
+    {
+      "original": "consort",
+      "translation": "возлюбленный",
+      "context": "Ларлейк, спутник Алустриэль",
+      "notes": "В № 8 назван lover, брак не подтверждён, м., возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 32,
+          "match": "Consort",
+          "excerpt": "Realmslore: Alustriel's Latest Consort, Part One"
+        },
+        {
+          "line": 3,
+          "column": 44,
+          "match": "Consort",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 9,
+          "column": 566,
+          "match": "consort",
+          "excerpt": "…eak to -- and presumably try to subvert or influence -- Alustriel's latest consort.</p>"
+        },
+        {
+          "line": 19,
+          "column": 48,
+          "match": "consort",
+          "excerpt": "<p align=\"left\"><i>Read more about Alustriel's consort in the next article.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "I: The High Lady's Mystery",
+      "translation": "I. Тайна верховной леди",
+      "context": "подзаголовок первого выпуска",
+      "notes": "По титулу Алустриэль, ж., тайны · RL-019",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 59,
+          "match": "I: The High Lady's Mystery",
+          "excerpt": "<p><b>Realmslore</b> <b>Alustriel's Latest Consort</b> <b>I: The High Lady's Mystery</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Queen of Courtly Love",
+      "translation": "Королева Куртуазной Любви",
+      "context": "прозвище Алустриэль",
+      "notes": "По смыслу Courtly Love, ж., Королевы Куртуазной Любви · RL-019",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 125,
+          "match": "Queen of Courtly Love",
+          "excerpt": "…tive of her personal beauty and taste for pleasures (she's not called the \"Queen of Courtly Love\" for nothing), Alustriel draws interested eyes wherever she goes and whate…"
+        }
+      ]
+    },
+    {
+      "original": "Silvaeren",
+      "translation": "сильверимунцы",
+      "context": "жители Сильверимуна",
+      "notes": "По названию города в словаре, мн., сильверимунцев · RL-019",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 22,
+          "match": "Silvaeren",
+          "excerpt": "<p align=\"left\">Many Silvaeren are curious folk, for whom gossip is daily meat and drink, and some have t…"
+        },
+        {
+          "line": 8,
+          "column": 90,
+          "match": "Silvaeren",
+          "excerpt": "…\">The Harpers got to some truths about the mystery man before most curious Silvaeren did and spread what they deemed it most politic for the city to know: He w…"
+        }
+      ]
+    },
+    {
+      "original": "Larlake",
+      "translation": "Ларлейк",
+      "context": "возлюбленный Алустриэль, сыщик из Тетира",
+      "notes": "По звучанию и элементу lake, м., Ларлейка · RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 222,
+          "match": "Larlake",
+          "excerpt": "…for the city to know: He was \"an old friend\" of Alustriel from years ago, Larlake by name, who'd come to her side to consult her about something and stayed…"
+        },
+        {
+          "line": 9,
+          "column": 159,
+          "match": "Larlake",
+          "excerpt": "…r Marches who were showing a continuing interest in finding out more about Larlake, and they discovered two things: that he personally fascinated many women…"
+        },
+        {
+          "line": 10,
+          "column": 156,
+          "match": "Larlake",
+          "excerpt": "…two groups (Alustriel's sons and the Harpers themselves) worked to protect Larlake from attacks by the dark organizations seeking to reach him, and at the sa…"
+        },
+        {
+          "line": 11,
+          "column": 28,
+          "match": "Larlake",
+          "excerpt": "<p align=\"left\">Smilingly, Larlake watched them all right back, revealing little. His skin seems a shade too…"
+        },
+        {
+          "line": 12,
+          "column": 22,
+          "match": "Larlake",
+          "excerpt": "<p align=\"left\">What Larlake's investigators have made certain of is that whatever probing magic they u…"
+        },
+        {
+          "line": 12,
+          "column": 430,
+          "match": "Larlake",
+          "excerpt": "…asting. Most of them now know little more about the man than these points: Larlake investigated a variety of thefts, murders, and disputes in several Tethyri…"
+        }
+      ]
+    },
+    {
+      "original": "the Soft Sword",
+      "translation": "Мягкий Меч",
+      "context": "прозвище Ларлейка",
+      "notes": "Сохранено противопоставление мягкости и остроты ума, м., Мягкого Меча · RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 380,
+          "match": "the Soft Sword",
+          "excerpt": "…y mutual agreement. He came from Tethyr, where he'd acquired the nickname \"the Soft Sword.\" There, he'd been an investigator of crimes, and the \"Sword\" referred to…"
+        },
+        {
+          "line": 12,
+          "column": 260,
+          "match": "The Soft Sword",
+          "excerpt": "…mind of coming betrayal of her or her work (Silverymoon and the Marches). The Soft Sword said little to help such inquisitors, but willingly cooperated with their…"
+        }
+      ]
+    },
+    {
+      "original": "Sword",
+      "translation": "Меч",
+      "context": "часть прозвища Ларлейка",
+      "notes": "Метафора остроты ума, м., Меча · RL-019",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 129,
+          "match": "Sword",
+          "excerpt": "…ight=\"359\" align=\"right\">The High Lady Alustriel is beloved by many in the Sword Coast North -- both for her personal charm, friendly manner, and helpful d…"
+        },
+        {
+          "line": 8,
+          "column": 389,
+          "match": "Sword",
+          "excerpt": "…agreement. He came from Tethyr, where he'd acquired the nickname \"the Soft Sword.\" There, he'd been an investigator of crimes, and the \"Sword\" referred to…"
+        },
+        {
+          "line": 8,
+          "column": 450,
+          "match": "Sword",
+          "excerpt": "…ame \"the Soft Sword.\" There, he'd been an investigator of crimes, and the \"Sword\" referred to his sharp wits, not a weapon. He was not a spy for anyone, an…"
+        },
+        {
+          "line": 12,
+          "column": 269,
+          "match": "Sword",
+          "excerpt": "…coming betrayal of her or her work (Silverymoon and the Marches). The Soft Sword said little to help such inquisitors, but willingly cooperated with their…"
+        }
+      ]
+    },
+    {
+      "original": "investigator",
+      "translation": "сыщик",
+      "context": "расследует преступления в Тетире",
+      "notes": "По занятию Ларлейка, м., сыщика · RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 417,
+          "match": "investigator",
+          "excerpt": "…yr, where he'd acquired the nickname \"the Soft Sword.\" There, he'd been an investigator of crimes, and the \"Sword\" referred to his sharp wits, not a weapon. He wa…"
+        },
+        {
+          "line": 12,
+          "column": 32,
+          "match": "investigators",
+          "excerpt": "<p align=\"left\">What Larlake's investigators have made certain of is that whatever probing magic they use, they can fin…"
+        }
+      ]
+    },
+    {
+      "original": "spy",
+      "translation": "шпион",
+      "context": "Арфисты отрицают работу Ларлейка на кого-либо",
+      "notes": "По FTR-014, м., шпиона · RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 512,
+          "match": "spy",
+          "excerpt": "…es, and the \"Sword\" referred to his sharp wits, not a weapon. He was not a spy for anyone, and he poses no threat to the Gem of the North or the Silver M…"
+        }
+      ]
+    },
+    {
+      "original": "Gem of the North",
+      "translation": "Самоцвет Севера",
+      "context": "прозвище Сильверимуна",
+      "notes": "По справочнику Гринвуда, м., Самоцвета Севера · RL-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 558,
+          "match": "Gem of the North",
+          "excerpt": "…, not a weapon. He was not a spy for anyone, and he poses no threat to the Gem of the North or the Silver Marches.</p>"
+        }
+      ]
+    },
+    {
+      "original": "And so the wind blows",
+      "translation": "«Вот так и дует ветер»",
+      "context": "присказка Ларлейка",
+      "notes": "По образу ветра, ветер, м., ветра · RL-019",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 11,
+          "match": "And so the wind blows",
+          "excerpt": "<ul><li> \"And so the wind blows\" (sometimes expanded with: \"and life, it goes . . .\") </li>"
+        }
+      ]
+    },
+    {
+      "original": "I fear so.",
+      "translation": "«Боюсь, что да»",
+      "context": "вторая присказка Ларлейка",
+      "notes": "По интонации осторожного согласия, реплика · RL-019",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 7,
+          "match": "I fear so.",
+          "excerpt": "<li> \"I fear so.\" </li>"
+        }
+      ]
+    },
+    {
+      "original": "Strike me!",
+      "translation": "«Разрази меня гром!»",
+      "context": "третья присказка Ларлейка",
+      "notes": "По русскому восклицанию, реплика · RL-019",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 7,
+          "match": "Strike me!",
+          "excerpt": "<li> \"Strike me!\" </li>"
+        }
+      ]
+    },
+    {
+      "original": "Wiser and more wonderful",
+      "translation": "«Всё мудрее да чудеснее»",
+      "context": "четвёртая присказка Ларлейка",
+      "notes": "По ритму парных сравнительных форм · RL-019",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 7,
+          "match": "Wiser and more wonderful",
+          "excerpt": "<li> \"Wiser and more wonderful\" (sometimes expanded with: \"deeper and curioser . . .\") and: </li>"
+        }
+      ]
+    },
+    {
+      "original": "I'd stroll so far.",
+      "translation": "«Я бы и туда прогулялся»",
+      "context": "пятая присказка Ларлейка",
+      "notes": "По образу прогулки и условному наклонению · RL-019",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 7,
+          "match": "I'd stroll so far.",
+          "excerpt": "<li> \"I'd stroll so far.\" (sometimes expanded with: \"for that\" or \"as that\" or \"given a chance\") </…"
+        }
+      ]
+    },
+    {
+      "original": "power groups",
+      "translation": "влиятельная группировка",
+      "context": "группировки, ищущие встречи с Ларлейком",
+      "notes": "По Гринвуду и FTR-003, ж., группировки · RL-019",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 335,
+          "match": "power groups",
+          "excerpt": "…in anyone who held Alustriel's interest so deeply, and that many sinister power groups (the Arcane Brotherhood and certain Red Wizards of Thay in particular, but…"
+        }
+      ]
+    },
+    {
+      "original": "envoys",
+      "translation": "посланник",
+      "context": "представитель города на переговорах",
+      "notes": "По Гринвуду и FTR-008, м., посланника · RL-019",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 434,
+          "match": "envoys",
+          "excerpt": "…nd was seen enjoying the waters with him by moonlight in a forest pool (by envoys from Sundabar and Citadel Adbar who'd almost come to blows over a trade di…"
+        }
+      ]
+    }
+  ]
+}

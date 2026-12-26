@@ -1,0 +1,3394 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040414a",
+  "title": "Realmslore: Moon Doors of Silverymoon, Part Two",
+  "terms": [
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 289,
+          "match": "DC",
+          "excerpt": "Search DC 30;",
+          "dcValue": 30
+        },
+        {
+          "line": 6,
+          "column": 311,
+          "match": "DC",
+          "excerpt": "Disable Device DC 30.",
+          "dcValue": 30
+        }
+      ]
+    },
+    {
+      "original": "Ranger",
+      "translation": "Рейнджер",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 213,
+          "match": "ranger",
+          "excerpt": "…notices (that can be changed from within) along the lines of: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowda…"
+        }
+      ]
+    },
+    {
+      "original": "CR",
+      "translation": "ПО",
+      "context": "показатель опасности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 46,
+          "match": "CR",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport…"
+        }
+      ]
+    },
+    {
+      "original": "Silverymoon",
+      "translation": "Сильверимун",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 27,
+          "match": "Silverymoon",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 39,
+          "match": "Silverymoon",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 5,
+          "column": 674,
+          "match": "Silverymoon",
+          "excerpt": "…o somewhere outside the city (also offering their owners a swift exit from Silverymoon), to the center of the Market, or even to just outside a barracks of the K…"
+        },
+        {
+          "line": 10,
+          "column": 48,
+          "match": "Silverymoon",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are at the house of…"
+        },
+        {
+          "line": 12,
+          "column": 68,
+          "match": "Silverymoon",
+          "excerpt": "<p align=\"center\"><b><i>Find out more about specific moon doors in Silverymoon in the next article.</i></b></p>"
+        }
+      ]
+    },
+    {
+      "original": "trap",
+      "translation": "ловушка",
+      "context": "Забытые Королевства, препятствие в подземелье",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-003, PG-008, PG-014, PG-015, PG-017, PG-024, PG-026, RT-013, RT-015, RT-021, BK-007, BK-009, BK-012, BK-015, BK-019, BK-021, BK-022, BK-027, BK-028, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 90,
+          "match": "traps",
+          "excerpt": "…\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them in…"
+        },
+        {
+          "line": 6,
+          "column": 36,
+          "match": "Trap",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>…"
+        },
+        {
+          "line": 6,
+          "column": 249,
+          "match": "trap",
+          "excerpt": "…ruder reaching into the door is teleported to a locale set at the time the trap was built, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: <…"
+        }
+      ]
+    },
+    {
+      "original": "dungeon",
+      "translation": "подземелье",
+      "context": "Забытые Королевства, место приключения",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-005, PG-013, PG-017, PG-019, PG-024, PG-025, BK-007, BK-009",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 559,
+          "match": "dungeon",
+          "excerpt": "…eleport</i> unwary persons thrusting body parts or items through them into dungeon-cells beneath their buildings, to somewhere outside the city (also offerin…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "класс D&D",
+      "notes": "Гринвуд, Wiz, м. · RU-001, RU-003, RU-005, RU-010, RU-013, RU-014, RU-015, RU-019, RU-020, RU-021, RU-027, RU-028, PG-001, PG-002, PG-003, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-002, RT-005, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-017, BK-002, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-030, BK-031, RL-014, RL-020, RL-022, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 139,
+          "match": "wizard",
+          "excerpt": "…; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to…"
+        }
+      ]
+    },
+    {
+      "original": "gp",
+      "translation": "зм",
+      "context": "золотая монета",
+      "notes": "Гринвуд, без точки · RU-001, RU-002, RU-005, RU-008, RU-009, RU-010, RU-011, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-028, PG-003, PG-005, PG-009, PG-012, PG-013, PG-014, PG-015, PG-022, PG-023, PG-025, PG-026, PG-027, PG-028, PG-029, RT-014, RT-017, RT-021, BK-016, BK-021, BK-023, RL-006, RL-010, RL-012, RL-013, RL-014, RL-019, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 338,
+          "match": "gp",
+          "excerpt": "…, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "teleport",
+      "translation": "телепортация",
+      "context": "заклинание",
+      "notes": "Гринвуд, ж., отличать от подшколы · RU-001, RU-010, RU-028, PG-010, PG-011, PG-013, PG-014, PG-015, PG-017, PG-019, PG-021, PG-024, PG-027, RT-018, BK-023, BK-026, RL-020, RL-022, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 483,
+          "match": "teleport",
+          "excerpt": "…which have been created by Spellguards or others attuned to the mythal, <i>teleport</i> unwary persons thrusting body parts or items through them into dungeon…"
+        },
+        {
+          "line": 6,
+          "column": 23,
+          "match": "Teleport",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell ef…"
+        },
+        {
+          "line": 6,
+          "column": 115,
+          "match": "teleport",
+          "excerpt": "…:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the…"
+        }
+      ]
+    },
+    {
+      "original": "Search",
+      "translation": "Поиск",
+      "context": "навык D&D 3.5",
+      "notes": "По обнаружению дверей, м. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-015, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, PG-024, PG-025, PG-026, PG-027, PG-029, RT-014, RT-021, RL-020, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 282,
+          "match": "Search",
+          "excerpt": "…eleported to a locale set at the time the trap was built, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Listen",
+      "translation": "Слух",
+      "context": "навык D&D 3.5",
+      "notes": "По восприятию звуков, м. · RU-001, RU-002, RU-003, RU-007, RU-012, RU-014, RU-016, RU-019, RU-022, RU-023, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030, RT-021, RL-020",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 440,
+          "match": "listen",
+          "excerpt": "…ay be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascend her stair/The crimson bellpull summons Lhan…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 251,
+          "match": "s",
+          "excerpt": "…e Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establi…"
+        },
+        {
+          "line": 11,
+          "column": 34,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained…"
+        }
+      ]
+    },
+    {
+      "original": "touch",
+      "translation": "касание",
+      "context": "дистанция заклинания",
+      "notes": "Гринвуд, ср. · RU-003, PG-009, PG-010, PG-011, PG-012, PG-015, PG-016, PG-017, PG-019, PG-021, PG-029, RT-018",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 291,
+          "match": "touch",
+          "excerpt": "…lyze, catch-wire nooses, and the like. (Desired visitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another…"
+        },
+        {
+          "line": 6,
+          "column": 66,
+          "match": "touch",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard…"
+        }
+      ]
+    },
+    {
+      "original": "Saving Throw",
+      "translation": "спасбросок",
+      "context": "D&D 3.5",
+      "notes": "Гринвуд, м. · RU-003, RU-008, RU-009, RU-010, RU-012, RU-013, RU-015, RU-018, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 268,
+          "match": "saving throw",
+          "excerpt": "…the door is teleported to a locale set at the time the trap was built, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "reach",
+      "translation": "досягаемость",
+      "context": "параметр атаки",
+      "notes": "Гринвуд, ж. · RU-004, RU-011, RU-025, RU-026, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-029, PG-030, BK-009",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 488,
+          "match": "reach",
+          "excerpt": "…y because of security concerns -- permitted vendors of coal or firewood to reach a lever that opened a much larger delivery-hatch in the building walls or…"
+        },
+        {
+          "line": 9,
+          "column": 806,
+          "match": "reach",
+          "excerpt": "…erally less than pleased to be disturbed when off-duty, but the daring may reach them by using the descending stair.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "creature",
+      "translation": "существо",
+      "context": "обитатель подземелья, D&D 3.5",
+      "notes": "По употреблению в проекте, ср. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-007, RT-010, RT-011, RT-013, RT-014, RT-017, BK-003, BK-006, BK-007, BK-014, BK-018, BK-024, BK-025, BK-026, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 227,
+          "match": "creatures",
+          "excerpt": "…ad to separate apartments or living areas within the building intended for creatures of tiny stature. Some connect with dovecotes or cellar pens, and are for t…"
+        }
+      ]
+    },
+    {
+      "original": "character",
+      "translation": "персонаж",
+      "context": "D&D, действующее лицо игры",
+      "notes": "По употреблению в проекте, м. · RU-001, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-013, RU-014, RU-015, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-026, PG-029, RT-014, RT-016, RT-018, RT-021, BK-007, BK-021, BK-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 958,
+          "match": "characters",
+          "excerpt": "…houses of other folk, so thieves, evening escort lasses, and other \"shady characters\" can get out and about, but appear to have been \"home all the time\" when a…"
+        }
+      ]
+    },
+    {
+      "original": "level",
+      "translation": "уровень",
+      "context": "уровень персонажа, D&D 3.5",
+      "notes": "По серии, м. · RU-002, RU-003, RU-007, RU-008, RU-010, RU-012, RU-013, RU-014, RU-015, RU-018, RU-019, RU-021, RU-022, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-017, RT-018, RT-019, BK-001, BK-002, BK-003, BK-007, BK-019, BK-021, BK-022, BK-023, BK-025, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 133,
+          "match": "level",
+          "excerpt": "…device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is telepor…"
+        }
+      ]
+    },
+    {
+      "original": "Disable Device",
+      "translation": "Обезвреживание устройств",
+      "context": "D&D 3.5, навык",
+      "notes": "По употреблению в проекте, ср. · RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-015, RU-018, RU-019, RU-021, RU-022, RU-024, RU-028, PG-019, PG-020, PG-026, PG-029, RT-021, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 296,
+          "match": "Disable Device",
+          "excerpt": "…locale set at the time the trap was built, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Tiny",
+      "translation": "Крошечный",
+      "context": "размер существа",
+      "notes": "По употреблению в проекте, с прописной · RU-007, RU-009, RU-018, PG-002, PG-003, PG-011, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 240,
+          "match": "tiny",
+          "excerpt": "…e apartments or living areas within the building intended for creatures of tiny stature. Some connect with dovecotes or cellar pens, and are for the use o…"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 137,
+          "match": "human",
+          "excerpt": "…ecifications) is a brass-framed oval of stained glass depicting a feminine human hand cupping a white flower that catches a descending ray of the moon in a…"
+        }
+      ]
+    },
+    {
+      "original": "open/close",
+      "translation": "открыть/закрыть",
+      "context": "заклинание D&D 3.5",
+      "notes": "По двум действиям, не склоняется · RU-008, RU-028, PG-005, PG-007, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, RT-018, RL-020",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 426,
+          "match": "opens",
+          "excerpt": "…t apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home in a ra…"
+        },
+        {
+          "line": 9,
+          "column": 93,
+          "match": "open",
+          "excerpt": "…ther moon doors are false features intended purely for decoration, or they open into very shallow cavities that display notices (that can be changed from…"
+        },
+        {
+          "line": 11,
+          "column": 255,
+          "match": "opens",
+          "excerpt": "…hes a descending ray of the moon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few moments…"
+        },
+        {
+          "line": 11,
+          "column": 445,
+          "match": "open",
+          "excerpt": "…down again; a metal thumb-catch on the inside permits it to be held in the open or \"up\" position. It is cut into a 7-foot-high, copper-sheathed oval entry…"
+        }
+      ]
+    },
+    {
+      "original": "magical",
+      "translation": "магическая",
+      "context": "тип ловушки",
+      "notes": "По механизму, ж. · RU-008, RU-010, RU-015, RU-018, RU-024, BK-009",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 263,
+          "match": "magical",
+          "excerpt": "…ilding (usually set in cavities, in very thick doors, lit from above or by magical glows).</p>"
+        }
+      ]
+    },
+    {
+      "original": "automatic reset",
+      "translation": "автоматический взвод",
+      "context": "способ повторной подготовки ловушки",
+      "notes": "По аналогии с ручным взводом, м. · RU-008, RU-010, RU-012, RU-015, RU-021, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 81,
+          "match": "automatic reset",
+          "excerpt": "…ign=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal],…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 365,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "spell effect",
+      "translation": "эффект заклинания",
+      "context": "источник урона ловушки",
+      "notes": "По описанию, м. · RU-010, RU-013, RU-020, RU-021, PG-005, BK-021, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 98,
+          "match": "spell effect",
+          "excerpt": "…Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reach…"
+        }
+      ]
+    },
+    {
+      "original": "line",
+      "translation": "линия",
+      "context": "форма области действия молнии",
+      "notes": "По геометрии заклинания, ж. · RU-010, RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 190,
+          "match": "lines",
+          "excerpt": "…cavities that display notices (that can be changed from within) along the lines of: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, a…"
+        }
+      ]
+    },
+    {
+      "original": "knight",
+      "translation": "рыцарь",
+      "context": "белая фигура W и фигура в местной игре",
+      "notes": "По описанию миниатюры и врезке, м., в обычных шахматах конь · RU-011",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 759,
+          "match": "Knights",
+          "excerpt": "…n), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "чёрная фигура W",
+      "notes": "По описанию статуи, м., отдельно от класса · RU-011",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 139,
+          "match": "wizard",
+          "excerpt": "…; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to…"
+        }
+      ]
+    },
+    {
+      "original": "touch trigger",
+      "translation": "срабатывание от прикосновения",
+      "context": "способ запуска ловушки",
+      "notes": "По механике, ср., отдельно от дистанции касания · RU-013, RU-018, RU-021, RU-022, RU-024, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 66,
+          "match": "touch trigger",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned…"
+        }
+      ]
+    },
+    {
+      "original": "magic device",
+      "translation": "магическое устройство",
+      "context": "тип ловушки",
+      "notes": "По параметрам, ср. · RU-013, RU-021, PG-021, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 52,
+          "match": "magic device",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 386,
+          "match": "rooms",
+          "excerpt": "…y <i>teleported</i> to bedchambers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables…"
+        },
+        {
+          "line": 7,
+          "column": 673,
+          "match": "room",
+          "excerpt": "…bathed, scented, and freshly dressed, with their hair done, from an inner room of their home to receive waiting guests (without having to trudge out of t…"
+        },
+        {
+          "line": 10,
+          "column": 290,
+          "match": "rooms",
+          "excerpt": "…n Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establishment) on Five Flagons Way.</p>"
+        },
+        {
+          "line": 14,
+          "column": 341,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "spell",
+      "translation": "заклинание",
+      "context": "магия D&D",
+      "notes": "Гринвуд, ср. · RU-001, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-023, RU-024, RU-025, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, RT-021, BK-001, BK-002, BK-004, BK-008, BK-009, BK-010, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-031, BK-032, RL-001, RL-007, RL-011, RL-014, RL-018, RL-020, RL-021, RL-022, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 98,
+          "match": "spell",
+          "excerpt": "…Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intrude…"
+        }
+      ]
+    },
+    {
+      "original": "mythal",
+      "translation": "мифал",
+      "context": "искажённое волшебство Подгорья",
+      "notes": "По myth-drannor-in-1492-dr, м., мифала · RU-028, PG-004, RT-005, RT-015, BK-023, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 472,
+          "match": "mythal",
+          "excerpt": "…oon doors, which have been created by Spellguards or others attuned to the mythal, <i>teleport</i> unwary persons thrusting body parts or items through them…"
+        },
+        {
+          "line": 6,
+          "column": 162,
+          "match": "mythal",
+          "excerpt": "…tic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to a locale set at the tim…"
+        }
+      ]
+    },
+    {
+      "original": "message",
+      "translation": "сообщение",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, имущество и книга заклинаний · RU-028, PG-007, PG-010, RL-020",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 321,
+          "match": "message",
+          "excerpt": "…tature. Some connect with dovecotes or cellar pens, and are for the use of message-birds or -beasts. Still others -- none of which seem to have survived toda…"
+        },
+        {
+          "line": 9,
+          "column": 597,
+          "match": "messages",
+          "excerpt": "…hras the Loremaster, or releases a scrip and blackstick for the leaving of messages if he does not desire to be disturbed at this time/The flame bellpull awak…"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 569,
+          "match": "fire",
+          "excerpt": "…gh, copper-sheathed oval entry door. This larger door has been sealed with fire-fused oils to prevent the copper weathering from its \"shining metal\" hue.<…"
+        }
+      ]
+    },
+    {
+      "original": "tenday",
+      "translation": "декада",
+      "context": "десять дней календаря Королевств",
+      "notes": "По Гринвуду, ж., декады · PG-001, PG-005, PG-007, PG-013, PG-018, PG-027, RT-004, RT-013, BK-001, BK-010, BK-013, BK-021, BK-027, RL-007, RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 312,
+          "match": "tenday",
+          "excerpt": "…at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establishment) on Five Flagons Way.</p>"
+        }
+      ]
+    },
+    {
+      "original": "key",
+      "translation": "ключ",
+      "context": "условие активации портала",
+      "notes": "По механике сети, м., ключа · PG-002, PG-003, PG-006, PG-007, PG-008, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-018, PG-019, PG-023, PG-024, PG-026, PG-027, PG-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 137,
+          "match": "keys",
+          "excerpt": "…c=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them into contact with sharp blades, glyphs that para…"
+        },
+        {
+          "line": 5,
+          "column": 340,
+          "match": "key",
+          "excerpt": "…isitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden location.) Other moon doors, which have…"
+        }
+      ]
+    },
+    {
+      "original": "Set",
+      "translation": "Сет",
+      "context": "бог в Мулхоранде",
+      "notes": "По Гринвуду, м., Сета · PG-002, PG-020",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 204,
+          "match": "set",
+          "excerpt": "…ective painted scene masquerading as the interior of the building (usually set in cavities, in very thick doors, lit from above or by magical glows).</p>"
+        },
+        {
+          "line": 6,
+          "column": 229,
+          "match": "set",
+          "excerpt": "…to the mythal], intruder reaching into the door is teleported to a locale set at the time the trap was built, no saving throw; Search DC 30; Disable Dev…"
+        },
+        {
+          "line": 8,
+          "column": 38,
+          "match": "set",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offer entry into t…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "traps",
+      "translation": "ловушки",
+      "context": "способность плута 3.0",
+      "notes": "По авторскому блоку, мн., отдельно от объекта · PG-003, PG-009, PG-014, PG-017, PG-019, PG-020, PG-029, RT-017, RT-021",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 90,
+          "match": "traps",
+          "excerpt": "…\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them in…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "Door",
+      "translation": "дверь",
+      "context": "обозначение на плане склепа",
+      "notes": "По легенде, ж., двери · PG-005, RT-020",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 18,
+          "match": "Doors",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 30,
+          "match": "Doors",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 3,
+          "column": 80,
+          "match": "Door",
+          "excerpt": "…b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 4,
+          "column": 27,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">Some moon doors are no more than clever adornments that permit the opener to view a shallo…"
+        },
+        {
+          "line": 4,
+          "column": 235,
+          "match": "doors",
+          "excerpt": "…ng as the interior of the building (usually set in cavities, in very thick doors, lit from above or by magical glows).</p>"
+        },
+        {
+          "line": 5,
+          "column": 85,
+          "match": "door",
+          "excerpt": "…\"LEFT\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring t…"
+        },
+        {
+          "line": 5,
+          "column": 309,
+          "match": "door",
+          "excerpt": "…ooses, and the like. (Desired visitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden location.…"
+        },
+        {
+          "line": 5,
+          "column": 401,
+          "match": "doors",
+          "excerpt": "…to look for a key or release-latch in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <…"
+        },
+        {
+          "line": 6,
+          "column": 198,
+          "match": "door",
+          "excerpt": "…</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to a locale set at the time the trap was built, no saving th…"
+        },
+        {
+          "line": 7,
+          "column": 53,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">A few of these translocational moon doors offer both harmful journeys to intruders and alternative (and more favorab…"
+        },
+        {
+          "line": 7,
+          "column": 421,
+          "match": "door",
+          "excerpt": "…guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home i…"
+        },
+        {
+          "line": 7,
+          "column": 545,
+          "match": "door",
+          "excerpt": "…aeren ladies to stagger home in a rainstorm covered with mud, go to a back door or into the stables of their house -- and emerge bathed, scented, and fres…"
+        },
+        {
+          "line": 8,
+          "column": 28,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offer entr…"
+        },
+        {
+          "line": 8,
+          "column": 61,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offer entry into tunnels in the building wa…"
+        },
+        {
+          "line": 9,
+          "column": 28,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">Other moon doors are false features intended purely for decoration, or they open into very…"
+        },
+        {
+          "line": 10,
+          "column": 39,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are…"
+        },
+        {
+          "line": 10,
+          "column": 76,
+          "match": "doors",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are at the house of Aumartha Stanmyr on S…"
+        },
+        {
+          "line": 10,
+          "column": 89,
+          "match": "doors",
+          "excerpt": "…T\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are at the house of Aumartha Stanmyr on Starstill Lane…"
+        },
+        {
+          "line": 11,
+          "column": 41,
+          "match": "door",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained glass depi…"
+        },
+        {
+          "line": 11,
+          "column": 250,
+          "match": "door",
+          "excerpt": "…catches a descending ray of the moon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few m…"
+        },
+        {
+          "line": 11,
+          "column": 525,
+          "match": "door",
+          "excerpt": "…or \"up\" position. It is cut into a 7-foot-high, copper-sheathed oval entry door. This larger door has been sealed with fire-fused oils to prevent the copp…"
+        },
+        {
+          "line": 11,
+          "column": 543,
+          "match": "door",
+          "excerpt": "…It is cut into a 7-foot-high, copper-sheathed oval entry door. This larger door has been sealed with fire-fused oils to prevent the copper weathering from…"
+        },
+        {
+          "line": 12,
+          "column": 59,
+          "match": "doors",
+          "excerpt": "<p align=\"center\"><b><i>Find out more about specific moon doors in Silverymoon in the next article.</i></b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Weight",
+      "translation": "Вес",
+      "context": "строка параметров предмета",
+      "notes": "По смыслу, м., веса · RU-015, PG-003, PG-005, PG-017, PG-022, PG-029, RT-017",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 344,
+          "match": "weight",
+          "excerpt": "…tom to top, on hinges stiff enough to hold it up for a few moments ere its weight causes it to swing down again; a metal thumb-catch on the inside permits i…"
+        }
+      ]
+    },
+    {
+      "original": "glyph",
+      "translation": "глиф",
+      "context": "магическая защита",
+      "notes": "По Гринвуду и глифам из PG-005, м., глифа · PG-008, PG-013, PG-018, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 200,
+          "match": "glyphs",
+          "excerpt": "…feeling for keys or latches and bring them into contact with sharp blades, glyphs that paralyze, catch-wire nooses, and the like. (Desired visitors are warn…"
+        }
+      ]
+    },
+    {
+      "original": "XP",
+      "translation": "очки опыта",
+      "context": "расход на создание голема",
+      "notes": "По контексту и ed-greenwood-realmslore-episode-5, мн., очков опыта · PG-012, PG-014, PG-021, PG-022, PG-028, PG-029, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 346,
+          "match": "XP",
+          "excerpt": "…ing throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Height",
+      "translation": "рост",
+      "context": "параметры персонажей",
+      "notes": "По паре рост и вес, м., роста · PG-017, PG-021, PG-022, PG-023, PG-029, RT-021",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 47,
+          "match": "height",
+          "excerpt": "<p align=\"LEFT\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands fee…"
+        }
+      ]
+    },
+    {
+      "original": "Storm",
+      "translation": "Буря",
+      "context": "домен",
+      "notes": "По электричеству и заклинаниям, ж., Бури · PG-017",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 755,
+          "match": "storm",
+          "excerpt": "…their home to receive waiting guests (without having to trudge out of the storm, dripping, past those same guests). Many tales tell of such features being…"
+        }
+      ]
+    },
+    {
+      "original": "Wizard Spells/Day",
+      "translation": "заклинания волшебника в день",
+      "context": "число заклинаний за сутки",
+      "notes": "По названию параметра, мн., заклинаний · PG-017",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 364,
+          "match": "day",
+          "excerpt": "…dowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: li…"
+        }
+      ]
+    },
+    {
+      "original": "dungeon",
+      "translation": "темница",
+      "context": "тюрьма при крепости",
+      "notes": "По назначению места заключения, ж., темницы, отдельно от подземелья · PG-018, PG-025, BK-010, BK-013, BK-021, RL-018, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 559,
+          "match": "dungeon",
+          "excerpt": "…eleport</i> unwary persons thrusting body parts or items through them into dungeon-cells beneath their buildings, to somewhere outside the city (also offerin…"
+        }
+      ]
+    },
+    {
+      "original": "silver",
+      "translation": "серебро",
+      "context": "металл",
+      "notes": "В PG-019 материал оружия против снижения урона, в RT-008 добыча в рудниках, ср., серебра · PG-019, RT-008, RT-010, RT-011, RT-013, RT-014, BK-019, BK-021, BK-022, RL-005, RL-013, RL-014, RL-020",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 770,
+          "match": "Silver",
+          "excerpt": "…center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "Cloak",
+      "translation": "Плащ",
+      "context": "член организации",
+      "notes": "По «Утраченным преданиям» № 15, м., Плаща · PG-019",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 203,
+          "match": "Cloak",
+          "excerpt": "…use of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 251,
+          "match": "s",
+          "excerpt": "…e Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establi…"
+        },
+        {
+          "line": 11,
+          "column": 34,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained…"
+        }
+      ]
+    },
+    {
+      "original": "knights",
+      "translation": "рыцарь",
+      "context": "рыцари, включая служителей Хельма и героя книги Рорала",
+      "notes": "По контексту, м., рыцаря. Отдельно от шахмат · PG-022, PG-025, BK-003, BK-011, BK-014, BK-017, BK-019, BK-021, BK-027, BK-032, RL-011, RL-013",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 759,
+          "match": "Knights",
+          "excerpt": "…n), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "calling",
+      "translation": "зов",
+      "context": "подшкола вызова",
+      "notes": "По отличию от временного призыва, м., зова · PG-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 1059,
+          "match": "calling",
+          "excerpt": "…d about, but appear to have been \"home all the time\" when authorities came calling.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 315,
+          "match": "up",
+          "excerpt": "…The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few moments ere its weight causes it to swing down again; a metal th…"
+        },
+        {
+          "line": 11,
+          "column": 454,
+          "match": "up",
+          "excerpt": "…n; a metal thumb-catch on the inside permits it to be held in the open or \"up\" position. It is cut into a 7-foot-high, copper-sheathed oval entry door.…"
+        },
+        {
+          "line": 14,
+          "column": 384,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 370,
+          "match": "down",
+          "excerpt": "…f enough to hold it up for a few moments ere its weight causes it to swing down again; a metal thumb-catch on the inside permits it to be held in the open…"
+        }
+      ]
+    },
+    {
+      "original": "Cells",
+      "translation": "камеры",
+      "context": "храм, зона 11",
+      "notes": "По назначению, мн., камер · PG-025, BK-031, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 567,
+          "match": "cells",
+          "excerpt": "…/i> unwary persons thrusting body parts or items through them into dungeon-cells beneath their buildings, to somewhere outside the city (also offering thei…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 251,
+          "match": "s",
+          "excerpt": "…e Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establi…"
+        },
+        {
+          "line": 11,
+          "column": 34,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained…"
+        }
+      ]
+    },
+    {
+      "original": "Shadowdancer",
+      "translation": "танцор теней",
+      "context": "престиж-класс Джайды",
+      "notes": "По tribality-monk-class-part-seven, м., танцора, о Джайде танцовщица теней · PG-029, BK-013, RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 286,
+          "match": "shadowdancer",
+          "excerpt": "…e ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be br…"
+        }
+      ]
+    },
+    {
+      "original": "Cost",
+      "translation": "затраты",
+      "context": "изготовление предмета",
+      "notes": "По расходам золота и опыта, мн., затрат · PG-029, RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 321,
+          "match": "Cost",
+          "excerpt": "…he trap was built, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Touch",
+      "translation": "касание",
+      "context": "способность фамильяра",
+      "notes": "По передаче заклинания, ср., касания, отдельно от дистанции · PG-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 291,
+          "match": "touch",
+          "excerpt": "…lyze, catch-wire nooses, and the like. (Desired visitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another…"
+        },
+        {
+          "line": 6,
+          "column": 66,
+          "match": "touch",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard…"
+        }
+      ]
+    },
+    {
+      "original": "Area",
+      "translation": "область",
+      "context": "параметр заклинания",
+      "notes": "По охвату, ж., области · PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 188,
+          "match": "areas",
+          "excerpt": "…o tunnels in the building walls that lead to separate apartments or living areas within the building intended for creatures of tiny stature. Some connect w…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "преодоление снижения урона",
+      "notes": "По типу СУ, ж., магии, отдельно от домена · PG-030",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 52,
+          "match": "magic",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th…"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "кольцо",
+      "context": "магический предмет бэйнлара",
+      "notes": "По названию предмета, ср., кольца · PG-030, RT-018, BK-010, BK-017, BK-021, BK-031, RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 268,
+          "match": "ring",
+          "excerpt": "…rd when opening them, or whose intruding hands bear the correct ward-token ring. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers,…"
+        }
+      ]
+    },
+    {
+      "original": "Magic",
+      "translation": "Магия",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Магии · PG-030",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 52,
+          "match": "magic",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th…"
+        }
+      ]
+    },
+    {
+      "original": "Market",
+      "translation": "Рынок",
+      "context": "место у театра в Вотердипе",
+      "notes": "По Гринвуду, м., Рынка · PG-030, RL-007, RL-009, RL-010, RL-014",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 709,
+          "match": "Market",
+          "excerpt": "…offering their owners a swift exit from Silverymoon), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "Lady",
+      "translation": "леди",
+      "context": "титул командира",
+      "notes": "По Гринвуду, ж., не склоняется · RT-005, RT-016, RT-020, BK-001, RL-010, RL-011",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 476,
+          "match": "ladies",
+          "excerpt": "…e building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home in a rainstorm covered with mud, go to a back door or into…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "колдовство чужеземцев",
+      "notes": "По контексту, ж., магии, не тип снижения урона · PG-008, RT-001, RT-005, RT-009, RT-010, RT-011, RT-012, RT-013, RT-015, RT-018, BK-001, BK-002, BK-006, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-023, BK-024, BK-026, BK-029, BK-030, BK-031, BK-032, RL-011, RL-016, RL-019, RL-020, RL-022, RL-023",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 52,
+          "match": "magic",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 95,
+          "match": "Ed Greenwood",
+          "excerpt": "…> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Magical",
+      "translation": "магический",
+      "context": "тип центра власти в поселении",
+      "notes": "По положению перед AL в блоке 3.0, прил., отдельно от ловушек · RT-014",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 263,
+          "match": "magical",
+          "excerpt": "…ilding (usually set in cavities, in very thick doors, lit from above or by magical glows).</p>"
+        }
+      ]
+    },
+    {
+      "original": "loremaster",
+      "translation": "хранитель знаний",
+      "context": "престиж-класс в характеристиках, Lor",
+      "notes": "По impiltur-the-forgotten-kingdom, м., хранителя знаний · RT-014",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 531,
+          "match": "Loremaster",
+          "excerpt": "…himes and then ascend her stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for the leaving of messages if he does…"
+        }
+      ]
+    },
+    {
+      "original": "beasts",
+      "translation": "зверь",
+      "context": "опасность для путников",
+      "notes": "По значению в перечислении, м., зверя · RT-019, BK-012, BK-014, BK-018, BK-019, BK-021, BK-026, BK-027, BK-028, BK-030, RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 339,
+          "match": "beasts",
+          "excerpt": "…ct with dovecotes or cellar pens, and are for the use of message-birds or -beasts. Still others -- none of which seem to have survived today, probably becau…"
+        }
+      ]
+    },
+    {
+      "original": "Key",
+      "translation": "Условные обозначения",
+      "context": "легенда монастыря",
+      "notes": "По назначению, мн., обозначений · RT-020",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 137,
+          "match": "keys",
+          "excerpt": "…c=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them into contact with sharp blades, glyphs that para…"
+        },
+        {
+          "line": 5,
+          "column": 340,
+          "match": "key",
+          "excerpt": "…isitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden location.) Other moon doors, which have…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 95,
+          "match": "Ed",
+          "excerpt": "…> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 98,
+          "match": "Greenwood",
+          "excerpt": "…b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "None",
+      "translation": "нет",
+      "context": "помета при отсутствии известных поселений",
+      "notes": "По пояснению автора, неизменяемое слово · BK-001, BK-007, BK-027, BK-032",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 363,
+          "match": "none",
+          "excerpt": "…lar pens, and are for the use of message-birds or -beasts. Still others -- none of which seem to have survived today, probably because of security concern…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>…"
+        },
+        {
+          "line": 14,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 14,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 14,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "copper",
+      "translation": "медь",
+      "context": "металл, сырьё для рудокопов, металлургов и мастеров",
+      "notes": "По названию металла, ж., меди, в PG-005 медные заклёпки · PG-003, PG-005, BK-003, BK-005, BK-007, BK-022, BK-032, RL-013, RL-016, RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 498,
+          "match": "copper",
+          "excerpt": "…it to be held in the open or \"up\" position. It is cut into a 7-foot-high, copper-sheathed oval entry door. This larger door has been sealed with fire-fused…"
+        },
+        {
+          "line": 11,
+          "column": 600,
+          "match": "copper",
+          "excerpt": "…door. This larger door has been sealed with fire-fused oils to prevent the copper weathering from its \"shining metal\" hue.</p>"
+        }
+      ]
+    },
+    {
+      "original": "chimes",
+      "translation": "подвесные колокольчики",
+      "context": "звенящие украшения",
+      "notes": "По месту и звучанию, мн., колокольчиков · BK-009",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 455,
+          "match": "chimes",
+          "excerpt": "…or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascend her stair/The crimson bellpull summons Lhanghras the Lorem…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Door",
+      "translation": "Лунная дверь",
+      "context": "единственный вход в рудник",
+      "notes": "По условию появления, ж., двери, связь с дверями Сильверимуна не установлена · BK-009",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon Doors",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon Doors",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 4,
+          "column": 22,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Some moon doors are no more than clever adornments that permit the opener to view a shallo…"
+        },
+        {
+          "line": 5,
+          "column": 80,
+          "match": "Moon door",
+          "excerpt": "…lign=\"LEFT\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring t…"
+        },
+        {
+          "line": 5,
+          "column": 304,
+          "match": "moon door",
+          "excerpt": "…ire nooses, and the like. (Desired visitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden location.…"
+        },
+        {
+          "line": 5,
+          "column": 396,
+          "match": "moon doors",
+          "excerpt": "…but to look for a key or release-latch in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <…"
+        },
+        {
+          "line": 7,
+          "column": 48,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">A few of these translocational moon doors offer both harmful journeys to intruders and alternative (and more favorab…"
+        },
+        {
+          "line": 7,
+          "column": 416,
+          "match": "moon door",
+          "excerpt": "…bers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home i…"
+        },
+        {
+          "line": 8,
+          "column": 23,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offer entr…"
+        },
+        {
+          "line": 9,
+          "column": 23,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Other moon doors are false features intended purely for decoration, or they open into very…"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are…"
+        },
+        {
+          "line": 11,
+          "column": 36,
+          "match": "moon door",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained glass depi…"
+        },
+        {
+          "line": 11,
+          "column": 245,
+          "match": "moon door",
+          "excerpt": "…that catches a descending ray of the moon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few m…"
+        },
+        {
+          "line": 12,
+          "column": 54,
+          "match": "moon doors",
+          "excerpt": "<p align=\"center\"><b><i>Find out more about specific moon doors in Silverymoon in the next article.</i></b></p>"
+        }
+      ]
+    },
+    {
+      "original": "the Door",
+      "translation": "дверь",
+      "context": "кратко о Лунной двери",
+      "notes": "По полному названию, ж., двери · BK-009",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 194,
+          "match": "the door",
+          "excerpt": "…port</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to a locale set at the time the trap was built, no saving th…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Moderate",
+      "translation": "сносное качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам отдельно · BK-010, BK-011, BK-012, BK-013, BK-015, BK-029",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 334,
+          "match": "Fair",
+          "excerpt": "…ind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neiv…"
+        }
+      ]
+    },
+    {
+      "original": "Fair",
+      "translation": "сносное качество",
+      "context": "оценка заведения",
+      "notes": "Промежуточная оценка, ср., качества · BK-010, BK-011, BK-012, BK-013, BK-015, BK-019, BK-021, BK-022, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 334,
+          "match": "Fair",
+          "excerpt": "…ind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neiv…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Cheap",
+      "translation": "сносное качество, низкие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам BK-007 и BK-010 · BK-011, BK-019, BK-021, BK-022, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 334,
+          "match": "Fair",
+          "excerpt": "…ind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neiv…"
+        }
+      ]
+    },
+    {
+      "original": "hunters",
+      "translation": "охотник",
+      "context": "занятие жителей Блоутара",
+      "notes": "По Гринвуду, м., охотника · RU-013, RU-028, PG-019, PG-027, BK-012, BK-013",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 178,
+          "match": "Hunters",
+          "excerpt": "…t beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthou…"
+        }
+      ]
+    },
+    {
+      "original": "the House",
+      "translation": "«Дом»",
+      "context": "коротко о постоялом дворе",
+      "notes": "По полному названию, м., «Дома» · BK-013",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 880,
+          "match": "the houses",
+          "excerpt": "…es tell of such features being located -- by mutual secret agreement -- in the houses of other folk, so thieves, evening escort lasses, and other \"shady charact…"
+        },
+        {
+          "line": 10,
+          "column": 122,
+          "match": "the house",
+          "excerpt": "…Silverymoon that are simply doors within doors, the most beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Clo…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Expensive",
+      "translation": "сносное качество, высокие цены",
+      "context": "оценка таверны",
+      "notes": "По шкале BK-010 · BK-013",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 334,
+          "match": "Fair",
+          "excerpt": "…ind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neiv…"
+        }
+      ]
+    },
+    {
+      "original": "Dealer in Locks, Keys, Chains, Hinges, Coffers, and Lanterns",
+      "translation": "«Торговец замками, ключами, цепями, петлями, ларцами и фонарями»",
+      "context": "часть вывески Беломейера",
+      "notes": "По шести видам товаров, м., торговца · BK-013",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 137,
+          "match": "keys",
+          "excerpt": "…c=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them into contact with sharp blades, glyphs that para…"
+        },
+        {
+          "line": 11,
+          "column": 284,
+          "match": "hinges",
+          "excerpt": "…oon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few moments ere its weight causes it to s…"
+        }
+      ]
+    },
+    {
+      "original": "brass",
+      "translation": "латунь",
+      "context": "материал фонарей",
+      "notes": "По Гринвуду, ж., латуни · RU-002, RU-008, RU-015, BK-015, RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 81,
+          "match": "brass",
+          "excerpt": "…ign=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained glass depicting a feminine human hand cupping a whi…"
+        }
+      ]
+    },
+    {
+      "original": "stables",
+      "translation": "конюшня",
+      "context": "здание на соседнем квартале",
+      "notes": "По назначению, ж., конюшни · BK-016, BK-031, RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 562,
+          "match": "stables",
+          "excerpt": "…tagger home in a rainstorm covered with mud, go to a back door or into the stables of their house -- and emerge bathed, scented, and freshly dressed, with th…"
+        }
+      ]
+    },
+    {
+      "original": "thieves",
+      "translation": "вор",
+      "context": "преступник, которого ловит стража",
+      "notes": "По Гринвуду, м., вора · RU-026, PG-002, PG-007, PG-011, PG-029, RT-015, BK-009, BK-010, BK-011, BK-016, BK-019, BK-023, BK-024, BK-027, RL-002, RL-004, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 909,
+          "match": "thieves",
+          "excerpt": "…g located -- by mutual secret agreement -- in the houses of other folk, so thieves, evening escort lasses, and other \"shady characters\" can get out and about…"
+        }
+      ]
+    },
+    {
+      "original": "the Market",
+      "translation": "Рынок",
+      "context": "сокращение названия Блеющего рынка",
+      "notes": "По полному названию, м., Рынка, отдельно от Рынка Вотердипа · BK-019",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 705,
+          "match": "the Market",
+          "excerpt": "…lso offering their owners a swift exit from Silverymoon), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "houses",
+      "translation": "дом",
+      "context": "купеческий род",
+      "notes": "По Гринвуду, м., дома · RT-001, BK-019, BK-021, BK-022, BK-031, RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 884,
+          "match": "houses",
+          "excerpt": "…ell of such features being located -- by mutual secret agreement -- in the houses of other folk, so thieves, evening escort lasses, and other \"shady charact…"
+        }
+      ]
+    },
+    {
+      "original": "flagon",
+      "translation": "кувшин",
+      "context": "мера спиртного",
+      "notes": "По названию сосуда, м., кувшина, объём не указан · BK-025, RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 343,
+          "match": "Flagons",
+          "excerpt": "…nsion converted to a \"rooms for rent by the tenday\" establishment) on Five Flagons Way.</p>"
+        }
+      ]
+    },
+    {
+      "original": "device",
+      "translation": "гербовая фигура",
+      "context": "знак на каменных дверях",
+      "notes": "По Гринвуду, ж., фигуры · BK-026",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 58,
+          "match": "device",
+          "excerpt": "<p align=\"LEFT\"><b><i>Teleport </i>Trap:</b> CR 6; magic device; touch trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level…"
+        },
+        {
+          "line": 6,
+          "column": 304,
+          "match": "Device",
+          "excerpt": "…set at the time the trap was built, no saving throw; Search DC 30; Disable Device DC 30. <i>Cost: </i>33,000 gp, 180 XP.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>…"
+        },
+        {
+          "line": 14,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 14,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 14,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "the Market",
+      "translation": "Рынок",
+      "context": "торжище Сюзейла",
+      "notes": "По месту объявления закона, м., Рынка, отдельно от рынков Вотердипа и Блеющего рынка · RL-001, RL-002, RL-005",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 705,
+          "match": "the Market",
+          "excerpt": "…lso offering their owners a swift exit from Silverymoon), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "II: The Real Tempestra, Part Two",
+      "translation": "II. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок второй части",
+      "notes": "По шапке и title, в RL-005 Part Two повторено, заголовок не склоняется · RL-004",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "III: The Real Tempestra, Part Two",
+      "translation": "III. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок третьей части",
+      "notes": "В title Part Three, в шапке III и Part Two как в RL-004, не склоняется · RL-005",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "ladies",
+      "translation": "леди",
+      "context": "дамы из «пламенного света» Сембии",
+      "notes": "По паре с грандсиром, ж., не склоняется · RL-006, RL-010, RL-011",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 476,
+          "match": "ladies",
+          "excerpt": "…e building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home in a rainstorm covered with mud, go to a back door or into…"
+        }
+      ]
+    },
+    {
+      "original": "IV: Know Thy Sources, Part Two",
+      "translation": "IV. Знай свои источники, часть 2",
+      "context": "подзаголовок четвёртой части",
+      "notes": "Продолжение прогулки из RL-009, ч. 2 · RL-010",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "Beyond the Dark Door: Sewers, Cellars, and Secret Passages of Castle Ward",
+      "translation": "«За тёмной дверью. Канализация, подвалы и тайные ходы Замкового района»",
+      "context": "книжка о подземельях",
+      "notes": "По топониму, предложное название · RL-011",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 637,
+          "match": "cellars",
+          "excerpt": "…ls or foundations permitting them to make deliveries of fuel directly into cellars.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cellars",
+      "translation": "подвал",
+      "context": "часть дома",
+      "notes": "По помещению, м., подвала · RL-011, RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 637,
+          "match": "cellars",
+          "excerpt": "…ls or foundations permitting them to make deliveries of fuel directly into cellars.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part Two",
+      "translation": "Малые печатни Вотердипа, часть 2",
+      "context": "заглавие второй части",
+      "notes": "По RL-011, мн., печатен · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "III: Titles of Note, Part Two",
+      "translation": "III. Примечательные книжки, часть 2",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По подзаголовку RL-012, мн., книжек · RL-013",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part Two",
+      "translation": "Рассветное Древо, часть 2",
+      "context": "о Тасаре и его мечте",
+      "notes": "По RL-015, ср., Рассветного Древа · RL-016",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "кольцо",
+      "context": "украшение на пальце",
+      "notes": "По предмету, которым стучат по панно, ср., кольца, отдельно от магического предмета · RL-016",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 268,
+          "match": "ring",
+          "excerpt": "…rd when opening them, or whose intruding hands bear the correct ward-token ring. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers,…"
+        }
+      ]
+    },
+    {
+      "original": "Silvaeren",
+      "translation": "сильверимунцы",
+      "context": "жители Сильверимуна",
+      "notes": "По названию города в словаре, мн., сильверимунцев · RL-019, RL-021",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 466,
+          "match": "Silvaeren",
+          "excerpt": "…within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home in a rainstorm covered with mud, go to a back door…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part Two",
+      "translation": "Новый возлюбленный Алустриэль, часть 2",
+      "context": "второй выпуск о Ларлейке",
+      "notes": "По шапке и нумерации, м., нового возлюбленного · RL-020",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "Silvaeren",
+      "translation": "сильверимунский",
+      "context": "о придворных Сильверимуна",
+      "notes": "По Silvaeren в RL-019, прилагательное, согласуется с существительным · RL-022, RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 466,
+          "match": "Silvaeren",
+          "excerpt": "…within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home in a rainstorm covered with mud, go to a back door…"
+        }
+      ]
+    },
+    {
+      "original": "blades",
+      "translation": "клинок",
+      "context": "оружие орков",
+      "notes": "По Гринвуду, м., клинка · RL-022, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 192,
+          "match": "blades",
+          "excerpt": "…t hands feeling for keys or latches and bring them into contact with sharp blades, glyphs that paralyze, catch-wire nooses, and the like. (Desired visitors…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part One",
+      "translation": "Лунные двери Сильверимуна, часть 1",
+      "context": "первая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-023",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon Doors of Silverymoon",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon Doors of Silverymoon",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon doors of Silverymoon",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are at the house of…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon",
+      "translation": "Лунные двери Сильверимуна",
+      "context": "заглавие цикла о местном архитектурном обычае",
+      "notes": "По смыслу и названию города, мн., Лунных дверей Сильверимуна · RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon Doors of Silverymoon",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon Doors of Silverymoon",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon doors of Silverymoon",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are at the house of…"
+        }
+      ]
+    },
+    {
+      "original": "the Market",
+      "translation": "Рынок",
+      "context": "торжище Сильверимуна",
+      "notes": "По заглавной букве в топониме, м., Рынка, отдельно от рынков других городов · RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 705,
+          "match": "the Market",
+          "excerpt": "…lso offering their owners a swift exit from Silverymoon), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "moon doors",
+      "translation": "лунные двери",
+      "context": "маленькие дверцы в дверях Сильверимуна",
+      "notes": "По местному названию, мн., лунных дверей, отдельно от Лунной двери рудника · RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon Doors",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon Doors",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 4,
+          "column": 22,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Some moon doors are no more than clever adornments that permit the opener to view a shallo…"
+        },
+        {
+          "line": 5,
+          "column": 396,
+          "match": "moon doors",
+          "excerpt": "…but to look for a key or release-latch in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <…"
+        },
+        {
+          "line": 7,
+          "column": 48,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">A few of these translocational moon doors offer both harmful journeys to intruders and alternative (and more favorab…"
+        },
+        {
+          "line": 8,
+          "column": 23,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offer entr…"
+        },
+        {
+          "line": 9,
+          "column": 23,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Other moon doors are false features intended purely for decoration, or they open into very…"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are…"
+        },
+        {
+          "line": 12,
+          "column": 54,
+          "match": "moon doors",
+          "excerpt": "<p align=\"center\"><b><i>Find out more about specific moon doors in Silverymoon in the next article.</i></b></p>"
+        }
+      ]
+    },
+    {
+      "original": "moon",
+      "translation": "луна",
+      "context": "светило в названии и легендах Сильверимуна",
+      "notes": "По FTR-021, ж., луны · RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenw…"
+        },
+        {
+          "line": 4,
+          "column": 22,
+          "match": "moon",
+          "excerpt": "<p align=\"LEFT\">Some moon doors are no more than clever adornments that permit the opener to view a…"
+        },
+        {
+          "line": 5,
+          "column": 80,
+          "match": "Moon",
+          "excerpt": "…lign=\"LEFT\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and br…"
+        },
+        {
+          "line": 5,
+          "column": 304,
+          "match": "moon",
+          "excerpt": "…ire nooses, and the like. (Desired visitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden loca…"
+        },
+        {
+          "line": 5,
+          "column": 396,
+          "match": "moon",
+          "excerpt": "…but to look for a key or release-latch in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the myt…"
+        },
+        {
+          "line": 7,
+          "column": 48,
+          "match": "moon",
+          "excerpt": "<p align=\"LEFT\">A few of these translocational moon doors offer both harmful journeys to intruders and alternative (and more f…"
+        },
+        {
+          "line": 7,
+          "column": 416,
+          "match": "moon",
+          "excerpt": "…bers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger h…"
+        },
+        {
+          "line": 8,
+          "column": 23,
+          "match": "moon",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offe…"
+        },
+        {
+          "line": 9,
+          "column": 23,
+          "match": "moon",
+          "excerpt": "<p align=\"LEFT\">Other moon doors are false features intended purely for decoration, or they open into…"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautifu…"
+        },
+        {
+          "line": 11,
+          "column": 36,
+          "match": "moon",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained glass…"
+        },
+        {
+          "line": 11,
+          "column": 208,
+          "match": "moon",
+          "excerpt": "…ine human hand cupping a white flower that catches a descending ray of the moon in a deep blue night scene. The moon door opens from bottom to top, on hin…"
+        },
+        {
+          "line": 11,
+          "column": 245,
+          "match": "moon",
+          "excerpt": "…that catches a descending ray of the moon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a…"
+        },
+        {
+          "line": 12,
+          "column": 54,
+          "match": "moon",
+          "excerpt": "<p align=\"center\"><b><i>Find out more about specific moon doors in Silverymoon in the next article.</i></b></p>"
+        }
+      ]
+    },
+    {
+      "original": "latches",
+      "translation": "щеколды",
+      "context": "запоры дверец",
+      "notes": "По типу запора, мн., щеколд · RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 145,
+          "match": "latches",
+          "excerpt": "…th=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them into contact with sharp blades, glyphs that paralyze, catch…"
+        }
+      ]
+    },
+    {
+      "original": "moon door",
+      "translation": "лунная дверь",
+      "context": "название дверцы в единственном числе",
+      "notes": "По moon doors, ж., лунной двери, отдельно от названия входа в рудник · RL-023, RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon Doors",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon Doors",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i…"
+        },
+        {
+          "line": 4,
+          "column": 22,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Some moon doors are no more than clever adornments that permit the opener to view a shallo…"
+        },
+        {
+          "line": 5,
+          "column": 80,
+          "match": "Moon door",
+          "excerpt": "…lign=\"LEFT\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring t…"
+        },
+        {
+          "line": 5,
+          "column": 304,
+          "match": "moon door",
+          "excerpt": "…ire nooses, and the like. (Desired visitors are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden location.…"
+        },
+        {
+          "line": 5,
+          "column": 396,
+          "match": "moon doors",
+          "excerpt": "…but to look for a key or release-latch in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <…"
+        },
+        {
+          "line": 7,
+          "column": 48,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">A few of these translocational moon doors offer both harmful journeys to intruders and alternative (and more favorab…"
+        },
+        {
+          "line": 7,
+          "column": 416,
+          "match": "moon door",
+          "excerpt": "…bers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home i…"
+        },
+        {
+          "line": 8,
+          "column": 23,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">A few moon doors are set not within regular doors but just beside them, and they offer entr…"
+        },
+        {
+          "line": 9,
+          "column": 23,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Other moon doors are false features intended purely for decoration, or they open into very…"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon doors",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are…"
+        },
+        {
+          "line": 11,
+          "column": 36,
+          "match": "moon door",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of stained glass depi…"
+        },
+        {
+          "line": 11,
+          "column": 245,
+          "match": "moon door",
+          "excerpt": "…that catches a descending ray of the moon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few m…"
+        },
+        {
+          "line": 12,
+          "column": 54,
+          "match": "moon doors",
+          "excerpt": "<p align=\"center\"><b><i>Find out more about specific moon doors in Silverymoon in the next article.</i></b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part Two",
+      "translation": "Лунные двери Сильверимуна, часть 2",
+      "context": "вторая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Moon Doors of Silverymoon",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Moon Doors of Silverymoon",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 10,
+          "column": 34,
+          "match": "moon doors of Silverymoon",
+          "excerpt": "<p align=\"LEFT\">Of the surviving moon doors of Silverymoon that are simply doors within doors, the most beautiful are at the house of…"
+        },
+        {
+          "line": 1,
+          "column": 40,
+          "match": "Part Two",
+          "excerpt": "Realmslore: Moon Doors of Silverymoon, Part Two"
+        }
+      ]
+    },
+    {
+      "original": "II: Beyond Yon Little Door",
+      "translation": "II. Что за той дверцей?",
+      "context": "подзаголовок второй части",
+      "notes": "По обращению к читателю и указанию на конкретную дверцу, ж., дверцы · RL-024",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 58,
+          "match": "II: Beyond Yon Little Door",
+          "excerpt": "<p><b>Realmslore</b> <b>Moon Doors of Silverymoon</b> <b>II: Beyond Yon Little Door</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "painted scene",
+      "translation": "живописная обманка",
+      "context": "имитация интерьера за дверцей",
+      "notes": "По приёму обмана зрения в живописи, ж., обманки · RL-024",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 136,
+          "match": "painted scene",
+          "excerpt": "…nments that permit the opener to view a shallow, foreshortened-perspective painted scene masquerading as the interior of the building (usually set in cavities, in…"
+        }
+      ]
+    },
+    {
+      "original": "magical glows",
+      "translation": "магическое свечение",
+      "context": "подсветка обманки",
+      "notes": "По назначению, ср., свечения · RL-024",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 263,
+          "match": "magical glows",
+          "excerpt": "…ilding (usually set in cavities, in very thick doors, lit from above or by magical glows).</p>"
+        }
+      ]
+    },
+    {
+      "original": "moon door traps",
+      "translation": "лунные двери с ловушками",
+      "context": "опасные для незваных гостей дверцы",
+      "notes": "По назначению, мн., дверей с ловушками · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 80,
+          "match": "Moon door traps",
+          "excerpt": "…lign=\"LEFT\"><img align=\"right\" border=\"0\" height=\"163\" src=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them in…"
+        }
+      ]
+    },
+    {
+      "original": "keys",
+      "translation": "ключи",
+      "context": "обычные ключи от входной двери",
+      "notes": "По назначению, мн., ключей, отдельно от ключа портала · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 137,
+          "match": "keys",
+          "excerpt": "…c=\"  width=\"288\"/>Moon door traps also exist. They admit hands feeling for keys or latches and bring them into contact with sharp blades, glyphs that para…"
+        }
+      ]
+    },
+    {
+      "original": "paralyze",
+      "translation": "парализовать",
+      "context": "действие глифа на нарушителя",
+      "notes": "По Гринвуду, глагол · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 212,
+          "match": "paralyze",
+          "excerpt": "…keys or latches and bring them into contact with sharp blades, glyphs that paralyze, catch-wire nooses, and the like. (Desired visitors are warned not to touc…"
+        }
+      ]
+    },
+    {
+      "original": "catch-wire nooses",
+      "translation": "проволочные силки",
+      "context": "ловушки на шарящие руки",
+      "notes": "По материалу и действию петель, мн., силков · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 222,
+          "match": "catch-wire nooses",
+          "excerpt": "…tches and bring them into contact with sharp blades, glyphs that paralyze, catch-wire nooses, and the like. (Desired visitors are warned not to touch such a moon door…"
+        }
+      ]
+    },
+    {
+      "original": "release-latch",
+      "translation": "отпирающая дверь щеколда",
+      "context": "тайный запор для гостей",
+      "notes": "По действию механизма, ж., щеколды · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 347,
+          "match": "release-latch",
+          "excerpt": "…are warned not to touch such a moon door at all, but to look for a key or release-latch in another hidden location.) Other moon doors, which have been created by…"
+        }
+      ]
+    },
+    {
+      "original": "Spellguards",
+      "translation": "маги Стражи Заклинаний",
+      "context": "создатели лунных дверей Сильверимуна",
+      "notes": "По lost-lore-of-the-realms-29 и sphere-of-influence-silverymoon, мн., магов · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 435,
+          "match": "Spellguards",
+          "excerpt": "…in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <i>teleport</i> unwary persons thrusting…"
+        }
+      ]
+    },
+    {
+      "original": "Spellguard",
+      "translation": "Стража Заклинаний",
+      "context": "организация магов Сильверимуна",
+      "notes": "По lost-lore-of-the-realms-29 и sphere-of-influence-silverymoon, ж., Стражи Заклинаний, название в Spellguards · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 435,
+          "match": "Spellguards",
+          "excerpt": "…in another hidden location.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <i>teleport</i> unwary persons thrusting…"
+        }
+      ]
+    },
+    {
+      "original": "attuned to the mythal",
+      "translation": "настроенный на мифал",
+      "context": "свойство для создателей телепортирующих дверей",
+      "notes": "По связи заклинателя с мифалом, прич., настроенного · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 457,
+          "match": "attuned to the mythal",
+          "excerpt": "…ation.) Other moon doors, which have been created by Spellguards or others attuned to the mythal, <i>teleport</i> unwary persons thrusting body parts or items through them…"
+        },
+        {
+          "line": 6,
+          "column": 147,
+          "match": "attuned to the mythal",
+          "excerpt": "…trigger; automatic reset; spell effect (<i>teleport</i>, 9th-level wizard [attuned to the mythal], intruder reaching into the door is teleported to a locale set at the tim…"
+        }
+      ]
+    },
+    {
+      "original": "dungeon-cells",
+      "translation": "камеры темницы",
+      "context": "место заключения под домом",
+      "notes": "По месту назначения ловушки, мн., камер · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 559,
+          "match": "dungeon-cells",
+          "excerpt": "…eleport</i> unwary persons thrusting body parts or items through them into dungeon-cells beneath their buildings, to somewhere outside the city (also offering thei…"
+        }
+      ]
+    },
+    {
+      "original": "barracks",
+      "translation": "казарма",
+      "context": "здание Рыцарей в серебре",
+      "notes": "По контексту единственного числа, ж., казармы · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 743,
+          "match": "barracks",
+          "excerpt": "…from Silverymoon), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "Knights in Silver",
+      "translation": "Рыцари в серебре",
+      "context": "защитники Сильверимуна",
+      "notes": "По статье knights-in-silver, мн., Рыцарей в серебре · RL-024",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 759,
+          "match": "Knights in Silver",
+          "excerpt": "…n), to the center of the Market, or even to just outside a barracks of the Knights in Silver. </p>"
+        }
+      ]
+    },
+    {
+      "original": "teleported",
+      "translation": "телепортироваться",
+      "context": "перенос при срабатывании ловушки",
+      "notes": "По Гринвуду, глагол, в безличной конструкции телепортирует · RL-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 206,
+          "match": "teleported",
+          "excerpt": "…h-level wizard [attuned to the mythal], intruder reaching into the door is teleported to a locale set at the time the trap was built, no saving throw; Search DC…"
+        },
+        {
+          "line": 7,
+          "column": 316,
+          "match": "teleported",
+          "excerpt": "…ear the correct ward-token ring. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers, guest apartments, bathrooms, or robing rooms within th…"
+        }
+      ]
+    },
+    {
+      "original": "translocational moon doors",
+      "translation": "лунные двери, которые переносят людей в разные места",
+      "context": "разновидность дверец с телепортацией",
+      "notes": "По эффекту заклинания, мн., дверей · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 32,
+          "match": "translocational moon doors",
+          "excerpt": "<p align=\"LEFT\">A few of these translocational moon doors offer both harmful journeys to intruders and alternative (and more favorab…"
+        }
+      ]
+    },
+    {
+      "original": "ward-token ring",
+      "translation": "кольцо, служащее охранным жетоном",
+      "context": "опознавательный знак на руке гостя",
+      "notes": "По ward-tokens из FTR-066, ср., кольца · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 257,
+          "match": "ward-token ring",
+          "excerpt": "…he right word when opening them, or whose intruding hands bear the correct ward-token ring. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers,…"
+        }
+      ]
+    },
+    {
+      "original": "favored disturbers",
+      "translation": "нарушители на особом положении",
+      "context": "шутливое обозначение привилегированных гостей",
+      "notes": "По иронии автора, мн., нарушителей · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 281,
+          "match": "favored disturbers",
+          "excerpt": "…ng them, or whose intruding hands bear the correct ward-token ring. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers, guest apartments, bathrooms…"
+        }
+      ]
+    },
+    {
+      "original": "bedchambers",
+      "translation": "спальни",
+      "context": "место, куда попадают гости",
+      "notes": "По назначению помещений, мн., спален · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 334,
+          "match": "bedchambers",
+          "excerpt": "…rd-token ring. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers, guest apartments, bathrooms, or robing rooms within the building the moon…"
+        }
+      ]
+    },
+    {
+      "original": "guest apartments",
+      "translation": "гостевые покои",
+      "context": "помещения для приезжих",
+      "notes": "По назначению, мн., покоев · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 347,
+          "match": "guest apartments",
+          "excerpt": "…. These \"favored disturbers\" are usually <i>teleported</i> to bedchambers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into.…"
+        }
+      ]
+    },
+    {
+      "original": "bathrooms",
+      "translation": "купальни",
+      "context": "место для омовения",
+      "notes": "По описанию возвращения домой, мн., купален · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 365,
+          "match": "bathrooms",
+          "excerpt": "…isturbers\" are usually <i>teleported</i> to bedchambers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter…"
+        }
+      ]
+    },
+    {
+      "original": "robing rooms",
+      "translation": "гардеробные",
+      "context": "место для переодевания",
+      "notes": "По назначению, мн., гардеробных · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 379,
+          "match": "robing rooms",
+          "excerpt": "…usually <i>teleported</i> to bedchambers, guest apartments, bathrooms, or robing rooms within the building the moon door opens into. This latter feature enables…"
+        }
+      ]
+    },
+    {
+      "original": "Silvaeren ladies",
+      "translation": "сильверимунские дамы",
+      "context": "горожанки, принимающие гостей",
+      "notes": "По названию жителей и светскому контексту, мн., дам, отдельно от титула · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 466,
+          "match": "Silvaeren ladies",
+          "excerpt": "…within the building the moon door opens into. This latter feature enables Silvaeren ladies to stagger home in a rainstorm covered with mud, go to a back door or into…"
+        }
+      ]
+    },
+    {
+      "original": "evening escort lasses",
+      "translation": "девицы, с которыми коротают вечера",
+      "context": "шутливое обозначение платных спутниц",
+      "notes": "По эвфемизму автора, мн., девиц · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 918,
+          "match": "evening escort lasses",
+          "excerpt": "…-- by mutual secret agreement -- in the houses of other folk, so thieves, evening escort lasses, and other \"shady characters\" can get out and about, but appear to have be…"
+        }
+      ]
+    },
+    {
+      "original": "shady characters",
+      "translation": "тёмные личности",
+      "context": "сомнительные обитатели города",
+      "notes": "По ироническому устойчивому обороту, мн., личностей · RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 952,
+          "match": "shady characters",
+          "excerpt": "…in the houses of other folk, so thieves, evening escort lasses, and other \"shady characters\" can get out and about, but appear to have been \"home all the time\" when a…"
+        }
+      ]
+    },
+    {
+      "original": "tunnels",
+      "translation": "ходы",
+      "context": "проходы в толще стен",
+      "notes": "По месту и устройству, мн., ходов · RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 115,
+          "match": "tunnels",
+          "excerpt": "…t not within regular doors but just beside them, and they offer entry into tunnels in the building walls that lead to separate apartments or living areas wit…"
+        }
+      ]
+    },
+    {
+      "original": "dovecotes",
+      "translation": "голубятни",
+      "context": "помещения для птиц",
+      "notes": "По назначению, мн., голубятен · RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 272,
+          "match": "dovecotes",
+          "excerpt": "…hin the building intended for creatures of tiny stature. Some connect with dovecotes or cellar pens, and are for the use of message-birds or -beasts. Still oth…"
+        }
+      ]
+    },
+    {
+      "original": "cellar pens",
+      "translation": "загоны в подвалах",
+      "context": "место для зверей",
+      "notes": "По назначению и положению, мн., загонов · RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 285,
+          "match": "cellar pens",
+          "excerpt": "…ing intended for creatures of tiny stature. Some connect with dovecotes or cellar pens, and are for the use of message-birds or -beasts. Still others -- none of…"
+        }
+      ]
+    },
+    {
+      "original": "message-birds or -beasts",
+      "translation": "птицы и звери, которые разносят послания",
+      "context": "животные для доставки вестей",
+      "notes": "По функции, мн., птиц и зверей · RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 321,
+          "match": "message-birds or -beasts",
+          "excerpt": "…tature. Some connect with dovecotes or cellar pens, and are for the use of message-birds or -beasts. Still others -- none of which seem to have survived today, probably becau…"
+        }
+      ]
+    },
+    {
+      "original": "lever",
+      "translation": "рычаг",
+      "context": "привод разгрузочного люка",
+      "notes": "По действию механизма, м., рычага · RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 496,
+          "match": "lever",
+          "excerpt": "…e of security concerns -- permitted vendors of coal or firewood to reach a lever that opened a much larger delivery-hatch in the building walls or foundati…"
+        }
+      ]
+    },
+    {
+      "original": "delivery-hatch",
+      "translation": "разгрузочный люк",
+      "context": "отверстие для доставки топлива",
+      "notes": "По назначению, м., люка · RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 528,
+          "match": "delivery-hatch",
+          "excerpt": "…ted vendors of coal or firewood to reach a lever that opened a much larger delivery-hatch in the building walls or foundations permitting them to make deliveries of…"
+        }
+      ]
+    },
+    {
+      "original": "Thereld",
+      "translation": "Терелд",
+      "context": "рейнджер, сменивший адрес",
+      "notes": "По звучанию, th передано через т, м., Терелда · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 201,
+          "match": "Thereld",
+          "excerpt": "…hat display notices (that can be changed from within) along the lines of: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle t…"
+        }
+      ]
+    },
+    {
+      "original": "Thereld the ranger",
+      "translation": "рейнджер Терелд",
+      "context": "персонаж объявления о переезде",
+      "notes": "По имени и классу, м., рейнджера Терелда · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 201,
+          "match": "Thereld the ranger",
+          "excerpt": "…hat display notices (that can be changed from within) along the lines of: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowda…"
+        }
+      ]
+    },
+    {
+      "original": "Stormgates House",
+      "translation": "дом Грозовых Врат",
+      "context": "новый адрес Терелда",
+      "notes": "По составным частям названия, м., дома Грозовых Врат · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 233,
+          "match": "Stormgates House",
+          "excerpt": "…changed from within) along the lines of: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowdancer is no longer accepting ne…"
+        }
+      ]
+    },
+    {
+      "original": "Northwind Lane",
+      "translation": "переулок Северного Ветра",
+      "context": "улица, где поселился Терелд",
+      "notes": "По значению и типу улицы, м., переулка Северного Ветра · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 253,
+          "match": "Northwind Lane",
+          "excerpt": "…) along the lines of: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair for…"
+        }
+      ]
+    },
+    {
+      "original": "Justelle",
+      "translation": "Джастелл",
+      "context": "наставница, прекратившая набор",
+      "notes": "По звучанию и основе имени, ж., не склоняется · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 273,
+          "match": "Justelle",
+          "excerpt": "…: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader;…"
+        }
+      ]
+    },
+    {
+      "original": "Justelle the shadowdancer",
+      "translation": "танцовщица теней Джастелл",
+      "context": "персонаж объявления о наборе учеников",
+      "notes": "По имени и женской форме класса, ж., танцовщицы теней Джастелл · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 273,
+          "match": "Justelle the shadowdancer",
+          "excerpt": "…: \"Thereld the ranger has moved to Stormgates House on Northwind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be br…"
+        }
+      ]
+    },
+    {
+      "original": "pupils",
+      "translation": "ученики",
+      "context": "те, кого Джастелл больше не берёт в обучение",
+      "notes": "По роли в объявлении, мн., учеников · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 326,
+          "match": "pupils",
+          "excerpt": "…n Northwind Lane, and Justelle the shadowdancer is no longer accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alert…"
+        }
+      ]
+    },
+    {
+      "original": "bellpull",
+      "translation": "шнурок звонка",
+      "context": "шнур для вызова жильцов",
+      "notes": "По устройству звонка, м., шнурка · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 393,
+          "match": "bellpull",
+          "excerpt": "…ing new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascen…"
+        },
+        {
+          "line": 9,
+          "column": 500,
+          "match": "bellpull",
+          "excerpt": "…Nine Lanterns: listen for the chimes and then ascend her stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for t…"
+        },
+        {
+          "line": 9,
+          "column": 667,
+          "match": "bellpull",
+          "excerpt": "…g of messages if he does not desire to be disturbed at this time/The flame bellpull awakens one or more of the Three Sentinels, who are generally less than pl…"
+        }
+      ]
+    },
+    {
+      "original": "The blue bellpull",
+      "translation": "синий шнурок звонка",
+      "context": "звонок Нейварры",
+      "notes": "По цвету и порядку звонков, м., шнурка · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 384,
+          "match": "The blue bellpull",
+          "excerpt": "…er accepting new pupils. Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascen…"
+        }
+      ]
+    },
+    {
+      "original": "The crimson bellpull",
+      "translation": "багровый шнурок",
+      "context": "звонок Ланграса",
+      "notes": "По цвету, м., шнурка · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 488,
+          "match": "The crimson bellpull",
+          "excerpt": "…arra of the Nine Lanterns: listen for the chimes and then ascend her stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for t…"
+        }
+      ]
+    },
+    {
+      "original": "The flame bellpull",
+      "translation": "огненно-рыжий шнурок",
+      "context": "звонок Троих Часовых",
+      "notes": "По цвету пламени, м., шнурка · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 657,
+          "match": "The flame bellpull",
+          "excerpt": "…the leaving of messages if he does not desire to be disturbed at this time/The flame bellpull awakens one or more of the Three Sentinels, who are generally less than pl…"
+        }
+      ]
+    },
+    {
+      "original": "Neivarra",
+      "translation": "Нейварра",
+      "context": "обитательница дома со звонками",
+      "notes": "По звучанию с сохранением удвоенной р, ж., Нейварры · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 409,
+          "match": "Neivarra",
+          "excerpt": "…Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascend her stair/The…"
+        }
+      ]
+    },
+    {
+      "original": "Nine Lanterns",
+      "translation": "Девять Фонарей",
+      "context": "часть именования Нейварры",
+      "notes": "По составу названия, мн., Девяти Фонарей · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 425,
+          "match": "Nine Lanterns",
+          "excerpt": "…ader; may thy day be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascend her stair/The crimson bellpull summ…"
+        }
+      ]
+    },
+    {
+      "original": "Neivarra of the Nine Lanterns",
+      "translation": "Нейварра Девяти Фонарей",
+      "context": "жительница, которой звонят синим шнурком",
+      "notes": "По имени и прозванию, ж., Нейварры Девяти Фонарей · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 409,
+          "match": "Neivarra of the Nine Lanterns",
+          "excerpt": "…Fair fortune, reader; may thy day be bright.\" or \"The blue bellpull alerts Neivarra of the Nine Lanterns: listen for the chimes and then ascend her stair/The crimson bellpull summ…"
+        }
+      ]
+    },
+    {
+      "original": "Lhanghras",
+      "translation": "Ланграс",
+      "context": "хранитель знаний",
+      "notes": "По звучанию с немым h в группах согласных, м., Ланграса · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 517,
+          "match": "Lhanghras",
+          "excerpt": "…sten for the chimes and then ascend her stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for the leaving of mess…"
+        }
+      ]
+    },
+    {
+      "original": "the Loremaster",
+      "translation": "Хранитель Знаний",
+      "context": "прозвание или титул Ланграса",
+      "notes": "По переводу loremaster, м., Хранителя Знаний, отдельно от класса в характеристиках · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 527,
+          "match": "the Loremaster",
+          "excerpt": "…he chimes and then ascend her stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for the leaving of messages if he does…"
+        }
+      ]
+    },
+    {
+      "original": "Lhanghras the Loremaster",
+      "translation": "Ланграс Хранитель Знаний",
+      "context": "житель, которому звонят багровым шнурком",
+      "notes": "По имени и титулу с прописных букв, м., Ланграса Хранителя Знаний · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 517,
+          "match": "Lhanghras the Loremaster",
+          "excerpt": "…sten for the chimes and then ascend her stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for the leaving of messages if he does…"
+        }
+      ]
+    },
+    {
+      "original": "scrip",
+      "translation": "листок",
+      "context": "бумага для записки",
+      "notes": "По назначению, м., листка · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 557,
+          "match": "scrip",
+          "excerpt": "…stair/The crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for the leaving of messages if he does not desire to be dis…"
+        }
+      ]
+    },
+    {
+      "original": "blackstick",
+      "translation": "чёрная палочка",
+      "context": "принадлежность для письма",
+      "notes": "По форме и цвету, ж., палочки · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 567,
+          "match": "blackstick",
+          "excerpt": "…crimson bellpull summons Lhanghras the Loremaster, or releases a scrip and blackstick for the leaving of messages if he does not desire to be disturbed at this…"
+        }
+      ]
+    },
+    {
+      "original": "Three Sentinels",
+      "translation": "Трое Часовых",
+      "context": "группа, которую будит третий звонок",
+      "notes": "По числу и службе, мн., Троих Часовых · RL-024",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 703,
+          "match": "Three Sentinels",
+          "excerpt": "…to be disturbed at this time/The flame bellpull awakens one or more of the Three Sentinels, who are generally less than pleased to be disturbed when off-duty, but th…"
+        }
+      ]
+    },
+    {
+      "original": "Aumartha",
+      "translation": "Аумарта",
+      "context": "владелица витражной дверцы",
+      "notes": "По звучанию с т на месте th, ж., Аумарты · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 135,
+          "match": "Aumartha",
+          "excerpt": "…that are simply doors within doors, the most beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on S…"
+        },
+        {
+          "line": 11,
+          "column": 17,
+          "match": "Aumartha",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval o…"
+        }
+      ]
+    },
+    {
+      "original": "Stanmyr",
+      "translation": "Станмир",
+      "context": "фамилия Аумарты",
+      "notes": "По звучанию с и на месте y, ж., не склоняется · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 144,
+          "match": "Stanmyr",
+          "excerpt": "…simply doors within doors, the most beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag…"
+        },
+        {
+          "line": 11,
+          "column": 26,
+          "match": "Stanmyr",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of staine…"
+        }
+      ]
+    },
+    {
+      "original": "Aumartha Stanmyr",
+      "translation": "Аумарта Станмир",
+      "context": "хозяйка дома в переулке Застывшей Звезды",
+      "notes": "По имени и фамилии, ж., Аумарты Станмир · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 135,
+          "match": "Aumartha Stanmyr",
+          "excerpt": "…that are simply doors within doors, the most beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag…"
+        },
+        {
+          "line": 11,
+          "column": 17,
+          "match": "Aumartha Stanmyr",
+          "excerpt": "<p align=\"LEFT\">Aumartha Stanmyr's moon door (built to her specifications) is a brass-framed oval of staine…"
+        }
+      ]
+    },
+    {
+      "original": "Starstill Lane",
+      "translation": "переулок Застывшей Звезды",
+      "context": "адрес дома Аумарты",
+      "notes": "По образу неподвижной звезды, м., переулка Застывшей Звезды · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 155,
+          "match": "Starstill Lane",
+          "excerpt": "…s within doors, the most beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Tru…"
+        }
+      ]
+    },
+    {
+      "original": "Hunters' Hearth",
+      "translation": "«Охотничий очаг»",
+      "context": "название лавки",
+      "notes": "По значению, м., «Охотничьего очага» · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 178,
+          "match": "Hunters' Hearth",
+          "excerpt": "…t beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a ma…"
+        }
+      ]
+    },
+    {
+      "original": "Hunters' Hearth Boot and Cloak Shop",
+      "translation": "лавка сапог и плащей «Охотничий очаг»",
+      "context": "лавка в Сильверимуне",
+      "notes": "По вывеске и товарам, ж., лавки · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 178,
+          "match": "Hunters' Hearth Boot and Cloak Shop",
+          "excerpt": "…t beautiful are at the house of Aumartha Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a…"
+        }
+      ]
+    },
+    {
+      "original": "Standstag Alley",
+      "translation": "переулок Стоящего Оленя",
+      "context": "адрес лавки «Охотничий очаг»",
+      "notes": "По составу названия, м., переулка Стоящего Оленя · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 217,
+          "match": "Standstag Alley",
+          "excerpt": "…a Stanmyr on Starstill Lane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by…"
+        }
+      ]
+    },
+    {
+      "original": "Trunstral",
+      "translation": "Транстрал",
+      "context": "имя в названии гостевого дома",
+      "notes": "По звучанию, м., Транстрала · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 241,
+          "match": "Trunstral",
+          "excerpt": "…ane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" estab…"
+        }
+      ]
+    },
+    {
+      "original": "Trunstral's Resthouse",
+      "translation": "Гостевой дом Транстрала",
+      "context": "особняк с комнатами внаём",
+      "notes": "По названию и назначению, м., Гостевого дома Транстрала · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 241,
+          "match": "Trunstral's Resthouse",
+          "excerpt": "…ane, at the Hunters' Hearth Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establishment) on…"
+        }
+      ]
+    },
+    {
+      "original": "mansion",
+      "translation": "особняк",
+      "context": "прежнее назначение гостевого дома",
+      "notes": "По Гринвуду, м., особняка · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 266,
+          "match": "mansion",
+          "excerpt": "…th Boot and Cloak Shop on Standstag Alley, and at Trunstral's Resthouse (a mansion converted to a \"rooms for rent by the tenday\" establishment) on Five Flago…"
+        }
+      ]
+    },
+    {
+      "original": "Five Flagons Way",
+      "translation": "улица Пяти Кувшинов",
+      "context": "адрес Гостевого дома Транстрала",
+      "notes": "По flagon и типу улицы, ж., улицы Пяти Кувшинов · RL-024",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 338,
+          "match": "Five Flagons Way",
+          "excerpt": "…(a mansion converted to a \"rooms for rent by the tenday\" establishment) on Five Flagons Way.</p>"
+        }
+      ]
+    },
+    {
+      "original": "stained glass",
+      "translation": "витраж",
+      "context": "украшение лунной двери",
+      "notes": "По технике и описанию, м., витража · RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 102,
+          "match": "stained glass",
+          "excerpt": "…tanmyr's moon door (built to her specifications) is a brass-framed oval of stained glass depicting a feminine human hand cupping a white flower that catches a desc…"
+        }
+      ]
+    },
+    {
+      "original": "hinges",
+      "translation": "петли",
+      "context": "крепление откидной дверцы",
+      "notes": "По назначению, мн., петель · RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 284,
+          "match": "hinges",
+          "excerpt": "…oon in a deep blue night scene. The moon door opens from bottom to top, on hinges stiff enough to hold it up for a few moments ere its weight causes it to s…"
+        }
+      ]
+    },
+    {
+      "original": "thumb-catch",
+      "translation": "защёлка под большой палец",
+      "context": "фиксатор открытой лунной двери",
+      "notes": "По способу нажатия, ж., защёлки · RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 390,
+          "match": "thumb-catch",
+          "excerpt": "…up for a few moments ere its weight causes it to swing down again; a metal thumb-catch on the inside permits it to be held in the open or \"up\" position. It is cu…"
+        }
+      ]
+    },
+    {
+      "original": "fire-fused oils",
+      "translation": "масла, запечённые на огне",
+      "context": "защитный слой на медной обшивке",
+      "notes": "По способу закрепления покрытия, мн., масел · RL-024",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 569,
+          "match": "fire-fused oils",
+          "excerpt": "…gh, copper-sheathed oval entry door. This larger door has been sealed with fire-fused oils to prevent the copper weathering from its \"shining metal\" hue.</p>"
+        }
+      ]
+    }
+  ]
+}

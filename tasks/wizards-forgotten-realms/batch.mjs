@@ -1,4 +1,5 @@
 // Run from the repository root. This helper never changes the journal or publishes files.
+import { cached, digest } from '../../scripts/translation-cache.mjs';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { parseTranslations } from '../../.agents/skills/translate-publish-article/scripts/lookup-registries.mjs';
@@ -29,6 +30,18 @@ const groups = [
 ];
 const state = item => progress[item.id]?.state ?? 'pending';
 const article = item => 'src/content/posts/' + category + '/' + item.slug + '.mdx';
+const parserVersion = digest(process.version, read('pnpm-lock.yaml'), read(dir + '/batch.mjs'),
+  read('.agents/skills/translate-publish-article/scripts/publication-lib.mjs'),
+  read('.agents/skills/translate-publish-article/scripts/lookup-registries.mjs'));
+
+function articleInfo(path) {
+  const text = read(path);
+  return cached('article:' + path, digest(parserVersion, text), () => {
+    const { data, original } = parseArticle(text);
+    return { title: data.title, translator: data.translator, url: original?.url };
+  });
+}
+
 const glossary = read('translation-glossary.md');
 const section = glossary.split(/^## Забытые Королевства — архив Wizards of the Coast\r?$/m)[1]?.split(/^## /m)[0];
 assert.ok(section, 'Не найден раздел общего глоссария');
@@ -142,36 +155,47 @@ function validate() {
       }
       requireFields(fields);
       for (const name of checks) assert.equal(p.checks?.[name], true, key + ' · ' + name);
-      const post = parseArticle(read(article(item)));
-      assert.equal(post.data.title, russian, key + ' · заголовок');
-      assert.equal(post.data.translator, queue.translator, key);
-      assert.equal(post.original?.url, p.canonicalUrl ?? item.url, key + ' · оригинал');
+      const post = articleInfo(article(item));
+      assert.equal(post.title, russian, key + ' · заголовок');
+      assert.equal(post.translator, queue.translator, key);
+      assert.equal(post.url, p.canonicalUrl ?? item.url, key + ' · оригинал');
       registry ??= parseTranslations(read('translated-articles.md'));
       const rows = registry.filter(r => 'src/content' + r.internalPath + '.mdx' === article(item));
       assert.equal(rows.length, 1, key + ' · реестр');
-      assert.equal(rows[0].originalUrl, post.original.url, key);
+      assert.equal(rows[0].originalUrl, post.url, key);
       assert.equal(rows[0].title, russian, key);
     }
   }
   assert.ok(counts.working <= 1, 'Несколько активных статей');
 }
 
+const normalize = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ');
+
 function related(item) {
   const source = readSourceSnapshot(snapshot);
   assert.equal(source.sourceUrl, item.url, 'Снимок другого выпуска');
-  const normalize = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ');
   const text = normalize([item.title, source.title, source.text].join('\n'));
+  const references = ['greenwood-translation', 'forging-the-realms']
+    .map(folder => [folder, read('tasks/' + folder + '/glossary.md')]);
+  const key = digest(parserVersion, read('scripts/translation-terminology.mjs'), section,
+    text, ...references.map(([, raw]) => raw));
+  output(cached('related:' + id, key, () => findRelated(text, references)));
+}
+
+function findRelated(text, references) {
   const matches = name => {
-    const escaped = normalize(name).replace(/[.*+?^$()|[\]{}\\]/g, '\\$&');
+    const literal = normalize(name);
+    if (!text.includes(literal)) return false;
+    const escaped = literal.replace(/[.*+?^$()|[\]{}\\]/g, '\\$&');
     return new RegExp('(?<![\\p{L}\\p{N}])' + escaped + '(?![\\p{L}\\p{N}])', 'u').test(text);
   };
   const result = { id, current: terms.filter(t => t.notes.includes(id) || t.original.split(/[,;/]\s*/).some(matches)) };
-  for (const folder of ['greenwood-translation', 'forging-the-realms']) {
-    result[folder] = read('tasks/' + folder + '/glossary.md').split(/\r?\n/)
+  for (const [folder, raw] of references) {
+    result[folder] = raw.split(/\r?\n/)
       .filter(row => row.startsWith('| ')).map(row => row.split('|').slice(1, -1).map(s => s.trim()))
       .filter(row => row.length === 7 && !['Оригинал', '---'].includes(row[0]) && matches(row[0]));
   }
-  output(result);
+  return result;
 }
 
 validate();

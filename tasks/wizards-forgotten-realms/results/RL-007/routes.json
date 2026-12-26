@@ -1,0 +1,86 @@
+{
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+    "final": "https://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+    "status": 404,
+    "time": "2026-12-26T12:32:11.525Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_Realmslore9_10.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_Realmslore9_10.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T12:32:10.320Z",
+    "type": "application/json",
+    "size": 306,
+    "sha256": "0d28cf1eede76b613674e96dc8a8914f46bc7f9ebd5b2ab8009436a4913a3969",
+    "response": {
+      "url": "archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101194049/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+          "timestamp": "20161101194049"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_Realmslore9_10.jpg&timestamp=20030903",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_Realmslore9_10.jpg&timestamp=20030903",
+    "status": 200,
+    "time": "2026-12-26T12:32:12.519Z",
+    "type": "application/json",
+    "size": 298,
+    "sha256": "ebe525ad9325a0399b8f0d53168e4aba6ab3e9a61599bcfff1221779fef04117",
+    "response": {
+      "url": "www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090604095114/http://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+          "timestamp": "20090604095114"
+        }
+      },
+      "timestamp": "20030903"
+    }
+  },
+  "rh": {
+    "url": "https://realmshelps.net/faerun/lore/broadcryers1.shtml",
+    "final": "https://realmshelps.net/faerun/lore/broadcryers1.shtml",
+    "status": 200,
+    "time": "2026-12-26T12:32:29.370Z",
+    "type": "text/html",
+    "size": 7156,
+    "sha256": "c8e462e2bef5de1d4707ab60781501b77f422941b41f68dce8202275bae3e5f0"
+  },
+  "rhpic": {
+    "url": "https://realmshelps.net/faerun/lore/pix/DnD_Realmslore9_10.jpg",
+    "final": "https://realmshelps.net/faerun/lore/pix/DnD_Realmslore9_10.jpg",
+    "status": 404,
+    "time": "2026-12-26T12:32:29.884Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "wa": {
+    "url": "https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+    "final": "https://web.archive.org/web/20161101194049id_/http://archive.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+    "status": 429,
+    "time": "2026-12-26T12:32:28.840Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "www": {
+    "url": "https://www.wizards.com/dnd/images/DnD_Realmslore9_10.jpg",
+    "final": "https://company.wizards.com/en",
+    "status": 200,
+    "time": "2026-12-26T12:32:30.089Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537,
+    "sha256": "c2b2aa3093c730b491fd27b03a5a1c6b0db55ea8bf8002a9d6d5941d3db8b96a"
+  }
+}
