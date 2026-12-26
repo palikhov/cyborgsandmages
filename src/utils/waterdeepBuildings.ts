@@ -122,6 +122,58 @@ export function example() {
 }
 
 export const defaults = { rate: 1, share: 100, upkeep: 2, other: 0, tax: 0.75 };
+// Campaign rates in silver per room per tenday, before board.
+export const roomTypes = [
+	{ name: "Скромная", price: 15 },
+	{ name: "Меблированная", price: 25 },
+	{ name: "Окна на заднем фасаде", price: 28 },
+	{ name: "С окном на улицу", price: 30 },
+	{ name: "Повышенной комфортности", price: 60 },
+	{ name: "Роскошная", price: 120 }
+];
+
+export function roomGroup(type = 1, count = 1) {
+	return { type, count, price: roomTypes[type].price };
+}
+
+export function roomRental(garah = false) {
+	return {
+		groups: garah ? [roomGroup(1, 4), roomGroup(2, 2), roomGroup(3, 2)] : [roomGroup(1, 4)],
+		occupancy: 100,
+		guests: 1,
+		meals: garah ? 2 : 0,
+		mealCharge: 5,
+		portionCost: 3
+	};
+}
+
+export type RoomRental = ReturnType<typeof roomRental>;
+
+export function validRental(r: RoomRental) {
+	const nonnegative = (v: number) => Number.isFinite(v) && v >= 0;
+	return (
+		r.groups.length > 0 &&
+		r.groups.every((g) => Number.isSafeInteger(g.count) && g.count > 0 && nonnegative(g.price)) &&
+		nonnegative(r.occupancy) &&
+		r.occupancy <= 100 &&
+		Number.isInteger(r.meals) &&
+		r.meals >= 0 &&
+		r.meals <= 3 &&
+		(!r.meals ||
+			(Number.isFinite(r.guests) && r.guests >= 1 && nonnegative(r.mealCharge) && nonnegative(r.portionCost)))
+	);
+}
+
+export function monthlyRooms(r: RoomRental) {
+	const count = r.groups.reduce((n, g) => n + g.count, 0);
+	const occupied = (count * r.occupancy) / 100;
+	// Rent and board are billed per room. Ingredients are bought per guest.
+	const lodging = (((r.groups.reduce((n, g) => n + g.count * g.price, 0) * 3) / 10) * r.occupancy) / 100;
+	const board = r.meals ? (occupied * 30 * r.meals * r.mealCharge) / 100 : 0;
+	const food = r.meals ? (occupied * 30 * r.meals * r.guests * r.portionCost) / 100 : 0;
+	return { count, occupied, lodging, board, food, gross: lodging + board };
+}
+
 export const sqm = 0.09290304;
 export const repairRate = (wear: number) => Math.max(0, 100 - conditions[wear].value);
 
@@ -135,6 +187,7 @@ type Estimate = typeof defaults & {
 	repair: number;
 	idle: number;
 	fixedTax?: number;
+	rooms?: RoomRental;
 };
 
 // The area, condition, repairs and operating budget are campaign rules.
@@ -155,13 +208,18 @@ export function estimate(p: Estimate & { commercial: boolean }) {
 	const upkeep = (works * p.upkeep) / 100;
 	const tax = p.fixedTax ?? ((lot + building) * p.tax) / 100;
 	const expenses = upkeep + tax + 12 * p.other;
-	const rent = (price: number) => (price * p.share * p.rate) / 10000;
+	const rooms = p.rooms && monthlyRooms(p.rooms);
+	const rent = (price: number) => (rooms ? rooms.gross : (price * p.share * p.rate) / 10000);
 	const current = state.rentable ? rent(purchase) : 0;
 	const restored = rent(lot + Math.max(full, building) + fee);
-	const net = current * 12 - expenses;
-	const after = restored * 12 - expenses;
-	const first = restored * (12 - p.idle) - expenses - repair;
+	const restoredFood = rooms?.food ?? 0;
+	const currentFood = state.rentable ? restoredFood : 0;
+	const net = (current - currentFood) * 12 - expenses;
+	const after = (restored - restoredFood) * 12 - expenses;
+	const first = (restored - restoredFood) * (12 - p.idle) - expenses - repair;
 	return {
+		currentFood,
+		restoredFood,
 		lot,
 		fee,
 		building,

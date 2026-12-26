@@ -9,9 +9,14 @@
 		example,
 		footprint,
 		generate,
+		monthlyRooms,
 		repairRate,
+		roomGroup,
+		roomRental,
+		roomTypes,
 		sqm,
 		streets,
+		validRental,
 		wards
 	} from "../utils/waterdeepBuildings";
 	import type { Grade } from "../utils/waterdeepBuildings";
@@ -38,6 +43,12 @@
 	let metric = false;
 	let plotInput: number | undefined, spaceInput: number | undefined;
 	let costs = { ...defaults };
+	let byRoom = false;
+	let garahExample = false;
+	let rooms = roomRental();
+	$: monthly = monthlyRooms(rooms);
+	$: mealFee = rooms.meals ? rooms.meals * rooms.mealCharge : 0;
+	$: roomsValid = validRental(rooms) && Object.values(monthly).every(Number.isFinite);
 	let fixed = false,
 		fixedTax = 0;
 	let repair = repairRate(house.wear),
@@ -48,6 +59,9 @@
 		idle = conditions[house.wear].idle;
 	}
 	function choose(sample: boolean, selected?: Grade) {
+		garahExample = false;
+		byRoom = false;
+		rooms = roomRental();
 		if (sample) {
 			ward = street = 2;
 			costs = { ...defaults };
@@ -64,7 +78,21 @@
 		plotInput = spaceInput = undefined;
 		resetRepair();
 	}
+	function garah() {
+		choose(true);
+		ward = 1;
+		street = 0;
+		house = { ...house, use: 5, title: uses.C[4], floors: 2, wear: 3 };
+		custom = true;
+		depthInput = 50;
+		rooms = roomRental(true);
+		byRoom = true;
+		garahExample = true;
+		resetRepair();
+		step(true);
+	}
 	function purpose(use: number) {
+		garahExample = false;
 		house.use = use;
 		house.title = uses[house.grade][use - 1];
 		house.commercial = business(house.grade, use);
@@ -110,17 +138,18 @@
 		space,
 		repair,
 		idle,
+		rooms: byRoom ? rooms : undefined,
 		fixedTax: fixed ? fixedTax : undefined
 	});
 	$: valid =
 		geometry &&
-		costs.share <= 100 &&
+		(byRoom ? roomsValid : costs.share <= 100 && costs.share >= 0 && costs.rate >= 0 && Number.isFinite(costs.rate)) &&
 		idle <= 12 &&
-		[repair, idle, costs.rate, costs.share, costs.other, costs.upkeep, fixed ? fixedTax : costs.tax].every(
+		[repair, idle, costs.other, costs.upkeep, fixed ? fixedTax : costs.tax].every(
 			(n) => Number.isFinite(n) && n >= 0
 		) &&
 		Object.values(result).every(Number.isFinite);
-	$: title = house.title;
+	$: title = garahExample ? "Пансион мадам Гары" : house.title;
 	$: description = [
 		wards[ward].name + " район",
 		streets[street].name.toLowerCase(),
@@ -129,8 +158,9 @@
 		house.cellar ? "с подвалом" : "без подвала"
 	].join(" · ");
 	$: budget = [
-		["Аренда за месяц", result.current, result.restored],
-		["Аренда за год", result.current * 12, result.restored * 12],
+		[byRoom ? "Выручка за месяц" : "Аренда за месяц", result.current, result.restored],
+		[byRoom ? "Выручка за год" : "Аренда за год", result.current * 12, result.restored * 12],
+		...(byRoom ? [["Продукты за год", result.currentFood * 12, result.restoredFood * 12] as const] : []),
 		["Содержание за год", result.upkeep, result.upkeep],
 		["Налог за год", result.tax, result.tax],
 		["Прочие расходы за год", costs.other * 12, costs.other * 12],
@@ -148,7 +178,32 @@
 			"Покупка " + money(result.purchase) + ", включая сборы " + money(result.fee),
 			"Строительство с землёй " + money(result.construction),
 			"Ремонт " + money(result.repair) + ", простой " + idle + " мес.",
-			"Сдаётся " + costs.share + "% площади по ставке " + costs.rate + "% в месяц",
+			...(byRoom
+				? [
+						"Покомнатная аренда · комнат " + monthly.count + " · заполняемость " + rooms.occupancy + "%",
+						...rooms.groups.map(
+							(g) =>
+								roomTypes[g.type].name +
+								" · " +
+								g.count +
+								" × " +
+								fmt.format(g.price + mealFee) +
+								" см за декаду с учётом питания"
+						),
+						rooms.meals
+							? "Приёмов пищи в день " +
+								rooms.meals +
+								" · жильцов на комнату " +
+								rooms.guests +
+								" · плата за приём пищи с комнаты " +
+								rooms.mealCharge +
+								" мм · продукты на порцию " +
+								rooms.portionCost +
+								" мм"
+							: "Без питания",
+						"Продукты в месяц сейчас · " + money(result.currentFood)
+					]
+				: ["Сдаётся " + costs.share + "% площади по ставке " + costs.rate + "% в месяц"]),
 			"",
 			"Показатель / сейчас / после ремонта",
 			...budget.map(([label, a, b]) => [label, money(a), money(b)].join(" / ")),
@@ -208,6 +263,7 @@
 				on:click={() => choose(false, house.grade)}>Сгенерировать дом класса {house.grade}</button>
 			<button on:click={() => choose(false)}>Случайный дом по району</button>
 			<button on:click={() => choose(true)}>Вернуть дом из статьи</button>
+			<button on:click={garah}>Пансион мадам Гары</button>
 		</div>
 		<div
 			class="result"
@@ -333,8 +389,120 @@
 				{unit} · в расчёте {fmt.format(space * scale)}
 				{unit}{house.commercial ? " · со сборами" : ""}</small>
 		</div>
-		<details>
-			<summary>Аренда, содержание и налог</summary>
+		<div
+			class="actions"
+			role="group"
+			aria-label="Способ сдачи в аренду">
+			<button
+				aria-pressed={!byRoom}
+				on:click={() => (byRoom = false)}>По площади</button>
+			<button
+				aria-pressed={byRoom}
+				on:click={() => (byRoom = true)}>Покомнатно</button>
+		</div>
+		{#if byRoom}
+			<small
+				>Цена указана за одну комнату на 10 дней. Выберите качество жилья или впишите свой тариф. В месяце три декады. 1
+				зм = 10 см = 100 мм.</small>
+			<div class="room-list">
+				{#each rooms.groups as group, i}
+					<div class="room-group">
+						<label
+							>Качество жилья
+							<select
+								value={group.type}
+								on:change={(event) => {
+									const type = Number(event.currentTarget.value);
+									rooms.groups[i] = roomGroup(type, group.count);
+								}}>
+								{#each roomTypes as item, index}<option value={index}>{item.name}</option>{/each}
+							</select>
+						</label>
+						<label
+							>Комнат<input
+								type="number"
+								min="1"
+								step="1"
+								bind:value={group.count} /></label>
+						<label
+							>Без питания, см за декаду<input
+								type="number"
+								min="0"
+								step="any"
+								bind:value={group.price} /></label>
+						{#if rooms.groups.length > 1}
+							<button
+								aria-label={"Удалить группу " + (i + 1)}
+								on:click={() => (rooms.groups = rooms.groups.filter((_, j) => j !== i))}>Убрать</button>
+						{/if}
+					</div>
+					{#if roomsValid}
+						<small
+							>За комнату с учётом питания · {fmt.format(group.price + mealFee)} см за декаду · {money(
+								(group.price + mealFee) * 0.3
+							)} за месяц</small>
+					{/if}
+				{/each}
+				<div class="actions">
+					<button on:click={() => (rooms.groups = [...rooms.groups, roomGroup()])}>Добавить группу комнат</button>
+				</div>
+			</div>
+			<div class="fields">
+				<label
+					>Заполняемость, %<input
+						type="number"
+						min="0"
+						max="100"
+						step="any"
+						bind:value={rooms.occupancy} /></label>
+				<label
+					>Питание
+					<select bind:value={rooms.meals}>
+						<option value={0}>Без питания</option>
+						<option value={1}>Один раз в день</option>
+						<option value={2}>Два раза в день</option>
+						<option value={3}>Три раза в день</option>
+					</select>
+				</label>
+				{#if rooms.meals}
+					<label
+						>Жильцов в занятой комнате в среднем<input
+							type="number"
+							min="1"
+							step="any"
+							bind:value={rooms.guests} /></label>
+					<label
+						>Плата с комнаты за один приём пищи, мм<input
+							type="number"
+							min="0"
+							step="any"
+							bind:value={rooms.mealCharge} /></label>
+					<label
+						>Продукты на одну порцию, мм<input
+							type="number"
+							min="0"
+							step="any"
+							bind:value={rooms.portionCost} /></label>
+				{/if}
+			</div>
+			{#if roomsValid}
+				<div
+					class="result"
+					aria-live="polite">
+					{#if conditions[house.wear].rentable}
+						В среднем занято {fmt.format(monthly.occupied)} из {monthly.count} комнат
+						<strong>{money(monthly.gross)} в месяц до расходов</strong>
+						<small
+							>Жильё · {money(monthly.lodging)}. Плата за питание · {money(monthly.board)}. Расходы на продукты · {money(
+								monthly.food
+							)}.</small>
+					{:else}
+						Сейчас дом не сдаётся. После ремонта при заданной заполняемости
+						<strong>{money(monthly.gross)} в месяц до расходов</strong>
+					{/if}
+				</div>
+			{/if}
+		{:else}
 			<div class="fields">
 				<label
 					>Аренда, % цены в месяц<input
@@ -349,6 +517,11 @@
 						max="100"
 						step="any"
 						bind:value={costs.share} /></label>
+			</div>
+		{/if}
+		<details>
+			<summary>Содержание и налог</summary>
+			<div class="fields">
 				<label
 					>Содержание, % стройки в год без земли<input
 						type="number"
@@ -433,8 +606,13 @@
 			</div>
 		{:else}
 			<p role="alert">
-				Проверьте значения. Площади и число этажей должны быть положительными, ставки и расходы — от нуля, доля аренды —
-				до 100%, простой — до 12 месяцев.
+				{#if byRoom && !roomsValid}
+					Укажите целое число комнат от одной, заполняемость от 0 до 100% и неотрицательные цены. При включённом питании
+					в занятой комнате должен быть хотя бы один жилец.
+				{:else}
+					Проверьте значения. Площади и число этажей должны быть положительными, ставки и расходы — от нуля, доля аренды
+					— до 100%, простой — до 12 месяцев.
+				{/if}
 			</p>
 		{/if}
 	{/if}
@@ -462,6 +640,29 @@
 		grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 		gap: 0.8rem;
 		align-items: end;
+	}
+	.room-list {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0.65rem;
+	}
+	.room-group {
+		display: grid;
+		grid-template-columns: minmax(0, 2fr) minmax(5rem, 0.7fr) minmax(8rem, 1.2fr) auto;
+		align-items: end;
+		gap: 0.6rem;
+	}
+	.room-list small {
+		border-bottom: 1px solid rgb(var(--brand-gold) / 0.35);
+		padding-bottom: 0.65rem;
+	}
+	@media (max-width: 48rem) {
+		.room-group {
+			grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+		}
+		.room-group label:first-child {
+			grid-column: 1/-1;
+		}
 	}
 	.totals {
 		grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));

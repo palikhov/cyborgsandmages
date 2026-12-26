@@ -9,8 +9,12 @@ import {
 	footprint,
 	example,
 	generate,
+	monthlyRooms,
 	repairRate,
+	roomGroup,
+	roomRental,
 	uses,
+	validRental,
 	wards
 } from "../src/utils/waterdeepBuildings.ts";
 
@@ -107,4 +111,73 @@ test("empty and partially rented buildings still incur full expenses", () => {
 	assert.equal(half.expenses, empty.expenses);
 	assert.equal(half.current, estimate(p).current / 2);
 	assert.equal(half.first, -half.expenses - half.repair);
+});
+
+const inn = { ...shop, grade: "C", ward: 1, street: 0, plot: 1500, space: 3000, wear: 3, repair: 0, idle: 0 };
+
+test("Garah charges for rooms with board, while ingredients are per guest", () => {
+	const rooms = roomRental(true);
+	assert.deepEqual(monthlyRooms(rooms), { count: 8, occupied: 8, lodging: 64.8, board: 24, food: 14.4, gross: 88.8 });
+	const full = estimate({ ...inn, rooms });
+	assert.equal(full.net, 739.8);
+	assert.equal(full.expenses, 153);
+	assert.equal(full.first, full.net);
+	rooms.guests = 2;
+	const pairs = estimate({ ...inn, rooms });
+	assert.equal(pairs.current, full.current);
+	assert.equal(pairs.currentFood, 28.8);
+	assert.equal(pairs.net, 567);
+});
+
+test("occupancy scales revenue and food only, not fixed costs", () => {
+	const rooms = roomRental(true);
+	rooms.occupancy = 75;
+	const partial = estimate({ ...inn, rooms, share: 0, rate: 0 });
+	assert.equal(partial.current, 66.6);
+	assert.equal(partial.currentFood, 10.8);
+	assert.equal((partial.net / 12).toFixed(2), "43.05");
+	rooms.occupancy = 0;
+	const vacant = estimate({ ...inn, rooms });
+	assert.equal(vacant.net, -153);
+	assert.equal(vacant.currentFood, 0);
+});
+
+test("board is optional and room tariffs can be combined and overridden", () => {
+	const rooms = roomRental();
+	rooms.groups = [roomGroup(0, 2), roomGroup(5)];
+	assert.equal(monthlyRooms(rooms).gross, 45);
+	rooms.groups[1].price = 70;
+	assert.equal(monthlyRooms(rooms).gross, 30);
+	rooms.meals = 1;
+	rooms.guests = 1.5;
+	assert.equal(monthlyRooms(rooms).gross, 34.5);
+	assert.equal(monthlyRooms(rooms).food, 4.05);
+});
+
+test("boarding house pays for meals only in months open after repairs", () => {
+	const rooms = roomRental(true);
+	const closed = estimate({ ...inn, rooms, wear: 0, repair: 80, idle: 6 });
+	assert.equal(closed.current, 0);
+	assert.equal(closed.currentFood, 0);
+	assert.equal(closed.net, -closed.expenses);
+	assert.equal(closed.restoredFood, 14.4);
+	assert.equal(closed.first, (88.8 - 14.4) * 6 - closed.expenses - closed.repair);
+});
+
+test("reject invalid occupancy, room counts, rates and portions", () => {
+	const rooms = roomRental(true);
+	assert.ok(validRental(rooms));
+	for (const change of [
+		{ groups: [] },
+		{ groups: [roomGroup(1, 0.5)] },
+		{ groups: [roomGroup(1, 0)] },
+		{ occupancy: 101 },
+		{ occupancy: -1 },
+		{ meals: 4 },
+		{ guests: 0 },
+		{ portionCost: -1 },
+		{ mealCharge: NaN }
+	]) {
+		assert.equal(validRental({ ...rooms, ...change }), false);
+	}
 });
