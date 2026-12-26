@@ -1,0 +1,86 @@
+{
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+    "final": "https://archive.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+    "status": 404,
+    "time": "2026-12-26T06:35:47.393Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0503bk_borderkingdoms_garagos.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0503bk_borderkingdoms_garagos.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T06:35:46.767Z",
+    "type": "application/json",
+    "size": 332,
+    "sha256": "6450dd640ec16f0ae4e5399b4767d30cfff63b61eef7a8f3d7fbcf892763ae1d",
+    "response": {
+      "url": "archive.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101191534/http://archive.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+          "timestamp": "20161101191534"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Ffx0503bk_borderkingdoms_garagos.jpg&timestamp=20060503",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Ffx0503bk_borderkingdoms_garagos.jpg&timestamp=20060503",
+    "status": 200,
+    "time": "2026-12-26T06:35:49.372Z",
+    "type": "application/json",
+    "size": 327,
+    "sha256": "2820e38995c5da6d720482827cf4a895fb0a833e5bf09cb2c26acc81fc22be5b",
+    "response": {
+      "url": "www.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20060614072330/http://www.wizards.com:80/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+          "timestamp": "20060614072330"
+        }
+      },
+      "timestamp": "20060503"
+    }
+  },
+  "deity": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0503bk_borderkingdoms_garagos.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0503bk_borderkingdoms_garagos.jpg",
+    "status": 404,
+    "time": "2026-12-26T06:36:01.505Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/greatoak.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/greatoak.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:35:41.526Z",
+    "type": "text/html",
+    "size": 9911,
+    "sha256": "d3bd86b388c4a16d1d155518372395d92fdbe2bdf0b6c950a88ddf8006ba8408"
+  },
+  "pic": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0503bk_borderkingdoms_greatoak.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0503bk_borderkingdoms_greatoak.jpg",
+    "status": 200,
+    "time": "2026-12-26T06:35:40.935Z",
+    "type": "image/jpeg",
+    "size": 35337,
+    "sha256": "f6927ffb2c6c8649d1f615b14f643a5c50791acb8f6f2ccd5742561bba28e8e3"
+  },
+  "way": {
+    "url": "https://web.archive.org/web/20161101191534id_/http://archive.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+    "final": "https://web.archive.org/web/20161101191534id_/http://archive.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+    "status": 429,
+    "time": "2026-12-26T06:36:02.059Z",
+    "type": "text/html",
+    "size": 1869
+  }
+}

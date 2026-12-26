@@ -1,0 +1,150 @@
+{
+  "enNumbers": [
+    "07",
+    "05",
+    "2006",
+    "100",
+    "1",
+    "000",
+    "4",
+    "000",
+    "6",
+    "12",
+    "25",
+    "14",
+    "6",
+    "16"
+  ],
+  "ruNumbers": [
+    "5",
+    "2006",
+    "100",
+    "100",
+    "1",
+    "000",
+    "4",
+    "000",
+    "6",
+    "12",
+    "25",
+    "14",
+    "6",
+    "16"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/borderkingdoms_derlusk.jpg",
+      "width": null,
+      "height": null,
+      "alt": null,
+      "before": "Almost all the exported wares of the Barony of Blacksaddle and Shandol",
+      "after": "This large city grew up around one of the best and busiest harbors in ",
+      "file": "originals/wizards-forgotten-realms/BK/borderkingdoms_derlusk.jpg",
+      "sha256": "731644680cd8ae157ba761bf291f82972f203b7b5665ed5defdffee94a4bc0f6",
+      "bytes": 43822,
+      "path": "/images/border-kingdoms-derlusk-1.jpg",
+      "label": "Пограничные Королевства. Красным отмечены Дерлуск и окрестности на берегу Озера Пара. На врезке — Дерлуск, река Старт, Предел Шандолфина и Сплондар.",
+      "actual": [
+        325,
+        229
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Derlusk",
+    "The Lively World of Literature",
+    "The Turrets at Twilight",
+    "Making Your Way in Derlusk",
+    "Governance",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Оживлённый мир литературы",
+    "«Башенки в сумерках»",
+    "Как ориентироваться в Дерлуске",
+    "Управление городом",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "borderkingdoms_derlusk.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/borderkingdoms_derlusk.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "731644680cd8ae157ba761bf291f82972f203b7b5665ed5defdffee94a4bc0f6"
+  },
+  "inset": {
+    "covered": "Shining Sea",
+    "fragments": [
+      "Adaerglast, the Land of Mages",
+      "Shandolphyn’s Reach"
+    ]
+  },
+  "caption": [
+    "Border Kingdoms",
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "Shaar",
+    "Adaerglast, the Land of Mages",
+    "Derlusk",
+    "Shandolphyn’s Reach",
+    "River Starth",
+    "Splondar",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles"
+  ],
+  "headings": [
+    "Оживлённый мир литературы",
+    "«Башенки в сумерках»",
+    "Как ориентироваться в Дерлуске",
+    "Управление городом",
+    "Об авторе"
+  ],
+  "fees": {
+    "perPageMinGP": 100,
+    "rareExtra": "thousands",
+    "mapMinGP": 1000,
+    "mostMapsGP": 4000,
+    "newBookMinSP": 6,
+    "excerptsGP": [
+      12,
+      25
+    ],
+    "doubleIfPagesOver": 12
+  },
+  "people": [
+    "Amaryth Delbara CG Illuskan Sor14/Incant6 [MoF]",
+    "Jonsra Burunmere CG Chondathan Sor16"
+  ],
+  "fair": {
+    "minShipsSunk": 1,
+    "minDeaths": 16,
+    "ladies": 12,
+    "years": 10,
+    "islands": 3
+  },
+  "government": {
+    "seats": 9,
+    "term": "annual",
+    "watch": "60+",
+    "trainees": "20+",
+    "source": "docking-levies"
+  }
+}

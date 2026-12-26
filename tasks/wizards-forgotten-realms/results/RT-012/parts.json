@@ -1,0 +1,70 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Waterdeep and Lands.html",
+      "title": "Rand's Travelogue: More of Waterdeep and Lands of Intrigue!",
+      "printId": "fr/fx20020605rt",
+      "sha256": "27b4981adec26b2038b086b04dc11db8f4da8936d14968ba3691badf22611819",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020605rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020605rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "c82fda81f3e09735944383331eccdcbff90d7fecd1504c4fbd499152a3b6e389",
+      "first": "Rand's Travelogue More of Waterdeep and Lands of Intrigue! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geo",
+      "last": "wares rather than cast spells. Is this a cunning Thayan plot or just an honest man who has discovered something bigger than he is?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020605rt\">More of Waterdeep and Lands of Intrigue!</a> (2002-06-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020605rt\">Rand’s Travelogue: More of Waterdeep and Lands of Intrigue!</a> (2002-06-05)</li>"
+      ],
+      "related": [
+        "More Waterdeep and Lands.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "width": "88",
+          "height": "88",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_waterdeep.jpg",
+          "width": "248",
+          "height": "195",
+          "alt": null,
+          "before": "Mount Waterdeep: Seven hundred feet tall, this imposing peak shelters ",
+          "after": "Waterdeep Locations",
+          "sha256": "abbb04b6e5436b9d3b40a139d3b3e4a64b6ee01c43216e09177e3a39198e9700",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_amnteth.jpg",
+          "width": "500",
+          "height": "417",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "5ea4a59aa39d7d90e535592151e8d34d6f2992ef98294fbc8f2efa93a321d35e",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

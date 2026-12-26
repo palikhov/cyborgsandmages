@@ -1,0 +1,159 @@
+{
+  "enNumbers": [
+    "30",
+    "60",
+    "2",
+    "6",
+    "2",
+    "6",
+    "150"
+  ],
+  "ruNumbers": [
+    "30",
+    "60",
+    "2",
+    "6",
+    "2",
+    "6",
+    "150",
+    "2001"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF",
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_wheart.jpg",
+      "width": "500",
+      "height": "359",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "17389353ab27425a36ee7dd2483f15d0217733d9c2a3edb38af0ea1d8f3f363e",
+      "source": "WAF",
+      "bytes": 80257,
+      "path": "/images/more-of-the-western-heartlands-1.jpg",
+      "label": "Западное Сердцеземье от Побережья Мечей до Закатных гор. На юге отмечены Гринест у Зелёных Полей и Башня Дурлага у Леса Острых Зубов.",
+      "actual": [
+        500,
+        359
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Forgotten Realms",
+    "Western Heartlands Locations",
+    "Corm Orp:",
+    "Dunkapple Castle:",
+    "Durlag's Tower:",
+    "Fields of the Dead:",
+    "Greenest (Hamlet, 150):",
+    "Reaching Woods:",
+    "Serpent's Tail Stream:",
+    "Trielta Hills:",
+    "Plots and Rumors",
+    "A New Map:",
+    "Visions of Glory:"
+  ],
+  "rubrics": [
+    "Корм Орп.",
+    "Замок «Мочёное Яблоко».",
+    "Башня Дурлага.",
+    "Поля Мёртвых.",
+    "Гринест (посёлок, 150 жителей).",
+    "Лес Ричинг.",
+    "Ручей Змеиный Хвост.",
+    "Холмы Триэлта.",
+    "Новая карта.",
+    "Видения славы."
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "repeatedLead": "RT-012",
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/western_heartlands.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/western_heartlands.shtml",
+    "status": 200,
+    "time": "2026-12-26T04:11:29.034Z",
+    "type": "text/html",
+    "size": 11405,
+    "sha256": "b57e716dae142eefc704d5a9e8eb86fc20ca27a13c9a5d078d7cd63ce1ef707c",
+    "matches": 15
+  },
+  "referenceMap": {
+    "url": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "final": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "status": 200,
+    "time": "2026-12-26T03:55:09.766Z",
+    "type": "image/jpeg",
+    "size": 2506860,
+    "sha256": "c40acdfb12d66f940f2a39816c50b1a6f57cf2e97fa92dd401413820b9bf1600",
+    "dimensions": [
+      4763,
+      3185
+    ],
+    "areas": [
+      [
+        430,
+        726,
+        1030,
+        748
+      ],
+      [
+        1410,
+        716,
+        430,
+        680
+      ],
+      [
+        1250,
+        558,
+        300,
+        298
+      ],
+      [
+        370,
+        383,
+        600,
+        567
+      ]
+    ]
+  },
+  "values": {
+    "thirty human militia members": "тридцать бойцов",
+    "right arms and left thighs": "правой руке и левом бедре",
+    "thirty or forty halfling": "тридцать или сорок полуросликов",
+    "Once every 30-60 seconds": "Раз в 30–60 секунд",
+    "2-6 feet above": "2–6 футов над",
+    "2-6 feet below": "2–6 футов *под*",
+    "Hamlet, 150": "посёлок, 150 жителей",
+    "one good inn, two mediocre ones": "один хороший постоялый двор, два посредственных",
+    "another five years": "ещё лет пять",
+    "Each night for a tenday": "Целую декаду каждую ночь"
+  },
+  "labels": [
+    "Улдунский тракт",
+    "Забытого леса",
+    "Склеп Колдуна",
+    "Орламбор",
+    "Истинга",
+    "Минтарна",
+    "Змеиного леса",
+    "ущелье Черепа"
+  ]
+}

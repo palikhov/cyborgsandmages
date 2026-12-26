@@ -1,5 +1,5 @@
 ---
-import { SITE_DESCRIPTION, SITE_TITLE } from "src/consts";
+import { SITE_DESCRIPTION, SITE_ICON, SITE_TITLE } from "src/consts";
 import { isIndexablePath } from "~utils/indexing";
 import "../styles/global.css";
 
@@ -31,7 +31,7 @@ const documentTitle =
 <link
 	rel="icon"
 	type="image/png"
-	href="/favicon.png"
+	href={SITE_ICON}
 />
 <meta
 	name="generator"

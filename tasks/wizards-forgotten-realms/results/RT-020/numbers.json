@@ -1,0 +1,204 @@
+{
+  "enNumbers": [
+    "8",
+    "4"
+  ],
+  "ruNumbers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "10",
+    "8",
+    "4"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "Rand's Travelogue Monks of the Long Death By Ed Greenwood and Jason Ca",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF RT-015, RT-016",
+      "confirmed": [
+        "RT-015",
+        "RT-016"
+      ],
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_monkshighcrypt_med.jpg",
+      "width": "174",
+      "height": "296",
+      "alt": null,
+      "before": "High Crypt Information",
+      "after": "The Monks of the Long Death are easily recognized by their pale skin a",
+      "sha256": "acb0ffd677474a9fd7f1b6c119d47519aa17a9356a8229a3677c7a88e1365a00",
+      "source": "https://realmshelps.net/faerun/lore/rand/pix/rt_monkshighcrypt_med.jpg",
+      "preview": {
+        "original": "http://www.wizards.com/dnd/images/rt_monkshighcrypt_sm.jpg",
+        "width": "174",
+        "height": "296",
+        "alt": null,
+        "before": "High Crypt Information",
+        "after": "The Monks of the Long Death are easily recognized by their pale skin a",
+        "sha256": "0e92f1424096d1fa289f2e5dd3fe58638270ab70dddcdc53a74d3e573c74c375",
+        "source": "https://realmshelps.net/faerun/lore/rand/pix/rt_monks.jpg"
+      },
+      "file": "C:/Users/Anton/AppData/Local/Temp/article-work-ZWdldL/map78.html",
+      "download": {
+        "url": "https://realmshelps.net/faerun/lore/rand/pix/rt_monkshighcrypt_med.jpg",
+        "final": "https://realmshelps.net/faerun/lore/rand/pix/rt_monkshighcrypt_med.jpg",
+        "status": 200,
+        "time": "2026-12-26T05:12:15.769Z",
+        "type": "image/jpeg",
+        "size": 115517
+      },
+      "bytes": 115517,
+      "path": "/images/monks-of-the-long-death-1.jpg",
+      "label": "Высокий Склеп. Наверху план основного этажа, под ним план нижнего этажа. На обоих этажах в левом конце коридора показана винтовая лестница.",
+      "actual": [
+        500,
+        836
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/catalog/product.asp?88567",
+    "http://www.wizards.com/dnd/images/rt_monkshighcrypt_med.jpg"
+  ],
+  "links": [
+    "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "/images/monks-of-the-long-death-1.jpg"
+  ],
+  "sections": [
+    "Rand's Travelogue",
+    "Monks of the Long Death",
+    "Monks of the Long Death",
+    "High Crypt Information",
+    "Plots and Rumors",
+    "Deity Ties:",
+    "Seyjayanus's Plot:"
+  ],
+  "rubrics": [
+    "Высокий Склеп.",
+    "Условные обозначения",
+    "Связи с богами.",
+    "Замысел Сейджаянуса."
+  ],
+  "imageLinks": [
+    [
+      "http://www.wizards.com/dnd/images/rt_monkshighcrypt_med.jpg",
+      "/images/monks-of-the-long-death-1.jpg",
+      1
+    ]
+  ],
+  "catalogProof": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/longdeath.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/longdeath.shtml",
+    "status": 200,
+    "time": "2026-12-26T05:12:00.582Z",
+    "type": "text/html",
+    "size": 9980,
+    "sha256": "62ecb39a583310838ac7abb7272ee4ff5a26bdd8faddcdc2ee263793a26230e0",
+    "matches": 10
+  },
+  "legend": [
+    "Chamber of Obeisance",
+    "Parlor",
+    "Laboratory",
+    "Refectory",
+    "Library & Scriptorium",
+    "Kitchens",
+    "Abbot's Chamber",
+    "Well of Despair",
+    "Guest Chamber",
+    "Monk Sleeping Quarters",
+    "Examination Room",
+    "Decomposition Room",
+    "Rendering Room",
+    "Flaying Room",
+    "Ossuary"
+  ],
+  "mainLevel": [
+    9,
+    8,
+    1,
+    2,
+    4,
+    10,
+    5,
+    10,
+    6,
+    7
+  ],
+  "lowerLevel": [
+    3,
+    12,
+    13,
+    15,
+    11,
+    12,
+    14
+  ],
+  "legendSymbols": [
+    "Stairs",
+    "Door",
+    "Window",
+    "10 ft."
+  ],
+  "values": {
+    "Some two dozen": "Около двух дюжин",
+    "Vows of Death": "обеты Смерти",
+    "Lady Alustriel and her confederations": "леди Алустриэль и её конфедерации",
+    "LE male human Mnk8/Ftr4": "законопослушно-злой мужчина, человек, монах (*Mnk*) 8 / воин (*Ftr*) 4",
+    "before she died": "прежде чем погибнуть",
+    "King Obould": "короля Обальда",
+    "thousands": "тысяч"
+  }
+}

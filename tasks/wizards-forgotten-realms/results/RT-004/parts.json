@@ -1,0 +1,64 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Dalelands.html",
+      "title": "Rand's Travelogue: More Dalelands!",
+      "printId": "fr/fx20011017a",
+      "sha256": "b04edef65dc2ea48a34de0ff307262624787236fb6c87bc5cc2134b9ab40d039",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011017a",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "8ce8682385dd723e32661d82be2da790ec22cac4b81f445cbf9b9b360ff05407",
+      "first": "Rand's Travelogue More Dalelands! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geographical information, br",
+      "last": " prompting his interest? Did the Archenfolk find something better than mere colors when they looted a defeated Tassadran woodsman?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a\">More Dalelands!</a> (2001-09-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a\">Rand’s Travelogue: More Dalelands!</a> (2001-10-17)</li>"
+      ],
+      "related": [
+        "More Dalelands.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg",
+        "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg",
+          "width": "264",
+          "height": "184",
+          "alt": null,
+          "before": "Deepingdale Locations",
+          "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+          "sha256": "8d261f313db1bbcbfa015a97b01f3d23829805b46c76ed598c96a791e5a2b7e8",
+          "source": "Nijineko RT",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/dalelands_rand_sm2.jpg",
+            "width": "264",
+            "height": "184",
+            "alt": null,
+            "before": "Deepingdale Locations",
+            "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+            "sha256": "bd3912407f263620752d8ac468e538f228d786ee724c887022d61528b70ed24c",
+            "source": "WAF"
+          },
+          "file": "originals/wizards-forgotten-realms/RT/More Dalelands.jpg"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

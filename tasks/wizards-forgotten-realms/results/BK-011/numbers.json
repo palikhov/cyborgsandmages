@@ -1,0 +1,182 @@
+{
+  "enNumbers": [
+    "05",
+    "31",
+    "2006",
+    "9",
+    "8"
+  ],
+  "ruNumbers": [
+    "31",
+    "2006",
+    "9",
+    "8"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0531bk_borderkingdoms_blackbarn.jpg",
+      "width": "300",
+      "height": "205",
+      "alt": null,
+      "before": "Large town",
+      "after": "Blackbarn",
+      "file": "originals/wizards-forgotten-realms/BK/fx0531bk_borderkingdo#3D628.jpg",
+      "sha256": "e1edb609bd53074a3df2fd987c2da71f297a3ee972595373a5f4b5ce6a808396",
+      "bytes": 28959,
+      "path": "/images/border-kingdoms-blackbarn-1.jpg",
+      "label": "Чёрный Амбар у реки Скелптар. На западе отмечены Владение Горы и Скелптарская дорога, на юге — Земля Двух Принцев и Галлард.",
+      "actual": [
+        300,
+        205
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Blackbarn",
+    "Blackbarn",
+    "The Blackbarn Curse",
+    "The Ghost Lances",
+    "For the Visitor",
+    "Local Legend",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Чёрный Амбар",
+    "Проклятие Чёрного Амбара",
+    "Призрачные Копья",
+    "На заметку приезжим",
+    "Местное предание",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "fx0531bk",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/fx0531bk_borderkingdo#3D628.jpg"
+    ],
+    "matchedBy": [
+      "date",
+      "name",
+      "dimensions",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "e1edb609bd53074a3df2fd987c2da71f297a3ee972595373a5f4b5ce6a808396"
+  },
+  "ratings": [
+    {
+      "en": "The Silent Knight",
+      "ru": "«Безмолвном рыцаре»",
+      "quality": "Excellent/Expensive",
+      "translated": "превосходное качество, высокие цены"
+    },
+    {
+      "en": "The Black Boot",
+      "ru": "«Чёрном сапоге»",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены"
+    },
+    {
+      "en": "The Unsnug Snail",
+      "ru": "«Неуютной улитки»",
+      "quality": "Fair/Moderate",
+      "translated": "сносное качество, умеренные цены"
+    },
+    {
+      "en": "The Laughing Cat",
+      "ru": "«Смеющегося кота»",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены"
+    },
+    {
+      "en": "The Minstrel's Folly",
+      "ru": "«Причуду менестреля»",
+      "quality": "Good/Expensive",
+      "translated": "хорошее качество, высокие цены"
+    },
+    {
+      "en": "Old Nag",
+      "ru": "«Старую клячу»",
+      "quality": "Fair/Cheap",
+      "translated": "сносное качество, низкие цены"
+    },
+    {
+      "en": "Dance With The Knights",
+      "ru": "«Танец с рыцарями»",
+      "quality": "Poor/Cheap",
+      "translated": "плохое качество, низкие цены"
+    }
+  ],
+  "sages": [
+    [
+      "NG",
+      "Tethyrian",
+      "9",
+      "history, local, nobility and royalty"
+    ],
+    [
+      "LN",
+      "Calishite",
+      "8",
+      "architecture, history, local"
+    ]
+  ],
+  "lances": {
+    "usual": [
+      3,
+      12
+    ],
+    "upTo": 46,
+    "spell": "chill touch"
+  },
+  "rubricsExpected": [
+    "Чёрный Амбар",
+    "Проклятие Чёрного Амбара",
+    "Призрачные Копья",
+    "На заметку приезжим",
+    "Местное предание",
+    "Об авторе"
+  ],
+  "caption": [
+    "Blackbarn",
+    "The Realm of the Mount",
+    "Hawkgarth",
+    "Rymdyl",
+    "The Scelptar Road",
+    "The Land of Two Princes",
+    "Gallard"
+  ],
+  "chute": [
+    "open top",
+    "close top at full or measured quantity",
+    "wagon beneath",
+    "open bottom",
+    "close bottom at near capacity",
+    "full chute again",
+    "wooden poles",
+    "close top",
+    "empty last chute into wagon"
+  ],
+  "inns": 3,
+  "taverns": 4,
+  "partialSymbol": "Dapplegate",
+  "inset": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "directions": {
+    "text": "north-of-west",
+    "BK014": "Blackbarn (to the east and south)",
+    "BK001": "southwest"
+  }
+}

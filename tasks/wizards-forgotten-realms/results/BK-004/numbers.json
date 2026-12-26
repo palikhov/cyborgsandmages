@@ -1,0 +1,94 @@
+{
+  "enNumbers": [
+    "2006",
+    "04",
+    "12",
+    "2",
+    "4"
+  ],
+  "ruNumbers": [
+    "12",
+    "2006",
+    "2",
+    "4"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Arnglar",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Арнглар",
+    "Об авторе"
+  ],
+  "elders": [
+    "eight ranchers",
+    "one blacksmith"
+  ],
+  "emblem": [
+    "two circles",
+    "two diagonal zigzags",
+    "two lightning bolts"
+  ],
+  "mirror": {
+    "parts": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "sha256": "98f1acbdc36585b6470f4e37aa10d694eecd92ae92e40a9cdd598de47311ad66",
+    "biography": {
+      "files": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html",
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html",
+        "Bedorn.html",
+        "Beldargan.html",
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html",
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html",
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Hawkgarth 2.html",
+        "Hawkgarth.html",
+        "High Emmerock 1.html",
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Introduction.html",
+        "Irl.html",
+        "Shantal 1.html",
+        "Shantal 2.html",
+        "Shantal 3.html"
+      ],
+      "source": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+      "hash": "7bf688c6487dd1028ac5746396a272c5669ee5c5aafbb835eeabf8c3bc8fa7dd"
+    }
+  },
+  "comparison": {
+    "url": "https://www.tapatalk.com/groups/hum_forgotten_realms/the-border-kingdoms-t36.html",
+    "lines": [
+      82,
+      89
+    ],
+    "before": "Alamontyr",
+    "after": "Arthyn",
+    "result": "Заголовок, категория, все четыре абзаца и границы совпали, тире и разбиение строк различаются."
+  }
+}

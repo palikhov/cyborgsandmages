@@ -1,0 +1,668 @@
+{
+  "enNumbers": [
+    "03",
+    "22",
+    "2006",
+    "160",
+    "791"
+  ],
+  "ruNumbers": [
+    "22",
+    "2006",
+    "160",
+    "791",
+    "100"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_map.jpg",
+      "width": "276",
+      "height": "217",
+      "alt": null,
+      "before": "The Border Kingdoms are little more than names on a map to most folk i",
+      "after": "A Few Words of Introduction",
+      "preview": {
+        "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_mapTH.jpg",
+        "width": "276",
+        "height": "217",
+        "alt": null,
+        "before": "The Border Kingdoms are little more than names on a map to most folk i",
+        "after": "A Few Words of Introduction"
+      },
+      "file": "originals/wizards-forgotten-realms/BK/fx0322bk_borderkingdoms_map.jpg",
+      "sha256": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990",
+      "bytes": 809505,
+      "path": "/images/border-kingdoms-introduction-1.jpg",
+      "label": "Пограничные Королевства между Озером Пара и Шааром. Голубым пунктиром отмечены примерные границы владений.",
+      "actual": [
+        2000,
+        1592
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+    "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_map.jpg"
+  ],
+  "links": [
+    "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+    "/images/border-kingdoms-introduction-1.jpg"
+  ],
+  "sections": [
+    "The Border Kingdoms",
+    "Introduction",
+    "Forgotten Realms",
+    "Realms",
+    "A Few Words of Introduction",
+    "The Geography",
+    "Ways of Life",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Несколько слов в предисловие",
+    "География",
+    "Жизнь и нравы",
+    "Об авторе"
+  ],
+  "captions": [
+    {
+      "type": "Large City",
+      "english": [
+        "Derlusk"
+      ],
+      "russian": [
+        "Дерлуск"
+      ]
+    },
+    {
+      "type": "Small City",
+      "english": [
+        "Yallasch",
+        "Myrinjar",
+        "Blackalblade"
+      ],
+      "russian": [
+        "Яллаш",
+        "Миринджар",
+        "Блэкалблейд"
+      ]
+    },
+    {
+      "type": "Large Town",
+      "english": [
+        "Arthyn",
+        "Thur",
+        "Oeble",
+        "Blackbarn",
+        "Dapplegate",
+        "Gallard",
+        "Emrys",
+        "Felshroun",
+        "Alamontyr"
+      ],
+      "russian": [
+        "Артин",
+        "Тур",
+        "Оэбл",
+        "Чёрный Амбар",
+        "Пёстрые Врата",
+        "Галлард",
+        "Эмрис",
+        "Фелшроун",
+        "Аламонтир"
+      ]
+    },
+    {
+      "type": "Small Town",
+      "english": [
+        "Oparl",
+        "Manywaters",
+        "Bloutar",
+        "Beldargan",
+        "Syrnt",
+        "Luthbaern",
+        "Telcharn"
+      ],
+      "russian": [
+        "Опарл",
+        "Многоводье",
+        "Блоутар",
+        "Белдарган",
+        "Сирнт",
+        "Лутбэрн",
+        "Телчарн"
+      ]
+    },
+    {
+      "type": "Village",
+      "english": [
+        "Themasulter",
+        "Dunbridges",
+        "Arnglar",
+        "Irl",
+        "Sorndorn",
+        "Splondar",
+        "Ythtym"
+      ],
+      "russian": [
+        "Темасултер",
+        "Данбриджес",
+        "Арнглар",
+        "Ирл",
+        "Сорндорн",
+        "Сплондар",
+        "Иттим"
+      ]
+    },
+    {
+      "type": "Hamlet",
+      "english": [
+        "Thort",
+        "Selpt",
+        "Waernd"
+      ],
+      "russian": [
+        "Торт",
+        "Селпт",
+        "Вэрнд"
+      ]
+    },
+    {
+      "type": "Thorp",
+      "english": [
+        "Theymarsh",
+        "Urspreth",
+        "Rymdyl",
+        "Taermbold"
+      ],
+      "russian": [
+        "Теймарш",
+        "Урспрет",
+        "Римдил",
+        "Тэрмболд"
+      ]
+    },
+    {
+      "type": "Владения на западе",
+      "english": [
+        "High Emmerock",
+        "Thuntar",
+        "Adaerglast, the Land of Mages",
+        "Suldamma",
+        "The Realm of the Mount",
+        "High Mukshar",
+        "Middle Mukshar",
+        "Nether Mukshar"
+      ],
+      "russian": [
+        "Верхний Эммерок",
+        "Тантар",
+        "Адаэргласт, Земля Магов",
+        "Сулдамма",
+        "Владение Горы",
+        "Верхний Мукшар",
+        "Средний Мукшар",
+        "Нижний Мукшар"
+      ]
+    },
+    {
+      "type": "Владения в центре",
+      "english": [
+        "The Grand Duchy of Shantal",
+        "Ondeeme",
+        "The Barony of Great Oak",
+        "Hawkgarth",
+        "The Land of Two Princes",
+        "Bedorn",
+        "Owlhold"
+      ],
+      "russian": [
+        "Великое герцогство Шантал",
+        "Ондим",
+        "баронство Великого Дуба",
+        "Хокгарт",
+        "Земля Двух Принцев",
+        "Бедорн",
+        "Совиная Твердыня"
+      ]
+    },
+    {
+      "type": "Владения на востоке",
+      "english": [
+        "Shandolphyn’s Reach",
+        "The Barony of Blacksaddle",
+        "The Realm of the Smoking Star",
+        "The Realm of the Ready Sword"
+      ],
+      "russian": [
+        "Предел Шандолфина",
+        "баронство Чёрного Седла",
+        "Владение Дымящейся Звезды",
+        "Владение Обнажённого Меча"
+      ]
+    },
+    {
+      "type": "Море, озеро и степь",
+      "english": [
+        "Shining Sea",
+        "Lake of Steam",
+        "Shaar"
+      ],
+      "russian": [
+        "Сияющее море",
+        "Озеро Пара",
+        "Шаар"
+      ]
+    },
+    {
+      "type": "Леса",
+      "english": [
+        "The Neth Stand",
+        "Jundarwood",
+        "Qurth Forest",
+        "The Duskwood"
+      ],
+      "russian": [
+        "роща Нет",
+        "Джундарский лес",
+        "лес Курт",
+        "Сумрачный лес"
+      ]
+    },
+    {
+      "type": "Другие земли",
+      "english": [
+        "The Sward",
+        "The Swordpoint Streams",
+        "Talduth Vale",
+        "the Shieldmaidens"
+      ],
+      "russian": [
+        "Луга",
+        "Ручьи Острия Меча",
+        "долина Талдут",
+        "Щитоносицы"
+      ]
+    },
+    {
+      "type": "Реки на западе",
+      "english": [
+        "Ranrath’s Run",
+        "River Sarradra",
+        "River Glarth",
+        "Caldarth, the River Racing",
+        "River Balacrit",
+        "Tumblestone River",
+        "River Rith"
+      ],
+      "russian": [
+        "Ранратов Бег",
+        "река Саррадра",
+        "река Гларт",
+        "Калдарт, Стремительная река",
+        "река Балакрит",
+        "река Скачущих Камней",
+        "река Рит"
+      ]
+    },
+    {
+      "type": "Скелптар и побережье",
+      "english": [
+        "River Scelptar",
+        "Scelptarmouth",
+        "River Starth"
+      ],
+      "russian": [
+        "река Скелптар",
+        "Устье Скелптара",
+        "река Старт"
+      ]
+    },
+    {
+      "type": "Реки и ручьи на востоке",
+      "english": [
+        "Lammatar’s Water",
+        "West Dusking River",
+        "Xammandas Stream",
+        "Waevendusk River",
+        "Stormwind River",
+        "Zarcel’s Run"
+      ],
+      "russian": [
+        "река Ламматара",
+        "Западная Сумеречная река",
+        "ручей Ксаммандас",
+        "река Вэвендаск",
+        "река Штормовой Ветер",
+        "Зарцелев Бег"
+      ]
+    },
+    {
+      "type": "Броды, дороги и тропы",
+      "english": [
+        "Burntbridges",
+        "The Scelptar Road",
+        "The Green Road",
+        "The Bowshot",
+        "Longcrag Ride",
+        "The Westwater Way",
+        "The Long Trail"
+      ],
+      "russian": [
+        "Сожжённые Мосты",
+        "Скелптарская дорога",
+        "Зелёная дорога",
+        "Лучный Выстрел",
+        "Длинноскальный тракт",
+        "Западноводный путь",
+        "Долгая тропа"
+      ]
+    }
+  ],
+  "settlements": [
+    1,
+    3,
+    9,
+    7,
+    7,
+    3,
+    4
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+    "status": 200,
+    "time": "2026-12-26T05:43:40.955Z",
+    "type": "text/html",
+    "size": 14583,
+    "sha256": "73031921baa0e53b4a3380867bb2928eb5f99aefe78bafc55b2d4d4980860952",
+    "comparison": [
+      {
+        "source": 4,
+        "mirror": 3,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            " Be sure to return every week for the latest entries on these incredible lands!",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "mirror": 5,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "mirror": 6,
+        "diff": [
+          [
+            "-",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "mirror": 7,
+        "diff": []
+      },
+      {
+        "source": 8,
+        "mirror": 8,
+        "diff": [
+          [
+            "-",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 9,
+        "mirror": 9,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 10,
+        "mirror": 10,
+        "diff": [
+          [
+            "-",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 11,
+        "mirror": 11,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 12,
+        "mirror": 12,
+        "diff": [
+          [
+            "-",
+            ""
+          ],
+          [
+            "\"",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 14,
+        "mirror": 13,
+        "diff": []
+      },
+      {
+        "source": 15,
+        "mirror": 14,
+        "diff": []
+      },
+      {
+        "source": 16,
+        "mirror": 15,
+        "diff": [
+          [
+            ".",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 17,
+        "mirror": 16,
+        "diff": []
+      },
+      {
+        "source": 18,
+        "mirror": 17,
+        "diff": []
+      },
+      {
+        "source": 20,
+        "mirror": 18,
+        "diff": []
+      },
+      {
+        "source": 21,
+        "mirror": 19,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 22,
+        "mirror": 20,
+        "diff": [
+          [
+            "",
+            "d"
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 23,
+        "mirror": 21,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 25,
+        "mirror": 22,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 26,
+        "mirror": 23,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "'",
+            "\" "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 27,
+        "mirror": 24,
+        "diff": []
+      },
+      {
+        "source": 28,
+        "mirror": 25,
+        "diff": []
+      },
+      {
+        "source": 29,
+        "mirror": 26,
+        "diff": []
+      },
+      {
+        "source": 31,
+        "mirror": 27,
+        "diff": []
+      },
+      {
+        "source": 32,
+        "mirror": 28,
+        "diff": []
+      }
+    ]
+  },
+  "thumbnail": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0322bk_borderkingdoms_mapTH.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0322bk_borderkingdoms_mapTH.jpg",
+    "status": 200,
+    "time": "2026-12-26T05:44:39.940Z",
+    "type": "image/jpeg",
+    "size": 22824,
+    "sha256": "cabf2a559837ed1c5cda6ceb9040f2fcffa29e69813ceb7ef81f48f9d19e4ba6"
+  }
+}

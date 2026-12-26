@@ -1,0 +1,97 @@
+{
+  "missing": [
+    "http://archive.wizards.com/dnd/images/pg_1003_delune_med.jpg"
+  ],
+  "captures": [
+    {
+      "url": "archive.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101222006/http://archive.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+          "timestamp": "20161101222006"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602142913/http://www.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+          "timestamp": "20090602142913"
+        }
+      },
+      "timestamp": "20031001"
+    }
+  ],
+  "actual": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "status": 404,
+      "time": "2026-12-26T00:40:40.098Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "https://web.archive.org/web/20090602142913id_/http://www.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "final": "https://web.archive.org/web/20090602142913id_/http://www.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "status": 429,
+      "time": "2026-12-26T00:57:37.224Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_1003_delune_med.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_1003_delune_med.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T00:40:39.156Z",
+      "type": "application/json",
+      "size": 306
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_1003_delune_med.jpg&timestamp=20031001",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_1003_delune_med.jpg&timestamp=20031001",
+      "status": 200,
+      "time": "2026-12-26T00:40:41.438Z",
+      "type": "application/json",
+      "size": 298
+    },
+    {
+      "url": "https://web.archive.org/web/20161101222006id_/http://archive.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "final": "https://web.archive.org/web/20161101222006id_/http://archive.wizards.com/dnd/images/pg_1003_delune_med.jpg",
+      "status": 429,
+      "time": "2026-12-26T00:40:50.059Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moon/pix/",
+      "final": "https://www.realmshelps.net/faerun/portals/moon/pix/",
+      "status": 404,
+      "time": "2026-12-26T00:40:20.577Z",
+      "type": "text/html",
+      "size": 1072
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moon/index.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/moon/index.shtml",
+      "status": 200,
+      "time": "2026-12-26T00:40:20.067Z",
+      "type": "text/html",
+      "size": 7181
+    }
+  ],
+  "dates": "Оглавление и пять ссылок для печати. Контрольный список ES-reference.html, соседние выпуски 20030903x и 20031105x.",
+  "river": "Sturbin и Surbin, по карте PG-007 и RT/Organizations Silver Marches.html — Сурбрин",
+  "variants": [
+    "Oloster Bluriman и Oloster Tarmikos в одной главе",
+    "Leomund’s secure chest, вероятно, secret chest",
+    "Far Wood и Far Forest в одной части",
+    "Ограничение во вводной и в узле симметрично, у Дальнего Леса прямо указано только ограничение по возрасту луны."
+  ]
+}

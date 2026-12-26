@@ -1,0 +1,23 @@
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-e7hYKK\\publication.json"
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/the-dragons-claw-portals.mdx",
+  "changedFiles": [
+    "src/content/posts/forgotten-realms/portals-of-anauroch.mdx",
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [
+    "src/content/posts/forgotten-realms/portals-of-anauroch.mdx"
+  ],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/the-dragons-claw-portals",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}

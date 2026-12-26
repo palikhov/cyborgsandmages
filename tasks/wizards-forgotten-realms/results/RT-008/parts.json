@@ -1,0 +1,83 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Shining South.html",
+      "title": "Rand's Travelogue: More of the Shining South!",
+      "printId": "fr/fx20020213rt",
+      "sha256": "d3c9bb6a071adc35595359b57f47da400cedc15c0f0c660b29a102d8ebb2fe26",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020213rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "d2472ec66a35fcc7f6b15f7ff70a71b87f9589e44de8a0547b5548d6f0c25373",
+      "first": "Rand's Travelogue More of the Shining South! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geographical info",
+      "last": ", grin when they hear such talk, knowing that some would-be human conqueror will misread history and give conquest another chance.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt\">More of the Shining South!</a> (2002-02-13)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt\">Rand’s Travelogue: More of the Shining South!</a> (2002-02-13)</li>"
+      ],
+      "related": [
+        "More Shining South.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/dnd/images/rt_glitter_med.jpg"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_glitter_med.jpg",
+          "width": "135",
+          "height": "138",
+          "alt": null,
+          "before": "Great Rift Location",
+          "after": "",
+          "sha256": "5562aabd80c912cf20b52922b7bf8388d5b84856e7484638f465633706ca72e5",
+          "source": "Nijineko RT",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/rt_glitter_sm.jpg",
+            "width": "135",
+            "height": "138",
+            "alt": null,
+            "before": "Great Rift Location",
+            "after": "",
+            "sha256": "b4a5c050cdcb4e74c68caabc933fc1abdd0bf33319c40cc4f9d533ee1a62f39d",
+            "source": "WAF"
+          },
+          "file": "originals/wizards-forgotten-realms/RT/More Shining South.jpg"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_maeru_0202.jpg",
+          "width": "135",
+          "height": "209",
+          "alt": null,
+          "before": "Shoun (Small City, 5,500): Shoun on Luiren's east coast is such a plea",
+          "after": "Luiren Location",
+          "sha256": "ba6ba87565a4857b0b6a3e615efc174a5a69e3f14047c815ec12a21d02f975c4",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_luiren_0202.jpg",
+          "width": "435",
+          "height": "439",
+          "alt": null,
+          "before": "More Regional History for Luiren",
+          "after": "",
+          "sha256": "fd580393d2af968ddc4155fec0678a6fa0440ac76484554142151fe7bcafd2e0",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

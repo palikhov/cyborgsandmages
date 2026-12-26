@@ -1,0 +1,152 @@
+{
+  "enNumbers": [
+    "08",
+    "09",
+    "2006",
+    "3",
+    "17",
+    "17",
+    "9",
+    "17",
+    "17",
+    "10",
+    "18",
+    "18",
+    "1",
+    "7",
+    "17",
+    "17",
+    "9",
+    "6",
+    "16",
+    "17",
+    "18",
+    "4"
+  ],
+  "ruNumbers": [
+    "9",
+    "2006",
+    "3",
+    "17",
+    "17",
+    "9",
+    "17",
+    "17",
+    "10",
+    "18",
+    "18",
+    "1",
+    "7",
+    "17",
+    "17",
+    "9",
+    "6",
+    "16",
+    "17",
+    "18",
+    "4"
+  ],
+  "images": [],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Emrys",
+    "The Grand Merchant Dukes",
+    "Those Who Defy The Dukes",
+    "Emryan Attractions and Perils",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Великие купеческие герцоги",
+    "Кто бросает вызов герцогам",
+    "Чем манит и чем опасен Эмрис",
+    "Об авторе"
+  ],
+  "headings": [
+    "великий купеческий герцог",
+    "Кто бросает вызов герцогам",
+    "Чем манит и чем опасен Эмрис",
+    "Об авторе"
+  ],
+  "blocks": [
+    [
+      "Thalard Bulisstan",
+      "NE male Tethyrian human Ftr3; Str 17, Con 17",
+      "Талард Булисстан",
+      "нейтрально-злой (*NE*) мужчина, человек, тетирец, воин (*Ftr*) 3-го уровня, Сила (*Str*) 17, Телосложение (*Con*) 17"
+    ],
+    [
+      "Melutho Dlanivaer",
+      "CE male Illuskan human Ftr9; Dex 17, Int 17",
+      "Мелуто Дланивэр",
+      "хаотично-злой (*CE*) мужчина, человек, иллусканец, воин 9-го уровня, Ловкость (*Dex*) 17, Интеллект (*Int*) 17"
+    ],
+    [
+      "Anather Klornu",
+      "NE male Tashalan human Clr 10 [Shar]; Int 18, Wis 18",
+      "Анатер Клорну",
+      "нейтрально-злой мужчина, человек, ташаланец, клерик (*Clr*) 10-го уровня, служитель Шар, Интеллект 18, Мудрость (*Wis*) 18"
+    ],
+    [
+      "Irten Lylitrath",
+      "LN male Illuskan human Ftr1",
+      "Иртен Лилитрат",
+      "законно-нейтральный (*LN*) мужчина, человек, иллусканец, воин 1-го уровня"
+    ],
+    [
+      "Balos Orglast",
+      "CE male Calishite human Ftr7; Str 17, Dex 17",
+      "Балос Оргласт",
+      "хаотично-злой мужчина, человек, калишит, воин 7-го уровня, Сила 17, Ловкость 17"
+    ],
+    [
+      "Sargar Relantovir",
+      "NE male Tethyrian human Wiz9/Ftr6; Str 16, Dex 17, Int 18",
+      "Саргар Релантовир",
+      "нейтрально-злой мужчина, человек, тетирец, волшебник (*Wiz*) 9-го уровня, воин 6-го уровня, Сила 16, Ловкость 17, Интеллект 18"
+    ]
+  ],
+  "gates": {
+    "south": "Vigilant Gate",
+    "northeast": "Vale Gate",
+    "west": "Sundown Gate",
+    "southeast (blocked)": "Sunshadow"
+  },
+  "fees": {
+    "fieldPerWagonSP": [
+      4,
+      6
+    ],
+    "entrySP": {
+      "handcart": 1,
+      "litter": 1,
+      "palanquin": 2,
+      "two-wheeled cart": 2,
+      "wagon": 3
+    }
+  },
+  "settlement": {
+    "walls": 2,
+    "spaces": 2,
+    "housingFloors": "4+",
+    "sanctuaries": 6,
+    "families": 6,
+    "elected": 1,
+    "term": 7,
+    "firstDukes": "300 winters",
+    "revolts": 2,
+    "takeovers": "4+",
+    "bodyguards": "12+",
+    "threshold": "above approx 4"
+  },
+  "rating": "сносное качество, низкие цены",
+  "emphasis": [
+    "By Ed Greenwood",
+    "Old Barrel Run",
+    "Bronzen Buckler and Butterfly",
+    "About the Author"
+  ]
+}

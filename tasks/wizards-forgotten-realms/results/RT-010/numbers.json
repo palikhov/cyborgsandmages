@@ -1,0 +1,89 @@
+{
+  "enNumbers": [
+    "6",
+    "000",
+    "722",
+    "523",
+    "1370"
+  ],
+  "ruNumbers": [
+    "6",
+    "000",
+    "722",
+    "523",
+    "1370",
+    "2001"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_vast.jpg",
+      "width": "454",
+      "height": "377",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "fcfcb4449439c5a345ddc39307d57661623d26ebe1fbf1c60366329eed7798fe",
+      "source": "WAF",
+      "bytes": 59855,
+      "path": "/images/more-of-the-underdark-and-the-vast-1.jpg",
+      "label": "Простор между Эртспёрскими горами и Драконьим Пределом. На южном побережье, у Серого Леса, стоят Прокампур и Цурлагол.",
+      "actual": [
+        454,
+        377
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Rand's Travelogue",
+    "More of the Underdark and the Vast!",
+    "Forgotten Realms",
+    "Underdark Locations",
+    "Zanhoriloch (Small City, 6,000):",
+    "Underdark Travels:",
+    "The Vast Locations",
+    "Procampur:",
+    "River Vesper:",
+    "Torm's Fall:",
+    "Troll Mountains:",
+    "Tsurlagol:",
+    "Plots and Rumors",
+    "Cairnheim's Giants:",
+    "Master of Dragons:"
+  ],
+  "rubrics": [
+    "Занхорилох (небольшой город, 6 000 жителей).",
+    "Путешествия по Подземью.",
+    "Прокампур.",
+    "Река Веспер.",
+    "Падение Торма.",
+    "Горы Троллей.",
+    "Цурлагол.",
+    "Великаны Кэрнхейма.",
+    "Повелитель Драконов."
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/underdark.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/underdark.shtml",
+    "status": 200,
+    "time": "2026-12-26T03:22:10.070Z",
+    "type": "text/html",
+    "size": 11277,
+    "sha256": "eb0969dcc6c1ad3e016dd6b5d096df6f8c926ba79b46d8f180554c3dcad004bd",
+    "matches": 14
+  },
+  "values": {
+    "eight districts": "восемь кварталов",
+    "silver-roofed": "серебристыми крышами",
+    "yellow-roofed": "жёлтыми крышами",
+    "blue-roofed": "синеют крыши",
+    "gray-roofed": "с серыми крышами",
+    "red-roofed": "красными крышами",
+    "sea-green roofs": "крышами цвета морской волны",
+    "shining black roofs": "блестящими чёрными крышами",
+    "at least a hundred yards": "не меньше ста ярдов",
+    "an expansion to the surface": "распространят свою власть и на поверхность"
+  }
+}

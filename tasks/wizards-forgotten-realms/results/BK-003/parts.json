@@ -1,0 +1,96 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/BK/Alamontyr.html",
+      "title": "The Border Kingdoms: Alamontyr",
+      "printId": "dnd/frbk/20060405a",
+      "sha256": "a3fcdba738381548245e14a277a63fbe4037bd7e02ff17c1361e928513832ec3",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/frbk/20060405a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/frbk/20060405a&pf=true",
+      "date": "04/05/2006",
+      "by": "Ed Greenwood",
+      "first": "This March, Power of Faerûn releases, bringing with it a trove of information regarding high-level campaigns within the Forgotten ",
+      "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a\">Alamontyr</a> (2006-04-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a\">Alamontyr</a> (2006-04-05)</li>"
+      ],
+      "related": [
+        "Alamontyr.html",
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html"
+      ],
+      "menu": [
+        [
+          "Alamontyr",
+          "/default.asp?x=dnd/frbk/20060405a"
+        ],
+        [
+          "04/05/2006",
+          "/default.asp?x=dnd/frbk/20060405a"
+        ],
+        [
+          "Adaerglast, the Land of Mages",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "03/29/2006",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "Introduction",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "03/22/2006",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "The Border Kingdoms: Alamontyr",
+          "/default.asp?x=dnd/frbk/20060405a"
+        ],
+        [
+          "04/05/2006",
+          "/default.asp?x=dnd/frbk/20060405a"
+        ],
+        [
+          "The Border Kingdoms: Adaerglast, the Land of Mages",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "03/29/2006",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ]
+      ],
+      "links": [
+        "http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_alamontyr.jpg",
+          "width": "325",
+          "height": "222",
+          "alt": null,
+          "before": "Large town",
+          "after": "Alamontyr",
+          "file": "originals/wizards-forgotten-realms/BK/fx0405bk_borderkingdo#32D76.jpg",
+          "sha256": "5f2b45f8c88e11477e147c8820e2f02b68f66cf05939e58d4041ffbacd87c253"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+          "width": "200",
+          "height": "256",
+          "alt": null,
+          "before": "Moreover, the aging Shield Duke has named no successor, rival Griffon ",
+          "after": "The town is also threatened from below, by Underdark creatures disturb"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg"
+  ],
+  "header": "frbk_sm1.jpg — общий значок 30 HTML, см. BK-001/routes.json"
+}

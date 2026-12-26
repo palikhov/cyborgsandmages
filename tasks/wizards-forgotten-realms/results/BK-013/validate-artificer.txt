@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "errors": [
+    "src/content/posts/forgotten-realms/border-kingdoms-bowshot.mdx:88 — У первого упоминания класса укажите англоязычное название (*Artificer*)."
+  ],
+  "warnings": [],
+  "images": 1,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": [
+      {
+        "severity": "error",
+        "line": 88,
+        "excerpt": "…Беломейер — приветливый толстяк, на редкость симпатичный уродец и большой искусник (нейтрально-добрый (NG) мужчина, человек, калишит, эксперт (Exp) 6-го уров…",
+        "message": "У первого упоминания класса укажите англоязычное название (*Artificer*)."
+      }
+    ]
+  },
+  "mode": "validate"
+}
+$ node scripts/publish-translation.mjs "validate" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-ikQpOO\\publication.json"
+[ELIFECYCLE] Command failed with exit code 1.

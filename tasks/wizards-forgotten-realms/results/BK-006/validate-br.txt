@@ -1,0 +1,17 @@
+{
+  "ok": false,
+  "errors": [
+    "JSX, imports and MDX expressions require manual handling except static File downloads",
+    "JSX, imports and MDX expressions require manual handling except static File downloads",
+    "JSX, imports and MDX expressions require manual handling except static File downloads"
+  ],
+  "warnings": [],
+  "images": 1,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}
+$ node scripts/publish-translation.mjs "validate" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-p6WTg1\\publication.json"
+[ELIFECYCLE] Command failed with exit code 1.

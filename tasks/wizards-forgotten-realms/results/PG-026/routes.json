@@ -8,7 +8,7 @@
   },
   "missing": [
     "http://archive.wizards.com/dnd/images/PG0903_2.jpg",
-    "http://archive.wizards.com/dnd/images/PG0903_2.jpg"
+    "http://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg"
   ],
   "captures": [
     {
@@ -126,6 +126,14 @@
       "size": 1869
     },
     {
+      "url": "https://web.archive.org/web/20090602144555id_/http://www.wizards.com/dnd/images/PG0903_2.jpg",
+      "final": "https://web.archive.org/web/20090602144555id_/http://www.wizards.com/dnd/images/PG0903_2.jpg",
+      "status": 429,
+      "time": "2026-12-26T00:34:41.801Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
       "url": "https://www.realmshelps.net/faerun/portals/dwarven/index.shtml",
       "final": "https://www.realmshelps.net/faerun/portals/dwarven/index.shtml",
       "status": 200,
@@ -178,6 +186,14 @@
       "final": "https://web.archive.org/web/20161101195545id_/http://archive.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
       "status": 429,
       "time": "2026-12-22T07:42:05.590Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20090602142029id_/http://www.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "final": "https://web.archive.org/web/20090602142029id_/http://www.wizards.com/global/images/dnd_pg_20030924a_pic2_en.jpg",
+      "status": 429,
+      "time": "2026-12-26T00:35:33.851Z",
       "type": "text/html",
       "size": 1869
     }

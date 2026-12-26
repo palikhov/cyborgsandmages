@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx",
+  "changedFiles": [],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-of-the-moonsea",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "apply"
+}
+$ node scripts/publish-translation.mjs "apply" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-GlDJ0R\\publication.json"

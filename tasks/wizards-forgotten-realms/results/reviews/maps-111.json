@@ -1,0 +1,543 @@
+{
+  "BK-002": {
+    "art": [
+      {
+        "name": "fx0329bk_borderkingdoms_helmedhorror.jpg",
+        "mdx": "/images/border-kingdoms-adaerglast-the-land-of-mages-2.jpg",
+        "sha256": "2b750bbabf6ca3a8f9b9234af7e102cdff3cc88b33ce7e088e87c2649334e9ac",
+        "alt": [
+          "Ужасающий доспех с пылающим мечом"
+        ]
+      }
+    ]
+  },
+  "BK-003": {
+    "art": [
+      {
+        "name": "fx0405bk_borderkingdoms_roper.jpg",
+        "mdx": "/images/border-kingdoms-alamontyr-2.jpg",
+        "sha256": "158891010dfaa9ba85377f85ce63e1f075b30a98d4c835d44ca195ed93513c08",
+        "alt": [
+          "Верёвочник с длинными щупальцами"
+        ]
+      }
+    ]
+  },
+  "BK-004": {
+    "art": [
+      {
+        "name": "fx0412bk_borderkingdoms_talos.jpg",
+        "mdx": "/images/border-kingdoms-arnglar-1.jpg",
+        "sha256": "2e52117dbf9c9a94b1d7e79d5ca3cd364901b381772e6b9434a5093bc1981096",
+        "alt": [
+          "Три молнии на знаке Талоса"
+        ]
+      }
+    ]
+  },
+  "BK-005": {
+    "art": [
+      {
+        "name": "fx0419bk_borderkingdoms_lathlander.jpg",
+        "mdx": "/images/border-kingdoms-arthyn-2.jpg",
+        "sha256": "cf184816d974ec98cadad8460c6ad361b75917d25395596ee27626cd3bd63ab1",
+        "alt": [
+          "Знак Латандера с восходящим солнцем"
+        ]
+      }
+    ]
+  },
+  "BK-007": {
+    "art": [
+      {
+        "name": "fx0503bk_borderkingdoms_garagos.jpg",
+        "mdx": "/images/border-kingdoms-barony-of-great-oak-2.jpg",
+        "sha256": "ee7761b85ca69f1b4826b166b290efec62a0ddb93cd21a993dcae864b17899d4",
+        "alt": [
+          "Гарагос в окружении клинков"
+        ]
+      }
+    ]
+  },
+  "BK-025": {
+    "art": [
+      {
+        "name": "dnd_frbk_20061011a_greenrd.jpg",
+        "mdx": "/images/border-kingdoms-the-grand-duchy-of-shantal-part-3-1.jpg",
+        "sha256": "f3686ff48505ecbd6fcfb5f8e3bf427995b0265a13a1a189a161540c81194f9f",
+        "alt": [
+          "Зелёная дорога между Оэблом и Блоутаром на карте Пограничных Королевств"
+        ]
+      }
+    ]
+  },
+  "PG-010": {
+    "art": [
+      {
+        "name": "pg_black_dragon.jpg",
+        "mdx": "/images/the-dragons-claw-portals-7.jpg",
+        "sha256": "03c0b1b27b214d0a81fe6e25a58fb8ae62e114c7bbab2031e5c1765ff19811f8",
+        "alt": [
+          "Валраксаксат, чёрный дракон"
+        ]
+      }
+    ]
+  },
+  "PG-013": {
+    "art": [
+      {
+        "name": "pg_aug_veldorn.jpg",
+        "mdx": "/images/portal-master-portals-5.jpg",
+        "sha256": "c78784005ff290d2a123e10fd0a75d0a993ed88eba65b512cc63d53964108c64",
+        "alt": [
+          "Вельдорн к западу от Дурпара. В Вельдорне видны лес Аэрилпар и река Львиный Язык. На северо-востоке — Пояс Великана и край Пыльной пустыни. На побережье Золотой Воды отмечены Ассур, Ваэлан и Ормпе, южнее — горы Курна. © 2002 Wizards of the Coast, Inc."
+        ]
+      }
+    ],
+    "terms": 186,
+    "added": [
+      "Durpar",
+      "Aerilpar Forest",
+      "River Liontongue",
+      "The Giant's Belt",
+      "The Dust Desert",
+      "The Golden Water",
+      "Assur",
+      "Vaelan",
+      "Curna Mountains",
+      "Ormpé"
+    ],
+    "new": [
+      "The Dust Desert",
+      "The Golden Water",
+      "Assur",
+      "Vaelan",
+      "Curna Mountains",
+      "Ormpé"
+    ],
+    "proof": "Уточнена подпись к карте Вельдорна. Добавлены шесть названий. После независимой проверки сверен Ормпе у правой кромки с [описанием городов Дурпара](https://www.realmshelps.net/faerun/estagund/cities.shtml), залив и горы с [описанием Сияющих земель](https://www.realmshelps.net/faerun/estagund/index.shtml). Края названий пустыни, залива и гор обрезаны.",
+    "sha256": "dcedaafc0eaf377eb3107d59223a0f4df2fd0df11883e47d0d53fadd4655210f",
+    "checks": {
+      "validate": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 5,
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "validate"
+      },
+      "preview": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/portal-master-portals.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portal-master-portals",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "preview"
+      },
+      "apply": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/portal-master-portals.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portal-master-portals",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "apply"
+      },
+      "check": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/portal-master-portals.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portal-master-portals",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    }
+  },
+  "PG-021": {
+    "art": [
+      {
+        "name": "PG_200304_X.jpg",
+        "mdx": "/images/portals-in-time-2.jpg",
+        "sha256": "9eb56d49b6612ea02a03c1f04cd804ca6bca1333690b01ee079c87033ffbde7e",
+        "alt": [
+          "Гребень морской волны",
+          "Волна, вздымающаяся над морем"
+        ]
+      },
+      {
+        "name": "DnD_AprPG3.jpg",
+        "mdx": "/images/portals-in-time-3.jpg",
+        "sha256": "f5af14c226815aaaa312f93da58b19df14be04b254b46f31da46382d3e5dea2c",
+        "alt": [
+          "Триэль на дороге из Субара в Скорнубел. Южнее течёт Чионтар. На юге карты отмечены Эльтурель, Бердуск и Ириэйбор. На западе видны Мост Боарескир, Когти Тролля, Поля Мёртвых и часть Леса Острых Зубов. Севернее Триэля лежат Лес Змиев и холмы Триэлта, на востоке — лес Ричинг и Дальние холмы. © 2003 Wizards of the Coast, Inc."
+        ]
+      }
+    ],
+    "terms": 288,
+    "added": [
+      "Scornubel",
+      "Soubar",
+      "Elturel",
+      "Fields of the Dead",
+      "The Troll Claws",
+      "Boareskyr Bridge",
+      "River Chionthar",
+      "Serpent's Tail Stream",
+      "Forest of Wyrms",
+      "Trielta Hills",
+      "Hill's Edge",
+      "River Reaching",
+      "The Reaching Woods",
+      "The Wood of Sharp Teeth",
+      "Berdusk",
+      "Asbravn",
+      "Iriaebor",
+      "Far Hills",
+      "Darkhold",
+      "Corm Orp",
+      "Hluthvar",
+      "Sunset Mountains",
+      "Skull Gorge"
+    ],
+    "new": [],
+    "proof": "Уточнена подпись к карте Триэля, восстановлены названия на ней. По замечанию редактора Бердуск указан на юге карты без привязки к берегу реки. Дважды проверены положения рисунка волны.",
+    "sha256": "39ab4b2d2105fdd95c71fb7b9cc4683470b92e823e16317812e36eb7a101fb19",
+    "checks": {
+      "validate": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 4,
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "validate"
+      },
+      "preview": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/portals-in-time.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-in-time",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "preview"
+      },
+      "apply": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/portals-in-time.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-in-time",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "apply"
+      },
+      "check": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/portals-in-time.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-in-time",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    }
+  },
+  "PG-024": {
+    "art": [
+      {
+        "name": "PGJuly2003_med.jpg",
+        "mdx": "/images/portals-of-the-written-word-6.jpg",
+        "sha256": "e03b3a0a5eab3351aa2fc8c78ce78f10a2bc9ff8b92b8d4e218d221ea5deb001",
+        "alt": [
+          "Фрагменты карт с местами расположения порталов, в том числе в Шааре и Вотердипе"
+        ]
+      },
+      {
+        "name": "DnD_JulyPG_4_w9xc.jpg",
+        "mdx": "/images/portals-of-the-written-word-7.jpg",
+        "sha256": "a0c27ef7014f0ce63cbfa988e9583b989f0b24c098de2036aae7c495096ce09b",
+        "alt": [
+          "Дерево с обнажёнными корнями"
+        ]
+      }
+    ]
+  },
+  "PG-025": {
+    "art": [
+      {
+        "name": "pg_aug2003_med.jpg",
+        "mdx": "/images/portals-under-the-black-gauntlet-3.jpg",
+        "sha256": "1fe78f0f3351c3878d71817fd723acb56a4b6c848367a9311433b17a78069a6a",
+        "alt": [
+          "Воин в закрытом шлеме с огненным клинком"
+        ]
+      },
+      {
+        "name": "DnD_AugPG2_f7s.jpg",
+        "mdx": "/images/portals-under-the-black-gauntlet-4.jpg",
+        "sha256": "9d9ec4f510fab6f11d0596fd3c149c81bfc1ae6dee2a9f47ddc6f2f8e22942bd",
+        "alt": [
+          "Марилит с оружием в шести руках"
+        ]
+      },
+      {
+        "name": "DnD_AugPG3_48sa.jpg",
+        "mdx": "/images/portals-under-the-black-gauntlet-5.jpg",
+        "sha256": "a3c499e8fbed8a93ab2ec9dbd25841e4ddd2a52feff4d9c6dad096554eaabd3c",
+        "alt": [
+          "Ужасающий доспех с пылающим мечом"
+        ]
+      }
+    ]
+  },
+  "PG-026": {
+    "art": [
+      {
+        "name": "dnd_pg_20030924a_pic2_en.jpg",
+        "mdx": "/images/dwarven-portals-4.jpg",
+        "sha256": "92683c487cef3283af176789ed2d0521d69897a35660bdca4962d466778b59c8",
+        "alt": [
+          "Север Фаэруна от Побережья Мечей до Серебряных Пределов. Вдоль северной кромки карты тянется Хребет Мира, за ним виден ледник Регед. На побережье отмечены Лускан и Невервинтер, южнее — Болото Мёртвых Людей. Между Лурквудом и Высоким Лесом лежат Вечные топи, на востоке — Нетерские горы и Серые Пики. © 2003 Wizards of the Coast, Inc."
+        ]
+      },
+      {
+        "name": "PG0903_2.jpg",
+        "mdx": "/images/dwarven-portals-5.jpg",
+        "sha256": "9d71f53b2d75d98ed4c1364fd2fd427980a0356c16178d28a945e364a34e6bab",
+        "alt": [
+          "Дварф с боевым топором и щитом",
+          "Вооружённый дварф в доспехах"
+        ]
+      }
+    ],
+    "terms": 331,
+    "added": [
+      "Reghed Glacier",
+      "Spine of the World",
+      "River Mirar",
+      "The Crags",
+      "Luskan",
+      "Neverwinter",
+      "Neverwinter Wood",
+      "Lurkwood",
+      "Triboar",
+      "Yartar",
+      "Stone Bridge",
+      "Evermoors",
+      "Moonwood",
+      "Cold Wood",
+      "Silverymoon",
+      "Silver Marches",
+      "Nether Mountains",
+      "The Lost Peaks",
+      "River Rauvin",
+      "Griffon's Nest",
+      "River Surbrin",
+      "Mithral Hall",
+      "Nesmé",
+      "Citadel Felbarr",
+      "Citadel Adbar",
+      "Sundabar",
+      "Everlund",
+      "Hellgate Keep",
+      "Far Forest",
+      "Grandfather Tree",
+      "Longsaddle",
+      "Red Larch",
+      "Delimbiyr"
+    ],
+    "new": [],
+    "proof": "В исходном HTML PG0903_2.jpg — дварф во вступлении и главе II, dnd_pg_20030924a_pic2_en.jpg — карта в IV. Исправлены три пути в MDX и подписи в отчёте. Сверены участки карты с более крупной картой RT-006, включая Гнездо Грифона. Карта Вотердипа во II сохранена с указанием зеркала. Ссылка «Великие руны» на 20030716a направлена в одноимённый раздел PG-024, проверен якорь. Устаревший внешний адрес исключён при apply.",
+    "sha256": "bfc6b9a5fa254fe47407e15c29ce20dfa6324bde35f0d5e98f194dec6780e56a",
+    "checks": {
+      "validate": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 6,
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "validate"
+      },
+      "preview": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/dwarven-portals.mdx",
+        "changedFiles": [
+          "external-links.md"
+        ],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/dwarven-portals",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "preview"
+      },
+      "apply": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/dwarven-portals.mdx",
+        "changedFiles": [
+          "external-links.md"
+        ],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/dwarven-portals",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "apply"
+      },
+      "check": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/dwarven-portals.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/dwarven-portals",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    }
+  },
+  "PG-027": {
+    "art": [
+      {
+        "name": "pg_1003_delune_med.jpg",
+        "mdx": "/images/moon-portals-1.jpg",
+        "sha256": "9c04cd8a8b3d25a9ce7e886c4962e2488d91cc8b041ad6f0b8d9958b42e22324",
+        "alt": [
+          "Знак Селунэ, два глаза в окружении семи звёзд"
+        ]
+      }
+    ]
+  },
+  "PG-028": {
+    "art": [
+      {
+        "name": "DnD_NovPG1.jpg",
+        "mdx": "/images/portals-of-the-harvest-gods-1.jpg",
+        "sha256": "b0347d755786ac4b552f13cbeb267a7f916909ac7492302edd269c460f43f287",
+        "alt": [
+          "Роза и колосья на знаке Чонти",
+          "Священный символ Чонти"
+        ]
+      },
+      {
+        "name": "DnD_NovPG2.jpg",
+        "mdx": "/images/portals-of-the-harvest-gods-2.jpg",
+        "sha256": "40883fa7cc378837a004e1d122ff81070819a2bfb601e89d5b7500e9d92aa5a4",
+        "alt": [
+          "Полурослики с орудиями жатвы"
+        ]
+      },
+      {
+        "name": "DnD_NovPG3.jpg",
+        "mdx": "/images/portals-of-the-harvest-gods-3.jpg",
+        "sha256": "b3f871e0c9153c88a067b18a5ef1d94852f6fa199b08de6940cc7786759aea72",
+        "alt": [
+          "Меч с окровавленным клинком"
+        ]
+      },
+      {
+        "name": "DnD_NovPG4.jpg",
+        "mdx": "/images/portals-of-the-harvest-gods-4.jpg",
+        "sha256": "74550a525dc601f3e1266f5ac09546f117b30788156d50fd629adb33ecbfcf9a",
+        "alt": [
+          "Диск с двумя знаками между изогнутыми рогами"
+        ]
+      }
+    ]
+  },
+  "PG-030": {
+    "art": [
+      {
+        "name": "pg_010704_med_hx021.jpg",
+        "mdx": "/images/portals-of-the-moonstars-5.jpg",
+        "sha256": "2e8cbcf222ab4311f7c127d2c7eccd17d975262c5e94e2e007468fc8770c6e82",
+        "alt": [
+          "Воин в рогатом шлеме с боевым топором"
+        ]
+      },
+      {
+        "name": "pg_04_1_h92s1.jpg",
+        "mdx": "/images/portals-of-the-moonstars-6.jpg",
+        "sha256": "0eed27aa4000dfe73d1ad917f9e12c867d3b0276d67c693c686785ad2ee51028",
+        "alt": [
+          "Воин с топором и щитом"
+        ]
+      },
+      {
+        "name": "pg_04_3_dnv032.jpg",
+        "mdx": "/images/portals-of-the-moonstars-7.jpg",
+        "sha256": "402ec5a465a5984fb8b207fda6dbb160b7f5e953a9f048fae385938a4b127c43",
+        "alt": [
+          "Чешуйчатое существо обвилось вокруг скалы у воды"
+        ]
+      }
+    ]
+  }
+}

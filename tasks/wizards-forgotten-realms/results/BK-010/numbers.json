@@ -1,0 +1,386 @@
+{
+  "enNumbers": [
+    "05",
+    "24",
+    "2006",
+    "14",
+    "5",
+    "8",
+    "9",
+    "12",
+    "15"
+  ],
+  "ruNumbers": [
+    "24",
+    "2006",
+    "14",
+    "5",
+    "14",
+    "5",
+    "8",
+    "9",
+    "12",
+    "15"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0524bk_borderkingdoms_blackalblade.jpg",
+      "width": "300",
+      "height": "223",
+      "alt": null,
+      "before": "Small city",
+      "after": "Blackalblade",
+      "file": "originals/wizards-forgotten-realms/BK/fx0524bk_borderkingdo#3D63F.jpg",
+      "sha256": "c54715e5b9b6c96f78f97a01e08495b642b6f8621b6d46e52614d1e709d424bd",
+      "bytes": 28582,
+      "path": "/images/border-kingdoms-blackalblade-1.jpg",
+      "label": "Блэкалблейд на южной границе Ондима. На северо-западе у моря стоит Тур, на северо-востоке — Тэрмболд. К югу лежат баронство Великого Дуба и Оэбл.",
+      "actual": [
+        300,
+        223
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Blackalblade",
+    "Blackalblade",
+    "View of the City",
+    "Drauda",
+    "The City Founder",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Блэкалблейд",
+    "Каким видят город",
+    "Драуда",
+    "Основатель города",
+    "Об авторе"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/blackalblade.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/blackalblade.shtml",
+    "status": 200,
+    "time": "2026-12-26T07:00:43.904Z",
+    "type": "text/html",
+    "size": 12261,
+    "sha256": "172a952c4731ce676d6439ac276547de25ad0b52b6f59716aeaced4811c3bb56",
+    "comparison": [
+      {
+        "source": 3,
+        "mirror": 3,
+        "diff": []
+      },
+      {
+        "source": 4,
+        "mirror": 4,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "mirror": 5,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "mirror": 6,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "mirror": 7,
+        "diff": []
+      },
+      {
+        "source": 8,
+        "mirror": 8,
+        "diff": []
+      },
+      {
+        "source": 9,
+        "mirror": 9,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 10,
+        "mirror": 10,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 11,
+        "mirror": 11,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 12,
+        "mirror": 12,
+        "diff": []
+      },
+      {
+        "source": 13,
+        "mirror": 13,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 14,
+        "mirror": 14,
+        "diff": []
+      },
+      {
+        "source": 15,
+        "mirror": 15,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 16,
+        "mirror": 16,
+        "diff": []
+      },
+      {
+        "source": 17,
+        "mirror": 17,
+        "diff": []
+      },
+      {
+        "source": 18,
+        "mirror": 18,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      }
+    ]
+  },
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "classes": [
+    [
+      "NG",
+      "male",
+      "Mulan",
+      "Wiz14/Thaum5"
+    ],
+    [
+      "LN",
+      "male",
+      "Illuskan",
+      "Exp8"
+    ],
+    [
+      "NE",
+      "female",
+      "Calishite",
+      "Exp9"
+    ],
+    [
+      "CN",
+      "male",
+      "Rashemi",
+      "Exp12"
+    ],
+    [
+      "LN",
+      "male",
+      "Calishite",
+      "Ftr15"
+    ]
+  ],
+  "government": {
+    "council": 8,
+    "rivals": 3,
+    "watchMoreThan": 70,
+    "patrolSize": 5,
+    "founderAge": 126
+  },
+  "caption": [
+    "Thur",
+    "Taermbold",
+    "Ondeeme",
+    "The Barony of Great Oak",
+    "Oeble",
+    "Middle Mukshar",
+    "Nether Mukshar",
+    "Sorndorn",
+    "The Grand Duchy of Shantal",
+    "Blackalblade"
+  ],
+  "ratings": [
+    {
+      "en": "Naraxalan's",
+      "ru": "«У Нараксалана»",
+      "quality": "Excellent/Expensive",
+      "translated": "превосходное качество, высокие цены",
+      "street": "Gardlaer Street"
+    },
+    {
+      "en": "The Old Knight",
+      "ru": "«Старого рыцаря»",
+      "quality": "Excellent/Expensive",
+      "translated": "превосходное качество, высокие цены",
+      "street": "Reldruth Street"
+    },
+    {
+      "en": "Orlisk's Orb",
+      "ru": "«Шар Орлиска»",
+      "quality": "Excellent/Expensive",
+      "translated": "превосходное качество, высокие цены",
+      "street": "The Street of Stallions"
+    },
+    {
+      "en": "The Sunset Cloak",
+      "ru": "«Плащ заката»",
+      "quality": "Excellent/Expensive",
+      "translated": "превосходное качество, высокие цены",
+      "street": "Darcandle Street"
+    },
+    {
+      "en": "Droum's Beard",
+      "ru": "«Бороды Друма»",
+      "quality": "Poor/Cheap",
+      "translated": "плохое качество, низкие цены",
+      "street": "Turnwall Lane"
+    },
+    {
+      "en": "The Laughing Nazir",
+      "ru": "«Смеющегося Назира»",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены",
+      "street": "Glaudra Lane"
+    },
+    {
+      "en": "Skaeling's Scorpion",
+      "ru": "«Скорпион Скэйлинга»",
+      "quality": "Poor/Expensive",
+      "translated": "плохое качество, высокие цены",
+      "street": "Sarkskull Lane"
+    },
+    {
+      "en": "The Burning Mask",
+      "ru": "«Горящая маска»",
+      "quality": "Fair/Moderate",
+      "translated": "сносное качество, умеренные цены",
+      "street": "Dragonfang Street"
+    }
+  ]
+}

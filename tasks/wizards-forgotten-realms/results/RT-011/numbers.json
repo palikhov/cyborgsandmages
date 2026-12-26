@@ -1,0 +1,132 @@
+{
+  "enNumbers": [
+    "6",
+    "1368",
+    "14",
+    "10",
+    "000"
+  ],
+  "ruNumbers": [
+    "6",
+    "1368",
+    "14",
+    "10",
+    "000",
+    "2001"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF",
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_may_vilhon.jpg",
+      "width": "500",
+      "height": "483",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "b001181e334a721a30a7bb85b2e3588368a01d9373c559f798dc4bb334955eb2",
+      "source": "WAF",
+      "bytes": 111740,
+      "path": "/images/more-of-the-vilhon-reach-2.jpg",
+      "label": "Вилхонский Предел. У подножия гор Орсраун стоит Хлондет. К северу от залива лежит Турмиш, к югу — Чондат и Сеспеч.",
+      "actual": [
+        500,
+        483
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Forgotten Realms",
+    "Vilhon Reach Locations",
+    "Deepwing Mountains:",
+    "Hlondeth:",
+    "Nimpeth:",
+    "Wet River:",
+    "Sespech Locations",
+    "Elbulder:",
+    "Turmish Locations",
+    "Alaghôn:",
+    "Gildenglade:",
+    "Morningstar Hollows:",
+    "Orbrekh:",
+    "Xorhun (Small City, 10,000):",
+    "More Turmish Life and Society",
+    "Plots and Rumors",
+    "Escaped Bandits:",
+    "Night Prey:",
+    "Supper Surprise",
+    "Chondath's Ruler:",
+    "Sespech's Danger:"
+  ],
+  "rubrics": [
+    "Хребет Глубинного Крыла.",
+    "Хлондет.",
+    "Нимпет.",
+    "Сырая река.",
+    "Элбулдер.",
+    "Алагон.",
+    "Гильденглейд.",
+    "Лощины Утренней Звезды.",
+    "Орбрех.",
+    "Ксорхун (небольшой город, 10 000 жителей).",
+    "Беглые разбойники.",
+    "Ночная добыча.",
+    "Сюрприз к ужину.",
+    "Правитель Чондата.",
+    "Угроза Сеспечу."
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/vilhon_reach.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/vilhon_reach.shtml",
+    "status": 200,
+    "time": "2026-12-26T03:39:30.675Z",
+    "type": "text/html",
+    "size": 12367,
+    "sha256": "0e29143ceb75260a1cc9e31dd6ca2478c5c0827c8c9527295110008c86134d4c",
+    "matches": 20
+  },
+  "referenceMap": {
+    "url": "https://greendnd.wordpress.com/wp-content/uploads/2009/12/campaign-entrance.pdf",
+    "final": "https://greendnd.wordpress.com/wp-content/uploads/2009/12/campaign-entrance.pdf",
+    "status": 200,
+    "time": "2026-12-26T03:35:02.692Z",
+    "type": "application/pdf",
+    "size": 1652346,
+    "sha256": "ddc199727b51aae9fe17126387424e995135ea6636506e473f2f644c0cb3dac8",
+    "page": 4
+  },
+  "values": {
+    "LE male pureblood yuan-ti Sor6": "законопослушно-злой, *LE*, мужчина, чистокровный юань-ти (*pureblood yuan-ti*), чародей (*Sor*) 6",
+    "NE male human Wiz14": "нейтрально-злой, *NE*, мужчина, человек, волшебник (*Wiz*) 14",
+    "1368 DR": "1368 году ЛД",
+    "about three dozen": "около трёх дюжин",
+    "Small City, 10,000": "небольшой город, 10 000 жителей",
+    "two to three times": "в два-три раза",
+    "five years": "пять лет",
+    "one dot": "Одна точка",
+    "they can write": "две — писать",
+    "they can use magic": "три — пользоваться магией",
+    "put to death": "казнят",
+    "over two dozen": "более чем двух дюжин",
+    "two-pronged strike": "удар с двух сторон",
+    "a reconnaissance in force": "разведкой боем"
+  }
+}

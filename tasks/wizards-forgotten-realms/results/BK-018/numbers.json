@@ -1,0 +1,149 @@
+{
+  "enNumbers": [
+    "07",
+    "19",
+    "2006",
+    "1",
+    "6",
+    "1",
+    "6",
+    "2",
+    "5"
+  ],
+  "ruNumbers": [
+    "19",
+    "2006",
+    "100",
+    "1",
+    "6",
+    "1",
+    "6",
+    "2",
+    "5"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/borderkingdoms_Duskwood.jpg",
+      "width": null,
+      "height": null,
+      "alt": null,
+      "before": "Few folk dare to venture far into the Duskwood's thick tangles of moss",
+      "after": "Deepest and least tamed of the Border Kingdoms forests, the Duskwood f",
+      "file": "originals/wizards-forgotten-realms/BK/borderkingdoms_Duskwood.jpg",
+      "sha256": "3853fb8af48a252f6659c37191826fa403ea19388eb624b72491c6a5e6753f0c",
+      "bytes": 41348,
+      "path": "/images/border-kingdoms-duskwood-1.jpg",
+      "label": "Пограничные Королевства. Красным отмечен Сумрачный лес на востоке Пограничья. На врезке вдоль южной опушки идёт Долгая тропа.",
+      "actual": [
+        325,
+        229
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Duskwood",
+    "The Vauntagar",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Вонтагар",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "borderkingdoms_Duskwood.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/borderkingdoms_Duskwood.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "3853fb8af48a252f6659c37191826fa403ea19388eb624b72491c6a5e6753f0c"
+  },
+  "caption": [
+    "Border Kingdoms",
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "Shaar",
+    "The Duskwood",
+    "The Long Trail",
+    "West Dusking River",
+    "Xammandas Stream",
+    "Stormwind River",
+    "Zarcel’s Run",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles"
+  ],
+  "inset": {
+    "fragments": [
+      "West Dusking River",
+      "Xammandas Stream",
+      "Stormwind River",
+      "Zarcel’s Run"
+    ],
+    "reference": "BK-001"
+  },
+  "chargeTable": {
+    "interval": 10,
+    "partial": true,
+    "interrupt": false,
+    "die": "1d6",
+    "gain": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      10
+    ],
+    "expel": "only over capacity, end of interval",
+    "rechargeBan": "that particular pool"
+  },
+  "cycle": {
+    "maximum": 12,
+    "typical": [
+      6,
+      9
+    ],
+    "active": 1,
+    "switch": [
+      "slain",
+      "sorely wounded",
+      "desires to escape"
+    ],
+    "healing": "only wounded others, evenly",
+    "death": "shuffle"
+  },
+  "creatures": [
+    "gorgon",
+    "displacer beast",
+    "sinister bat",
+    "wemic",
+    "chimera",
+    "stinger",
+    "leopard",
+    "ogre",
+    "grell"
+  ],
+  "emphasis": [
+    "By Ed Greenwood",
+    "spellward of arcane might",
+    "DMG II",
+    "Dusk Pool Effects",
+    "geas"
+  ]
+}

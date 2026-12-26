@@ -1,0 +1,404 @@
+{
+  "PG-026": {
+    "title": "Опасные врата. Дварфийские порталы",
+    "date": "2003-09-03",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030903x",
+    "snapshot": "74b0eef95cb71009f95668d6aa43859cc353fc13efdef9c67c2db95758b0f04e",
+    "images": [
+      {
+        "alt": "Дварф с боевым топором и щитом",
+        "path": "/images/dwarven-portals-5.jpg",
+        "sha256": "9d71f53b2d75d98ed4c1364fd2fd427980a0356c16178d28a945e364a34e6bab"
+      },
+      {
+        "alt": "Портал в Серых Пиках к северо-востоку от Ллорка. На западе Высокий Лес и Лаудуотер, на юго-западе озеро Высокой Звезды, на северо-востоке Павшие земли, на востоке Одинокая пустошь и Холмы Серого Плаща. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/dwarven-portals-1.jpg",
+        "sha256": "97fa182a023b587990815b4d1452c4e00fafb42e799d90b06f8156b91982f8fd"
+      },
+      {
+        "alt": "Вотердип на Побережье Мечей. К северо-востоку — река Дессарин и Золотые Поля, к востоку — лес Ардип. Вверху видны фрагменты названий Болота Мёртвых Людей, Гор Мечей и Криптгарденского леса. Карта из версии Realms Helps. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/dwarven-portals-3.jpg",
+        "sha256": "9f76ed207569d8da493221e53d177da1b8924ed1632c1bb0ef4c4e02d4af0e64"
+      },
+      {
+        "alt": "Вооружённый дварф в доспехах",
+        "path": "/images/dwarven-portals-5.jpg",
+        "sha256": "9d71f53b2d75d98ed4c1364fd2fd427980a0356c16178d28a945e364a34e6bab"
+      },
+      {
+        "alt": "Две отметки «Портал». Одна к востоку от Хардкасла, у подножия гор Утангол, другая в Великом Разломе, к западу от озера Разлома. На востоке лес Разлома и Делзиммер, южнее Разлома — Кхолтар и Земное Сердце. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/dwarven-portals-2.jpg",
+        "sha256": "fd366c87ae27fa956bcce5546feac36026f9d2102c2dd9e347b2f8b50b5c708a"
+      },
+      {
+        "alt": "Север Фаэруна от Побережья Мечей до Серебряных Пределов. Вдоль северной кромки карты тянется Хребет Мира, за ним виден ледник Регед. На побережье отмечены Лускан и Невервинтер, южнее — Болото Мёртвых Людей. Между Лурквудом и Высоким Лесом лежат Вечные топи, на востоке — Нетерские горы и Серые Пики. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/dwarven-portals-4.jpg",
+        "sha256": "92683c487cef3283af176789ed2d0521d69897a35660bdca4962d466778b59c8"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/portals-of-the-written-word#великие-руны"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/dwarven-portals.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/dwarven-portals",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    },
+    "map111": "В исходном HTML PG0903_2.jpg — дварф во вступлении и главе II, dnd_pg_20030924a_pic2_en.jpg — карта в IV. Исправлены три пути в MDX и подписи в отчёте. Сверены участки карты с более крупной картой RT-006, включая Гнездо Грифона. Карта Вотердипа во II сохранена с указанием зеркала. Ссылка «Великие руны» на 20030716a направлена в одноимённый раздел PG-024, проверен якорь. Устаревший внешний адрес исключён при apply."
+  },
+  "PG-027": {
+    "title": "Опасные врата. Лунные порталы",
+    "date": "2003-10-01",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20031001x",
+    "snapshot": "33e835a3a770af5a7caf0b45fa30e5a1a59b2636fe5e488ef5d8771b73c80d88",
+    "images": [
+      {
+        "alt": "Знак Селунэ, два глаза в окружении семи звёзд",
+        "path": "/images/moon-portals-1.jpg",
+        "sha256": "9c04cd8a8b3d25a9ce7e886c4962e2488d91cc8b041ad6f0b8d9958b42e22324"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/moon-portals.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/moon-portals",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "PG-028": {
+    "title": "Опасные врата. Порталы богов урожая",
+    "date": "2003-11-05",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20031105x",
+    "snapshot": "ea0cb5ba44a7b5bf46193b498d149055cb3eab97fadbab5fd06e38041ccb388e",
+    "images": [
+      {
+        "alt": "Роза и колосья на знаке Чонти",
+        "path": "/images/portals-of-the-harvest-gods-1.jpg",
+        "sha256": "b0347d755786ac4b552f13cbeb267a7f916909ac7492302edd269c460f43f287"
+      },
+      {
+        "alt": "Священный символ Чонти",
+        "path": "/images/portals-of-the-harvest-gods-1.jpg",
+        "sha256": "b0347d755786ac4b552f13cbeb267a7f916909ac7492302edd269c460f43f287"
+      },
+      {
+        "alt": "Полурослики с орудиями жатвы",
+        "path": "/images/portals-of-the-harvest-gods-2.jpg",
+        "sha256": "40883fa7cc378837a004e1d122ff81070819a2bfb601e89d5b7500e9d92aa5a4"
+      },
+      {
+        "alt": "Меч с окровавленным клинком",
+        "path": "/images/portals-of-the-harvest-gods-3.jpg",
+        "sha256": "b3f871e0c9153c88a067b18a5ef1d94852f6fa199b08de6940cc7786759aea72"
+      },
+      {
+        "alt": "Диск с двумя знаками между изогнутыми рогами",
+        "path": "/images/portals-of-the-harvest-gods-4.jpg",
+        "sha256": "74550a525dc601f3e1266f5ac09546f117b30788156d50fd629adb33ecbfcf9a"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/portals-of-anauroch"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/portals-of-the-harvest-gods.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-of-the-harvest-gods",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "PG-030": {
+    "title": "Опасные врата. Порталы Лунных Звёзд",
+    "date": "2004-01-14",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20040107x",
+    "snapshot": "dd0d752b9833abddcd4bd5a3413f1244b597b5a19caf56b5eb6100f044b19a66",
+    "images": [
+      {
+        "alt": "Воин в рогатом шлеме с боевым топором",
+        "path": "/images/portals-of-the-moonstars-5.jpg",
+        "sha256": "2e8cbcf222ab4311f7c127d2c7eccd17d975262c5e94e2e007468fc8770c6e82"
+      },
+      {
+        "alt": "Мулмастер на восточном берегу Лунного моря. © 2004 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-moonstars-1.jpg",
+        "sha256": "a9d1ca9d6f3d99f976a3f1ef243e304758d5e6bdc30735ebf1a1fe09633db949"
+      },
+      {
+        "alt": "Воин с топором и щитом",
+        "path": "/images/portals-of-the-moonstars-6.jpg",
+        "sha256": "0eed27aa4000dfe73d1ad917f9e12c867d3b0276d67c693c686785ad2ee51028"
+      },
+      {
+        "alt": "Лускан и Невервинтер на побережье. © 2004 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-moonstars-2.jpg",
+        "sha256": "c73d10b6df303e60ed1966e0c9d80842bdcc8ea520368145854868d2c0c80ee8"
+      },
+      {
+        "alt": "Анхапур в устье реки Торнвош на северном берегу Озера Пара. © 2004 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-moonstars-3.jpg",
+        "sha256": "79ed8ca26010a48ee6fcbd443e7dce63d9d90bff996a8233b65419330453af4d"
+      },
+      {
+        "alt": "Чешуйчатое существо обвилось вокруг скалы у воды",
+        "path": "/images/portals-of-the-moonstars-7.jpg",
+        "sha256": "402ec5a465a5984fb8b207fda6dbb160b7f5e953a9f048fae385938a4b127c43"
+      },
+      {
+        "alt": "Вотердип близ устья реки Дессарин. © 2004 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-moonstars-4.jpg",
+        "sha256": "5c75c12ec2622268faadd230d7855f6a392bcb81b322e7df9b6a6366ae7ca375"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/portals-of-the-moonstars.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-of-the-moonstars",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-002": {
+    "title": "Пограничные Королевства. Адаэргласт, Земля Магов",
+    "date": "2006-03-29",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a",
+    "snapshot": "028aecdafdf1c2ad8ae2ed02839fa6450e5022ee9072f0da863cb2cf6120fb32",
+    "images": [
+      {
+        "alt": "Земля Магов на западном побережье Пограничных Королевств. Миринджар отмечен у восточной границы владения. К юго-западу от него, за границей, на берегу стоит Яллаш.",
+        "path": "/images/border-kingdoms-adaerglast-the-land-of-mages-1.jpg",
+        "sha256": "61ccafc2e8e762b4a1980ffd14cc91fc5546ae07852f00639279fe2727421c99"
+      },
+      {
+        "alt": "Ужасающий доспех с пылающим мечом",
+        "path": "/images/border-kingdoms-adaerglast-the-land-of-mages-2.jpg",
+        "sha256": "2b750bbabf6ca3a8f9b9234af7e102cdff3cc88b33ce7e088e87c2649334e9ac"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-adaerglast-the-land-of-mages.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-adaerglast-the-land-of-mages",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-003": {
+    "title": "Пограничные Королевства. Аламонтир",
+    "date": "2006-04-05",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a",
+    "snapshot": "dc850b25478053aa5c51e31ace826aab378bee3bc059e8880843b3305cb529ae",
+    "images": [
+      {
+        "alt": "Аламонтир у холмов Щитоносиц, между Озером Пара и Сумрачным лесом. К западу вдоль берега тянется Владение Дымящейся Звезды.",
+        "path": "/images/border-kingdoms-alamontyr-1.jpg",
+        "sha256": "5f2b45f8c88e11477e147c8820e2f02b68f66cf05939e58d4041ffbacd87c253"
+      },
+      {
+        "alt": "Верёвочник с длинными щупальцами",
+        "path": "/images/border-kingdoms-alamontyr-2.jpg",
+        "sha256": "158891010dfaa9ba85377f85ce63e1f075b30a98d4c835d44ca195ed93513c08"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-alamontyr.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-alamontyr",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-004": {
+    "title": "Пограничные Королевства. Арнглар",
+    "date": "2006-04-12",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+    "snapshot": "0e0bd380cec9f073500fabca22bf27cd9ee547796cd390a2dab0fd77dfefe97f",
+    "images": [
+      {
+        "alt": "Три молнии на знаке Талоса",
+        "path": "/images/border-kingdoms-arnglar-1.jpg",
+        "sha256": "2e52117dbf9c9a94b1d7e79d5ca3cd364901b381772e6b9434a5093bc1981096"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-arnglar.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-arnglar",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-005": {
+    "title": "Пограничные Королевства. Артин",
+    "date": "2006-04-19",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060419a",
+    "snapshot": "e4c75ddcf3a43989e8a993ac819e9f32ef3ee763b6ca85834f86819f0c84761f",
+    "images": [
+      {
+        "alt": "Пограничные Королевства. Артин на берегу Озера Пара между Темасултером и Вэрндом. Роза ветров указывает на север.",
+        "path": "/images/border-kingdoms-arthyn-1.jpg",
+        "sha256": "6f9586bc5baeadb4f0919f3c8b6c7d86e99cd33243af4b6eeb708dfce1407dbf"
+      },
+      {
+        "alt": "Знак Латандера с восходящим солнцем",
+        "path": "/images/border-kingdoms-arthyn-2.jpg",
+        "sha256": "cf184816d974ec98cadad8460c6ad361b75917d25395596ee27626cd3bd63ab1"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-arthyn.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-arthyn",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-007": {
+    "title": "Пограничные Королевства. Баронство Великого Дуба",
+    "date": "2006-05-03",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a",
+    "snapshot": "e251bc7ea8b892c42c30df3662147f069ac0f469c032665a703d506ebb878b97",
+    "images": [
+      {
+        "alt": "Баронство Великого Дуба на северном берегу Скелптара. У его границ видны Блэкалблейд, Оэбл и Сорндорн. За рекой проходит Зелёная дорога.",
+        "path": "/images/border-kingdoms-barony-of-great-oak-1.jpg",
+        "sha256": "f6927ffb2c6c8649d1f615b14f643a5c50791acb8f6f2ccd5742561bba28e8e3"
+      },
+      {
+        "alt": "Гарагос в окружении клинков",
+        "path": "/images/border-kingdoms-barony-of-great-oak-2.jpg",
+        "sha256": "ee7761b85ca69f1b4826b166b290efec62a0ddb93cd21a993dcae864b17899d4"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-barony-of-great-oak.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-barony-of-great-oak",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-025": {
+    "title": "Пограничные Королевства. Великое герцогство Шантал, часть 3",
+    "date": "2006-10-11",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061011a",
+    "snapshot": "4fc1fd0f2267defe3ad7dd3127cb9d14cedabd9300cd4098a5bed7337b89557c",
+    "images": [
+      {
+        "alt": "Зелёная дорога между Оэблом и Блоутаром на карте Пограничных Королевств",
+        "path": "/images/border-kingdoms-the-grand-duchy-of-shantal-part-3-1.jpg",
+        "sha256": "f3686ff48505ecbd6fcfb5f8e3bf427995b0265a13a1a189a161540c81194f9f"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/border-kingdoms-bowshot"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-the-grand-duchy-of-shantal-part-3.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-the-grand-duchy-of-shantal-part-3",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  }
+}

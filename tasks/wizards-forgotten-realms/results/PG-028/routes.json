@@ -1,0 +1,294 @@
+{
+  "missing": [
+    "http://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+    "http://archive.wizards.com/dnd/images/DnD_NovPG4.jpg"
+  ],
+  "captures": [
+    {
+      "url": "archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101194635/http://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+          "timestamp": "20161101194635"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/DnD_NovPG1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602141839/http://www.wizards.com/dnd/images/DnD_NovPG1.jpg",
+          "timestamp": "20090602141839"
+        }
+      },
+      "timestamp": "20031105"
+    },
+    {
+      "url": "archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101200123/http://archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+          "timestamp": "20161101200123"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/DnD_NovPG2.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602142334/http://www.wizards.com/dnd/images/DnD_NovPG2.jpg",
+          "timestamp": "20090602142334"
+        }
+      },
+      "timestamp": "20031105"
+    },
+    {
+      "url": "archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101193151/http://archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+          "timestamp": "20161101193151"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/DnD_NovPG3.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602143912/http://www.wizards.com/dnd/images/DnD_NovPG3.jpg",
+          "timestamp": "20090602143912"
+        }
+      },
+      "timestamp": "20031105"
+    },
+    {
+      "url": "archive.wizards.com/dnd/images/DnD_NovPG4.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101195811/http://archive.wizards.com/dnd/images/DnD_NovPG4.jpg",
+          "timestamp": "20161101195811"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/DnD_NovPG4.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602144639/http://www.wizards.com/dnd/images/DnD_NovPG4.jpg",
+          "timestamp": "20090602144639"
+        }
+      },
+      "timestamp": "20031105"
+    }
+  ],
+  "actual": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+      "final": "https://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:00:59.192Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+      "final": "https://archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:01:01.677Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+      "final": "https://archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:01:06.108Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/DnD_NovPG4.jpg",
+      "final": "https://archive.wizards.com/dnd/images/DnD_NovPG4.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:01:08.837Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG1.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG1.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:00:58.508Z",
+      "type": "application/json",
+      "size": 290
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG1.jpg&timestamp=20031105",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG1.jpg&timestamp=20031105",
+      "status": 200,
+      "time": "2026-12-26T01:00:59.836Z",
+      "type": "application/json",
+      "size": 282
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG2.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG2.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:01:01.058Z",
+      "type": "application/json",
+      "size": 290
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG2.jpg&timestamp=20031105",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG2.jpg&timestamp=20031105",
+      "status": 200,
+      "time": "2026-12-26T01:01:04.064Z",
+      "type": "application/json",
+      "size": 282
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG3.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG3.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:01:05.485Z",
+      "type": "application/json",
+      "size": 290
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG3.jpg&timestamp=20031105",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG3.jpg&timestamp=20031105",
+      "status": 200,
+      "time": "2026-12-26T01:01:06.571Z",
+      "type": "application/json",
+      "size": 282
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG4.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG4.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:01:08.460Z",
+      "type": "application/json",
+      "size": 290
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG4.jpg&timestamp=20031105",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2FDnD_NovPG4.jpg&timestamp=20031105",
+      "status": 200,
+      "time": "2026-12-26T01:01:09.258Z",
+      "type": "application/json",
+      "size": 282
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/harvestgods/pix/",
+      "final": "https://www.realmshelps.net/faerun/portals/harvestgods/pix/",
+      "status": 404,
+      "time": "2026-12-26T01:00:33.975Z",
+      "type": "text/html",
+      "size": 1072
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/harvestgods/index.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/harvestgods/index.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:00:33.465Z",
+      "type": "text/html",
+      "size": 5820
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/harvestgods/plenty.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/harvestgods/plenty.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:00:44.250Z",
+      "type": "text/html",
+      "size": 10416
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/harvestgods/gathering.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/harvestgods/gathering.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:00:44.853Z",
+      "type": "text/html",
+      "size": 10776
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/harvestgods/blood.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/harvestgods/blood.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:00:45.441Z",
+      "type": "text/html",
+      "size": 10437
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/harvestgods/greenhouse.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/harvestgods/greenhouse.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:00:46.046Z",
+      "type": "text/html",
+      "size": 9643
+    },
+    {
+      "url": "https://web.archive.org/web/20161101194635id_/http://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+      "final": "https://web.archive.org/web/20161101194635id_/http://archive.wizards.com/dnd/images/DnD_NovPG1.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:03:28.509Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20161101200123id_/http://archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+      "final": "https://web.archive.org/web/20161101200123id_/http://archive.wizards.com/dnd/images/DnD_NovPG2.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:06:23.427Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20161101193151id_/http://archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+      "final": "https://web.archive.org/web/20161101193151id_/http://archive.wizards.com/dnd/images/DnD_NovPG3.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:01:21.729Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20161101195811id_/http://archive.wizards.com/dnd/images/DnD_NovPG4.jpg",
+      "final": "https://web.archive.org/web/20161101195811id_/http://archive.wizards.com/dnd/images/DnD_NovPG4.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:08:04.978Z",
+      "type": "text/html",
+      "size": 1869
+    }
+  ],
+  "dates": "Вводная и четыре главы по оглавлению, ссылкам для печати и ES-reference.html. Вводная подтверждена Gateways-Moon.html и Gateways-Bandit.html.",
+  "related": {
+    "id": "PG-023",
+    "original": "http://archive.wizards.com/default.asp?x=dnd/pg/20030611a",
+    "article": "src\\content\\posts\\forgotten-realms\\portals-of-anauroch.mdx",
+    "internal": "/posts/forgotten-realms/portals-of-anauroch#похищение-портала",
+    "part": 2,
+    "sha256": "b916d5c677ad451d0c8a5a712bbdd0cd2fe409fcd2d7630ebaf27051744706ee"
+  }
+}

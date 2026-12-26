@@ -88,12 +88,13 @@ const { latest: posts } = await getPostCatalog();
 		<h2 class="mb-4 text-center font-bold uppercase text-brand-heading">Наши друзья</h2>
 		<ul class="list-disc">
 			{
-				SITE_FRIENDS.flatMap((friend) => (
+				SITE_FRIENDS.map((friend) => (
 					<li class="flex items-center py-1 hover:text-brand-wave hover:underline">
-						<img
-							src={friend.favicon}
-							class="mr-2 h-6 w-6"
-						/>
+						{friend.iconClass ? (
+							<span aria-hidden="true" class:list={["mr-2 h-6 w-6", friend.iconClass]} />
+						) : (
+							<img src={friend.favicon} alt="" class="mr-2 h-6 w-6" />
+						)}
 						<a
 							href={friend.href}
 							target="_blank">

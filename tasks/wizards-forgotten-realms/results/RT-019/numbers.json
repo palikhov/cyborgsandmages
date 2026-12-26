@@ -1,0 +1,163 @@
+{
+  "enNumbers": [
+    "2",
+    "1",
+    "4",
+    "1"
+  ],
+  "ruNumbers": [
+    "2",
+    "1",
+    "4",
+    "1",
+    "2002"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF RT-015, RT-016",
+      "confirmed": [
+        "RT-015",
+        "RT-016"
+      ],
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_silvermarches_med.jpg",
+      "width": "498",
+      "height": "414",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "a8e889352588915e5b9cc66f4d9c021a03c7f5309b45f2b3969abcf05e091a8e",
+      "source": "https://realmshelps.net/faerun/lore/rand/pix/rt_silvermarches_med.jpg",
+      "download": {
+        "url": "https://realmshelps.net/faerun/lore/rand/pix/rt_silvermarches_med.jpg",
+        "final": "https://realmshelps.net/faerun/lore/rand/pix/rt_silvermarches_med.jpg",
+        "status": 200,
+        "time": "2026-12-26T05:04:55.760Z",
+        "type": "image/jpeg",
+        "size": 81603
+      },
+      "bytes": 81603,
+      "path": "/images/organizations-of-the-silver-marches-1.jpg",
+      "label": "Серебряные Пределы и Высокий Лес. На Раувине стоят Сильверимун и Эверлунд. К северу от Сильверимуна лежит Лунный Лес.",
+      "actual": [
+        498,
+        414
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/catalog/product.asp?88567"
+  ],
+  "links": [
+    "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+  ],
+  "sections": [
+    "Patrols of the Argent Legion",
+    "Druids of the Silver Marches",
+    "More on the Red Tiger Tribe",
+    "Black Lion",
+    "Black Raven",
+    "Gray Wolf",
+    "Red Tiger",
+    "Sky Pony"
+  ],
+  "rubrics": [],
+  "catalogProof": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  },
+  "mapCopyright": "© 2002 Wizards of the Coast, Inc.",
+  "referenceMap": {
+    "url": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "final": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "status": 200,
+    "time": "2026-12-26T03:55:09.766Z",
+    "type": "image/jpeg",
+    "size": 2506860,
+    "sha256": "c40acdfb12d66f940f2a39816c50b1a6f57cf2e97fa92dd401413820b9bf1600",
+    "dimensions": [
+      4763,
+      3185
+    ],
+    "areas": [
+      [
+        570,
+        48,
+        895,
+        800
+      ],
+      [
+        960,
+        0,
+        625,
+        480
+      ]
+    ]
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/silverorg.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/silverorg.shtml",
+    "status": 200,
+    "time": "2026-12-26T05:04:38.369Z",
+    "type": "text/html",
+    "size": 9742,
+    "sha256": "c7a92d653cb54d255a633c5695ecaafe762de9a4b96fe569acfcf6f40d30edeb",
+    "matches": 12
+  },
+  "values": {
+    "junction of the Rauvin and the Surbrin": "слияния Раувина и Сурбрина",
+    "no farther than Moon Pass": "не заходят дальше Лунного прохода",
+    "as far as the ruins of Ascore": "до самых руин Аскора",
+    "both banks": "по обоим берегам",
+    "Silverymoon and Jalanthar": "Сильверимуном и Джалантаром",
+    "between Sundabar and Citadel Felbarr": "между Сандабаром и Цитаделью Фелбарр",
+    "between Quaervarr and Citadel Felbarr": "между Кваэрварром и Цитаделью Фелбарр",
+    "east of the Adbar road": "к востоку от Адбарской дороги",
+    "no less than ten": "не меньше десяти",
+    "the same number": "столько же",
+    "CN human Bbn2": "варвары (*Bbn*) 2-го уровня",
+    "no longer participates": "больше не помогает",
+    "three to six": "от трёх до шести",
+    "CG human War1": "ратники (*War*) 1-го уровня",
+    "CN human Clr4 of Uthgar": "клерик 4-го уровня",
+    "A trio of tribal warriors": "трое воинов племени",
+    "CN human Bbn1": "варвары 1-го уровня"
+  }
+}

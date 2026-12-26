@@ -1,0 +1,189 @@
+{
+  "altPrint": {
+    "url": "https://web.archive.org/web/20090604101830/http://www.wizards.com/default.asp?x=dnd/frbk/20060412a&pf=true",
+    "final": "https://web.archive.org/web/20090604101830/http://www.wizards.com/default.asp?x=dnd/frbk/20060412a&pf=true",
+    "status": 429,
+    "time": "2026-12-26T06:13:45.965Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "availability": {
+    "url": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Ffrbk%2F20060412a&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=http%3A%2F%2Farchive.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Ffrbk%2F20060412a&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T06:12:31.099Z",
+    "type": "application/json",
+    "size": 311,
+    "response": {
+      "url": "http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101023534/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+          "timestamp": "20161101023534"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    "sha256": "33e1dddcde678a3f80927c1d510438fa11b6917611384b5591def87c21e090ed"
+  },
+  "earlier": {
+    "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Ffrbk%2F20060412a&timestamp=20060412",
+    "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Ffrbk%2F20060412a&timestamp=20060412",
+    "status": 200,
+    "time": "2026-12-26T06:12:32.264Z",
+    "type": "application/json",
+    "size": 306,
+    "response": {
+      "url": "http://www.wizards.com/default.asp?x=dnd/frbk/20060412a",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20060612210402/http://www.wizards.com:80/default.asp?x=dnd/frbk/20060412a",
+          "timestamp": "20060612210402"
+        }
+      },
+      "timestamp": "20060412"
+    },
+    "sha256": "39967239d005d182e3bbd4f4ea1cbe8b4b6a48f1f046c2a7fad8542941e72108"
+  },
+  "hum": {
+    "url": "https://www.tapatalk.com/groups/hum_forgotten_realms/the-border-kingdoms-t36.html",
+    "final": "https://www.tapatalk.com/groups/hum_forgotten_realms/the-border-kingdoms-t36.html",
+    "status": 403,
+    "time": "2026-12-26T06:13:05.878Z",
+    "type": "text/html; charset=UTF-8",
+    "size": 5474
+  },
+  "mapApi": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0412bk_borderkingdoms_arnglar.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0412bk_borderkingdoms_arnglar.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T06:13:07.410Z",
+    "type": "application/json",
+    "size": 128,
+    "response": {
+      "url": "archive.wizards.com/dnd/images/fx0412bk_borderkingdoms_arnglar.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20161101"
+    },
+    "sha256": "762b18daeeb171f0c007b23d66b3a74131fe13a29f66c6247d47a36e4a0961ae"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/arnglar.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/arnglar.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:12:26.603Z",
+    "type": "text/html",
+    "size": 5712,
+    "sha256": "98f1acbdc36585b6470f4e37aa10d694eecd92ae92e40a9cdd598de47311ad66"
+  },
+  "official": {
+    "url": "http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+    "final": "https://company.wizards.com/en?x=dnd%2Ffrbk%2F20060412a",
+    "status": 200,
+    "time": "2026-12-26T06:12:27.876Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537,
+    "sha256": "c2b2aa3093c730b491fd27b03a5a1c6b0db55ea8bf8002a9d6d5941d3db8b96a"
+  },
+  "previous": {
+    "url": "http://www.wizards.com/default.asp?x=dnd/frbk/20060412a",
+    "final": "https://company.wizards.com/en",
+    "status": 200,
+    "time": "2026-12-26T06:12:28.120Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537,
+    "sha256": "c2b2aa3093c730b491fd27b03a5a1c6b0db55ea8bf8002a9d6d5941d3db8b96a"
+  },
+  "print": {
+    "url": "http://www.wizards.com/default.asp?x=dnd/frbk/20060412a&pf=true",
+    "final": "https://company.wizards.com/en",
+    "status": 200,
+    "time": "2026-12-26T06:12:28.203Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537,
+    "sha256": "c2b2aa3093c730b491fd27b03a5a1c6b0db55ea8bf8002a9d6d5941d3db8b96a"
+  },
+  "printApi": {
+    "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Ffrbk%2F20060412a%26pf%3Dtrue&timestamp=20060412",
+    "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Ffrbk%2F20060412a%26pf%3Dtrue&timestamp=20060412",
+    "status": 200,
+    "time": "2026-12-26T06:12:35.674Z",
+    "type": "application/json",
+    "size": 319,
+    "response": {
+      "url": "http://www.wizards.com/default.asp?x=dnd/frbk/20060412a&pf=true",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090604101830/http://www.wizards.com/default.asp?x=dnd/frbk/20060412a&pf=true",
+          "timestamp": "20090604101830"
+        }
+      },
+      "timestamp": "20060412"
+    },
+    "sha256": "910986873abc98b3d4a664bf0fd85203da3731138622271a1e5318f11cbb5175"
+  },
+  "way": {
+    "url": "https://web.archive.org/web/20161101023534/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+    "final": "https://web.archive.org/web/20161101023534/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+    "status": 429,
+    "time": "2026-12-26T06:12:25.992Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "contents": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+    "status": 200,
+    "time": "2026-12-26T05:43:40.955Z",
+    "type": "text/html",
+    "size": 14583,
+    "sha256": "73031921baa0e53b4a3380867bb2928eb5f99aefe78bafc55b2d4d4980860952"
+  },
+  "universalBio": {
+    "files": [
+      "Adaerglast the Land #317D9.html",
+      "Alamontyr.html",
+      "Barony of Blacksaddle.html",
+      "Barony of Great Oak.html",
+      "Bedorn.html",
+      "Beldargan.html",
+      "Blackalblade.html",
+      "Blackbarn.html",
+      "Bloutar.html",
+      "Bowshot.html",
+      "Burntbridges.html",
+      "Dapplegate.html",
+      "Derlusk.html",
+      "Dunbridges.html",
+      "Duskwood.html",
+      "Emrys.html",
+      "Estelker.html",
+      "Free Barony of Felshroun.html",
+      "Gallard.html",
+      "Hawkgarth 2.html",
+      "Hawkgarth.html",
+      "High Emmerock 1.html",
+      "High Emmerock 2.html",
+      "High Emmerock pt. 3.html",
+      "High Mukshar.html",
+      "Introduction.html",
+      "Irl.html",
+      "Shantal 1.html",
+      "Shantal 2.html",
+      "Shantal 3.html"
+    ],
+    "source": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+    "hash": "7bf688c6487dd1028ac5746396a272c5669ee5c5aafbb835eeabf8c3bc8fa7dd"
+  },
+  "opening": {
+    "Adaerglast the Land #317D9.html": "This March, Power of Faerûn releases, bringing with it a",
+    "Alamontyr.html": "This March, Power of Faerûn releases, bringing with it a",
+    "Introduction.html": "This March, Power of Faerûn releases, bringing with it a"
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "sourceUrl": "https://www.realmshelps.net/faerun/portals/time/pix/pg_20030.jpg",
+    "path": "public/images/portals-in-time-1.jpg",
+    "url": "/images/portals-in-time-1.jpg",
+    "cached": true,
+    "ext": "jpg",
+    "mime": "image/jpeg",
+    "width": 425,
+    "height": 286,
+    "sha256": "610d874d8db42d156c900f3e94c1ec72289bb4760f568e26b72c05ab68b03c24"
+  },
+  {
+    "sourceUrl": "https://web.archive.org/web/20161101195544id_/http://archive.wizards.com/dnd/images/PG_200304_X.jpg",
+    "path": "public/images/portals-in-time-2.jpg",
+    "url": "/images/portals-in-time-2.jpg",
+    "cached": false,
+    "ext": "jpg",
+    "mime": "image/jpeg",
+    "width": 192,
+    "height": 184,
+    "sha256": "9eb56d49b6612ea02a03c1f04cd804ca6bca1333690b01ee079c87033ffbde7e"
+  },
+  {
+    "sourceUrl": "https://web.archive.org/web/20161101193315id_/http://archive.wizards.com/dnd/images/DnD_AprPG3.jpg",
+    "path": "public/images/portals-in-time-3.jpg",
+    "url": "/images/portals-in-time-3.jpg",
+    "cached": false,
+    "ext": "jpg",
+    "mime": "image/jpeg",
+    "width": 500,
+    "height": 335,
+    "sha256": "f5af14c226815aaaa312f93da58b19df14be04b254b46f31da46382d3e5dea2c"
+  }
+]

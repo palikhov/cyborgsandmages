@@ -1,0 +1,12 @@
+$ node scripts/publish-translation.mjs "validate" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-pwcw0Z\\publication.json"
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "images": 7,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}

@@ -1,0 +1,131 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/Monks of the Long Death.html",
+      "title": "Rand's Travelogue: Monks of the Long Death",
+      "printId": "dnd/rt/20030409a",
+      "sha256": "479eae984c0819f0885711cc776333ddddfa810b6b69825e5bd6e5a19a8902c6",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rt/20030409a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rt/20030409a",
+      "waf": false,
+      "instances": 1,
+      "bodySha": "479eae984c0819f0885711cc776333ddddfa810b6b69825e5bd6e5a19a8902c6",
+      "first": "Rand's Travelogue Monks of the Long Death By Ed Greenwood and Jason Carl Rand Sharpsword, collector of bits of travel and geograph",
+      "last": "in discussions with King Obould's forces concerning the best methods of emerging victorious from a war against the Silver Marches.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rt/20030409a\">Monks of the Long Death</a> (2003-04-09)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rt/20030409a\">Rand’s Travelogue: Monks of the Long Death</a> (2003-04-09)</li>"
+      ],
+      "related": [
+        "Caravans of Western Heartlands.html",
+        "Caravans,TradingCompaniesSembia.html",
+        "Herald's Holdfast.html",
+        "Monks of the Long Death.html",
+        "More Conclave Silverymoon.html",
+        "More Dalelands.html",
+        "More Evereska.html",
+        "More HighForest,SavageFrontier.html",
+        "More LakeSteam and DragonCoast.html",
+        "More Moonsea.html",
+        "More Old Empire and Sembria.html",
+        "More Shining South.html",
+        "More Unapproachable East.html",
+        "More Underdark and Vast.html",
+        "More Vilhon Reach.html",
+        "More Waterdeep and Lands.html",
+        "More Western Heartlands.html",
+        "Odds Ends for Silver Marches.html",
+        "Organizations Silver Marches.html",
+        "Personalities of Silver Marches.html",
+        "Politics in Silver Marches.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards1.wizards.com/forumdisplay.php?s=&forumid=9"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/catalog/product.asp?88567",
+        "http://www.wizards.com/dnd/images/rt_monkshighcrypt_med.jpg"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "width": "88",
+          "height": "88",
+          "alt": null,
+          "before": "",
+          "after": "Rand's Travelogue Monks of the Long Death By Ed Greenwood and Jason Ca",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "source": "WAF RT-015, RT-016",
+          "confirmed": [
+            "RT-015",
+            "RT-016"
+          ]
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_monkshighcrypt_med.jpg",
+          "width": "174",
+          "height": "296",
+          "alt": null,
+          "before": "High Crypt Information",
+          "after": "The Monks of the Long Death are easily recognized by their pale skin a",
+          "sha256": "acb0ffd677474a9fd7f1b6c119d47519aa17a9356a8229a3677c7a88e1365a00",
+          "source": "https://realmshelps.net/faerun/lore/rand/pix/rt_monkshighcrypt_med.jpg",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/rt_monkshighcrypt_sm.jpg",
+            "width": "174",
+            "height": "296",
+            "alt": null,
+            "before": "High Crypt Information",
+            "after": "The Monks of the Long Death are easily recognized by their pale skin a",
+            "sha256": "0e92f1424096d1fa289f2e5dd3fe58638270ab70dddcdc53a74d3e573c74c375",
+            "source": "https://realmshelps.net/faerun/lore/rand/pix/rt_monks.jpg"
+          },
+          "file": "C:/Users/Anton/AppData/Local/Temp/article-work-ZWdldL/map78.html",
+          "download": {
+            "url": "https://realmshelps.net/faerun/lore/rand/pix/rt_monkshighcrypt_med.jpg",
+            "final": "https://realmshelps.net/faerun/lore/rand/pix/rt_monkshighcrypt_med.jpg",
+            "status": 200,
+            "time": "2026-12-26T05:12:15.769Z",
+            "type": "image/jpeg",
+            "size": 115517
+          }
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "catalog": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  }
+}

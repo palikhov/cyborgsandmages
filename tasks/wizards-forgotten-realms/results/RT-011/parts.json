@@ -1,0 +1,60 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Vilhon Reach.html",
+      "title": "Rand's Travelogue: More of the Vilhon Reach!",
+      "printId": "fr/fx20020508rt",
+      "sha256": "8d7faf54ca30b7be9db0386a0734a6d1a2a7dfeb6ab12da1b6d580dcabc1cf5f",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020508rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "0b47884ace03675eaa0f42214fc52f9de651d2b789912c17c37e9d6a0fdb063a",
+      "first": "Rand's Travelogue More of the Vilhon Reach! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geographical infor",
+      "last": "ers. The previous assault on Elbulder was merely a reconnaissance in force, and the naval harassment of Mimph has the same purpose",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt\">More of the Vilhon Reach!</a> (2002-05-08)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt\">Rand’s Travelogue: More of the Vilhon Reach!</a> (2002-05-08)</li>"
+      ],
+      "related": [
+        "More Vilhon Reach.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "width": "88",
+          "height": "88",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_may_vilhon.jpg",
+          "width": "500",
+          "height": "483",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "b001181e334a721a30a7bb85b2e3588368a01d9373c559f798dc4bb334955eb2",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

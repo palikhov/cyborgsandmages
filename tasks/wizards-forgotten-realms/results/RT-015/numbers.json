@@ -1,0 +1,129 @@
+{
+  "enNumbers": [],
+  "ruNumbers": [
+    "2002"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF",
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_silvermarches1_med.jpg",
+      "width": "500",
+      "height": "415",
+      "alt": null,
+      "before": "Since metal ore was scarce in the hills and the rock beneath the city,",
+      "after": "",
+      "sha256": "ffb9252ff4485d01040d2c0acff7a2092bc2d3236ce5a0e0eb196222bef0b566",
+      "source": "WAF",
+      "bytes": 99093,
+      "path": "/images/more-evereska-1.jpg",
+      "label": "Серебряные Пределы и Высокий Лес. На Раувине стоят Сильверимун и Эверлунд. К северу от Сильверимуна лежит Лунный Лес.",
+      "actual": [
+        500,
+        415
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/catalog/product.asp?88567"
+  ],
+  "links": [
+    "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+  ],
+  "sections": [
+    "Evereska",
+    "Plots and Rumors",
+    "To Guard Unknowingly:",
+    "Nature's Prerogative:"
+  ],
+  "rubrics": [
+    "Охрана вслепую.",
+    "Право природы."
+  ],
+  "mapCopyright": "© 2002 Wizards of the Coast, Inc.",
+  "catalogProof": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/more_evereska.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/more_evereska.shtml",
+    "status": 200,
+    "time": "2026-12-26T04:28:13.985Z",
+    "type": "text/html",
+    "size": 10716,
+    "sha256": "597eb4dd4b88cb140a4049066bab9d2f334d9b0a1f156052e8975622a51b82f7",
+    "matches": 13
+  },
+  "referenceMap": {
+    "url": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "final": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "status": 200,
+    "time": "2026-12-26T03:55:09.766Z",
+    "type": "image/jpeg",
+    "size": 2506860,
+    "sha256": "c40acdfb12d66f940f2a39816c50b1a6f57cf2e97fa92dd401413820b9bf1600",
+    "dimensions": [
+      4763,
+      3185
+    ],
+    "areas": [
+      [
+        570,
+        48,
+        895,
+        800
+      ],
+      [
+        960,
+        0,
+        625,
+        480
+      ]
+    ]
+  },
+  "values": {
+    "twelve high hills": "двенадцати высоких холмов",
+    "just a few months ago": "Всего несколько месяцев назад",
+    "one day and one night": "один день и одну ночь",
+    "an item (DM's choice)": "предмет на выбор Мастера",
+    "several months": "несколько месяцев"
+  }
+}

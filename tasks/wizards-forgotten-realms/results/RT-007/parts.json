@@ -1,0 +1,109 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Old Empire and Sembria.html",
+      "title": "Rand's Travelogue: More Old Empires and Sembia!",
+      "printId": "fr/fx20020116rt",
+      "sha256": "18fa999d43b0c2b568808d874bf200d4c31c2ece67f5541b39ee7595434a3c53",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020116rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "859629539ef73ad1ba73b98fe714aadcb66a9204a0394bb93a13abf943d3620e",
+      "first": "Rand's Travelogue More Old Empires and Sembia! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geographical in",
+      "last": "heir merchant contact in Sembia. Or is the blue tattoo a red herring that conveniently distracts witnesses from the true culprits?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt\">More Old Empires and Sembia!</a> (2002-01-16)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt\">Rand’s Travelogue: More Old Empires and Sembia!</a> (2002-01-16)</li>"
+      ],
+      "related": [
+        "More Old Empire and Sembria.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.wizards.com/dnd/images/rt_chessenta1_a.jpg",
+        "http://www.wizards.com/dnd/images/rt_mulhorand1_a.jpg",
+        "http://www.wizards.com/dnd/images/rt_sembia1_a.jpg"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_chessenta1_a.jpg",
+          "width": "137",
+          "height": "132",
+          "alt": null,
+          "before": "Chessenta Locations",
+          "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+          "sha256": "a22fc69a8267e7ee5e005fd441eef460c73dc6c7d33f15870260e5fcd4379b90",
+          "source": "Nijineko RT",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/rt_chessenta1_sm.jpg",
+            "width": "137",
+            "height": "132",
+            "alt": null,
+            "before": "Chessenta Locations",
+            "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+            "sha256": "ad14f8a45cbd92daed9ff92a0c56ac51467ae664c3d5b98fc4a5351f740a1a83",
+            "source": "WAF"
+          },
+          "file": "originals/wizards-forgotten-realms/RT/More Old EmpireandSembria 1.jpg"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_mulhorand1_a.jpg",
+          "width": "137",
+          "height": "132",
+          "alt": null,
+          "before": "Mulhorand Locations",
+          "after": "Mordulkin (Metropolis, 35,000): Ruled by the most powerful mage of the",
+          "sha256": "637ac9579c3fd6263aff3611a4caf8038212727dee75f70ff9b12fe632379a2a",
+          "source": "Nijineko RT",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/rt_mulhorand1_sm.jpg",
+            "width": "137",
+            "height": "132",
+            "alt": null,
+            "before": "Mulhorand Locations",
+            "after": "Mordulkin (Metropolis, 35,000): Ruled by the most powerful mage of the",
+            "sha256": "93763684ba09768a955fc49e859f2e635f539f01ca589b09a7f4a2aebef3ef0b",
+            "source": "WAF"
+          },
+          "file": "originals/wizards-forgotten-realms/RT/More Old EmpireandSembria 2.jpg"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_sembia1_a.jpg",
+          "width": "137",
+          "height": "132",
+          "alt": null,
+          "before": "Sembia Locations",
+          "after": "The Giant's Belt: This band of high mountains has only two passes; bot",
+          "sha256": "0e91ccc93bb6f6240044a5bd5b0dc5b5130e39b18df99432a3e41144b1a02795",
+          "source": "Nijineko RT",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/rt_sembia1_sm.jpg",
+            "width": "137",
+            "height": "132",
+            "alt": null,
+            "before": "Sembia Locations",
+            "after": "The Giant's Belt: This band of high mountains has only two passes; bot",
+            "sha256": "e87f3100c88aa6d7c84eb334e8b406353bdf1a774259f012b22c8e50c2bbf5a9",
+            "source": "WAF"
+          },
+          "file": "originals/wizards-forgotten-realms/RT/More Old EmpireandSembria 3.jpg"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

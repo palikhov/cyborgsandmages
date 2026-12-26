@@ -1,0 +1,71 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/BK/Introduction.html",
+      "title": "The Border Kingdoms: Introduction",
+      "printId": "dnd/frbk/20060322a",
+      "sha256": "9178c78f4d379605cb9db937873941c6050114bc1ad26c675ea9a465ed098a04",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/frbk/20060322a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/frbk/20060322a&dcmp=ILC-RSSDND&pf=true",
+      "date": "03/22/2006",
+      "by": "Ed Greenwood",
+      "first": "This March, Power of Faerûn releases, bringing with it a trove of information regarding high-level campaigns within the Forgotten ",
+      "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a\">Introduction</a> (2006-03-22)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a\">Introduction</a> (2006-03-22)</li>"
+      ],
+      "related": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html",
+        "Introduction.html"
+      ],
+      "menu": [
+        [
+          "Introduction",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "03/22/2006",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "The Border Kingdoms: Introduction",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "03/22/2006",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ]
+      ],
+      "links": [
+        "http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+        "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_map.jpg"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_map.jpg",
+          "width": "276",
+          "height": "217",
+          "alt": null,
+          "before": "The Border Kingdoms are little more than names on a map to most folk i",
+          "after": "A Few Words of Introduction",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_mapTH.jpg",
+            "width": "276",
+            "height": "217",
+            "alt": null,
+            "before": "The Border Kingdoms are little more than names on a map to most folk i",
+            "after": "A Few Words of Introduction"
+          },
+          "file": "originals/wizards-forgotten-realms/BK/fx0322bk_borderkingdoms_map.jpg",
+          "sha256": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990"
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "header": "frbk_sm1.jpg — общий значок 30 HTML, см. BK-001/routes.json"
+}

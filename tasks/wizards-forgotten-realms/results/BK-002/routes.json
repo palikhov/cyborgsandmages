@@ -1,0 +1,104 @@
+{
+  "rh81": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/adaerglast.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/adaerglast.shtml",
+    "status": 200,
+    "time": "2026-12-26T05:55:16.913Z",
+    "type": "text/html",
+    "size": 9058
+  },
+  "pic81": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+    "status": 200,
+    "time": "2026-12-26T05:55:27.892Z",
+    "type": "image/jpeg",
+    "size": 27901
+  },
+  "pix81": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/",
+    "status": 200,
+    "time": "2026-12-26T05:55:28.921Z",
+    "type": "text/html;charset=ISO-8859-1",
+    "size": 2970
+  },
+  "horror81": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_helmedhorror.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_helmedhorror.jpg",
+    "status": 404,
+    "time": "2026-12-26T05:55:28.406Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0329bk_borderkingdoms_helmedhorror.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0329bk_borderkingdoms_helmedhorror.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T05:55:48.253Z",
+    "type": "application/json",
+    "size": 342,
+    "response": {
+      "url": "archive.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101185547/http://archive.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+          "timestamp": "20161101185547"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Ffx0329bk_borderkingdoms_helmedhorror.jpg&timestamp=20060329",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Ffx0329bk_borderkingdoms_helmedhorror.jpg&timestamp=20060329",
+    "status": 200,
+    "time": "2026-12-26T05:55:52.140Z",
+    "type": "application/json",
+    "size": 334,
+    "response": {
+      "url": "www.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602133035/http://www.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+          "timestamp": "20090602133035"
+        }
+      },
+      "timestamp": "20060329"
+    }
+  },
+  "wa81": {
+    "url": "https://web.archive.org/web/20161101185547id_/http://archive.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+    "final": "https://web.archive.org/web/20161101185547id_/http://archive.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+    "status": 429,
+    "time": "2026-12-26T05:55:59.838Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+    "final": "https://archive.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+    "status": 404,
+    "time": "2026-12-26T05:55:48.939Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "listing": [
+    "fx0322bk_borderkingdoms_map.jpg",
+    "fx0322bk_borderkingdoms_mapTH.jpg",
+    "fx0322bk_borderkingdoms_mapth.jpg",
+    "fx0329bk_borderkingdoms_adaerglast.jpg",
+    "fx0405bk_borderkingdoms_alamontyr.jpg",
+    "fx0419bk_borderkingdoms_arthyn.jpg",
+    "fx0426bk_borderkingdoms_blacksaddle.jpg",
+    "fx0503bk_borderkingdoms_greatoak.jpg",
+    "fx0510bk_borderkingdoms_bedorn.jpg",
+    "fx0517bk_borderkingdoms_beldargan.jpg",
+    "fx0524bk_borderkingdoms_blackalblade.jpg"
+  ],
+  "interview": "../BK-001/routes.json"
+}

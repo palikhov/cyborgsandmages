@@ -1,0 +1,95 @@
+{
+  "enNumbers": [
+    "06",
+    "07",
+    "2006"
+  ],
+  "ruNumbers": [
+    "7",
+    "2006"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0607bk_borderkingdoms_bloutar.jpg",
+      "width": "250",
+      "height": "190",
+      "alt": null,
+      "before": "This town of woodcutters and hunters nestles against the southern verg",
+      "after": "Bloutar",
+      "file": "originals/wizards-forgotten-realms/BK/fx0607bk_borderkingdo#3D64D.jpg",
+      "sha256": "42d0f3dc4e40a751e5ef06354ca955077062f1aae74cd80ed24de91caefbad15",
+      "bytes": 19721,
+      "path": "/images/border-kingdoms-bloutar-1.jpg",
+      "label": "Блоутар у южной опушки леса Курт. На юго-западе отмечены Совиная Твердыня и дорога Лучный Выстрел, внизу — Длинноскальный тракт.",
+      "actual": [
+        250,
+        190
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Bloutar",
+    "Bloutar",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Блоутар",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "fx0607bk",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/fx0607bk_borderkingdo#3D64D.jpg"
+    ],
+    "matchedBy": [
+      "date",
+      "name",
+      "dimensions",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "42d0f3dc4e40a751e5ef06354ca955077062f1aae74cd80ed24de91caefbad15"
+  },
+  "ratings": [
+    {
+      "en": "Althyn's Lodge",
+      "ru": "«Приюте Алтина»",
+      "quality": "Fair/Moderate",
+      "translated": "сносное качество, умеренные цены"
+    },
+    {
+      "en": "The Spitted Stag",
+      "ru": "«Олень на вертеле»",
+      "quality": "Good/Expensive",
+      "translated": "хорошее качество, высокие цены"
+    }
+  ],
+  "rubricsExpected": [
+    "Блоутар",
+    "Об авторе"
+  ],
+  "caption": [
+    "Bloutar",
+    "The Green Road",
+    "The Bowshot",
+    "Owlhold",
+    "Longcrag Ride"
+  ],
+  "timeline": {
+    "dragonsMinimum": 3,
+    "firstAlone": true,
+    "ageInBattleOver": 70,
+    "deathAgeOver": 90,
+    "yearsAfterOver": 100,
+    "nagas": 7,
+    "curseYearsOver": 300,
+    "conquestYearsUnder": 10,
+    "stagTrophiesUsuallyAtLeast": 2
+  }
+}

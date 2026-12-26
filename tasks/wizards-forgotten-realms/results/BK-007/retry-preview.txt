@@ -1,0 +1,19 @@
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-zaRR8W\\publication.json"
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/border-kingdoms-barony-of-great-oak.mdx",
+  "changedFiles": [
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-barony-of-great-oak",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}

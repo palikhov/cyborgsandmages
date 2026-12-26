@@ -1,0 +1,123 @@
+{
+  "enNumbers": [
+    "350",
+    "1",
+    "400"
+  ],
+  "ruNumbers": [
+    "2001",
+    "0",
+    "120",
+    "350",
+    "1",
+    "400"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg",
+      "width": "264",
+      "height": "184",
+      "alt": null,
+      "before": "Deepingdale Locations",
+      "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+      "sha256": "8d261f313db1bbcbfa015a97b01f3d23829805b46c76ed598c96a791e5a2b7e8",
+      "source": "Nijineko RT",
+      "preview": {
+        "original": "http://www.wizards.com/dnd/images/dalelands_rand_sm2.jpg",
+        "width": "264",
+        "height": "184",
+        "alt": null,
+        "before": "Deepingdale Locations",
+        "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+        "sha256": "bd3912407f263620752d8ac468e538f228d786ee724c887022d61528b70ed24c",
+        "source": "WAF"
+      },
+      "file": "originals/wizards-forgotten-realms/RT/More Dalelands.jpg",
+      "bytes": 120029,
+      "path": "/images/more-dalelands-1.jpg",
+      "label": "Долины. Возле Хаймуна отмечены Холм Восхода Луны, Охотничий холм и храм Звёздного Взора. На востоке у реки Ашабы — Скарсдип.",
+      "actual": [
+        710,
+        495
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg"
+  ],
+  "links": [
+    "/images/more-dalelands-1.jpg",
+    "/images/more-dalelands-1.jpg"
+  ],
+  "sections": [
+    "Rand's Travelogue",
+    "More Dalelands!",
+    "Forgotten Realms",
+    "Deepingdale Locations",
+    "Moonrise Hill (Hamlet, 350):",
+    "Starglance Temple:",
+    "Hunter's Down:",
+    "Fall of Stars:",
+    "Scarsdeep (Small Town, 1,400):",
+    "Plots and Rumors",
+    "Deeper than Honor:",
+    "Serious Games:"
+  ],
+  "rubrics": [
+    "Холм Восхода Луны (посёлок, 350 жителей).",
+    "Храм Звёздного Взора.",
+    "Охотничий холм.",
+    "«Звездопад».",
+    "Скарсдип (малый город, 1 400 жителей).",
+    "Больше чем честь.",
+    "Игры всерьёз."
+  ],
+  "imageLinks": [
+    [
+      "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg",
+      "/images/more-dalelands-1.jpg",
+      2
+    ]
+  ],
+  "mapScale": [
+    0,
+    120
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "fromText": [
+    "350",
+    "1",
+    "400"
+  ],
+  "populations": [
+    350,
+    1400
+  ],
+  "quantities": {
+    "Hamlet, 350": "посёлок, 350 жителей",
+    "Small Town, 1,400": "малый город, 1 400 жителей",
+    "twelve great elven liches": "двенадцать могущественных эльфийских личей",
+    "three connected roofs": "тремя соединёнными между собой крышами",
+    "last few tendays": "последние несколько декад"
+  },
+  "dates": [
+    "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a\">More Dalelands!</a> (2001-09-17)</li>",
+    "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a\">Rand’s Travelogue: More Dalelands!</a> (2001-10-17)</li>"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/dalelands.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/dalelands.shtml",
+    "status": 200,
+    "time": "2026-12-26T02:26:34.502Z",
+    "type": "text/html",
+    "size": 9768,
+    "hash": "6eec54ea2096a61d1bb1a9449810a9ec377832cfc6c00dbf484a25b776bd4729",
+    "readings": [
+      "can be hard to miss",
+      "west winds",
+      "crumbling east face",
+      "the monk she killed",
+      "last few tendays"
+    ]
+  }
+}

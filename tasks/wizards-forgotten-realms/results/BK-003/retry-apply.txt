@@ -1,0 +1,20 @@
+$ node scripts/publish-translation.mjs "apply" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-qciGph\\publication.json"
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/border-kingdoms-alamontyr.mdx",
+  "changedFiles": [
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-alamontyr",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "apply"
+}

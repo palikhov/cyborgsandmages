@@ -1,0 +1,50 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Underdark and Vast.html",
+      "title": "Rand's Travelogue: More of the Underdark and the Vast!",
+      "printId": "fr/fx20020410rt",
+      "sha256": "e80565cdaa0ba1564a7820e3c6763cd33b58338a55f088e9038b48928014f1bd",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020410rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "fd98e3f5fbd5c19ac6ffde2299a98c7bb8d42d1a8337667bf5a00600ec9ea185",
+      "first": "Rand's Travelogue More of the Underdark and the Vast! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geograph",
+      "last": "ter a riding attempt, but no one helps in the initial pounce and ride itself. Many monks have perished attempting this holy sport.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt\">More of the Underdark and the Vast!</a> (2002-04-10)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt\">Rand’s Travelogue: More of the Underdark and the Vast!</a> (2002-04-10)</li>"
+      ],
+      "related": [
+        "More Underdark and Vast.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_vast.jpg",
+          "width": "454",
+          "height": "377",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "fcfcb4449439c5a345ddc39307d57661623d26ebe1fbf1c60366329eed7798fe",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

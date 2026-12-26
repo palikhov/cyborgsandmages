@@ -1,0 +1,155 @@
+{
+  "enNumbers": [
+    "23",
+    "450",
+    "50"
+  ],
+  "ruNumbers": [
+    "23",
+    "450",
+    "2001",
+    "50",
+    "2001"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF",
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_waterdeep.jpg",
+      "width": "248",
+      "height": "195",
+      "alt": null,
+      "before": "Mount Waterdeep: Seven hundred feet tall, this imposing peak shelters ",
+      "after": "Waterdeep Locations",
+      "sha256": "abbb04b6e5436b9d3b40a139d3b3e4a64b6ee01c43216e09177e3a39198e9700",
+      "source": "WAF",
+      "bytes": 26023,
+      "path": "/images/more-of-waterdeep-and-lands-of-intrigue-1.jpg",
+      "label": "Вотердип на Побережье Мечей у устья Дессарина. К востоку — лес Ардип. У краёв карты видны части названий Гор Мечей и Золотых Полей. © 2001 Wizards of the Coast, Inc.",
+      "actual": [
+        248,
+        195
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_amnteth.jpg",
+      "width": "500",
+      "height": "417",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "5ea4a59aa39d7d90e535592151e8d34d6f2992ef98294fbc8f2efa93a321d35e",
+      "source": "WAF",
+      "bytes": 107114,
+      "path": "/images/more-of-waterdeep-and-lands-of-intrigue-2.jpg",
+      "label": "Амн и Тетир. Торговый тракт пересекает Облачные пики и Малые Зубы, идёт через лес Уилдат и горы Звёздных Шпилей к Зазесспуру и замку Тетир.",
+      "actual": [
+        500,
+        417
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Forgotten Realms",
+    "Amn Locations",
+    "Lake Weng:",
+    "Shilmista:",
+    "Tethyr Locations",
+    "Saradush (Metropolis, 23,450):",
+    "Waterdeep Locations",
+    "Mount Waterdeep:",
+    "Waterdeep Harbor:",
+    "Field of Triumph:",
+    "Plinth:",
+    "Plots and Rumors",
+    "Forays:",
+    "Sneak Attacks:",
+    "Games with Gods:",
+    "New Laws on Magic:"
+  ],
+  "rubrics": [
+    "Озеро Венг.",
+    "Шилмиста.",
+    "Сарадуш (мегаполис, 23 450 жителей).",
+    "Гора Вотердип.",
+    "Гавань Вотердипа.",
+    "Поле Триумфа.",
+    "Плинт.",
+    "Набеги.",
+    "Внезапные нападения.",
+    "Игры с богами.",
+    "Новые законы о магии."
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "fromText": [
+    "23",
+    "450",
+    "50"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/more_waterdeep.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/more_waterdeep.shtml",
+    "status": 200,
+    "time": "2026-12-26T03:52:58.086Z",
+    "type": "text/html",
+    "size": 9532,
+    "sha256": "c4b619b9416e09c6220e6cdced2a65adf588f5795e07fe849dacdb3c3f50b7bd",
+    "matches": 13
+  },
+  "referenceMap": {
+    "url": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "final": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "status": 200,
+    "time": "2026-12-26T03:55:09.766Z",
+    "type": "image/jpeg",
+    "size": 2506860,
+    "sha256": "c40acdfb12d66f940f2a39816c50b1a6f57cf2e97fa92dd401413820b9bf1600",
+    "dimensions": [
+      4763,
+      3185
+    ],
+    "areas": [
+      [
+        370,
+        383,
+        600,
+        567
+      ],
+      [
+        680,
+        790,
+        1340,
+        1510
+      ]
+    ]
+  },
+  "values": {
+    "three old temple-cities": "тремя старинными городами-храмами",
+    "the fourth": "четвёртом",
+    "Only one small tribe": "одно маленькое племя",
+    "Metropolis, 23,450": "мегаполис, 23 450 жителей",
+    "Seven hundred feet": "семьсот футов",
+    "up to 50 large ships": "до 50 больших кораблей",
+    "only an hour": "всего час",
+    "two years ago": "Два года назад",
+    "one-use": "одноразовыми",
+    "as the Open Lord": "как Открытому лорду"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/Caravans of Western Heartlands.html",
+      "title": "Rand's Travelogue: Caravans of the Western Heartlands",
+      "printId": "fr/fx20010822b",
+      "sha256": "ebb21990aea5312eda8c0746197422dfbcd8721afc0259730b25541a52b42ba9",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822b",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010822b",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "75791cd2dac249754ab06195551b32628ecdbc9464f5d50ac58bb0ddb913008d",
+      "first": "Rand's Travelogue Caravans of the Western Heartlands By Rand Sharpsword Being a Short Guide to Enemy Caravans in Darkhold Sector, ",
+      "last": " than 70 members, though we've whittled their numbers down some. Probably a front for the Harpers, or at least friendly with them.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822b\">Caravans of the Western Heartlands</a> (2001-08-22)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822b\">Rand’s Travelogue: Caravans of the Western Heartlands</a> (2001-08-22)</li>"
+      ],
+      "related": [
+        "Caravans of Western Heartlands.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_med.jpg",
+          "width": "184",
+          "height": "228",
+          "alt": null,
+          "before": "(This report prepared by Rand Sharpsword, caravan leader and anticarav",
+          "after": "Being a Short Guide to Enemy Caravans in Darkhold Sector, with Emphasi",
+          "sha256": "06efb5e95714ad79a55335fba900e72515c62ec8c9caac1f38de6b35f274bf5e",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/FR_ART/Organizations/tn_Iron_Throne_jpg.jpg",
+          "width": "60",
+          "height": "120",
+          "alt": null,
+          "before": "Iron Throne: Our sometimes allies, but they control too much of the we",
+          "after": "Highmoon Trading Coster: The big target out of Waterdeep and Scornubel",
+          "sha256": "da7c2f198dfd3d45fb28a30008d84afeff732ea89c56e93accda16fad77dac74",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

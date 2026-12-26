@@ -1,0 +1,102 @@
+{
+  "enNumbers": [
+    "06",
+    "21",
+    "2006",
+    "1317"
+  ],
+  "ruNumbers": [
+    "21",
+    "2006",
+    "1317"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0621bk_borderkingdoms_burntbridges.jpg",
+      "width": "250",
+      "height": "158",
+      "alt": null,
+      "before": "Decades ago, a sequence of islet-hopping bridges called \"The Sevenspan",
+      "after": "Burntbridges is a series of seven fords across the River Scelptar link",
+      "file": "originals/wizards-forgotten-realms/BK/fx0621bk_borderkingdo#4304B.jpg",
+      "sha256": "d161034f8779332334a22df8c114fa6f0e8c7eaff8b7faed50717aecfcfff614",
+      "bytes": 18554,
+      "path": "/images/border-kingdoms-burntbridges-1.jpg",
+      "label": "Сожжённые Мосты и Скелптарская дорога. У побережья отмечены Сулдамма, Селпт и Устье Скелптара.",
+      "actual": [
+        250,
+        158
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Burntbridges",
+    "Burntbridges",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Сожжённые Мосты",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "fx0621bk",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/fx0621bk_borderkingdo#4304B.jpg"
+    ],
+    "matchedBy": [
+      "date",
+      "name",
+      "dimensions",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "d161034f8779332334a22df8c114fa6f0e8c7eaff8b7faed50717aecfcfff614"
+  },
+  "caption": [
+    "Caldarth, the River Racing",
+    "River Balacrit",
+    "Burntbridges",
+    "The Scelptar Road",
+    "Suldamma",
+    "Selpt",
+    "Scelptarmouth",
+    "Dapplegate"
+  ],
+  "directions": {
+    "BK011": "north-of-west to Burntbridges",
+    "BK014": "east and south to Blackbarn",
+    "BK001": "Blackbarn NE of Burntbridges"
+  },
+  "crossing": {
+    "fords": 7,
+    "islets": 5,
+    "ageOver": 80,
+    "fire": "summer 1317 DR",
+    "wizards": 3,
+    "sorcerer": 1,
+    "seasons": [
+      "low water at end of Flamerule and early Eleasias",
+      "thick ice in harsh winter"
+    ],
+    "alternative": "barges; exception for strong swimmers with multiple ropes",
+    "groups": [
+      "tsochari",
+      "mimics",
+      "casket"
+    ],
+    "adventuringBands": 3,
+    "rebuildingAtLeast": 2,
+    "victims": "forty men and oxen",
+    "birds": [
+      "squawkwings",
+      "drey",
+      "dundippers"
+    ]
+  }
+}

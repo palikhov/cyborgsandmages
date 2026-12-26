@@ -1,0 +1,3983 @@
+{
+  "items": [
+    {
+      "id": "BK-001",
+      "title": "Пограничные Королевства. Введение",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a",
+      "listed": "2006-03-22",
+      "date": "2026-12-26T07:50:48+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "terms": 221,
+      "position": 80,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-introduction.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-introduction",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060322a",
+      "originalTitle": "The Border Kingdoms: Introduction",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a\">Introduction</a> (2006-03-22)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a\">Introduction</a> (2006-03-22)</li>"
+      ],
+      "related": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html",
+        "Introduction.html"
+      ],
+      "sourceHash": "9178c78f4d379605cb9db937873941c6050114bc1ad26c675ea9a465ed098a04",
+      "snapshotHash": "262afc6c8b76450e9a355d36c973362ae0cb9678a9c2e60a734d254677d176c3",
+      "numbers": [
+        "03",
+        "22",
+        "2006",
+        "160",
+        "791"
+      ],
+      "ruNumbers": [
+        "22",
+        "2006",
+        "160",
+        "791",
+        "100"
+      ],
+      "ratings": [],
+      "imageLinks": [
+        "/images/border-kingdoms-introduction-1.jpg"
+      ],
+      "rubrics": [
+        "Несколько слов в предисловие",
+        "География",
+        "Жизнь и нравы",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-introduction-1.jpg": {
+          "sha": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990",
+          "width": 2000,
+          "height": 1592,
+          "alt": "Пограничные Королевства между Озером Пара и Шааром. Голубым пунктиром отмечены примерные границы владений."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        {
+          "type": "Large City",
+          "english": [
+            "Derlusk"
+          ],
+          "russian": [
+            "Дерлуск"
+          ]
+        },
+        {
+          "type": "Small City",
+          "english": [
+            "Yallasch",
+            "Myrinjar",
+            "Blackalblade"
+          ],
+          "russian": [
+            "Яллаш",
+            "Миринджар",
+            "Блэкалблейд"
+          ]
+        },
+        {
+          "type": "Large Town",
+          "english": [
+            "Arthyn",
+            "Thur",
+            "Oeble",
+            "Blackbarn",
+            "Dapplegate",
+            "Gallard",
+            "Emrys",
+            "Felshroun",
+            "Alamontyr"
+          ],
+          "russian": [
+            "Артин",
+            "Тур",
+            "Оэбл",
+            "Чёрный Амбар",
+            "Пёстрые Врата",
+            "Галлард",
+            "Эмрис",
+            "Фелшроун",
+            "Аламонтир"
+          ]
+        },
+        {
+          "type": "Small Town",
+          "english": [
+            "Oparl",
+            "Manywaters",
+            "Bloutar",
+            "Beldargan",
+            "Syrnt",
+            "Luthbaern",
+            "Telcharn"
+          ],
+          "russian": [
+            "Опарл",
+            "Многоводье",
+            "Блоутар",
+            "Белдарган",
+            "Сирнт",
+            "Лутбэрн",
+            "Телчарн"
+          ]
+        },
+        {
+          "type": "Village",
+          "english": [
+            "Themasulter",
+            "Dunbridges",
+            "Arnglar",
+            "Irl",
+            "Sorndorn",
+            "Splondar",
+            "Ythtym"
+          ],
+          "russian": [
+            "Темасултер",
+            "Данбриджес",
+            "Арнглар",
+            "Ирл",
+            "Сорндорн",
+            "Сплондар",
+            "Иттим"
+          ]
+        },
+        {
+          "type": "Hamlet",
+          "english": [
+            "Thort",
+            "Selpt",
+            "Waernd"
+          ],
+          "russian": [
+            "Торт",
+            "Селпт",
+            "Вэрнд"
+          ]
+        },
+        {
+          "type": "Thorp",
+          "english": [
+            "Theymarsh",
+            "Urspreth",
+            "Rymdyl",
+            "Taermbold"
+          ],
+          "russian": [
+            "Теймарш",
+            "Урспрет",
+            "Римдил",
+            "Тэрмболд"
+          ]
+        },
+        {
+          "type": "Владения на западе",
+          "english": [
+            "High Emmerock",
+            "Thuntar",
+            "Adaerglast, the Land of Mages",
+            "Suldamma",
+            "The Realm of the Mount",
+            "High Mukshar",
+            "Middle Mukshar",
+            "Nether Mukshar"
+          ],
+          "russian": [
+            "Верхний Эммерок",
+            "Тантар",
+            "Адаэргласт, Земля Магов",
+            "Сулдамма",
+            "Владение Горы",
+            "Верхний Мукшар",
+            "Средний Мукшар",
+            "Нижний Мукшар"
+          ]
+        },
+        {
+          "type": "Владения в центре",
+          "english": [
+            "The Grand Duchy of Shantal",
+            "Ondeeme",
+            "The Barony of Great Oak",
+            "Hawkgarth",
+            "The Land of Two Princes",
+            "Bedorn",
+            "Owlhold"
+          ],
+          "russian": [
+            "Великое герцогство Шантал",
+            "Ондим",
+            "баронство Великого Дуба",
+            "Хокгарт",
+            "Земля Двух Принцев",
+            "Бедорн",
+            "Совиная Твердыня"
+          ]
+        },
+        {
+          "type": "Владения на востоке",
+          "english": [
+            "Shandolphyn’s Reach",
+            "The Barony of Blacksaddle",
+            "The Realm of the Smoking Star",
+            "The Realm of the Ready Sword"
+          ],
+          "russian": [
+            "Предел Шандолфина",
+            "баронство Чёрного Седла",
+            "Владение Дымящейся Звезды",
+            "Владение Обнажённого Меча"
+          ]
+        },
+        {
+          "type": "Море, озеро и степь",
+          "english": [
+            "Shining Sea",
+            "Lake of Steam",
+            "Shaar"
+          ],
+          "russian": [
+            "Сияющее море",
+            "Озеро Пара",
+            "Шаар"
+          ]
+        },
+        {
+          "type": "Леса",
+          "english": [
+            "The Neth Stand",
+            "Jundarwood",
+            "Qurth Forest",
+            "The Duskwood"
+          ],
+          "russian": [
+            "роща Нет",
+            "Джундарский лес",
+            "лес Курт",
+            "Сумрачный лес"
+          ]
+        },
+        {
+          "type": "Другие земли",
+          "english": [
+            "The Sward",
+            "The Swordpoint Streams",
+            "Talduth Vale",
+            "the Shieldmaidens"
+          ],
+          "russian": [
+            "Луга",
+            "Ручьи Острия Меча",
+            "долина Талдут",
+            "Щитоносицы"
+          ]
+        },
+        {
+          "type": "Реки на западе",
+          "english": [
+            "Ranrath’s Run",
+            "River Sarradra",
+            "River Glarth",
+            "Caldarth, the River Racing",
+            "River Balacrit",
+            "Tumblestone River",
+            "River Rith"
+          ],
+          "russian": [
+            "Ранратов Бег",
+            "река Саррадра",
+            "река Гларт",
+            "Калдарт, Стремительная река",
+            "река Балакрит",
+            "река Скачущих Камней",
+            "река Рит"
+          ]
+        },
+        {
+          "type": "Скелптар и побережье",
+          "english": [
+            "River Scelptar",
+            "Scelptarmouth",
+            "River Starth"
+          ],
+          "russian": [
+            "река Скелптар",
+            "Устье Скелптара",
+            "река Старт"
+          ]
+        },
+        {
+          "type": "Реки и ручьи на востоке",
+          "english": [
+            "Lammatar’s Water",
+            "West Dusking River",
+            "Xammandas Stream",
+            "Waevendusk River",
+            "Stormwind River",
+            "Zarcel’s Run"
+          ],
+          "russian": [
+            "река Ламматара",
+            "Западная Сумеречная река",
+            "ручей Ксаммандас",
+            "река Вэвендаск",
+            "река Штормовой Ветер",
+            "Зарцелев Бег"
+          ]
+        },
+        {
+          "type": "Броды, дороги и тропы",
+          "english": [
+            "Burntbridges",
+            "The Scelptar Road",
+            "The Green Road",
+            "The Bowshot",
+            "Longcrag Ride",
+            "The Westwater Way",
+            "The Long Trail"
+          ],
+          "russian": [
+            "Сожжённые Мосты",
+            "Скелптарская дорога",
+            "Зелёная дорога",
+            "Лучный Выстрел",
+            "Длинноскальный тракт",
+            "Западноводный путь",
+            "Долгая тропа"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BK-006",
+      "title": "Пограничные Королевства. Баронство Чёрного Седла",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a",
+      "listed": "2006-04-26",
+      "date": "2026-12-26T08:31:21+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 117,
+      "position": 85,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-barony-of-blacksaddle.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-barony-of-blacksaddle",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060426a",
+      "originalTitle": "The Border Kingdoms: Barony of Blacksaddle",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a\">Barony of Blacksaddle</a> (2006-04-26)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a\">Barony of Blacksaddle</a> (2006-04-26)</li>"
+      ],
+      "related": [
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html",
+        "Bedorn.html",
+        "Beldargan.html"
+      ],
+      "sourceHash": "cf9f68b816a90c47e95ca484db3dba4104a04794500f6f6fbd111279b143e818",
+      "snapshotHash": "a3a67890f18351222dfee92bff020a51757815bde006abc4075587c29e7e1447",
+      "numbers": [
+        "04",
+        "26",
+        "2006",
+        "375",
+        "2",
+        "6",
+        "11",
+        "9",
+        "2",
+        "16",
+        "5",
+        "3",
+        "6",
+        "7"
+      ],
+      "ruNumbers": [
+        "26",
+        "2006",
+        "375",
+        "2",
+        "6",
+        "11",
+        "9",
+        "2",
+        "16",
+        "5",
+        "3",
+        "6",
+        "7"
+      ],
+      "ratings": [],
+      "imageLinks": [],
+      "rubrics": [
+        "Баронство Чёрного Седла",
+        "Молодой Барон",
+        "Старый Барон",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-barony-of-blacksaddle-1.jpg": {
+          "sha": "a9abaf0adceecc44e81890ec8d4b261aa22c5edbcb9e68d629f4a1192c7a9519",
+          "width": 225,
+          "height": 305,
+          "alt": "Баронство Чёрного Седла к северу от Шаара. На западе отмечен Блоутар, на севере — Сирнт, на востоке — Телчарн. Внутри границы, отмеченной голубым пунктиром, виден Белдарган."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Syrnt",
+        "Bloutar",
+        "Beldargan",
+        "Telcharn",
+        "Lammatar’s Water",
+        "The Bowshot",
+        "Longcrag Ride",
+        "Shaar",
+        "The Barony of Blacksaddle"
+      ]
+    },
+    {
+      "id": "BK-008",
+      "title": "Пограничные Королевства. Бедорн",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a",
+      "listed": "2006-05-10",
+      "date": "2026-12-26T08:47:19+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 74,
+      "position": 87,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-bedorn.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-bedorn",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060510a",
+      "originalTitle": "The Border Kingdoms: Bedorn",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a\">Bedorn</a> (2006-05-10)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a\">Bedorn</a> (2006-05-10)</li>"
+      ],
+      "related": [
+        "Bedorn.html",
+        "Beldargan.html"
+      ],
+      "sourceHash": "da16d65a22b89847d6d9f2e2bc579f6faad9ed0fcd2b0ac96627af86d990efed",
+      "snapshotHash": "f591f9ac3edf77cc7c7b14d8a794ed8b55ddb7c7092c37f82b99a0d16f8f1b97",
+      "numbers": [
+        "05",
+        "10",
+        "2006",
+        "20",
+        "1",
+        "2",
+        "1",
+        "70"
+      ],
+      "ruNumbers": [
+        "10",
+        "2006",
+        "20",
+        "1",
+        "2",
+        "20",
+        "1",
+        "2",
+        "1",
+        "1",
+        "70"
+      ],
+      "ratings": [],
+      "imageLinks": [],
+      "rubrics": [
+        "Бедорн",
+        "Кто живёт здесь теперь",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-bedorn-1.jpg": {
+          "sha": "ec4cd9e22d7fa97fb457fd4da43582d11727a13423a8081951a50489c7286d96",
+          "width": 300,
+          "height": 176,
+          "alt": "Бедорн на побережье к югу от Устья Скелптара. На севере отмечены Пёстрые Врата, на юге, у моря, — Опарл."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Suldamma",
+        "Selpt",
+        "Scelptarmouth",
+        "Dapplegate",
+        "Gallard",
+        "Oparl",
+        "Bedorn"
+      ]
+    },
+    {
+      "id": "BK-009",
+      "title": "Пограничные Королевства. Белдарган",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a",
+      "listed": "2006-05-17",
+      "date": "2026-12-26T08:57:34+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 126,
+      "position": 88,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-beldargan.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-beldargan",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060517a",
+      "originalTitle": "The Border Kingdoms: Beldargan",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a\">Beldargan</a> (2006-05-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a\">Beldargan</a> (2006-05-17)</li>"
+      ],
+      "related": [
+        "Beldargan.html",
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "1f8ab5bbc47592987e18c568d9de96be9455ef0313be24b39263e3fc00a0ef5e",
+      "snapshotHash": "feb268acef496a16e3f20c2dafd62f0c7fcd5bb9ee80fd3ae7c98dbf2215da5f",
+      "numbers": [
+        "05",
+        "17",
+        "2006",
+        "300",
+        "450",
+        "650",
+        "7",
+        "16",
+        "17"
+      ],
+      "ruNumbers": [
+        "17",
+        "2006",
+        "650",
+        "450",
+        "300",
+        "7",
+        "16",
+        "17"
+      ],
+      "ratings": [],
+      "imageLinks": [],
+      "rubrics": [
+        "Белдарган",
+        "Белдарганская гора",
+        "Входы и выходы",
+        "На заметку приезжим",
+        "Местные легенды",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-beldargan-1.jpg": {
+          "sha": "e193ec81daa1bd87324f2953b034d1e3ededa470c4d9794e894682ef5ff82763",
+          "width": 300,
+          "height": 182,
+          "alt": "Белдарган в окружении земель баронства Чёрного Седла. Западнее отмечен Блоутар. Там же проходят Лучный Выстрел и Длинноскальный тракт."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Bloutar",
+        "The Bowshot",
+        "Longcrag Ride",
+        "Beldargan",
+        "The Barony of Blacksaddle"
+      ]
+    },
+    {
+      "id": "BK-010",
+      "title": "Пограничные Королевства. Блэкалблейд",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a",
+      "listed": "2006-05-24",
+      "date": "2026-12-26T09:06:20+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 169,
+      "position": 89,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-blackalblade.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-blackalblade",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060524a",
+      "originalTitle": "The Border Kingdoms: Blackalblade",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a\">Blackalblade</a> (2006-05-24)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a\">Blackalblade</a> (2006-05-24)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "6b02ff7e0e2db9504650e65aae446784090d9f8474d0330eff8f25f8b405c54b",
+      "snapshotHash": "4df42fe99affc995d91c2cdcd09b088dfe0809c115bd13b496e1d276b8f50910",
+      "numbers": [
+        "05",
+        "24",
+        "2006",
+        "14",
+        "5",
+        "8",
+        "9",
+        "12",
+        "15"
+      ],
+      "ruNumbers": [
+        "24",
+        "2006",
+        "14",
+        "5",
+        "14",
+        "5",
+        "8",
+        "9",
+        "12",
+        "15"
+      ],
+      "ratings": [
+        {
+          "en": "Naraxalan's",
+          "ru": "«У Нараксалана»",
+          "quality": "Excellent/Expensive",
+          "translated": "превосходное качество, высокие цены",
+          "street": "Gardlaer Street"
+        },
+        {
+          "en": "The Old Knight",
+          "ru": "«Старого рыцаря»",
+          "quality": "Excellent/Expensive",
+          "translated": "превосходное качество, высокие цены",
+          "street": "Reldruth Street"
+        },
+        {
+          "en": "Orlisk's Orb",
+          "ru": "«Шар Орлиска»",
+          "quality": "Excellent/Expensive",
+          "translated": "превосходное качество, высокие цены",
+          "street": "The Street of Stallions"
+        },
+        {
+          "en": "The Sunset Cloak",
+          "ru": "«Плащ заката»",
+          "quality": "Excellent/Expensive",
+          "translated": "превосходное качество, высокие цены",
+          "street": "Darcandle Street"
+        },
+        {
+          "en": "Droum's Beard",
+          "ru": "«Бороды Друма»",
+          "quality": "Poor/Cheap",
+          "translated": "плохое качество, низкие цены",
+          "street": "Turnwall Lane"
+        },
+        {
+          "en": "The Laughing Nazir",
+          "ru": "«Смеющегося Назира»",
+          "quality": "Good/Moderate",
+          "translated": "хорошее качество, умеренные цены",
+          "street": "Glaudra Lane"
+        },
+        {
+          "en": "Skaeling's Scorpion",
+          "ru": "«Скорпион Скэйлинга»",
+          "quality": "Poor/Expensive",
+          "translated": "плохое качество, высокие цены",
+          "street": "Sarkskull Lane"
+        },
+        {
+          "en": "The Burning Mask",
+          "ru": "«Горящая маска»",
+          "quality": "Fair/Moderate",
+          "translated": "сносное качество, умеренные цены",
+          "street": "Dragonfang Street"
+        }
+      ],
+      "imageLinks": [],
+      "rubrics": [
+        "Блэкалблейд",
+        "Каким видят город",
+        "Драуда",
+        "Основатель города",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-blackalblade-1.jpg": {
+          "sha": "c54715e5b9b6c96f78f97a01e08495b642b6f8621b6d46e52614d1e709d424bd",
+          "width": 300,
+          "height": 223,
+          "alt": "Блэкалблейд на южной границе Ондима. На северо-западе у моря стоит Тур, на северо-востоке — Тэрмболд. К югу лежат баронство Великого Дуба и Оэбл."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Thur",
+        "Taermbold",
+        "Ondeeme",
+        "The Barony of Great Oak",
+        "Oeble",
+        "Middle Mukshar",
+        "Nether Mukshar",
+        "Sorndorn",
+        "The Grand Duchy of Shantal",
+        "Blackalblade"
+      ]
+    },
+    {
+      "id": "BK-011",
+      "title": "Пограничные Королевства. Чёрный Амбар",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a",
+      "listed": "2006-05-31",
+      "date": "2026-12-26T09:15:15+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 152,
+      "position": 90,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-blackbarn.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-blackbarn",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060531a",
+      "originalTitle": "The Border Kingdoms: Blackbarn",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a\">Blackbarn</a> (2006-05-31)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a\">Blackbarn</a> (2006-05-31)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "7b8fb02e73a399d9485f5696d0d594bb70e2ae24aaeed89604c8f32f362a80f4",
+      "snapshotHash": "68a6236c67540895cad2fd0d7fdce704d97e5dd55e81183c5ee86bb0b9fd9abc",
+      "numbers": [
+        "05",
+        "31",
+        "2006",
+        "9",
+        "8"
+      ],
+      "ruNumbers": [
+        "31",
+        "2006",
+        "9",
+        "8"
+      ],
+      "ratings": [
+        {
+          "en": "The Silent Knight",
+          "ru": "«Безмолвном рыцаре»",
+          "quality": "Excellent/Expensive",
+          "translated": "превосходное качество, высокие цены"
+        },
+        {
+          "en": "The Black Boot",
+          "ru": "«Чёрном сапоге»",
+          "quality": "Good/Moderate",
+          "translated": "хорошее качество, умеренные цены"
+        },
+        {
+          "en": "The Unsnug Snail",
+          "ru": "«Неуютной улитки»",
+          "quality": "Fair/Moderate",
+          "translated": "сносное качество, умеренные цены"
+        },
+        {
+          "en": "The Laughing Cat",
+          "ru": "«Смеющегося кота»",
+          "quality": "Good/Moderate",
+          "translated": "хорошее качество, умеренные цены"
+        },
+        {
+          "en": "The Minstrel's Folly",
+          "ru": "«Причуду менестреля»",
+          "quality": "Good/Expensive",
+          "translated": "хорошее качество, высокие цены"
+        },
+        {
+          "en": "Old Nag",
+          "ru": "«Старую клячу»",
+          "quality": "Fair/Cheap",
+          "translated": "сносное качество, низкие цены"
+        },
+        {
+          "en": "Dance With The Knights",
+          "ru": "«Танец с рыцарями»",
+          "quality": "Poor/Cheap",
+          "translated": "плохое качество, низкие цены"
+        }
+      ],
+      "imageLinks": [],
+      "rubrics": [
+        "Чёрный Амбар",
+        "Проклятие Чёрного Амбара",
+        "Призрачные Копья",
+        "На заметку приезжим",
+        "Местное предание",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-blackbarn-1.jpg": {
+          "sha": "e1edb609bd53074a3df2fd987c2da71f297a3ee972595373a5f4b5ce6a808396",
+          "width": 300,
+          "height": 205,
+          "alt": "Чёрный Амбар у реки Скелптар. На западе отмечены Владение Горы и Скелптарская дорога, на юге — Земля Двух Принцев и Галлард."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Blackbarn",
+        "The Realm of the Mount",
+        "Hawkgarth",
+        "Rymdyl",
+        "The Scelptar Road",
+        "The Land of Two Princes",
+        "Gallard"
+      ]
+    },
+    {
+      "id": "BK-012",
+      "title": "Пограничные Королевства. Блоутар",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a",
+      "listed": "2006-06-07",
+      "date": "2026-12-26T09:22:03+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 97,
+      "position": 91,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-bloutar.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-bloutar",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060607a",
+      "originalTitle": "The Border Kingdoms: Bloutar",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a\">Bloutar</a> (2006-06-07)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a\">Bloutar</a> (2006-06-07)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "cb6900f88b614a74cbe092e62818b3dbb521df694c4f3500a60b2ad0bc7a6111",
+      "snapshotHash": "2f15d76a28fa59faea557b3416bfe4a6003030609001b0d3d7fbaa5b8753c1ab",
+      "numbers": [
+        "06",
+        "07",
+        "2006"
+      ],
+      "ruNumbers": [
+        "7",
+        "2006"
+      ],
+      "ratings": [
+        {
+          "en": "Althyn's Lodge",
+          "ru": "«Приюте Алтина»",
+          "quality": "Fair/Moderate",
+          "translated": "сносное качество, умеренные цены"
+        },
+        {
+          "en": "The Spitted Stag",
+          "ru": "«Олень на вертеле»",
+          "quality": "Good/Expensive",
+          "translated": "хорошее качество, высокие цены"
+        }
+      ],
+      "imageLinks": [],
+      "rubrics": [
+        "Блоутар",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-bloutar-1.jpg": {
+          "sha": "42d0f3dc4e40a751e5ef06354ca955077062f1aae74cd80ed24de91caefbad15",
+          "width": 250,
+          "height": 190,
+          "alt": "Блоутар у южной опушки леса Курт. На юго-западе отмечены Совиная Твердыня и дорога Лучный Выстрел, внизу — Длинноскальный тракт."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Bloutar",
+        "The Green Road",
+        "The Bowshot",
+        "Owlhold",
+        "Longcrag Ride"
+      ]
+    },
+    {
+      "id": "BK-013",
+      "title": "Пограничные Королевства. Лучный Выстрел",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a",
+      "listed": "2006-06-14",
+      "date": "2026-12-26T09:31:31+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 206,
+      "position": 92,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-bowshot.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-bowshot",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060614a",
+      "originalTitle": "The Border Kingdoms: Bowshot",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a\">Bowshot</a> (2006-06-14)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a\">Bowshot</a> (2006-06-14)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "a5488e570cab97ee338207af93fb6e114c08dffc258066f98ff8725ac9f03708",
+      "snapshotHash": "04562648480d66afe89b23744d5ecad59b22b81f346860e314f0bad20eb33132",
+      "numbers": [
+        "06",
+        "14",
+        "2006",
+        "4",
+        "2",
+        "18",
+        "19",
+        "5",
+        "2",
+        "17",
+        "18",
+        "9",
+        "10",
+        "5",
+        "4",
+        "7",
+        "2",
+        "6",
+        "1",
+        "2",
+        "8",
+        "18",
+        "16",
+        "8",
+        "3",
+        "16"
+      ],
+      "ruNumbers": [
+        "14",
+        "2006",
+        "4",
+        "2",
+        "18",
+        "19",
+        "5",
+        "2",
+        "17",
+        "18",
+        "9",
+        "10",
+        "5",
+        "4",
+        "7",
+        "2",
+        "6",
+        "1",
+        "2",
+        "8",
+        "18",
+        "16",
+        "8",
+        "3",
+        "16"
+      ],
+      "ratings": [
+        {
+          "en": "The Griffon Aflame",
+          "quality": "Good/Moderate",
+          "translated": "хорошее качество, умеренные цены"
+        },
+        {
+          "en": "Hathlock House",
+          "quality": "Fair/Moderate",
+          "translated": "сносное качество, умеренные цены"
+        },
+        {
+          "en": "The Wolf Belt",
+          "quality": "Fair/Expensive",
+          "translated": "сносное качество, высокие цены"
+        },
+        {
+          "en": "Sabroar's Hold",
+          "quality": "Excellent/Moderate",
+          "translated": "превосходное качество, умеренные цены"
+        },
+        {
+          "en": "Jester's Hollow",
+          "quality": "Excellent/Moderate",
+          "translated": "превосходное качество, умеренные цены"
+        },
+        {
+          "en": "The Four Stags",
+          "quality": "Good/Expensive",
+          "translated": "хорошее качество, высокие цены"
+        }
+      ],
+      "imageLinks": [],
+      "rubrics": [
+        "Лучный Выстрел",
+        "«Грифон в пламени»",
+        "Павший Сокол",
+        "Мост Тролльей Головы",
+        "«Дом Хатлока»",
+        "«Волчий пояс»",
+        "«Оплот Саброра»",
+        "Лощина Шута",
+        "«Четыре оленя»",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-bowshot-1.jpg": {
+          "sha": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+          "width": 250,
+          "height": 131,
+          "alt": "Лучный Выстрел в Совиной Твердыне. На севере Зелёная дорога связывает Оэбл и Блоутар, на юге проходит Длинноскальный тракт."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Oeble",
+        "The Green Road",
+        "Bloutar",
+        "The Bowshot",
+        "Owlhold",
+        "Longcrag Ride",
+        "The Swordpoint Streams"
+      ]
+    },
+    {
+      "id": "BK-014",
+      "title": "Пограничные Королевства. Сожжённые Мосты",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a",
+      "listed": "2006-06-21",
+      "date": "2026-12-26T09:43:29+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 64,
+      "position": 93,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-burntbridges.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-burntbridges",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060621a",
+      "originalTitle": "The Border Kingdoms: Burntbridges",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a\">Burntbridges</a> (2006-06-21)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a\">Burntbridges</a> (2006-06-21)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html"
+      ],
+      "sourceHash": "b8c1e949586d10819bcb5b0b0240e6cb9df243a124190be3d3ceff9de837afdc",
+      "snapshotHash": "00c1b8ad55776f0dfe3fe2d7a31ff4d45fa10a3b5481070742f291c12f3b4d20",
+      "numbers": [
+        "06",
+        "21",
+        "2006",
+        "1317"
+      ],
+      "ruNumbers": [
+        "21",
+        "2006",
+        "1317"
+      ],
+      "ratings": [],
+      "imageLinks": [],
+      "rubrics": [
+        "Сожжённые Мосты",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-burntbridges-1.jpg": {
+          "sha": "d161034f8779332334a22df8c114fa6f0e8c7eaff8b7faed50717aecfcfff614",
+          "width": 250,
+          "height": 158,
+          "alt": "Сожжённые Мосты и Скелптарская дорога. У побережья отмечены Сулдамма, Селпт и Устье Скелптара."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Caldarth, the River Racing",
+        "River Balacrit",
+        "Burntbridges",
+        "The Scelptar Road",
+        "Suldamma",
+        "Selpt",
+        "Scelptarmouth",
+        "Dapplegate"
+      ]
+    },
+    {
+      "id": "BK-015",
+      "title": "Пограничные Королевства. Пёстрые Врата",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a",
+      "listed": "2006-06-28",
+      "date": "2026-12-26T09:50:38+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 150,
+      "position": 94,
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/border-kingdoms-dapplegate.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-dapplegate",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      },
+      "author": "Ed Greenwood",
+      "printId": "dnd/frbk/20060628a",
+      "originalTitle": "The Border Kingdoms: Dapplegate",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a\">Dapplegate</a> (2006-06-28)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a\">Dapplegate</a> (2006-06-28)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html"
+      ],
+      "sourceHash": "5733992bf7ae1f93e37417f76d4758220e0115e07764943e34963200afc95e58",
+      "snapshotHash": "927fbc48f857e3893648f316d4f0d055226b58f4e3dfd95be72779725f5baafd",
+      "numbers": [
+        "06",
+        "28",
+        "2006",
+        "21",
+        "6",
+        "5",
+        "2",
+        "6",
+        "4"
+      ],
+      "ruNumbers": [
+        "28",
+        "2006",
+        "100",
+        "21",
+        "6",
+        "5",
+        "2",
+        "6",
+        "4"
+      ],
+      "ratings": [
+        {
+          "en": "The Chased Unicorn",
+          "ru": "«Преследуемый единорог»",
+          "quality": "Excellent/Expensive",
+          "translated": "превосходное качество, высокие цены"
+        },
+        {
+          "en": "The Old Tin Tankard",
+          "ru": "«Старая оловянная кружка»",
+          "quality": "Good/Moderate",
+          "translated": "хорошее качество, умеренные цены"
+        },
+        {
+          "en": "The Watchful Warrior",
+          "ru": "«Бдительный воин»",
+          "quality": "Fair/Moderate",
+          "translated": "сносное качество, умеренные цены"
+        },
+        {
+          "en": "Mistfall House",
+          "ru": "«Дом туманов»",
+          "quality": "Excellent/Moderate",
+          "translated": "превосходное качество, умеренные цены"
+        },
+        {
+          "en": "Black Blasko's",
+          "ru": "«У Чёрного Бласко»",
+          "quality": "Good/Moderate",
+          "translated": "хорошее качество, умеренные цены"
+        },
+        {
+          "en": "Tarnalar's Tipple",
+          "ru": "«Выпивка у Тарналара»",
+          "quality": "Poor/Moderate",
+          "translated": "плохое качество, умеренные цены"
+        }
+      ],
+      "imageLinks": [],
+      "rubrics": [
+        "Пёстрые Врата",
+        "Об авторе"
+      ],
+      "files": {
+        "public/images/border-kingdoms-dapplegate-1.jpg": {
+          "sha": "6e2c990aedf032f60d5f92d8de1fbd0312241bb7ba235cd2d2ef7f27dbe3648d",
+          "width": 325,
+          "height": 226,
+          "alt": "Пограничные Королевства. Красным выделен участок побережья возле Устья Скелптара. На увеличенной карте Пёстрые Врата отмечены у северной границы Бедорна, южнее лежит Опарл."
+        }
+      },
+      "protocol": "after80-recheck.txt",
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "Shining Sea",
+        "Shaar",
+        "Burntbridges",
+        "The Land of Two Princes",
+        "Suldamma",
+        "Selpt",
+        "Scelptarmouth",
+        "Gallard",
+        "Dapplegate",
+        "Bedorn",
+        "Oparl",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ]
+    }
+  ],
+  "totals": {
+    "new": 1,
+    "images": 10,
+    "links": 0,
+    "outside": 1,
+    "cover": 0,
+    "terms": 1376,
+    "numerals": 92,
+    "imageLinks": 1,
+    "unique": 10,
+    "rubrics": 44,
+    "ratings": 29,
+    "newRefs": 351,
+    "reports": 86,
+    "variants": 54
+  },
+  "otherReferences": {},
+  "crossReferences": {
+    "RU-001": [
+      "inn",
+      "catapults",
+      "taproom",
+      "merchant",
+      "temple",
+      "locks",
+      "castle"
+    ],
+    "RU-002": [
+      "taproom",
+      "brass"
+    ],
+    "RU-003": [
+      "auras",
+      "staff",
+      "sourcebook"
+    ],
+    "RU-005": [
+      "swords",
+      "stags"
+    ],
+    "RU-007": [
+      "crossbows"
+    ],
+    "RU-008": [
+      "chests",
+      "chain",
+      "locks",
+      "brass"
+    ],
+    "RU-009": [
+      "locks",
+      "chain"
+    ],
+    "RU-011": [
+      "castle"
+    ],
+    "RU-012": [
+      "swords",
+      "temple"
+    ],
+    "RU-013": [
+      "chests",
+      "hunters",
+      "locks"
+    ],
+    "RU-014": [
+      "agents"
+    ],
+    "RU-015": [
+      "temple",
+      "brass",
+      "auras",
+      "agents",
+      "lance"
+    ],
+    "RU-016": [
+      "crates"
+    ],
+    "RU-017": [
+      "chain",
+      "staff",
+      "crates",
+      "spiders"
+    ],
+    "RU-018": [
+      "tavern"
+    ],
+    "RU-019": [
+      "spiders",
+      "settlements",
+      "temple",
+      "agents"
+    ],
+    "RU-020": [
+      "chests",
+      "locks",
+      "chain",
+      "tombs",
+      "cairn",
+      "swords",
+      "crates",
+      "castle",
+      "crossbows",
+      "spiders",
+      "archers"
+    ],
+    "RU-021": [
+      "locks",
+      "swords",
+      "prison cells"
+    ],
+    "RU-023": [
+      "Watch"
+    ],
+    "RU-024": [
+      "auras",
+      "locks",
+      "adventuring band",
+      "temple",
+      "merchant"
+    ],
+    "RU-026": [
+      "settlements",
+      "temple"
+    ],
+    "RU-027": [
+      "spiders",
+      "settlements"
+    ],
+    "RU-028": [
+      "chain",
+      "agents",
+      "hunters",
+      "auras",
+      "Str",
+      "chests",
+      "spiders"
+    ],
+    "PG-001": [
+      "architecture",
+      "castle",
+      "tavern",
+      "warehouses",
+      "merchant",
+      "taproom",
+      "tombs"
+    ],
+    "PG-002": [
+      "temple",
+      "swords",
+      "agents",
+      "hostile",
+      "shrine",
+      "merchant",
+      "Str",
+      "tavern"
+    ],
+    "PG-003": [
+      "Polyhedron",
+      "pirate",
+      "magistrate",
+      "warehouses",
+      "Str"
+    ],
+    "PG-004": [
+      "Polyhedron",
+      "agents",
+      "architecture",
+      "spiders",
+      "inn"
+    ],
+    "PG-005": [
+      "Polyhedron",
+      "crossbows",
+      "Str",
+      "castle",
+      "settlements",
+      "shrine",
+      "agents",
+      "auras",
+      "magic weapons"
+    ],
+    "PG-006": [
+      "Polyhedron",
+      "axe",
+      "wagons",
+      "chain"
+    ],
+    "PG-007": [
+      "Str",
+      "merchant",
+      "architecture",
+      "agents",
+      "tavern",
+      "crossbows",
+      "castle",
+      "pirate"
+    ],
+    "PG-008": [
+      "Polyhedron",
+      "castle",
+      "archers"
+    ],
+    "PG-009": [
+      "Str",
+      "crossbows",
+      "quest",
+      "jewelers",
+      "merchant"
+    ],
+    "PG-010": [
+      "temple",
+      "wagons",
+      "merchant",
+      "Str"
+    ],
+    "PG-011": [
+      "Download The Map",
+      "shrine",
+      "emperors",
+      "auras",
+      "Str",
+      "magic weapons"
+    ],
+    "PG-012": [
+      "Str",
+      "magic weapons",
+      "temple",
+      "castle"
+    ],
+    "PG-013": [
+      "Polyhedron",
+      "pirate",
+      "keep",
+      "temple",
+      "settlements",
+      "Duke"
+    ],
+    "PG-014": [
+      "merchant",
+      "temple",
+      "keep",
+      "shrine",
+      "Str"
+    ],
+    "PG-015": [
+      "temple",
+      "auras",
+      "Str",
+      "agents"
+    ],
+    "PG-016": [
+      "crates",
+      "crossbows",
+      "Str",
+      "sourcebook"
+    ],
+    "PG-017": [
+      "crossbows",
+      "Str",
+      "temple",
+      "tavern",
+      "agents",
+      "merchant"
+    ],
+    "PG-018": [
+      "Polyhedron",
+      "wagons",
+      "agents",
+      "prison cells"
+    ],
+    "PG-019": [
+      "settlements",
+      "tombs",
+      "merchant",
+      "auras",
+      "Str",
+      "hunters",
+      "agents",
+      "warehouses",
+      "inn",
+      "pirate",
+      "crossbows"
+    ],
+    "PG-020": [
+      "barter",
+      "Str",
+      "temple",
+      "auras"
+    ],
+    "PG-021": [
+      "Str",
+      "merchant",
+      "auras"
+    ],
+    "PG-022": [
+      "merchant",
+      "Str",
+      "inn",
+      "tavern",
+      "agents",
+      "bodyguards",
+      "tombs"
+    ],
+    "PG-023": [
+      "temple",
+      "settlements",
+      "Str",
+      "warhorses",
+      "wagons",
+      "crossbows",
+      "hostile"
+    ],
+    "PG-024": [
+      "pirate",
+      "temple",
+      "merchant",
+      "Watch",
+      "fell magic",
+      "settlements",
+      "castle",
+      "keep",
+      "shrine",
+      "Str"
+    ],
+    "PG-025": [
+      "Str",
+      "temple",
+      "crossbows"
+    ],
+    "PG-026": [
+      "agents",
+      "Str",
+      "merchant",
+      "shrine"
+    ],
+    "PG-027": [
+      "merchant",
+      "wagons",
+      "settlements",
+      "temple",
+      "Watch",
+      "pelts",
+      "shrine",
+      "magic weapons",
+      "Str",
+      "hunters"
+    ],
+    "PG-028": [
+      "temple",
+      "shrine",
+      "agents",
+      "merchant",
+      "wagons",
+      "barter"
+    ],
+    "PG-029": [
+      "merchant",
+      "tombs",
+      "Str",
+      "swords",
+      "warhorses"
+    ],
+    "PG-030": [
+      "agents",
+      "seneschals",
+      "temple",
+      "warehouses",
+      "crates",
+      "Str",
+      "High Captain",
+      "pirate",
+      "spellcasting abilities"
+    ],
+    "RT-001": [
+      "merchant",
+      "agents",
+      "swords",
+      "wagons"
+    ],
+    "RT-002": [
+      "merchant",
+      "agents",
+      "wagons"
+    ],
+    "RT-003": [
+      "barges",
+      "temple",
+      "chain",
+      "prison cells"
+    ],
+    "RT-004": [
+      "temple",
+      "tombs",
+      "tavern"
+    ],
+    "RT-005": [
+      "tavern",
+      "keep",
+      "chain"
+    ],
+    "RT-006": [
+      "watchtowers"
+    ],
+    "RT-007": [
+      "merchant"
+    ],
+    "RT-008": [
+      "wagons"
+    ],
+    "RT-009": [
+      "agents",
+      "merchant"
+    ],
+    "RT-010": [
+      "architecture",
+      "tavern",
+      "merchant"
+    ],
+    "RT-011": [
+      "merchant"
+    ],
+    "RT-012": [
+      "temple",
+      "settlements",
+      "shrine",
+      "castle"
+    ],
+    "RT-013": [
+      "castle",
+      "inn",
+      "agents",
+      "shrine",
+      "chests"
+    ],
+    "RT-014": [
+      "Ed",
+      "Greenwood"
+    ],
+    "RT-015": [
+      "Ed",
+      "Greenwood",
+      "wagons"
+    ],
+    "RT-016": [
+      "Ed",
+      "Greenwood",
+      "chain",
+      "merchant",
+      "agents"
+    ],
+    "RT-017": [
+      "Ed",
+      "Greenwood",
+      "settlements",
+      "taproom",
+      "tavern",
+      "cider",
+      "healers",
+      "axe",
+      "swords"
+    ],
+    "RT-018": [
+      "Ed",
+      "Greenwood",
+      "Str"
+    ],
+    "RT-019": [
+      "Ed",
+      "Greenwood",
+      "settlements",
+      "shrine"
+    ],
+    "RT-020": [
+      "Ed",
+      "Greenwood",
+      "merchant",
+      "temple"
+    ],
+    "RT-021": [
+      "Ed",
+      "Greenwood",
+      "Str",
+      "inn",
+      "taproom",
+      "crossbows",
+      "tavern",
+      "magic daggers"
+    ],
+    "BK-001": [
+      "swords",
+      "brigands",
+      "castle"
+    ],
+    "BK-002": [
+      "bodyguards",
+      "temple",
+      "agents",
+      "tombs"
+    ],
+    "BK-003": [
+      "jewelers",
+      "agents"
+    ],
+    "BK-004": [
+      "brigands"
+    ],
+    "BK-005": [
+      "crafters",
+      "Watch",
+      "crates"
+    ],
+    "BK-006": [
+      "brigands",
+      "swords"
+    ],
+    "BK-007": [
+      "bodyguards",
+      "archers",
+      "inn"
+    ],
+    "BK-008": [
+      "bodyguards",
+      "pirate"
+    ],
+    "BK-009": [
+      "cairn",
+      "wagons"
+    ],
+    "BK-011": [
+      "wagons",
+      "barges",
+      "locks"
+    ],
+    "BK-012": [
+      "wagons"
+    ],
+    "BK-013": [
+      "wagons",
+      "settlements"
+    ]
+  },
+  "variants": {
+    "RU-001": {
+      "taproom": [
+        "Строка снимка 28",
+        "В этом контексте — «общий зал «Зияющего портала»»."
+      ]
+    },
+    "RU-002": {
+      "taproom": [
+        "Строка снимка 20",
+        "В этом контексте — «общий зал «Зияющего портала»»."
+      ]
+    },
+    "RU-014": {
+      "agents": [
+        "Строка снимка 182",
+        "В этом контексте — «Арфисты, сотрудничающие с Лордами»."
+      ]
+    },
+    "RU-015": {
+      "lance": [
+        "Строка снимка 685",
+        "В этом контексте — «кавалерийское копьё»."
+      ]
+    },
+    "RU-019": {
+      "agents": [
+        "Строка снимка 119",
+        "В этом контексте — «доверенные лица»."
+      ]
+    },
+    "RU-020": {
+      "tombs": [
+        "Строка снимка 148",
+        "В этом контексте — «усыпальница»."
+      ],
+      "cairn": [
+        "Строка снимка 160",
+        "В этом контексте — «груды камней похожи на могильные холмики»."
+      ],
+      "crossbows": [
+        "Строка снимка 262",
+        "Как определение в сочетании «арбалетные болты»."
+      ]
+    },
+    "RU-021": {
+      "prison cells": [
+        "Строка снимка 86",
+        "В этом контексте — «камеры»."
+      ]
+    },
+    "RU-024": {
+      "adventuring band": [
+        "Строка снимка 59",
+        "В этом контексте — «отряд»."
+      ],
+      "merchant": [
+        "Строка снимка 82",
+        "В этом контексте — «торговцы пряностями»."
+      ]
+    },
+    "RU-027": {
+      "spiders": [
+        "Строка снимка 158",
+        "В этом контексте — «паучьи узоры»."
+      ]
+    },
+    "PG-001": {
+      "architecture": [
+        "№ 7",
+        "В этом контексте — «зодчество»."
+      ],
+      "taproom": [
+        "№ 28",
+        "В этом контексте — «общий зал»."
+      ],
+      "tombs": [
+        "№ 35",
+        "В этом контексте — «усыпальницы»."
+      ]
+    },
+    "PG-004": {
+      "agents": [
+        "№ 29",
+        "В этом контексте — «помощники Турланга»."
+      ],
+      "inn": [
+        "№ 77",
+        "В этом контексте — «трактир»."
+      ]
+    },
+    "PG-005": {
+      "agents": [
+        "№ 221",
+        "В этом контексте — «слуга Темпуса»."
+      ]
+    },
+    "PG-011": {
+      "Download The Map": [
+        "№ 33",
+        "При ссылке на ту же карту «Скачать её можно здесь»."
+      ]
+    },
+    "PG-013": {
+      "pirate": [
+        "№ 7",
+        "О женщине «пиратка»."
+      ],
+      "keep": [
+        "№ 27",
+        "В этом контексте — «замок»."
+      ]
+    },
+    "PG-014": {
+      "keep": [
+        "№ 32",
+        "В этом контексте — «крепость Андалбруин»."
+      ]
+    },
+    "PG-016": {
+      "sourcebook": [
+        "№ 140",
+        "В этом контексте — «книга»."
+      ]
+    },
+    "PG-018": {
+      "wagons": [
+        "№ 27",
+        "В этом контексте — «телега»."
+      ],
+      "agents": [
+        "№ 39",
+        "В этом контексте — «посредник»."
+      ],
+      "prison cells": [
+        "№ 57",
+        "В этом контексте — «камера»."
+      ]
+    },
+    "PG-020": {
+      "barter": [
+        "№ 27",
+        "В этом контексте — «выменивают»."
+      ]
+    },
+    "PG-022": {
+      "inn": [
+        "№ 51",
+        "В этом контексте — «трактир»."
+      ]
+    },
+    "PG-023": {
+      "hostile": [
+        "№ 94",
+        "В этом контексте — «враждебно настроенные бедины»."
+      ]
+    },
+    "PG-024": {
+      "pirate": [
+        "№ 20",
+        "В этом контексте — «пиратское золото»."
+      ],
+      "merchant": [
+        "№ 35",
+        "Первое самостоятельное употребление, в № 22 часть сочетания «купец-волшебник»."
+      ],
+      "keep": [
+        "№ 74",
+        "В этом контексте — «крепость»."
+      ]
+    },
+    "PG-027": {
+      "merchant": [
+        "№ 3",
+        "Разъездные торговцы, в № 47 купец."
+      ],
+      "magic weapons": [
+        "№ 77",
+        "В тексте «волшебное оружие»."
+      ],
+      "hunters": [
+        "№ 99",
+        "Передано через занятие бединов, зарабатывавших на жизнь охотой."
+      ]
+    },
+    "PG-028": {
+      "barter": [
+        "№ 54",
+        "В этом контексте — «выменивают»."
+      ]
+    },
+    "PG-030": {
+      "spellcasting abilities": [
+        "№ 84",
+        "У бэйнлара передано глаголом «творит заклинания как клерик 6-го уровня»."
+      ]
+    },
+    "RT-001": {
+      "swords": [
+        "№ 12",
+        "Здесь оружие, отдельно от Побережья Мечей."
+      ]
+    },
+    "RT-004": {
+      "tombs": [
+        "№ 9",
+        "В этом контексте — «усыпальницы и могилы»."
+      ]
+    },
+    "RT-005": {
+      "keep": [
+        "№ 7",
+        "В этом контексте — «крепость»."
+      ]
+    },
+    "RT-010": {
+      "architecture": [
+        "№ 6",
+        "В этом контексте — «перестроили город»."
+      ]
+    },
+    "RT-012": {
+      "settlements": [
+        "№ 5",
+        "В Шилмисте речь о крупных селениях."
+      ]
+    },
+    "RT-016": {
+      "agents": [
+        "№ 24",
+        "В этом контексте — «выполняют поручения»."
+      ]
+    },
+    "RT-017": {
+      "taproom": [
+        "№ 19",
+        "В этом контексте — «общий зал»."
+      ],
+      "healers": [
+        "№ 21",
+        "В этом контексте — «лекарь»."
+      ]
+    },
+    "RT-020": {
+      "merchant": [
+        "№ 7",
+        "В этом контексте — «торговец»."
+      ]
+    },
+    "RT-021": {
+      "taproom": [
+        "№ 15",
+        "В этом контексте — «таверна при постоялом дворе»."
+      ],
+      "magic daggers": [
+        "№ 22",
+        "В этом контексте — «волшебный кинжал»."
+      ]
+    },
+    "BK-004": {
+      "brigands": [
+        "№ 4",
+        "В этом контексте — «разбойничьи цитадели»."
+      ]
+    },
+    "BK-006": {
+      "brigands": [
+        "№ 5",
+        "В балладе «лиходеи», ниже в прозе «разбойники»."
+      ],
+      "swords": [
+        "№ 7",
+        "Здесь мечи как оружие, отдельно от названия войска."
+      ]
+    },
+    "BK-009": {
+      "cairn": [
+        "№ 12",
+        "В этом контексте — «пирамидки из камней»."
+      ]
+    },
+    "BK-012": {
+      "wagons": [
+        "№ 11",
+        "В этом контексте — «тележные колеи»."
+      ]
+    },
+    "BK-013": {
+      "settlements": [
+        "№ 9",
+        "Здесь одиночное поселение, бывший посёлок лесников."
+      ]
+    }
+  },
+  "scope": {
+    "RU-001": {
+      "terms": 121,
+      "state": "done",
+      "files": 10,
+      "images": 10,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "2e723df06a65b3ac0d52bfb69e6a372b74ff5acc25fc8e78250470c9006458f1",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-002": {
+      "terms": 67,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/&origin=dnd_ru_20050309b"
+      ],
+      "checksum": "eb55fd72332b42e8f09799ba575785e1c8b36d917caa565c9bbd1f4e2000a2e3",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-003": {
+      "terms": 97,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/179290000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "06ea8e8b52d3ff01447bb1de67903d23600f4095ff0191b2efd82234e1c69ac9",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-004": {
+      "terms": 71,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c&page=103",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/886610000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "bc549becf3fb73a47a6f0f5cae63870b8992e6ab91c6851eea1fde1315f73431",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-005": {
+      "terms": 75,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "fb6818b4138977f5e1dfee61a67564bb90274c5e7f0322863df7f86fc6ba389f",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-006": {
+      "terms": 28,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-room-12-top-three-rooms",
+        "/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well",
+        "/posts/forgotten-realms/undermountain-room-2-down-on-their-luck",
+        "/posts/forgotten-realms/undermountain-room-3-antimagic-room",
+        "/posts/forgotten-realms/undermountain-room-4-the-hall-of-mirrors",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://boards1.wizards.com/showthread.php?t=417645",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050422b"
+      ],
+      "checksum": "755c59482c07ae9ff0509cd2a77cd8eaa56ae8f9bb6828ee0d02f9b50a8b2709",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-007": {
+      "terms": 102,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "bfc09581166dd6ad0072227a8c1fa93830d9d380928966021ffc94ff6438f97c",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-008": {
+      "terms": 114,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-room-1-the-bottom-of-the-well",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "fcdba52040170a061eaea8f0641ec95dde2b6604bf6276e76213f43d34b5c3a1",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-009": {
+      "terms": 101,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "checksum": "e2040d08cc90a98811d782fbd8c5c984403da768977758f6e65816367e1d11f8",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-010": {
+      "terms": 105,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000"
+      ],
+      "checksum": "c123c979bf4d91b33410e7c6bc48b8bbaa9e83219c976e769ec5bd827bd66938",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-011": {
+      "terms": 73,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000"
+      ],
+      "checksum": "42fa12a058cd16d90d8116e774f3b338206b59950373816f5889f412e7233aeb",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-012": {
+      "terms": 101,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/fracc/965660000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/886610000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/965820000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000"
+      ],
+      "checksum": "e0c48278c9bf3a0bbb6de6b2ec5cd470bb39641237d1c8331e921a23521b1c72",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-013": {
+      "terms": 132,
+      "state": "done",
+      "files": 0,
+      "images": 0,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "fae5def2a9a80c65db9d8098cdfab7effb1ed353ce4e9d2ea01d3f7b8480788c",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-014": {
+      "terms": 114,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/179210000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/176640000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000"
+      ],
+      "checksum": "2b1da5f2d474818b2e50b2383cee51815321576e54376c95caffa8d2385b83e1",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-015": {
+      "terms": 214,
+      "state": "done",
+      "files": 3,
+      "images": 6,
+      "checked": true,
+      "anchors": 3,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-call-to-adventurers-contest",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-call-to-adventurers-contest",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/undermountain-call-to-adventurers-contest"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/886430000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/177410000",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/dx20020801x",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/881690000"
+      ],
+      "checksum": "1251ddbe0ddf51ec0d917052580dc75e4ae6335e86ce4a84ec07388d7c5a7eb9",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-016": {
+      "terms": 85,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000"
+      ],
+      "checksum": "153e99b46bb116877538307b163ac49549c8e3c5c5eb6a776116d9f8a21c81ab",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-017": {
+      "terms": 101,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=dnd/mi/20050915a",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000"
+      ],
+      "checksum": "cecbbb0cfba4a48bdb831019356d12ce7a5ca6dbb110371bf54f5c028827fff7",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-018": {
+      "terms": 103,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "checksum": "60ff1f7d04248bed92220fd2d872e243b31538ad0834a0f54cd4fc41c05d135b",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-019": {
+      "terms": 108,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "checksum": "b484273c7c7891b4d88f23d5a4cd2b2cd172da4b627400848aa66370b918fb2a",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-020": {
+      "terms": 101,
+      "state": "done",
+      "files": 0,
+      "images": 0,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "54324dcb6060c8a1d9103b23a6d2ded709027c024cdc84f68ebaa48e380531ba",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-021": {
+      "terms": 120,
+      "state": "done",
+      "files": 3,
+      "images": 3,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/177580000",
+        "http://archive.wizards.com/default.asp?x=products/fracc/177380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000"
+      ],
+      "checksum": "f28c634acecd8cfc128e847bccb59f970283d929d4a80093808d37a94181f409",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-022": {
+      "terms": 92,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966250000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000"
+      ],
+      "checksum": "aab75cb60bf097043e32b9bae806c01be2f0c992e69aa2debac9da5fd82374ff",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-023": {
+      "terms": 76,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000"
+      ],
+      "checksum": "7f53655e6d4b75d946acdd73a7326890ab60f17ebab681122efdb87892bd3d3a",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-024": {
+      "terms": 161,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966280000"
+      ],
+      "checksum": "9f99ea906d82c9b61dee0843884d1f3a35c99aa030c60033b6b0d83f7d837324",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-025": {
+      "terms": 86,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://www.adobe.com/products/acrobat/readstep2.html",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965830000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966240000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/966990000"
+      ],
+      "checksum": "3c3f0eb1a26f5d3e5ee7c0c761e86b2c302aa5ea7c6dcf6d9305680696ca0f3a",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-026": {
+      "terms": 138,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060125a",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/965800000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967380000",
+        "http://archive.wizards.com/default.asp?x=products/dndmin/967010000"
+      ],
+      "checksum": "ecc5ed756d728bea7846fe6923320647dfbec2ab2a07c508028c3881ec151ef4",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-027": {
+      "terms": 102,
+      "state": "done",
+      "files": 4,
+      "images": 4,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060301a",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c"
+      ],
+      "checksum": "a06656b52af34939122f0da7eae9b76270adce586764d27a19bdd668138abf31",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RU-028": {
+      "terms": 582,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction",
+        "/posts/forgotten-realms/return-to-undermountain-introduction"
+      ],
+      "outbound": [
+        "http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/readstep2.html&origin=dnd_ru_20060405a",
+        "http://archive.wizards.com/default.asp?x=dnd/ru/20050309c",
+        "http://www.wizards.com/d20",
+        "http://www.wizards.com/forgottenrealms",
+        "http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip",
+        "http://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip"
+      ],
+      "checksum": "2cfcd07e3f29d9bbb337f945b284fc83451e6f71d6f25547292fe99454b6508a",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-001": {
+      "terms": 136,
+      "state": "done",
+      "files": 0,
+      "images": 0,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_RogerM.asp"
+      ],
+      "checksum": "5815db966ec65ac8a1c3cac50e1183fa93ac6abbc8e7bd5990946f8fd1bb0134",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-002": {
+      "terms": 407,
+      "state": "done",
+      "files": 6,
+      "images": 6,
+      "checked": true,
+      "anchors": 15,
+      "inbound": [],
+      "outbound": [
+        "http://archive.wizards.com/catalog/product.asp?wtc11836",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20010223a",
+        "http://archive.wizards.com/dnd/main.asp?x=fr/welcome,3",
+        "http://boards.wizards.com/realms-bin/Ultimate.cgi?action=intro",
+        "https://www.realmshelps.net/monsters/block/Yuan-Ti_Tainted_One*",
+        "https://www.realmshelps.net/deities/domain/Evil",
+        "https://www.realmshelps.net/deities/domain/Scalykind"
+      ],
+      "checksum": "7f7581fe3fc3bc9d0bf68e0e1afcb5e135586b63a105a640b42182a38c84aad3",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-003": {
+      "terms": 314,
+      "state": "done",
+      "files": 5,
+      "images": 6,
+      "checked": true,
+      "anchors": 8,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "8c2c175565a92a29b88bd1bf4aeeccd8735f9582e2772d46cbdcbf117a5a1575",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-004": {
+      "terms": 182,
+      "state": "done",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 4,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "c55aad14d2048fbc84ba08f1a5eb36c72ed58d3c7e4fb6df89818f8d730f5d90",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-005": {
+      "terms": 690,
+      "state": "done",
+      "files": 6,
+      "images": 5,
+      "checked": true,
+      "anchors": 23,
+      "inbound": [],
+      "outbound": [
+        "http://archive.wizards.com/rpga/LG/main.asp?x=lg/welcome",
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+        "https://dungeonsanddragons.ru/modulzip/main.pdf#page=11",
+        "http://archive.wizards.com/catalog/product.asp?wtc11832",
+        "http://archive.wizards.com/catalog/product.asp?wtc11836",
+        "http://archive.wizards.com/catalog/product.asp?wtc11989",
+        "http://archive.wizards.com/catalog/product.asp?WTC11964"
+      ],
+      "checksum": "11b6c52368953ad589c1526567083f3027e22413266afdd6c8b413fd4c6ed4b1",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-006": {
+      "terms": 153,
+      "state": "done",
+      "files": 6,
+      "images": 6,
+      "checked": true,
+      "anchors": 4,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "0f426a13b91bc08dc766bbc3342c51ea22eb9f5521bc43e9d3bc6ebfe7779b89",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-007": {
+      "terms": 324,
+      "state": "done",
+      "files": 8,
+      "images": 8,
+      "checked": true,
+      "anchors": 4,
+      "inbound": [],
+      "outbound": [
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20020112a"
+      ],
+      "checksum": "960009c71c3f80b433ca9482ee74adfc65b783439c5e2f032c50b807e64d5a77",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-008": {
+      "terms": 118,
+      "state": "done",
+      "files": 2,
+      "images": 5,
+      "checked": true,
+      "anchors": 4,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "ba4b20b26afb779bc7969054a559208c4c5b2e628db34e23e040261ed590fcac",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-009": {
+      "terms": 305,
+      "state": "done",
+      "files": 3,
+      "images": 5,
+      "checked": true,
+      "anchors": 4,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020327045251/http://www.andycollins.net:80/"
+      ],
+      "checksum": "3ad4dbe10ce91619845cf7ee03dc6d33bd7ff84f75513fee079c114a8c9e1576",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-010": {
+      "terms": 443,
+      "state": "blocked",
+      "files": 6,
+      "images": 6,
+      "checked": true,
+      "anchors": 6,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169",
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845"
+      ],
+      "checksum": "ff97d1112393ab34ab46058896890ad1fc4a4160ffd1a18d5e8cb3b6b8be7833",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-011": {
+      "terms": 442,
+      "state": "done",
+      "files": 15,
+      "images": 15,
+      "checked": true,
+      "anchors": 21,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20010407054735/http://www.wizards.com:80/dnd/DnD_MW_Archive.asp"
+      ],
+      "checksum": "d067b74a683e106d05c352b3696647a0229ae32e5fe55d72422222b6f1e48989",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-012": {
+      "terms": 382,
+      "state": "done",
+      "files": 3,
+      "images": 3,
+      "checked": true,
+      "anchors": 6,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845",
+        "https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "3ac31f5b49ac5cf07f63d1bfdfc87ff1d906a92f353bf943ab95a0ad63a7f45e",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-013": {
+      "terms": 169,
+      "state": "blocked",
+      "files": 4,
+      "images": 4,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20161101074822/http://archive.wizards.com/default.asp?x=dnd/rp/20020717a"
+      ],
+      "checksum": "4ad65df0cf607f5b04cd17cd04744e6fea088ae4e6e5c6655202ad649e6ffcb7",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-014": {
+      "terms": 448,
+      "state": "done",
+      "files": 8,
+      "images": 8,
+      "checked": true,
+      "anchors": 22,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "f7cabec445947534576fad305adac189dece3ce15d31d7e3bfe9036b8668a4ff",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-015": {
+      "terms": 560,
+      "state": "done",
+      "files": 4,
+      "images": 7,
+      "checked": true,
+      "anchors": 6,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021015140641/http://www.wizards.com:80/catalog/product.asp?wtc11832"
+      ],
+      "checksum": "becee16a2fca517f71f33f4c21d3e048cc4db15eef4ceaac2a6c0caeb3472a29",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-016": {
+      "terms": 371,
+      "state": "done",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 7,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021015140641/http://www.wizards.com:80/catalog/product.asp?wtc11832",
+        "https://web.archive.org/web/20021015112146/http://www.wizards.com:80/catalog/product.asp?88643",
+        "https://web.archive.org/web/20021015121511/http://www.wizards.com:80/catalog/product.asp?88164"
+      ],
+      "checksum": "889f8da37c7e8d672f8f9cf23ff047f1c5918b4c1202eee65b9c32da9fe78cac",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-017": {
+      "terms": 460,
+      "state": "done",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021201193514/http://www.wizards.com:80/catalog/product.asp?WTC11840",
+        "https://web.archive.org/web/20021201210811/http://www.wizards.com:80/catalog/product.asp?wtc11857"
+      ],
+      "checksum": "11b37944188b02a7091cda9bd2a3baf4e2e5ae98fb7de7e73732b4aa671c71dd",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-018": {
+      "terms": 189,
+      "state": "done",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "0b7d8c79fb939da60a1e8c283aa46bb3bfe04ebd4f6b90f1a866be839fde82b5",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-019": {
+      "terms": 608,
+      "state": "done",
+      "files": 2,
+      "images": 5,
+      "checked": true,
+      "anchors": 10,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845"
+      ],
+      "checksum": "ca58f1e35a1cf5f6d3db1dae858e127b19135f03b2100d8dc091699a1ed5cd75",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-020": {
+      "terms": 309,
+      "state": "done",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "f6a1715600739d3d76e0bd3bf854f289360b28bccd4a86b8be17180b37562989",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-021": {
+      "terms": 255,
+      "state": "blocked",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 6,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+        "https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp"
+      ],
+      "checksum": "86859bc9a994894e661e258e88879c78d53b3a90992aaf96871ea019ab2a18c1",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-022": {
+      "terms": 544,
+      "state": "done",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20021015112146/http://www.wizards.com:80/catalog/product.asp?88643",
+        "https://web.archive.org/web/20030417192803/http://www.wizards.com:80/catalog/product.asp?wtc11989",
+        "https://web.archive.org/web/20021021062341/http://www.wizards.com:80/catalog/product.asp?wtc11964",
+        "https://web.archive.org/web/20021003092656/http://www.wizards.com:80/catalog/product.asp?88268"
+      ],
+      "checksum": "f1afcb91049af7ea735486f9925f7f4a13ebb24a7614b698860a51ed0b602bb9",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-023": {
+      "terms": 383,
+      "state": "done",
+      "files": 6,
+      "images": 6,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "https://web.archive.org/web/20031205044425/http://www.wizards.com:80/default.asp?x=products/fracc/885810000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x"
+      ],
+      "checksum": "27cf5edaf071a4db50bb6d21e8919e66893e0283ee1b32d1e59803a004681787",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-024": {
+      "terms": 388,
+      "state": "blocked",
+      "files": 5,
+      "images": 5,
+      "checked": true,
+      "anchors": 6,
+      "inbound": [
+        "/posts/forgotten-realms/portals-of-anauroch#создание-подвижных-порталов-создание-предметов"
+      ],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "4bab9b81fcd554f16a736ae4d133c46d65bbba6e4e14b9f92346aad5dc848470",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-025": {
+      "terms": 439,
+      "state": "blocked",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 8,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "9f9b51f9c6c2ac89fd696232bfe669bcac16653ebb589595ccbdc8fb754e06d8",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-026": {
+      "terms": 288,
+      "state": "blocked",
+      "files": 3,
+      "images": 3,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+        "http://archive.wizards.com/default.asp?x=dnd/pg/20030716a"
+      ],
+      "checksum": "186412094046dae36ba6b0e14b7bcc43c6da0434748abd4d18d1478412205482",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-027": {
+      "terms": 296,
+      "state": "blocked",
+      "files": 0,
+      "images": 0,
+      "checked": true,
+      "anchors": 8,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "33e835a3a770af5a7caf0b45fa30e5a1a59b2636fe5e488ef5d8771b73c80d88",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-028": {
+      "terms": 172,
+      "state": "blocked",
+      "files": 0,
+      "images": 0,
+      "checked": true,
+      "anchors": 6,
+      "inbound": [
+        "/posts/forgotten-realms/portals-of-anauroch#похищение-портала"
+      ],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "ea0cb5ba44a7b5bf46193b498d149055cb3eab97fadbab5fd06e38041ccb388e",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-029": {
+      "terms": 420,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 8,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "9f115267660f5d353af42e9ce6c54348f4288adf2a2e3757f56d15aa5b80550d",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "PG-030": {
+      "terms": 385,
+      "state": "blocked",
+      "files": 4,
+      "images": 4,
+      "checked": true,
+      "anchors": 5,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+        "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+        "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "dd0d752b9833abddcd4bd5a3413f1244b597b5a19caf56b5eb6100f044b19a66",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-001": {
+      "terms": 76,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "bbf404d33e8857837b2563c20fc3f61735de30ade3242d35de359aa3744651a4",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-002": {
+      "terms": 80,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "5bf01c0346b9ef4d928a79c02d0b4d22ef11b409b2afd8e8266579928756ad1d",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-003": {
+      "terms": 110,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "77d3cf9e89a922bd3a0a77c8074c89b53cd6baa6cd36446956c7ef15885a1b92",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-004": {
+      "terms": 128,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "14e39c5e7a1bf2385a767bec7e86efcfe65c8cd7c4f6fc105615b80851b56956",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-005": {
+      "terms": 104,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "8ea38f4a53c23fa43831698548b7ec54e0b4e5dec46a25053a833d06dc991d4c",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-006": {
+      "terms": 102,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "d7c453cbe323188edb7f51539ddc83769b98b66e43cadf4d089f2650a14a921f",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-007": {
+      "terms": 99,
+      "state": "done",
+      "files": 3,
+      "images": 3,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "4270c070876e20d6b13f44f19acd81ba0290579f753dab0db86a82114c05252e",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-008": {
+      "terms": 86,
+      "state": "done",
+      "files": 3,
+      "images": 3,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "b9f5af94cc36ef552d3198bbbd013e37ab5f6781c43457bb1bcebbb8f427fdb5",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-009": {
+      "terms": 155,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "checksum": "4365cf8242ab10a6df182d90017c8d55cbb5ab8abd7f883e6418627cc347a195",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-010": {
+      "terms": 120,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "f5f22bf0133f62e2c284e068986205579dfd0d2e3f8934e0e67ec2d77dd03b09",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-011": {
+      "terms": 150,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "b91e5201605216cc80733ae2ebd57f796e936c5d9931f05378235be6a1ce047e",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-012": {
+      "terms": 131,
+      "state": "done",
+      "files": 3,
+      "images": 3,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "dea3c0ff1fead90125bf067db6e71af64aeefdbaf707e4011e25937c9766947e",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-013": {
+      "terms": 136,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "fb05fc123e306c4a5b0ff82746197cd1e4d1b2de0ae9227226fdf75093f3b91c",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-014": {
+      "terms": 121,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "46d0f12e8693aca77ffdc263498121d7d31904abb0c71a5e7ffe5a3bdf2a133f",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-015": {
+      "terms": 93,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "01a4fe9c6aae2c94582396adb375b01e30cd84b996957fd0a30c7a9a080df752",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-016": {
+      "terms": 125,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "9f6398a7af8fcf997bb305f71651aee431516865c0fbede555e95e6c7cd0ec3b",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-017": {
+      "terms": 162,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "f4c86ab63499ab911e86022d1a34435d546b57c5c018e593adeafed35f10de18",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-018": {
+      "terms": 334,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "7989c7fa1781e9e7e76de1044032daf4345bf5cd6fb9d4d7be18af3b4914487d",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-019": {
+      "terms": 129,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "75397c6ebd9e623e5c0909c8c9cfadb5016da874e6dbf8e633040be33d51fa04",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-020": {
+      "terms": 89,
+      "state": "done",
+      "files": 2,
+      "images": 2,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+      ],
+      "checksum": "30f1869c8446f2c869cb53d3635f1a779ec29d90cc54c69dfc15fcf7abcaf6e6",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "RT-021": {
+      "terms": 228,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+        "https://web.archive.org/web/20030421231844/http://www.wizards.com:80/default.asp?x=books/fr/conflict"
+      ],
+      "checksum": "f442c8a04664169c0e68661d46c65e41a171da314f87f564b613cfae4b9d4253",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-001": {
+      "terms": 221,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "checksum": "262afc6c8b76450e9a355d36c973362ae0cb9678a9c2e60a734d254677d176c3",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-002": {
+      "terms": 114,
+      "state": "blocked",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "checksum": "028aecdafdf1c2ad8ae2ed02839fa6450e5022ee9072f0da863cb2cf6120fb32",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-003": {
+      "terms": 97,
+      "state": "blocked",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "checksum": "dc850b25478053aa5c51e31ace826aab378bee3bc059e8880843b3305cb529ae",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-004": {
+      "terms": 39,
+      "state": "blocked",
+      "files": 0,
+      "images": 0,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "f36a82132e32fb5af0529a19bab1123740ae8d5288ae7e95258b2baaef0e211a",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-005": {
+      "terms": 68,
+      "state": "blocked",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "f19ea46926ad893847ae21f1b50a09fc307f9cd75ee5074005eb15085478715c",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-006": {
+      "terms": 117,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "a3a67890f18351222dfee92bff020a51757815bde006abc4075587c29e7e1447",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-007": {
+      "terms": 123,
+      "state": "blocked",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "e251bc7ea8b892c42c30df3662147f069ac0f469c032665a703d506ebb878b97",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-008": {
+      "terms": 74,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "f591f9ac3edf77cc7c7b14d8a794ed8b55ddb7c7092c37f82b99a0d16f8f1b97",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-009": {
+      "terms": 126,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "feb268acef496a16e3f20c2dafd62f0c7fcd5bb9ee80fd3ae7c98dbf2215da5f",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-010": {
+      "terms": 169,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "4df42fe99affc995d91c2cdcd09b088dfe0809c115bd13b496e1d276b8f50910",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-011": {
+      "terms": 152,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "68a6236c67540895cad2fd0d7fdce704d97e5dd55e81183c5ee86bb0b9fd9abc",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-012": {
+      "terms": 97,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "2f15d76a28fa59faea557b3416bfe4a6003030609001b0d3d7fbaa5b8753c1ab",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-013": {
+      "terms": 206,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "04562648480d66afe89b23744d5ecad59b22b81f346860e314f0bad20eb33132",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-014": {
+      "terms": 64,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "00c1b8ad55776f0dfe3fe2d7a31ff4d45fa10a3b5481070742f291c12f3b4d20",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    },
+    "BK-015": {
+      "terms": 150,
+      "state": "done",
+      "files": 1,
+      "images": 1,
+      "checked": true,
+      "anchors": 0,
+      "inbound": [],
+      "outbound": [],
+      "checksum": "927fbc48f857e3893648f316d4f0d055226b58f4e3dfd95be72779725f5baafd",
+      "diagnostics": [],
+      "unlisted": [],
+      "unused": []
+    }
+  },
+  "termRecheck": {
+    "RU-003": "168 / {'current': 158, 'greenwood-translation': 92, 'forging-the-realms': 80}\nЗамечаний: 0.\n",
+    "RU-007": "190 / {'current': 177, 'greenwood-translation': 74, 'forging-the-realms': 75}\nЗамечаний: 0.\n",
+    "RT-007": "133 / {'current': 152, 'greenwood-translation': 69, 'forging-the-realms': 51}\nЗамечаний: 0.\n",
+    "PG-030": "Прямой вызов для файла в results завершился с кодом 1 (Invalid article path). Проверен идентичный MDX на штатном пути и возвращён в results. SHA-256 до и после 9936809d6e448d710d5c6c274eb34888af479862b08c49e6157760fa8bdb5280.\n481 / {'current': 512, 'greenwood-translation': 247, 'forging-the-realms': 214}\nЗамечаний: 0.\n"
+  }
+}

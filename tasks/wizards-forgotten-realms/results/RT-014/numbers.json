@@ -1,0 +1,247 @@
+{
+  "enNumbers": [
+    "5",
+    "20",
+    "20",
+    "20",
+    "20",
+    "20",
+    "6",
+    "4",
+    "7",
+    "2",
+    "7",
+    "3",
+    "7",
+    "1",
+    "3",
+    "3",
+    "20",
+    "20",
+    "20",
+    "1",
+    "5",
+    "10",
+    "5",
+    "20",
+    "1",
+    "5",
+    "5",
+    "30",
+    "10",
+    "20",
+    "2"
+  ],
+  "ruNumbers": [
+    "5",
+    "20",
+    "20",
+    "20",
+    "20",
+    "20",
+    "6",
+    "4",
+    "7",
+    "2",
+    "7",
+    "3",
+    "7",
+    "1",
+    "3",
+    "3",
+    "20",
+    "20",
+    "20",
+    "1",
+    "5",
+    "10",
+    "5",
+    "20",
+    "1",
+    "5",
+    "5",
+    "30",
+    "10",
+    "20",
+    "2",
+    "2002"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "The Herald's Holdfast By Ed Greenwood and Jason Carl",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF",
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_heraldsholdfast_med.jpg",
+      "width": null,
+      "height": null,
+      "alt": null,
+      "before": "",
+      "after": "Old Night permits all visitors who conduct themselves politely and wit",
+      "sha256": "86d323ce2a24b6162a511d6ebf14a281e815b927654c9f5dcb74a3b1dfe8c04d",
+      "source": "WAF",
+      "bytes": 46150,
+      "path": "/images/the-heralds-holdfast-1.jpg",
+      "label": "Твердыня Герольдов отмечена сине-фиолетовой точкой у Лунного Леса, выше и чуть правее звезды Сильверимуна.",
+      "actual": [
+        318,
+        324
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/catalog/product.asp?88567"
+  ],
+  "links": [
+    "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+  ],
+  "sections": [
+    "The Herald's Holdfast",
+    "Silver Marches",
+    ".",
+    "The Herald's Holdfast",
+    "Herald's Holdfast (Outpost):"
+  ],
+  "rubrics": [],
+  "mapCopyright": "© 2002 Wizards of the Coast, Inc.",
+  "rolls": [
+    "5d20",
+    "10d20"
+  ],
+  "signed": [
+    "-1",
+    "+10",
+    "-1",
+    "-5",
+    "+2"
+  ],
+  "dc": [
+    "20",
+    "20",
+    "20",
+    "30"
+  ],
+  "residents": [
+    [
+      "Old Night",
+      "female human",
+      "Brd6/Rgr4",
+      "Старая Ночь, женщина, человек, бард 6 / рейнджер 4"
+    ],
+    [
+      "Dargin Stoneweaver",
+      "male shield dwarf",
+      "Wiz7/Lor2",
+      "Даргин Камнеткач, мужчина, щитовой дварф, волшебник 7 / хранитель знаний 2"
+    ],
+    [
+      "Llyllanndra Havenstar",
+      "female sun elf",
+      "Wiz7/Lor3",
+      "Лилландра Хейвенстар, женщина, солнечная эльфийка, волшебник 7 / хранитель знаний 3"
+    ],
+    [
+      "Naithee Uvarkk",
+      "female rock gnome",
+      "Wiz7/Lor1",
+      "Нейти Уваркк, женщина, скальная гномка, волшебник 7 / хранитель знаний 1"
+    ],
+    [
+      "Hakan",
+      "male half-orc",
+      "Bbn3/Sor3",
+      "Хакан, мужчина, полуорк, варвар 3 / чародей 3"
+    ]
+  ],
+  "directions": {
+    "source": [
+      "north and west of Silverymoon",
+      "south and west of Quaevarr"
+    ],
+    "map": {
+      "holdfast": [
+        126,
+        96
+      ],
+      "Silverymoon": [
+        108,
+        191
+      ]
+    },
+    "note": "Маршрут оставлен по тексту. На карте точка правее звезды."
+  },
+  "catalogProof": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/heraldsholdfast.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/heraldsholdfast.shtml",
+    "status": 200,
+    "time": "2026-12-26T04:20:31.409Z",
+    "type": "text/html",
+    "size": 10300,
+    "sha256": "b06eabe0d2b22aa031b638fff245834d76142f27944f3a1e553dc54062583b96",
+    "matches": 23,
+    "numberedDifferences": [
+      8,
+      13
+    ],
+    "heading": "У зеркала иная подпись, нет Bonus Edition и повторного заголовка."
+  },
+  "referenceMap": {
+    "url": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "final": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "status": 200,
+    "time": "2026-12-26T03:55:09.766Z",
+    "type": "image/jpeg",
+    "size": 2506860,
+    "sha256": "c40acdfb12d66f940f2a39816c50b1a6f57cf2e97fa92dd401413820b9bf1600",
+    "dimensions": [
+      4763,
+      3185
+    ],
+    "areas": [
+      [
+        960,
+        0,
+        625,
+        480
+      ]
+    ]
+  }
+}

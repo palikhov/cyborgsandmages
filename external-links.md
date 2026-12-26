@@ -14240,44 +14240,84 @@
 ## <https://web.archive.org/web/20020408131753/http://www.wizards.com:80/catalog/product.asp?88169>
 
 - `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+- `src/content/posts/forgotten-realms/the-dragons-claw-portals.mdx`
 
 ## <https://web.archive.org/web/20020413230524/http://www.wizards.com:80/catalog/product.asp?WTC11845>
 
 - `src/content/posts/forgotten-realms/ghostly-portals.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/the-dragons-claw-portals.mdx`
+
+## <https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567>
+
+- `src/content/posts/forgotten-realms/monks-of-the-long-death.mdx`
+- `src/content/posts/forgotten-realms/more-evereska.mdx`
+- `src/content/posts/forgotten-realms/more-of-the-conclave-of-silverymoon.mdx`
+- `src/content/posts/forgotten-realms/odd-and-ends-for-silver-marches.mdx`
+- `src/content/posts/forgotten-realms/organizations-of-the-silver-marches.mdx`
+- `src/content/posts/forgotten-realms/personalities-of-the-silver-marches.mdx`
+- `src/content/posts/forgotten-realms/politics-in-the-silver-marches.mdx`
+- `src/content/posts/forgotten-realms/the-heralds-holdfast.mdx`
 
 ## <https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551>
 
+- `src/content/posts/forgotten-realms/bandit-lord-portals.mdx`
 - `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/dwarven-portals.mdx`
+- `src/content/posts/forgotten-realms/moon-portals.mdx`
 - `src/content/posts/forgotten-realms/one-way-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
 - `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 - `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-harvest-gods.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonstars.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-written-word.mdx`
+- `src/content/posts/forgotten-realms/portals-under-the-black-gauntlet.mdx`
 - `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
 - `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
+- `src/content/posts/forgotten-realms/the-dragons-claw-portals.mdx`
 
 ## <https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836>
 
+- `src/content/posts/forgotten-realms/bandit-lord-portals.mdx`
 - `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/dwarven-portals.mdx`
 - `src/content/posts/forgotten-realms/ghostly-portals.mdx`
+- `src/content/posts/forgotten-realms/moon-portals.mdx`
+- `src/content/posts/forgotten-realms/more-of-the-unapproachable-east.mdx`
+- `src/content/posts/forgotten-realms/more-old-empires-and-sembia.mdx`
 - `src/content/posts/forgotten-realms/one-way-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
 - `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 - `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-harvest-gods.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonstars.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-written-word.mdx`
+- `src/content/posts/forgotten-realms/portals-under-the-black-gauntlet.mdx`
 - `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
 - `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
 - `src/content/posts/forgotten-realms/the-shadow-path.mdx`
 
 ## <https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550>
 
+- `src/content/posts/forgotten-realms/bandit-lord-portals.mdx`
 - `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/dwarven-portals.mdx`
+- `src/content/posts/forgotten-realms/moon-portals.mdx`
 - `src/content/posts/forgotten-realms/one-way-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
 - `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 - `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-harvest-gods.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonstars.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-written-word.mdx`
+- `src/content/posts/forgotten-realms/portals-under-the-black-gauntlet.mdx`
 - `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
 - `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
 
@@ -14298,11 +14338,19 @@
 
 ## <https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552>
 
+- `src/content/posts/forgotten-realms/bandit-lord-portals.mdx`
 - `src/content/posts/forgotten-realms/dark-elf-portals.mdx`
+- `src/content/posts/forgotten-realms/dwarven-portals.mdx`
+- `src/content/posts/forgotten-realms/moon-portals.mdx`
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
 - `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 - `src/content/posts/forgotten-realms/portals-of-thay.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-harvest-gods.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-moonsea.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-moonstars.mdx`
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
+- `src/content/posts/forgotten-realms/portals-of-the-written-word.mdx`
+- `src/content/posts/forgotten-realms/portals-under-the-black-gauntlet.mdx`
 - `src/content/posts/forgotten-realms/racial-portals-of-faerun.mdx`
 - `src/content/posts/forgotten-realms/strongholds-of-undeath.mdx`
 
@@ -14327,6 +14375,10 @@
 
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
 
+## <https://web.archive.org/web/20030421231844/http://www.wizards.com:80/default.asp?x=books/fr/conflict>
+
+- `src/content/posts/forgotten-realms/personalities-of-the-silver-marches.mdx`
+
 ## <https://web.archive.org/web/20030823060503/http://www.wizards.com/dnd/article.asp?x=dnd/dx20020121x7>
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
@@ -14334,6 +14386,12 @@
 ## <https://web.archive.org/web/20031205044425/http://www.wizards.com:80/default.asp?x=products/fracc/885810000>
 
 - `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
+
+## <https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a>
+
+- `src/content/posts/forgotten-realms/border-kingdoms-adaerglast-the-land-of-mages.mdx`
+- `src/content/posts/forgotten-realms/border-kingdoms-alamontyr.mdx`
+- `src/content/posts/forgotten-realms/border-kingdoms-introduction.mdx`
 
 ## <https://web.archive.org/web/20060724133603/http:/shadow.wizards.com/default.asp?x=dnd/dd/20060707a>
 
@@ -14443,9 +14501,21 @@
 
 - `src/content/posts/translations/alexandrian-how-to-use-melan-diagram.mdx`
 
-## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020529x>
+## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b>
 
-- `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b>
+
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp>
+
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp>
+
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
 
 ## <https://web.archive.org/web/20160511175527/http://dndadventurersleague.org/rage-of-demons-pregens>
 
@@ -14454,6 +14524,14 @@
 ## <https://web.archive.org/web/20160514151126/http://dndadventurersleague.org/elemental-evil-pregens>
 
 - `src/content/posts/translations/ludus-ludorum-big-three-ability-scores.mdx`
+
+## <https://web.archive.org/web/20161101074822/http://archive.wizards.com/default.asp?x=dnd/rp/20020717a>
+
+- `src/content/posts/forgotten-realms/portal-master-portals.mdx`
+
+## <https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c>
+
+- `src/content/posts/forgotten-realms/portals-in-time.mdx`
 
 ## <https://web.archive.org/web/20170519041648/http://1d8.blogspot.com/2011/04/what-are-those-wandering-monsters-up-to.html>
 

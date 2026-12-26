@@ -1,0 +1,122 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Rise and Fall ofthe WindowTax 1.html",
+      "title": "Realmslore: The Rise and Fall of the Window Tax, Part One",
+      "printId": "dnd/rl/20030611a",
+      "sha256": "373433a1c79b728c2b3092cd7188113c89af00f02cdc7a059e5603d6a6b3542c",
+      "headline": "The Rise and Fall of the Window Tax",
+      "subtitle": "I: Imposition and Revenue",
+      "encoding": "windows-1252",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20030611a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20030611a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20030611a&pf=true",
+      "date": "2003-06-11",
+      "by": "Ed Greenwood",
+      "first": "Now it came to pass in the Year of the Unstrung Harp, when the shadow of the so-called \"Devil Dragon\" fell upon the land of Cormyr",
+      "last": "d by bodyguards, in all city taverns. It was not well received. Read more about the window tax in the second part of this feature!",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030611a\">The Rise and Fall of the Window Tax</a> (2003-06-11)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030611a\">Realmslore: The Rise and Fall of the Window Tax, Part One</a> (2003-06-11)</li>"
+      ],
+      "related": [
+        "Rise and Fall ofthe WindowTax 1.html"
+      ],
+      "menu": [
+        [
+          "Moon Doors of Silverymoon, Part Two",
+          "/default.asp?x=dnd/rl/20040414a"
+        ],
+        [
+          "Moon Doors of Silverymoon, Part One",
+          "/default.asp?x=dnd/rl/20040407a"
+        ],
+        [
+          "Alustriel's Latest Consort, Part Four",
+          "/default.asp?x=dnd/rl/20040331a"
+        ],
+        [
+          "Alustriel's Latest Consort, Part Three",
+          "/default.asp?x=dnd/rl/20040324a"
+        ],
+        [
+          "Alustriel's Latest Consort, Part Two",
+          "/default.asp?x=dnd/rl/20040303a"
+        ],
+        [
+          "",
+          "http://www.wizards.com/default.asp?x=dnd/rl/20030611a&pf=true"
+        ]
+      ],
+      "links": [
+        "http://www.wizards.com/default.asp?x=dnd/rl/20030625a"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/rl_windowtax_med.jpg",
+          "width": "187",
+          "height": "165",
+          "alt": null,
+          "context": "Now it came to pass in the Year of the Unstrung Harp, when the shadow of the so-calle",
+          "linked": false,
+          "file": "C:/Users/Anton/AppData/Local/Temp/article-work-hlOaA1/rl_windowtax_med.jpg",
+          "sha256": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d"
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "adjacent": [
+    {
+      "id": "RL-001",
+      "title": "Realmslore The Rise and Fall of the Window Tax I: Imposition and Revenue By Ed Greenwood",
+      "page": "Realmslore: The Rise and Fall of the Window Tax, Part One",
+      "x": "dnd/rl/20030611a",
+      "date": "2003-06-11",
+      "start": "Now it came to pass in the Year of the Unstrung Harp, when the sh",
+      "last": "ead more about the window tax in the second part of this feature!",
+      "pictures": [
+        "/dnd/images/rl_windowtax_med.jpg"
+      ],
+      "links": [
+        "/default.asp?x=dnd/rl/20030625a"
+      ]
+    },
+    {
+      "id": "RL-002",
+      "title": "Realmslore The Rise and Fall of the Window Tax II: Controversy and Repeal By Ed Greenwood",
+      "page": "Realmslore: The Rise and Fall of the Window Tax, Part Two",
+      "x": "dnd/rl/20030625a",
+      "date": "2003-06-25",
+      "start": "Culthorp's original draft Coincall was modified slightly by his s",
+      "last": "repeal and is permanently reassigned to recopying Court records.)",
+      "pictures": [
+        "/dnd/images/rl_windowtax_med.jpg"
+      ],
+      "links": []
+    }
+  ],
+  "header": "rl_sm1.jpg — общий значок 84 HTML, см. RL-001/routes.json",
+  "tags": [
+    "a",
+    "i",
+    "img",
+    "p",
+    "span",
+    "td",
+    "tr"
+  ],
+  "lookup": [
+    "dnd/rl/20030611a",
+    "realmslore-the-rise-and-fall-of-the-window-tax-part-1",
+    "Realmslore: The Rise and Fall of the Window Tax, Part One",
+    "The Rise and Fall of the Window Tax",
+    "I: Imposition and Revenue",
+    "Now it came to pass in the Year of the Unstrung Harp, wh",
+    "about the window tax in the second part of this feature!",
+    "налог на окна",
+    "оконный налог",
+    "Culthorp",
+    "Coincall"
+  ]
+}

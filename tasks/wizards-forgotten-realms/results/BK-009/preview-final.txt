@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/border-kingdoms-beldargan.mdx",
+  "changedFiles": [
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-beldargan",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "preview"
+}
+$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-TWmW86\\publication.json"

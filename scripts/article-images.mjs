@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import { existsSync } from "node:fs";
 import { copyFile, mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -87,6 +88,16 @@ export function articleImages() {
 				const props = child.properties;
 				const src = props.src;
 				if (!src?.startsWith("/images/")) continue;
+				// Some archived posts reference unavailable files. Leave the MDX intact so
+				// restoring the file is enough. Never drop alt text, links or a Sharp fallback.
+				if (!linked && node.tagName === "p" && node.children.length === 1 &&
+					props.alt === "" && Object.keys(props).length === 2 &&
+					/^\/images\/[\w.-]+\.(?:jpg|jpeg|png|webp)$/i.test(src) &&
+					!images.has(src) && !existsSync(join("public", src))) {
+					console.warn(`[article-images] Missing illustration: ${src}`);
+					node.children = [];
+					return;
+				}
 				props.loading ??= "lazy";
 				props.decoding ??= "async";
 				let image = images.get(src);

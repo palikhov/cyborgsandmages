@@ -1,0 +1,248 @@
+{
+  "enNumbers": [
+    "05",
+    "03",
+    "2006",
+    "4",
+    "3",
+    "4",
+    "6",
+    "1",
+    "5",
+    "8",
+    "1"
+  ],
+  "ruNumbers": [
+    "3",
+    "2006",
+    "4",
+    "3",
+    "4",
+    "6",
+    "1",
+    "5",
+    "8",
+    "1"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_greatoak.jpg",
+      "width": "300",
+      "height": "242",
+      "alt": null,
+      "before": "Baron Brammath Freen, once a minor noble of Chessenta (a handsome, agi",
+      "after": "This land occupies the high, wooded hills on the north bank of the Riv",
+      "file": "originals/wizards-forgotten-realms/BK/fx0503bk_borderkingdo#3A5B7.jpg",
+      "sha256": "f6927ffb2c6c8649d1f615b14f643a5c50791acb8f6f2ccd5742561bba28e8e3",
+      "bytes": 35337,
+      "path": "/images/border-kingdoms-barony-of-great-oak-1.jpg",
+      "label": "Баронство Великого Дуба на северном берегу Скелптара. У его границ видны Блэкалблейд, Оэбл и Сорндорн. За рекой проходит Зелёная дорога.",
+      "actual": [
+        300,
+        242
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Barony of Great Oak",
+    "The Barony of Great Oak",
+    "\"Oakers\"",
+    "To See and Survive",
+    "The Various Locales",
+    "Settlements:",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Баронство Великого Дуба",
+    "«Дубовцы»",
+    "Увидеть и выжить",
+    "Другие места баронства",
+    "Об авторе"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/greatoak.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/greatoak.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:35:41.526Z",
+    "type": "text/html",
+    "size": 9911,
+    "sha256": "d3bd86b388c4a16d1d155518372395d92fdbe2bdf0b6c950a88ddf8006ba8408",
+    "comparison": [
+      {
+        "source": 3,
+        "mirror": 2,
+        "diff": []
+      },
+      {
+        "source": 4,
+        "mirror": 3,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "mirror": 4,
+        "diff": []
+      },
+      {
+        "source": 6,
+        "mirror": 5,
+        "diff": []
+      },
+      {
+        "source": 7,
+        "mirror": 6,
+        "diff": []
+      },
+      {
+        "source": 8,
+        "mirror": 7,
+        "diff": []
+      },
+      {
+        "source": 9,
+        "mirror": 8,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 10,
+        "mirror": 9,
+        "diff": []
+      },
+      {
+        "source": 11,
+        "mirror": 10,
+        "diff": []
+      },
+      {
+        "source": 12,
+        "mirror": 11,
+        "diff": []
+      },
+      {
+        "source": 13,
+        "mirror": 12,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 14,
+        "mirror": 13,
+        "diff": []
+      },
+      {
+        "source": 15,
+        "mirror": 14,
+        "diff": []
+      }
+    ]
+  },
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "classes": [
+    [
+      "Ftr",
+      "4"
+    ],
+    [
+      "Ari",
+      "3"
+    ],
+    [
+      "Ftr",
+      "4-6"
+    ],
+    [
+      "Rgr",
+      "1-5"
+    ],
+    [
+      "Wiz",
+      "8"
+    ]
+  ],
+  "spells": [
+    "true seeing",
+    "detect chaos",
+    "detect evil",
+    "detect good",
+    "detect law",
+    "blade barriers",
+    "energy drain"
+  ],
+  "rule": {
+    "avatars": 3,
+    "daysPerLevel": 1,
+    "check": "Intelligence",
+    "everyRound": true,
+    "failure": "stop next round",
+    "retry": "next round",
+    "DC": null
+  },
+  "caption": [
+    "Thur",
+    "Waernd",
+    "Middle Mukshar",
+    "Nether Mukshar",
+    "Ondeeme",
+    "Taermbold",
+    "Blackalblade",
+    "Sorndorn",
+    "The Grand Duchy of Shantal",
+    "The Barony of Great Oak",
+    "River Scelptar",
+    "Oeble",
+    "The Green Road",
+    "The Swordpoint Streams",
+    "Owlhold",
+    "The Bowshot"
+  ],
+  "gap": [
+    "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg"
+  ]
+}

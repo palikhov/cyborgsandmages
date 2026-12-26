@@ -1,0 +1,50 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More HighForest,SavageFrontier.html",
+      "title": "Rand's Travelogue: More High Forest, Savage Frontier, and Silver Marches!",
+      "printId": "fr/fx20011219rt",
+      "sha256": "b73cb2dc4ec2f224b96a895a63501563ebc2b12c96fdd1a75ef478a2d9d65d49",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011219rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "d5910e2ae571c959714c69a9d31b5668981459245ab0acf6b2015e0ba7f3d281",
+      "first": "Rand's Travelogue More High Forest, Savage Frontier, and Silver Marches! By Rand Sharpsword Rand Sharpsword, collector of bits of ",
+      "last": "rcs, but that doesn't make them nice giants, so the PCs need to dissuade them before they get too comfortable in their \"new home.\"",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt\">More High Forest, Savage Frontier, and Silver Marches!</a> (2001-12-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt\">Rand’s Travelogue: More High Forest, Savage Frontier, and Silver Marches!</a> (2001-12-19)</li>"
+      ],
+      "related": [
+        "More HighForest,SavageFrontier.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/HFsmSF.jpg",
+          "width": "400",
+          "height": "330",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "d48f13a56a1b0dafe6efb2aff487ea45ffa3c128de0aa2e5dfc9c2d001f07baa",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/bandit-lord-portals.mdx",
+  "changedFiles": [],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/bandit-lord-portals",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "check"
+}
+$ node scripts/publish-translation.mjs "check" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-1g2WVQ\\publication.json"

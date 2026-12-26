@@ -1,0 +1,111 @@
+{
+  "enNumbers": [
+    "08",
+    "16",
+    "2006"
+  ],
+  "ruNumbers": [
+    "16",
+    "2006",
+    "100"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fr0816bk_borderkingdoms_estelker.jpg",
+      "width": "325",
+      "height": "223",
+      "alt": null,
+      "before": "Most cartographers copy larger, grander maps, and so perpetuate the om",
+      "after": "This market town in the Realm of the Smoking Star consists of modest w",
+      "file": "originals/wizards-forgotten-realms/BK/fr0816bk_borderkingdoms_estelker.jpg",
+      "sha256": "31a5b55238d47fef6ed54780454e5464ffe70e44a263a11c22717bc1728bc624",
+      "bytes": 31151,
+      "path": "/images/border-kingdoms-estelker-1.jpg",
+      "label": "Пограничные Королевства. На врезке красной точкой отмечен Эстелкер во Владении Дымящейся Звезды, к востоку от Иттима.",
+      "actual": [
+        325,
+        223
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Estelker",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "fr0816bk_borderkingdoms_estelker.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/fr0816bk_borderkingdoms_estelker.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "31a5b55238d47fef6ed54780454e5464ffe70e44a263a11c22717bc1728bc624"
+  },
+  "caption": [
+    "Border Kingdoms",
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "Shaar",
+    "The Realm of the Smoking Star",
+    "Ythtym",
+    "Estelker",
+    "Waevendusk River",
+    "Felshroun",
+    "The Westwater Way",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles"
+  ],
+  "inset": {
+    "covered": [
+      "Shaar"
+    ],
+    "fragments": [
+      "Felshroun",
+      "The Westwater Way"
+    ],
+    "mapOmission": "Estelker",
+    "reference": "BK-001",
+    "position": "east of Ythtym, below upper curve of S, Smoking"
+  },
+  "rating": "хорошее качество, низкие цены",
+  "emphasis": [
+    "By Ed Greenwood",
+    "Power of Faerûn",
+    "The Haunted Harpy",
+    "faerie fire",
+    "sending",
+    "About the Author"
+  ],
+  "rules": {
+    "stall": "few cp or one sp per day",
+    "faerie fire": [
+      "palm",
+      "carry",
+      "fixed at origin"
+    ],
+    "sending": {
+      "outboundOnly": true,
+      "maxWords": 6
+    },
+    "badge": "crab; two claws; isolated human finger"
+  }
+}

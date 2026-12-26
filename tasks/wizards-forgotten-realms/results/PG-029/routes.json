@@ -1,0 +1,143 @@
+{
+  "art": [
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "width": "187",
+      "height": "186",
+      "alt": null
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/PG_Dec03.jpg",
+      "width": "278",
+      "height": "261",
+      "alt": null,
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/pix/pg_dec03.jpg",
+      "sha256": "92c2c82b4cc7ff6fd2f30115c0ad6bef400894e8a3ec6ad251a06d0d8ebbaab5"
+    }
+  ],
+  "captures": [
+    {
+      "url": "archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101222012/http://archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+          "timestamp": "20161101222012"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20050217132627/http://www.wizards.com:80/dnd/images/pg_dec03_med.jpg",
+          "timestamp": "20050217132627"
+        }
+      },
+      "timestamp": "20031203"
+    }
+  ],
+  "actual": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:13:27.448Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_dec03_med.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_dec03_med.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:13:26.943Z",
+      "type": "application/json",
+      "size": 294
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_dec03_med.jpg&timestamp=20031203",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_dec03_med.jpg&timestamp=20031203",
+      "status": 200,
+      "time": "2026-12-26T01:13:30.020Z",
+      "type": "application/json",
+      "size": 289
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/pix/",
+      "final": "https://www.realmshelps.net/faerun/portals/bandit/pix/",
+      "status": 200,
+      "time": "2026-12-26T01:12:55.747Z",
+      "type": "text/html;charset=ISO-8859-1",
+      "size": 877
+    },
+    {
+      "url": "https://web.archive.org/web/20161101222012id_/http://archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "final": "https://web.archive.org/web/20161101222012id_/http://archive.wizards.com/dnd/images/pg_dec03_med.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:13:38.801Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/index.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/bandit/index.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:12:55.234Z",
+      "type": "text/html",
+      "size": 6965
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/hideout.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/bandit/hideout.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:13:11.642Z",
+      "type": "text/html",
+      "size": 11569
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/raiding.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/bandit/raiding.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:13:12.253Z",
+      "type": "text/html",
+      "size": 13579
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/treasurecave.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/bandit/treasurecave.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:13:12.861Z",
+      "type": "text/html",
+      "size": 13407
+    },
+    {
+      "url": "https://web.archive.org/web/20050217132627id_/http://www.wizards.com:80/dnd/images/pg_dec03_med.jpg",
+      "final": "https://web.archive.org/web/20050217132627id_/http://www.wizards.com:80/dnd/images/pg_dec03_med.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:26:52.650Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/bandit/pix/pg_dec03.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/bandit/pix/pg_dec03.jpg",
+      "status": 200,
+      "time": "2026-12-26T01:13:11.040Z",
+      "type": "image/jpeg",
+      "size": 44850
+    }
+  ],
+  "dates": "Gateways-Harvest.html и Gateways-Moonstar.html подтверждают 20031203x. Все части по ES-reference и оглавлению, пять ссылок для печати.",
+  "oddities": [
+    "Kaldrav Ashray: Male human Bard 4/Fighter 3/Duelist 3; CR 10; Medium humanoid; HD 4d6+4 plus 3d10+3 plus 3d10+3; hp 60; Init +5; Spd 30 ft.; AC 19, touch 19, flat-footed 13; Base Atk +9; Grp +9; Atk +13 melee (1d6+1, +1 rapier ) or +12 ranged (1d8/x3, longbow); Full Atk +13 melee (1d6+1, +1 rapier ) or +12 ranged (1d8/x3, longbow); SQ bardic knowledge +7, bardic music (countersong, fascinate, inspire competence, inspire courage) 4/day, canny defense, enhanced mobility, improved reaction +2; AL CN; SV Fort +6, Ref +11, Will +8; Str 10, Dex 16, Con 12, Int 16, Wis 10, Cha 14. Height 5 ft. 11 in., weight 179 lbs., age 32.",
+    "Jaida Goldspun: Female elf Ranger 7/Shadowdancer 2; CR 9; Medium humanoid; HD 7d8+7 plus 2d8+2; hp 53; Init +3; Spd 30 ft.; AC 19, touch 13, flat-footed 19; Base Atk +8; Grp +10; Atk +13 melee (1d8+3/19-20, +1 longsword ) or +12 ranged (1d8/x3, longbow); Full Atk +11/+6 melee (1d8+3/19-20, +1 longsword ), +11/+1 melee (1d8+3/19-20, +1 short sword ) or +12/+7 ranged (1d8/x3, longbow); SQ animal companion, darkvision 60 ft., elf traits, endurance, evasion, favored enemy (humans +4, monstrous humanoids +2), hide in plain sight, improved combat style (two-weapon), low-light vision, track, uncanny dodge, wild empathy +7, woodland stride; AL LE; SV Fort +7, Ref +12, Will +4; Str 15, Dex 16, Con 12, Int 12, Wis 12, Cha 10. Height 4 ft. 11 in., weight 104 lbs., age 281.",
+    "Ranger Spells Prepared (2; save DC 11 + spell level; 20% chance of spell failure): 0 -- speak with animals (2).",
+    "Strong transmutation; CL 10th; Craft Wondrous Item, analyze portal, antimagic field ; Price 24,000; Cost 12,000 gp + 960 XP; Weight --.",
+    "Kinon Perray: Male lightfoot halfling Rogue 2/Wizard 9; CR 9; Small humanoid; HD 2d6+2 plus 7d4+7; hp 36; Init +3; Spd 20 ft.; AC 16, touch 16, flat-footed 13; Base Atk +4; Grp -2; Atk +3 melee (1d3+2/19-20, dagger); Full Atk +3 melee (1d3+2/19-20, dagger); SA sneak attack +1d6; SQ evasion, familiar benefits, halfling traits, trapfinding, tressym familiar (Flitter); AL CN; SV Fort +4, Ref +9, Will +6; Str 7, Dex 16, Con 12, Int 15, Wis 10, Cha 14. Height 3 ft. 6 in., weight 41 lbs., age 47.",
+    "Flitter: Male tressym familiar; CR --; Tiny magical beast; HD 1/2 d10 (effective 7d10); hp 18; Init +2; Spd 30 ft., fly 50 ft. (good); AC 18, touch 14, flat-footed 16; Base Atk +4; Grp -8; Atk +8 melee (1d2-4, claw); Full Atk +8 melee (1d2-4, 2 claws) and +3 melee (1d3-4, bite); Space/Reach 2-1/2 ft./0 ft.; SQ darkvision, low-light vision, poison immunity, scent; AL CG; SV Fort +2, Ref +7, Will +6; Str 3, Dex 15, Con 10, Int 12, Wis 12, Cha 13."
+  ]
+}

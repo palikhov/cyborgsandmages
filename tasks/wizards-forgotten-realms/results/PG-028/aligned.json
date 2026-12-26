@@ -1,0 +1,110 @@
+{
+  "source": [
+    "5",
+    "12",
+    "19",
+    "26",
+    "8",
+    "9",
+    "6",
+    "5",
+    "6",
+    "850",
+    "2",
+    "2",
+    "61",
+    "7",
+    "1",
+    "25",
+    "+5",
+    "2",
+    "2",
+    "1",
+    "20",
+    "11",
+    "100",
+    "100",
+    "7",
+    "3",
+    "1",
+    "1000",
+    "2",
+    "500"
+  ],
+  "translation": [
+    "5",
+    "12",
+    "19",
+    "26",
+    "8",
+    "9",
+    "6",
+    "5",
+    "6",
+    "850",
+    "2",
+    "2",
+    "61",
+    "7",
+    "1",
+    "25",
+    "+5",
+    "2",
+    "2",
+    "1",
+    "20",
+    "11",
+    "100",
+    "100",
+    "7",
+    "3",
+    "1",
+    "1000",
+    "2",
+    "500"
+  ],
+  "note": "Даты ноября нормализованы, 1,000 = 1 000. До списка I отдельный вводный абзац. В III примечание после трёх пунктов.",
+  "hooks": [
+    3,
+    2,
+    3,
+    3
+  ],
+  "spell": [
+    "Wrench Portal Level: Sor/Wiz 7 Components: V, S, M Casting Time: 1 hour Range: Close (25 ft. + 5 ft./2 levels) Target: One portal Duration: One day/level Saving Throw: None Spell Resistance: No",
+    "You temporarily cause the portal you target to malfunction (use the portal mishap chart in Chapter 2 of the Forgotten Realms Campaign Setting ).",
+    "The spell has no effect on the portal you target unless you make a successful caster level check (1d20 + your caster level) against a DC of 11 + the target portal's caster level.",
+    "Material Component: A twisted silver bar worth 100 gp.",
+    "XP Cost: 100 XP."
+  ],
+  "fields": [
+    "**Уровень** (*Level*) — чародей и волшебник (*Sor/Wiz*) 7.",
+    "**Компоненты** (*Components*) — В, С, М (*V, S, M*).",
+    "**Время сотворения** (*Casting Time*) — 1 час.",
+    "**Дистанция** (*Range*) — ближняя (*Close*, 25 футов + 5 футов за каждые 2 уровня).",
+    "**Цель** (*Target*) — один *портал*.",
+    "**Длительность** (*Duration*) — один день за уровень.",
+    "**Спасбросок** (*Saving Throw*) — нет.",
+    "**Сопротивление заклинаниям** (*Spell Resistance*) — нет.",
+    "**Материальный компонент** (*Material Component*) — скрученный серебряный брусок стоимостью 100 зм (*gp*).",
+    "**Затраты опыта** (*XP Cost*) — 100 очков опыта (*XP*)."
+  ],
+  "parts": [
+    [
+      "dnd/pg/20031105a",
+      "портал-изобилия"
+    ],
+    [
+      "dnd/pg/20031112a",
+      "порталы-сбора-урожая"
+    ],
+    [
+      "dnd/pg/20031119a",
+      "кровавая-жатва"
+    ],
+    [
+      "dnd/pg/20031126a",
+      "портал-оранжереи"
+    ]
+  ]
+}

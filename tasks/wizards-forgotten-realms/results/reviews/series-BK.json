@@ -1,0 +1,6905 @@
+{
+  "items": [
+    {
+      "id": "BK-001",
+      "state": "done",
+      "title": "Пограничные Королевства. Введение",
+      "originalTitle": "Introduction",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-03-22",
+      "date": "2026-12-26T07:50:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a",
+          "dnd/frbk/20060322a",
+          "The Border Kingdoms: Introduction"
+        ]
+      ],
+      "local": 1,
+      "checksum": "262afc6c8b76450e9a355d36c973362ae0cb9678a9c2e60a734d254677d176c3",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/border-kingdoms-introduction-1.jpg": {
+          "sha": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990",
+          "width": 2000,
+          "height": 1592,
+          "alt": "Пограничные Королевства между Озером Пара и Шааром. Голубым пунктиром отмечены примерные границы владений."
+        }
+      },
+      "terms": 225,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "несколько-слов-в-предисловие",
+        "география",
+        "жизнь-и-нравы",
+        "об-авторе"
+      ],
+      "position": 80,
+      "printId": "dnd/frbk/20060322a",
+      "originalHeader": "The Border Kingdoms: Introduction",
+      "snapshotTitle": "The Border Kingdoms: Introduction",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+        "/images/border-kingdoms-introduction-1.jpg"
+      ],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a\">Introduction</a> (2006-03-22)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060322a\">Introduction</a> (2006-03-22)</li>"
+      ],
+      "related": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html",
+        "Introduction.html"
+      ],
+      "sourceHash": "9178c78f4d379605cb9db937873941c6050114bc1ad26c675ea9a465ed098a04",
+      "numbers": [
+        "03",
+        "22",
+        "2006",
+        "160",
+        "791"
+      ],
+      "ruNumbers": [
+        "22",
+        "2006",
+        "160",
+        "791",
+        "100"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Несколько слов в предисловие",
+        "География",
+        "Жизнь и нравы",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_map.jpg",
+          "width": "276",
+          "height": "217",
+          "alt": null,
+          "before": "The Border Kingdoms are little more than names on a map to most folk i",
+          "after": "A Few Words of Introduction",
+          "preview": {
+            "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_mapTH.jpg",
+            "width": "276",
+            "height": "217",
+            "alt": null,
+            "before": "The Border Kingdoms are little more than names on a map to most folk i",
+            "after": "A Few Words of Introduction"
+          },
+          "file": "originals/wizards-forgotten-realms/BK/fx0322bk_borderkingdoms_map.jpg",
+          "sha256": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990",
+          "bytes": 809505,
+          "path": "/images/border-kingdoms-introduction-1.jpg",
+          "label": "Пограничные Королевства между Озером Пара и Шааром. Голубым пунктиром отмечены примерные границы владений.",
+          "actual": [
+            2000,
+            1592
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        {
+          "type": "Large City",
+          "english": [
+            "Derlusk"
+          ],
+          "russian": [
+            "Дерлуск"
+          ]
+        },
+        {
+          "type": "Small City",
+          "english": [
+            "Yallasch",
+            "Myrinjar",
+            "Blackalblade"
+          ],
+          "russian": [
+            "Яллаш",
+            "Миринджар",
+            "Блэкалблейд"
+          ]
+        },
+        {
+          "type": "Large Town",
+          "english": [
+            "Arthyn",
+            "Thur",
+            "Oeble",
+            "Blackbarn",
+            "Dapplegate",
+            "Gallard",
+            "Emrys",
+            "Felshroun",
+            "Alamontyr"
+          ],
+          "russian": [
+            "Артин",
+            "Тур",
+            "Оэбл",
+            "Чёрный Амбар",
+            "Пёстрые Врата",
+            "Галлард",
+            "Эмрис",
+            "Фелшроун",
+            "Аламонтир"
+          ]
+        },
+        {
+          "type": "Small Town",
+          "english": [
+            "Oparl",
+            "Manywaters",
+            "Bloutar",
+            "Beldargan",
+            "Syrnt",
+            "Luthbaern",
+            "Telcharn"
+          ],
+          "russian": [
+            "Опарл",
+            "Многоводье",
+            "Блоутар",
+            "Белдарган",
+            "Сирнт",
+            "Лутбэрн",
+            "Телчарн"
+          ]
+        },
+        {
+          "type": "Village",
+          "english": [
+            "Themasulter",
+            "Dunbridges",
+            "Arnglar",
+            "Irl",
+            "Sorndorn",
+            "Splondar",
+            "Ythtym"
+          ],
+          "russian": [
+            "Темасултер",
+            "Данбриджес",
+            "Арнглар",
+            "Ирл",
+            "Сорндорн",
+            "Сплондар",
+            "Иттим"
+          ]
+        },
+        {
+          "type": "Hamlet",
+          "english": [
+            "Thort",
+            "Selpt",
+            "Waernd"
+          ],
+          "russian": [
+            "Торт",
+            "Селпт",
+            "Вэрнд"
+          ]
+        },
+        {
+          "type": "Thorp",
+          "english": [
+            "Theymarsh",
+            "Urspreth",
+            "Rymdyl",
+            "Taermbold"
+          ],
+          "russian": [
+            "Теймарш",
+            "Урспрет",
+            "Римдил",
+            "Тэрмболд"
+          ]
+        },
+        {
+          "type": "Владения на западе",
+          "english": [
+            "High Emmerock",
+            "Thuntar",
+            "Adaerglast, the Land of Mages",
+            "Suldamma",
+            "The Realm of the Mount",
+            "High Mukshar",
+            "Middle Mukshar",
+            "Nether Mukshar"
+          ],
+          "russian": [
+            "Верхний Эммерок",
+            "Тантар",
+            "Адаэргласт, Земля Магов",
+            "Сулдамма",
+            "Владение Горы",
+            "Верхний Мукшар",
+            "Средний Мукшар",
+            "Нижний Мукшар"
+          ]
+        },
+        {
+          "type": "Владения в центре",
+          "english": [
+            "The Grand Duchy of Shantal",
+            "Ondeeme",
+            "The Barony of Great Oak",
+            "Hawkgarth",
+            "The Land of Two Princes",
+            "Bedorn",
+            "Owlhold"
+          ],
+          "russian": [
+            "Великое герцогство Шантал",
+            "Ондим",
+            "баронство Великого Дуба",
+            "Хокгарт",
+            "Земля Двух Принцев",
+            "Бедорн",
+            "Совиная Твердыня"
+          ]
+        },
+        {
+          "type": "Владения на востоке",
+          "english": [
+            "Shandolphyn’s Reach",
+            "The Barony of Blacksaddle",
+            "The Realm of the Smoking Star",
+            "The Realm of the Ready Sword"
+          ],
+          "russian": [
+            "Предел Шандолфина",
+            "баронство Чёрного Седла",
+            "Владение Дымящейся Звезды",
+            "Владение Обнажённого Меча"
+          ]
+        },
+        {
+          "type": "Море, озеро и степь",
+          "english": [
+            "Shining Sea",
+            "Lake of Steam",
+            "Shaar"
+          ],
+          "russian": [
+            "Сияющее море",
+            "Озеро Пара",
+            "Шаар"
+          ]
+        },
+        {
+          "type": "Леса",
+          "english": [
+            "The Neth Stand",
+            "Jundarwood",
+            "Qurth Forest",
+            "The Duskwood"
+          ],
+          "russian": [
+            "роща Нет",
+            "Джундарский лес",
+            "лес Курт",
+            "Сумрачный лес"
+          ]
+        },
+        {
+          "type": "Другие земли",
+          "english": [
+            "The Sward",
+            "The Swordpoint Streams",
+            "Talduth Vale",
+            "the Shieldmaidens"
+          ],
+          "russian": [
+            "Луга",
+            "Ручьи Острия Меча",
+            "долина Талдут",
+            "Щитоносицы"
+          ]
+        },
+        {
+          "type": "Реки на западе",
+          "english": [
+            "Ranrath’s Run",
+            "River Sarradra",
+            "River Glarth",
+            "Caldarth, the River Racing",
+            "River Balacrit",
+            "Tumblestone River",
+            "River Rith"
+          ],
+          "russian": [
+            "Ранратов Бег",
+            "река Саррадра",
+            "река Гларт",
+            "Калдарт, Стремительная река",
+            "река Балакрит",
+            "река Скачущих Камней",
+            "река Рит"
+          ]
+        },
+        {
+          "type": "Скелптар и побережье",
+          "english": [
+            "River Scelptar",
+            "Scelptarmouth",
+            "River Starth"
+          ],
+          "russian": [
+            "река Скелптар",
+            "Устье Скелптара",
+            "река Старт"
+          ]
+        },
+        {
+          "type": "Реки и ручьи на востоке",
+          "english": [
+            "Lammatar’s Water",
+            "West Dusking River",
+            "Xammandas Stream",
+            "Waevendusk River",
+            "Stormwind River",
+            "Zarcel’s Run"
+          ],
+          "russian": [
+            "река Ламматара",
+            "Западная Сумеречная река",
+            "ручей Ксаммандас",
+            "река Вэвендаск",
+            "река Штормовой Ветер",
+            "Зарцелев Бег"
+          ]
+        },
+        {
+          "type": "Броды, дороги и тропы",
+          "english": [
+            "Burntbridges",
+            "The Scelptar Road",
+            "The Green Road",
+            "The Bowshot",
+            "Longcrag Ride",
+            "The Westwater Way",
+            "The Long Trail"
+          ],
+          "russian": [
+            "Сожжённые Мосты",
+            "Скелптарская дорога",
+            "Зелёная дорога",
+            "Лучный Выстрел",
+            "Длинноскальный тракт",
+            "Западноводный путь",
+            "Долгая тропа"
+          ]
+        }
+      ],
+      "titles": [
+        [
+          "Lady",
+          "леди"
+        ],
+        [
+          "Lady Adreinelle Nesher of Waterdeep",
+          "леди Адрейнель Нешер из Вотердипа"
+        ],
+        [
+          "High Captain Suljack of Luskan",
+          "Высокий капитан Сулджак из Лускана"
+        ],
+        [
+          "High Captain",
+          "Высокий капитан"
+        ],
+        [
+          "The Grand Duchy of Shantal",
+          "Великое герцогство Шантал"
+        ],
+        [
+          "The Land of Two Princes",
+          "Земля Двух Принцев"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "dukes",
+          "герцог"
+        ],
+        [
+          "kings",
+          "король"
+        ],
+        [
+          "king",
+          "король"
+        ],
+        [
+          "King of Adventurers",
+          "Король искателей приключений"
+        ],
+        [
+          "Lord High Protector",
+          "лорд верховный защитник"
+        ],
+        [
+          "High Puissant Duke",
+          "высокомогущественный герцог"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ]
+      ],
+      "imageLinks": [
+        "/images/border-kingdoms-introduction-1.jpg"
+      ]
+    },
+    {
+      "id": "BK-002",
+      "state": "blocked",
+      "title": "Пограничные Королевства. Адаэргласт, Земля Магов",
+      "originalTitle": "Adaerglast, the Land of Mages",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-03-29",
+      "date": "2026-12-26T07:59:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a",
+          "dnd/frbk/20060329a",
+          "The Border Kingdoms: Adaerglast, the Land of Mages"
+        ]
+      ],
+      "local": 1,
+      "checksum": "028aecdafdf1c2ad8ae2ed02839fa6450e5022ee9072f0da863cb2cf6120fb32",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-adaerglast-the-land-of-mages-1.jpg": {
+          "sha": "61ccafc2e8e762b4a1980ffd14cc91fc5546ae07852f00639279fe2727421c99",
+          "width": 325,
+          "height": 234,
+          "alt": "Земля Магов на западном побережье Пограничных Королевств. Миринджар отмечен у восточной границы владения. К юго-западу от него, за границей, на берегу стоит Яллаш."
+        }
+      },
+      "terms": 118,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "адаэргласт-земля-магов",
+        "об-авторе"
+      ],
+      "position": 81,
+      "printId": "dnd/frbk/20060329a",
+      "originalHeader": "The Border Kingdoms: Adaerglast, the Land of Mages",
+      "snapshotTitle": "The Border Kingdoms: Adaerglast, the Land of Mages",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a\">Adaerglast, the Land of Mages</a> (2006-03-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a\">Adaerglast, the Land of Mages</a> (2006-03-29)</li>"
+      ],
+      "related": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html"
+      ],
+      "sourceHash": "47a96ffe3be7c929cf867644050e19f0c1fd483da3c79ca02081d5f308f53377",
+      "numbers": [
+        "03",
+        "29",
+        "2006",
+        "160",
+        "2",
+        "17",
+        "18",
+        "2"
+      ],
+      "ruNumbers": [
+        "29",
+        "2006",
+        "160",
+        "2",
+        "17",
+        "18",
+        "2"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Адаэргласт, Земля Магов",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0329bk_borderkingdoms_adaerglast.jpg",
+          "width": "325",
+          "height": "234",
+          "alt": null,
+          "before": "Adaernen farmers work hard every day, hauling in and spreading manure,",
+          "after": "This pastoral-looking realm of coastal farms is one of the most prospe",
+          "file": "C:/Users/Anton/AppData/Local/Temp/article-work-AfPaay/pic81.html",
+          "sha256": "61ccafc2e8e762b4a1980ffd14cc91fc5546ae07852f00639279fe2727421c99",
+          "source": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+          "download": {
+            "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+            "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+            "status": 200,
+            "time": "2026-12-26T05:55:27.892Z",
+            "type": "image/jpeg",
+            "size": 27901
+          },
+          "bytes": 27901,
+          "path": "/images/border-kingdoms-adaerglast-the-land-of-mages-1.jpg",
+          "label": "Земля Магов на западном побережье Пограничных Королевств. Миринджар отмечен у восточной границы владения. К юго-западу от него, за границей, на берегу стоит Яллаш.",
+          "actual": [
+            325,
+            234
+          ]
+        }
+      ],
+      "missing": [
+        "http://www.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg"
+      ],
+      "partial": false,
+      "caption": [
+        "Thort",
+        "Urspreth",
+        "Thuntar",
+        "Adaerglast, the Land of Mages",
+        "Myrinjar",
+        "Yallasch",
+        "River Glarth",
+        "Caldarth, the River Racing",
+        "River Balacrit",
+        "Jundarwood",
+        "Burntbridges",
+        "Suldamma"
+      ],
+      "titles": [
+        [
+          "captain",
+          "капитан"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "Lord Iraun",
+          "лорд Ираун"
+        ],
+        [
+          "Lord Srivven",
+          "лорд Сриввен"
+        ],
+        [
+          "Lord High Mages",
+          "лорды верховные маги"
+        ],
+        [
+          "wizard-kings",
+          "короли-волшебники"
+        ],
+        [
+          "Mailed Hands of the Lords",
+          "Латные Длани Лордов"
+        ],
+        [
+          "Lord High Mage",
+          "лорд верховный маг"
+        ]
+      ],
+      "reason": "В № 13 отсутствует иллюстрация fx0329bk_borderkingdoms_helmedhorror.jpg 225 × 302. Оригинал и зеркало 404, снимок 20161101185547 вернул 429. Карта локализована.",
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ],
+        [
+          "Zhentarim",
+          "Зентарим"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-003",
+      "state": "blocked",
+      "title": "Пограничные Королевства. Аламонтир",
+      "originalTitle": "Alamontyr",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-05",
+      "date": "2026-12-26T08:09:06+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a",
+          "dnd/frbk/20060405a",
+          "The Border Kingdoms: Alamontyr"
+        ]
+      ],
+      "local": 1,
+      "checksum": "dc850b25478053aa5c51e31ace826aab378bee3bc059e8880843b3305cb529ae",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-alamontyr-1.jpg": {
+          "sha": "5f2b45f8c88e11477e147c8820e2f02b68f66cf05939e58d4041ffbacd87c253",
+          "width": 325,
+          "height": 222,
+          "alt": "Аламонтир у холмов Щитоносиц, между Озером Пара и Сумрачным лесом. К западу вдоль берега тянется Владение Дымящейся Звезды."
+        }
+      },
+      "terms": 102,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "аламонтир",
+        "об-авторе"
+      ],
+      "position": 82,
+      "printId": "dnd/frbk/20060405a",
+      "originalHeader": "The Border Kingdoms: Alamontyr",
+      "snapshotTitle": "The Border Kingdoms: Alamontyr",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [
+        "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a\">Alamontyr</a> (2006-04-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060405a\">Alamontyr</a> (2006-04-05)</li>"
+      ],
+      "related": [
+        "Alamontyr.html",
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html"
+      ],
+      "sourceHash": "a3fcdba738381548245e14a277a63fbe4037bd7e02ff17c1361e928513832ec3",
+      "numbers": [
+        "04",
+        "05",
+        "2006",
+        "160",
+        "14",
+        "5",
+        "8"
+      ],
+      "ruNumbers": [
+        "5",
+        "2006",
+        "160",
+        "14",
+        "5",
+        "8"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Аламонтир",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_alamontyr.jpg",
+          "width": "325",
+          "height": "222",
+          "alt": null,
+          "before": "Large town",
+          "after": "Alamontyr",
+          "file": "originals/wizards-forgotten-realms/BK/fx0405bk_borderkingdo#32D76.jpg",
+          "sha256": "5f2b45f8c88e11477e147c8820e2f02b68f66cf05939e58d4041ffbacd87c253",
+          "bytes": 28540,
+          "path": "/images/border-kingdoms-alamontyr-1.jpg",
+          "label": "Аламонтир у холмов Щитоносиц, между Озером Пара и Сумрачным лесом. К западу вдоль берега тянется Владение Дымящейся Звезды.",
+          "actual": [
+            325,
+            222
+          ]
+        }
+      ],
+      "missing": [
+        "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg"
+      ],
+      "partial": false,
+      "caption": [
+        "Lake of Steam",
+        "Derlusk",
+        "Shandolphyn’s Reach",
+        "Felshroun",
+        "Luthbaern",
+        "Ythtym",
+        "The Realm of the Smoking Star",
+        "the Shieldmaidens",
+        "The Westwater Way",
+        "West Dusking River",
+        "Waevendusk River",
+        "Lammatar’s Water",
+        "Xammandas Stream",
+        "The Duskwood",
+        "Stormwind River",
+        "Zarcel’s Run",
+        "The Long Trail"
+      ],
+      "titles": [
+        [
+          "Shield Duke",
+          "герцог-щит"
+        ],
+        [
+          "Duke",
+          "герцог"
+        ],
+        [
+          "Griffon Knights",
+          "Рыцари Грифона"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "Red Knight",
+          "Красный Рыцарь"
+        ],
+        [
+          "Council of Zhentil Keep",
+          "Совет Зентильской твердыни"
+        ],
+        [
+          "council",
+          "совет"
+        ]
+      ],
+      "reason": "В начале № 11 отсутствует иллюстрация fx0405bk_borderkingdoms_roper.jpg 200 × 256. Сервер оригинала и зеркало 404, снимок 20161101191025 вернул 429. Карта локализована.",
+      "primaryTerms": [],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-004",
+      "state": "blocked",
+      "title": "Пограничные Королевства. Арнглар",
+      "originalTitle": "Arnglar",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-12",
+      "date": "2026-12-26T08:16:03+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a",
+      "parts": [
+        [
+          "https://realmshelps.net/faerun/borderkingdoms/arnglar.shtml",
+          null,
+          "Arnglar"
+        ]
+      ],
+      "local": 2,
+      "checksum": "f36a82132e32fb5af0529a19bab1123740ae8d5288ae7e95258b2baaef0e211a",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 42,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "арнглар",
+        "об-авторе"
+      ],
+      "position": 83,
+      "printId": null,
+      "originalHeader": "Arnglar",
+      "snapshotTitle": "The Border Kingdoms: Arnglar",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a\">Arnglar</a> (2006-04-12)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060412a\">Arnglar</a> (2006-04-12)</li>"
+      ],
+      "related": [
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Barony of Blacksaddle.html",
+          "matches": [
+            "Arnglar",
+            "04/12/2006"
+          ]
+        },
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Barony of Great Oak.html",
+          "matches": [
+            "Arnglar",
+            "04/12/2006"
+          ]
+        },
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Bedorn.html",
+          "matches": [
+            "Arnglar",
+            "04/12/2006"
+          ]
+        }
+      ],
+      "sourceHash": "98f1acbdc36585b6470f4e37aa10d694eecd92ae92e40a9cdd598de47311ad66",
+      "numbers": [
+        "2006",
+        "04",
+        "12",
+        "2",
+        "4"
+      ],
+      "ruNumbers": [
+        "12",
+        "2006",
+        "2",
+        "4"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Арнглар",
+        "Об авторе"
+      ],
+      "images": [],
+      "missing": [],
+      "partial": true,
+      "caption": null,
+      "titles": [
+        [
+          "kings",
+          "король"
+        ],
+        [
+          "Circle of Elders",
+          "Круг старейшин"
+        ],
+        [
+          "Elders",
+          "старейшина"
+        ],
+        [
+          "council",
+          "совет"
+        ]
+      ],
+      "reason": "Нет полного HTML Wizards. Основной текст подтверждён двумя копиями, но вступление, иллюстрации, точная шапка и биография именно этого выпуска не сверены. Архив и печать вернули HTTP 429.",
+      "primaryTerms": [],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-005",
+      "state": "blocked",
+      "title": "Пограничные Королевства. Артин",
+      "originalTitle": "Arthyn",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-19",
+      "date": "2026-12-26T08:21:24+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060419a",
+      "parts": [
+        [
+          "https://realmshelps.net/faerun/borderkingdoms/arthyn.shtml",
+          null,
+          "Arthyn"
+        ]
+      ],
+      "local": 2,
+      "checksum": "f19ea46926ad893847ae21f1b50a09fc307f9cd75ee5074005eb15085478715c",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-arthyn-1.jpg": {
+          "sha": "6f9586bc5baeadb4f0919f3c8b6c7d86e99cd33243af4b6eeb708dfce1407dbf",
+          "width": 325,
+          "height": 207,
+          "alt": "Пограничные Королевства. Артин на берегу Озера Пара между Темасултером и Вэрндом. Роза ветров указывает на север."
+        }
+      },
+      "terms": 69,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "артин",
+        "об-авторе"
+      ],
+      "position": 84,
+      "printId": null,
+      "originalHeader": "Arthyn",
+      "snapshotTitle": "The Border Kingdoms: Arthyn",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060419a\">Arthyn</a> (2006-04-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060419a\">Arthyn</a> (2006-04-19)</li>"
+      ],
+      "related": [
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Barony of Blacksaddle.html",
+          "matches": [
+            "Arthyn",
+            "04/19/2006"
+          ]
+        },
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Barony of Great Oak.html",
+          "matches": [
+            "Arthyn",
+            "04/19/2006"
+          ]
+        },
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Bedorn.html",
+          "matches": [
+            "Arthyn",
+            "04/19/2006"
+          ]
+        },
+        {
+          "file": "originals/wizards-forgotten-realms/BK/Beldargan.html",
+          "matches": [
+            "Arthyn",
+            "04/19/2006"
+          ]
+        }
+      ],
+      "sourceHash": "9d9e083354ea9aea614fb0a79ba2edb8f5759effa98763b498c567ee841d94e5",
+      "numbers": [
+        "2006",
+        "04",
+        "19",
+        "4",
+        "9",
+        "6",
+        "2",
+        "4"
+      ],
+      "ruNumbers": [
+        "19",
+        "2006",
+        "4",
+        "9",
+        "6",
+        "2",
+        "4"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Артин",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0419bk_borderkingdoms_arthyn.jpg",
+          "file": "C:/Users/Anton/AppData/Local/Temp/article-work-i54rPT/map.html",
+          "width": "325",
+          "height": "207",
+          "alt": null,
+          "sha256": "6f9586bc5baeadb4f0919f3c8b6c7d86e99cd33243af4b6eeb708dfce1407dbf",
+          "basis": "Из каталога Realms Helps, подтверждено имя и место на карте. Точное положение в HTML Wizards неизвестно.",
+          "bytes": 21724,
+          "path": "/images/border-kingdoms-arthyn-1.jpg",
+          "label": "Пограничные Королевства. Артин на берегу Озера Пара между Темасултером и Вэрндом. Роза ветров указывает на север.",
+          "actual": [
+            325,
+            207
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": true,
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "The Neth Stand",
+        "Ranrath’s Run",
+        "Themasulter",
+        "Waernd",
+        "High Mukshar",
+        "Middle Mukshar",
+        "Arthyn",
+        "Thur"
+      ],
+      "titles": [
+        [
+          "Arthlord",
+          "артлорд"
+        ],
+        [
+          "mayor",
+          "мэр"
+        ]
+      ],
+      "reason": "Нет полного HTML Wizards. Основной текст подтверждён двумя копиями, но вступление, положение найденной карты и состав иллюстраций, точная шапка и биография именно этого выпуска не сверены. Архив и печать вернули HTTP 429.",
+      "primaryTerms": [
+        [
+          "Cleric",
+          "Клерик"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-006",
+      "state": "done",
+      "title": "Пограничные Королевства. Баронство Чёрного Седла",
+      "originalTitle": "Barony of Blacksaddle",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-26",
+      "date": "2026-12-26T08:31:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a",
+          "dnd/frbk/20060426a",
+          "The Border Kingdoms: Barony of Blacksaddle"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a3a67890f18351222dfee92bff020a51757815bde006abc4075587c29e7e1447",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-barony-of-blacksaddle-1.jpg": {
+          "sha": "a9abaf0adceecc44e81890ec8d4b261aa22c5edbcb9e68d629f4a1192c7a9519",
+          "width": 225,
+          "height": 305,
+          "alt": "Баронство Чёрного Седла к северу от Шаара. На западе отмечен Блоутар, на севере — Сирнт, на востоке — Телчарн. Внутри границы, отмеченной голубым пунктиром, виден Белдарган."
+        }
+      },
+      "terms": 125,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "баронство-чёрного-седла",
+        "молодой-барон",
+        "старый-барон",
+        "об-авторе"
+      ],
+      "position": 85,
+      "printId": "dnd/frbk/20060426a",
+      "originalHeader": "The Border Kingdoms: Barony of Blacksaddle",
+      "snapshotTitle": "The Border Kingdoms: Barony of Blacksaddle",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a\">Barony of Blacksaddle</a> (2006-04-26)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060426a\">Barony of Blacksaddle</a> (2006-04-26)</li>"
+      ],
+      "related": [
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html",
+        "Bedorn.html",
+        "Beldargan.html"
+      ],
+      "sourceHash": "cf9f68b816a90c47e95ca484db3dba4104a04794500f6f6fbd111279b143e818",
+      "numbers": [
+        "04",
+        "26",
+        "2006",
+        "375",
+        "2",
+        "6",
+        "11",
+        "9",
+        "2",
+        "16",
+        "5",
+        "3",
+        "6",
+        "7"
+      ],
+      "ruNumbers": [
+        "26",
+        "2006",
+        "375",
+        "2",
+        "6",
+        "11",
+        "9",
+        "2",
+        "16",
+        "5",
+        "3",
+        "6",
+        "7"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Баронство Чёрного Седла",
+        "Молодой Барон",
+        "Старый Барон",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0426bk_borderkingdoms_blacksaddle.jpg",
+          "width": "225",
+          "height": "305",
+          "alt": null,
+          "before": "Even street urchins in Waterdeep know this fragment from The Ballad of",
+          "after": "Thanks to its frequent skirmishes with the nomads of the Shaar, result",
+          "file": "originals/wizards-forgotten-realms/BK/fx0426bk_borderkingdo#3A5E5.jpg",
+          "sha256": "a9abaf0adceecc44e81890ec8d4b261aa22c5edbcb9e68d629f4a1192c7a9519",
+          "bytes": 25495,
+          "path": "/images/border-kingdoms-barony-of-blacksaddle-1.jpg",
+          "label": "Баронство Чёрного Седла к северу от Шаара. На западе отмечен Блоутар, на севере — Сирнт, на востоке — Телчарн. Внутри границы, отмеченной голубым пунктиром, виден Белдарган.",
+          "actual": [
+            225,
+            305
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Syrnt",
+        "Bloutar",
+        "Beldargan",
+        "Telcharn",
+        "Lammatar’s Water",
+        "The Bowshot",
+        "Longcrag Ride",
+        "Shaar",
+        "The Barony of Blacksaddle"
+      ],
+      "titles": [
+        [
+          "Lord Marshal",
+          "лорд-маршал"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "Lord Wizard",
+          "лорд-волшебник"
+        ],
+        [
+          "The Young Baron",
+          "Молодой Барон"
+        ],
+        [
+          "baron",
+          "барон"
+        ],
+        [
+          "Baron of Blacksaddle",
+          "барон Чёрного Седла"
+        ],
+        [
+          "Lord Watchful",
+          "лорд-блюститель"
+        ],
+        [
+          "magister",
+          "магистр"
+        ],
+        [
+          "The Old Baron",
+          "Старый Барон"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-007",
+      "state": "blocked",
+      "title": "Пограничные Королевства. Баронство Великого Дуба",
+      "originalTitle": "Barony of Great Oak",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-03",
+      "date": "2026-12-26T08:40:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a",
+          "dnd/frbk/20060503a",
+          "The Border Kingdoms: Barony of Great Oak"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e251bc7ea8b892c42c30df3662147f069ac0f469c032665a703d506ebb878b97",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-barony-of-great-oak-1.jpg": {
+          "sha": "f6927ffb2c6c8649d1f615b14f643a5c50791acb8f6f2ccd5742561bba28e8e3",
+          "width": 300,
+          "height": 242,
+          "alt": "Баронство Великого Дуба на северном берегу Скелптара. У его границ видны Блэкалблейд, Оэбл и Сорндорн. За рекой проходит Зелёная дорога."
+        }
+      },
+      "terms": 130,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "баронство-великого-дуба",
+        "дубовцы",
+        "увидеть-и-выжить",
+        "другие-места-баронства",
+        "об-авторе"
+      ],
+      "position": 86,
+      "printId": "dnd/frbk/20060503a",
+      "originalHeader": "The Border Kingdoms: Barony of Great Oak",
+      "snapshotTitle": "The Border Kingdoms: Barony of Great Oak",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a\">Barony of Great Oak</a> (2006-05-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a\">Barony of Great Oak</a> (2006-05-03)</li>"
+      ],
+      "related": [
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html",
+        "Bedorn.html",
+        "Beldargan.html"
+      ],
+      "sourceHash": "14be9f84a5b319a9eccfd0ffa602453023cbf95f416beb76415f056195e487ba",
+      "numbers": [
+        "05",
+        "03",
+        "2006",
+        "4",
+        "3",
+        "4",
+        "6",
+        "1",
+        "5",
+        "8",
+        "1"
+      ],
+      "ruNumbers": [
+        "3",
+        "2006",
+        "4",
+        "3",
+        "4",
+        "6",
+        "1",
+        "5",
+        "8",
+        "1"
+      ],
+      "ratings": [
+        [
+          "Poor/Cheap",
+          "плохое качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Баронство Великого Дуба",
+        "«Дубовцы»",
+        "Увидеть и выжить",
+        "Другие места баронства",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_greatoak.jpg",
+          "width": "300",
+          "height": "242",
+          "alt": null,
+          "before": "Baron Brammath Freen, once a minor noble of Chessenta (a handsome, agi",
+          "after": "This land occupies the high, wooded hills on the north bank of the Riv",
+          "file": "originals/wizards-forgotten-realms/BK/fx0503bk_borderkingdo#3A5B7.jpg",
+          "sha256": "f6927ffb2c6c8649d1f615b14f643a5c50791acb8f6f2ccd5742561bba28e8e3",
+          "bytes": 35337,
+          "path": "/images/border-kingdoms-barony-of-great-oak-1.jpg",
+          "label": "Баронство Великого Дуба на северном берегу Скелптара. У его границ видны Блэкалблейд, Оэбл и Сорндорн. За рекой проходит Зелёная дорога.",
+          "actual": [
+            300,
+            242
+          ]
+        }
+      ],
+      "missing": [
+        "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg"
+      ],
+      "partial": false,
+      "caption": [
+        "Thur",
+        "Waernd",
+        "Middle Mukshar",
+        "Nether Mukshar",
+        "Ondeeme",
+        "Taermbold",
+        "Blackalblade",
+        "Sorndorn",
+        "The Grand Duchy of Shantal",
+        "The Barony of Great Oak",
+        "River Scelptar",
+        "Oeble",
+        "The Green Road",
+        "The Swordpoint Streams",
+        "Owlhold",
+        "The Bowshot"
+      ],
+      "titles": [
+        [
+          "The Grand Duchy of Shantal",
+          "Великое герцогство Шантал"
+        ],
+        [
+          "baron",
+          "барон"
+        ],
+        [
+          "the Snarling Duke",
+          "Рычащий Герцог"
+        ],
+        [
+          "Duke",
+          "герцог"
+        ],
+        [
+          "Duke of the Oak",
+          "герцог Дуба"
+        ],
+        [
+          "the Dancing Lady",
+          "Танцующая Госпожа"
+        ]
+      ],
+      "reason": "В начале № 11 отсутствует иллюстрация fx0503bk_borderkingdoms_garagos.jpg 225 × 280. Сервер оригинала и зеркало 404, снимок 20161101191534 вернул 429. Карта локализована.",
+      "primaryTerms": [
+        [
+          "dwarf",
+          "дварф"
+        ],
+        [
+          "Netheril",
+          "Незерил"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-008",
+      "state": "done",
+      "title": "Пограничные Королевства. Бедорн",
+      "originalTitle": "Bedorn",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-10",
+      "date": "2026-12-26T08:47:19+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a",
+          "dnd/frbk/20060510a",
+          "The Border Kingdoms: Bedorn"
+        ]
+      ],
+      "local": 1,
+      "checksum": "f591f9ac3edf77cc7c7b14d8a794ed8b55ddb7c7092c37f82b99a0d16f8f1b97",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-bedorn-1.jpg": {
+          "sha": "ec4cd9e22d7fa97fb457fd4da43582d11727a13423a8081951a50489c7286d96",
+          "width": 300,
+          "height": 176,
+          "alt": "Бедорн на побережье к югу от Устья Скелптара. На севере отмечены Пёстрые Врата, на юге, у моря, — Опарл."
+        }
+      },
+      "terms": 78,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "бедорн",
+        "кто-живёт-здесь-теперь",
+        "об-авторе"
+      ],
+      "position": 87,
+      "printId": "dnd/frbk/20060510a",
+      "originalHeader": "The Border Kingdoms: Bedorn",
+      "snapshotTitle": "The Border Kingdoms: Bedorn",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a\">Bedorn</a> (2006-05-10)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060510a\">Bedorn</a> (2006-05-10)</li>"
+      ],
+      "related": [
+        "Bedorn.html",
+        "Beldargan.html"
+      ],
+      "sourceHash": "da16d65a22b89847d6d9f2e2bc579f6faad9ed0fcd2b0ac96627af86d990efed",
+      "numbers": [
+        "05",
+        "10",
+        "2006",
+        "20",
+        "1",
+        "2",
+        "1",
+        "70"
+      ],
+      "ruNumbers": [
+        "10",
+        "2006",
+        "20",
+        "1",
+        "2",
+        "20",
+        "1",
+        "2",
+        "1",
+        "1",
+        "70"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Бедорн",
+        "Кто живёт здесь теперь",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0510bk_borderkingdoms_bedorn.jpg",
+          "width": "300",
+          "height": "176",
+          "alt": null,
+          "before": "Bedorn boasts all manner of wealthy, powerful, and eccentric citizens-",
+          "after": "A verdant coastal land of water-meadows, thickets, and treacherous bog",
+          "file": "originals/wizards-forgotten-realms/BK/fx0510bk_borderkingdo#3AA05.jpg",
+          "sha256": "ec4cd9e22d7fa97fb457fd4da43582d11727a13423a8081951a50489c7286d96",
+          "bytes": 19061,
+          "path": "/images/border-kingdoms-bedorn-1.jpg",
+          "label": "Бедорн на побережье к югу от Устья Скелптара. На севере отмечены Пёстрые Врата, на юге, у моря, — Опарл.",
+          "actual": [
+            300,
+            176
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Suldamma",
+        "Selpt",
+        "Scelptarmouth",
+        "Dapplegate",
+        "Gallard",
+        "Oparl",
+        "Bedorn"
+      ],
+      "titles": [],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-009",
+      "state": "done",
+      "title": "Пограничные Королевства. Белдарган",
+      "originalTitle": "Beldargan",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-17",
+      "date": "2026-12-26T08:57:34+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a",
+          "dnd/frbk/20060517a",
+          "The Border Kingdoms: Beldargan"
+        ]
+      ],
+      "local": 1,
+      "checksum": "feb268acef496a16e3f20c2dafd62f0c7fcd5bb9ee80fd3ae7c98dbf2215da5f",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-beldargan-1.jpg": {
+          "sha": "e193ec81daa1bd87324f2953b034d1e3ededa470c4d9794e894682ef5ff82763",
+          "width": 300,
+          "height": 182,
+          "alt": "Белдарган в окружении земель баронства Чёрного Седла. Западнее отмечен Блоутар. Там же проходят Лучный Выстрел и Длинноскальный тракт."
+        }
+      },
+      "terms": 133,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "белдарган",
+        "белдарганская-гора",
+        "входы-и-выходы",
+        "на-заметку-приезжим",
+        "местные-легенды",
+        "об-авторе"
+      ],
+      "position": 88,
+      "printId": "dnd/frbk/20060517a",
+      "originalHeader": "The Border Kingdoms: Beldargan",
+      "snapshotTitle": "The Border Kingdoms: Beldargan",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a\">Beldargan</a> (2006-05-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060517a\">Beldargan</a> (2006-05-17)</li>"
+      ],
+      "related": [
+        "Beldargan.html",
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "1f8ab5bbc47592987e18c568d9de96be9455ef0313be24b39263e3fc00a0ef5e",
+      "numbers": [
+        "05",
+        "17",
+        "2006",
+        "300",
+        "450",
+        "650",
+        "7",
+        "16",
+        "17"
+      ],
+      "ruNumbers": [
+        "17",
+        "2006",
+        "650",
+        "450",
+        "300",
+        "7",
+        "16",
+        "17"
+      ],
+      "ratings": [
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ]
+      ],
+      "rubrics": [
+        "Белдарган",
+        "Белдарганская гора",
+        "Входы и выходы",
+        "На заметку приезжим",
+        "Местные легенды",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0517bk_borderkingdoms_beldargan.jpg",
+          "width": "300",
+          "height": "182",
+          "alt": null,
+          "before": "Small town",
+          "after": "Beldargan",
+          "file": "originals/wizards-forgotten-realms/BK/fx0517bk_borderkingdo#3B465.jpg",
+          "sha256": "e193ec81daa1bd87324f2953b034d1e3ededa470c4d9794e894682ef5ff82763",
+          "bytes": 22311,
+          "path": "/images/border-kingdoms-beldargan-1.jpg",
+          "label": "Белдарган в окружении земель баронства Чёрного Седла. Западнее отмечен Блоутар. Там же проходят Лучный Выстрел и Длинноскальный тракт.",
+          "actual": [
+            300,
+            182
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Bloutar",
+        "The Bowshot",
+        "Longcrag Ride",
+        "Beldargan",
+        "The Barony of Blacksaddle"
+      ],
+      "titles": [
+        [
+          "council",
+          "совет"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Cleric",
+          "Клерик"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-010",
+      "state": "done",
+      "title": "Пограничные Королевства. Блэкалблейд",
+      "originalTitle": "Blackalblade",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-24",
+      "date": "2026-12-26T09:06:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a",
+          "dnd/frbk/20060524a",
+          "The Border Kingdoms: Blackalblade"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4df42fe99affc995d91c2cdcd09b088dfe0809c115bd13b496e1d276b8f50910",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-blackalblade-1.jpg": {
+          "sha": "c54715e5b9b6c96f78f97a01e08495b642b6f8621b6d46e52614d1e709d424bd",
+          "width": 300,
+          "height": 223,
+          "alt": "Блэкалблейд на южной границе Ондима. На северо-западе у моря стоит Тур, на северо-востоке — Тэрмболд. К югу лежат баронство Великого Дуба и Оэбл."
+        }
+      },
+      "terms": 184,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блэкалблейд",
+        "каким-видят-город",
+        "драуда",
+        "основатель-города",
+        "об-авторе"
+      ],
+      "position": 89,
+      "printId": "dnd/frbk/20060524a",
+      "originalHeader": "The Border Kingdoms: Blackalblade",
+      "snapshotTitle": "The Border Kingdoms: Blackalblade",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a\">Blackalblade</a> (2006-05-24)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060524a\">Blackalblade</a> (2006-05-24)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "6b02ff7e0e2db9504650e65aae446784090d9f8474d0330eff8f25f8b405c54b",
+      "numbers": [
+        "05",
+        "24",
+        "2006",
+        "14",
+        "5",
+        "8",
+        "9",
+        "12",
+        "15"
+      ],
+      "ruNumbers": [
+        "24",
+        "2006",
+        "14",
+        "5",
+        "14",
+        "5",
+        "8",
+        "9",
+        "12",
+        "15"
+      ],
+      "ratings": [
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Poor/Cheap",
+          "плохое качество, низкие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Poor/Expensive",
+          "плохое качество, высокие цены"
+        ],
+        [
+          "Fair/Moderate",
+          "сносное качество, умеренные цены"
+        ]
+      ],
+      "rubrics": [
+        "Блэкалблейд",
+        "Каким видят город",
+        "Драуда",
+        "Основатель города",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0524bk_borderkingdoms_blackalblade.jpg",
+          "width": "300",
+          "height": "223",
+          "alt": null,
+          "before": "Small city",
+          "after": "Blackalblade",
+          "file": "originals/wizards-forgotten-realms/BK/fx0524bk_borderkingdo#3D63F.jpg",
+          "sha256": "c54715e5b9b6c96f78f97a01e08495b642b6f8621b6d46e52614d1e709d424bd",
+          "bytes": 28582,
+          "path": "/images/border-kingdoms-blackalblade-1.jpg",
+          "label": "Блэкалблейд на южной границе Ондима. На северо-западе у моря стоит Тур, на северо-востоке — Тэрмболд. К югу лежат баронство Великого Дуба и Оэбл.",
+          "actual": [
+            300,
+            223
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Thur",
+        "Taermbold",
+        "Ondeeme",
+        "The Barony of Great Oak",
+        "Oeble",
+        "Middle Mukshar",
+        "Nether Mukshar",
+        "Sorndorn",
+        "The Grand Duchy of Shantal",
+        "Blackalblade"
+      ],
+      "titles": [
+        [
+          "The Grand Duchy of Shantal",
+          "Великое герцогство Шантал"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "master weaver",
+          "мастер-ткач"
+        ],
+        [
+          "kings",
+          "король"
+        ],
+        [
+          "The Old Knight",
+          "«Старый рыцарь»"
+        ],
+        [
+          "Lords of the Empty Throne",
+          "Лорды Пустого Трона"
+        ],
+        [
+          "Lord Mace",
+          "лорд-булава"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-011",
+      "state": "done",
+      "title": "Пограничные Королевства. Чёрный Амбар",
+      "originalTitle": "Blackbarn",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-31",
+      "date": "2026-12-26T09:15:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a",
+          "dnd/frbk/20060531a",
+          "The Border Kingdoms: Blackbarn"
+        ]
+      ],
+      "local": 1,
+      "checksum": "68a6236c67540895cad2fd0d7fdce704d97e5dd55e81183c5ee86bb0b9fd9abc",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-blackbarn-1.jpg": {
+          "sha": "e1edb609bd53074a3df2fd987c2da71f297a3ee972595373a5f4b5ce6a808396",
+          "width": 300,
+          "height": 205,
+          "alt": "Чёрный Амбар у реки Скелптар. На западе отмечены Владение Горы и Скелптарская дорога, на юге — Земля Двух Принцев и Галлард."
+        }
+      },
+      "terms": 158,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "чёрный-амбар",
+        "проклятие-чёрного-амбара",
+        "призрачные-копья",
+        "на-заметку-приезжим",
+        "местное-предание",
+        "об-авторе"
+      ],
+      "position": 90,
+      "printId": "dnd/frbk/20060531a",
+      "originalHeader": "The Border Kingdoms: Blackbarn",
+      "snapshotTitle": "The Border Kingdoms: Blackbarn",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a\">Blackbarn</a> (2006-05-31)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060531a\">Blackbarn</a> (2006-05-31)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "7b8fb02e73a399d9485f5696d0d594bb70e2ae24aaeed89604c8f32f362a80f4",
+      "numbers": [
+        "05",
+        "31",
+        "2006",
+        "9",
+        "8"
+      ],
+      "ruNumbers": [
+        "31",
+        "2006",
+        "9",
+        "8"
+      ],
+      "ratings": [
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Fair/Moderate",
+          "сносное качество, умеренные цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ],
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ],
+        [
+          "Poor/Cheap",
+          "плохое качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Чёрный Амбар",
+        "Проклятие Чёрного Амбара",
+        "Призрачные Копья",
+        "На заметку приезжим",
+        "Местное предание",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0531bk_borderkingdoms_blackbarn.jpg",
+          "width": "300",
+          "height": "205",
+          "alt": null,
+          "before": "Large town",
+          "after": "Blackbarn",
+          "file": "originals/wizards-forgotten-realms/BK/fx0531bk_borderkingdo#3D628.jpg",
+          "sha256": "e1edb609bd53074a3df2fd987c2da71f297a3ee972595373a5f4b5ce6a808396",
+          "bytes": 28959,
+          "path": "/images/border-kingdoms-blackbarn-1.jpg",
+          "label": "Чёрный Амбар у реки Скелптар. На западе отмечены Владение Горы и Скелптарская дорога, на юге — Земля Двух Принцев и Галлард.",
+          "actual": [
+            300,
+            205
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Blackbarn",
+        "The Realm of the Mount",
+        "Hawkgarth",
+        "Rymdyl",
+        "The Scelptar Road",
+        "The Land of Two Princes",
+        "Gallard"
+      ],
+      "titles": [
+        [
+          "The Land of Two Princes",
+          "Земля Двух Принцев"
+        ],
+        [
+          "captain",
+          "капитан"
+        ],
+        [
+          "Black Knights",
+          "Чёрные Рыцари"
+        ],
+        [
+          "A Knight’ll get you for this!",
+          "«За это до тебя Рыцарь доберётся!»"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "merchant lords",
+          "купец-лорд"
+        ],
+        [
+          "The Silent Knight",
+          "«Безмолвный рыцарь»"
+        ],
+        [
+          "Dance With The Knights",
+          "«Танец с рыцарями»"
+        ],
+        [
+          "She Who Would Be Queen",
+          "Та, Что Хотела Стать Королевой"
+        ],
+        [
+          "queen",
+          "королева"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Sword Coast",
+          "Побережье Мечей"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-012",
+      "state": "done",
+      "title": "Пограничные Королевства. Блоутар",
+      "originalTitle": "Bloutar",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-07",
+      "date": "2026-12-26T09:22:03+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a",
+          "dnd/frbk/20060607a",
+          "The Border Kingdoms: Bloutar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2f15d76a28fa59faea557b3416bfe4a6003030609001b0d3d7fbaa5b8753c1ab",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-bloutar-1.jpg": {
+          "sha": "42d0f3dc4e40a751e5ef06354ca955077062f1aae74cd80ed24de91caefbad15",
+          "width": 250,
+          "height": 190,
+          "alt": "Блоутар у южной опушки леса Курт. На юго-западе отмечены Совиная Твердыня и дорога Лучный Выстрел, внизу — Длинноскальный тракт."
+        }
+      },
+      "terms": 104,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блоутар",
+        "об-авторе"
+      ],
+      "position": 91,
+      "printId": "dnd/frbk/20060607a",
+      "originalHeader": "The Border Kingdoms: Bloutar",
+      "snapshotTitle": "The Border Kingdoms: Bloutar",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a\">Bloutar</a> (2006-06-07)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060607a\">Bloutar</a> (2006-06-07)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html"
+      ],
+      "sourceHash": "cb6900f88b614a74cbe092e62818b3dbb521df694c4f3500a60b2ad0bc7a6111",
+      "numbers": [
+        "06",
+        "07",
+        "2006"
+      ],
+      "ruNumbers": [
+        "7",
+        "2006"
+      ],
+      "ratings": [
+        [
+          "Fair/Moderate",
+          "сносное качество, умеренные цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ]
+      ],
+      "rubrics": [
+        "Блоутар",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0607bk_borderkingdoms_bloutar.jpg",
+          "width": "250",
+          "height": "190",
+          "alt": null,
+          "before": "This town of woodcutters and hunters nestles against the southern verg",
+          "after": "Bloutar",
+          "file": "originals/wizards-forgotten-realms/BK/fx0607bk_borderkingdo#3D64D.jpg",
+          "sha256": "42d0f3dc4e40a751e5ef06354ca955077062f1aae74cd80ed24de91caefbad15",
+          "bytes": 19721,
+          "path": "/images/border-kingdoms-bloutar-1.jpg",
+          "label": "Блоутар у южной опушки леса Курт. На юго-западе отмечены Совиная Твердыня и дорога Лучный Выстрел, внизу — Длинноскальный тракт.",
+          "actual": [
+            250,
+            190
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Bloutar",
+        "The Green Road",
+        "The Bowshot",
+        "Owlhold",
+        "Longcrag Ride"
+      ],
+      "titles": [
+        [
+          "Bloodsword Baron",
+          "Барон Кровавого Меча"
+        ],
+        [
+          "baron",
+          "барон"
+        ],
+        [
+          "Lord Duke",
+          "лорд-герцог"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "Duke",
+          "герцог"
+        ],
+        [
+          "High Duchy of Blaemar",
+          "Высокое герцогство Блэмар"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-013",
+      "state": "done",
+      "title": "Пограничные Королевства. Лучный Выстрел",
+      "originalTitle": "Bowshot",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-14",
+      "date": "2026-12-26T09:31:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a",
+          "dnd/frbk/20060614a",
+          "The Border Kingdoms: Bowshot"
+        ]
+      ],
+      "local": 1,
+      "checksum": "04562648480d66afe89b23744d5ecad59b22b81f346860e314f0bad20eb33132",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-bowshot-1.jpg": {
+          "sha": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+          "width": 250,
+          "height": 131,
+          "alt": "Лучный Выстрел в Совиной Твердыне. На севере Зелёная дорога связывает Оэбл и Блоутар, на юге проходит Длинноскальный тракт."
+        }
+      },
+      "terms": 217,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "лучный-выстрел",
+        "грифон-в-пламени",
+        "павший-сокол",
+        "мост-тролльей-головы",
+        "дом-хатлока",
+        "волчий-пояс",
+        "оплот-саброра",
+        "лощина-шута",
+        "четыре-оленя",
+        "об-авторе"
+      ],
+      "position": 92,
+      "printId": "dnd/frbk/20060614a",
+      "originalHeader": "The Border Kingdoms: Bowshot",
+      "snapshotTitle": "The Border Kingdoms: Bowshot",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a\">Bowshot</a> (2006-06-14)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a\">Bowshot</a> (2006-06-14)</li>"
+      ],
+      "related": [
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "a5488e570cab97ee338207af93fb6e114c08dffc258066f98ff8725ac9f03708",
+      "numbers": [
+        "06",
+        "14",
+        "2006",
+        "4",
+        "2",
+        "18",
+        "19",
+        "5",
+        "2",
+        "17",
+        "18",
+        "9",
+        "10",
+        "5",
+        "4",
+        "7",
+        "2",
+        "6",
+        "1",
+        "2",
+        "8",
+        "18",
+        "16",
+        "8",
+        "3",
+        "16"
+      ],
+      "ruNumbers": [
+        "14",
+        "2006",
+        "4",
+        "2",
+        "18",
+        "19",
+        "5",
+        "2",
+        "17",
+        "18",
+        "9",
+        "10",
+        "5",
+        "4",
+        "7",
+        "2",
+        "6",
+        "1",
+        "2",
+        "8",
+        "18",
+        "16",
+        "8",
+        "3",
+        "16"
+      ],
+      "ratings": [
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Fair/Moderate",
+          "сносное качество, умеренные цены"
+        ],
+        [
+          "Fair/Expensive",
+          "сносное качество, высокие цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ]
+      ],
+      "rubrics": [
+        "Лучный Выстрел",
+        "«Грифон в пламени»",
+        "Павший Сокол",
+        "Мост Тролльей Головы",
+        "«Дом Хатлока»",
+        "«Волчий пояс»",
+        "«Оплот Саброра»",
+        "Лощина Шута",
+        "«Четыре оленя»",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0614_borderkingdoms_bowshot.jpg",
+          "width": "250",
+          "height": "131",
+          "alt": null,
+          "before": "For all its windings, the Bowshot can be said to run north-south, link",
+          "after": "A winding wagon road through the heart of the land of Owlhold, the Bow",
+          "file": "originals/wizards-forgotten-realms/BK/fx0614_borderkingdoms#3D64B.jpg",
+          "sha256": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+          "bytes": 17693,
+          "path": "/images/border-kingdoms-bowshot-1.jpg",
+          "label": "Лучный Выстрел в Совиной Твердыне. На севере Зелёная дорога связывает Оэбл и Блоутар, на юге проходит Длинноскальный тракт.",
+          "actual": [
+            250,
+            131
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Oeble",
+        "The Green Road",
+        "Bloutar",
+        "The Bowshot",
+        "Owlhold",
+        "Longcrag Ride",
+        "The Swordpoint Streams"
+      ],
+      "titles": [
+        [
+          "The Four Stags",
+          "«Четыре оленя»"
+        ],
+        [
+          "Laughing Lady Stream",
+          "ручей Смеющейся Госпожи"
+        ],
+        [
+          "kings",
+          "король"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Ranger",
+          "Рейнджер"
+        ],
+        [
+          "Cleric",
+          "Клерик"
+        ],
+        [
+          "dwarf",
+          "дварф"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-014",
+      "state": "done",
+      "title": "Пограничные Королевства. Сожжённые Мосты",
+      "originalTitle": "Burntbridges",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-21",
+      "date": "2026-12-26T09:43:29+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a",
+          "dnd/frbk/20060621a",
+          "The Border Kingdoms: Burntbridges"
+        ]
+      ],
+      "local": 1,
+      "checksum": "00c1b8ad55776f0dfe3fe2d7a31ff4d45fa10a3b5481070742f291c12f3b4d20",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-burntbridges-1.jpg": {
+          "sha": "d161034f8779332334a22df8c114fa6f0e8c7eaff8b7faed50717aecfcfff614",
+          "width": 250,
+          "height": 158,
+          "alt": "Сожжённые Мосты и Скелптарская дорога. У побережья отмечены Сулдамма, Селпт и Устье Скелптара."
+        }
+      },
+      "terms": 65,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "сожжённые-мосты",
+        "об-авторе"
+      ],
+      "position": 93,
+      "printId": "dnd/frbk/20060621a",
+      "originalHeader": "The Border Kingdoms: Burntbridges",
+      "snapshotTitle": "The Border Kingdoms: Burntbridges",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a\">Burntbridges</a> (2006-06-21)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060621a\">Burntbridges</a> (2006-06-21)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html"
+      ],
+      "sourceHash": "b8c1e949586d10819bcb5b0b0240e6cb9df243a124190be3d3ceff9de837afdc",
+      "numbers": [
+        "06",
+        "21",
+        "2006",
+        "1317"
+      ],
+      "ruNumbers": [
+        "21",
+        "2006",
+        "1317"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Сожжённые Мосты",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0621bk_borderkingdoms_burntbridges.jpg",
+          "width": "250",
+          "height": "158",
+          "alt": null,
+          "before": "Decades ago, a sequence of islet-hopping bridges called \"The Sevenspan",
+          "after": "Burntbridges is a series of seven fords across the River Scelptar link",
+          "file": "originals/wizards-forgotten-realms/BK/fx0621bk_borderkingdo#4304B.jpg",
+          "sha256": "d161034f8779332334a22df8c114fa6f0e8c7eaff8b7faed50717aecfcfff614",
+          "bytes": 18554,
+          "path": "/images/border-kingdoms-burntbridges-1.jpg",
+          "label": "Сожжённые Мосты и Скелптарская дорога. У побережья отмечены Сулдамма, Селпт и Устье Скелптара.",
+          "actual": [
+            250,
+            158
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Caldarth, the River Racing",
+        "River Balacrit",
+        "Burntbridges",
+        "The Scelptar Road",
+        "Suldamma",
+        "Selpt",
+        "Scelptarmouth",
+        "Dapplegate"
+      ],
+      "titles": [
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "Lords of Madness",
+          "Lords of Madness"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Sorcerer",
+          "Чародей"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-015",
+      "state": "done",
+      "title": "Пограничные Королевства. Пёстрые Врата",
+      "originalTitle": "Dapplegate",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-28",
+      "date": "2026-12-26T09:50:38+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a",
+          "dnd/frbk/20060628a",
+          "The Border Kingdoms: Dapplegate"
+        ]
+      ],
+      "local": 1,
+      "checksum": "927fbc48f857e3893648f316d4f0d055226b58f4e3dfd95be72779725f5baafd",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-dapplegate-1.jpg": {
+          "sha": "6e2c990aedf032f60d5f92d8de1fbd0312241bb7ba235cd2d2ef7f27dbe3648d",
+          "width": 325,
+          "height": 226,
+          "alt": "Пограничные Королевства. Красным выделен участок побережья возле Устья Скелптара. На увеличенной карте Пёстрые Врата отмечены у северной границы Бедорна, южнее лежит Опарл."
+        }
+      },
+      "terms": 153,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "пёстрые-врата",
+        "об-авторе"
+      ],
+      "position": 94,
+      "printId": "dnd/frbk/20060628a",
+      "originalHeader": "The Border Kingdoms: Dapplegate",
+      "snapshotTitle": "The Border Kingdoms: Dapplegate",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a\">Dapplegate</a> (2006-06-28)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060628a\">Dapplegate</a> (2006-06-28)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html"
+      ],
+      "sourceHash": "5733992bf7ae1f93e37417f76d4758220e0115e07764943e34963200afc95e58",
+      "numbers": [
+        "06",
+        "28",
+        "2006",
+        "21",
+        "6",
+        "5",
+        "2",
+        "6",
+        "4"
+      ],
+      "ruNumbers": [
+        "28",
+        "2006",
+        "100",
+        "21",
+        "6",
+        "5",
+        "2",
+        "6",
+        "4"
+      ],
+      "ratings": [
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Fair/Moderate",
+          "сносное качество, умеренные цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Poor/Moderate",
+          "плохое качество, умеренные цены"
+        ]
+      ],
+      "rubrics": [
+        "Пёстрые Врата",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0628bk_borderkingdoms_dapplegate.jpg",
+          "width": "325",
+          "height": "226",
+          "alt": null,
+          "before": "Native Dapplans can sleep through anything thanks to crafters hammerin",
+          "after": "This independent, large town stands on the northern border of Bedorn, ",
+          "file": "originals/wizards-forgotten-realms/BK/fx0628bk_borderkingdo#43049.jpg",
+          "sha256": "6e2c990aedf032f60d5f92d8de1fbd0312241bb7ba235cd2d2ef7f27dbe3648d",
+          "bytes": 28786,
+          "path": "/images/border-kingdoms-dapplegate-1.jpg",
+          "label": "Пограничные Королевства. Красным выделен участок побережья возле Устья Скелптара. На увеличенной карте Пёстрые Врата отмечены у северной границы Бедорна, южнее лежит Опарл.",
+          "actual": [
+            325,
+            226
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "Shining Sea",
+        "Shaar",
+        "Burntbridges",
+        "The Land of Two Princes",
+        "Suldamma",
+        "Selpt",
+        "Scelptarmouth",
+        "Gallard",
+        "Dapplegate",
+        "Bedorn",
+        "Oparl",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ],
+      "titles": [
+        [
+          "The Land of Two Princes",
+          "Земля Двух Принцев"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "kings",
+          "король"
+        ],
+        [
+          "Council Hall",
+          "Дом совета"
+        ],
+        [
+          "Master Merchant",
+          "мастер-купец"
+        ],
+        [
+          "the Council",
+          "совет"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Sorcerer",
+          "Чародей"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-016",
+      "state": "done",
+      "title": "Пограничные Королевства. Дерлуск",
+      "originalTitle": "Derlusk",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-05",
+      "date": "2026-12-26T10:12:07+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060705a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060705a",
+          "dnd/frbk/20060705a",
+          "The Border Kingdoms: Derlusk"
+        ]
+      ],
+      "local": 1,
+      "checksum": "30dec12a2b0e2e11423591713769ab68b6874520191c38a03df42bfea03794cb",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-derlusk-1.jpg": {
+          "sha": "731644680cd8ae157ba761bf291f82972f203b7b5665ed5defdffee94a4bc0f6",
+          "width": 325,
+          "height": 229,
+          "alt": "Пограничные Королевства. Красным отмечены Дерлуск и окрестности на берегу Озера Пара. На врезке — Дерлуск, река Старт, Предел Шандолфина и Сплондар."
+        }
+      },
+      "terms": 187,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "оживлённый-мир-литературы",
+        "башенки-в-сумерках",
+        "как-ориентироваться-в-дерлуске",
+        "управление-городом",
+        "об-авторе"
+      ],
+      "position": 95,
+      "printId": "dnd/frbk/20060705a",
+      "originalHeader": "The Border Kingdoms: Derlusk",
+      "snapshotTitle": "The Border Kingdoms: Derlusk",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060705a\">Derlusk</a> (2006-07-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060705a\">Derlusk</a> (2006-07-05)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html"
+      ],
+      "sourceHash": "d087834804ae204764d287d9a96b6cb76670f4c5cfe656ed45706c221325824a",
+      "numbers": [
+        "07",
+        "05",
+        "2006",
+        "100",
+        "1",
+        "000",
+        "4",
+        "000",
+        "6",
+        "12",
+        "25",
+        "14",
+        "6",
+        "16"
+      ],
+      "ruNumbers": [
+        "5",
+        "2006",
+        "100",
+        "100",
+        "1",
+        "000",
+        "4",
+        "000",
+        "6",
+        "12",
+        "25",
+        "14",
+        "6",
+        "16"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Оживлённый мир литературы",
+        "«Башенки в сумерках»",
+        "Как ориентироваться в Дерлуске",
+        "Управление городом",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/borderkingdoms_derlusk.jpg",
+          "width": null,
+          "height": null,
+          "alt": null,
+          "before": "Almost all the exported wares of the Barony of Blacksaddle and Shandol",
+          "after": "This large city grew up around one of the best and busiest harbors in ",
+          "file": "originals/wizards-forgotten-realms/BK/borderkingdoms_derlusk.jpg",
+          "sha256": "731644680cd8ae157ba761bf291f82972f203b7b5665ed5defdffee94a4bc0f6",
+          "bytes": 43822,
+          "path": "/images/border-kingdoms-derlusk-1.jpg",
+          "label": "Пограничные Королевства. Красным отмечены Дерлуск и окрестности на берегу Озера Пара. На врезке — Дерлуск, река Старт, Предел Шандолфина и Сплондар.",
+          "actual": [
+            325,
+            229
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Shaar",
+        "Adaerglast, the Land of Mages",
+        "Derlusk",
+        "Shandolphyn’s Reach",
+        "River Starth",
+        "Splondar",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ],
+      "titles": [
+        [
+          "Lord Mage of Waterdeep",
+          "лорд-маг Вотердипа"
+        ],
+        [
+          "Lord Mage",
+          "лорд-маг"
+        ],
+        [
+          "council",
+          "совет"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ],
+        [
+          "Sorcerer",
+          "Чародей"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-017",
+      "state": "done",
+      "title": "Пограничные Королевства. Данбриджес",
+      "originalTitle": "Dunbridges",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-12",
+      "date": "2026-12-26T10:25:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060712a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060712a",
+          "dnd/frbk/20060712a",
+          "The Border Kingdoms: Dunbridges"
+        ]
+      ],
+      "local": 1,
+      "checksum": "89883bc7b50b52024b6daf549f712a403eb0247733c3aefe08bbea3680bddd5f",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-dunbridges-1.jpg": {
+          "sha": "e68ec436f63758e21fd44386e25034dc5114eaf26ce1c3d7e041446947050dd0",
+          "width": 325,
+          "height": 229,
+          "alt": "Пограничные Королевства. Красным отмечены окрестности Данбриджеса. На врезке — Верхний Эммерок, Луга, Данбриджес и Урспрет к юго-западу от него."
+        }
+      },
+      "terms": 186,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "оборона",
+        "управление-деревней",
+        "тайны",
+        "об-авторе"
+      ],
+      "position": 96,
+      "printId": "dnd/frbk/20060712a",
+      "originalHeader": "The Border Kingdoms: Dunbridges",
+      "snapshotTitle": "The Border Kingdoms: Dunbridges",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060712a\">Dunbridges</a> (2006-07-12)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060712a\">Dunbridges</a> (2006-07-12)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html"
+      ],
+      "sourceHash": "c6c427e65c7b25e8f28c19f4c8c23cc82c3b508e4fad2a61eb4e81159d4b9857",
+      "numbers": [
+        "07",
+        "12",
+        "2006",
+        "1332",
+        "1348",
+        "14",
+        "12",
+        "4",
+        "9",
+        "7",
+        "5",
+        "12",
+        "6",
+        "16"
+      ],
+      "ruNumbers": [
+        "12",
+        "2006",
+        "100",
+        "1332",
+        "1348",
+        "14",
+        "12",
+        "4",
+        "9",
+        "7",
+        "5",
+        "12",
+        "6",
+        "16"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Оборона",
+        "Управление деревней",
+        "Тайны",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/borderkingdoms_Dunbridges.jpg",
+          "width": null,
+          "height": null,
+          "alt": null,
+          "before": "As a result, Dunbradar spend a lot of time hauling overturned wagons o",
+          "after": "This picturesque, sleepy-looking village meets the eye as a chaotic ta",
+          "file": "originals/wizards-forgotten-realms/BK/borderkingdoms_Dunbridges.jpg",
+          "sha256": "e68ec436f63758e21fd44386e25034dc5114eaf26ce1c3d7e041446947050dd0",
+          "bytes": 45791,
+          "path": "/images/border-kingdoms-dunbridges-1.jpg",
+          "label": "Пограничные Королевства. Красным отмечены окрестности Данбриджеса. На врезке — Верхний Эммерок, Луга, Данбриджес и Урспрет к юго-западу от него.",
+          "actual": [
+            325,
+            229
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Shaar",
+        "High Mukshar",
+        "High Emmerock",
+        "The Sward",
+        "Dunbridges",
+        "Urspreth",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ],
+      "titles": [
+        [
+          "Company of Sun Knights",
+          "отряд Рыцарей Солнца"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "Blade Queens",
+          "Королевы Клинка"
+        ],
+        [
+          "By the bottoms of the Blade Queens!",
+          "«Клянусь задницами Королев Клинка!»"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "Lord of the Bridges",
+          "лорд Мостов"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "Lord Rassa",
+          "лорд Расса"
+        ],
+        [
+          "Lord High Protector",
+          "лорд верховный защитник"
+        ],
+        [
+          "Lord Protector",
+          "лорд-защитник"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "dwarf",
+          "дварф"
+        ],
+        [
+          "Sorcerer",
+          "Чародей"
+        ],
+        [
+          "Zhentarim",
+          "Зентарим"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-018",
+      "state": "done",
+      "title": "Пограничные Королевства. Сумрачный лес",
+      "originalTitle": "Duskwood",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-19",
+      "date": "2026-12-26T10:33:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060719a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060719a",
+          "dnd/frbk/20060719a",
+          "The Border Kingdoms: Duskwood"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fa90c93a79597bd809e460f96b357afa998cbed5cd7b4b89d9c31d34145a34ba",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-duskwood-1.jpg": {
+          "sha": "3853fb8af48a252f6659c37191826fa403ea19388eb624b72491c6a5e6753f0c",
+          "width": 325,
+          "height": 229,
+          "alt": "Пограничные Королевства. Красным отмечен Сумрачный лес на востоке Пограничья. На врезке вдоль южной опушки идёт Долгая тропа."
+        }
+      },
+      "terms": 126,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "вонтагар",
+        "об-авторе"
+      ],
+      "position": 97,
+      "printId": "dnd/frbk/20060719a",
+      "originalHeader": "The Border Kingdoms: Duskwood",
+      "snapshotTitle": "The Border Kingdoms: Duskwood",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060719a\">Duskwood</a> (2006-07-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060719a\">Duskwood</a> (2006-07-19)</li>"
+      ],
+      "related": [
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html"
+      ],
+      "sourceHash": "174b2e4d3d61a6bd14b1c04b784bb5e799f1656f4ed68622636469d2e1c05ab6",
+      "numbers": [
+        "07",
+        "19",
+        "2006",
+        "1",
+        "6",
+        "1",
+        "6",
+        "2",
+        "5"
+      ],
+      "ruNumbers": [
+        "19",
+        "2006",
+        "100",
+        "1",
+        "6",
+        "1",
+        "6",
+        "2",
+        "5"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Вонтагар",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/borderkingdoms_Duskwood.jpg",
+          "width": null,
+          "height": null,
+          "alt": null,
+          "before": "Few folk dare to venture far into the Duskwood's thick tangles of moss",
+          "after": "Deepest and least tamed of the Border Kingdoms forests, the Duskwood f",
+          "file": "originals/wizards-forgotten-realms/BK/borderkingdoms_Duskwood.jpg",
+          "sha256": "3853fb8af48a252f6659c37191826fa403ea19388eb624b72491c6a5e6753f0c",
+          "bytes": 41348,
+          "path": "/images/border-kingdoms-duskwood-1.jpg",
+          "label": "Пограничные Королевства. Красным отмечен Сумрачный лес на востоке Пограничья. На врезке вдоль южной опушки идёт Долгая тропа.",
+          "actual": [
+            325,
+            229
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Shaar",
+        "The Duskwood",
+        "The Long Trail",
+        "West Dusking River",
+        "Xammandas Stream",
+        "Stormwind River",
+        "Zarcel’s Run",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ],
+      "titles": [
+        [
+          "Dungeon Master's Guide II",
+          "Руководство Мастера II"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Sorcerer",
+          "Чародей"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-019",
+      "state": "done",
+      "title": "Пограничные Королевства. Эмрис",
+      "originalTitle": "Emrys",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-09",
+      "date": "2026-12-26T10:44:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060809a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060809a",
+          "dnd/frbk/20060809a",
+          "The Border Kingdoms: Emrys"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9834065ecacff3924cb4078fe99672eb909c4d79b61f4e71e2547fa4f696707d",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 226,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "великие-купеческие-герцоги",
+        "кто-бросает-вызов-герцогам",
+        "чем-манит-и-чем-опасен-эмрис",
+        "об-авторе"
+      ],
+      "position": 98,
+      "printId": "dnd/frbk/20060809a",
+      "originalHeader": "The Border Kingdoms: Emrys",
+      "snapshotTitle": "The Border Kingdoms: Emrys",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060809a\">Emrys</a> (2006-08-09)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060809a\">Emrys</a> (2006-08-09)</li>"
+      ],
+      "related": [
+        "Emrys.html"
+      ],
+      "sourceHash": "2826b39dd7e45070c6be8bc7758eee0b315764870cd73ea2336088fab9a0a13c",
+      "numbers": [
+        "08",
+        "09",
+        "2006",
+        "3",
+        "17",
+        "17",
+        "9",
+        "17",
+        "17",
+        "10",
+        "18",
+        "18",
+        "1",
+        "7",
+        "17",
+        "17",
+        "9",
+        "6",
+        "16",
+        "17",
+        "18",
+        "4"
+      ],
+      "ruNumbers": [
+        "9",
+        "2006",
+        "3",
+        "17",
+        "17",
+        "9",
+        "17",
+        "17",
+        "10",
+        "18",
+        "18",
+        "1",
+        "7",
+        "17",
+        "17",
+        "9",
+        "6",
+        "16",
+        "17",
+        "18",
+        "4"
+      ],
+      "ratings": [
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Великие купеческие герцоги",
+        "Кто бросает вызов герцогам",
+        "Чем манит и чем опасен Эмрис",
+        "Об авторе"
+      ],
+      "images": [],
+      "missing": [],
+      "partial": false,
+      "caption": null,
+      "titles": [
+        [
+          "Old Lord",
+          "Старый Лорд"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "By the Old Lord’s Ghost",
+          "«Клянусь призраком Старого Лорда!»"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "Grand Merchant Dukes",
+          "великий купеческий герцог"
+        ],
+        [
+          "Duke",
+          "герцог"
+        ],
+        [
+          "Dukes",
+          "герцоги"
+        ],
+        [
+          "Emryan Dukes",
+          "герцоги Эмриса"
+        ],
+        [
+          "Those Who Defy The Dukes",
+          "Кто бросает вызов герцогам"
+        ],
+        [
+          "Merchant Dukes",
+          "купеческий герцог"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "Masked Lady",
+          "Дама в Маске"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Cleric",
+          "Клерик"
+        ],
+        [
+          "Zhentarim",
+          "Зентарим"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-020",
+      "state": "done",
+      "title": "Пограничные Королевства. Эстелкер",
+      "originalTitle": "Estelker",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-16",
+      "date": "2026-12-26T10:51:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060816a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060816a",
+          "dnd/frbk/20060816a",
+          "The Border Kingdoms: Estelker"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a13557356792d7dee67166afc12d63f4f8427b2394a744a5307431345ee002b8",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-estelker-1.jpg": {
+          "sha": "31a5b55238d47fef6ed54780454e5464ffe70e44a263a11c22717bc1728bc624",
+          "width": 325,
+          "height": 223,
+          "alt": "Пограничные Королевства. На врезке красной точкой отмечен Эстелкер во Владении Дымящейся Звезды, к востоку от Иттима."
+        }
+      },
+      "terms": 68,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "position": 99,
+      "printId": "dnd/frbk/20060816a",
+      "originalHeader": "The Border Kingdoms: Estelker",
+      "snapshotTitle": "The Border Kingdoms: Estelker",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060816a\">Estelker</a> (2006-08-16)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060816a\">Estelker</a> (2006-08-16)</li>"
+      ],
+      "related": [
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Shantal 1.html",
+        "Shantal 2.html"
+      ],
+      "sourceHash": "aab7d0e1f3f674053ec3fea6589f68edcdf374f859f93048efea4f1409698ac5",
+      "numbers": [
+        "08",
+        "16",
+        "2006"
+      ],
+      "ruNumbers": [
+        "16",
+        "2006",
+        "100"
+      ],
+      "ratings": [
+        [
+          "Good/Cheap",
+          "хорошее качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fr0816bk_borderkingdoms_estelker.jpg",
+          "width": "325",
+          "height": "223",
+          "alt": null,
+          "before": "Most cartographers copy larger, grander maps, and so perpetuate the om",
+          "after": "This market town in the Realm of the Smoking Star consists of modest w",
+          "file": "originals/wizards-forgotten-realms/BK/fr0816bk_borderkingdoms_estelker.jpg",
+          "sha256": "31a5b55238d47fef6ed54780454e5464ffe70e44a263a11c22717bc1728bc624",
+          "bytes": 31151,
+          "path": "/images/border-kingdoms-estelker-1.jpg",
+          "label": "Пограничные Королевства. На врезке красной точкой отмечен Эстелкер во Владении Дымящейся Звезды, к востоку от Иттима.",
+          "actual": [
+            325,
+            223
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Border Kingdoms",
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Shaar",
+        "The Realm of the Smoking Star",
+        "Ythtym",
+        "Estelker",
+        "Waevendusk River",
+        "Felshroun",
+        "The Westwater Way",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ],
+      "titles": [],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-021",
+      "state": "done",
+      "title": "Пограничные Королевства. Вольное баронство Фелшроун",
+      "originalTitle": "Free Barony of Felshroun",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-23",
+      "date": "2026-12-26T11:09:38+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060823a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060823a",
+          "dnd/frbk/20060823a",
+          "The Border Kingdoms: Free Barony of Felshroun"
+        ]
+      ],
+      "local": 1,
+      "checksum": "275a8a77f8186d03ff30bf52cb5b0ac51ece4f5da16301e7b52246bdf6e1f693",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-free-barony-of-felshroun-1.jpg": {
+          "sha": "8fb074c91ffdfdf7556e412ac627dd8a030a13cf15673604e40dd4aaff0023f5",
+          "width": 325,
+          "height": 227,
+          "alt": "Пограничные Королевства. На врезке красным отмечен Фелшроун у Озера Пара, к востоку от Дерлуска и к юго-западу от Иттима."
+        }
+      },
+      "terms": 395,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "вольный-барон",
+        "лесничие-фелшроуна",
+        "ученики-четверых",
+        "четыре-мага",
+        "красный-плащ",
+        "многоликая-госпожа",
+        "зелёная-тень",
+        "чёрное-пламя",
+        "что-бросается-в-глаза-в-фелшроуне",
+        "будущее-баронства",
+        "об-авторе"
+      ],
+      "position": 100,
+      "printId": "dnd/frbk/20060823a",
+      "originalHeader": "The Border Kingdoms: Free Barony of Felshroun",
+      "snapshotTitle": "The Border Kingdoms: Free Barony of Felshroun",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060823a\">Free Barony of Felshroun</a> (2006-08-23)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060823a\">Free Barony of Felshroun</a> (2006-08-23)</li>"
+      ],
+      "related": [
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Shantal 1.html",
+        "Shantal 2.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "518f3f80072988f5bda2c62e2bc54ac9b15820921b66cdd7c542a3cd9458b1a4",
+      "numbers": [
+        "08",
+        "23",
+        "2006",
+        "7",
+        "10",
+        "1",
+        "8",
+        "200",
+        "8",
+        "17",
+        "18",
+        "7",
+        "17",
+        "17",
+        "17",
+        "5",
+        "7",
+        "11",
+        "17",
+        "18",
+        "17",
+        "17",
+        "2",
+        "10",
+        "18",
+        "18",
+        "9",
+        "16",
+        "17",
+        "18",
+        "17",
+        "17",
+        "9",
+        "8",
+        "7",
+        "18",
+        "16",
+        "14",
+        "10",
+        "17",
+        "18",
+        "17",
+        "17",
+        "2",
+        "18",
+        "18",
+        "16",
+        "17",
+        "14",
+        "4",
+        "2",
+        "17",
+        "16",
+        "18",
+        "18",
+        "1345",
+        "1",
+        "4",
+        "1",
+        "1",
+        "4",
+        "18",
+        "16",
+        "2",
+        "18",
+        "18",
+        "18",
+        "1",
+        "2",
+        "1",
+        "17",
+        "1354",
+        "6",
+        "1372"
+      ],
+      "ruNumbers": [
+        "23",
+        "2006",
+        "100",
+        "7",
+        "10",
+        "1",
+        "8",
+        "200",
+        "8",
+        "17",
+        "18",
+        "7",
+        "17",
+        "17",
+        "17",
+        "5",
+        "7",
+        "11",
+        "17",
+        "18",
+        "17",
+        "17",
+        "2",
+        "10",
+        "18",
+        "18",
+        "9",
+        "16",
+        "17",
+        "18",
+        "17",
+        "17",
+        "9",
+        "8",
+        "4",
+        "7",
+        "18",
+        "16",
+        "14",
+        "10",
+        "17",
+        "18",
+        "17",
+        "17",
+        "2",
+        "18",
+        "18",
+        "16",
+        "17",
+        "14",
+        "4",
+        "2",
+        "17",
+        "16",
+        "18",
+        "18",
+        "1345",
+        "1",
+        "4",
+        "1",
+        "1",
+        "4",
+        "18",
+        "16",
+        "2",
+        "18",
+        "18",
+        "18",
+        "1",
+        "2",
+        "1",
+        "17",
+        "1354",
+        "6",
+        "1372"
+      ],
+      "ratings": [
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ],
+        [
+          "Poor/Cheap",
+          "плохое качество, низкие цены"
+        ],
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ],
+        [
+          "Poor/Cheap",
+          "плохое качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Вольный барон",
+        "Лесничие Фелшроуна",
+        "Ученики Четверых",
+        "Четыре Мага",
+        "Красный Плащ",
+        "Многоликая Госпожа",
+        "Зелёная Тень",
+        "Чёрное Пламя",
+        "Что бросается в глаза в Фелшроуне",
+        "Будущее баронства",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx20060823bk_felshroun.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": null,
+          "before": "Its swiftly-expanding number of horse farms (ranches) rear hardy, go-a",
+          "after": "This independent town stands between Shandolphyn's Reach, the Realm of",
+          "file": "originals/wizards-forgotten-realms/BK/fx20060823bk_felshroun.jpg",
+          "sha256": "8fb074c91ffdfdf7556e412ac627dd8a030a13cf15673604e40dd4aaff0023f5",
+          "bytes": 32765,
+          "path": "/images/border-kingdoms-free-barony-of-felshroun-1.jpg",
+          "label": "Пограничные Королевства. На врезке красным отмечен Фелшроун у Озера Пара, к востоку от Дерлуска и к юго-западу от Иттима.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Derlusk",
+        "Splondar",
+        "Shandolphyn’s Reach",
+        "Ythtym",
+        "The Realm of the Smoking Star",
+        "Waevendusk River",
+        "Luthbaern",
+        "The Westwater Way",
+        "West Dusking River",
+        "The Duskwood",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles"
+      ],
+      "titles": [
+        [
+          "Free Baron",
+          "вольный барон"
+        ],
+        [
+          "The Free Baron",
+          "Вольный барон"
+        ],
+        [
+          "Four Mages",
+          "Четыре Мага"
+        ],
+        [
+          "baron",
+          "барон"
+        ],
+        [
+          "Knights of Justice",
+          "Рыцари Правосудия"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "Watchers",
+          "Дозорные"
+        ],
+        [
+          "Apprentices of the Four",
+          "Ученики Четверых"
+        ],
+        [
+          "the Four",
+          "Четверо"
+        ],
+        [
+          "The Four Mages",
+          "Четыре Мага"
+        ],
+        [
+          "Master Transmogrifist",
+          "мастер перевоплощений"
+        ],
+        [
+          "the Master",
+          "Мастер"
+        ],
+        [
+          "the Foremost of the Four",
+          "Первый из Четверых"
+        ],
+        [
+          "The Manyfaced Lady",
+          "Многоликая Госпожа"
+        ],
+        [
+          "the Lady",
+          "Госпожа"
+        ],
+        [
+          "prince",
+          "принц"
+        ],
+        [
+          "the Lady of Folly Tower",
+          "Госпожа башни Причуды"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ],
+        [
+          "Ranger",
+          "Рейнджер"
+        ],
+        [
+          "casting a spell",
+          "сотворять заклинание"
+        ],
+        [
+          "Sorcerer",
+          "Чародей"
+        ],
+        [
+          "dwarf",
+          "дварф"
+        ],
+        [
+          "Zhentarim",
+          "Зентарим"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-022",
+      "state": "done",
+      "title": "Пограничные Королевства. Галлард",
+      "originalTitle": "Gallard",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-09-16",
+      "date": "2026-12-26T11:22:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060916a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060916a",
+          "dnd/frbk/20060916a",
+          "The Border Kingdoms: Gallard"
+        ]
+      ],
+      "local": 1,
+      "checksum": "440adf5ae31b1f23be6990db45d64ffe1189294cce4e17a8ee7c19c44a09b650",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-gallard-1.jpg": {
+          "sha": "3e376df95977b62500e90f4a9b911fd8a6ca1850ee3b7238e64e7276a2f593a3",
+          "width": 325,
+          "height": 227,
+          "alt": "Галлард на карте Пограничных Королевств. Красная точка в Земле Двух Принцев к югу от Чёрного Амбара, к северо-востоку от Пёстрых Врат."
+        }
+      },
+      "terms": 224,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "position": 101,
+      "printId": "dnd/frbk/20060916a",
+      "originalHeader": "The Border Kingdoms: Gallard",
+      "snapshotTitle": "The Border Kingdoms: Gallard",
+      "subtitle": null,
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060916a\">Gallard</a> (2006-09-16)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060916a\">Gallard</a> (2006-09-16)</li>"
+      ],
+      "related": [
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Hawkgarth.html",
+        "Shantal 1.html",
+        "Shantal 2.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "c0baafb145f9244cd992a3b40339364b2ecbf6cc3313303c6956faef19b7d214",
+      "numbers": [
+        "09",
+        "16",
+        "2006",
+        "1",
+        "16",
+        "6",
+        "14",
+        "12",
+        "15",
+        "11",
+        "14",
+        "16",
+        "40",
+        "5",
+        "5",
+        "1",
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "ruNumbers": [
+        "16",
+        "2006",
+        "100",
+        "1",
+        "16",
+        "6",
+        "14",
+        "12",
+        "15",
+        "11",
+        "14",
+        "16",
+        "40",
+        "5",
+        "5",
+        "1",
+        "6",
+        "3",
+        "2",
+        "5"
+      ],
+      "ratings": [
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ],
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ],
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20060916a_gallard.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": "Gallard",
+          "before": "Gallard is a crowded place of winding cobbled streets and mud-and-grav",
+          "after": "Every Galardian merchant has a personal bodyguard and an amanuensis (c",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20060916a_gallard.jpg",
+          "sha256": "3e376df95977b62500e90f4a9b911fd8a6ca1850ee3b7238e64e7276a2f593a3",
+          "bytes": 48647,
+          "path": "/images/border-kingdoms-gallard-1.jpg",
+          "label": "Галлард на карте Пограничных Королевств. Красная точка в Земле Двух Принцев к югу от Чёрного Амбара, к северо-востоку от Пёстрых Врат.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "The Realm of the Mount",
+        "The Scelptar Road",
+        "River Scelptar",
+        "Blackbarn",
+        "Dapplegate",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "Burntbridges",
+        "The Land of Two Princes",
+        "Gallard",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "Master Merchant",
+          "мастер-купец"
+        ],
+        [
+          "The Land of Two Princes",
+          "Земля Двух Принцев"
+        ],
+        [
+          "Galardian Council of Bodyguards and Trustyblades",
+          "Галлардский совет телохранителей и верных клинков"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "the Council",
+          "Совет"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ],
+        [
+          "Sword Coast",
+          "Побережье Мечей"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-023",
+      "state": "done",
+      "title": "Пограничные Королевства. Великое герцогство Шантал, часть 1",
+      "originalTitle": "The Grand Duchy of Shantal, pt. 1",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-09-23",
+      "date": "2026-12-26T11:33:01+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060923a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060923a",
+          "dnd/frbk/20060923a",
+          "Border Kingdoms: Shantal"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ba7aab9593a487bd2edabd696a5c9f56ddd576e5f7ede7c8d66c6a96bf8d4aba",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-the-grand-duchy-of-shantal-part-1-1.jpg": {
+          "sha": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6",
+          "width": 325,
+          "height": 227,
+          "alt": "Великое герцогство Шантал на карте Пограничных Королевств. На врезке видны границы герцогства к северу от реки Скелптар."
+        }
+      },
+      "terms": 190,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "бдительные-попечители",
+        "местные-товары",
+        "что-ждёт-путников-в-шантале",
+        "история-шантала",
+        "защитные-чары-герцогства",
+        "об-авторе"
+      ],
+      "position": 102,
+      "printId": "dnd/frbk/20060923a",
+      "originalHeader": "Border Kingdoms: Shantal",
+      "snapshotTitle": "The Border Kingdoms: The Grand Duchy of Shantal",
+      "subtitle": null,
+      "announcements": [
+        "Next installment -- the Daerndar."
+      ],
+      "nextText": [
+        "В следующем выпуске — Даэрндар."
+      ],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060923a\">The Grand Duchy of Shantal, pt. 1</a> (2006-09-23)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060923a\">The Grand Duchy of Shantal, pt. 1</a> (2006-09-23)</li>"
+      ],
+      "related": [
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Hawkgarth.html",
+        "Shantal 1.html",
+        "Shantal 2.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "eb1bc580b1359f3393058b245133060444f0d9d0acd4f5b1ffe14a7d8052eca8",
+      "numbers": [
+        "09",
+        "23",
+        "2006",
+        "4",
+        "7",
+        "10",
+        "4",
+        "1",
+        "3",
+        "10",
+        "5",
+        "1",
+        "1",
+        "1",
+        "10",
+        "17",
+        "14",
+        "6"
+      ],
+      "ruNumbers": [
+        "23",
+        "2006",
+        "100",
+        "4",
+        "7",
+        "10",
+        "4",
+        "1",
+        "3",
+        "10",
+        "5",
+        "1",
+        "1",
+        "1",
+        "10",
+        "17",
+        "14",
+        "6"
+      ],
+      "ratings": [
+        [
+          "Good/Cheap",
+          "хорошее качество, низкие цены"
+        ]
+      ],
+      "rubrics": [
+        "Бдительные Попечители",
+        "Местные товары",
+        "Что ждёт путников в Шантале",
+        "История Шантала",
+        "Защитные чары герцогства",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20060923a_shantal.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": "Grand Duchy of Shantal",
+          "before": "The Vigilant Bailiffs dominate the roads of the duchy. They are empowe",
+          "after": "It's a curiously neat and ordered settlement for the Border Kingdoms, ",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20060923a_shantal.jpg",
+          "sha256": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6",
+          "bytes": 48629,
+          "path": "/images/border-kingdoms-the-grand-duchy-of-shantal-part-1-1.jpg",
+          "label": "Великое герцогство Шантал на карте Пограничных Королевств. На врезке видны границы герцогства к северу от реки Скелптар.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "River Rith",
+        "Manywaters",
+        "River Scelptar",
+        "The Swordpoint Streams",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "The Grand Duchy of Shantal",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "The Grand Duchy of Shantal",
+          "Великое герцогство Шантал"
+        ],
+        [
+          "the Grand Duchy",
+          "Великое герцогство"
+        ],
+        [
+          "Grand Duke",
+          "великий герцог"
+        ],
+        [
+          "Duke",
+          "герцог"
+        ],
+        [
+          "Lord of Battles",
+          "Владыка Битв"
+        ],
+        [
+          "Grand Duke’s Griffon",
+          "«Грифон великого герцога»"
+        ],
+        [
+          "Wards of the Duchy",
+          "Защитные чары герцогства"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Sword Coast",
+          "Побережье Мечей"
+        ],
+        [
+          "Zhentarim",
+          "Зентарим"
+        ]
+      ],
+      "imageLinks": [],
+      "nextID": "BK-024"
+    },
+    {
+      "id": "BK-024",
+      "state": "done",
+      "title": "Пограничные Королевства. Великое герцогство Шантал, часть 2",
+      "originalTitle": "The Grand Duchy of Shantal, pt. 2",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-10-04",
+      "date": "2026-12-26T11:47:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060930a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20060930a",
+          "dnd/frbk/20060930a",
+          "Border Kingdoms: Shantal pt. 2"
+        ]
+      ],
+      "local": 1,
+      "checksum": "5c104d3417c6c2bd53060896228f24dfcea71bedc9b8bba6ec6b0a1bd18463af",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-the-grand-duchy-of-shantal-part-1-1.jpg": {
+          "sha": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6",
+          "width": 325,
+          "height": 227,
+          "alt": "Великое герцогство Шантал на карте Пограничных Королевств. На врезке видны границы герцогства к северу от реки Скелптар."
+        }
+      },
+      "terms": 151,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "таблица-эффектов-даэрндара-к10",
+        "будущее-герцогства",
+        "об-авторе"
+      ],
+      "position": 103,
+      "printId": "dnd/frbk/20060930a",
+      "originalHeader": "Border Kingdoms: Shantal pt. 2",
+      "snapshotTitle": "The Border Kingdoms: The Grand Duchy of Shantal, pt. 2",
+      "subtitle": null,
+      "announcements": [
+        "Next installment -- the Green Road."
+      ],
+      "nextText": [
+        "В следующем выпуске — Зелёная дорога."
+      ],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060930a\">The Grand Duchy of Shantal, pt. 2</a> (2006-10-04)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060930a\">The Grand Duchy of Shantal, pt. 2</a> (2006-10-04)</li>"
+      ],
+      "related": [
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Hawkgarth 2.html",
+        "Hawkgarth.html",
+        "High Emmerock 1.html",
+        "Shantal 1.html",
+        "Shantal 2.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "8588f843b539f0a06a9871f53d9e205acf2a34feeb491854e2bfdce78d8e8137",
+      "numbers": [
+        "10",
+        "04",
+        "2006",
+        "2",
+        "4",
+        "12",
+        "10",
+        "10",
+        "1",
+        "3",
+        "1",
+        "4",
+        "4",
+        "4",
+        "1",
+        "4",
+        "1",
+        "200",
+        "9",
+        "6",
+        "4",
+        "6",
+        "1",
+        "6",
+        "60",
+        "40",
+        "80",
+        "1",
+        "6",
+        "4",
+        "6",
+        "1",
+        "3",
+        "1",
+        "1",
+        "6",
+        "4",
+        "6",
+        "3",
+        "4",
+        "3",
+        "6",
+        "3",
+        "4"
+      ],
+      "ruNumbers": [
+        "4",
+        "2006",
+        "100",
+        "4",
+        "12",
+        "10",
+        "1",
+        "10",
+        "2",
+        "3",
+        "4",
+        "1",
+        "3",
+        "1",
+        "4",
+        "5",
+        "4",
+        "4",
+        "1",
+        "4",
+        "1",
+        "200",
+        "6",
+        "9",
+        "6",
+        "4",
+        "6",
+        "1",
+        "6",
+        "7",
+        "60",
+        "40",
+        "80",
+        "8",
+        "1",
+        "6",
+        "4",
+        "6",
+        "1",
+        "3",
+        "1",
+        "9",
+        "1",
+        "6",
+        "4",
+        "6",
+        "10",
+        "3",
+        "4",
+        "3",
+        "6",
+        "3",
+        "4"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Таблица эффектов Даэрндара (к10)",
+        "Будущее герцогства",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20060923a_shantal.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": "Grand Duchy of Shantal",
+          "before": "Twice the Grand Duke has granted permission for travelers to try to re",
+          "after": "The Daerndar hold great attraction for mages, because they're full of ",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20060923a_shantal.jpg",
+          "sha256": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6",
+          "bytes": 48629,
+          "path": "/images/border-kingdoms-the-grand-duchy-of-shantal-part-1-1.jpg",
+          "label": "Великое герцогство Шантал на карте Пограничных Королевств. На врезке видны границы герцогства к северу от реки Скелптар.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "River Rith",
+        "Manywaters",
+        "River Scelptar",
+        "The Swordpoint Streams",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "The Grand Duchy of Shantal",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "The Grand Duchy of Shantal",
+          "Великое герцогство Шантал"
+        ],
+        [
+          "the Grand Duchy",
+          "Великое герцогство"
+        ],
+        [
+          "Grand Duke",
+          "великий герцог"
+        ],
+        [
+          "Duke",
+          "герцог"
+        ],
+        [
+          "The Future of the Duchy",
+          "Будущее герцогства"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": [],
+      "nextID": "BK-025"
+    },
+    {
+      "id": "BK-025",
+      "state": "blocked",
+      "title": "Пограничные Королевства. Великое герцогство Шантал, часть 3",
+      "originalTitle": "The Grand Duchy of Shantal, pt. 3",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-10-11",
+      "date": "2026-12-26T11:58:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061011a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061011a",
+          "dnd/frbk/20061011a",
+          "Border Kingdoms: Shantal pt. 3"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4fc1fd0f2267defe3ad7dd3127cb9d14cedabd9300cd4098a5bed7337b89557c",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/border-kingdoms-bowshot"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-bowshot-1.jpg": {
+          "sha": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+          "width": 250,
+          "height": 131,
+          "alt": "Зелёная дорога между Оэблом и Блоутаром. От неё в Совиную Твердыню уходит Лучный Выстрел, ведущий к Длинноскальному тракту."
+        },
+        "public/images/border-kingdoms-introduction-1.jpg": {
+          "sha": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990",
+          "width": 2000,
+          "height": 1592,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 133,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "зелёная-дорога",
+        "брод-майракса",
+        "постоялый-двор-высокая-свеча",
+        "лощина-черепов",
+        "четыре-оленя",
+        "озеро-драконий-хвост",
+        "об-авторе"
+      ],
+      "position": 104,
+      "printId": "dnd/frbk/20061011a",
+      "originalHeader": "Border Kingdoms: Shantal pt. 3",
+      "snapshotTitle": "The Border Kingdoms: The Grand Duchy of Shantal, pt. 3",
+      "subtitle": "The Green Road",
+      "announcements": [
+        "Next installment -- Hawkgarth."
+      ],
+      "nextText": [
+        "В следующем выпуске — Хокгарт."
+      ],
+      "targets": [
+        "BK-013"
+      ],
+      "links": [
+        "/images/border-kingdoms-bowshot-1.jpg",
+        "/images/border-kingdoms-introduction-1.jpg",
+        "/posts/forgotten-realms/border-kingdoms-bowshot"
+      ],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061011a\">The Grand Duchy of Shantal, pt. 3</a> (2006-10-11)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061011a\">The Grand Duchy of Shantal, pt. 3</a> (2006-10-11)</li>"
+      ],
+      "related": [
+        "Hawkgarth 2.html",
+        "Hawkgarth.html",
+        "High Emmerock 1.html",
+        "Shantal 3.html"
+      ],
+      "sourceHash": "715c120656c8f723c406de2c1dcdc7f3dbb18f839421230066bd423a25ffe1c8",
+      "numbers": [
+        "10",
+        "11",
+        "2006",
+        "3",
+        "70",
+        "60",
+        "11",
+        "60",
+        "1",
+        "2",
+        "1",
+        "3",
+        "2",
+        "1",
+        "11",
+        "26",
+        "28",
+        "36",
+        "50",
+        "14"
+      ],
+      "ruNumbers": [
+        "11",
+        "2006",
+        "70",
+        "60",
+        "11",
+        "60",
+        "1",
+        "2",
+        "1",
+        "3",
+        "2",
+        "1",
+        "11",
+        "26",
+        "28",
+        "36",
+        "50",
+        "14"
+      ],
+      "ratings": [
+        [
+          "Good/Cheap",
+          "хорошее качество, низкие цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ]
+      ],
+      "rubrics": [
+        "Зелёная дорога",
+        "Брод Майракса",
+        "Постоялый двор «Высокая свеча»",
+        "Лощина Черепов",
+        "«Четыре оленя»",
+        "Озеро Драконий Хвост",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0614_borderkingdoms_bowshot.jpg",
+          "width": "250",
+          "height": "131",
+          "alt": null,
+          "before": "For all its windings, the Bowshot can be said to run north-south, link",
+          "after": "A winding wagon road through the heart of the land of Owlhold, the Bow",
+          "file": "originals/wizards-forgotten-realms/BK/fx0614_borderkingdoms#3D64B.jpg",
+          "sha256": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+          "reference": "BK-013",
+          "bytes": 17693,
+          "path": "/images/border-kingdoms-bowshot-1.jpg",
+          "label": "Зелёная дорога между Оэблом и Блоутаром. От неё в Совиную Твердыню уходит Лучный Выстрел, ведущий к Длинноскальному тракту.",
+          "actual": [
+            250,
+            131
+          ]
+        }
+      ],
+      "missing": [
+        "http://www.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg"
+      ],
+      "partial": false,
+      "caption": [
+        "Oeble",
+        "The Green Road",
+        "Bloutar",
+        "The Bowshot",
+        "Owlhold",
+        "Longcrag Ride",
+        "The Swordpoint Streams"
+      ],
+      "titles": [
+        [
+          "The Grand Duchy of Shantal",
+          "Великое герцогство Шантал"
+        ],
+        [
+          "Master",
+          "«хозяин»"
+        ],
+        [
+          "chained queen",
+          "закованная в цепи королева"
+        ],
+        [
+          "queen",
+          "королева"
+        ],
+        [
+          "The Four Stags",
+          "«Четыре оленя»"
+        ]
+      ],
+      "reason": "Не получена оригинальная карта The Green Road 325 × 227 dnd_frbk_20061011a_greenrd.jpg. Снимок 20161101191505 вернул 429. Проверенный фрагмент из BK-013 не гарантирует полноту врезки.",
+      "primaryTerms": [
+        [
+          "dwarf",
+          "дварф"
+        ]
+      ],
+      "imageLinks": [
+        "/images/border-kingdoms-introduction-1.jpg"
+      ],
+      "nextID": "BK-026"
+    },
+    {
+      "id": "BK-026",
+      "state": "done",
+      "title": "Пограничные Королевства. Хокгарт, часть 1",
+      "originalTitle": "Hawkgarth",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-10-25",
+      "date": "2026-12-26T12:10:56+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061025a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061025a",
+          "dnd/frbk/20061025a",
+          "Border Kingdoms: Hawkgarth"
+        ]
+      ],
+      "local": 1,
+      "checksum": "def89d16ce8f1dbfcf170e8f1c2bccf8dbff1a511c92eee06369758d9e2444b2",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-hawkgarth-1.jpg": {
+          "sha": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73",
+          "width": 325,
+          "height": 227,
+          "alt": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил."
+        }
+      },
+      "terms": 157,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "лес-множества-чудовищ",
+        "логово-хистокле",
+        "тёмный-трон-хистокле",
+        "в-обществе-хистокле",
+        "холм-хокгарта",
+        "об-авторе"
+      ],
+      "position": 105,
+      "printId": "dnd/frbk/20061025a",
+      "originalHeader": "Border Kingdoms: Hawkgarth",
+      "snapshotTitle": "The Border Kingdoms: Hawkgarth",
+      "subtitle": "The Wood of Many Monsters",
+      "announcements": [
+        "Next installment -- Hawkgarth part 2."
+      ],
+      "nextText": [
+        "В следующем выпуске — Хокгарт, часть 2."
+      ],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061025a\">Hawkgarth</a> (2006-10-25)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061025a\">Hawkgarth</a> (2006-10-25)</li>"
+      ],
+      "related": [
+        "Hawkgarth 2.html",
+        "Hawkgarth.html",
+        "High Emmerock 1.html"
+      ],
+      "sourceHash": "6375d17654dd1a677366ade704cdb5f3b127accfd14db1e546678a63c0f17f16",
+      "numbers": [
+        "10",
+        "25",
+        "2006",
+        "50",
+        "1342",
+        "2",
+        "2",
+        "8",
+        "2",
+        "12",
+        "5",
+        "4",
+        "12",
+        "100",
+        "2"
+      ],
+      "ruNumbers": [
+        "25",
+        "2006",
+        "100",
+        "50",
+        "1342",
+        "2",
+        "2",
+        "8",
+        "2",
+        "12",
+        "5",
+        "4",
+        "12",
+        "100",
+        "2"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Лес Множества Чудовищ",
+        "Логово Хистокле",
+        "Тёмный трон Хистокле",
+        "В обществе Хистокле",
+        "Холм Хокгарта",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061025a_hawkg.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": "Hawkgarth",
+          "before": "Today, Hawkgarth's grave is a grassy barrow, almost all of the wild wo",
+          "after": "Named for the now-dead pirate and soldier-of-fortune who founded it, H",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061025a_hawkg.jpg",
+          "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73",
+          "bytes": 48716,
+          "path": "/images/border-kingdoms-hawkgarth-1.jpg",
+          "label": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Rymdyl",
+        "River Scelptar",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "Hawkgarth",
+        "Border Kingdoms"
+      ],
+      "titles": [],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Netheril",
+          "Незерил"
+        ]
+      ],
+      "imageLinks": [],
+      "nextID": "BK-027"
+    },
+    {
+      "id": "BK-027",
+      "state": "done",
+      "title": "Пограничные Королевства. Хокгарт, часть 2",
+      "originalTitle": "Hawkgarth pt. 2",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-01",
+      "date": "2026-12-26T12:32:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061101a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061101a",
+          "dnd/frbk/20061101a",
+          "Border Kingdoms: Hawkgarth pt. 2"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cb16c6fa87ecfa049cb45bdc0afbdadb33ba634b898c180fc9d576a7eeb53936",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-hawkgarth-1.jpg": {
+          "sha": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73",
+          "width": 325,
+          "height": 227,
+          "alt": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил."
+        }
+      },
+      "terms": 192,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "сельские-края",
+        "семья-гартаммус",
+        "как-управляют-хокгартом",
+        "местные-предания-и-история",
+        "книга-зверей",
+        "казна-хулонга-сзоула",
+        "хокгарт-сегодня-и-завтра",
+        "об-авторе"
+      ],
+      "position": 106,
+      "printId": "dnd/frbk/20061101a",
+      "originalHeader": "Border Kingdoms: Hawkgarth pt. 2",
+      "snapshotTitle": "The Border Kingdoms: Hawkgarth pt. 2",
+      "subtitle": "The Countryside",
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061101a\">Hawkgarth pt. 2</a> (2006-11-01)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061101a\">Hawkgarth pt. 2</a> (2006-11-01)</li>"
+      ],
+      "related": [
+        "Hawkgarth 2.html",
+        "High Emmerock 1.html"
+      ],
+      "sourceHash": "4b4cd80b0449184d8f7bb2629f7a2664fb48bde5706fbea747216508b67fdfc4",
+      "numbers": [
+        "11",
+        "01",
+        "2006",
+        "2",
+        "16",
+        "16",
+        "2",
+        "6",
+        "3",
+        "5",
+        "16",
+        "14"
+      ],
+      "ruNumbers": [
+        "1",
+        "2006",
+        "100",
+        "16",
+        "16",
+        "2",
+        "6",
+        "3",
+        "5",
+        "16",
+        "14"
+      ],
+      "ratings": [
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ]
+      ],
+      "rubrics": [
+        "Сельские края",
+        "Семья Гартаммус",
+        "Как управляют Хокгартом",
+        "Местные предания и история",
+        "Книга зверей",
+        "Казна Хулонга Сзоула",
+        "Хокгарт сегодня и завтра",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061025a_hawkg.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": "Hawkgarth",
+          "before": "Ambrees is home to Jalagar the Wheelwright, famous for his fine-qualit",
+          "after": "Ingletar offers a horsepond; a blacksmith (\"Orlag Harlagus, Shoes & Fr",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061025a_hawkg.jpg",
+          "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73",
+          "bytes": 48716,
+          "path": "/images/border-kingdoms-hawkgarth-1.jpg",
+          "label": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Rymdyl",
+        "River Scelptar",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "Hawkgarth",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "Elders",
+          "старейшина"
+        ],
+        [
+          "king",
+          "король"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Netheril",
+          "Незерил"
+        ],
+        [
+          "Neverwinter",
+          "Невервинтер"
+        ]
+      ],
+      "imageLinks": []
+    },
+    {
+      "id": "BK-028",
+      "state": "done",
+      "title": "Пограничные Королевства. Верхний Эммерок, часть 1",
+      "originalTitle": "High Emmerock pt. 1",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-08",
+      "date": "2026-12-26T12:40:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061108a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061108a",
+          "dnd/frbk/20061108a",
+          "Border Kingdoms: High Emmerock pt. 1"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ac0a9e685e77fd108e5226dc4f0ca24adf4e9cec593b797921b63636e4f4ed0a",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-high-emmerock-part-1-1.jpg": {
+          "sha": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5",
+          "width": 325,
+          "height": 227,
+          "alt": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес."
+        }
+      },
+      "terms": 141,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "истоки-и-история",
+        "власть-тирана",
+        "династия-эммерока",
+        "об-авторе"
+      ],
+      "position": 107,
+      "printId": "dnd/frbk/20061108a",
+      "originalHeader": "Border Kingdoms: High Emmerock pt. 1",
+      "snapshotTitle": "The Border Kingdoms: High Emmerock pt. 1",
+      "subtitle": "Origins and History",
+      "announcements": [
+        "Next week -- the Lords of the Lances and their holdings."
+      ],
+      "nextText": [
+        "На следующей неделе — лорды Копий и их владения."
+      ],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061108a\">High Emmerock pt. 1</a> (2006-11-08)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061108a\">High Emmerock pt. 1</a> (2006-11-08)</li>"
+      ],
+      "related": [
+        "Hawkgarth 2.html",
+        "High Emmerock 1.html",
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Irl.html"
+      ],
+      "sourceHash": "7290b3fcd73426f50dd9050dbbd307c56399e33733dcb6d7214a3284adc8c763",
+      "numbers": [
+        "11",
+        "08",
+        "2006",
+        "1",
+        "1344"
+      ],
+      "ruNumbers": [
+        "8",
+        "2006",
+        "100",
+        "1344"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Истоки и история",
+        "Власть тирана",
+        "Династия Эммерока",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061108a_emmer.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": null,
+          "before": "From that time on, the Sward (as those first Calishite explorers calle",
+          "after": "Under their husbandry, the edible grazing animals grew even more numer",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061108a_emmer.jpg",
+          "sha256": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5",
+          "bytes": 45423,
+          "path": "/images/border-kingdoms-high-emmerock-part-1-1.jpg",
+          "label": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "The Sward",
+        "Dunbridges",
+        "The Neth Stand",
+        "Ranrath’s Run",
+        "River Sarradra",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "High Emmerock",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "Year of the Prince",
+          "Год Принца"
+        ],
+        [
+          "Lord of the Sward",
+          "лорд Лугов"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "Company of Sun Knights",
+          "отряд Рыцарей Солнца"
+        ],
+        [
+          "Sun Knights",
+          "Рыцари Солнца"
+        ],
+        [
+          "kings",
+          "король"
+        ],
+        [
+          "king",
+          "король"
+        ],
+        [
+          "the rightful king of all Emmerock",
+          "законный король всего Эммерока"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "warrior lords",
+          "лорды-воители"
+        ],
+        [
+          "Lords of the Lances",
+          "лорды Копий"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": [],
+      "nextID": "BK-029"
+    },
+    {
+      "id": "BK-029",
+      "state": "done",
+      "title": "Пограничные Королевства. Верхний Эммерок, часть 2",
+      "originalTitle": "High Emmerock pt. 2",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-15",
+      "date": "2026-12-26T12:48:38+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061115",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061115",
+          "dnd/frbk/20061115",
+          "Border Kingdoms: High Emmerock pt. 2"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d08e02ec8430f6ed8f85d92ad9375275df41b57187873965c28a65bfc071cc2f",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-high-emmerock-part-1-1.jpg": {
+          "sha": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5",
+          "width": 325,
+          "height": 227,
+          "alt": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес."
+        }
+      },
+      "terms": 207,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "правители-и-их-владения",
+        "об-авторе"
+      ],
+      "position": 108,
+      "printId": "dnd/frbk/20061115",
+      "originalHeader": "Border Kingdoms: High Emmerock pt. 2",
+      "snapshotTitle": "The Border Kingdoms: High Emmerock pt. 2",
+      "subtitle": "Leaders and Domains",
+      "announcements": [
+        "Next week -- the Lake in the Cleft and the Water Witch."
+      ],
+      "nextText": [
+        "На следующей неделе — Озеро в Расселине и Водяная Ведьма."
+      ],
+      "targets": [
+        "BK-028"
+      ],
+      "links": [
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1"
+      ],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061115\">High Emmerock pt. 2</a> (2006-11-15)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061115\">High Emmerock pt. 2</a> (2006-11-15)</li>"
+      ],
+      "related": [
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Irl.html"
+      ],
+      "sourceHash": "30fb561c05d52b321755d2ca5168c18dde51513c7cdca010396688bdf2bf2c26",
+      "numbers": [
+        "11",
+        "15",
+        "2006",
+        "2",
+        "16",
+        "14",
+        "6",
+        "17",
+        "10",
+        "15",
+        "16",
+        "12",
+        "6",
+        "9"
+      ],
+      "ruNumbers": [
+        "15",
+        "2006",
+        "100",
+        "16",
+        "14",
+        "6",
+        "17",
+        "10",
+        "15",
+        "16",
+        "12",
+        "6",
+        "9"
+      ],
+      "ratings": [
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ],
+        [
+          "Fair/Moderate",
+          "сносное качество, умеренные цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Good/Cheap",
+          "хорошее качество, низкие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ],
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ],
+        [
+          "Good/Cheap",
+          "хорошее качество, низкие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Good/Cheap",
+          "хорошее качество, низкие цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ],
+        [
+          "Good/Expensive",
+          "хорошее качество, высокие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ],
+        [
+          "Excellent/Moderate",
+          "превосходное качество, умеренные цены"
+        ]
+      ],
+      "rubrics": [
+        "Правители и их владения",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061108a_emmer.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": null,
+          "before": "Interested travelers should know that Falconkeep stands over the small",
+          "after": "High Emmerock , a region of high, grassy meadows suited for grazing li",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061108a_emmer.jpg",
+          "sha256": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5",
+          "bytes": 45423,
+          "path": "/images/border-kingdoms-high-emmerock-part-1-1.jpg",
+          "label": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "The Sward",
+        "Dunbridges",
+        "The Neth Stand",
+        "Ranrath’s Run",
+        "River Sarradra",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "High Emmerock",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "Lords of the Lance",
+          "лорды Копий"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "Lord of the Blue Falcon",
+          "лорд Синего Сокола"
+        ],
+        [
+          "Lord of the Wavewatch",
+          "лорд Волнового Дозора"
+        ],
+        [
+          "Lord of Oldstones",
+          "лорд Старых Камней"
+        ],
+        [
+          "Lord of Eagles",
+          "лорд Орлов"
+        ],
+        [
+          "Lord of the Vale",
+          "лорд Долины"
+        ],
+        [
+          "Kings of the Sward",
+          "короли Лугов"
+        ],
+        [
+          "kings",
+          "король"
+        ],
+        [
+          "Lord of the Tower of Vigil",
+          "лорд Башни Бдения"
+        ],
+        [
+          "Lord of the Crag",
+          "лорд Утёса"
+        ],
+        [
+          "The Laughing King",
+          "«Смеющийся король»"
+        ],
+        [
+          "king",
+          "король"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [],
+      "imageLinks": [],
+      "nextID": "BK-030"
+    },
+    {
+      "id": "BK-030",
+      "state": "done",
+      "title": "Пограничные Королевства. Верхний Эммерок, часть 3",
+      "originalTitle": "High Emmerock pt. 3",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-22",
+      "date": "2026-12-26T12:57:00+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061122",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061122",
+          "dnd/frbk/20061122",
+          "Border Kingdoms: High Emmerock pt. 3"
+        ]
+      ],
+      "local": 1,
+      "checksum": "acdc2855db958b9ea944e5b6473387ca8fae250d6985d8b572af8876e844b686",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1",
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2",
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-high-emmerock-part-1-1.jpg": {
+          "sha": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5",
+          "width": 325,
+          "height": 227,
+          "alt": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес."
+        }
+      },
+      "terms": 134,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "озеро-в-расселине",
+        "об-авторе"
+      ],
+      "position": 109,
+      "printId": "dnd/frbk/20061122",
+      "originalHeader": "Border Kingdoms: High Emmerock pt. 3",
+      "snapshotTitle": "The Border Kingdoms: High Emmerock pt. 3",
+      "subtitle": "The Lake in the Cleft",
+      "announcements": [
+        "Next week -- Irl."
+      ],
+      "nextText": [
+        "На следующей неделе — Ирл."
+      ],
+      "targets": [
+        "BK-028",
+        "BK-029",
+        "BK-029"
+      ],
+      "links": [
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1",
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2",
+        "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2"
+      ],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061122\">High Emmerock pt. 3</a> (2006-11-22)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061122\">High Emmerock pt. 3</a> (2006-11-22)</li>"
+      ],
+      "related": [
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Irl.html"
+      ],
+      "sourceHash": "c02506d9398b0306c63a3fd793783e706c0ba37846f869a79d622c57dfdc2cac",
+      "numbers": [
+        "11",
+        "22",
+        "2006",
+        "3",
+        "19",
+        "3",
+        "24"
+      ],
+      "ruNumbers": [
+        "22",
+        "2006",
+        "100",
+        "19",
+        "3",
+        "24"
+      ],
+      "ratings": [],
+      "rubrics": [
+        "Озеро в Расселине",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061108a_emmer.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": null,
+          "before": "A small village, Argan's Leap, grew up south of the lake, after sapphi",
+          "after": "The source of these items is the Lake in the Cleft, hidden in its deep",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061108a_emmer.jpg",
+          "sha256": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5",
+          "bytes": 45423,
+          "path": "/images/border-kingdoms-high-emmerock-part-1-1.jpg",
+          "label": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "The Sward",
+        "Dunbridges",
+        "The Neth Stand",
+        "Ranrath’s Run",
+        "River Sarradra",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "High Emmerock",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "The Lords",
+          "лорды"
+        ],
+        [
+          "Magister",
+          "Магистр"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Zhentarim",
+          "Зентарим"
+        ]
+      ],
+      "imageLinks": [],
+      "nextID": "BK-031"
+    },
+    {
+      "id": "BK-031",
+      "state": "done",
+      "title": "Пограничные Королевства. Ирл",
+      "originalTitle": "Irl",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-29",
+      "date": "2026-12-26T13:11:33+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061129",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061129",
+          "dnd/frbk/20061129",
+          "Border Kingdoms: Irl"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d051d4d3086d1554e6e9357f05ce70bf1ee9bdfeaf893ecf1ed3a298d4158498",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-irl-1.jpg": {
+          "sha": "af68e107567768c3d284c56fa9e7aa74f4d93bd039da40396f5263db784c9aca",
+          "width": 325,
+          "height": 227,
+          "alt": "Ирл на карте Пограничных Королевств. На врезке деревня отмечена чёрным кружком к западу от излучины реки Рит."
+        }
+      },
+      "terms": 249,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ювелирный-рай",
+        "об-авторе"
+      ],
+      "position": 110,
+      "printId": "dnd/frbk/20061129",
+      "originalHeader": "Border Kingdoms: Irl",
+      "snapshotTitle": "The Border Kingdoms: Irl",
+      "subtitle": "Jeweler's Paradise",
+      "announcements": [
+        "Next week -- High Mukshar."
+      ],
+      "nextText": [
+        "На следующей неделе — Верхний Мукшар."
+      ],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061129\">Irl</a> (2006-11-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061129\">Irl</a> (2006-11-29)</li>"
+      ],
+      "related": [
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Irl.html"
+      ],
+      "sourceHash": "ddeed32d7f2ddd9b69dde64f4d35beea870d09e2acd5484a21e3f3ac343c837c",
+      "numbers": [
+        "11",
+        "29",
+        "2006",
+        "5",
+        "11",
+        "4",
+        "2",
+        "9",
+        "12",
+        "14",
+        "2",
+        "6",
+        "7",
+        "3",
+        "5",
+        "4",
+        "3"
+      ],
+      "ruNumbers": [
+        "29",
+        "2006",
+        "100",
+        "5",
+        "11",
+        "4",
+        "2",
+        "9",
+        "12",
+        "14",
+        "2",
+        "6",
+        "7",
+        "3",
+        "5",
+        "4",
+        "3"
+      ],
+      "ratings": [
+        [
+          "Excellent/Expensive",
+          "превосходное качество, высокие цены"
+        ]
+      ],
+      "rubrics": [
+        "Ювелирный рай",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061129_irl.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": "Irl",
+          "before": "The 'Rin' (Excellent/Expensive) boasts stables second to none (its hor",
+          "after": "Irl lies just west of the River Rith, due north of The Realm of the Mo",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061129_irl.jpg",
+          "sha256": "af68e107567768c3d284c56fa9e7aa74f4d93bd039da40396f5263db784c9aca",
+          "bytes": 46466,
+          "path": "/images/border-kingdoms-irl-1.jpg",
+          "label": "Ирл на карте Пограничных Королевств. На врезке деревня отмечена чёрным кружком к западу от излучины реки Рит.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "Irl",
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "River Rith",
+        "The Realm of the Mount",
+        "Jundarwood",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "Knight of the Three Trees",
+          "рыцарь Трёх Деревьев"
+        ],
+        [
+          "crypt warden",
+          "страж склепа"
+        ],
+        [
+          "council",
+          "совет"
+        ],
+        [
+          "Elders",
+          "старейшина"
+        ],
+        [
+          "Master of the Mace",
+          "Мастер Булавы"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "Waterdeep",
+          "Вотердип"
+        ]
+      ],
+      "imageLinks": [],
+      "nextID": "BK-032"
+    },
+    {
+      "id": "BK-032",
+      "state": "done",
+      "title": "Пограничные Королевства. Верхний Мукшар",
+      "originalTitle": "High Mukshar",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-12-06",
+      "date": "2026-12-26T13:21:00+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061206",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/frbk/20061206",
+          "dnd/frbk/20061206",
+          "Border Kingdoms: High Mukshar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4f02a255744a3e17ee51406a40e4c9bfe61a6ea98309e938a81e0beb01877ad0",
+      "checks": {
+        "select": true,
+        "validate": true,
+        "preview": true,
+        "apply": true,
+        "check": true,
+        "terms": true
+      },
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/border-kingdoms-high-mukshar-1.jpg": {
+          "sha": "c71ed7cbc2fb2e88adc6c9531b9152ae742df2d7fc1110c2880fc122ba471dc3",
+          "width": 325,
+          "height": 227,
+          "alt": "Верхний Мукшар на карте Пограничных Королевств. Справа на врезке протекает река Скачущих Камней. Над ней видна часть названия Среднего Мукшара."
+        }
+      },
+      "terms": 182,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "путники-берегитесь",
+        "об-авторе"
+      ],
+      "position": 111,
+      "printId": "dnd/frbk/20061206",
+      "originalHeader": "Border Kingdoms: High Mukshar",
+      "snapshotTitle": "The Border Kingdoms: High Mukshar",
+      "subtitle": "Travelers Beware",
+      "announcements": [],
+      "nextText": [],
+      "targets": [],
+      "links": [],
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061206\">High Mukshar</a> (2006-12-06)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061206\">High Mukshar</a> (2006-12-06)</li>"
+      ],
+      "related": [
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Irl.html"
+      ],
+      "sourceHash": "ffc1699fde09b817474debafab9e436abf0633fa6cebc4c9556e08cb0c27ea6d",
+      "numbers": [
+        "12",
+        "06",
+        "2006",
+        "9",
+        "18",
+        "17",
+        "302",
+        "800"
+      ],
+      "ruNumbers": [
+        "6",
+        "2006",
+        "100",
+        "9",
+        "18",
+        "17",
+        "302",
+        "800"
+      ],
+      "ratings": [
+        [
+          "Fair/Cheap",
+          "сносное качество, низкие цены"
+        ],
+        [
+          "Good/Moderate",
+          "хорошее качество, умеренные цены"
+        ]
+      ],
+      "rubrics": [
+        "Путники, берегитесь!",
+        "Об авторе"
+      ],
+      "images": [
+        {
+          "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061206_himuk.jpg",
+          "width": "325",
+          "height": "227",
+          "alt": null,
+          "before": "Most High Muksharran (humans, gnomes, halflings, and half-elves) avoid",
+          "after": "The overgrown ruins of the three villages still provide shelter and go",
+          "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061206_himuk.jpg",
+          "sha256": "c71ed7cbc2fb2e88adc6c9531b9152ae742df2d7fc1110c2880fc122ba471dc3",
+          "bytes": 27082,
+          "path": "/images/border-kingdoms-high-mukshar-1.jpg",
+          "label": "Верхний Мукшар на карте Пограничных Королевств. Справа на врезке протекает река Скачущих Камней. Над ней видна часть названия Среднего Мукшара.",
+          "actual": [
+            325,
+            227
+          ]
+        }
+      ],
+      "missing": [],
+      "partial": false,
+      "caption": [
+        "High Mukshar",
+        "N",
+        "Lake of Steam",
+        "Shining Sea",
+        "Tumblestone River",
+        "Middle Mukshar",
+        "High Emmerock",
+        "Large City",
+        "Small City",
+        "Large Town",
+        "Small Town",
+        "Village",
+        "Hamlet",
+        "Thorp",
+        "miles",
+        "Border Kingdoms"
+      ],
+      "titles": [
+        [
+          "Lord of the Realm",
+          "лорд королевства"
+        ],
+        [
+          "lord",
+          "лорд"
+        ],
+        [
+          "High Knights",
+          "верховные рыцари"
+        ],
+        [
+          "knights",
+          "рыцарь"
+        ],
+        [
+          "Lord Baelim",
+          "лорд Бэлим"
+        ],
+        [
+          "the Laughing Lord",
+          "Смеющийся Лорд"
+        ],
+        [
+          "High Knight of Longsword",
+          "верховный рыцарь Длинного Меча"
+        ],
+        [
+          "High Knight of Ramshead",
+          "верховный рыцарь Бараньей Головы"
+        ]
+      ],
+      "reason": null,
+      "primaryTerms": [
+        [
+          "dwarf",
+          "дварф"
+        ]
+      ],
+      "imageLinks": []
+    }
+  ],
+  "totals": {
+    "positions": 32,
+    "done": 26,
+    "blocked": 6,
+    "terms": 5051,
+    "ratings": 70,
+    "rubrics": 127,
+    "unique": 25,
+    "images": 30,
+    "missing": 4,
+    "publishedImages": 25,
+    "publishedUnique": 21,
+    "external": 3,
+    "primary": 39,
+    "imageLinks": 2,
+    "internal": 5,
+    "announcements": 8,
+    "numbers": 447
+  },
+  "otherReferences": {},
+  "shared": {
+    "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b": [
+      "BK-013",
+      "BK-025"
+    ],
+    "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6": [
+      "BK-023",
+      "BK-024"
+    ],
+    "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73": [
+      "BK-026",
+      "BK-027"
+    ],
+    "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5": [
+      "BK-028",
+      "BK-029",
+      "BK-030"
+    ]
+  },
+  "variants": {
+    "N": {
+      "север": [
+        "BK-001",
+        "BK-005",
+        "BK-015",
+        "BK-016",
+        "BK-017",
+        "BK-018",
+        "BK-020",
+        "BK-021",
+        "BK-022",
+        "BK-023",
+        "BK-024",
+        "BK-026",
+        "BK-027",
+        "BK-028",
+        "BK-029",
+        "BK-030",
+        "BK-031",
+        "BK-032"
+      ],
+      "нейтральный": [
+        "BK-006",
+        "BK-013"
+      ]
+    },
+    "the Mount": {
+      "Гора": [
+        "BK-001",
+        "BK-011"
+      ],
+      "гора": [
+        "BK-009"
+      ]
+    },
+    "Calishite": {
+      "калишитский": [
+        "BK-001",
+        "BK-002",
+        "BK-005",
+        "BK-010",
+        "BK-013",
+        "BK-028",
+        "BK-031"
+      ],
+      "калишит": [
+        "BK-005",
+        "BK-006",
+        "BK-009",
+        "BK-010",
+        "BK-011",
+        "BK-013",
+        "BK-015",
+        "BK-017",
+        "BK-019",
+        "BK-021",
+        "BK-022",
+        "BK-023",
+        "BK-028",
+        "BK-029",
+        "BK-030",
+        "BK-031"
+      ]
+    },
+    "Tashalar": {
+      "Ташалар": [
+        "BK-001",
+        "BK-008",
+        "BK-021",
+        "BK-029"
+      ],
+      "ташаланец": [
+        "BK-021"
+      ]
+    },
+    "spell-battle": {
+      "поединок на заклинаниях": [
+        "BK-002",
+        "BK-027"
+      ],
+      "битва на заклинаниях": [
+        "BK-014",
+        "BK-021"
+      ]
+    },
+    "clefts": {
+      "«расселины»": [
+        "BK-006"
+      ],
+      "расщелина": [
+        "BK-014"
+      ]
+    },
+    "warrior": {
+      "воин": [
+        "BK-006",
+        "BK-007",
+        "BK-009",
+        "BK-012",
+        "BK-013",
+        "BK-015",
+        "BK-017",
+        "BK-018",
+        "BK-019",
+        "BK-021",
+        "BK-022",
+        "BK-023",
+        "BK-027",
+        "BK-028",
+        "BK-030",
+        "BK-032"
+      ],
+      "ратник": [
+        "BK-009",
+        "BK-017",
+        "BK-023"
+      ]
+    },
+    "dungeon": {
+      "подземелье": [
+        "BK-007",
+        "BK-009"
+      ],
+      "темница": [
+        "BK-010",
+        "BK-013",
+        "BK-021"
+      ]
+    },
+    "staff": {
+      "служащие": [
+        "BK-007",
+        "BK-010",
+        "BK-013",
+        "BK-016",
+        "BK-025"
+      ],
+      "посох": [
+        "BK-015",
+        "BK-024"
+      ]
+    },
+    "mills": {
+      "мельница": [
+        "BK-007",
+        "BK-017"
+      ],
+      "сукновальная мельница": [
+        "BK-029"
+      ]
+    },
+    "Beldarg": {
+      "Белдарг": [
+        "BK-009"
+      ],
+      "белдарги": [
+        "BK-009"
+      ]
+    },
+    "armsmen": {
+      "ратник гарнизона": [
+        "BK-009"
+      ],
+      "ратник": [
+        "BK-031",
+        "BK-032"
+      ]
+    },
+    "keeper": {
+      "держатель": [
+        "BK-009"
+      ],
+      "управляющий": [
+        "BK-031"
+      ]
+    },
+    "guards": {
+      "охранник": [
+        "BK-010",
+        "BK-025",
+        "BK-028",
+        "BK-032"
+      ],
+      "стражник": [
+        "BK-015",
+        "BK-019",
+        "BK-021",
+        "BK-022"
+      ]
+    },
+    "troll": {
+      "тролль": [
+        "BK-013",
+        "BK-024"
+      ],
+      "ловить на дорожку": [
+        "BK-020"
+      ]
+    },
+    "Jester’s Hollow": {
+      "Лощина Шута": [
+        "BK-013"
+      ],
+      "«Лощина Шута»": [
+        "BK-013"
+      ]
+    },
+    "mimic": {
+      "мимик": [
+        "BK-014",
+        "BK-021",
+        "BK-024"
+      ],
+      "пародистка": [
+        "BK-016"
+      ]
+    },
+    "Halruaan": {
+      "халруаанец": [
+        "BK-015",
+        "BK-023"
+      ],
+      "халруаанский": [
+        "BK-015"
+      ]
+    },
+    "the Council": {
+      "совет": [
+        "BK-015"
+      ],
+      "Совет": [
+        "BK-022"
+      ]
+    },
+    "MoF": {
+      "«Магия Фаэруна»": [
+        "BK-016"
+      ],
+      "«Монстры Фаэруна»": [
+        "BK-024"
+      ]
+    },
+    "Governance": {
+      "Управление городом": [
+        "BK-016"
+      ],
+      "Управление деревней": [
+        "BK-017"
+      ]
+    },
+    "trainees": {
+      "стажёр": [
+        "BK-016"
+      ],
+      "ученик": [
+        "BK-022"
+      ]
+    },
+    "hoard": {
+      "сокровищница": [
+        "BK-019"
+      ],
+      "клад": [
+        "BK-027",
+        "BK-030"
+      ]
+    },
+    "diamond": {
+      "ромб": [
+        "BK-021"
+      ],
+      "алмаз": [
+        "BK-031"
+      ]
+    }
+  },
+  "noReference": []
+}

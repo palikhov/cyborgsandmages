@@ -1,0 +1,386 @@
+{
+  "enNumbers": [
+    "05",
+    "17",
+    "2006",
+    "300",
+    "450",
+    "650",
+    "7",
+    "16",
+    "17"
+  ],
+  "ruNumbers": [
+    "17",
+    "2006",
+    "650",
+    "450",
+    "300",
+    "7",
+    "16",
+    "17"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0517bk_borderkingdoms_beldargan.jpg",
+      "width": "300",
+      "height": "182",
+      "alt": null,
+      "before": "Small town",
+      "after": "Beldargan",
+      "file": "originals/wizards-forgotten-realms/BK/fx0517bk_borderkingdo#3B465.jpg",
+      "sha256": "e193ec81daa1bd87324f2953b034d1e3ededa470c4d9794e894682ef5ff82763",
+      "bytes": 22311,
+      "path": "/images/border-kingdoms-beldargan-1.jpg",
+      "label": "Белдарган в окружении земель баронства Чёрного Седла. Западнее отмечен Блоутар. Там же проходят Лучный Выстрел и Длинноскальный тракт.",
+      "actual": [
+        300,
+        182
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Beldargan",
+    "Beldargan",
+    "Belgargan\"s Mount",
+    "Entrances and Exits",
+    "For the Visitor",
+    "Local Legends",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Белдарган",
+    "Белдарганская гора",
+    "Входы и выходы",
+    "На заметку приезжим",
+    "Местные легенды",
+    "Об авторе"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/beldagan.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/beldagan.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:53:29.920Z",
+    "type": "text/html",
+    "size": 13533,
+    "sha256": "71496bdf79c992f0c01f38da61ac7ad9746fbe470a1aaa537193e051c15c3c0c",
+    "comparison": [
+      {
+        "source": 3,
+        "mirror": 3,
+        "diff": []
+      },
+      {
+        "source": 4,
+        "mirror": 4,
+        "diff": [
+          [
+            "\"",
+            "'"
+          ],
+          [
+            "\"",
+            "'"
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "mirror": 5,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "\"",
+            "'"
+          ],
+          [
+            "\"",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 6,
+        "mirror": 6,
+        "diff": [
+          [
+            "g",
+            "d"
+          ],
+          [
+            "\"",
+            "'"
+          ]
+        ]
+      },
+      {
+        "source": 7,
+        "mirror": 7,
+        "diff": [
+          [
+            "\"",
+            "'"
+          ]
+        ]
+      },
+      {
+        "source": 8,
+        "mirror": 8,
+        "diff": []
+      },
+      {
+        "source": 9,
+        "mirror": 9,
+        "diff": []
+      },
+      {
+        "source": 10,
+        "mirror": 10,
+        "diff": [
+          [
+            "\"",
+            "'"
+          ]
+        ]
+      },
+      {
+        "source": 11,
+        "mirror": 11,
+        "diff": []
+      },
+      {
+        "source": 12,
+        "mirror": 12,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 13,
+        "mirror": 13,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 14,
+        "mirror": 14,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 15,
+        "mirror": 15,
+        "diff": []
+      },
+      {
+        "source": 16,
+        "mirror": 16,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 17,
+        "mirror": 17,
+        "diff": []
+      },
+      {
+        "source": 18,
+        "mirror": 18,
+        "diff": [
+          [
+            "Y",
+            "y"
+          ]
+        ]
+      },
+      {
+        "source": 19,
+        "mirror": 19,
+        "diff": []
+      },
+      {
+        "source": 20,
+        "mirror": 20,
+        "diff": []
+      },
+      {
+        "source": 21,
+        "mirror": 21,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "\"",
+            "'"
+          ]
+        ]
+      },
+      {
+        "source": 22,
+        "mirror": 22,
+        "diff": [
+          [
+            "\"",
+            "'"
+          ],
+          [
+            "",
+            "û"
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      }
+    ]
+  },
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "population": {
+    "hillHeightFeet": 300,
+    "inhabitantsApprox": 650,
+    "onHillMoreThan": 450,
+    "farmsApprox": 300,
+    "exemptHouseholds": 40
+  },
+  "watch": {
+    "gates": 3,
+    "patrolLeaders": 3
+  },
+  "route": {
+    "first": "left",
+    "firstFeetApprox": 5,
+    "diagonalFeetApprox": 3,
+    "posts": 4,
+    "workers": 2
+  },
+  "legends": {
+    "witchYearsApprox": 80,
+    "moonless": true,
+    "caverns": [
+      8,
+      9
+    ],
+    "mineCenturiesMoreThan": 3,
+    "door": [
+      "only some moonlit nights",
+      "specific place",
+      "specific direction"
+    ]
+  },
+  "classes": [
+    [
+      "LN",
+      "male",
+      "Chondathan",
+      "War",
+      "7"
+    ],
+    [
+      "NG",
+      "male",
+      "Tethyrian",
+      "Cleric",
+      "16"
+    ],
+    [
+      "CE",
+      "female",
+      "Calishite",
+      "Wiz",
+      "17"
+    ]
+  ],
+  "caption": [
+    "Bloutar",
+    "The Bowshot",
+    "Longcrag Ride",
+    "Beldargan",
+    "The Barony of Blacksaddle"
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "enNumbers": [
+    "11",
+    "01",
+    "2006",
+    "2",
+    "16",
+    "16",
+    "2",
+    "6",
+    "3",
+    "5",
+    "16",
+    "14"
+  ],
+  "ruNumbers": [
+    "1",
+    "2006",
+    "100",
+    "16",
+    "16",
+    "2",
+    "6",
+    "3",
+    "5",
+    "16",
+    "14"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061025a_hawkg.jpg",
+      "width": "325",
+      "height": "227",
+      "alt": "Hawkgarth",
+      "before": "Ambrees is home to Jalagar the Wheelwright, famous for his fine-qualit",
+      "after": "Ingletar offers a horsepond; a blacksmith (\"Orlag Harlagus, Shoes & Fr",
+      "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061025a_hawkg.jpg",
+      "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73",
+      "bytes": 48716,
+      "path": "/images/border-kingdoms-hawkgarth-1.jpg",
+      "label": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил.",
+      "actual": [
+        325,
+        227
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Hawkgarth pt. 2",
+    "The Countryside",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Сельские края",
+    "Семья Гартаммус",
+    "Как управляют Хокгартом",
+    "Местные предания и история",
+    "Книга зверей",
+    "Казна Хулонга Сзоула",
+    "Хокгарт сегодня и завтра",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "dnd_frbk_20061025a_hawkg.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/dnd_frbk_20061025a_hawkg.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73"
+  },
+  "caption": [
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "Rymdyl",
+    "River Scelptar",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles",
+    "Hawkgarth",
+    "Border Kingdoms"
+  ],
+  "inset": {
+    "visible": [
+      "Rymdyl",
+      "Hawkgarth"
+    ],
+    "hidden": [
+      "scale"
+    ],
+    "partial": [
+      "legend"
+    ],
+    "reference": "BK-001",
+    "location": "south bank of River Scelptar"
+  },
+  "paragraphs": [
+    [
+      2,
+      "Travelers will find Hawkgarth a land of prospero",
+      "Кого занесёт в Хокгарт, тот увидит зажиточные хо",
+      []
+    ],
+    [
+      3,
+      "Beautiful, but frustrating to those who want to ",
+      "Красивый, да вот тому, кто рассчитывал без труда",
+      []
+    ],
+    [
+      4,
+      "Ingletar offers a horsepond; a blacksmith (\"Orla",
+      "В Инглетаре есть пруд для лошадей, кузнец («Орла",
+      []
+    ],
+    [
+      5,
+      "Ambrees is home to Jalagar the Wheelwright, famo",
+      "В Амбрисе живёт Джалагар Колесник, прославившийс",
+      []
+    ],
+    [
+      6,
+      "The song's not all that fanciful, for the one th",
+      "В песне этой не так уж много выдумки. Хокгарту е",
+      []
+    ],
+    [
+      7,
+      "In some cases, coaches or goods-wagons have cras",
+      "Случалось, разбойники сдёрнут кучера, а карета и",
+      []
+    ],
+    [
+      8,
+      "There's an old Hawkgarthan tall tale about one b",
+      "Есть в Хокгарте старая байка о том, как одну шай",
+      []
+    ],
+    [
+      9,
+      "In recent years, battlewise traveling mages have",
+      "За последние годы странствующие маги, искушённые",
+      []
+    ],
+    [
+      10,
+      "Not all Hawkgarthan farmers, of course, are the ",
+      "Конечно, далеко не всякий хокгартский крестьянин",
+      []
+    ],
+    [
+      11,
+      "All of this creeping about after dark can make H",
+      "По ночам в Хокгарте столько народу крадётся по с",
+      []
+    ],
+    [
+      12,
+      "The Family Garthammus",
+      "## Семья Гартаммус",
+      []
+    ],
+    [
+      13,
+      "The reputation of Histokle's manor has led some ",
+      "Из-за молвы об усадьбе Хистокле кое-кто решил, ч",
+      [
+        "16",
+        "16",
+        "2"
+      ]
+    ],
+    [
+      14,
+      "That need usually arises either when a wizard de",
+      "Обычно нужда в этом возникает, когда какой-нибуд",
+      []
+    ],
+    [
+      15,
+      "Hawkgarthan Governance",
+      "## Как управляют Хокгартом",
+      []
+    ],
+    [
+      16,
+      "Hawkgarthans are quite content (as the Garthammu",
+      "Хокгартцев нынешние порядки вполне устраивают (в",
+      []
+    ],
+    [
+      17,
+      "Speakers propose laws and policies for the land ",
+      "Дважды в год на Холме Хокгарта проходят собрания",
+      [
+        "6",
+        "3",
+        "5"
+      ]
+    ],
+    [
+      18,
+      "Faelrae Garthammus crafted a spell that allows h",
+      "Фейлрэ Гартаммус создала заклинание на случай, е",
+      []
+    ],
+    [
+      19,
+      "Local Lore and History",
+      "## Местные предания и история",
+      []
+    ],
+    [
+      20,
+      "Most local legends center on the \"terrible haunt",
+      "В большинстве местных преданий речь идёт либо об",
+      []
+    ],
+    [
+      21,
+      "Hawkgarth himself slaughtered a fair dozen would",
+      "Сам Хокгарт перебил добрую дюжину претендентов н",
+      []
+    ],
+    [
+      22,
+      "Hard-riding knights found Hawkgarth a few hours ",
+      "Через несколько часов рыцари, гнавшие коней во в",
+      []
+    ],
+    [
+      23,
+      "The spot is still known as the Ghost Bridge. Haw",
+      "Это место и поныне зовут Призрачным мостом. Хокг",
+      []
+    ],
+    [
+      24,
+      "The Book of Beasts",
+      "## Книга зверей",
+      []
+    ],
+    [
+      25,
+      "There is also a persistent local rumor that some",
+      "Упорно держится в этих краях и слух, будто у ког",
+      []
+    ],
+    [
+      26,
+      "The Treasury of Houlongh Szoul",
+      "## Казна Хулонга Сзоула",
+      []
+    ],
+    [
+      27,
+      "Hawkgarth is widely (and correctly) rumored to b",
+      "Многие слыхали, и слыхали верно, что именно в Хо",
+      [
+        "16"
+      ]
+    ],
+    [
+      28,
+      "In exchange for a tenth of the gems, Dhalberstan",
+      "За десятую часть самоцветов Далберстант взялся с",
+      [
+        "14"
+      ]
+    ],
+    [
+      29,
+      "All six of the thieves were slain in Hawkgarth b",
+      "Не прошло и декады после исчезновения Далберстан",
+      []
+    ],
+    [
+      30,
+      "Hawkgarth Today and Tomorrow",
+      "## Хокгарт сегодня и завтра",
+      []
+    ],
+    [
+      31,
+      "Still bearing a reputation of being largely a wi",
+      "За Хокгартом до сих пор держится слава глухого л",
+      []
+    ],
+    [
+      32,
+      "Yet Hawkgarth remains largely a pastoral backwat",
+      "И всё же Хокгарт по большей части так и остаётся",
+      []
+    ],
+    [
+      33,
+      "Settlements: None .",
+      "*Поселения. Нет.*",
+      []
+    ],
+    [
+      35,
+      "About the Author",
+      "## Об авторе",
+      []
+    ],
+    [
+      36,
+      "Ed Greenwood is the man who unleashed the Forgot",
+      "**Эд Гринвуд** — тот самый человек, который выпу",
+      []
+    ]
+  ],
+  "checks": [
+    "Раз в декаду",
+    "Каждую полночь",
+    "двое головорезов",
+    "одна лошадь",
+    "третьей шайке",
+    "только после нападения",
+    "тысячу голосов",
+    "чуть меньше четырёх тысяч",
+    "Дважды в год",
+    "около тридцати",
+    "десять слов",
+    "в пределах Хокгарта",
+    "дюжину",
+    "тринадцатого",
+    "больше шестидесяти",
+    "до единого",
+    "ночью прийти",
+    "предложить королю свой меч",
+    "коснуться страницы",
+    "произнести верную фразу",
+    "не подчиняются",
+    "за исключением самой книги",
+    "Воров было шестеро",
+    "Почти целую декаду",
+    "десятую часть",
+    "двадцать шесть рубинов",
+    "сорок один сапфир",
+    "семнадцать изумрудов",
+    "двадцать три года спустя",
+    "Не прошло и декады",
+    "в девять раз",
+    "вверх по реке"
+  ],
+  "ratings": [
+    {
+      "en": "The Firefly Down",
+      "ru": "«Севший светлячок»",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены"
+    },
+    {
+      "en": "Old Pipe and Pearls",
+      "ru": "«Старая трубка и жемчуг»",
+      "quality": "Excellent/Moderate",
+      "translated": "превосходное качество, умеренные цены"
+    }
+  ],
+  "italics": [
+    "By Ed Greenwood",
+    "Darvo's dancing dogs",
+    "Book of Beasts",
+    "Settlements: None",
+    "About the Author"
+  ],
+  "characters": [
+    "CG Tashalan human Wiz16",
+    "LG male Shaaran human Wiz16/Arch2",
+    "LN male Sharran human Ftr6",
+    "LN male human Ftr3-5s",
+    "LN male Tethyrian human Wiz16",
+    "LN female Damaran human Wiz14"
+  ],
+  "readings": {
+    "Ildren": "Ilden",
+    "Sharran": "Shaaran?",
+    "Lapiliiya": "Lapaliiya",
+    "vizar": "визар",
+    "satrap": "сатрап"
+  },
+  "adjacent": [
+    {
+      "part": 1,
+      "title": "Hawkgarth",
+      "subtitle": "The Wood of Many Monsters",
+      "date": "10/25/2006",
+      "x": "dnd/frbk/20061025a"
+    },
+    {
+      "part": 2,
+      "title": "Hawkgarth pt. 2",
+      "subtitle": "The Countryside",
+      "date": "11/01/2006",
+      "x": "dnd/frbk/20061101a"
+    }
+  ]
+}

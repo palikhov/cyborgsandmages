@@ -1,0 +1,96 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/BK/Adaerglast the Land #317D9.html",
+      "title": "The Border Kingdoms: Adaerglast, the Land of Mages",
+      "printId": "dnd/frbk/20060329a",
+      "sha256": "47a96ffe3be7c929cf867644050e19f0c1fd483da3c79ca02081d5f308f53377",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/frbk/20060329a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/frbk/20060329a&dcmp=ILC-RSSDND&pf=true",
+      "date": "03/29/2006",
+      "by": "Ed Greenwood",
+      "first": "This March, Power of Faerûn releases, bringing with it a trove of information regarding high-level campaigns within the Forgotten ",
+      "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a\">Adaerglast, the Land of Mages</a> (2006-03-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060329a\">Adaerglast, the Land of Mages</a> (2006-03-29)</li>"
+      ],
+      "related": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html"
+      ],
+      "menu": [
+        [
+          "Adaerglast, the Land of Mages",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "03/29/2006",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "Introduction",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "03/22/2006",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "The Border Kingdoms: Adaerglast, the Land of Mages",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "03/29/2006",
+          "/default.asp?x=dnd/frbk/20060329a"
+        ],
+        [
+          "The Border Kingdoms: Introduction",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ],
+        [
+          "03/22/2006",
+          "/default.asp?x=dnd/frbk/20060322a"
+        ]
+      ],
+      "links": [
+        "http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0329bk_borderkingdoms_adaerglast.jpg",
+          "width": "325",
+          "height": "234",
+          "alt": null,
+          "before": "Adaernen farmers work hard every day, hauling in and spreading manure,",
+          "after": "This pastoral-looking realm of coastal farms is one of the most prospe",
+          "file": "C:/Users/Anton/AppData/Local/Temp/article-work-AfPaay/pic81.html",
+          "sha256": "61ccafc2e8e762b4a1980ffd14cc91fc5546ae07852f00639279fe2727421c99",
+          "source": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+          "download": {
+            "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+            "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0329bk_borderkingdoms_adaerglast.jpg",
+            "status": 200,
+            "time": "2026-12-26T05:55:27.892Z",
+            "type": "image/jpeg",
+            "size": 27901
+          }
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg",
+          "width": "225",
+          "height": "302",
+          "alt": null,
+          "before": "Adventurers and especially wizards are advised not to enter Adaerglast",
+          "after": "Adventuring bands hired to destroy the Lord High Mages by fearful neig"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/fx0329bk_borderkingdoms_helmedhorror.jpg"
+  ],
+  "header": "frbk_sm1.jpg — общий значок 30 HTML, см. BK-001/routes.json"
+}

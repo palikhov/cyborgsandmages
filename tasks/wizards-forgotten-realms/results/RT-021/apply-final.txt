@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/personalities-of-the-silver-marches.mdx",
+  "changedFiles": [
+    "external-links.md",
+    "translated-articles.md"
+  ],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 1,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/personalities-of-the-silver-marches",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "apply"
+}
+$ node scripts/publish-translation.mjs "apply" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-EHSceA\\publication.json"

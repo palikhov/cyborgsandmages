@@ -161,3 +161,12 @@ a.tag {
 [data-theme="light"] [data-placeholder-cover="true"] {
 	filter: grayscale(1) invert(1) sepia(0.2);
 }
+
+/* Include the small icons once in the cached stylesheet. Keep the public URLs for old links. */
+.friend-ua {
+	background: url("../../public/images/decoration/ua.svg?inline") center / 100% 100% no-repeat;
+}
+
+.friend-orb {
+	background: url("../../public/images/decoration/orb.svg?inline") center / 100% 100% no-repeat;
+}

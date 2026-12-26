@@ -1,0 +1,161 @@
+{
+  "enNumbers": [],
+  "ruNumbers": [
+    "2002"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+      "width": "88",
+      "height": "88",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+      "source": "WAF",
+      "bytes": 3721,
+      "path": "/images/more-of-the-vilhon-reach-1.jpg",
+      "label": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой.",
+      "actual": [
+        88,
+        88
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_silvermarches1_med.jpg",
+      "width": "500",
+      "height": "415",
+      "alt": null,
+      "before": "Moorwalker frowned and rested his chin on his hands for a long moment ",
+      "after": "",
+      "sha256": "ffb9252ff4485d01040d2c0acff7a2092bc2d3236ce5a0e0eb196222bef0b566",
+      "source": "WAF",
+      "bytes": 99093,
+      "path": "/images/more-evereska-1.jpg",
+      "label": "Серебряные Пределы и Высокий Лес. На Раувине стоят Сильверимун и Эверлунд. К северу от Сильверимуна лежит Лунный Лес.",
+      "actual": [
+        500,
+        415
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/catalog/product.asp?88567"
+  ],
+  "links": [
+    "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567"
+  ],
+  "sections": [
+    "A Brief View of a Council Meeting",
+    "(As Told to Rand)",
+    "Playing with Politics",
+    "Plots and Rumors",
+    "One Bad Apple:",
+    "Secret Ambitions:"
+  ],
+  "rubrics": [
+    "(Как рассказали Ранду)",
+    "Паршивая овца.",
+    "Тайные амбиции."
+  ],
+  "mapCopyright": "© 2002 Wizards of the Coast, Inc.",
+  "mapContext": [
+    "Since metal ore was scarce in the hills and the rock beneath the city,",
+    "Moorwalker frowned and rested his chin on his hands for a long moment "
+  ],
+  "catalogProof": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/politics.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/politics.shtml",
+    "status": 200,
+    "time": "2026-12-26T04:35:22.010Z",
+    "type": "text/html",
+    "size": 13065,
+    "sha256": "708fba1eed7f4ef56378aa6ad8c520c3c1ad4b8598b65da1dcfd045cf3679e0d",
+    "matches": 20
+  },
+  "referenceMap": {
+    "url": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "final": "https://i.pinimg.com/originals/3a/9f/7c/3a9f7c991086add8451a0560cc247224.jpg",
+    "status": 200,
+    "time": "2026-12-26T03:55:09.766Z",
+    "type": "image/jpeg",
+    "size": 2506860,
+    "sha256": "c40acdfb12d66f940f2a39816c50b1a6f57cf2e97fa92dd401413820b9bf1600",
+    "dimensions": [
+      4763,
+      3185
+    ],
+    "areas": [
+      [
+        570,
+        48,
+        895,
+        800
+      ],
+      [
+        960,
+        0,
+        625,
+        480
+      ]
+    ]
+  },
+  "values": {
+    "will NOT send": "НЕ пошлю",
+    "five hundred miles": "пятьсот миль",
+    "march tomorrow": "выступить хоть завтра",
+    "unless we ALL agree": "только если мы ВСЕ на это согласимся",
+    "hundreds of miles to the west": "сотни миль к западу",
+    "our true peril lies in the north": "настоящая опасность грозит нам с севера",
+    "A force of five hundred": "отряд в пятьсот бойцов",
+    "two members": "двое из членов Лиги",
+    "three who stand against it": "трое — против",
+    "First Elder of Everlund": "первого старейшину Эверлунда",
+    "one of six Elders": "один из шести старейшин",
+    "High Captain": "верховному капитану",
+    "next month": "в следующем месяце",
+    "in a day": "за один день",
+    "for decades or longer": "десятилетиями, а то и дольше",
+    "for weeks": "неделями",
+    "a cartel of merchants": "купеческий картель"
+  },
+  "votes": {
+    "за": [
+      "Мифриловый Зал",
+      "Сильверимун"
+    ],
+    "против": [
+      "цитадель Адбар",
+      "Сандабар",
+      "Цитадель Фелбарр"
+    ],
+    "нет ответа": "Эверлунд",
+    "Примечание": "Алустриэль и Кайл лично за. Решение Эверлунда ещё неизвестно. Для приказа об отправке войска нужно согласие всех."
+  }
+}

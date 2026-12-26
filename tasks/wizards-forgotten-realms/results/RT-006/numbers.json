@@ -1,0 +1,80 @@
+{
+  "enNumbers": [
+    "950",
+    "530",
+    "500",
+    "30",
+    "134"
+  ],
+  "ruNumbers": [
+    "950",
+    "530",
+    "500",
+    "30",
+    "134"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/HFsmSF.jpg",
+      "width": "400",
+      "height": "330",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "d48f13a56a1b0dafe6efb2aff487ea45ffa3c128de0aa2e5dfc9c2d001f07baa",
+      "source": "WAF",
+      "bytes": 85426,
+      "path": "/images/more-high-forest-savage-frontier-and-silver-marches-1.jpg",
+      "label": "Дикий Фронтир, Серебряные Пределы и Высокий Лес. Между Лурквудом и Высоким Лесом лежат Вечные топи. К северу от Сильверимуна — Лунный Лес.",
+      "actual": [
+        400,
+        330
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Rand's Travelogue More High Forest, Savage Frontier, and Silver Marches!",
+    "Forgotten Realms",
+    "Lurkwood:",
+    "Longsaddle (Small Town, 950):",
+    "Deadsnows (Village, 530):",
+    "\"Tell Us Who to Hate\":",
+    "The Latest from Silverymoon:",
+    "Tag in the Woods:"
+  ],
+  "rubrics": [
+    "Лурквуд.",
+    "Лонгсэддл (малый город, 950 жителей).",
+    "Мёртвые Снега (деревня, 530 жителей).",
+    "«Скажите, кого нам ненавидеть».",
+    "Последние вести из Сильверимуна.",
+    "Салки в лесу."
+  ],
+  "demo": {
+    "Small Town, 950": "малый город, 950 жителей",
+    "Village, 530": "деревня, 530 жителей",
+    "500 dwarves and 30 humans": "500 дварфов и 30 человек",
+    "134 years": "134 года"
+  },
+  "mirror": {
+    "url": "https://www.realmshelps.net/faerun/lore/rand/high_forest.shtml",
+    "final": "https://www.realmshelps.net/faerun/lore/rand/high_forest.shtml",
+    "status": 200,
+    "time": "2026-12-26T02:42:10.161Z",
+    "type": "text/html",
+    "size": 7520,
+    "hash": "c386d73e6ab389ba34564fc3c540ce188d9a89f97755a1dfdf5eb7ecdca4c132",
+    "readings": [
+      "Longsaddle is a small village",
+      "Savage Coast",
+      "Savage Frontier",
+      "Harpells",
+      "Small Town, 950",
+      "Village, 530",
+      "500 dwarves and 30 humans",
+      "134 years"
+    ]
+  }
+}

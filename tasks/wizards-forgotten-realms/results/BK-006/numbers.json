@@ -1,0 +1,288 @@
+{
+  "enNumbers": [
+    "04",
+    "26",
+    "2006",
+    "375",
+    "2",
+    "6",
+    "11",
+    "9",
+    "2",
+    "16",
+    "5",
+    "3",
+    "6",
+    "7"
+  ],
+  "ruNumbers": [
+    "26",
+    "2006",
+    "375",
+    "2",
+    "6",
+    "11",
+    "9",
+    "2",
+    "16",
+    "5",
+    "3",
+    "6",
+    "7"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0426bk_borderkingdoms_blacksaddle.jpg",
+      "width": "225",
+      "height": "305",
+      "alt": null,
+      "before": "Even street urchins in Waterdeep know this fragment from The Ballad of",
+      "after": "Thanks to its frequent skirmishes with the nomads of the Shaar, result",
+      "file": "originals/wizards-forgotten-realms/BK/fx0426bk_borderkingdo#3A5E5.jpg",
+      "sha256": "a9abaf0adceecc44e81890ec8d4b261aa22c5edbcb9e68d629f4a1192c7a9519",
+      "bytes": 25495,
+      "path": "/images/border-kingdoms-barony-of-blacksaddle-1.jpg",
+      "label": "Баронство Чёрного Седла к северу от Шаара. На западе отмечен Блоутар, на севере — Сирнт, на востоке — Телчарн. Внутри границы, отмеченной голубым пунктиром, виден Белдарган.",
+      "actual": [
+        225,
+        305
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Barony of Blacksaddle",
+    "The Barony of Blacksaddle",
+    "The Young Baron",
+    "The Old Baron",
+    "Settlements:",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Баронство Чёрного Седла",
+    "Молодой Барон",
+    "Старый Барон",
+    "Об авторе"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/blacksaddle.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/blacksaddle.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:26:10.582Z",
+    "type": "text/html",
+    "size": 10516,
+    "sha256": "691f96f3e0f17cb5dc04909d1779be2128adc6c81073cbf4ea3ad776b66c72bc",
+    "comparison": [
+      {
+        "source": 3,
+        "mirror": 2,
+        "diff": []
+      },
+      {
+        "source": 4,
+        "mirror": 3,
+        "diff": []
+      },
+      {
+        "source": 5,
+        "mirror": 4,
+        "diff": []
+      },
+      {
+        "source": 6,
+        "mirror": 5,
+        "diff": []
+      },
+      {
+        "source": 7,
+        "mirror": 6,
+        "diff": [
+          [
+            "PG",
+            ""
+          ]
+        ]
+      },
+      {
+        "source": 8,
+        "mirror": 7,
+        "diff": []
+      },
+      {
+        "source": 9,
+        "mirror": 8,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 10,
+        "mirror": 9,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 11,
+        "mirror": 10,
+        "diff": []
+      },
+      {
+        "source": 12,
+        "mirror": 11,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 13,
+        "mirror": 12,
+        "diff": []
+      },
+      {
+        "source": 14,
+        "mirror": 13,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 15,
+        "mirror": 14,
+        "diff": []
+      },
+      {
+        "source": 16,
+        "mirror": 15,
+        "diff": []
+      },
+      {
+        "source": 17,
+        "mirror": 16,
+        "diff": []
+      },
+      {
+        "source": 18,
+        "mirror": 17,
+        "diff": []
+      },
+      {
+        "source": 19,
+        "mirror": 18,
+        "diff": []
+      }
+    ]
+  },
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "classes": [
+    [
+      "Ftr",
+      "2-6"
+    ],
+    [
+      "Ftr",
+      "11"
+    ],
+    [
+      "Sor",
+      "9"
+    ],
+    [
+      "Incant",
+      "2"
+    ],
+    [
+      "Ftr",
+      "16"
+    ],
+    [
+      "Rog",
+      "5"
+    ],
+    [
+      "Goldeye",
+      "3"
+    ],
+    [
+      "Exp",
+      "6"
+    ],
+    [
+      "Exp",
+      "7"
+    ]
+  ],
+  "caption": [
+    "Syrnt",
+    "Bloutar",
+    "Beldargan",
+    "Telcharn",
+    "Lammatar’s Water",
+    "The Bowshot",
+    "Longcrag Ride",
+    "Shaar",
+    "The Barony of Blacksaddle"
+  ],
+  "adjacent": {
+    "BK-009": {
+      "sha": "1f8ab5bbc47592987e18c568d9de96be9455ef0313be24b39263e3fc00a0ef5e",
+      "file": "originals/wizards-forgotten-realms/BK/Beldargan.html"
+    },
+    "BK-012": {
+      "sha": "cb6900f88b614a74cbe092e62818b3dbb521df694c4f3500a60b2ad0bc7a6111",
+      "file": "originals/wizards-forgotten-realms/BK/Bloutar.html"
+    },
+    "BK-013": {
+      "sha": "a5488e570cab97ee338207af93fb6e114c08dffc258066f98ff8725ac9f03708",
+      "file": "originals/wizards-forgotten-realms/BK/Bowshot.html"
+    }
+  }
+}

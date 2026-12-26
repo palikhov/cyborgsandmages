@@ -1,0 +1,137 @@
+{
+  "enNumbers": [
+    "2006",
+    "04",
+    "19",
+    "4",
+    "9",
+    "6",
+    "2",
+    "4"
+  ],
+  "ruNumbers": [
+    "19",
+    "2006",
+    "4",
+    "9",
+    "6",
+    "2",
+    "4"
+  ],
+  "images": [
+    {
+      "original": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0419bk_borderkingdoms_arthyn.jpg",
+      "file": "C:/Users/Anton/AppData/Local/Temp/article-work-i54rPT/map.html",
+      "width": "325",
+      "height": "207",
+      "alt": null,
+      "sha256": "6f9586bc5baeadb4f0919f3c8b6c7d86e99cd33243af4b6eeb708dfce1407dbf",
+      "basis": "Из каталога Realms Helps, подтверждено имя и место на карте. Точное положение в HTML Wizards неизвестно.",
+      "bytes": 21724,
+      "path": "/images/border-kingdoms-arthyn-1.jpg",
+      "label": "Пограничные Королевства. Артин на берегу Озера Пара между Темасултером и Вэрндом. Роза ветров указывает на север.",
+      "actual": [
+        325,
+        207
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Arthyn",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Артин",
+    "Об авторе"
+  ],
+  "watch": {
+    "regular": 16,
+    "patrol": 6,
+    "militia": 17,
+    "fighterLevels": [
+      2,
+      4
+    ]
+  },
+  "emblem": [
+    "white pick (head to the upper left)",
+    "crutch",
+    "green circle",
+    "white X on green silk armbands"
+  ],
+  "mirror": {
+    "parts": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "sha256": "9d9e083354ea9aea614fb0a79ba2edb8f5759effa98763b498c567ee841d94e5",
+    "biography": {
+      "files": [
+        "Adaerglast the Land #317D9.html",
+        "Alamontyr.html",
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html",
+        "Bedorn.html",
+        "Beldargan.html",
+        "Blackalblade.html",
+        "Blackbarn.html",
+        "Bloutar.html",
+        "Bowshot.html",
+        "Burntbridges.html",
+        "Dapplegate.html",
+        "Derlusk.html",
+        "Dunbridges.html",
+        "Duskwood.html",
+        "Emrys.html",
+        "Estelker.html",
+        "Free Barony of Felshroun.html",
+        "Gallard.html",
+        "Hawkgarth 2.html",
+        "Hawkgarth.html",
+        "High Emmerock 1.html",
+        "High Emmerock 2.html",
+        "High Emmerock pt. 3.html",
+        "High Mukshar.html",
+        "Introduction.html",
+        "Irl.html",
+        "Shantal 1.html",
+        "Shantal 2.html",
+        "Shantal 3.html"
+      ],
+      "source": "https://realmshelps.net/faerun/borderkingdoms/index.shtml",
+      "hash": "7bf688c6487dd1028ac5746396a272c5669ee5c5aafbb835eeabf8c3bc8fa7dd"
+    }
+  },
+  "comparison": {
+    "url": "https://www.tapatalk.com/groups/hum_forgotten_realms/the-border-kingdoms-t36.html",
+    "lines": [
+      90,
+      99
+    ],
+    "before": "Arnglar",
+    "after": "разрыв между сообщениями",
+    "result": "Пять абзацев сверены. В подборке нет типа Large Town, вместо Clr4 полная форма Cleric 4, опечатки Arhtyn и milita."
+  },
+  "caption": [
+    "Border Kingdoms",
+    "N",
+    "The Neth Stand",
+    "Ranrath’s Run",
+    "Themasulter",
+    "Waernd",
+    "High Mukshar",
+    "Middle Mukshar",
+    "Arthyn",
+    "Thur"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg"
+}

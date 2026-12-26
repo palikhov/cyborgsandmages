@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "article": "src/content/posts/forgotten-realms/border-kingdoms-irl.mdx",
+  "changedFiles": [],
+  "internalLinksReplaced": 0,
+  "updatedBacklinks": [],
+  "addedExternalUrls": 0,
+  "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-irl",
+  "warnings": [],
+  "errors": [],
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "check"
+}
+$ node scripts/publish-translation.mjs "check" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-rmUA2f\\publication.json"

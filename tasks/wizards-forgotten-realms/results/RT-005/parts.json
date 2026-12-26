@@ -1,0 +1,60 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More LakeSteam and DragonCoast.html",
+      "title": "Rand's Travelogue: More Lake of Steam and Dragon Coast!",
+      "printId": "fr/fx20011114rt",
+      "sha256": "264df9aac2ae2ed017806fb89eba9bb8d088734b5e755a884da12f2f29f64e8d",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011114rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "93a99e5bd75b79df8ba6b706a6a9e7edb90712d9d6352f10c9724a5a0d55833f",
+      "first": "Rand's Travelogue More Lake of Steam and Dragon Coast! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geograp",
+      "last": "o be suffering. No druids know of the situation as of yet, and the loggers don't particularly want to deal with the druids anyway.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt\">More Lake of Steam and Dragon Coast!</a> (2001-11-14)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt\">Rand’s Travelogue: More Lake of Steam and Dragon Coast!</a> (2001-11-14)</li>"
+      ],
+      "related": [
+        "More LakeSteam and DragonCoast.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_dragoncoast.jpg",
+          "width": "280",
+          "height": "140",
+          "alt": null,
+          "before": "Priapurl (Small Town, 2,000): Priapurl is a sleepy town along the Trad",
+          "after": "Dragon Coast Locations",
+          "sha256": "f68dbec673e5c7d081e74c2b49c7a3f62769d2ed6e88fff5a7021fb2fe3674a7",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_lakesteam.jpg",
+          "width": "280",
+          "height": "177",
+          "alt": null,
+          "before": "Ankhwood: Once part of the Winterwood, this forest suffers from a stra",
+          "after": "Lake of Steam Locations",
+          "sha256": "251793ab6b1f7a3e4b6df8f762fd67ad4011733bd0d4b04902765bbfe881d60d",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

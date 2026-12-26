@@ -1,0 +1,397 @@
+{
+  "BK-027": {
+    "title": "Пограничные Королевства. Хокгарт, часть 2",
+    "date": "2006-11-01",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061101a",
+    "snapshot": "cb16c6fa87ecfa049cb45bdc0afbdadb33ba634b898c180fc9d576a7eeb53936",
+    "images": [
+      {
+        "alt": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил.",
+        "path": "/images/border-kingdoms-hawkgarth-1.jpg",
+        "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-hawkgarth-part-2.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-hawkgarth-part-2",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-028": {
+    "title": "Пограничные Королевства. Верхний Эммерок, часть 1",
+    "date": "2006-11-08",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061108a",
+    "snapshot": "ac0a9e685e77fd108e5226dc4f0ca24adf4e9cec593b797921b63636e4f4ed0a",
+    "images": [
+      {
+        "alt": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес.",
+        "path": "/images/border-kingdoms-high-emmerock-part-1-1.jpg",
+        "sha256": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-029": {
+    "title": "Пограничные Королевства. Верхний Эммерок, часть 2",
+    "date": "2006-11-15",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061115",
+    "snapshot": "d08e02ec8430f6ed8f85d92ad9375275df41b57187873965c28a65bfc071cc2f",
+    "images": [
+      {
+        "alt": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес.",
+        "path": "/images/border-kingdoms-high-emmerock-part-1-1.jpg",
+        "sha256": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-030": {
+    "title": "Пограничные Королевства. Верхний Эммерок, часть 3",
+    "date": "2006-11-22",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061122",
+    "snapshot": "acdc2855db958b9ea944e5b6473387ca8fae250d6985d8b572af8876e844b686",
+    "images": [
+      {
+        "alt": "Верхний Эммерок на карте Пограничных Королевств. На врезке голубым пунктиром обведены Луга. Южнее отмечена деревня Данбриджес.",
+        "path": "/images/border-kingdoms-high-emmerock-part-1-1.jpg",
+        "sha256": "edd21817ba1f74fc4986485113ecb6d5688c8c5dc053a8975124bd8192ec94d5"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-1",
+      "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2",
+      "/posts/forgotten-realms/border-kingdoms-high-emmerock-part-2"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-high-emmerock-part-3.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-high-emmerock-part-3",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-031": {
+    "title": "Пограничные Королевства. Ирл",
+    "date": "2006-11-29",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061129",
+    "snapshot": "d051d4d3086d1554e6e9357f05ce70bf1ee9bdfeaf893ecf1ed3a298d4158498",
+    "images": [
+      {
+        "alt": "Ирл на карте Пограничных Королевств. На врезке деревня отмечена чёрным кружком к западу от излучины реки Рит.",
+        "path": "/images/border-kingdoms-irl-1.jpg",
+        "sha256": "af68e107567768c3d284c56fa9e7aa74f4d93bd039da40396f5263db784c9aca"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-irl.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-irl",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "BK-032": {
+    "title": "Пограничные Королевства. Верхний Мукшар",
+    "date": "2006-12-06",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20061206",
+    "snapshot": "4f02a255744a3e17ee51406a40e4c9bfe61a6ea98309e938a81e0beb01877ad0",
+    "images": [
+      {
+        "alt": "Верхний Мукшар на карте Пограничных Королевств. Справа на врезке протекает река Скачущих Камней. Над ней видна часть названия Среднего Мукшара.",
+        "path": "/images/border-kingdoms-high-mukshar-1.jpg",
+        "sha256": "c71ed7cbc2fb2e88adc6c9531b9152ae742df2d7fc1110c2880fc122ba471dc3"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/border-kingdoms-high-mukshar.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/border-kingdoms-high-mukshar",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "PG-013": {
+    "title": "Опасные врата. Порталы мастера порталов",
+    "date": "2002-08-07",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020807z",
+    "snapshot": "4ad65df0cf607f5b04cd17cd04744e6fea088ae4e6e5c6655202ad649e6ffcb7",
+    "images": [
+      {
+        "alt": "Южная часть Эвермита от Конских пастбищ до Дрелагары. Руит, Нимлит, Леутилспар, Силут (бухта Высадки) и Сумбрар",
+        "path": "/images/portal-master-portals-1.jpg",
+        "sha256": "3fa1bc7f2139738d1b3b8e946a564244b2c21d88861345c64d7f09c369e7d568"
+      },
+      {
+        "alt": "Блуждающий портал на берегу Озера Пара в Пограничных Королевствах, к востоку от рощи Нет",
+        "path": "/images/portal-master-portals-2.jpg",
+        "sha256": "9a15e1726798417db80dd1823482adbfce133667c212bacaf7f372cf3208fd5d"
+      },
+      {
+        "alt": "Мургом и озеро Яркой Звезды. На карте отмечены Порт-Гааст, Халаб и Зиндаланкх",
+        "path": "/images/portal-master-portals-3.jpg",
+        "sha256": "96d3b95dce055adfbef0ba938fcf4a62841224884f833ef681d4729a9f82de16"
+      },
+      {
+        "alt": "Эвермит и соседние острова Сумбрар и Белинтхольм. На севере Элион, Дальние луга, роща Кореллона, Ти’аталаэль и Талтемпла",
+        "path": "/images/portal-master-portals-4.jpg",
+        "sha256": "60651f6e8336b9e298aca07fa80656e36deb097b88bf2102695bb463efa7b4e9"
+      },
+      {
+        "alt": "Вельдорн к западу от Дурпара. В Вельдорне видны лес Аэрилпар и река Львиный Язык. На северо-востоке — Пояс Великана и край Пыльной пустыни. На побережье Золотой Воды отмечены Ассур, Ваэлан и Ормпе, южнее — горы Курна. © 2002 Wizards of the Coast, Inc.",
+        "path": "/images/portal-master-portals-5.jpg",
+        "sha256": "c78784005ff290d2a123e10fd0a75d0a993ed88eba65b512cc63d53964108c64"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/portal-master-portals.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portal-master-portals",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    },
+    "map111": "Уточнена подпись к карте Вельдорна. Добавлены шесть названий. После независимой проверки сверен Ормпе у правой кромки с [описанием городов Дурпара](https://www.realmshelps.net/faerun/estagund/cities.shtml), залив и горы с [описанием Сияющих земель](https://www.realmshelps.net/faerun/estagund/index.shtml). Края названий пустыни, залива и гор обрезаны."
+  },
+  "PG-021": {
+    "title": "Опасные врата. Порталы во времени",
+    "date": "2003-04-02",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030402x",
+    "snapshot": "86859bc9a994894e661e258e88879c78d53b3a90992aaf96871ea019ab2a18c1",
+    "images": [
+      {
+        "alt": "Гребень морской волны",
+        "path": "/images/portals-in-time-2.jpg",
+        "sha256": "9eb56d49b6612ea02a03c1f04cd804ca6bca1333690b01ee079c87033ffbde7e"
+      },
+      {
+        "alt": "Турмиш. Портал к юго-западу от глубин Железного Клыка. Восточнее лежат Лощины Утренней Звезды, Алагон, Нонтал и Гильденглейд. По краям карты видны Седарспок, лес Галтмир, Ксорхун и горы Афрунн. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/portals-in-time-1.jpg",
+        "sha256": "610d874d8db42d156c900f3e94c1ec72289bb4760f568e26b72c05ab68b03c24"
+      },
+      {
+        "alt": "Волна, вздымающаяся над морем",
+        "path": "/images/portals-in-time-2.jpg",
+        "sha256": "9eb56d49b6612ea02a03c1f04cd804ca6bca1333690b01ee079c87033ffbde7e"
+      },
+      {
+        "alt": "Триэль на дороге из Субара в Скорнубел. Южнее течёт Чионтар. На юге карты отмечены Эльтурель, Бердуск и Ириэйбор. На западе видны Мост Боарескир, Когти Тролля, Поля Мёртвых и часть Леса Острых Зубов. Севернее Триэля лежат Лес Змиев и холмы Триэлта, на востоке — лес Ричинг и Дальние холмы. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/portals-in-time-3.jpg",
+        "sha256": "f5af14c226815aaaa312f93da58b19df14be04b254b46f31da46382d3e5dea2c"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/portals-in-time.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-in-time",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    },
+    "map111": "Уточнена подпись к карте Триэля, восстановлены названия на ней. По замечанию редактора Бердуск указан на юге карты без привязки к берегу реки. Дважды проверены положения рисунка волны."
+  },
+  "PG-024": {
+    "title": "Опасные врата. Порталы письменного слова",
+    "date": "2003-07-09",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030709x",
+    "snapshot": "4bab9b81fcd554f16a736ae4d133c46d65bbba6e4e14b9f92346aad5dc848470",
+    "images": [
+      {
+        "alt": "Фрагменты карт с местами расположения порталов, в том числе в Шааре и Вотердипе",
+        "path": "/images/portals-of-the-written-word-6.jpg",
+        "sha256": "e03b3a0a5eab3351aa2fc8c78ce78f10a2bc9ff8b92b8d4e218d221ea5deb001"
+      },
+      {
+        "alt": "Портал в горах Великаньих Шпилей к югу от Длинной дороги, у Ролинсского леса. По краям карты видны Нарфелл, река и озеро Ледяное Кружево. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-written-word-1.jpg",
+        "sha256": "e63fb72c849dbb45b2e7a0b7a96b86132d9a2c94cfa32f157b96105a982ded83"
+      },
+      {
+        "alt": "Улица Кагарра. Рядом с прохожим видна нарядная каменная арка. Справа от неё стоит постамент.",
+        "path": "/images/portals-of-the-written-word-2.jpg",
+        "sha256": "f904e26dc838f85a26842ecc47c7b45995a83d74ecd5ed855c968a67c9879306"
+      },
+      {
+        "alt": "Портал в Шааре, к юго-востоку от Сумрачного леса и к северо-западу от Леспера и озера Леспен. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-written-word-3.jpg",
+        "sha256": "45bab7c6c09e122c2dbef1cd3adfef3a726427b4fabfea5fac9e1ea68230480b"
+      },
+      {
+        "alt": "Пять Великих рун. На светлых камнях слева направо видны перечёркнутый четырёхугольник, три стойки под перекладиной, разветвлённый знак с ножкой, стержень с двумя перекладинами и стержень с двумя косыми чертами.",
+        "path": "/images/portals-of-the-written-word-4.jpg",
+        "sha256": "2d583de5ea14648a1ca31f769dd9399fe6de1a0b0156a3bccd6e6fe27c050a44"
+      },
+      {
+        "alt": "Дерево с обнажёнными корнями",
+        "path": "/images/portals-of-the-written-word-7.jpg",
+        "sha256": "a0c27ef7014f0ce63cbfa988e9583b989f0b24c098de2036aae7c495096ce09b"
+      },
+      {
+        "alt": "Вотердип на Побережье Мечей близ устья Дессарина. На карте также видны Горы Мечей, Криптгарденский лес, Красная Лиственница и лес Ардип. У правого края треугольником отмечены Золотые Поля. © 2003 Wizards of the Coast, Inc.",
+        "path": "/images/portals-of-the-written-word-5.jpg",
+        "sha256": "2eda2c3fca6c4888cdb974255998cfbdbcebcf8f9d72477608dbfccf959d41e9"
+      }
+    ],
+    "links": [
+      "/posts/forgotten-realms/portals-of-anauroch"
+    ],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/portals-of-the-written-word.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-of-the-written-word",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  },
+  "PG-025": {
+    "title": "Опасные врата. Порталы под властью Чёрной Перчатки",
+    "date": "2003-08-06",
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030806x",
+    "snapshot": "9f9b51f9c6c2ac89fd696232bfe669bcac16653ebb589595ccbdc8fb754e06d8",
+    "images": [
+      {
+        "alt": "Воин в закрытом шлеме с огненным клинком",
+        "path": "/images/portals-under-the-black-gauntlet-3.jpg",
+        "sha256": "1fe78f0f3351c3878d71817fd723acb56a4b6c848367a9311433b17a78069a6a"
+      },
+      {
+        "alt": "Озеро Пара. На северном берегу с запада на восток стоят Минтар, Сэлмур и Анхапур. К югу от озера лежат Пограничные Королевства.",
+        "path": "/images/portals-under-the-black-gauntlet-1.jpg",
+        "sha256": "9bfe00d641e08017ebf33c2a0c8452089fe732ffaa721af3c74f21e2d354055c"
+      },
+      {
+        "alt": "Марилит с оружием в шести руках",
+        "path": "/images/portals-under-the-black-gauntlet-4.jpg",
+        "sha256": "9d9ec4f510fab6f11d0596fd3c149c81bfc1ae6dee2a9f47ddc6f2f8e22942bd"
+      },
+      {
+        "alt": "Храм Бейна в Кзелтере. Слева вверху первый этаж, справа второй, внизу темница. Показаны помещения с 1 по 13 и лестницы между этажами.",
+        "path": "/images/portals-under-the-black-gauntlet-2.jpg",
+        "sha256": "fc52bff20cff3fc7382fa1b2eb45132700cf1cb0070d52121a51200a2b4f0a49"
+      },
+      {
+        "alt": "Ужасающий доспех с пылающим мечом",
+        "path": "/images/portals-under-the-black-gauntlet-5.jpg",
+        "sha256": "a3c499e8fbed8a93ab2ec9dbd25841e4ddd2a52feff4d9c6dad096554eaabd3c"
+      }
+    ],
+    "links": [],
+    "checks": {
+      "ok": true,
+      "article": "src/content/posts/forgotten-realms/portals-under-the-black-gauntlet.mdx",
+      "changedFiles": [],
+      "internalLinksReplaced": 0,
+      "updatedBacklinks": [],
+      "addedExternalUrls": 0,
+      "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portals-under-the-black-gauntlet",
+      "warnings": [],
+      "errors": [],
+      "terminology": {
+        "sourceChecked": true,
+        "diagnostics": []
+      },
+      "mode": "check"
+    }
+  }
+}

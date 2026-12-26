@@ -1,0 +1,87 @@
+{
+  "enNumbers": [
+    "500",
+    "8"
+  ],
+  "ruNumbers": [
+    "2001",
+    "500",
+    "8"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/moonsea_lg.jpg",
+      "width": "235",
+      "height": "163",
+      "alt": "Click to Enlarge",
+      "before": "Major Geographical Features",
+      "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+      "sha256": "9c9c4ec63d661232feecc79c323b21ab64eb9fbe9b6901c5fb2566da4eb3161b",
+      "source": "Nijineko RT",
+      "preview": {
+        "original": "http://www.wizards.com/dnd/images/moonsea_med.jpg",
+        "width": "235",
+        "height": "163",
+        "alt": "Click to Enlarge",
+        "before": "Major Geographical Features",
+        "after": "Rand Sharpsword, collector of bits of travel and geographical informat",
+        "sha256": "0f4c4733c73f9228e77bf2e2e4e98c2387860682eecd5f9ae14a036e623e421e",
+        "source": "WAF"
+      },
+      "file": "originals/wizards-forgotten-realms/RT/More Moonsea.jpg",
+      "bytes": 75775,
+      "path": "/images/more-moonsea-1.jpg",
+      "label": "Лунное море от Зентильской твердыни до Мулмастера. Нажмите, чтобы открыть карту в полном размере.",
+      "actual": [
+        547,
+        369
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/dnd/images/moonsea_lg.jpg"
+  ],
+  "links": [
+    "/images/more-moonsea-1.jpg",
+    "/images/more-moonsea-1.jpg"
+  ],
+  "sections": [
+    "Rand's Travelogue",
+    "More Moonsea!",
+    "Forgotten Realms",
+    "Major Geographical Features",
+    "River Duathamper:",
+    "River Stojanow:",
+    "Important Sites",
+    "Elmwood (Village, 500):",
+    "The Temple in the Sky:",
+    "Plots and Rumors",
+    "Dwarves Delving:",
+    "Terrible with Customers:"
+  ],
+  "rubrics": [
+    "Река Дуатампер.",
+    "Река Стоянов.",
+    "Элмвуд (деревня, 500 жителей).",
+    "Храм в небесах.",
+    "Дварфы снова берутся за кирки?",
+    "Гроза покупателей."
+  ],
+  "imageLinks": [
+    [
+      "http://www.wizards.com/dnd/images/moonsea_lg.jpg",
+      "/images/more-moonsea-1.jpg",
+      2
+    ]
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "fromText": [
+    "500",
+    "8"
+  ],
+  "quantities": {
+    "Village, 500": "деревня, 500 жителей",
+    "Ftr8": "воин 8-го уровня",
+    "a pair of stone golems": "пару каменных големов"
+  }
+}

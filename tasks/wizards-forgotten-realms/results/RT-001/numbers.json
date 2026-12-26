@@ -1,0 +1,82 @@
+{
+  "enNumbers": [
+    "70"
+  ],
+  "ruNumbers": [
+    "70"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/thug_med.jpg",
+      "width": "184",
+      "height": "228",
+      "alt": null,
+      "before": "(This report prepared by Rand Sharpsword, caravan leader and anticarav",
+      "after": "Being a Short Guide to Enemy Caravans in Darkhold Sector, with Emphasi",
+      "sha256": "06efb5e95714ad79a55335fba900e72515c62ec8c9caac1f38de6b35f274bf5e",
+      "source": "WAF",
+      "bytes": 17684,
+      "path": "/images/caravans-of-the-western-heartlands-1.jpg",
+      "label": "Бородатый мужчина в доспехах притаился среди ветвей",
+      "actual": [
+        184,
+        228
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/FR_ART/Organizations/tn_Iron_Throne_jpg.jpg",
+      "width": "60",
+      "height": "120",
+      "alt": null,
+      "before": "Iron Throne: Our sometimes allies, but they control too much of the we",
+      "after": "Highmoon Trading Coster: The big target out of Waterdeep and Scornubel",
+      "sha256": "da7c2f198dfd3d45fb28a30008d84afeff732ea89c56e93accda16fad77dac74",
+      "source": "WAF",
+      "bytes": 2688,
+      "path": "/images/caravans-of-the-western-heartlands-2.jpg",
+      "label": "Знак Железного Трона — трон с мечом на спинке",
+      "actual": [
+        60,
+        120
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Rand's Travelogue",
+    "Caravans of the Western Heartlands",
+    "By Rand Sharpsword",
+    "Independents:",
+    "Dragoneye Dealing Coster:",
+    "Firehands Group:",
+    "Highmoon Trading Coster:",
+    "Iron Throne:",
+    "Merchant's League:",
+    "Red Shields:",
+    "Seven Suns:",
+    "Six Coffers Market Priakos:",
+    "Thousandheads Trading Coster:",
+    "Trail Lords:",
+    "Windriders Trading Coster:"
+  ],
+  "rubrics": [
+    "Независимые.",
+    "Торговое товарищество «Драконий Глаз».",
+    "Компания «Огненные Руки».",
+    "Торговое товарищество «Высокая Луна».",
+    "Железный Трон.",
+    "Купеческая лига.",
+    "Красные Щиты.",
+    "Семь Солнц.",
+    "Торговое приако «Шесть Сундуков».",
+    "Торговое товарищество «Тысяча Голов».",
+    "Владыки Троп.",
+    "Торговое товарищество «Всадники Ветра»."
+  ],
+  "journeys": [
+    "от Невервинтера до Амна",
+    "Вотердип → Скорнубел → Бердуск → Арабель → Эссембра → Хиллсфар",
+    "от одной до дюжины повозок"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "enNumbers": [
+    "05",
+    "10",
+    "2006",
+    "20",
+    "1",
+    "2",
+    "1",
+    "70"
+  ],
+  "ruNumbers": [
+    "10",
+    "2006",
+    "20",
+    "1",
+    "2",
+    "20",
+    "1",
+    "2",
+    "1",
+    "1",
+    "70"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0510bk_borderkingdoms_bedorn.jpg",
+      "width": "300",
+      "height": "176",
+      "alt": null,
+      "before": "Bedorn boasts all manner of wealthy, powerful, and eccentric citizens-",
+      "after": "A verdant coastal land of water-meadows, thickets, and treacherous bog",
+      "file": "originals/wizards-forgotten-realms/BK/fx0510bk_borderkingdo#3AA05.jpg",
+      "sha256": "ec4cd9e22d7fa97fb457fd4da43582d11727a13423a8081951a50489c7286d96",
+      "bytes": 19061,
+      "path": "/images/border-kingdoms-bedorn-1.jpg",
+      "label": "Бедорн на побережье к югу от Устья Скелптара. На севере отмечены Пёстрые Врата, на юге, у моря, — Опарл.",
+      "actual": [
+        300,
+        176
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Bedorn",
+    "Bedorn",
+    "The Current Populace",
+    "Settlements:",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Бедорн",
+    "Кто живёт здесь теперь",
+    "Об авторе"
+  ],
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/bedorn.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/bedorn.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:44:03.175Z",
+    "type": "text/html",
+    "size": 8238,
+    "sha256": "c1e2c1848ee77c8c4e030355158ccb60626393c90dfdcccb5aec281501bdbc86",
+    "comparison": [
+      {
+        "source": 3,
+        "mirror": 2,
+        "diff": []
+      },
+      {
+        "source": 4,
+        "mirror": 3,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 5,
+        "mirror": 4,
+        "diff": []
+      },
+      {
+        "source": 6,
+        "mirror": 5,
+        "diff": []
+      },
+      {
+        "source": 7,
+        "mirror": 6,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 8,
+        "mirror": 7,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 9,
+        "mirror": 8,
+        "diff": [
+          [
+            "a",
+            "â"
+          ]
+        ]
+      },
+      {
+        "source": 10,
+        "mirror": 9,
+        "diff": []
+      }
+    ]
+  },
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "wizardLevels": [
+    [
+      "Wiz",
+      "20"
+    ],
+    [
+      "Acm",
+      "1"
+    ],
+    [
+      "Epic",
+      "2"
+    ]
+  ],
+  "magic": {
+    "wands": 7,
+    "minimumTriggered": 1,
+    "held": false,
+    "trigger": [
+      "being",
+      "event",
+      "situation"
+    ],
+    "daggerBonus": 1,
+    "rangeFeet": 70,
+    "attunement": "blood-linked",
+    "aptitudeRequired": false
+  },
+  "caption": [
+    "Suldamma",
+    "Selpt",
+    "Scelptarmouth",
+    "Dapplegate",
+    "Gallard",
+    "Oparl",
+    "Bedorn"
+  ]
+}

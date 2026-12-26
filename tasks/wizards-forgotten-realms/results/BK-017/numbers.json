@@ -1,0 +1,155 @@
+{
+  "enNumbers": [
+    "07",
+    "12",
+    "2006",
+    "1332",
+    "1348",
+    "14",
+    "12",
+    "4",
+    "9",
+    "7",
+    "5",
+    "12",
+    "6",
+    "16"
+  ],
+  "ruNumbers": [
+    "12",
+    "2006",
+    "100",
+    "1332",
+    "1348",
+    "14",
+    "12",
+    "4",
+    "9",
+    "7",
+    "5",
+    "12",
+    "6",
+    "16"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/borderkingdoms_Dunbridges.jpg",
+      "width": null,
+      "height": null,
+      "alt": null,
+      "before": "As a result, Dunbradar spend a lot of time hauling overturned wagons o",
+      "after": "This picturesque, sleepy-looking village meets the eye as a chaotic ta",
+      "file": "originals/wizards-forgotten-realms/BK/borderkingdoms_Dunbridges.jpg",
+      "sha256": "e68ec436f63758e21fd44386e25034dc5114eaf26ce1c3d7e041446947050dd0",
+      "bytes": 45791,
+      "path": "/images/border-kingdoms-dunbridges-1.jpg",
+      "label": "Пограничные Королевства. Красным отмечены окрестности Данбриджеса. На врезке — Верхний Эммерок, Луга, Данбриджес и Урспрет к юго-западу от него.",
+      "actual": [
+        325,
+        229
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Dunbridges",
+    "Defenses",
+    "Governance",
+    "Mysteries",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Оборона",
+    "Управление деревней",
+    "Тайны",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "borderkingdoms_Dunbridges.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/borderkingdoms_Dunbridges.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "e68ec436f63758e21fd44386e25034dc5114eaf26ce1c3d7e041446947050dd0"
+  },
+  "caption": [
+    "Border Kingdoms",
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "Shaar",
+    "High Mukshar",
+    "High Emmerock",
+    "The Sward",
+    "Dunbridges",
+    "Urspreth",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles"
+  ],
+  "inset": {
+    "covered": [
+      "legend",
+      "scale",
+      "Shaar"
+    ],
+    "fragment": "High Mukshar",
+    "reference": "BK-001"
+  },
+  "headings": [
+    "Оборона",
+    "Управление деревней",
+    "Тайны",
+    "Об авторе"
+  ],
+  "people": [
+    "LN male gold dwarf Ftr14",
+    "CG female Tethyrian human Ftr12/Sor4",
+    "CN male Chondathan human Ftr9/Rog7/Streetfighter5 [CA]",
+    "LN female Calishite human Sor12",
+    "LN male human War6s",
+    "LG male Tethyrian human Ftr16"
+  ],
+  "musters": {
+    "companies": 3,
+    "minimum": 2,
+    "DR": [
+      1332,
+      1348
+    ],
+    "years": 80,
+    "kingdoms": 20,
+    "races": 12
+  },
+  "government": {
+    "seats": 11,
+    "speaker": 1,
+    "seasons": 3,
+    "consecutive": false,
+    "mounted": 12,
+    "militiaPerPatrol": 6
+  },
+  "emphasis": [
+    "By Ed Greenwood",
+    "eyepatch of shooting stars",
+    "ring of shooting stars",
+    "their",
+    "there",
+    "polymorphed",
+    "leave"
+  ]
+}

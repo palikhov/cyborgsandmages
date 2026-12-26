@@ -1,0 +1,128 @@
+{
+  "enNumbers": [
+    "4",
+    "500",
+    "500",
+    "3",
+    "650",
+    "3",
+    "800"
+  ],
+  "ruNumbers": [
+    "4",
+    "500",
+    "500",
+    "3",
+    "650",
+    "3",
+    "800",
+    "2001"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/uneast.jpg",
+      "width": "500",
+      "height": "441",
+      "alt": null,
+      "before": "",
+      "after": "",
+      "sha256": "4060a731c5e67428ad56dd390f998e718bb3dd2aa2575d45172555de71653462",
+      "source": "WAF",
+      "bytes": 150364,
+      "path": "/images/more-of-the-unapproachable-east-1.jpg",
+      "label": "Недоступный Восток от Импилтура до Рашемена. Теск лежит к югу от Великой Долины, Агларонд отделён от него горами Драконьей Челюсти. На востоке — Тэй.",
+      "actual": [
+        500,
+        441
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/catalog/product.asp?wtc11836"
+  ],
+  "links": [
+    "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+  ],
+  "sections": [
+    "Rand's Travelogue",
+    "More of the Unapproachable East!",
+    "Forgotten Realms",
+    "Aglarond Locations",
+    "More on Aglarond's Coast:",
+    "Glarandar (Large Town, 4,500):",
+    "The Great Dale Locations",
+    "Mauberg's Oak (Village, 500):",
+    "Impiltur Locations",
+    "Bluefang Water:",
+    "Rashemen Locations",
+    "Lake Tirulag:",
+    "Thesk Locations",
+    "Phent (Large Town, 3,650):",
+    "Two Stars (Large Town, 3,800):",
+    "More Rashemen Life and Society",
+    "Plots and Rumors",
+    "Simbul's Children:",
+    "A Bit of Prospecting:",
+    "A Diplomatic Mission:",
+    "Thay's Slaves:",
+    "Specialization and Projects:"
+  ],
+  "rubrics": [
+    "Ещё о побережье Агларонда.",
+    "Гларондар (крупный городок, 4 500 жителей).",
+    "Дуб Мауберга (деревня, 500 жителей).",
+    "Воды Синего Клыка.",
+    "Озеро Тирулаг.",
+    "Фент (крупный городок, 3 650 жителей).",
+    "Две Звезды (крупный городок, 3 800 жителей).",
+    "Дети Симбул.",
+    "Немного разведки.",
+    "Дипломатическая миссия.",
+    "Рабы Тэя.",
+    "Специализация и проекты."
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "demo": {
+    "Glarandar (Large Town, 4,500)": "Гларондар (крупный городок, 4 500 жителей)",
+    "Mauberg's Oak (Village, 500)": "Дуб Мауберга (деревня, 500 жителей)",
+    "Phent (Large Town, 3,650)": "Фент (крупный городок, 3 650 жителей)",
+    "Two Stars (Large Town, 3,800)": "Две Звезды (крупный городок, 3 800 жителей)"
+  },
+  "values": {
+    "a few hundred halflings": "несколько сотен полуросликов",
+    "Half of the nation's army": "половина армии",
+    "a quarter of the Horde": "четверть Орды",
+    "four to one": "четырёхкратное численное превосходство противника",
+    "in Mulptan and Shevel": "в Мулптане и Шевеле"
+  },
+  "catalogProof": {
+    "path": "../PG-029/parts.json",
+    "target": "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+    "key": "www.wizards.com/catalog/product.asp?wtc11836"
+  },
+  "east": {
+    "url": "https://dungeonsanddragons.ru/wp-content/uploads/2013/11/Unapproachable-East_.pdf",
+    "final": "https://dungeonsanddragons.ru/wp-content/uploads/2013/11/Unapproachable-East_.pdf",
+    "status": 200,
+    "time": "2026-12-26T03:12:03.223Z",
+    "type": "application/pdf",
+    "size": 1223543,
+    "sha256": "007e29d893a235d5404424d821b2036bcb0d2142b53c5ef99bc352cd2f422906",
+    "pages": 185,
+    "verified": {
+      "Гларондар": 102,
+      "Галеб дуры": 102,
+      "Танната": 102,
+      "Дуб Мауберга": 119,
+      "Тирулаг": 130,
+      "Мулптан": 138,
+      "Шевел": 138,
+      "Две Звезды": 167,
+      "Фент": 167,
+      "Таммар": 167,
+      "Эшенвуд": 130,
+      "Эскалант": 104,
+      "Ашаната": 46
+    }
+  }
+}

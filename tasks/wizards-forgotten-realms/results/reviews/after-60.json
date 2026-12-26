@@ -1,0 +1,869 @@
+{
+  "items": [
+    {
+      "id": "RT-002",
+      "title": "Путевые заметки Ранда. Караваны и торговые компании Сембии",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905b",
+      "listed": "2001-09-05",
+      "date": "2026-12-26T04:12:50+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 77,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: Caravans and Trading Companies in Sembia",
+      "printId": "fr/fx20010905b",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905b\">Caravans and Trading Companies in Sembia</a> (2001-09-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905b\">Rand’s Travelogue: Caravans and Trading Companies in Sembia</a> (2001-09-05)</li>"
+      ],
+      "sourceHash": "9e2ff07e15096bf171b1bbec562eea380ad24830b98aa0112b79f29e9ac47466",
+      "htmlHash": "4b20ca24920db6ebc733084af1696143d0b55b74b84f786edfe5289915ba4f58",
+      "numbers": [],
+      "rubrics": [
+        "Компания «Огненные Руки».",
+        "Железный Трон.",
+        "Торговое приако «Шесть Сундуков».",
+        "Торговое товарищество «Семь Солнц».",
+        "Не спускает глаз.",
+        "Груз с душком.",
+        "Слухи множатся."
+      ],
+      "files": [
+        {
+          "path": "/images/caravans-and-trading-companies-in-sembia-1.jpg",
+          "sha256": "ccc9a9e658a0d45a13f696f0b8d67aba2ad1b11afaa88d118004384f294957cf",
+          "size": [
+            280,
+            237
+          ],
+          "original": "http://www.wizards.com/dnd/images/sembia_med.jpg",
+          "alt": "Дороги Сембии от Даэрлуна до Ордулина и Яунна, порты и юг Долин"
+        }
+      ],
+      "imageLinks": [],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/caravans-and-trading-companies-in-sembia.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/caravans-and-trading-companies-in-sembia",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-003",
+      "title": "Путевые заметки Ранда. Ещё о Лунном море!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010912a",
+      "listed": "2001-09-12",
+      "date": "2026-12-26T04:20:16+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 104,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More Moonsea!",
+      "printId": "fr/fx20010912a",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010912a\">More Moonsea!</a> (2001-09-12)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010912a\">Rand’s Travelogue: More Moonsea!</a> (2001-09-12)</li>"
+      ],
+      "sourceHash": "38b535382fe6dd8a698b82880f86acc60ac487a2e658b1c6a3f49aeb0b19096f",
+      "htmlHash": "a9ca7e682ab8b1a776952b66d29b8275a398a75d705ccff60ca64acdbe8a4837",
+      "numbers": [
+        "500",
+        "8"
+      ],
+      "rubrics": [
+        "Река Дуатампер.",
+        "Река Стоянов.",
+        "Элмвуд (деревня, 500 жителей).",
+        "Храм в небесах.",
+        "Дварфы снова берутся за кирки?",
+        "Гроза покупателей."
+      ],
+      "files": [
+        {
+          "path": "/images/more-moonsea-1.jpg",
+          "sha256": "9c9c4ec63d661232feecc79c323b21ab64eb9fbe9b6901c5fb2566da4eb3161b",
+          "size": [
+            547,
+            369
+          ],
+          "original": "http://www.wizards.com/dnd/images/moonsea_lg.jpg",
+          "alt": "Лунное море от Зентильской твердыни до Мулмастера. Нажмите, чтобы открыть карту в полном размере."
+        }
+      ],
+      "imageLinks": [
+        "/images/more-moonsea-1.jpg",
+        "/images/more-moonsea-1.jpg"
+      ],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-moonsea.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-moonsea",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-004",
+      "title": "Путевые заметки Ранда. Ещё о Долинах!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a",
+      "listed": "2001-09-17",
+      "date": "2026-12-26T04:28:57+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 123,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More Dalelands!",
+      "printId": "fr/fx20011017a",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a\">More Dalelands!</a> (2001-09-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017a\">Rand’s Travelogue: More Dalelands!</a> (2001-10-17)</li>"
+      ],
+      "sourceHash": "b04edef65dc2ea48a34de0ff307262624787236fb6c87bc5cc2134b9ab40d039",
+      "htmlHash": "8ce8682385dd723e32661d82be2da790ec22cac4b81f445cbf9b9b360ff05407",
+      "numbers": [
+        "350",
+        "1",
+        "400"
+      ],
+      "rubrics": [
+        "Холм Восхода Луны (посёлок, 350 жителей).",
+        "Храм Звёздного Взора.",
+        "Охотничий холм.",
+        "«Звездопад».",
+        "Скарсдип (малый город, 1 400 жителей).",
+        "Больше чем честь.",
+        "Игры всерьёз."
+      ],
+      "files": [
+        {
+          "path": "/images/more-dalelands-1.jpg",
+          "sha256": "8d261f313db1bbcbfa015a97b01f3d23829805b46c76ed598c96a791e5a2b7e8",
+          "size": [
+            710,
+            495
+          ],
+          "original": "http://www.wizards.com/dnd/images/dalelands_rand_med.jpg",
+          "alt": "Долины. Возле Хаймуна отмечены Холм Восхода Луны, Охотничий холм и храм Звёздного Взора. На востоке у реки Ашабы — Скарсдип."
+        }
+      ],
+      "imageLinks": [
+        "/images/more-dalelands-1.jpg",
+        "/images/more-dalelands-1.jpg"
+      ],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-dalelands.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-dalelands",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-005",
+      "title": "Путевые заметки Ранда. Ещё об Озере Пара и Побережье Дракона!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt",
+      "listed": "2001-11-14",
+      "date": "2026-12-26T04:37:32+02:00",
+      "images": 2,
+      "internal": [],
+      "external": [],
+      "terms": 101,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More Lake of Steam and Dragon Coast!",
+      "printId": "fr/fx20011114rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt\">More Lake of Steam and Dragon Coast!</a> (2001-11-14)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011114rt\">Rand’s Travelogue: More Lake of Steam and Dragon Coast!</a> (2001-11-14)</li>"
+      ],
+      "sourceHash": "264df9aac2ae2ed017806fb89eba9bb8d088734b5e755a884da12f2f29f64e8d",
+      "htmlHash": "93a99e5bd75b79df8ba6b706a6a9e7edb90712d9d6352f10c9724a5a0d55833f",
+      "numbers": [
+        "2",
+        "000",
+        "1",
+        "4",
+        "13",
+        "1",
+        "23",
+        "000",
+        "25",
+        "000",
+        "11",
+        "300"
+      ],
+      "rubrics": [
+        "Приапурл (малый город, 2 000 жителей).",
+        "Анхвуд.",
+        "Роща Нет.",
+        "Ешпек (большой город, 23 000 жителей).",
+        "Тулмон (мегаполис, 25 000 жителей).",
+        "Чародеи, берегитесь!",
+        "Испытания в дубраве."
+      ],
+      "files": [
+        {
+          "path": "/images/more-lake-of-steam-and-dragon-coast-1.jpg",
+          "sha256": "f68dbec673e5c7d081e74c2b49c7a3f62769d2ed6e88fff5a7021fb2fe3674a7",
+          "size": [
+            280,
+            140
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_dragoncoast.jpg",
+          "alt": "Приапурл на Купеческой дороге к западу от Элверсульта. На севере виден Проскур, на берегу Драконьего озера — Илипур и Прос. У правого края начинается подпись Тезира."
+        },
+        {
+          "path": "/images/more-lake-of-steam-and-dragon-coast-2.jpg",
+          "sha256": "251793ab6b1f7a3e4b6df8f762fd67ad4011733bd0d4b04902765bbfe881d60d",
+          "size": [
+            280,
+            177
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_lakesteam.jpg",
+          "alt": "На северном берегу Озера Пара стоят Минтар, Сэлмур и Анхапур. На южном — Ешпек и Тулмон. К востоку от них лежат роща Нет и Пограничные Королевства."
+        }
+      ],
+      "imageLinks": [],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-lake-of-steam-and-dragon-coast.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-lake-of-steam-and-dragon-coast",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-006",
+      "title": "Путевые заметки Ранда. Ещё о Высоком Лесе, Диком Фронтире и Серебряных Пределах!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt",
+      "listed": "2001-12-19",
+      "date": "2026-12-26T04:45:20+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 100,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More High Forest, Savage Frontier, and Silver Marches!",
+      "printId": "fr/fx20011219rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt\">More High Forest, Savage Frontier, and Silver Marches!</a> (2001-12-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011219rt\">Rand’s Travelogue: More High Forest, Savage Frontier, and Silver Marches!</a> (2001-12-19)</li>"
+      ],
+      "sourceHash": "b73cb2dc4ec2f224b96a895a63501563ebc2b12c96fdd1a75ef478a2d9d65d49",
+      "htmlHash": "d5910e2ae571c959714c69a9d31b5668981459245ab0acf6b2015e0ba7f3d281",
+      "numbers": [
+        "950",
+        "530",
+        "500",
+        "30",
+        "134"
+      ],
+      "rubrics": [
+        "Лурквуд.",
+        "Лонгсэддл (малый город, 950 жителей).",
+        "Мёртвые Снега (деревня, 530 жителей).",
+        "«Скажите, кого нам ненавидеть».",
+        "Последние вести из Сильверимуна.",
+        "Салки в лесу."
+      ],
+      "files": [
+        {
+          "path": "/images/more-high-forest-savage-frontier-and-silver-marches-1.jpg",
+          "sha256": "d48f13a56a1b0dafe6efb2aff487ea45ffa3c128de0aa2e5dfc9c2d001f07baa",
+          "size": [
+            400,
+            330
+          ],
+          "original": "http://www.wizards.com/dnd/images/HFsmSF.jpg",
+          "alt": "Дикий Фронтир, Серебряные Пределы и Высокий Лес. Между Лурквудом и Высоким Лесом лежат Вечные топи. К северу от Сильверимуна — Лунный Лес."
+        }
+      ],
+      "imageLinks": [],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-high-forest-savage-frontier-and-silver-marches.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-high-forest-savage-frontier-and-silver-marches",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-007",
+      "title": "Путевые заметки Ранда. Ещё о Древних империях и Сембии!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt",
+      "listed": "2002-01-16",
+      "date": "2026-12-26T04:56:52+02:00",
+      "images": 3,
+      "internal": [],
+      "external": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "terms": 98,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More Old Empires and Sembia!",
+      "printId": "fr/fx20020116rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt\">More Old Empires and Sembia!</a> (2002-01-16)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020116rt\">Rand’s Travelogue: More Old Empires and Sembia!</a> (2002-01-16)</li>"
+      ],
+      "sourceHash": "18fa999d43b0c2b568808d874bf200d4c31c2ece67f5541b39ee7595434a3c53",
+      "htmlHash": "859629539ef73ad1ba73b98fe714aadcb66a9204a0394bb93a13abf943d3620e",
+      "numbers": [
+        "35",
+        "000",
+        "14",
+        "3",
+        "14"
+      ],
+      "rubrics": [
+        "Мордулкин (мегаполис, 35 000 жителей).",
+        "Азулдут.",
+        "Пояс Великана.",
+        "Ордулинские «Личинки гнили».",
+        "Тёмные ритуалы.",
+        "Зло расползается.",
+        "Серебряный Ворон.",
+        "Отмеченные звездой."
+      ],
+      "files": [
+        {
+          "path": "/images/more-old-empires-and-sembia-1.jpg",
+          "sha256": "a22fc69a8267e7ee5e005fd441eef460c73dc6c7d33f15870260e5fcd4379b90",
+          "size": [
+            257,
+            251
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_chessenta1_a.jpg",
+          "alt": "Чессентский залив. Дорога вдоль берега соединяет Мордулкин и Лутчек."
+        },
+        {
+          "path": "/images/more-old-empires-and-sembia-2.jpg",
+          "sha256": "637ac9579c3fd6263aff3611a4caf8038212727dee75f70ff9b12fe632379a2a",
+          "size": [
+            416,
+            250
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_mulhorand1_a.jpg",
+          "alt": "Мулхоранд и земли к югу от него. На западе — озеро Азулдут, на востоке — Пояс Великана."
+        },
+        {
+          "path": "/images/more-old-empires-and-sembia-3.jpg",
+          "sha256": "0e91ccc93bb6f6240044a5bd5b0dc5b5130e39b18df99432a3e41144b1a02795",
+          "size": [
+            317,
+            187
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_sembia1_a.jpg",
+          "alt": "Сембия. От Ордулина дороги ведут на восток в Яунн и на юг в Селгаунт."
+        }
+      ],
+      "imageLinks": [
+        "/images/more-old-empires-and-sembia-1.jpg",
+        "/images/more-old-empires-and-sembia-2.jpg",
+        "/images/more-old-empires-and-sembia-3.jpg"
+      ],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-old-empires-and-sembia.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-old-empires-and-sembia",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-008",
+      "title": "Путевые заметки Ранда. Ещё о Сияющем Юге!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt",
+      "listed": "2002-02-13",
+      "date": "2026-12-26T05:06:30+02:00",
+      "images": 3,
+      "internal": [],
+      "external": [],
+      "terms": 85,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More of the Shining South!",
+      "printId": "fr/fx20020213rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt\">More of the Shining South!</a> (2002-02-13)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020213rt\">Rand’s Travelogue: More of the Shining South!</a> (2002-02-13)</li>"
+      ],
+      "sourceHash": "d3c9bb6a071adc35595359b57f47da400cedc15c0f0c660b29a102d8ebb2fe26",
+      "htmlHash": "d2472ec66a35fcc7f6b15f7ff70a71b87f9589e44de8a0547b5548d6f0c25373",
+      "numbers": [
+        "26",
+        "000",
+        "5",
+        "500",
+        "1386",
+        "1386",
+        "939"
+      ],
+      "rubrics": [
+        "Сверкающие Копи (мегаполис, 26 000 жителей).",
+        "Озеро Маэру.",
+        "Шоун (небольшой город, 5 500 жителей).",
+        "Кулак хинов.",
+        "Правящая партия.",
+        "Последователи Тиморы.",
+        "Дети Йондаллы."
+      ],
+      "files": [
+        {
+          "path": "/images/more-of-the-shining-south-3.jpg",
+          "sha256": "5562aabd80c912cf20b52922b7bf8388d5b84856e7484638f465633706ca72e5",
+          "size": [
+            277,
+            285
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_glitter_med.jpg",
+          "alt": "Великий Разлом. На дне лежит озеро Разлома, а у юго-западного края проходит дорога из Кхолтара в Земное Сердце."
+        },
+        {
+          "path": "/images/more-of-the-shining-south-1.jpg",
+          "sha256": "ba6ba87565a4857b0b6a3e615efc174a5a69e3f14047c815ec12a21d02f975c4",
+          "size": [
+            135,
+            209
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_maeru_0202.jpg",
+          "alt": "Озеро Маэру и окрестные реки в Халруаа. © 2001 Wizards of the Coast, Inc."
+        },
+        {
+          "path": "/images/more-of-the-shining-south-2.jpg",
+          "sha256": "fd580393d2af968ddc4155fec0678a6fa0440ac76484554142151fe7bcafd2e0",
+          "size": [
+            435,
+            439
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_luiren_0202.jpg",
+          "alt": "Луирен. Дороги вдоль залива Луиренская Прядь соединяют Шоун, Белуир, Четел и Креналир."
+        }
+      ],
+      "imageLinks": [
+        "/images/more-of-the-shining-south-3.jpg"
+      ],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-of-the-shining-south.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-of-the-shining-south",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-009",
+      "title": "Путевые заметки Ранда. Ещё о Недоступном Востоке!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt",
+      "listed": "2002-03-13",
+      "date": "2026-12-26T05:16:43+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [
+        "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836"
+      ],
+      "terms": 153,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More of the Unapproachable East!",
+      "printId": "fr/fx20020313rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt\">More of the Unapproachable East!</a> (2002-03-13)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt\">Rand’s Travelogue: More of the Unapproachable East!</a> (2002-03-13)</li>"
+      ],
+      "sourceHash": "4bd88ec35c3ee8d5c1f4e2b1c04223d13a7b12a402b09b83acddbc14c1f77229",
+      "htmlHash": "594e8bf410fd16aa97bd90e9f68d45caf9e4cfbdab1a3b4b9e23636fe85eafce",
+      "numbers": [
+        "4",
+        "500",
+        "500",
+        "3",
+        "650",
+        "3",
+        "800"
+      ],
+      "rubrics": [
+        "Ещё о побережье Агларонда.",
+        "Гларондар (крупный городок, 4 500 жителей).",
+        "Дуб Мауберга (деревня, 500 жителей).",
+        "Воды Синего Клыка.",
+        "Озеро Тирулаг.",
+        "Фент (крупный городок, 3 650 жителей).",
+        "Две Звезды (крупный городок, 3 800 жителей).",
+        "Дети Симбул.",
+        "Немного разведки.",
+        "Дипломатическая миссия.",
+        "Рабы Тэя.",
+        "Специализация и проекты."
+      ],
+      "files": [
+        {
+          "path": "/images/more-of-the-unapproachable-east-1.jpg",
+          "sha256": "4060a731c5e67428ad56dd390f998e718bb3dd2aa2575d45172555de71653462",
+          "size": [
+            500,
+            441
+          ],
+          "original": "http://www.wizards.com/dnd/images/uneast.jpg",
+          "alt": "Недоступный Восток от Импилтура до Рашемена. Теск лежит к югу от Великой Долины, Агларонд отделён от него горами Драконьей Челюсти. На востоке — Тэй."
+        }
+      ],
+      "imageLinks": [],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-of-the-unapproachable-east.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-of-the-unapproachable-east",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-010",
+      "title": "Путевые заметки Ранда. Ещё о Подземье и Просторе!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt",
+      "listed": "2002-04-10",
+      "date": "2026-12-26T05:25:00+02:00",
+      "images": 1,
+      "internal": [],
+      "external": [],
+      "terms": 117,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More of the Underdark and the Vast!",
+      "printId": "fr/fx20020410rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt\">More of the Underdark and the Vast!</a> (2002-04-10)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020410rt\">Rand’s Travelogue: More of the Underdark and the Vast!</a> (2002-04-10)</li>"
+      ],
+      "sourceHash": "e80565cdaa0ba1564a7820e3c6763cd33b58338a55f088e9038b48928014f1bd",
+      "htmlHash": "fd98e3f5fbd5c19ac6ffde2299a98c7bb8d42d1a8337667bf5a00600ec9ea185",
+      "numbers": [
+        "6",
+        "000",
+        "722",
+        "523",
+        "1370"
+      ],
+      "rubrics": [
+        "Занхорилох (небольшой город, 6 000 жителей).",
+        "Путешествия по Подземью.",
+        "Прокампур.",
+        "Река Веспер.",
+        "Падение Торма.",
+        "Горы Троллей.",
+        "Цурлагол.",
+        "Великаны Кэрнхейма.",
+        "Повелитель Драконов."
+      ],
+      "files": [
+        {
+          "path": "/images/more-of-the-underdark-and-the-vast-1.jpg",
+          "sha256": "fcfcb4449439c5a345ddc39307d57661623d26ebe1fbf1c60366329eed7798fe",
+          "size": [
+            454,
+            377
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_vast.jpg",
+          "alt": "Простор между Эртспёрскими горами и Драконьим Пределом. На южном побережье, у Серого Леса, стоят Прокампур и Цурлагол."
+        }
+      ],
+      "imageLinks": [],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-of-the-underdark-and-the-vast.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-of-the-underdark-and-the-vast",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    },
+    {
+      "id": "RT-011",
+      "title": "Путевые заметки Ранда. Ещё о Вилхонском Пределе!",
+      "source": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt",
+      "listed": "2002-05-08",
+      "date": "2026-12-26T05:38:41+02:00",
+      "images": 2,
+      "internal": [],
+      "external": [],
+      "terms": 149,
+      "author": "Rand Sharpsword",
+      "original": "Rand's Travelogue: More of the Vilhon Reach!",
+      "printId": "fr/fx20020508rt",
+      "dates": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt\">More of the Vilhon Reach!</a> (2002-05-08)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020508rt\">Rand’s Travelogue: More of the Vilhon Reach!</a> (2002-05-08)</li>"
+      ],
+      "sourceHash": "8d7faf54ca30b7be9db0386a0734a6d1a2a7dfeb6ab12da1b6d580dcabc1cf5f",
+      "htmlHash": "0b47884ace03675eaa0f42214fc52f9de651d2b789912c17c37e9d6a0fdb063a",
+      "numbers": [
+        "6",
+        "1368",
+        "14",
+        "10",
+        "000"
+      ],
+      "rubrics": [
+        "Хребет Глубинного Крыла.",
+        "Хлондет.",
+        "Нимпет.",
+        "Сырая река.",
+        "Элбулдер.",
+        "Алагон.",
+        "Гильденглейд.",
+        "Лощины Утренней Звезды.",
+        "Орбрех.",
+        "Ксорхун (небольшой город, 10 000 жителей).",
+        "Беглые разбойники.",
+        "Ночная добыча.",
+        "Сюрприз к ужину.",
+        "Правитель Чондата.",
+        "Угроза Сеспечу."
+      ],
+      "files": [
+        {
+          "path": "/images/more-of-the-vilhon-reach-1.jpg",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "size": [
+            88,
+            88
+          ],
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "alt": "Чёрно-белый портрет хмурого мужчины с остроконечной бородкой."
+        },
+        {
+          "path": "/images/more-of-the-vilhon-reach-2.jpg",
+          "sha256": "b001181e334a721a30a7bb85b2e3588368a01d9373c559f798dc4bb334955eb2",
+          "size": [
+            500,
+            483
+          ],
+          "original": "http://www.wizards.com/dnd/images/rt_may_vilhon.jpg",
+          "alt": "Вилхонский Предел. У подножия гор Орсраун стоит Хлондет. К северу от залива лежит Турмиш, к югу — Чондат и Сеспеч."
+        }
+      ],
+      "imageLinks": [],
+      "test": {
+        "ok": true,
+        "article": "src/content/posts/forgotten-realms/more-of-the-vilhon-reach.mdx",
+        "changedFiles": [],
+        "internalLinksReplaced": 0,
+        "updatedBacklinks": [],
+        "addedExternalUrls": 0,
+        "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/more-of-the-vilhon-reach",
+        "warnings": [],
+        "errors": [],
+        "terminology": {
+          "sourceChecked": true,
+          "diagnostics": []
+        },
+        "mode": "check"
+      }
+    }
+  ],
+  "totals": {
+    "new": 0,
+    "images": 16,
+    "links": 0,
+    "outside": 2,
+    "cover": 0,
+    "terms": 1107,
+    "imageLinks": 8,
+    "numerals": 51,
+    "rubrics": 84,
+    "externalTargets": 1
+  },
+  "otherReferences": [
+    "src/content/posts/articles/adventurers-league-epics.mdx",
+    "src/content/posts/forgotten-realms/daggerdale-lordless-country-today.mdx",
+    "src/content/posts/forgotten-realms/clergy-of-myrkul.mdx",
+    "src/content/posts/forgotten-realms/ed-greenwood-hunting-for-hoards-in-the-city-of-swords.mdx",
+    "src/content/posts/forgotten-realms/mulmaster.mdx",
+    "src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx",
+    "src/content/posts/forgotten-realms/flan.mdx",
+    "src/content/posts/forgotten-realms/hillsfar.mdx",
+    "src/content/posts/forgotten-realms/lost-lore-of-the-realms-34.mdx"
+  ],
+  "crossReferences": {
+    "RU-001": [
+      "guild"
+    ],
+    "RU-014": [
+      "trade routes"
+    ],
+    "RU-015": [
+      "sapphires"
+    ],
+    "RU-016": [
+      "king"
+    ],
+    "RU-018": [
+      "king"
+    ],
+    "RU-028": [
+      "sapphires"
+    ],
+    "PG-002": [
+      "Dediana",
+      "Quwen"
+    ],
+    "PG-003": [
+      "trade routes",
+      "trading companies",
+      "black market"
+    ],
+    "PG-004": [
+      "the Enclave",
+      "king",
+      "Mauberg"
+    ],
+    "PG-005": [
+      "Click to Enlarge",
+      "yards"
+    ],
+    "PG-007": [
+      "iron",
+      "king"
+    ],
+    "PG-008": [
+      "magic"
+    ],
+    "PG-009": [
+      "guild"
+    ],
+    "PG-010": [
+      "iron",
+      "trade routes",
+      "Glarandar"
+    ],
+    "PG-012": [
+      "magical energy"
+    ],
+    "PG-013": [
+      "king"
+    ],
+    "PG-015": [
+      "wolves",
+      "sapphires",
+      "yards"
+    ],
+    "PG-019": [
+      "wolves",
+      "Bloodstone Pass"
+    ],
+    "PG-022": [
+      "yards"
+    ],
+    "PG-025": [
+      "guild"
+    ],
+    "PG-027": [
+      "wolves",
+      "trackers"
+    ],
+    "PG-029": [
+      "yards"
+    ],
+    "PG-030": [
+      "king"
+    ],
+    "RT-001": [
+      "magic"
+    ],
+    "RT-003": [
+      "Click to Enlarge"
+    ],
+    "RT-004": [
+      "Click to Enlarge"
+    ],
+    "RT-005": [
+      "magic"
+    ],
+    "RT-008": [
+      "baron"
+    ],
+    "RT-009": [
+      "iron"
+    ]
+  }
+}

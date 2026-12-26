@@ -1,0 +1,155 @@
+{
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/rl_windowtax_med.jpg",
+    "final": "https://archive.wizards.com/dnd/images/rl_windowtax_med.jpg",
+    "status": 404,
+    "time": "2026-12-26T11:31:57.264Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "absent1": {
+    "url": "http://archive.wizards.com/dnd/images/rl_sm1.jpg",
+    "final": "https://archive.wizards.com/dnd/images/rl_sm1.jpg",
+    "status": 404,
+    "time": "2026-12-26T11:32:08.298Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Frl_windowtax_med.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Frl_windowtax_med.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T11:31:56.024Z",
+    "type": "application/json",
+    "size": 187,
+    "sha256": "1d5fedbbac41e33d83264f27a1f05947d0edc4320b2ed0b63eb6df8b48834a08",
+    "response": {
+      "url": "archive.wizards.com/dnd/images/rl_windowtax_med.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20161101",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Frl_windowtax_med.jpg&timestamp=20030611",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Frl_windowtax_med.jpg&timestamp=20030611",
+    "status": 200,
+    "time": "2026-12-26T11:32:00.817Z",
+    "type": "application/json",
+    "size": 290,
+    "sha256": "6788c96ac6ebbc6bafb0014728ee36ca4519affc0d0c6c3a06f569d12f44a458",
+    "response": {
+      "url": "www.wizards.com/dnd/images/rl_windowtax_med.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20040628063357/http://wizards.com/dnd/images/rl_windowtax_med.jpg",
+          "timestamp": "20040628063357"
+        }
+      },
+      "timestamp": "20030611"
+    }
+  },
+  "api10": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Frl_sm1.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Frl_sm1.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T11:32:07.284Z",
+    "type": "application/json",
+    "size": 282,
+    "sha256": "82f99512cc4d29ad5a1d3fbc6bfff982539b1c4d9bf894a61c952fd4b189b94a",
+    "response": {
+      "url": "archive.wizards.com/dnd/images/rl_sm1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161031221906/http://archive.wizards.com/dnd/images/rl_sm1.jpg",
+          "timestamp": "20161031221906"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "api11": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Frl_sm1.jpg&timestamp=20030611",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Frl_sm1.jpg&timestamp=20030611",
+    "status": 200,
+    "time": "2026-12-26T11:32:14.743Z",
+    "type": "application/json",
+    "size": 173,
+    "sha256": "ceced0943ae674b1311e77ea7cc6657ea77fd0f24794e09e5215e756368b6186",
+    "response": {
+      "url": "www.wizards.com/dnd/images/rl_sm1.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20030611",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    }
+  },
+  "rh": {
+    "url": "https://realmshelps.net/faerun/lore/window1.shtml",
+    "final": "https://realmshelps.net/faerun/lore/window1.shtml",
+    "status": 200,
+    "time": "2026-12-26T11:32:14.679Z",
+    "type": "text/html",
+    "size": 6972,
+    "sha256": "c5fde76be3f5173c3cc5e1aa58085773b8212be78b7e865a61843a4264170621"
+  },
+  "rh2pic": {
+    "url": "https://realmshelps.net/faerun/lore/rl_windowtax_med.jpg",
+    "final": "https://realmshelps.net/faerun/lore/rl_windowtax_med.jpg",
+    "status": 404,
+    "time": "2026-12-26T11:33:37.024Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "rhindex": {
+    "url": "https://realmshelps.net/faerun/lore/",
+    "final": "https://realmshelps.net/faerun/lore/",
+    "status": 200,
+    "time": "2026-12-26T11:32:15.282Z",
+    "type": "text/html",
+    "size": 15282,
+    "sha256": "a3361d2ea1f6fcb9e90a66db83e116a592e8a6e76f7c7d429c5053dd9e315d08"
+  },
+  "rhpic": {
+    "url": "https://realmshelps.net/faerun/lore/pix/rl_windowtax_med.jpg",
+    "final": "https://realmshelps.net/faerun/lore/pix/rl_windowtax_med.jpg",
+    "status": 404,
+    "time": "2026-12-26T11:32:15.792Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "wa": {
+    "url": "https://web.archive.org/web/20040628063357id_/http://wizards.com/dnd/images/rl_windowtax_med.jpg",
+    "final": "https://web.archive.org/web/20040628063357id_/http://wizards.com/dnd/images/rl_windowtax_med.jpg",
+    "status": 429,
+    "time": "2026-12-26T11:32:29.103Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "www": {
+    "url": "https://www.wizards.com/dnd/images/rl_windowtax_med.jpg",
+    "final": "https://company.wizards.com/en",
+    "status": 200,
+    "time": "2026-12-26T11:33:36.511Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537,
+    "sha256": "c2b2aa3093c730b491fd27b03a5a1c6b0db55ea8bf8002a9d6d5941d3db8b96a"
+  },
+  "recovery": {
+    "url": "https://web.archive.org/web/20040628063357id_/http://wizards.com/dnd/images/rl_windowtax_med.jpg",
+    "proof": "rl_windowtax_med.jpg.url",
+    "sha256": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d",
+    "path": "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg",
+    "size": 14318,
+    "description": "Окно с распахнутыми ставнями, 187 × 165. Получено в кеше после 429. Локальная сверка с JPEG в public/images."
+  }
+}

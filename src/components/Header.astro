@@ -1,6 +1,7 @@
 ---
 import HeaderLink from "~components/HeaderLink.astro";
 import Socials from "~components/Socials.astro";
+import logo from "../../public/images/decoration/logo-small.webp?url";
 import { SITE_NAVIGATION, SITE_TITLE } from "../consts";
 ---
 
@@ -26,7 +27,7 @@ import { SITE_NAVIGATION, SITE_TITLE } from "../consts";
 			href="/"
 			class="flex flex-1 items-center gap-2">
 			<img
-				src="/images/decoration/logo-small.webp"
+				src={logo}
 				alt={SITE_TITLE}
 				class="h-14 w-14"
 			/>

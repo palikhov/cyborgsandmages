@@ -1,0 +1,712 @@
+{
+  "numbers": [
+    "1",
+    "8",
+    "15",
+    "22",
+    "29",
+    "3",
+    "5000",
+    "5",
+    "120",
+    "240",
+    "1",
+    "6",
+    "10",
+    "3",
+    "5",
+    "3",
+    "4",
+    "50",
+    "30",
+    "5",
+    "14000",
+    "18",
+    "18",
+    "18",
+    "4",
+    "+18",
+    "63",
+    "+0",
+    "30",
+    "15",
+    "10",
+    "15",
+    "+9",
+    "+10",
+    "+14",
+    "1",
+    "8",
+    "+5",
+    "19",
+    "20",
+    "+4",
+    "+13",
+    "1",
+    "8",
+    "+4",
+    "3",
+    "+4",
+    "+14",
+    "+9",
+    "1",
+    "8",
+    "+5",
+    "19",
+    "20",
+    "+4",
+    "+13",
+    "+8",
+    "1",
+    "8",
+    "+4",
+    "3",
+    "+4",
+    "18",
+    "+11",
+    "+10",
+    "+18",
+    "12",
+    "10",
+    "12",
+    "22",
+    "16",
+    "15",
+    "+13",
+    "+22",
+    "+27",
+    "+27",
+    "+11",
+    "+11",
+    "+27",
+    "+24",
+    "+31",
+    "4",
+    "6",
+    "6",
+    "5",
+    "5",
+    "5",
+    "5",
+    "3",
+    "3",
+    "2",
+    "16",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "+4",
+    "+4",
+    "18",
+    "500",
+    "2000",
+    "6",
+    "15",
+    "20"
+  ],
+  "translation": [
+    "1",
+    "8",
+    "15",
+    "22",
+    "29",
+    "3",
+    "5000",
+    "5",
+    "120",
+    "240",
+    "1",
+    "6",
+    "10",
+    "3",
+    "5",
+    "3",
+    "4",
+    "50",
+    "30",
+    "5",
+    "14000",
+    "18",
+    "18",
+    "18",
+    "4",
+    "+18",
+    "63",
+    "+0",
+    "30",
+    "15",
+    "10",
+    "15",
+    "+9",
+    "+10",
+    "+14",
+    "1",
+    "8",
+    "+5",
+    "19",
+    "20",
+    "+4",
+    "+13",
+    "1",
+    "8",
+    "+4",
+    "3",
+    "+4",
+    "+14",
+    "+9",
+    "1",
+    "8",
+    "+5",
+    "19",
+    "20",
+    "+4",
+    "+13",
+    "+8",
+    "1",
+    "8",
+    "+4",
+    "3",
+    "+4",
+    "18",
+    "+11",
+    "+10",
+    "+18",
+    "12",
+    "10",
+    "12",
+    "22",
+    "16",
+    "15",
+    "+13",
+    "+22",
+    "+27",
+    "+27",
+    "+11",
+    "+11",
+    "+27",
+    "+24",
+    "+31",
+    "4",
+    "6",
+    "6",
+    "5",
+    "5",
+    "5",
+    "5",
+    "3",
+    "3",
+    "2",
+    "16",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "+4",
+    "+4",
+    "18",
+    "500",
+    "2000",
+    "6",
+    "15",
+    "20"
+  ],
+  "note": "Числа по порядку со знаками, нормализованы даты и разделители тысяч. Обе формы фамилии Олостера, 23 пункта, 2 цитаты, 4 лакуны, 20 строк заклинаний с первым упоминанием и повторным использованием русской формы.",
+  "dice": [
+    [
+      "1",
+      "6"
+    ],
+    [
+      "3",
+      "4"
+    ],
+    [
+      "18",
+      "4"
+    ],
+    [
+      "1",
+      "8"
+    ],
+    [
+      "1",
+      "8"
+    ],
+    [
+      "1",
+      "8"
+    ],
+    [
+      "1",
+      "8"
+    ]
+  ],
+  "skills": [
+    "Оценка +13",
+    "Концентрация +22",
+    "Ремесло (алхимия) +27",
+    "Расшифровка +27",
+    "Дипломатия +11",
+    "Подделка +11",
+    "Знание (тайная магия) +27",
+    "Знание (планы) +24",
+    "Знание заклинаний +31"
+  ],
+  "feats": [
+    "Варка зелий",
+    "Создание чудесных предметов",
+    "Продление заклинания",
+    "Склонность к магии",
+    "Владение воинским оружием (длинный меч)",
+    "Владение воинским оружием (длинный лук)",
+    "Максимизация заклинания",
+    "Ускорение заклинания",
+    "Создание свитка",
+    "Безмолвное заклинание",
+    "Неподвижное заклинание",
+    "Расширение заклинания"
+  ],
+  "spells": [
+    [
+      {
+        "level": 0,
+        "number": 4,
+        "original": [
+          "acid splash",
+          "arcane mark",
+          "dancing lights",
+          "resistance"
+        ],
+        "ru": [
+          "*брызги кислоты* (*acid splash*)",
+          "*магическая метка* (*arcane mark*)",
+          "*пляшущие огоньки* (*dancing lights*)",
+          "*сопротивление* (*resistance*)"
+        ]
+      },
+      {
+        "level": 1,
+        "number": 6,
+        "original": [
+          "alarm",
+          "charm person",
+          "disguise self",
+          "endure elements",
+          "magic missile",
+          "Tenser's floating disk"
+        ],
+        "ru": [
+          "*тревога* (*alarm*)",
+          "*очарование личности* (*charm person*)",
+          "*маскировка* (*disguise self*)",
+          "*стойкость к стихиям* (*endure elements*)",
+          "*волшебная стрела* (*magic missile*)",
+          "*парящий диск Тензера* (*Tenser's floating disk*)"
+        ]
+      },
+      {
+        "level": 2,
+        "number": 6,
+        "original": [
+          "invisibility",
+          "knock",
+          "Melf's acid arrow",
+          "see invisibility",
+          "Tasha's hideous laughter",
+          "whispering wind"
+        ],
+        "ru": [
+          "*невидимость* (*invisibility*)",
+          "*стук* (*knock*)",
+          "*кислотная стрела Мелфа* (*Melf's acid arrow*)",
+          "*видение невидимого* (*see invisibility*)",
+          "*жуткий смех Таши* (*Tasha's hideous laughter*)",
+          "*шепчущий ветер* (*whispering wind*)"
+        ]
+      },
+      {
+        "level": 3,
+        "number": 5,
+        "original": [
+          "arcane sight",
+          "daylight",
+          "deep slumber",
+          "dispel magic",
+          "fireball"
+        ],
+        "ru": [
+          "*магическое зрение* (*arcane sight*)",
+          "*дневной свет* (*daylight*)",
+          "*глубокий сон* (*deep slumber*)",
+          "*рассеивание магии* (*dispel magic*)",
+          "*огненный шар* (*fireball*)"
+        ]
+      },
+      {
+        "level": 4,
+        "number": 5,
+        "original": [
+          "dimension door",
+          "greater invisibility",
+          "locate creature",
+          "Rary's mnemonic enhancer",
+          "stoneskin"
+        ],
+        "ru": [
+          "*пространственная дверь* (*dimension door*)",
+          "*высшая невидимость* (*greater invisibility*)",
+          "*поиск существа* (*locate creature*)",
+          "*усилитель памяти Рэри* (*Rary's mnemonic enhancer*)",
+          "*каменная кожа* (*stoneskin*)"
+        ]
+      },
+      {
+        "level": 5,
+        "number": 5,
+        "original": [
+          "break enchantment",
+          "dismissal",
+          "hold monster",
+          "major creation",
+          "overland flight"
+        ],
+        "ru": [
+          "*разрушение чар* (*break enchantment*)",
+          "*изгнание* (*dismissal*)",
+          "*удержание чудовища* (*hold monster*)",
+          "*большое сотворение* (*major creation*)",
+          "*полёт над землёй* (*overland flight*)"
+        ]
+      },
+      {
+        "level": 6,
+        "number": 5,
+        "original": [
+          "disintegrate",
+          "Mordenkainen's lucubration",
+          "repulsion",
+          "shadow walk",
+          "true seeing"
+        ],
+        "ru": [
+          "*распад* (*disintegrate*)",
+          "*озарение Морденкайнена* (*Mordenkainen's lucubration*)",
+          "*отталкивание* (*repulsion*)",
+          "*хождение по теням* (*shadow walk*)",
+          "*истинное зрение* (*true seeing*)"
+        ]
+      },
+      {
+        "level": 7,
+        "number": 3,
+        "original": [
+          "control weather",
+          "greater teleport",
+          "power word blind"
+        ],
+        "ru": [
+          "*управление погодой* (*control weather*)",
+          "*высшая телепортация* (*greater teleport*)",
+          "*слово силы «Ослепление»* (*power word blind*)"
+        ]
+      },
+      {
+        "level": 8,
+        "number": 3,
+        "original": [
+          "discern location",
+          "stilled greater teleport",
+          "summon monster VIII"
+        ],
+        "ru": [
+          "*определение местоположения* (*discern location*)",
+          "*неподвижная высшая телепортация* (*stilled greater teleport*)",
+          "*призыв чудовища VIII* (*summon monster VIII*)"
+        ]
+      },
+      {
+        "level": 9,
+        "number": 2,
+        "original": [
+          "etherealness",
+          "Mordenkainen's disjunction"
+        ],
+        "ru": [
+          "*эфирность* (*etherealness*)",
+          "*размыкание Морденкайнена* (*Mordenkainen's disjunction*)"
+        ]
+      }
+    ],
+    [
+      {
+        "level": 0,
+        "number": 18,
+        "original": [
+          "acid splash",
+          "arcane mark",
+          "dancing lights",
+          "daze",
+          "detect magic",
+          "detect poison",
+          "disrupt undead",
+          "flare",
+          "ghost sound",
+          "light",
+          "mage hand",
+          "mending",
+          "open/close",
+          "prestidigitation",
+          "ray of frost",
+          "read magic",
+          "resistance",
+          "touch of fatigue"
+        ],
+        "ru": [
+          "*брызги кислоты*",
+          "*магическая метка*",
+          "*пляшущие огоньки*",
+          "*ошеломление* (*daze*)",
+          "*обнаружение магии* (*detect magic*)",
+          "*обнаружение яда* (*detect poison*)",
+          "*разрушение нежити* (*disrupt undead*)",
+          "*вспышка* (*flare*)",
+          "*призрачный звук* (*ghost sound*)",
+          "*свет* (*light*)",
+          "*рука мага* (*mage hand*)",
+          "*починка* (*mending*)",
+          "*открыть/закрыть* (*open/close*)",
+          "*фокусы* (*prestidigitation*)",
+          "*луч холода* (*ray of frost*)",
+          "*чтение магии* (*read magic*)",
+          "*сопротивление*",
+          "*прикосновение усталости* (*touch of fatigue*)"
+        ]
+      },
+      {
+        "level": 1,
+        "number": 6,
+        "original": [
+          "alarm",
+          "charm person",
+          "disguise self",
+          "endure elements",
+          "magic missile",
+          "Tenser's floating disk"
+        ],
+        "ru": [
+          "*тревога*",
+          "*очарование личности*",
+          "*маскировка*",
+          "*стойкость к стихиям*",
+          "*волшебная стрела*",
+          "*парящий диск Тензера*"
+        ]
+      },
+      {
+        "level": 2,
+        "number": 7,
+        "original": [
+          "glitterdust",
+          "invisibility",
+          "knock",
+          "Melf's acid arrow",
+          "see invisibility",
+          "Tasha's hideous laughter",
+          "whispering wind"
+        ],
+        "ru": [
+          "*блёстки* (*glitterdust*)",
+          "*невидимость*",
+          "*стук*",
+          "*кислотная стрела Мелфа*",
+          "*видение невидимого*",
+          "*жуткий смех Таши*",
+          "*шепчущий ветер*"
+        ]
+      },
+      {
+        "level": 3,
+        "number": 6,
+        "original": [
+          "arcane sight",
+          "blink",
+          "daylight",
+          "deep slumber",
+          "dispel magic",
+          "fireball"
+        ],
+        "ru": [
+          "*магическое зрение*",
+          "*мерцание* (*blink*)",
+          "*дневной свет*",
+          "*глубокий сон*",
+          "*рассеивание магии*",
+          "*огненный шар*"
+        ]
+      },
+      {
+        "level": 4,
+        "number": 6,
+        "original": [
+          "dimension door",
+          "fire shield",
+          "greater invisibility",
+          "locate creature",
+          "Rary's mnemonic enhancer",
+          "stoneskin"
+        ],
+        "ru": [
+          "*пространственная дверь*",
+          "*огненный щит* (*fire shield*)",
+          "*высшая невидимость*",
+          "*поиск существа*",
+          "*усилитель памяти Рэри*",
+          "*каменная кожа*"
+        ]
+      },
+      {
+        "level": 5,
+        "number": 6,
+        "original": [
+          "break enchantment",
+          "dismissal",
+          "dominate person",
+          "hold monster",
+          "major creation",
+          "overland flight"
+        ],
+        "ru": [
+          "*разрушение чар*",
+          "*изгнание*",
+          "*подчинение личности* (*dominate person*)",
+          "*удержание чудовища*",
+          "*большое сотворение*",
+          "*полёт над землёй*"
+        ]
+      },
+      {
+        "level": 6,
+        "number": 6,
+        "original": [
+          "disintegrate",
+          "greater dispel magic",
+          "Mordenkainen's lucubration",
+          "repulsion",
+          "shadow walk",
+          "true seeing"
+        ],
+        "ru": [
+          "*распад*",
+          "*высшее рассеивание магии* (*greater dispel magic*)",
+          "*озарение Морденкайнена*",
+          "*отталкивание*",
+          "*хождение по теням*",
+          "*истинное зрение*"
+        ]
+      },
+      {
+        "level": 7,
+        "number": 5,
+        "original": [
+          "control weather",
+          "greater teleport",
+          "limited wish",
+          "power word blind",
+          "project image"
+        ],
+        "ru": [
+          "*управление погодой*",
+          "*высшая телепортация*",
+          "*ограниченное исполнение желаний* (*limited wish*)",
+          "*слово силы «Ослепление»*",
+          "*проекция образа* (*project image*)"
+        ]
+      },
+      {
+        "level": 8,
+        "number": 4,
+        "original": [
+          "demand",
+          "discern location",
+          "mind blank",
+          "summon monster VIII"
+        ],
+        "ru": [
+          "*требование* (*demand*)",
+          "*определение местоположения*",
+          "*сокрытие разума* (*mind blank*)",
+          "*призыв чудовища VIII*"
+        ]
+      },
+      {
+        "level": 9,
+        "number": 3,
+        "original": [
+          "etherealness",
+          "foresight",
+          "Mordenkainen's disjunction"
+        ],
+        "ru": [
+          "*эфирность*",
+          "*предвидение* (*foresight*)",
+          "*размыкание Морденкайнена*"
+        ]
+      }
+    ]
+  ],
+  "parts": [
+    [
+      "dnd/pg/20031001a",
+      "портал-мифрилового-древа"
+    ],
+    [
+      "dnd/pg/20031008a",
+      "холодный-портал"
+    ],
+    [
+      "dnd/pg/20031015a",
+      "вечный-портал"
+    ],
+    [
+      "dnd/pg/20031022a",
+      "портал-олостера"
+    ],
+    [
+      "dnd/pg/20031029a",
+      "портал-лунного-леса"
+    ]
+  ]
+}

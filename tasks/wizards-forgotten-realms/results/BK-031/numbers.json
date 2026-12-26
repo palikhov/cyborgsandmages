@@ -1,0 +1,565 @@
+{
+  "enNumbers": [
+    "11",
+    "29",
+    "2006",
+    "5",
+    "11",
+    "4",
+    "2",
+    "9",
+    "12",
+    "14",
+    "2",
+    "6",
+    "7",
+    "3",
+    "5",
+    "4",
+    "3"
+  ],
+  "ruNumbers": [
+    "29",
+    "2006",
+    "100",
+    "5",
+    "11",
+    "4",
+    "2",
+    "9",
+    "12",
+    "14",
+    "2",
+    "6",
+    "7",
+    "3",
+    "5",
+    "4",
+    "3"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061129_irl.jpg",
+      "width": "325",
+      "height": "227",
+      "alt": "Irl",
+      "before": "The 'Rin' (Excellent/Expensive) boasts stables second to none (its hor",
+      "after": "Irl lies just west of the River Rith, due north of The Realm of the Mo",
+      "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061129_irl.jpg",
+      "sha256": "af68e107567768c3d284c56fa9e7aa74f4d93bd039da40396f5263db784c9aca",
+      "bytes": 46466,
+      "path": "/images/border-kingdoms-irl-1.jpg",
+      "label": "Ирл на карте Пограничных Королевств. На врезке деревня отмечена чёрным кружком к западу от излучины реки Рит.",
+      "actual": [
+        325,
+        227
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Irl",
+    "Jeweler's Paradise",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Ювелирный рай",
+    "Об авторе"
+  ],
+  "transitions": [],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "caption": [
+    "Irl",
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "River Rith",
+    "The Realm of the Mount",
+    "Jundarwood",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles",
+    "Border Kingdoms"
+  ],
+  "inset": {
+    "visible": [
+      "Irl"
+    ],
+    "partial": [
+      "River Rith"
+    ],
+    "reference": "BK-001",
+    "verified": [
+      "Jundarwood",
+      "The Realm of the Mount"
+    ]
+  },
+  "paragraphs": [
+    [
+      2,
+      "Spend carefully, son … or all too soon, your lif",
+      "> *«Трать деньги с умом, сынок… Не то и оглянуть",
+      []
+    ],
+    [
+      3,
+      "Halgolyn Wraithblade, Knight of the Three Trees ",
+      "> — Халголин Рэйтблейд, рыцарь Трёх Деревьев, из",
+      []
+    ],
+    [
+      4,
+      "Nestled into a sheltering crescent of hills (the",
+      "Под защитой холмов, изогнувшихся полумесяцем, пр",
+      []
+    ],
+    [
+      5,
+      "Irl lies just west of the River Rith, due north ",
+      "Ирл лежит чуть западнее реки Рит, прямо к северу",
+      []
+    ],
+    [
+      6,
+      "The 'Rin' (Excellent/Expensive) boasts stables s",
+      "У «Рина» (превосходное качество, высокие цены, *",
+      [
+        "5",
+        "11"
+      ]
+    ],
+    [
+      7,
+      "Such luxury awaits visitors in a quiet village t",
+      "Такой роскошью в тихой деревушке приезжие обязан",
+      []
+    ],
+    [
+      8,
+      "The traveler (and there have been many, some com",
+      "А вот эстетов зловещего вида в роскошных одеяния",
+      []
+    ],
+    [
+      9,
+      "As the veteran adventurer Torbras of Westgate pu",
+      "«Если вы пристали к босому батраку, который вози",
+      []
+    ],
+    [
+      10,
+      "It's certain that many of the larger and wealthi",
+      "Доподлинно известно, что многим из самых больших",
+      []
+    ],
+    [
+      11,
+      "Most Irlian shops feature jewelry (mainly earrin",
+      "В большинстве ирльских лавок продают украшения (",
+      []
+    ],
+    [
+      12,
+      "Where the muddy village main street curves aroun",
+      "Там, где грязная главная улица деревни огибает в",
+      []
+    ],
+    [
+      13,
+      "The best-known of the 'old family' Irlian gemsho",
+      "Вот самые известные ювелирные лавки «старых семе",
+      []
+    ],
+    [
+      14,
+      "The Black Bracelet, a pricey establishment with ",
+      "- **«Чёрный браслет»** — дорогое заведение, кото",
+      [
+        "4"
+      ]
+    ],
+    [
+      15,
+      "The Moon In The Window, a shop reputed to have m",
+      "- **«Луна в окошке»** — лавка, о которой ходит м",
+      []
+    ],
+    [
+      16,
+      "A Handful of Diamonds, the carving-house of the ",
+      "- **«Пригоршня алмазов»** — гранильная мастерска",
+      [
+        "2",
+        "9"
+      ]
+    ],
+    [
+      17,
+      "Felderstone's Five Rings, run by the tall, untid",
+      "- **«Пять колец Фелдерстоуна»** держит рыжеволос",
+      [
+        "12",
+        "14"
+      ]
+    ],
+    [
+      18,
+      "Galabather's Rain of Gold, the newest and most f",
+      "- **«Золотой дождь Галабатера»** — самая новая и",
+      [
+        "2",
+        "6"
+      ]
+    ],
+    [
+      19,
+      "The Serpent Biting His Tail, a small, dim shop d",
+      "- **«Змей, кусающий себя за хвост»** — маленькая",
+      []
+    ],
+    [
+      20,
+      "The most powerful Irlian families are the Beling",
+      "Самые могущественные семьи в Ирле — Белингросты ",
+      []
+    ],
+    [
+      21,
+      "For example, Prester Mammantal employs dozens of",
+      "Вот, к примеру, Престер Маммантал. Он нанимает д",
+      []
+    ],
+    [
+      22,
+      "Governmental decisions in Irl aren't a matter of",
+      "Чтобы править Ирлом, не нужны ни двор, ни пышные",
+      [
+        "7",
+        "3",
+        "5"
+      ]
+    ],
+    [
+      23,
+      "At the eastern edge of Irl is The Falcon's Leani",
+      "На восточной окраине Ирла стоит «Покосившаяся за",
+      [
+        "4"
+      ]
+    ],
+    [
+      24,
+      "Irl also has a pond, Umathar's Water, where all ",
+      "Есть в Ирле и Уматаров пруд. Здесь всякий волен ",
+      []
+    ],
+    [
+      25,
+      "Minstrels and talkative Border tavern lads spin ",
+      "Менестрели и болтливые парни из таверн Пограничь",
+      [
+        "3"
+      ]
+    ],
+    [
+      26,
+      "The most colorful local legend tells of the lost",
+      "Самое красочное из местных преданий повествует о",
+      []
+    ],
+    [
+      27,
+      "How long \"for all time\" will last in this case, ",
+      "Сколько в данном случае продлится это «навеки» и",
+      []
+    ],
+    [
+      28,
+      "Best of all for bards and adventurers, the under",
+      "А самое отрадное для бардов (*bards*) и искателе",
+      []
+    ],
+    [
+      29,
+      "Next week -- High Mukshar.",
+      "*На следующей неделе — Верхний Мукшар.*",
+      []
+    ],
+    [
+      31,
+      "About the Author",
+      "## Об авторе",
+      []
+    ],
+    [
+      32,
+      "Ed Greenwood is the man who unleashed the Forgot",
+      "**Эд Гринвуд** — тот самый человек, который выпу",
+      []
+    ]
+  ],
+  "shops": [
+    [
+      14,
+      "The Black Bracelet",
+      "«Чёрный браслет»"
+    ],
+    [
+      15,
+      "The Moon In The Window",
+      "«Луна в окошке»"
+    ],
+    [
+      16,
+      "A Handful of Diamonds",
+      "«Пригоршня алмазов»"
+    ],
+    [
+      17,
+      "Felderstone's Five Rings",
+      "«Пять колец Фелдерстоуна»"
+    ],
+    [
+      18,
+      "Galabather's Rain of Gold",
+      "«Золотой дождь Галабатера»"
+    ],
+    [
+      19,
+      "The Serpent Biting His Tail",
+      "«Змей, кусающий себя за хвост»"
+    ]
+  ],
+  "houses": [
+    [
+      "Belingrosts",
+      "Белингросты"
+    ],
+    [
+      "Mammantals",
+      "Мамманталы"
+    ],
+    [
+      "Ephrost",
+      "Эфросты"
+    ],
+    [
+      "Gultulbar",
+      "Гултулбары"
+    ],
+    [
+      "Shabadather",
+      "Шабадатеры"
+    ],
+    [
+      "Tamurleon",
+      "Тамуралеоны"
+    ],
+    [
+      "Irlingars",
+      "Ирлингары"
+    ],
+    [
+      "Relingasters",
+      "Релингастеров"
+    ]
+  ],
+  "characters": [
+    [
+      6,
+      "LN",
+      "male",
+      "Illuskan human",
+      [
+        [
+          "Ftr",
+          "5"
+        ]
+      ],
+      1
+    ],
+    [
+      6,
+      "NG",
+      "male",
+      "Calishite human",
+      [
+        [
+          "Ftr",
+          "11"
+        ]
+      ],
+      1
+    ],
+    [
+      14,
+      "NG",
+      "female",
+      "Tethyrian human",
+      [
+        [
+          "Exp",
+          "4"
+        ]
+      ],
+      2
+    ],
+    [
+      16,
+      "LN",
+      "male",
+      "rock gnome",
+      [
+        [
+          "Ftr",
+          "2"
+        ],
+        [
+          "Exp",
+          "9"
+        ]
+      ],
+      1
+    ],
+    [
+      17,
+      "CN",
+      "male",
+      "Chondathan human",
+      [
+        [
+          "Wiz",
+          "12"
+        ],
+        [
+          "Exp",
+          "14"
+        ]
+      ],
+      1
+    ],
+    [
+      18,
+      "CN",
+      "male",
+      "Calishite human",
+      [
+        [
+          "Rog",
+          "2"
+        ],
+        [
+          "Exp",
+          "6"
+        ]
+      ],
+      1
+    ],
+    [
+      22,
+      "LN",
+      "male",
+      "Tashalan human",
+      [
+        [
+          "Ftr",
+          "7"
+        ]
+      ],
+      1
+    ],
+    [
+      23,
+      "NE",
+      "female",
+      "Illuskan human",
+      [
+        [
+          "Exp",
+          "4"
+        ]
+      ],
+      1
+    ]
+  ],
+  "emphasis": [
+    "By Ed Greenwood",
+    "Spend carefully, son … or all too soon, your life, your future, and the very damnable air you breathe will belong to the jewelers of Irl.",
+    "ironguard rings",
+    "lesser ironguard",
+    "Next week -- High Mukshar.",
+    "About the Author"
+  ],
+  "checks": {
+    "5": [
+      "чуть западнее",
+      "прямо к северу",
+      "трёхэтажный",
+      "в каждой комнате по очагу"
+    ],
+    "10": [
+      "потомки учеников",
+      "самоцветы",
+      "камни оживают"
+    ],
+    "12": [
+      "шесть",
+      "без оправы"
+    ],
+    "14": [
+      "две сестры",
+      "обе"
+    ],
+    "17": [
+      "постоянно",
+      "издалека",
+      "осколков"
+    ],
+    "21": [
+      "десятки",
+      "два-три раза в год",
+      "сотням",
+      "корабли или караваны",
+      "постройками"
+    ],
+    "22": [
+      "восьми семейств",
+      "восемь Мечей",
+      "с 3-го по 5-й",
+      "две вонючие камеры"
+    ],
+    "23": [
+      "восточной",
+      "Двух летающих змей",
+      "из-за корсажа"
+    ],
+    "24": [
+      "за десять лет"
+    ],
+    "25": [
+      "всего лишь большинство",
+      "кому дозволено входить"
+    ],
+    "26": [
+      "навеки"
+    ],
+    "27": [
+      "иссушают, обращают в прах или испепеляют"
+    ],
+    "28": [
+      "с рассказом о том, как нашёл мага"
+    ],
+    "29": [
+      "Верхний Мукшар"
+    ]
+  }
+}

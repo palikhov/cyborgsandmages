@@ -1,0 +1,189 @@
+{
+  "enNumbers": [
+    "06",
+    "14",
+    "2006",
+    "4",
+    "2",
+    "18",
+    "19",
+    "5",
+    "2",
+    "17",
+    "18",
+    "9",
+    "10",
+    "5",
+    "4",
+    "7",
+    "2",
+    "6",
+    "1",
+    "2",
+    "8",
+    "18",
+    "16",
+    "8",
+    "3",
+    "16"
+  ],
+  "ruNumbers": [
+    "14",
+    "2006",
+    "4",
+    "2",
+    "18",
+    "19",
+    "5",
+    "2",
+    "17",
+    "18",
+    "9",
+    "10",
+    "5",
+    "4",
+    "7",
+    "2",
+    "6",
+    "1",
+    "2",
+    "8",
+    "18",
+    "16",
+    "8",
+    "3",
+    "16"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0614_borderkingdoms_bowshot.jpg",
+      "width": "250",
+      "height": "131",
+      "alt": null,
+      "before": "For all its windings, the Bowshot can be said to run north-south, link",
+      "after": "A winding wagon road through the heart of the land of Owlhold, the Bow",
+      "file": "originals/wizards-forgotten-realms/BK/fx0614_borderkingdoms#3D64B.jpg",
+      "sha256": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+      "bytes": 17693,
+      "path": "/images/border-kingdoms-bowshot-1.jpg",
+      "label": "Лучный Выстрел в Совиной Твердыне. На севере Зелёная дорога связывает Оэбл и Блоутар, на юге проходит Длинноскальный тракт.",
+      "actual": [
+        250,
+        131
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Bowshot",
+    "Bowshot",
+    "The Griffon Aflame",
+    "Fallenfalcon:",
+    "Trollhead Bridge:",
+    "Hathlock House:",
+    "The Wolf Belt:",
+    "Sabroar's Hold:",
+    "Jester's Hollow:",
+    "The Four Stags",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Лучный Выстрел",
+    "«Грифон в пламени»",
+    "Павший Сокол",
+    "Мост Тролльей Головы",
+    "«Дом Хатлока»",
+    "«Волчий пояс»",
+    "«Оплот Саброра»",
+    "Лощина Шута",
+    "«Четыре оленя»",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "fx0614",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/fx0614_borderkingdoms#3D64B.jpg"
+    ],
+    "matchedBy": [
+      "date",
+      "name",
+      "dimensions",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b"
+  },
+  "caption": [
+    "Oeble",
+    "The Green Road",
+    "Bloutar",
+    "The Bowshot",
+    "Owlhold",
+    "Longcrag Ride",
+    "The Swordpoint Streams"
+  ],
+  "ratings": [
+    {
+      "en": "The Griffon Aflame",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены"
+    },
+    {
+      "en": "Hathlock House",
+      "quality": "Fair/Moderate",
+      "translated": "сносное качество, умеренные цены"
+    },
+    {
+      "en": "The Wolf Belt",
+      "quality": "Fair/Expensive",
+      "translated": "сносное качество, высокие цены"
+    },
+    {
+      "en": "Sabroar's Hold",
+      "quality": "Excellent/Moderate",
+      "translated": "превосходное качество, умеренные цены"
+    },
+    {
+      "en": "Jester's Hollow",
+      "quality": "Excellent/Moderate",
+      "translated": "превосходное качество, умеренные цены"
+    },
+    {
+      "en": "The Four Stags",
+      "quality": "Good/Expensive",
+      "translated": "хорошее качество, высокие цены"
+    }
+  ],
+  "parameters": [
+    "Apt to host more than its share of drunken brawls and contests, the Belt is policed by the brawniest of its servers, two man-mountain brothers known as Ueval and Ivver Ringam (both LN male Chondathan humans; Ueval is a Ftr4/Rgr2, Str 18, Con 19, and Ivver is a Ftr5/Rgr2, Str 17, Con 18). They are bolstered by bottles thrown hard and accurately by their spiderlike, long-limbed, and lanky female fellow server, Shassra 'Darkeyes' Rurth (whom few know is the owner of the place). Shassra is a CN female Shaaran human Rog9, who never forgets a face or name.",
+    "Chief among them are Erendin Speaker-for-Sabroar (LN male Calishite human Cleric 10 [Silvanus]) and his assistants Snaruldar (N male Shaaran human Cleric 5 [Silvanus]) and Jessilleia (CG female Calishite human Cleric 4 [Silvanus]), who use no surnames since taking service with the Oak Father. They heal only in emergencies, directing most ill and injured on to Jester's Hollow, and have nothing to do with running the inn.",
+    "The master of the Hold is the jovial, slender, agile prankster (and avid dancer) Imryn Roaringhorn (CG male Tethyrian human Rog7/Shadowdancer2), a distant relation to that noble Waterdhavian family. He directs a staff of almost twenty (notably a dozen stout, matronly women who know far more of the world than they let on -- both are good cooks and skilled street fighters who once wore armor for Tethyr). Roaringhorn tries to be a friend to all. He's sensitive and thoughtful enough to be regarded as such by most in the Hold.",
+    "Descending into the hollow from the south, the traveler comes first to the home and shop of \"Belomeier Tathchant, Dealer in Locks, Keys, Chains, Hinges, Coffers, and Lanterns.\" Belomeier is a fat and affable man of pleasant ugliness and deft skill (NG male Calishite human Exp6) who makes and repairs small and dainty specimens of all the items his sign proclaims. He also sells tiny, razor-sharp daggers with sheaths for strapping onto forearms, into boots, and onto belts. His prices are just slightly above average, but his wares are of the best quality.",
+    "Jarvathra (CG female Shaaran human Exp1) has many male patrons who delight in her affectionate, comforting ways, but her oft-used bed is not for sale, and she'd be furious to be considered an escort-for-hire.",
+    "These two tall, raven-haired, and strikingly beautiful sisters were once palace poisoners to a Calishite pasha. They now restrict their mixings to the making, use, and selling of 'love philtres' that could more accurately be described as ardor-inducing drinks. Dalethra and Tasheera Olombrys (both CG female Tashalan human Exp2s) do what has politely been described as \"a roaring trade,\" making necessary the hiring of a dwarf doorguard and appointment secretary by the name of Grint Galathammer. This gruff, efficient dwarf dispenses free beer to those kept waiting. He is as wide as he is tall and as strong as a warhorse (LN male dwarf Ftr8, Str 18, Con 16). He reports that his employers need more sleep, and he may soon connive with one of the healers in the hollow to give them enforced vacations by putting them to sleep for a tenday here and there.",
+    "One of those healers, \"Nalbeth Thortir/Salves and Gentle Healings,\" is located next door. Nalbeth is a kindly, gaunt young man (NG male Tethyrian human Exp8) who has little skill at internal illnesses. He freely admits this, directing folk with such complaints to Aratha, across the hollow. Nalbeth is very capable in matters of staunching bleeding, cleaning and closing open wounds, banishing infections, and dealing with sprains, torn muscles, broken bones, and eye injuries.",
+    "Climbing away from the stream going north, the traveler will next come to the home of \"Aratha of the Mysteries/Healing Potions For Sale.\" Aratha (CG female Illuskan human Com3) is a young, plump woman of intense and fiery character, flowing flame-orange hair that brushes the floor behind her as she rushes about, and endless curiosity about her clients and all they've seen or heard recently.",
+    "\"The Stags\" is where many Owlen come to trade goods with passing merchants, hire companionship, and see all they desire of the wider world. Fresh news from afar is eagerly devoured while maps and curios from 'the outlands' fascinate the visiting Owlen. The master of the place, Aumrudan Rulhorn (a stern-looking, gray-haired LN male Tethyrian human Ftr16) is regarded by Owlen as a judge, wise sage, rightful ruler, and banker combined. To his credit, he gravely and diligently performs all of those roles without a trace of arrogance or overbearing authority. His quiet, firm word is law up and down the Bowshot. If he's ever attacked or even defied in the Stags, a dozen or more Owlen adventurers (visiting for a night or just for the next meal) will leap to his aid, unbidden."
+  ],
+  "incoming": "BK-025",
+  "quantities": {
+    "Fallenfalcon": 4,
+    "Hathlock": 7,
+    "BeltTravelDays": 2,
+    "BeltStaff": "20+",
+    "HoldStaff": "<20",
+    "matrons": "12 / both",
+    "cottages": 12,
+    "signedCottages": 6,
+    "tenday": 10,
+    "hens": "×2",
+    "StagsWings": 3,
+    "StagsHearths": 2,
+    "Owlen": "12+"
+  }
+}

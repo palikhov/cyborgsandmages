@@ -1,3 +1,7 @@
+import adventureGuysIcon from "../public/images/decoration/ag.ico?url";
+import siteIcon from "../public/favicon.png?url";
+
+export const SITE_ICON = siteIcon;
 export const SITE_TITLE = "Киборги и Чародеи";
 
 export const SITE_DESCRIPTION = "D&D и Настольные Ролевые Игры – Статьи, Ресурсы, Материалы, Советы, Переводы";
@@ -80,7 +84,7 @@ export const SITE_FRIENDS = [
 	{
 		label: "Создатель Чудовищ",
 		href: "https://monstermaker.cyborgsandmages.com/",
-		favicon: "/favicon.png"
+		favicon: SITE_ICON
 	},
 	{
 		label: "Long Story Short",
@@ -100,17 +104,17 @@ export const SITE_FRIENDS = [
 	{
 		label: "D&D в Україні",
 		href: "https://dnd.in.ua/",
-		favicon: "/images/decoration/ua.svg"
+		iconClass: "friend-ua"
 	},
 	{
 		label: "Adventure Guys",
 		href: "https://www.adventureguys.club/",
-		favicon: "/images/decoration/ag.ico"
+		favicon: adventureGuysIcon
 	},
 	{
 		label: "Orb - поиск игр",
 		href: "https://orbrpg.com/",
-		favicon: "/images/decoration/orb.svg"
+		iconClass: "friend-orb"
 	}
 ];
 

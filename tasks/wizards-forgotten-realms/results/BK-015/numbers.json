@@ -1,0 +1,169 @@
+{
+  "enNumbers": [
+    "06",
+    "28",
+    "2006",
+    "21",
+    "6",
+    "5",
+    "2",
+    "6",
+    "4"
+  ],
+  "ruNumbers": [
+    "28",
+    "2006",
+    "100",
+    "21",
+    "6",
+    "5",
+    "2",
+    "6",
+    "4"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0628bk_borderkingdoms_dapplegate.jpg",
+      "width": "325",
+      "height": "226",
+      "alt": null,
+      "before": "Native Dapplans can sleep through anything thanks to crafters hammerin",
+      "after": "This independent, large town stands on the northern border of Bedorn, ",
+      "file": "originals/wizards-forgotten-realms/BK/fx0628bk_borderkingdo#43049.jpg",
+      "sha256": "6e2c990aedf032f60d5f92d8de1fbd0312241bb7ba235cd2d2ef7f27dbe3648d",
+      "bytes": 28786,
+      "path": "/images/border-kingdoms-dapplegate-1.jpg",
+      "label": "Пограничные Королевства. Красным выделен участок побережья возле Устья Скелптара. На увеличенной карте Пёстрые Врата отмечены у северной границы Бедорна, южнее лежит Опарл.",
+      "actual": [
+        325,
+        226
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Dapplegate",
+    "Dapplegate",
+    "The Mad Mage",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Пёстрые Врата",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "fx0628bk",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/fx0628bk_borderkingdo#43049.jpg"
+    ],
+    "matchedBy": [
+      "date",
+      "name",
+      "dimensions",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "6e2c990aedf032f60d5f92d8de1fbd0312241bb7ba235cd2d2ef7f27dbe3648d"
+  },
+  "caption": [
+    "Border Kingdoms",
+    "N",
+    "Shining Sea",
+    "Shaar",
+    "Burntbridges",
+    "The Land of Two Princes",
+    "Suldamma",
+    "Selpt",
+    "Scelptarmouth",
+    "Gallard",
+    "Dapplegate",
+    "Bedorn",
+    "Oparl",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles"
+  ],
+  "box": {
+    "paragraphs": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "levels": [
+      "Wiz21",
+      "Sor6",
+      "Arch5"
+    ],
+    "alignment": "LN",
+    "frequency": "about once a year",
+    "duration": "permanent",
+    "onSuccess": true
+  },
+  "counts": {
+    "council": 40,
+    "stories": 3,
+    "shifts": 3,
+    "minimumMercenaryCompanies": 6,
+    "centuries": 4,
+    "ponds": 8,
+    "cheaperInns": 3,
+    "tombYears": 500,
+    "minStaves": 20,
+    "minTombsClaimed": 7
+  },
+  "NPCs": [
+    "Danchilaer LN Wiz21/Sor6/Arch5",
+    "Nurath Cheldin CE Rog2/Exp6",
+    "Tilbar Tarnalar NE Exp4"
+  ],
+  "ratings": [
+    {
+      "en": "The Chased Unicorn",
+      "ru": "«Преследуемый единорог»",
+      "quality": "Excellent/Expensive",
+      "translated": "превосходное качество, высокие цены"
+    },
+    {
+      "en": "The Old Tin Tankard",
+      "ru": "«Старая оловянная кружка»",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены"
+    },
+    {
+      "en": "The Watchful Warrior",
+      "ru": "«Бдительный воин»",
+      "quality": "Fair/Moderate",
+      "translated": "сносное качество, умеренные цены"
+    },
+    {
+      "en": "Mistfall House",
+      "ru": "«Дом туманов»",
+      "quality": "Excellent/Moderate",
+      "translated": "превосходное качество, умеренные цены"
+    },
+    {
+      "en": "Black Blasko's",
+      "ru": "«У Чёрного Бласко»",
+      "quality": "Good/Moderate",
+      "translated": "хорошее качество, умеренные цены"
+    },
+    {
+      "en": "Tarnalar's Tipple",
+      "ru": "«Выпивка у Тарналара»",
+      "quality": "Poor/Moderate",
+      "translated": "плохое качество, умеренные цены"
+    }
+  ]
+}

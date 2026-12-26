@@ -1,0 +1,114 @@
+{
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+    "final": "https://archive.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+    "status": 404,
+    "time": "2026-12-26T09:51:11.774Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fdnd_frbk_20061011a_greenrd.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fdnd_frbk_20061011a_greenrd.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T09:51:10.738Z",
+    "type": "application/json",
+    "size": 322,
+    "sha256": "b0fc89fe891eaaa919797731ac670256dce4dc94dd3464de9bf0460acbaf3329",
+    "response": {
+      "url": "archive.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101191505/http://archive.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+          "timestamp": "20161101191505"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fdnd_frbk_20061011a_greenrd.jpg&timestamp=20061011",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fdnd_frbk_20061011a_greenrd.jpg&timestamp=20061011",
+    "status": 200,
+    "time": "2026-12-26T09:51:20.327Z",
+    "type": "application/json",
+    "size": 193,
+    "sha256": "0a399f41cd1ff3d71009150888ea6b48572c5cb54276546751e4905eba28c307",
+    "response": {
+      "url": "www.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20061011",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    }
+  },
+  "rh104": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/dnd_frbk_20061011a_greenrd.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/dnd_frbk_20061011a_greenrd.jpg",
+    "status": 404,
+    "time": "2026-12-26T09:51:24.650Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "wa104": {
+    "url": "https://web.archive.org/web/20161101191505id_/http://archive.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+    "final": "https://web.archive.org/web/20161101191505id_/http://archive.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+    "status": 429,
+    "time": "2026-12-26T09:51:23.932Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "local": {
+    "name": "http://www.wizards.com/dnd/images/dnd_frbk_20061011a_greenrd.jpg",
+    "match": [],
+    "review": "BK-001, BK-012, BK-013"
+  },
+  "map": {
+    "original": "http://www.wizards.com/dnd/images/fx0614_borderkingdoms_bowshot.jpg",
+    "width": "250",
+    "height": "131",
+    "alt": null,
+    "before": "For all its windings, the Bowshot can be said to run north-south, link",
+    "after": "A winding wagon road through the heart of the land of Owlhold, the Bow",
+    "file": "originals/wizards-forgotten-realms/BK/fx0614_borderkingdoms#3D64B.jpg",
+    "sha256": "c5cbf0b58112a645a6abbdf68e32459dc73f2948eb6ce4a580e68af2087d6f8b",
+    "bytes": 17693,
+    "path": "/images/border-kingdoms-bowshot-1.jpg",
+    "label": "Лучный Выстрел в Совиной Твердыне. На севере Зелёная дорога связывает Оэбл и Блоутар, на юге проходит Длинноскальный тракт.",
+    "actual": [
+      250,
+      131
+    ]
+  },
+  "overview": {
+    "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_map.jpg",
+    "width": "276",
+    "height": "217",
+    "alt": null,
+    "before": "The Border Kingdoms are little more than names on a map to most folk i",
+    "after": "A Few Words of Introduction",
+    "preview": {
+      "original": "http://www.wizards.com/dnd/images/fx0322bk_borderkingdoms_mapTH.jpg",
+      "width": "276",
+      "height": "217",
+      "alt": null,
+      "before": "The Border Kingdoms are little more than names on a map to most folk i",
+      "after": "A Few Words of Introduction"
+    },
+    "file": "originals/wizards-forgotten-realms/BK/fx0322bk_borderkingdoms_map.jpg",
+    "sha256": "6beacc1ed8b2b9187f24700dabcb2ef14a7c97afa047424f5e31859b31108990",
+    "bytes": 809505,
+    "path": "/images/border-kingdoms-introduction-1.jpg",
+    "label": "Пограничные Королевства между Озером Пара и Шааром. Голубым пунктиром отмечены примерные границы владений.",
+    "actual": [
+      2000,
+      1592
+    ]
+  },
+  "article": "src/content/posts/forgotten-realms/border-kingdoms-bowshot.mdx",
+  "link": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060614a"
+}

@@ -1,0 +1,196 @@
+{
+  "enNumbers": [
+    "04",
+    "05",
+    "2006",
+    "160",
+    "14",
+    "5",
+    "8"
+  ],
+  "ruNumbers": [
+    "5",
+    "2006",
+    "160",
+    "14",
+    "5",
+    "8"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_alamontyr.jpg",
+      "width": "325",
+      "height": "222",
+      "alt": null,
+      "before": "Large town",
+      "after": "Alamontyr",
+      "file": "originals/wizards-forgotten-realms/BK/fx0405bk_borderkingdo#32D76.jpg",
+      "sha256": "5f2b45f8c88e11477e147c8820e2f02b68f66cf05939e58d4041ffbacd87c253",
+      "bytes": 28540,
+      "path": "/images/border-kingdoms-alamontyr-1.jpg",
+      "label": "Аламонтир у холмов Щитоносиц, между Озером Пара и Сумрачным лесом. К западу вдоль берега тянется Владение Дымящейся Звезды.",
+      "actual": [
+        325,
+        222
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+  ],
+  "links": [
+    "https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a"
+  ],
+  "sections": [
+    "The Border Kingdoms",
+    "Alamontyr",
+    "Forgotten Realms",
+    "Realms",
+    "Alamontyr",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Аламонтир",
+    "Об авторе"
+  ],
+  "gap": [
+    "http://www.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg"
+  ],
+  "caption": [
+    "Lake of Steam",
+    "Derlusk",
+    "Shandolphyn’s Reach",
+    "Felshroun",
+    "Luthbaern",
+    "Ythtym",
+    "The Realm of the Smoking Star",
+    "the Shieldmaidens",
+    "The Westwater Way",
+    "West Dusking River",
+    "Waevendusk River",
+    "Lammatar’s Water",
+    "Xammandas Stream",
+    "The Duskwood",
+    "Stormwind River",
+    "Zarcel’s Run",
+    "The Long Trail"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/alamontyr.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/alamontyr.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:02:15.453Z",
+    "type": "text/html",
+    "size": 7414,
+    "sha256": "6eed2112aadfc5275ded621d7ca6e163da4a66ef40c3f175b60f622e334ecfd5",
+    "comparison": [
+      {
+        "source": 6,
+        "mirror": 3,
+        "diff": []
+      },
+      {
+        "source": 7,
+        "mirror": 4,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 8,
+        "mirror": 5,
+        "diff": []
+      },
+      {
+        "source": 9,
+        "mirror": 6,
+        "diff": []
+      },
+      {
+        "source": 10,
+        "mirror": 7,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 11,
+        "mirror": 8,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "p",
+            ""
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 12,
+        "mirror": 9,
+        "diff": [
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ],
+          [
+            "",
+            " "
+          ],
+          [
+            "-",
+            " "
+          ]
+        ]
+      },
+      {
+        "source": 13,
+        "mirror": 10,
+        "diff": []
+      }
+    ]
+  }
+}

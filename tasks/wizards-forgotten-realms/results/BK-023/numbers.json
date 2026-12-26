@@ -1,0 +1,395 @@
+{
+  "enNumbers": [
+    "09",
+    "23",
+    "2006",
+    "4",
+    "7",
+    "10",
+    "4",
+    "1",
+    "3",
+    "10",
+    "5",
+    "1",
+    "1",
+    "1",
+    "10",
+    "17",
+    "14",
+    "6"
+  ],
+  "ruNumbers": [
+    "23",
+    "2006",
+    "100",
+    "4",
+    "7",
+    "10",
+    "4",
+    "1",
+    "3",
+    "10",
+    "5",
+    "1",
+    "1",
+    "1",
+    "10",
+    "17",
+    "14",
+    "6"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/dnd_frbk_20060923a_shantal.jpg",
+      "width": "325",
+      "height": "227",
+      "alt": "Grand Duchy of Shantal",
+      "before": "The Vigilant Bailiffs dominate the roads of the duchy. They are empowe",
+      "after": "It's a curiously neat and ordered settlement for the Border Kingdoms, ",
+      "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20060923a_shantal.jpg",
+      "sha256": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6",
+      "bytes": 48629,
+      "path": "/images/border-kingdoms-the-grand-duchy-of-shantal-part-1-1.jpg",
+      "label": "Великое герцогство Шантал на карте Пограничных Королевств. На врезке видны границы герцогства к северу от реки Скелптар.",
+      "actual": [
+        325,
+        227
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "The Grand Duchy of Shantal",
+    "The Vigilant Bailiffs",
+    "Local Goods",
+    "What Greets Travelers In Shantal",
+    "The History of Shantal",
+    "Wards of the Duchy",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Бдительные Попечители",
+    "Местные товары",
+    "Что ждёт путников в Шантале",
+    "История Шантала",
+    "Защитные чары герцогства",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "dnd_frbk_20060923a_shantal.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/dnd_frbk_20060923a_shantal.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6"
+  },
+  "caption": [
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "River Rith",
+    "Manywaters",
+    "River Scelptar",
+    "The Swordpoint Streams",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles",
+    "The Grand Duchy of Shantal",
+    "Border Kingdoms"
+  ],
+  "inset": {
+    "partial": [
+      "River Rith",
+      "The Swordpoint Streams",
+      "legend"
+    ],
+    "hidden": [
+      "scale"
+    ],
+    "reference": "BK-001",
+    "location": "north of River Scelptar"
+  },
+  "paragraphs": [
+    [
+      2,
+      "Some folk call Shantal \"the heart of the Border ",
+      "Иные называют Шантал «сердцем Пограничных Короле",
+      []
+    ],
+    [
+      3,
+      "The Grand Duchy today is a broad, tranquil-seemi",
+      "Нынешнее Великое герцогство — широкая, на вид бе",
+      []
+    ],
+    [
+      4,
+      "The Vigilant Bailiffs",
+      "## Бдительные Попечители",
+      []
+    ],
+    [
+      5,
+      "It's a curiously neat and ordered settlement for",
+      "Редко где в Пограничных Королевствах встретишь т",
+      [
+        "4",
+        "7"
+      ]
+    ],
+    [
+      6,
+      "The Vigilant Bailiffs dominate the roads of the ",
+      "На дорогах герцогства полновластные хозяева — Бд",
+      []
+    ],
+    [
+      7,
+      "Visiting mages are closely escorted by Bailiffs ",
+      "Пока приезжие маги в герцогстве, Попечители неот",
+      []
+    ],
+    [
+      8,
+      "Local Goods",
+      "## Местные товары",
+      []
+    ],
+    [
+      9,
+      "Shantan farmers keep livestock, grow vegetables,",
+      "Шантанские земледельцы держат скот, выращивают о",
+      [
+        "10",
+        "4",
+        "1",
+        "3",
+        "10",
+        "5"
+      ]
+    ],
+    [
+      10,
+      "What Greets Travelers In Shantal",
+      "## Что ждёт путников в Шантале",
+      []
+    ],
+    [
+      11,
+      "Almost any visitor can't help but notice at leas",
+      "Почти всякому, кто попадёт в Шантал, непременно ",
+      []
+    ],
+    [
+      12,
+      "In fact, they are retired (or semi-retired) warr",
+      "А они и впрямь воины, вышедшие в отставку (кто с",
+      []
+    ],
+    [
+      13,
+      "Visitors to Shantal will notice what seems to be",
+      "Приезжему кажется, будто своих жрецов и магов в ",
+      []
+    ],
+    [
+      14,
+      "Amenities also seem scarce. There's only one wel",
+      "На первый взгляд и удобств для приезжих маловато",
+      [
+        "1"
+      ]
+    ],
+    [
+      15,
+      "Beside the Post stands Shantal's lone combined i",
+      "Рядом с «Коновязью» стоит единственный в Шантале",
+      [
+        "1",
+        "1"
+      ]
+    ],
+    [
+      16,
+      "The History of Shantal",
+      "## История Шантала",
+      []
+    ],
+    [
+      17,
+      "The reasons for these three local peculiarities ",
+      "Откуда взялись эти три здешние странности, больш",
+      []
+    ],
+    [
+      18,
+      "The Grand Duchy was founded three generations ag",
+      "Три поколения назад Великое герцогство основал П",
+      []
+    ],
+    [
+      19,
+      "Pelindar forbade the use of magic in Shantal, as",
+      "Пелиндар запретил в Шантале пользоваться магией.",
+      [
+        "10"
+      ]
+    ],
+    [
+      20,
+      "Orsarr tried to persuade his adventuring compani",
+      "Орсарр пытался уговорить свою давнюю спутницу по",
+      [
+        "17",
+        "14",
+        "6"
+      ]
+    ],
+    [
+      21,
+      "Flyndara Rildar gave the Grand Duke what he want",
+      "Флиндара Рилдар дала великому герцогу то, чего о",
+      []
+    ],
+    [
+      22,
+      "Flyndara has been seen only rarely since. Typica",
+      "С тех пор Флиндару видят редко. Обычно она без п",
+      []
+    ],
+    [
+      23,
+      "Whatever the truth about the Official Mage's san",
+      "Как бы там ни обстояло дело с рассудком официаль",
+      []
+    ],
+    [
+      24,
+      "Wards of the Duchy",
+      "## Защитные чары герцогства",
+      []
+    ],
+    [
+      25,
+      "Shantal is protected by strong, mythal-like ward",
+      "Шантал оберегают мощные защитные чары, схожие с ",
+      []
+    ],
+    [
+      26,
+      "The wards may also have other, as-yet-unrevealed",
+      "Возможно, у защитных чар есть и другие, ещё не р",
+      []
+    ],
+    [
+      27,
+      "These wards are absolute in the village of Shant",
+      "В деревне Шантал (и в Даэрндаре), в пределах кол",
+      []
+    ],
+    [
+      28,
+      "Next installment -- the Daerndar.",
+      "В следующем выпуске — Даэрндар.",
+      []
+    ],
+    [
+      30,
+      "About the Author",
+      "## Об авторе",
+      []
+    ],
+    [
+      31,
+      "Ed Greenwood is the man who unleashed the Forgot",
+      "**Эд Гринвуд** — тот самый человек, который выпу",
+      []
+    ]
+  ],
+  "profiles": [
+    "NG female Calishite human Exp1",
+    "NG female Chondathan human Exp1s",
+    "NG male Tashalan human Ftr10",
+    "LN female Tethyrian human Wiz17",
+    "CN female Tethyrian human Wiz14/Sor6"
+  ],
+  "ratings": [
+    [
+      "Good/Cheap",
+      "хорошее качество, низкие цены"
+    ]
+  ],
+  "checks": [
+    "по дюжине всадников",
+    "с 4-го по 7-й уровень",
+    "левая кисть",
+    "ладонью к зрителю",
+    "большой палец",
+    "10 мм",
+    "4 см",
+    "1 зм",
+    "3 зм",
+    "не отгружают",
+    "весом 10 фунтов берут 5 см",
+    "За 1 см",
+    "четыре немолодые сестры",
+    "два семейства",
+    "Три поколения",
+    "почти семь футов",
+    "Трижды",
+    "по меньшей мере двенадцать",
+    "при входе в герцогство",
+    "с внешней стороны",
+    "Избранные Мистры",
+    "с Плетением",
+    "сами защитные чары вызывают",
+    "кольцевой дороги",
+    "лишь Флиндара знает",
+    "В следующем выпуске — Даэрндар."
+  ],
+  "italics": [
+    "By Ed Greenwood",
+    "dimensional anchor",
+    "web",
+    "hold person",
+    "invisibility",
+    "teleporting",
+    "Border Kingdoms",
+    "About the Author"
+  ],
+  "adjacent": [
+    {
+      "part": 1,
+      "title": "The Grand Duchy of Shantal",
+      "date": "09/23/2006",
+      "x": "dnd/frbk/20060923a"
+    },
+    {
+      "part": 2,
+      "title": "The Grand Duchy of Shantal, pt. 2",
+      "date": "10/04/2006",
+      "x": "dnd/frbk/20060930a"
+    },
+    {
+      "part": 3,
+      "title": "The Grand Duchy of Shantal, pt. 3",
+      "date": "10/11/2006",
+      "x": "dnd/frbk/20061011a"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "enNumbers": [
+    "2",
+    "000",
+    "1",
+    "4",
+    "13",
+    "1",
+    "23",
+    "000",
+    "25",
+    "000",
+    "11",
+    "300"
+  ],
+  "ruNumbers": [
+    "2001",
+    "2",
+    "000",
+    "1",
+    "4",
+    "13",
+    "1",
+    "2001",
+    "23",
+    "000",
+    "25",
+    "000",
+    "11",
+    "300"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_dragoncoast.jpg",
+      "width": "280",
+      "height": "140",
+      "alt": null,
+      "before": "Priapurl (Small Town, 2,000): Priapurl is a sleepy town along the Trad",
+      "after": "Dragon Coast Locations",
+      "sha256": "f68dbec673e5c7d081e74c2b49c7a3f62769d2ed6e88fff5a7021fb2fe3674a7",
+      "source": "WAF",
+      "bytes": 19956,
+      "path": "/images/more-lake-of-steam-and-dragon-coast-1.jpg",
+      "label": "Приапурл на Купеческой дороге к западу от Элверсульта. На севере виден Проскур, на берегу Драконьего озера — Илипур и Прос. У правого края начинается подпись Тезира.",
+      "actual": [
+        280,
+        140
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_lakesteam.jpg",
+      "width": "280",
+      "height": "177",
+      "alt": null,
+      "before": "Ankhwood: Once part of the Winterwood, this forest suffers from a stra",
+      "after": "Lake of Steam Locations",
+      "sha256": "251793ab6b1f7a3e4b6df8f762fd67ad4011733bd0d4b04902765bbfe881d60d",
+      "source": "WAF",
+      "bytes": 27042,
+      "path": "/images/more-lake-of-steam-and-dragon-coast-2.jpg",
+      "label": "На северном берегу Озера Пара стоят Минтар, Сэлмур и Анхапур. На южном — Ешпек и Тулмон. К востоку от них лежат роща Нет и Пограничные Королевства.",
+      "actual": [
+        280,
+        177
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "Rand's Travelogue",
+    "More Lake of Steam and Dragon Coast!",
+    "Forgotten Realms",
+    "Dragon Coast Locations",
+    "Priapurl (Small Town, 2,000):",
+    "Lake of Steam Locations",
+    "Ankhwood:",
+    "The Neth Stand:",
+    "Yeshpek (Large City, 23,000):",
+    "Tulmon (Metropolis, 25,000):",
+    "Plots and Rumors",
+    "Sorcerers Beware:",
+    "Oaken Trials:"
+  ],
+  "rubrics": [
+    "Приапурл (малый город, 2 000 жителей).",
+    "Анхвуд.",
+    "Роща Нет.",
+    "Ешпек (большой город, 23 000 жителей).",
+    "Тулмон (мегаполис, 25 000 жителей).",
+    "Чародеи, берегитесь!",
+    "Испытания в дубраве."
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "fromText": [
+    "2",
+    "000",
+    "1",
+    "4",
+    "13",
+    "1",
+    "23",
+    "000",
+    "25",
+    "000",
+    "11",
+    "300"
+  ],
+  "demo": {
+    "Small Town, 2,000": "малый город, 2 000 жителей",
+    "Large City, 23,000": "большой город, 23 000 жителей",
+    "Metropolis, 25,000": "мегаполис, 25 000 жителей",
+    "over 300 years": "больше 300 лет"
+  },
+  "stats": {
+    "LN female human Ftr1/Nbl4": "законно-нейтральная, *LN*, женщина, человек, воин (*Ftr*) 1 / дворянка (*Nbl*) 4",
+    "LN female human Ftr13/Rog1": "законно-нейтральная, женщина, человек, воин 13 / плут (*Rog*) 1",
+    "LN male human Sor11": "законно-нейтральный, мужчина, человек, чародей (*Sor*) 11"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/dragon_coast.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/dragon_coast.shtml",
+    "status": 200,
+    "time": "2026-12-26T02:33:50.305Z",
+    "type": "text/html",
+    "size": 8082,
+    "hash": "4331e7080f820ad2f12c37f83363cf81a953ae0f5aa7d46aa9c86396eddd4c3c",
+    "readings": [
+      "Mindgulph Mercenary Company",
+      "Ankhwood",
+      "vial",
+      "Oaken Trials",
+      "LN female human Ftr1/Nbl4",
+      "LN female human Ftr13/Rog1",
+      "LN male human Sor11"
+    ]
+  }
+}

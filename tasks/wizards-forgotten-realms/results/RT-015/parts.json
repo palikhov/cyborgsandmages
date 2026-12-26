@@ -1,0 +1,88 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Evereska.html",
+      "title": "Rand's Travelogue: More Evereska",
+      "printId": "fr/fx20021009rt",
+      "sha256": "b7b5c0adc670732799c6a34ef16277d6b8b0c29013d548bf9e0262ddd0b5ff06",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20021009rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "63bd88bddc05b53c1531803c5614af1d5e3b5d7ab59cea0847b5f13c4180032d",
+      "first": "Rand's Travelogue More Evereska By Ed Greenwood and Jason Carl Rand Sharpsword, collector of bits of travel and geographical infor",
+      "last": " steps to expand her area of influence. Will she continue to grow in power? Can she take over the whole city if given enough time?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rt\">More Evereska</a> (2002-10-09)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rt\">Rand’s Travelogue: More Evereska</a> (2002-10-09)</li>"
+      ],
+      "related": [
+        "More Evereska.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/catalog/product.asp?88567"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "width": "88",
+          "height": "88",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_silvermarches1_med.jpg",
+          "width": "500",
+          "height": "415",
+          "alt": null,
+          "before": "Since metal ore was scarce in the hills and the rock beneath the city,",
+          "after": "",
+          "sha256": "ffb9252ff4485d01040d2c0acff7a2092bc2d3236ce5a0e0eb196222bef0b566",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "catalog": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  }
+}

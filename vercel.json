@@ -3,6 +3,22 @@
 		{
 			"source": "/rss.xml",
 			"headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }]
+		},
+		{
+			"source": "/article-images/:image(v[0-9]+-[0-9a-f]{32}-[0-9]+).webp",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+		},
+		{
+			"source": "/pagefind/pagefind.:name([a-z-]+_[0-9a-f]{10,}).pf_meta",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
+		},
+		{
+			"source": "/pagefind/index/:name([a-z-]+_[0-9a-f]{7,}).pf_index",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
+		},
+		{
+			"source": "/pagefind/fragment/:name([a-z-]+_[0-9a-f]{7,}).pf_fragment",
+			"headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
 		}
 	],
 	"redirects": [

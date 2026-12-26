@@ -1,0 +1,337 @@
+{
+  "enNumbers": [
+    "10",
+    "25",
+    "2006",
+    "50",
+    "1342",
+    "2",
+    "2",
+    "8",
+    "2",
+    "12",
+    "5",
+    "4",
+    "12",
+    "100",
+    "2"
+  ],
+  "ruNumbers": [
+    "25",
+    "2006",
+    "100",
+    "50",
+    "1342",
+    "2",
+    "2",
+    "8",
+    "2",
+    "12",
+    "5",
+    "4",
+    "12",
+    "100",
+    "2"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/dnd_frbk_20061025a_hawkg.jpg",
+      "width": "325",
+      "height": "227",
+      "alt": "Hawkgarth",
+      "before": "Today, Hawkgarth's grave is a grassy barrow, almost all of the wild wo",
+      "after": "Named for the now-dead pirate and soldier-of-fortune who founded it, H",
+      "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20061025a_hawkg.jpg",
+      "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73",
+      "bytes": 48716,
+      "path": "/images/border-kingdoms-hawkgarth-1.jpg",
+      "label": "Хокгарт на карте Пограничных Королевств. На врезке видна западная граница владения у реки Скелптар, к югу от Хокгарта отмечен хутор Римдил.",
+      "actual": [
+        325,
+        227
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "Hawkgarth",
+    "The Wood of Many Monsters",
+    "Histokle's Lair",
+    "Histokle's Dark Throne",
+    "Histokle's Company",
+    "Hawkgarth's Hill",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Лес Множества Чудовищ",
+    "Логово Хистокле",
+    "Тёмный трон Хистокле",
+    "В обществе Хистокле",
+    "Холм Хокгарта",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "dnd_frbk_20061025a_hawkg.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/dnd_frbk_20061025a_hawkg.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "94278c4a2883b69a4abb0a969bc894526df8a11922977343a167bf11e4d82c73"
+  },
+  "caption": [
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "Rymdyl",
+    "River Scelptar",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles",
+    "Hawkgarth",
+    "Border Kingdoms"
+  ],
+  "inset": {
+    "visible": [
+      "Rymdyl",
+      "Hawkgarth"
+    ],
+    "hidden": [
+      "scale"
+    ],
+    "partial": [
+      "legend"
+    ],
+    "reference": "BK-001",
+    "location": "south bank of River Scelptar"
+  },
+  "paragraphs": [
+    [
+      2,
+      "Aye, I recall the Border Kingdoms. Thirty nights",
+      "> *А то как же, помню я Пограничные Королевства.",
+      []
+    ],
+    [
+      3,
+      "Urdagus Malawree, adventurer of Nimpeth speaking",
+      "> Урдагус Малаври, искатель приключений из Нимпе",
+      []
+    ],
+    [
+      4,
+      "Named for the now-dead pirate and soldier-of-for",
+      "Хокгарт назван в честь своего основателя, ныне п",
+      []
+    ],
+    [
+      5,
+      "Today, Hawkgarth's grave is a grassy barrow, alm",
+      "Ныне могила Хокгарта — поросший травой курган. О",
+      [
+        "50"
+      ]
+    ],
+    [
+      6,
+      "Yet many adventurers brave the perils of the rui",
+      "И всё же, когда луна высоко, многие искатели при",
+      []
+    ],
+    [
+      7,
+      "Histokle's Lair",
+      "## Логово Хистокле",
+      []
+    ],
+    [
+      8,
+      "Histokle's lair is a labyrinth of rooms containi",
+      "Логово Хистокле — целый лабиринт комнат. В них о",
+      []
+    ],
+    [
+      9,
+      "Histokle's Dark Throne",
+      "## Тёмный трон Хистокле",
+      []
+    ],
+    [
+      10,
+      "The ability augmentation of the throne affects e",
+      "Каждому существу трон повышает значение характер",
+      []
+    ],
+    [
+      11,
+      "Where the throne came from and who gave it this ",
+      "Откуда взялся трон и кто наделил его такой силой",
+      []
+    ],
+    [
+      12,
+      "Histokle's Company",
+      "## В обществе Хистокле",
+      []
+    ],
+    [
+      13,
+      "Many powerful mages don't seek out the manor to ",
+      "Многие могущественные маги разыскивают усадьбу в",
+      []
+    ],
+    [
+      14,
+      "Sometimes -- as when those openly purporting to ",
+      "Иной раз Хистокле с наслаждением уничтожает гост",
+      []
+    ],
+    [
+      15,
+      "A few mages have so impressed or befriended Hist",
+      "Нескольким магам удалось так поразить Хистокле и",
+      []
+    ],
+    [
+      16,
+      "One such visitor was the sorceress Harathralee o",
+      "Одной из таких посетительниц была чародейка (*so",
+      []
+    ],
+    [
+      17,
+      "Hawkgarth's Hill",
+      "## Холм Хокгарта",
+      []
+    ],
+    [
+      18,
+      "Though wooded, the resting place of the dead fou",
+      "Холм, на котором похоронен основатель Хокгарта, ",
+      []
+    ],
+    [
+      19,
+      "One wizard's chapbook ( A Life of Wonders by Har",
+      "В книжке *«Жизнь, полная чудес»*, изданной в 134",
+      [
+        "1342",
+        "2",
+        "2",
+        "8",
+        "2",
+        "12",
+        "5",
+        "4",
+        "12",
+        "100"
+      ]
+    ],
+    [
+      20,
+      "Next installment -- Hawkgarth part 2.",
+      "В следующем выпуске — Хокгарт, часть 2.",
+      [
+        "2"
+      ]
+    ],
+    [
+      22,
+      "About the Author",
+      "## Об авторе",
+      []
+    ],
+    [
+      23,
+      "Ed Greenwood is the man who unleashed the Forgot",
+      "**Эд Гринвуд** — тот самый человек, который выпу",
+      []
+    ]
+  ],
+  "checks": [
+    "Тридцать ночей",
+    "тридцать дней",
+    "в 50 футах",
+    "когда лунный свет падает",
+    "значение одной случайно выбранной характеристики",
+    "только один раз",
+    "уснёт",
+    "проснётся",
+    "целый час без перерыва",
+    "последней дюжины жрецов",
+    "в случайные места",
+    "на верную смерть",
+    "на юго-восточном склоне",
+    "остриём вниз",
+    "вскоре вернуть",
+    "над гробом Хокгарта",
+    "в 1342 ЛД",
+    "+2 к броску атаки",
+    "Среднего (*Medium*) размера и меньше",
+    "Большого (*Large*) размера и крупнее",
+    "Раз в день",
+    "бонусом +5",
+    "При тех же условиях",
+    "одну магическую атаку",
+    "100% магии",
+    "в том числе на сам источник",
+    "В следующем выпуске — Хокгарт, часть 2."
+  ],
+  "sword": {
+    "vsUndead": 0,
+    "attack": "+2",
+    "MediumOrBelow": "2d8",
+    "LargeOrAbove": "2d12",
+    "commanded": {
+      "daily": "shrewd strike",
+      "attack": "+5",
+      "damage": "4d12",
+      "spell turning": "same preconditions",
+      "chosenAttacks": 1,
+      "reflected": "100%",
+      "includeSource": true
+    }
+  },
+  "italics": [
+    "By Ed Greenwood",
+    "Aye, I recall the Border Kingdoms. Thirty nights of battling monsters and thirty days of trying to sleep while cheerful local farmers tried to plow us under or make us go sleep in their pigyards instead of on top of their radishes. We were deep in the woods near Hawkgarth before I discovered our commander had been replaced by a succubus. Wha td'you mean, how'd I find out? It was my turn to find the softest radishes for her bed, o'course. Hey? What'd I do then? Bid her a pleasant evening, made my apologies to the poor lad she was kneeling on -- and ran like a summer storm all the way back to the Vilhon!",
+    "teleport",
+    "dimension door",
+    "passwall",
+    "summoning",
+    "A Life of Wonders",
+    "Aershivar Blackblade",
+    "shrewd strike",
+    "spell turning",
+    "About the Author"
+  ],
+  "adjacent": [
+    {
+      "part": 1,
+      "title": "Hawkgarth",
+      "subtitle": "The Wood of Many Monsters",
+      "date": "10/25/2006",
+      "x": "dnd/frbk/20061025a"
+    },
+    {
+      "part": 2,
+      "title": "Hawkgarth pt. 2",
+      "subtitle": "The Countryside",
+      "date": "11/01/2006",
+      "x": "dnd/frbk/20061101a"
+    }
+  ]
+}

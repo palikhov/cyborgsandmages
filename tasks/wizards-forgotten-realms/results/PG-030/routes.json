@@ -1,0 +1,317 @@
+{
+  "art": [
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "width": "181",
+      "height": "180",
+      "alt": null
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_04_1m_xdj021s.jpg",
+      "width": "275",
+      "height": "200",
+      "alt": null,
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_1m.jpg",
+      "sha256": "a9d1ca9d6f3d99f976a3f1ef243e304758d5e6bdc30735ebf1a1fe09633db949"
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "width": "250",
+      "height": "338",
+      "alt": null
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_04_2m_dh21.jpg",
+      "width": "300",
+      "height": "215",
+      "alt": null,
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_2m.jpg",
+      "sha256": "c73d10b6df303e60ed1966e0c9d80842bdcc8ea520368145854868d2c0c80ee8"
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_04_3m_dcjn201.jpg",
+      "width": "300",
+      "height": "282",
+      "alt": null,
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_3m.jpg",
+      "sha256": "79ed8ca26010a48ee6fcbd443e7dce63d9d90bff996a8233b65419330453af4d"
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "width": "250",
+      "height": "262",
+      "alt": null
+    },
+    {
+      "original": "http://archive.wizards.com/dnd/images/pg_04_4m_hk43.jpg",
+      "width": "300",
+      "height": "210",
+      "alt": null,
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_4m.jpg",
+      "sha256": "5c75c12ec2622268faadd230d7855f6a392bcb81b322e7df9b6a6366ae7ca375"
+    }
+  ],
+  "captures": [
+    {
+      "url": "archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101222007/http://archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+          "timestamp": "20161101222007"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602142915/http://www.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+          "timestamp": "20090602142915"
+        }
+      },
+      "timestamp": "20040114"
+    },
+    {
+      "url": "archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101202409/http://archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+          "timestamp": "20161101202409"
+        }
+      },
+      "timestamp": "20161101"
+    },
+    {
+      "url": "www.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602132324/http://www.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+          "timestamp": "20090602132324"
+        }
+      },
+      "timestamp": "20040114"
+    },
+    {
+      "url": "archive.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20161101",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    },
+    {
+      "url": "www.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20090602132411/http://www.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+          "timestamp": "20090602132411"
+        }
+      },
+      "timestamp": "20040114"
+    }
+  ],
+  "actual": [
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:33:14.370Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:33:19.194Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "http://archive.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "final": "https://archive.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "status": 404,
+      "time": "2026-12-26T01:33:26.716Z",
+      "type": "image/gif",
+      "size": 78
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_010704_med_hx021.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_010704_med_hx021.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:33:13.726Z",
+      "type": "application/json",
+      "size": 308
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_010704_med_hx021.jpg&timestamp=20040114",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_010704_med_hx021.jpg&timestamp=20040114",
+      "status": 200,
+      "time": "2026-12-26T01:33:16.386Z",
+      "type": "application/json",
+      "size": 300
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_04_1_h92s1.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_04_1_h92s1.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:33:18.368Z",
+      "type": "application/json",
+      "size": 296
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_04_1_h92s1.jpg&timestamp=20040114",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_04_1_h92s1.jpg&timestamp=20040114",
+      "status": 200,
+      "time": "2026-12-26T01:33:20.849Z",
+      "type": "application/json",
+      "size": 288
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_04_3_dnv032.jpg&timestamp=20161101",
+      "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Fpg_04_3_dnv032.jpg&timestamp=20161101",
+      "status": 200,
+      "time": "2026-12-26T01:33:26.058Z",
+      "type": "application/json",
+      "size": 185
+    },
+    {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_04_3_dnv032.jpg&timestamp=20040114",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Fpg_04_3_dnv032.jpg&timestamp=20040114",
+      "status": 200,
+      "time": "2026-12-26T01:33:29.571Z",
+      "type": "application/json",
+      "size": 290
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/pix/",
+      "status": 200,
+      "time": "2026-12-26T01:32:36.871Z",
+      "type": "text/html;charset=ISO-8859-1",
+      "size": 1426
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/index.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/index.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:32:36.358Z",
+      "type": "text/html",
+      "size": 13149
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/mulmaster.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/mulmaster.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:32:52.794Z",
+      "type": "text/html",
+      "size": 10238
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/luskan.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/luskan.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:32:54.071Z",
+      "type": "text/html",
+      "size": 10117
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/ankhapur.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/ankhapur.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:32:55.336Z",
+      "type": "text/html",
+      "size": 13464
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/lightsinger.shtml",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/lightsinger.shtml",
+      "status": 200,
+      "time": "2026-12-26T01:32:56.615Z",
+      "type": "text/html",
+      "size": 8279
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_1m.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_1m.jpg",
+      "status": 200,
+      "time": "2026-12-26T01:32:53.468Z",
+      "type": "image/jpeg",
+      "size": 30635
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_2m.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_2m.jpg",
+      "status": 200,
+      "time": "2026-12-26T01:32:54.744Z",
+      "type": "image/jpeg",
+      "size": 26245
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_3m.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_3m.jpg",
+      "status": 200,
+      "time": "2026-12-26T01:32:56.011Z",
+      "type": "image/jpeg",
+      "size": 29181
+    },
+    {
+      "url": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_4m.jpg",
+      "final": "https://www.realmshelps.net/faerun/portals/moonstars/pix/pg_04_4m.jpg",
+      "status": 200,
+      "time": "2026-12-26T01:32:57.288Z",
+      "type": "image/jpeg",
+      "size": 24792
+    },
+    {
+      "url": "https://web.archive.org/web/20161101222007id_/http://archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "final": "https://web.archive.org/web/20161101222007id_/http://archive.wizards.com/dnd/images/pg_010704_med_hx021.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:37:20.890Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20161101202409id_/http://archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "final": "https://web.archive.org/web/20161101202409id_/http://archive.wizards.com/dnd/images/pg_04_1_h92s1.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:33:54.604Z",
+      "type": "text/html",
+      "size": 1869
+    },
+    {
+      "url": "https://web.archive.org/web/20090602132411id_/http://www.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "final": "https://web.archive.org/web/20090602132411id_/http://www.wizards.com/dnd/images/pg_04_3_dnv032.jpg",
+      "status": 429,
+      "time": "2026-12-26T01:35:45.966Z",
+      "type": "text/html",
+      "size": 1869
+    }
+  ],
+  "dates": "Gateways-Bandit.html подтверждает 20040107x. Оглавление и указатель 14, 17, 21, 28 января 2004. Печатные ключи 07, 14, 21, 28a.",
+  "oddities": [
+    "The Mulmaster portal exists in a dark corner of the Scarlet Hippogriff Trading Concern's main warehouse, near the road that leads south out of the city into the Vast. A prearranged stack of crates forms an 8-foot-high by 4-foot-wide doorway that frames the portal. Though the stack looks like a pile of loose crates, they have been permanently nailed into this configuration. This portal is part of the circuit that includes all the portals detailed in this series and, likely, several more that are unknown as of this writing. As with all the portals in this circuit (and perhaps all Moonstars portals of \"standard security,\" not counting those known only to the Blackstaff, his wife Laeral, and perhaps a few others), the portal is activated with a particular Elven phrase that includes the destination the traveler seeks. (DMs are left to devise their own \"key phrases\" to maintain the mystery of these and all portals. )",
+    "The owner of the Scarlet Griffin Trading Concern does not actually belong to the Moonstars, but he is friendly both to the group's founder and its goals. Temblar Rankinson (CG male halfling Rog 6) had his family fortune saved by the Blackstaff when the Chosen of Mystra revealed a Zhent plot to take over the family's shipping business (among many others) in an attempt to monopolize shipping in the region not long before the destruction of Zhentil Keep by Cyric. Since then, Temblar has rebuilt his business and, until recently, was content to make money in the face of the Zhents. Now, with the High Blade throwing in with the Zhentarim and marrying the First Princess of Thay and tharchion of Eltabbar, Dmitra Flass, Temblar happily acceded to the Blackstaff's request to place a portal on his property in the city. Should the portal or its users ever be discovered, both Temblar's coster and his life would be forfeit.",
+    "Dread Warriors: CR 3; Medium undead; HD 4d12; hp 26; Init +0; Spd 20 ft.; AC 16, touch 10, flat-footed 16; Base Atk +2; Grp +4; Atk +5 melee (1d8+3/x3, battleaxe); Full Atk +5 melee (1d8+3/x3, battleaxe); SQ darkvision 60 ft., undead traits; AL NE; SV Fort +1, Ref +1, Will +4; Str 15, Dex 11, Con -, Int 5, Wis 11, Cha 6.",
+    "Undead Traits: A dread warrior is immune to mind-affecting effects, poison, sleep effects, paralysis, stunning, disease, death effects, and any effect that requires a Fortitude save unless it also works on objects or is harmless. It is not subject to critical hits, nonlethal damage, ability damage to its physical ability scores, ability drain, energy drain, fatigue, exhaustion, or death from massive damage. It cannot be raised, and resurrection works only if it is willing. Darkvision 60 ft.",
+    "One such locale is Luskan, and that's why a Moonstars portal is there. While the High Captains of Luskan, five former pirates and freebooters, are the public faces of rule in the city, the residents and many visitors know that the true power in Luskan resides within the Host Tower of the Arcane, the home and headquarters of the Arcane Brotherhood, a group of evil and ambitious mages. What concerns the Moonstars is the recent upheavals within the ranks of the Brotherhood. The Archmage Arcane, Arklem Greeth (LE male lich Wiz16/Archmage2), barely escaped with his life after an attempted coup by two of his former lieutenants. While convalescing in Mirabar, Arklem was approached by Nyphithys, an erinyes (see page 54 of the revised Monster Manual ). She promised him immortality as a lich and aid in his vengeance against the would-be assassins and, in exchange, all she said she wanted was to help Arklem and the Arcane Brotherhood conquer the entire North. Arklem has set his sights first on the new confederation known as the Silver Marches; he feels that its youth and untested resolve in the face of true danger will prove to be its undoing. If the Silver Marches should fall, then the rest of the North would lie wide open for the taking.",
+    "One place that has seen Moonstars activity recently is the city of Ankhapur, which is on the northern shore of the Lake of Steam. Not long ago, a powerful Cyricist mage named Pristoleph (CE male fire genasi Sor8/Dev5 of Cyric) took over the neighboring city of Innarlith, the largest trading city on the eastern half of the Lake of Steam. As Ankhapur has, in recent years, built new roads and improved trade conditions there, the new Cyricist regime in Innarlith views the city ruled by King Janol I (NG male human Rog10) as a threat to its incredibly lucrative trade income. Further, Ankhapur is the nearest large city to Innarlith and it naturally becomes a logical target for Cyricist expansion. Additionally, Pristoleph has invited a Thayan enclave into Innarlith, one of the few independent city-states that had been able to resist the lure of the Thayan magic-item trade.",
+    "Advanced Grick: CR 3; Medium aberration; HD 4d8; hp 18; Init +6; Spd 30 ft., climb 20 ft.; AC 16, touch 12, flat-footed 14; Base Atk +3; Grp +5; Atk +5 melee (1d4+2, tentacle); Full Atk +5 melee (1d4+2, 4 tentacles) and +0 melee (1d3+1, bite); SQ damage reduction 10/magic, darkvision 60 ft., scent; AL N; SV Fort +1, Ref +3, Will +6; Str 14, Dex 14, Con 11, Int 3, Wis 14, Cha 5.",
+    "Banelar: CR 7; Huge magical beast; HD 7d10+35; hp 73; Init +5; Spd 30 ft., swim 30 ft.; AC 14, touch 9, flat-footed 13; Base Atk +7; Grp +23; Atk +13 melee (2d4+8, sting); Full Atk +13 melee (2d4+8, sting) and +8 melee (1d3+4, bite); Space/Reach 15 ft./15 ft.; SA magic items, poison, spells; SQ darkvision 60 ft., fast healing 2, immunities (acid, poison), low-light vision, resist petrification; AL LE; SV Fort +10, Ref +6, Will +7; Str 26, Dex 13, Con 21, Int 17, Wis 16, Cha 16.",
+    "Cleric Spells Prepared (5/4/4/3; save DC 13 + spell level): 0 -- create water, detect magic, guidance, read magic, resistance; 1st -- bane, cause fear, doom, protection from good; 2nd -- bull's strength, darkness, desecrate, silence; 3rd -- blindness/deafness, contagion, dispel magic.",
+    "Trina: Female tressym familiar; CR --; Tiny magical beast; HD 1/2 d10 (effective 7d10); hp 18; Init +2; Spd 30 ft., fly 50 ft. (good); AC 18, touch 14, flat-footed 16; Base Atk +4; Grp -8; Atk +8 melee (1d2-4, claw); Full Atk +8 melee (1d2-4, 2 claws) and +3 melee (1d3-4, bite); Space/Reach 2-1/2 ft./0 ft.; SQ darkvision, low-light vision, poison immunity, scent; AL CG; SV Fort +2, Ref +7, Will +6; Str 3, Dex 15, Con 10, Int 12, Wis 12, Cha 13.",
+    "Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex saving throw for half damage, Trina takes no damage if she makes a successful saving throw and half damage even if the saving throw fails."
+  ]
+}

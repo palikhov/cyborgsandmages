@@ -1,0 +1,60 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Western Heartlands.html",
+      "title": "Rand's Travelogue: More of the Western Heartlands!",
+      "printId": "fr/fx20020703rt",
+      "sha256": "8e6c6be1c7b5b2411d68317a5f02efafb46f2a51c4a9ed1a57f6789d8342e088",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020703rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020703rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "547193c5ede45fdabd6df3c6866c64fa8f1543e1868a28981644b4a8784bc1b6",
+      "first": "Rand's Travelogue More of the Western Heartlands! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geographical",
+      "last": "e castle is that it seems to be upside down. Each person sees the same room, also. What is this dream? Can anyone figure this out?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020703rt\">More of the Western Heartlands!</a> (2002-07-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020703rt\">Rand’s Travelogue: More of the Western Heartlands!</a> (2002-07-03)</li>"
+      ],
+      "related": [
+        "More Western Heartlands.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "width": "88",
+          "height": "88",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "source": "WAF"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/rt_wheart.jpg",
+          "width": "500",
+          "height": "359",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "17389353ab27425a36ee7dd2483f15d0217733d9c2a3edb38af0ea1d8f3f363e",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

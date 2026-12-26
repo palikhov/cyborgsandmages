@@ -1,0 +1,53 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/More Unapproachable East.html",
+      "title": "Rand's Travelogue: More of the Unapproachable East!",
+      "printId": "fr/fx20020313rt",
+      "sha256": "4bd88ec35c3ee8d5c1f4e2b1c04223d13a7b12a402b09b83acddbc14c1f77229",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020313rt",
+      "waf": true,
+      "instances": 2,
+      "bodySha": "594e8bf410fd16aa97bd90e9f68d45caf9e4cfbdab1a3b4b9e23636fe85eafce",
+      "first": "Rand's Travelogue More of the Unapproachable East! By Rand Sharpsword Rand Sharpsword, collector of bits of travel and geographica",
+      "last": "such a spellcaster go to gain information about a Red Wizard's work? Could it involve a bit of spy work for ambitious adventurers?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt\">More of the Unapproachable East!</a> (2002-03-13)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020313rt\">Rand’s Travelogue: More of the Unapproachable East!</a> (2002-03-13)</li>"
+      ],
+      "related": [
+        "More Unapproachable East.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7",
+            "http://boards.wizards.com/rpg-bin/ultimatebb.cgi?category=7"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.wizards.com/catalog/product.asp?wtc11836"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/uneast.jpg",
+          "width": "500",
+          "height": "441",
+          "alt": null,
+          "before": "",
+          "after": "",
+          "sha256": "4060a731c5e67428ad56dd390f998e718bb3dd2aa2575d45172555de71653462",
+          "source": "WAF"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}

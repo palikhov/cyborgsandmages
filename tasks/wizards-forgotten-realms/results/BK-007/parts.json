@@ -1,0 +1,111 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/BK/Barony of Great Oak.html",
+      "title": "The Border Kingdoms: Barony of Great Oak",
+      "printId": "dnd/frbk/20060503a",
+      "sha256": "14be9f84a5b319a9eccfd0ffa602453023cbf95f416beb76415f056195e487ba",
+      "encoding": "utf-8",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/frbk/20060503a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/frbk/20060503a&pf=true",
+      "date": "05/03/2006",
+      "by": "Ed Greenwood",
+      "first": "The Barony of Great Oak This land occupies the high, wooded hills on the north bank of the River Scelptar, just downstream from it",
+      "last": "t Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a\">Barony of Great Oak</a> (2006-05-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/frbk/20060503a\">Barony of Great Oak</a> (2006-05-03)</li>"
+      ],
+      "related": [
+        "Barony of Blacksaddle.html",
+        "Barony of Great Oak.html",
+        "Bedorn.html",
+        "Beldargan.html"
+      ],
+      "menu": [
+        [
+          "Barony of Great Oak",
+          "/default.asp?x=dnd/frbk/20060503a"
+        ],
+        [
+          "05/03/2006",
+          "/default.asp?x=dnd/frbk/20060503a"
+        ],
+        [
+          "Barony of Blacksaddle",
+          "/default.asp?x=dnd/frbk/20060426a"
+        ],
+        [
+          "04/26/2006",
+          "/default.asp?x=dnd/frbk/20060426a"
+        ],
+        [
+          "Arthyn",
+          "/default.asp?x=dnd/frbk/20060419a"
+        ],
+        [
+          "04/19/2006",
+          "/default.asp?x=dnd/frbk/20060419a"
+        ],
+        [
+          "Arnglar",
+          "/default.asp?x=dnd/frbk/20060412a"
+        ],
+        [
+          "04/12/2006",
+          "/default.asp?x=dnd/frbk/20060412a"
+        ],
+        [
+          "Alamontyr",
+          "/default.asp?x=dnd/frbk/20060405a"
+        ],
+        [
+          "04/05/2006",
+          "/default.asp?x=dnd/frbk/20060405a"
+        ],
+        [
+          "The Border Kingdoms: Barony of Great Oak",
+          "/default.asp?x=dnd/frbk/20060503a"
+        ],
+        [
+          "05/03/2006",
+          "/default.asp?x=dnd/frbk/20060503a"
+        ],
+        [
+          "The Border Kingdoms: Barony of Blacksaddle",
+          "/default.asp?x=dnd/frbk/20060426a"
+        ],
+        [
+          "04/26/2006",
+          "/default.asp?x=dnd/frbk/20060426a"
+        ]
+      ],
+      "links": [],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_greatoak.jpg",
+          "width": "300",
+          "height": "242",
+          "alt": null,
+          "before": "Baron Brammath Freen, once a minor noble of Chessenta (a handsome, agi",
+          "after": "This land occupies the high, wooded hills on the north bank of the Riv",
+          "file": "originals/wizards-forgotten-realms/BK/fx0503bk_borderkingdo#3A5B7.jpg",
+          "sha256": "f6927ffb2c6c8649d1f615b14f643a5c50791acb8f6f2ccd5742561bba28e8e3"
+        },
+        {
+          "original": "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg",
+          "width": "225",
+          "height": "280",
+          "alt": null,
+          "before": "The Various Locales Copperdelve is a small underground city overlying ",
+          "after": "To certain sages, decadent nobles, and fellowships of adventurers acro"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "http://www.wizards.com/dnd/images/fx0503bk_borderkingdoms_garagos.jpg"
+  ],
+  "header": "frbk_sm1.jpg — общий значок 30 HTML, см. BK-001/routes.json"
+}

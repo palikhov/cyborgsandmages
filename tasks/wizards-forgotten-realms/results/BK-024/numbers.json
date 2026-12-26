@@ -1,0 +1,567 @@
+{
+  "enNumbers": [
+    "10",
+    "04",
+    "2006",
+    "2",
+    "4",
+    "12",
+    "10",
+    "10",
+    "1",
+    "3",
+    "1",
+    "4",
+    "4",
+    "4",
+    "1",
+    "4",
+    "1",
+    "200",
+    "9",
+    "6",
+    "4",
+    "6",
+    "1",
+    "6",
+    "60",
+    "40",
+    "80",
+    "1",
+    "6",
+    "4",
+    "6",
+    "1",
+    "3",
+    "1",
+    "1",
+    "6",
+    "4",
+    "6",
+    "3",
+    "4",
+    "3",
+    "6",
+    "3",
+    "4"
+  ],
+  "ruNumbers": [
+    "4",
+    "2006",
+    "100",
+    "4",
+    "12",
+    "10",
+    "1",
+    "10",
+    "2",
+    "3",
+    "4",
+    "1",
+    "3",
+    "1",
+    "4",
+    "5",
+    "4",
+    "4",
+    "1",
+    "4",
+    "1",
+    "200",
+    "6",
+    "9",
+    "6",
+    "4",
+    "6",
+    "1",
+    "6",
+    "7",
+    "60",
+    "40",
+    "80",
+    "8",
+    "1",
+    "6",
+    "4",
+    "6",
+    "1",
+    "3",
+    "1",
+    "9",
+    "1",
+    "6",
+    "4",
+    "6",
+    "10",
+    "3",
+    "4",
+    "3",
+    "6",
+    "3",
+    "4"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/dnd_frbk_20060923a_shantal.jpg",
+      "width": "325",
+      "height": "227",
+      "alt": "Grand Duchy of Shantal",
+      "before": "Twice the Grand Duke has granted permission for travelers to try to re",
+      "after": "The Daerndar hold great attraction for mages, because they're full of ",
+      "file": "originals/wizards-forgotten-realms/BK/dnd_frbk_20060923a_shantal.jpg",
+      "sha256": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6",
+      "bytes": 48629,
+      "path": "/images/border-kingdoms-the-grand-duchy-of-shantal-part-1-1.jpg",
+      "label": "Великое герцогство Шантал на карте Пограничных Королевств. На врезке видны границы герцогства к северу от реки Скелптар.",
+      "actual": [
+        325,
+        227
+      ]
+    }
+  ],
+  "sourceLinks": [],
+  "links": [],
+  "sections": [
+    "The Border Kingdoms",
+    "The Grand Duchy of Shantal, pt. 2",
+    "Daerndar Effects Table (d10)",
+    "The Future of the Duchy",
+    "About the Author",
+    "Ed Greenwood",
+    "Forgotten Realms"
+  ],
+  "rubrics": [
+    "Таблица эффектов Даэрндара (к10)",
+    "Будущее герцогства",
+    "Об авторе"
+  ],
+  "fullMap": "/images/border-kingdoms-introduction-1.jpg",
+  "localJpeg": {
+    "prefix": "dnd_frbk_20060923a_shantal.jpg",
+    "files": [
+      "originals/wizards-forgotten-realms/BK/dnd_frbk_20060923a_shantal.jpg"
+    ],
+    "matchedBy": [
+      "exactName",
+      "captions",
+      "fullMap"
+    ],
+    "sha256": "8de0997c2fa182dcc53bd1044bdfab9f2c813e75cb1bb733e1b1b5545a13dad6"
+  },
+  "caption": [
+    "N",
+    "Lake of Steam",
+    "Shining Sea",
+    "River Rith",
+    "Manywaters",
+    "River Scelptar",
+    "The Swordpoint Streams",
+    "Large City",
+    "Small City",
+    "Large Town",
+    "Small Town",
+    "Village",
+    "Hamlet",
+    "Thorp",
+    "miles",
+    "The Grand Duchy of Shantal",
+    "Border Kingdoms"
+  ],
+  "inset": {
+    "partial": [
+      "River Rith",
+      "The Swordpoint Streams",
+      "legend"
+    ],
+    "hidden": [
+      "scale"
+    ],
+    "reference": "BK-001",
+    "location": "north of River Scelptar"
+  },
+  "paragraphs": [
+    [
+      2,
+      "The Daerndar, or \"Heart of Spells,\" is a series ",
+      "Даэрндар, или «Сердце Заклинаний», — цепь сухих ",
+      []
+    ],
+    [
+      3,
+      "Such reckless fools have a lot of digging to do.",
+      "Много же придётся копать этим отчаянным дурням! ",
+      []
+    ],
+    [
+      4,
+      "The Daerndar hold great attraction for mages, be",
+      "Чем же Даэрндар так манит магов? Пещеры полны ма",
+      [
+        "4",
+        "12"
+      ]
+    ],
+    [
+      5,
+      "Twice the Grand Duke has granted permission for ",
+      "Дважды великий герцог разрешал путникам попытать",
+      []
+    ],
+    [
+      6,
+      "Years ago, the Arcanauh accidentally broke into ",
+      "Много лет назад Арканаух, расширяя свои подвалы,",
+      []
+    ],
+    [
+      7,
+      "Blue-green, glowing mists now drift endlessly th",
+      "По пещерам теперь без конца клубится светящийся ",
+      []
+    ],
+    [
+      8,
+      "Only a few spells known to Flyndara can safely b",
+      "Лишь несколько известных Флиндаре заклинаний мож",
+      []
+    ],
+    [
+      9,
+      "In storm-free times, Daerndar magic teleports be",
+      "В затишье магия Даэрндара телепортирует в пещеры",
+      []
+    ],
+    [
+      10,
+      "All magic items brought into the Daerndar float ",
+      "Выпустите из рук любой принесённый в Даэрндар ма",
+      []
+    ],
+    [
+      11,
+      "Moreover, the Daerndar walls seem to move from t",
+      "Мало того, время от времени стены Даэрндара, пох",
+      []
+    ],
+    [
+      12,
+      "Daerndar Effects Table (d10)",
+      "## Таблица эффектов Даэрндара (к10)",
+      [
+        "10"
+      ]
+    ],
+    [
+      13,
+      "Greater teleport on a single, randomly-chosen be",
+      "На одно случайно выбранное существо действует *в",
+      [
+        "10"
+      ]
+    ],
+    [
+      14,
+      "A single, unseen blow is delivered to one random",
+      "Одно случайно выбранное существо получает один н",
+      []
+    ],
+    [
+      15,
+      "A Prismatic spray erupts from a random point and",
+      "Из случайной точки в случайном направлении вырыв",
+      []
+    ],
+    [
+      16,
+      "Baleful polymorph effects are visited on 1d3 ran",
+      "На 1к3 случайно выбранных существ поблизости дей",
+      [
+        "1",
+        "3",
+        "1",
+        "4"
+      ]
+    ],
+    [
+      17,
+      "4d4 magic missiles (1d4+1 hp damage each) manife",
+      "Возникают 4к4 *волшебные стрелы* (*magic missile",
+      [
+        "4",
+        "4",
+        "1",
+        "4",
+        "1",
+        "200"
+      ]
+    ],
+    [
+      18,
+      "Chain lightning (9d6 damage to primary target; t",
+      "*Цепная молния* (*chain lightning*) наносит осно",
+      [
+        "9",
+        "6",
+        "4",
+        "6",
+        "1",
+        "6"
+      ]
+    ],
+    [
+      19,
+      "Reverse gravity (in three random, spot locations",
+      "*Обратное притяжение* (*reverse gravity*) действ",
+      [
+        "60",
+        "40",
+        "80"
+      ]
+    ],
+    [
+      20,
+      "A 1d6+4 x d6 damage flame strike hits a random s",
+      "На случайное место обрушивается *огненный удар* ",
+      [
+        "1",
+        "6",
+        "4",
+        "6",
+        "1",
+        "3",
+        "1"
+      ]
+    ],
+    [
+      21,
+      "A 1d6+4 x d6 damage cone of cold erupts from a r",
+      "Из случайной точки в случайном направлении вырыв",
+      [
+        "1",
+        "6",
+        "4",
+        "6"
+      ]
+    ],
+    [
+      22,
+      "A 3d4+3 x d6 damage blade barrier comes into exi",
+      "Возникает *преграда из клинков* (*blade barrier*",
+      [
+        "3",
+        "4",
+        "3",
+        "6",
+        "3",
+        "4"
+      ]
+    ],
+    [
+      23,
+      "The Future of the Duchy",
+      "## Будущее герцогства",
+      []
+    ],
+    [
+      24,
+      "Several cabals and more official groups of wizar",
+      "В последние годы несколько тайных обществ волшеб",
+      []
+    ],
+    [
+      25,
+      "Word that the Daerndar are death to approach has",
+      "На Ярмарках магов пошёл слух, что к Даэрндару и ",
+      []
+    ],
+    [
+      26,
+      "There have been at least two attempts to woo or ",
+      "По меньшей мере дважды волшебники пытались завое",
+      []
+    ],
+    [
+      27,
+      "Some Shantans express the opinion that they'd be",
+      "Иные шантане поговаривают, что были бы только ра",
+      []
+    ],
+    [
+      28,
+      "Next installment -- the Green Road.",
+      "В следующем выпуске — Зелёная дорога.",
+      []
+    ],
+    [
+      30,
+      "About the Author",
+      "## Об авторе",
+      []
+    ],
+    [
+      31,
+      "Ed Greenwood is the man who unleashed the Forgot",
+      "**Эд Гринвуд** — тот самый человек, который выпу",
+      []
+    ]
+  ],
+  "checks": [
+    "4к12 зарядов",
+    "по заклинанию на каждый заряд",
+    "по меньшей мере три сферы",
+    "только в пределах действия чар",
+    "каждый раунд",
+    "шесть или семь",
+    "более сорока",
+    "в 10 футах",
+    "в самой деревне Шантал",
+    "1к3 случайно",
+    "1к4 хода",
+    "4к4 *волшебные стрелы*",
+    "1к4+1",
+    "200 футов",
+    "три проверки Ловкости",
+    "одна стрела",
+    "9к6 урона",
+    "на 4к6 урона",
+    "на 1к6 урона",
+    "в трёх случайных точках",
+    "1к3+1 раунд",
+    "не получают дополнительного урона",
+    "3к4 раунда",
+    "Дважды Красные Волшебники",
+    "В следующем выпуске — Зелёная дорога."
+  ],
+  "effects": [
+    [
+      1,
+      [],
+      []
+    ],
+    [
+      2,
+      [],
+      []
+    ],
+    [
+      3,
+      [],
+      []
+    ],
+    [
+      4,
+      [
+        "1d3",
+        "1d4"
+      ],
+      [
+        "1к3",
+        "1к4"
+      ]
+    ],
+    [
+      5,
+      [
+        "4d4",
+        "1d4+1"
+      ],
+      [
+        "4к4",
+        "1к4+1"
+      ]
+    ],
+    [
+      6,
+      [
+        "9d6",
+        "4d6",
+        "1d6"
+      ],
+      [
+        "9к6",
+        "4к6",
+        "1к6"
+      ]
+    ],
+    [
+      7,
+      [],
+      []
+    ],
+    [
+      8,
+      [
+        "1d6+4 x d6",
+        "1d3+1"
+      ],
+      [
+        "1к6+4 × к6",
+        "1к3+1"
+      ]
+    ],
+    [
+      9,
+      [
+        "1d6+4 x d6"
+      ],
+      [
+        "1к6+4 × к6"
+      ]
+    ],
+    [
+      10,
+      [
+        "3d4+3 x d6",
+        "3d4"
+      ],
+      [
+        "3к4+3 × к6",
+        "3к4"
+      ]
+    ]
+  ],
+  "italics": [
+    "By Ed Greenwood",
+    "wand of magic missiles",
+    "summon",
+    "teleport",
+    "feebleminded",
+    "mirror image",
+    "Greater teleport",
+    "greater teleport",
+    "Greater teleport",
+    "Bigby's clenched fist",
+    "Prismatic spray",
+    "Baleful polymorph",
+    "magic missiles",
+    "Chain lightning",
+    "fireball",
+    "Reverse gravity",
+    "flame strike",
+    "flaming sphere",
+    "flame strike",
+    "cone of cold",
+    "blade barrier",
+    "About the Author"
+  ],
+  "adjacent": [
+    {
+      "part": 1,
+      "title": "The Grand Duchy of Shantal",
+      "date": "09/23/2006",
+      "x": "dnd/frbk/20060923a"
+    },
+    {
+      "part": 2,
+      "title": "The Grand Duchy of Shantal, pt. 2",
+      "date": "10/04/2006",
+      "x": "dnd/frbk/20060930a"
+    },
+    {
+      "part": 3,
+      "title": "The Grand Duchy of Shantal, pt. 3",
+      "date": "10/11/2006",
+      "x": "dnd/frbk/20061011a"
+    }
+  ]
+}

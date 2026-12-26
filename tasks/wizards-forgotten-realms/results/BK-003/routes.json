@@ -1,0 +1,81 @@
+{
+  "rh82": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/alamontyr.shtml",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/alamontyr.shtml",
+    "status": 200,
+    "time": "2026-12-26T06:02:15.453Z",
+    "type": "text/html",
+    "size": 7414
+  },
+  "pic82": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0405bk_borderkingdoms_alamontyr.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0405bk_borderkingdoms_alamontyr.jpg",
+    "status": 200,
+    "time": "2026-12-26T06:02:16.127Z",
+    "type": "image/jpeg",
+    "size": 28540
+  },
+  "roper82": {
+    "url": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0405bk_borderkingdoms_roper.jpg",
+    "final": "https://realmshelps.net/faerun/borderkingdoms/pix/fx0405bk_borderkingdoms_roper.jpg",
+    "status": 404,
+    "time": "2026-12-26T06:02:16.634Z",
+    "type": "text/html",
+    "size": 1072
+  },
+  "api00": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0405bk_borderkingdoms_roper.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffx0405bk_borderkingdoms_roper.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T06:05:32.084Z",
+    "type": "application/json",
+    "size": 328,
+    "response": {
+      "url": "archive.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161101191025/http://archive.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+          "timestamp": "20161101191025"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "api01": {
+    "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Ffx0405bk_borderkingdoms_roper.jpg&timestamp=20060405",
+    "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fdnd%2Fimages%2Ffx0405bk_borderkingdoms_roper.jpg&timestamp=20060405",
+    "status": 200,
+    "time": "2026-12-26T06:05:39.430Z",
+    "type": "application/json",
+    "size": 196,
+    "response": {
+      "url": "www.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+      "archived_snapshots": {},
+      "timestamp": "20060405",
+      "error": {
+        "code": "timeout",
+        "message": "client timeout at 5.0 seconds"
+      }
+    }
+  },
+  "wa82": {
+    "url": "https://web.archive.org/web/20161101191025id_/http://archive.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+    "final": "https://web.archive.org/web/20161101191025id_/http://archive.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+    "status": 429,
+    "time": "2026-12-26T06:05:48.570Z",
+    "type": "text/html",
+    "size": 1869
+  },
+  "absent0": {
+    "url": "http://archive.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+    "final": "https://archive.wizards.com/dnd/images/fx0405bk_borderkingdoms_roper.jpg",
+    "status": 404,
+    "time": "2026-12-26T06:05:32.688Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "listing": "../BK-002/routes.json",
+  "interview": "../BK-001/routes.json"
+}

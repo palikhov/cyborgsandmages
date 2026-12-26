@@ -1,0 +1,66 @@
+{
+  "interview": {
+    "url": "http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+    "final": "https://company.wizards.com/en",
+    "status": 200,
+    "time": "2026-12-26T05:39:29.849Z",
+    "type": "text/html; charset=utf-8",
+    "size": 328537
+  },
+  "interviewAPI": {
+    "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Fps%2F20060307a&timestamp=20060322",
+    "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Ddnd%2Fps%2F20060307a&timestamp=20060322",
+    "status": 200,
+    "time": "2026-12-26T05:39:33.338Z",
+    "type": "application/json",
+    "size": 299,
+    "response": {
+      "url": "http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a",
+          "timestamp": "20060314191842"
+        }
+      },
+      "timestamp": "20060322"
+    }
+  },
+  "logo": {
+    "url": "http://archive.wizards.com/dnd/images/frbk_sm1.jpg",
+    "final": "https://archive.wizards.com/dnd/images/frbk_sm1.jpg",
+    "status": 404,
+    "time": "2026-12-26T05:39:34.091Z",
+    "type": "image/gif",
+    "size": 78
+  },
+  "logoAPI": {
+    "url": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffrbk_sm1.jpg&timestamp=20161101",
+    "final": "https://archive.org/wayback/available?url=archive.wizards.com%2Fdnd%2Fimages%2Ffrbk_sm1.jpg&timestamp=20161101",
+    "status": 200,
+    "time": "2026-12-26T05:39:39.497Z",
+    "type": "application/json",
+    "size": 286,
+    "response": {
+      "url": "archive.wizards.com/dnd/images/frbk_sm1.jpg",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20161031221907/http://archive.wizards.com/dnd/images/frbk_sm1.jpg",
+          "timestamp": "20161031221907"
+        }
+      },
+      "timestamp": "20161101"
+    }
+  },
+  "logoArchive": {
+    "url": "https://web.archive.org/web/20161031221907id_/http://archive.wizards.com/dnd/images/frbk_sm1.jpg",
+    "final": "https://web.archive.org/web/20161031221907id_/http://archive.wizards.com/dnd/images/frbk_sm1.jpg",
+    "status": 429,
+    "time": "2026-12-26T05:39:50.712Z",
+    "type": "text/html",
+    "size": 1869
+  }
+}

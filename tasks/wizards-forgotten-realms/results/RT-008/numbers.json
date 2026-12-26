@@ -1,0 +1,173 @@
+{
+  "enNumbers": [
+    "26",
+    "000",
+    "5",
+    "500",
+    "1386",
+    "1386",
+    "939"
+  ],
+  "ruNumbers": [
+    "2001",
+    "26",
+    "000",
+    "2001",
+    "5",
+    "500",
+    "1386",
+    "1386",
+    "2001",
+    "939"
+  ],
+  "images": [
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_glitter_med.jpg",
+      "width": "135",
+      "height": "138",
+      "alt": null,
+      "before": "Great Rift Location",
+      "after": "",
+      "sha256": "5562aabd80c912cf20b52922b7bf8388d5b84856e7484638f465633706ca72e5",
+      "source": "Nijineko RT",
+      "preview": {
+        "original": "http://www.wizards.com/dnd/images/rt_glitter_sm.jpg",
+        "width": "135",
+        "height": "138",
+        "alt": null,
+        "before": "Great Rift Location",
+        "after": "",
+        "sha256": "b4a5c050cdcb4e74c68caabc933fc1abdd0bf33319c40cc4f9d533ee1a62f39d",
+        "source": "WAF"
+      },
+      "file": "originals/wizards-forgotten-realms/RT/More Shining South.jpg",
+      "bytes": 22376,
+      "path": "/images/more-of-the-shining-south-3.jpg",
+      "label": "Великий Разлом. На дне лежит озеро Разлома, а у юго-западного края проходит дорога из Кхолтара в Земное Сердце.",
+      "actual": [
+        277,
+        285
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_maeru_0202.jpg",
+      "width": "135",
+      "height": "209",
+      "alt": null,
+      "before": "Shoun (Small City, 5,500): Shoun on Luiren's east coast is such a plea",
+      "after": "Luiren Location",
+      "sha256": "ba6ba87565a4857b0b6a3e615efc174a5a69e3f14047c815ec12a21d02f975c4",
+      "source": "WAF",
+      "bytes": 6827,
+      "path": "/images/more-of-the-shining-south-1.jpg",
+      "label": "Озеро Маэру и окрестные реки в Халруаа. © 2001 Wizards of the Coast, Inc.",
+      "actual": [
+        135,
+        209
+      ]
+    },
+    {
+      "original": "http://www.wizards.com/dnd/images/rt_luiren_0202.jpg",
+      "width": "435",
+      "height": "439",
+      "alt": null,
+      "before": "More Regional History for Luiren",
+      "after": "",
+      "sha256": "fd580393d2af968ddc4155fec0678a6fa0440ac76484554142151fe7bcafd2e0",
+      "source": "WAF",
+      "bytes": 51874,
+      "path": "/images/more-of-the-shining-south-2.jpg",
+      "label": "Луирен. Дороги вдоль залива Луиренская Прядь соединяют Шоун, Белуир, Четел и Креналир.",
+      "actual": [
+        435,
+        439
+      ]
+    }
+  ],
+  "sourceLinks": [
+    "http://www.wizards.com/dnd/images/rt_glitter_med.jpg"
+  ],
+  "links": [
+    "/images/more-of-the-shining-south-3.jpg"
+  ],
+  "sections": [
+    "Rand's Travelogue",
+    "More of the Shining South!",
+    "Forgotten Realms",
+    "Great Rift Location",
+    "Glitterdelve (Metropolis, 26,000):",
+    "Halruaa Location",
+    "Lake Maeru:",
+    "Shoun (Small City, 5,500):",
+    "Major Social Groups in Luiren",
+    "Hin Fist:",
+    "Ruling Party:",
+    "Tymora's Followers:",
+    "Yondalla's Children:",
+    "More Regional History for Luiren"
+  ],
+  "rubrics": [
+    "Сверкающие Копи (мегаполис, 26 000 жителей).",
+    "Озеро Маэру.",
+    "Шоун (небольшой город, 5 500 жителей).",
+    "Кулак хинов.",
+    "Правящая партия.",
+    "Последователи Тиморы.",
+    "Дети Йондаллы."
+  ],
+  "imageLinks": [
+    [
+      "http://www.wizards.com/dnd/images/rt_glitter_med.jpg",
+      "/images/more-of-the-shining-south-3.jpg",
+      1
+    ]
+  ],
+  "mapCopyright": "© 2001 Wizards of the Coast, Inc.",
+  "fromText": [
+    "26",
+    "000",
+    "5",
+    "500",
+    "1386",
+    "1386",
+    "939"
+  ],
+  "demo": {
+    "Metropolis, 26,000": "мегаполис, 26 000 жителей",
+    "Small City, 5,500": "небольшой город, 5 500 жителей",
+    "two hundred years": "двести лет",
+    "dozens of one-armed pushups": "несколько десятков раз на одной руке",
+    "Every hundred or two hundred years": "Раз в сто-двести лет",
+    "every-other house, wagon, or road": "в каждом втором доме, в каждой второй повозке и на каждой второй дороге"
+  },
+  "years": {
+    "1386 DR as the Year of the Halfling's Lament": "1386 год ЛД назван Годом Плача Полурослика",
+    "939 DR, the Year of the Vengeful Halfling": "939 году ЛД, в Год Мстительного Полурослика"
+  },
+  "mirror": {
+    "url": "https://realmshelps.net/faerun/lore/rand/shining_sea.shtml",
+    "final": "https://realmshelps.net/faerun/lore/rand/shining_sea.shtml",
+    "status": 200,
+    "time": "2026-12-26T03:02:37.724Z",
+    "type": "text/html",
+    "size": 10380,
+    "hash": "0e3d35c38aec45ba5cad324e824187d8993f9cab8aeb2388bd2d5e437b295193",
+    "readings": [
+      "Rogues strike like assassins attack from all sides",
+      "cure light wounds",
+      "tall mouthers",
+      "Hin Fist",
+      "Ruling Party",
+      "Tymora's Followers",
+      "Yondalla's Children",
+      "Metropolis, 26,000",
+      "Small City, 5,500",
+      "two hundred years",
+      "dozens of one-armed pushups",
+      "Every hundred or two hundred years",
+      "every-other house, wagon, or road",
+      "1386 DR as the Year of the Halfling's Lament",
+      "939 DR, the Year of the Vengeful Halfling"
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RT/Personalities of Silver Marches.html",
+      "title": "Rand's Travelogue: Personalities of the Silver Marches",
+      "printId": "dnd/rt/20030507a",
+      "sha256": "2450bf1931c388223b863d3af84ff513340c63e78ba3eec3827a1e6198358ed6",
+      "encoding": "cp1252",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rt/20030507a",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rt/20030507a",
+      "waf": false,
+      "instances": 1,
+      "bodySha": "2450bf1931c388223b863d3af84ff513340c63e78ba3eec3827a1e6198358ed6",
+      "first": "Rand's Travelogue Personalities of the Silver Marches By Ed Greenwood and Jason Carl Rand Sharpsword, collector of bits of travel ",
+      "last": "w, 20 bolts, 2 potions of Charisma, 2 potions of cure light wounds , grappling hook, 50 feet of silk rope, thieves' tools, 114 gp.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rt/20030507a\">Personalities of the Silver Marches</a> (2003-05-07)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rt/20030507a\">Rand’s Travelogue: Personalities of the Silver Marches</a> (2003-05-07)</li>"
+      ],
+      "related": [
+        "Caravans of Western Heartlands.html",
+        "Caravans,TradingCompaniesSembia.html",
+        "Herald's Holdfast.html",
+        "Monks of the Long Death.html",
+        "More Conclave Silverymoon.html",
+        "More Dalelands.html",
+        "More Evereska.html",
+        "More HighForest,SavageFrontier.html",
+        "More LakeSteam and DragonCoast.html",
+        "More Moonsea.html",
+        "More Old Empire and Sembria.html",
+        "More Shining South.html",
+        "More Unapproachable East.html",
+        "More Underdark and Vast.html",
+        "More Vilhon Reach.html",
+        "More Waterdeep and Lands.html",
+        "More Western Heartlands.html",
+        "Odds Ends for Silver Marches.html",
+        "Organizations Silver Marches.html",
+        "Personalities of Silver Marches.html",
+        "Politics in Silver Marches.html"
+      ],
+      "discard": [
+        {
+          "text": "Go to the Forgotten Realms main news page for more articles and news about the Forgotten Realms game setting or check out the Forgotten Realms message boards for a lively discussion of all aspects of the Forgotten Realms setting.",
+          "urls": [
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://www.wizards.com/dnd/main.asp?x=fr/welcome,3",
+            "http://boards1.wizards.com/forumdisplay.php?s=&forumid=9"
+          ]
+        }
+      ],
+      "links": [
+        "http://www.wizards.com/catalog/product.asp?88567",
+        "http://www.wizards.com/default.asp?x=books/fr/conflict"
+      ],
+      "art": [
+        {
+          "original": "http://www.wizards.com/dnd/images/thug_sm.jpg",
+          "width": "88",
+          "height": "88",
+          "alt": null,
+          "before": "",
+          "after": "Rand's Travelogue Personalities of the Silver Marches By Ed Greenwood ",
+          "sha256": "e83ff077bd95d733dc45da860054a991e5daa383010248ef92c033caa3647794",
+          "source": "WAF RT-015, RT-016",
+          "confirmed": [
+            "RT-015",
+            "RT-016"
+          ]
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "catalog": {
+    "direct": {
+      "url": "http://www.wizards.com/catalog/product.asp?88567",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T04:20:32.107Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "available": {
+      "url": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "final": "https://archive.org/wayback/available?url=www.wizards.com%2Fcatalog%2Fproduct.asp%3F88567&timestamp=20020731",
+      "status": 200,
+      "time": "2026-12-26T04:20:34.029Z",
+      "type": "application/json",
+      "size": 285
+    },
+    "result": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+      "timestamp": "20020604062606"
+    },
+    "target": "https://web.archive.org/web/20020604062606/http://www.wizards.com:80/catalog/product.asp?88567",
+    "source": "../RT-014/parts.json"
+  },
+  "battle": {
+    "original": {
+      "url": "http://www.wizards.com/default.asp?x=books/fr/conflict",
+      "final": "https://company.wizards.com/en",
+      "status": 200,
+      "time": "2026-12-26T05:19:32.388Z",
+      "type": "text/html; charset=utf-8",
+      "size": 328537
+    },
+    "api": {
+      "url": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Dbooks%2Ffr%2Fconflict&timestamp=20030507",
+      "final": "https://archive.org/wayback/available?url=http%3A%2F%2Fwww.wizards.com%2Fdefault.asp%3Fx%3Dbooks%2Ffr%2Fconflict&timestamp=20030507",
+      "status": 200,
+      "time": "2026-12-26T05:19:33.286Z",
+      "type": "application/json",
+      "size": 304
+    },
+    "response": {
+      "url": "http://www.wizards.com/default.asp?x=books/fr/conflict",
+      "archived_snapshots": {
+        "closest": {
+          "status": "200",
+          "available": true,
+          "url": "http://web.archive.org/web/20030421231844/http://www.wizards.com:80/default.asp?x=books/fr/conflict",
+          "timestamp": "20030421231844"
+        }
+      },
+      "timestamp": "20030507"
+    },
+    "target": "https://web.archive.org/web/20030421231844/http://www.wizards.com:80/default.asp?x=books/fr/conflict"
+  }
+}
