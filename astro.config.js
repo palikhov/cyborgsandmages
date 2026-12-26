@@ -15,6 +15,7 @@ import { pageHref } from "./src/utils/pageHref.ts";
 import { partCount, previewPath } from "./src/utils/randomArticles.ts";
 import { reportRenderSize } from "./scripts/report-render-size.mjs";
 import { articleImages } from "./scripts/article-images.mjs";
+import { wordpressHref } from "./scripts/wordpress-links.mjs";
 import { sitemapCopier } from "./sitemap-copier.ts";
 
 const illustrations = articleImages();
@@ -27,10 +28,10 @@ const singlePages = new Set(
 function prepareStaticMarkup() {
 	return function visit(node) {
 		if (node.tagName === "a" && typeof node.properties?.href === "string" && node.properties.download == null) {
-			node.properties.href = pageHref(node.properties.href, singlePages);
+			node.properties.href = pageHref(wordpressHref(node.properties.href), singlePages);
 		}
 		// Open static files directly. ClientRouter would fetch them as HTML first.
-		if (node.tagName === "a" && /^\/(?:files\/|images\/|rss\.xml(?:[?#]|$))/.test(node.properties?.href)) {
+		if (node.tagName === "a" && /^\/(?:files\/|images\/|wp-content\/uploads\/|rss\.xml(?:[?#]|$))/.test(node.properties?.href)) {
 			node.properties["data-astro-reload"] = "";
 		}
 		// Static MDX bypasses the JSX conversion of Markdown table alignment to inline CSS.

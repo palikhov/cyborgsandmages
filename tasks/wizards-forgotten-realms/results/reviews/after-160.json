@@ -1,0 +1,556 @@
+{
+  "items": [
+    {
+      "id": "RL-040",
+      "state": "done",
+      "title": "Предания Королевств. Чёрные тайны, часть 1",
+      "originalTitle": "The Black Mysteries, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-01-26",
+      "date": "2026-12-26T17:35:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+          "dnd/rl/20050126a",
+          "Realmslore: The Black Mysteries, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fbd8440b0ed58a780e8ec89370bb68adee35145d8c32259cedfa9c5482769e18",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 70,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 70,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Black Mysteries, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050126a",
+      "mdxSha256": "d30fb4a225a712e8e860fa5448074f524292d8b3a8f7bce0ba1aa349409a7b89",
+      "draftSha256": "7e6d5660d29fe73cfcf126e673dac567175886adce3aac2fdde77842526caa0d",
+      "snapshotSha256": "f62639c389d79fad91dfae1ccb836cd9f81bb1720b89194677d901c026f9e38f",
+      "new": 38,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-041",
+      "state": "done",
+      "title": "Предания Королевств. Чёрные тайны, часть 2",
+      "originalTitle": "The Black Mysteries, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-02-02",
+      "date": "2026-12-26T17:41:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+          "dnd/rl/20050202a",
+          "Realmslore: The Black Mysteries, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bfa7fead5ea4f1abd7caf2074804d4e0cc8f55f2e9921ba465566b3eb57ffd83",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 123,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "знаки-чёрного-пламени",
+        "об-авторе"
+      ],
+      "references": 122,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Black Mysteries, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050202a",
+      "mdxSha256": "7bbf03a9fd6dcc7e5957476470852c28e8310fef218a1f2a017e032180da0b16",
+      "draftSha256": "5649a9aaaa9381f12a9b327ee33d858f43f798c2fe36077f35d8dd1c13ea7768",
+      "snapshotSha256": "0bc2336715a355e96728393fafe031b5435ddabfe123d431e86a95948fd5dc5c",
+      "new": 65,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-042",
+      "state": "done",
+      "title": "Предания Королевств. Чёрные тайны, часть 3",
+      "originalTitle": "The Black Mysteries, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-02-09",
+      "date": "2026-12-26T17:46:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050209a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050209a",
+          "dnd/rl/20050209a",
+          "Realmslore: The Black Mysteries, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "16c9385a5c39cf1dabb9131139ec329545c505dd6bd6614a1b5016ed49aaba43",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 96,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "чёрные-имена",
+        "пароли",
+        "клятвы-и-ругательства-ордена",
+        "об-авторе"
+      ],
+      "references": 96,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Black Mysteries, Part Three By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050209a",
+      "mdxSha256": "e4492d0f7a8ac1e51b0bc9183c0f1800302cbf62d7c9d7e5bf645519dc3787b1",
+      "draftSha256": "0a8907f08746997a247156d8859b12a18338c282c6cf0c5517af8278b8f51249",
+      "snapshotSha256": "75596643b6123239aa7517598d82b710c6a23eeb7d659ae9ab8847d637759a87",
+      "new": 72,
+      "changedLines": 1
+    },
+    {
+      "id": "RL-043",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 1",
+      "originalTitle": "Melvos Hammerstars, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-02-16",
+      "date": "2026-12-26T17:50:56+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050216a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050216a",
+          "dnd/rl/20050216a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c4c9dfc8977abdcd13478981568d3e1f23dc9e08a0ba8cb5b28f2b811ceb89f4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 113,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "сембийская-глубинка",
+        "об-авторе"
+      ],
+      "references": 113,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part One A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050216a",
+      "mdxSha256": "edb92e4ce406400e2106b3c5df952a56380117d55c6e454ad7f78e8fc8d5837b",
+      "draftSha256": "0ce5d4996c415f57473ef64b09ac9d2f2d31f20fac71ea89d87443f680c3123c",
+      "snapshotSha256": "6b8a11a5f7c2d4f2eea9b5057ad8d75d217b4e9fc45f65343ba05f18a324f93a",
+      "new": 68,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-044",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 2",
+      "originalTitle": "Melvos Hammerstars, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-03-02",
+      "date": "2026-12-26T17:54:33+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050302a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050302a",
+          "dnd/rl/20050302a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9df4a3209e2c27f5ea07f55cbf053f3e597fde0ff024b9809dd7a13a95de5393",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 80,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "усадьба-и-дом",
+        "об-авторе"
+      ],
+      "references": 80,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Two A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050302a",
+      "mdxSha256": "133535cd75c4f23c08a9a758401fd97c8e0779e8cc37c45fb739cb9d5ae99ba5",
+      "draftSha256": "2315af0622f521b003dce8ff48515ef9a5476ac2bc863d2b0ce9a64ff6ab10f2",
+      "snapshotSha256": "0f8734cff8504c9d633481fef67f565e037bb81f69e41471b38edcdd2908628e",
+      "new": 32,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-045",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 3",
+      "originalTitle": "Melvos Hammerstars, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-03-16",
+      "date": "2026-12-26T17:59:23+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050316a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050316a",
+          "dnd/rl/20050316a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "307d438e08f57de94ba9e60048329c6620552a25b5ca70f556abdc52e929007b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 100,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "налоги-и-сборы-как-от-них-уклониться",
+        "об-авторе"
+      ],
+      "references": 100,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Three A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050316a",
+      "mdxSha256": "7828d115924fad11558030dd936ef364577644ef091b032459cc6fae3e8fa624",
+      "draftSha256": "463057034df5726f21c51d55a5f2757198ceb9c242c7503dc07544959efe7533",
+      "snapshotSha256": "c8a6863289c0e5f50233fa92be7463015e869d1d975d7c00f08888a05cbf85ae",
+      "new": 55,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-046",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 4",
+      "originalTitle": "Melvos Hammerstars, Part Four",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-03-30",
+      "date": "2026-12-26T18:01:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050330a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050330a",
+          "dnd/rl/20050330a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8aec4b411cdc718eee3a00e86e144dd1287a13fee5073b7a2b8252ba6f835daf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 83,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "нет-для-сембийца-ничего-полезнее-тайны",
+        "об-авторе"
+      ],
+      "references": 83,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Four A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050330a",
+      "mdxSha256": "5a8d4a511496c52a0c6079ca5c4224689a462a5ade60a063c9ac58a910f90b4d",
+      "draftSha256": "79ab19d565cc8413d6b75a2816b31a2513cff3e42426afac459e3c4f3ac36174",
+      "snapshotSha256": "db1c83368d97fd064fcb82867f4b191db53c6103eac87f1820a3f83ee3ccf056",
+      "new": 38,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-047",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 5",
+      "originalTitle": "Melvos Hammerstars, Part Five",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-04-13",
+      "date": "2026-12-26T18:04:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050413a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050413a",
+          "dnd/rl/20050413a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Five"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d22d0852e22863a31a5c58773079ad3c45859c65c6c0be7c577a39b3a013730b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 111,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "тайный-домовладелец",
+        "об-авторе"
+      ],
+      "references": 111,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Five A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050413a",
+      "mdxSha256": "0d18b5df67cea58f9e3d44d39453b59348be1e3cd774dc7e2e7326b11d6c636d",
+      "draftSha256": "bfc4661d3970908eb68de94676978aa8c1598d320b7019789aa485091a937bfc",
+      "snapshotSha256": "ef79f40cd083e1d721fe6cdefeb1a4ad0c2c3ce342ac1a3101363a5200a70bf4",
+      "new": 60,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-048",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 6",
+      "originalTitle": "Melvos Hammerstars, Part Six",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-04-27",
+      "date": "2026-12-26T18:07:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050427a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050427a",
+          "dnd/rl/20050427a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Six"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e4c82107fd945f1340c397e1f2bbbbf27ab3e7ab5f97341b8d6d313f3bd37f42",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 77,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "славный-заимодавец",
+        "об-авторе"
+      ],
+      "references": 77,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Six A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050427a",
+      "mdxSha256": "0b49b3a5d8555a9ffe4198ffe1bd5dfe3b5146cea184790dc636230f0ca6a645",
+      "draftSha256": "2dd563fb21c918d6c577d83ca96ac3156df3b690abfc5fb1b255976762c9405f",
+      "snapshotSha256": "34b15a8d3f87e600e92da46f8d966c58af3e22d486007c5210618054b5028a8c",
+      "new": 36,
+      "changedLines": 1
+    },
+    {
+      "id": "RL-049",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 7",
+      "originalTitle": "Melvos Hammerstars, Part Seven",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-05-11",
+      "date": "2026-12-26T18:11:52+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050511a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050511a",
+          "dnd/rl/20050511a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Seven"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c66f9c1e4fc41769e78264f971b28a88f29c0f3717d82edbf103e1d35d2872a4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 114,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "неутомимый-торговец",
+        "об-авторе"
+      ],
+      "references": 114,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Seven A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050511a",
+      "mdxSha256": "4b7f1d168bef94d713b6d9da3e6305dc738b40695ea955b21b95e792ab32568f",
+      "draftSha256": "e7eb63900b11ae0ab6d3229fd0b9456c911a0cf5af9ca7ff24dabf9528b86507",
+      "snapshotSha256": "b2e478f02fe13531d86bf817e0b305d192e05e6bee00f9be880a91138b30e926",
+      "new": 63,
+      "changedLines": 3
+    }
+  ],
+  "pairs": 967,
+  "uniqueImages": 0,
+  "new": 527,
+  "changedLines": 25
+}

@@ -1,0 +1,2588 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+  "title": "Realmslore: Trusting in Lore, Part One",
+  "terms": [
+    {
+      "original": "Sorcerer",
+      "translation": "Чародей",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 234,
+          "match": "sorcerers",
+          "excerpt": "…stra and now dwells in Shadowdale, briefly ruled a shining realm of female sorcerers hight Tharnwood.</p>"
+        },
+        {
+          "line": 16,
+          "column": 76,
+          "match": "sorcerers",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over whether they are friendly to elves…"
+        }
+      ]
+    },
+    {
+      "original": "Waterdeep",
+      "translation": "Вотердип",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 97,
+          "match": "Waterdeep",
+          "excerpt": "…geFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of becoming wiz…"
+        }
+      ]
+    },
+    {
+      "original": "Silverymoon",
+      "translation": "Сильверимун",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 110,
+          "match": "Silverymoon",
+          "excerpt": "…the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon works with them -- or even intends to reveal them, in time, as her loyal a…"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast",
+      "translation": "Побережье Мечей",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 92,
+          "match": "Sword Coast",
+          "excerpt": "…A thousand years ago (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnapped and held captiv…"
+        }
+      ]
+    },
+    {
+      "original": "Silver Marches",
+      "translation": "Серебряные Пределы",
+      "context": "Забытые Королевства, регион",
+      "notes": "Forging the Realms · PG-024, PG-026, PG-027, PG-030, RT-006, RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, RL-019, RL-021, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 228,
+          "match": "Silver Marches",
+          "excerpt": "…nds to reveal them, in time, as her loyal army to remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends t…"
+        }
+      ]
+    },
+    {
+      "original": "Evereska",
+      "translation": "Эвереска",
+      "context": "Забытые Королевства, город",
+      "notes": "Forging the Realms · PG-001, PG-002, PG-006, RT-013, RT-015, RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 424,
+          "match": "Evereska",
+          "excerpt": "…of Tharan, who ruled the plateau as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunn…"
+        }
+      ]
+    },
+    {
+      "original": "Elminster",
+      "translation": "Эльминстер",
+      "context": "волшебник",
+      "notes": "Гринвуд, м., род. Эльминстера · RU-001, RU-006, BK-001, BK-002, BK-003, BK-021, BK-024, BK-030, BK-032, RL-026, RL-028, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 112,
+          "match": "Elminster",
+          "excerpt": "…bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the Chosen of Mystra and now dwells in Shadowdale, br…"
+        },
+        {
+          "line": 10,
+          "column": 111,
+          "match": "Elminster",
+          "excerpt": "…o (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnapped and held captive until he comman…"
+        },
+        {
+          "line": 11,
+          "column": 220,
+          "match": "Elminster",
+          "excerpt": "…as his wives and so infusing their bodies with the Sacred Fire of Mystra). Elminster did this for his own pleasure (or to forge a conquering mage-army, with wh…"
+        },
+        {
+          "line": 12,
+          "column": 33,
+          "match": "Elminster",
+          "excerpt": "<p align=\"left\">The place where Elminster dwelt with these (forty, sixty, or seventy) women was a great plateau in t…"
+        },
+        {
+          "line": 12,
+          "column": 469,
+          "match": "Elminster",
+          "excerpt": "…demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tree citadels for hi…"
+        },
+        {
+          "line": 14,
+          "column": 78,
+          "match": "Elminster",
+          "excerpt": "…align=\"left\">So it was that the spurned Tharanna could readily hide after Elminster abandoned them. (Or after they were all destroyed, being melted entirely a…"
+        },
+        {
+          "line": 14,
+          "column": 179,
+          "match": "Elminster",
+          "excerpt": "…(Or after they were all destroyed, being melted entirely away as the cruel Elminster subsumed them. The Old Mage could keep his now-deserted realm hidden, as a…"
+        },
+        {
+          "line": 16,
+          "column": 311,
+          "match": "Elminster",
+          "excerpt": "…of a new realm of \"Luruar\" -- or not. Some even believe they covertly obey Elminster still and are the true secret of his power.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Shadowdale",
+      "translation": "Тенистая Долина",
+      "context": "место",
+      "notes": "Гринвуд, ж., из Тенистой Долины · RU-001, RU-006, PG-004, PG-012, PG-016, RT-003, RT-004, BK-021, BK-024, BK-030, BK-032, RL-026, RL-027, RL-028, RL-029, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 182,
+          "match": "Shadowdale",
+          "excerpt": "…zard Elminster, he who stands among the Chosen of Mystra and now dwells in Shadowdale, briefly ruled a shining realm of female sorcerers hight Tharnwood.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "класс D&D",
+      "notes": "Гринвуд, Wiz, м. · RU-001, RU-003, RU-005, RU-010, RU-013, RU-014, RU-015, RU-019, RU-020, RU-021, RU-027, RU-028, PG-001, PG-002, PG-003, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-002, RT-005, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-017, BK-002, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-030, BK-031, RL-014, RL-020, RL-022, RL-024, RL-027, RL-028, RL-030, RL-035, RL-036, RL-037, RL-048, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 105,
+          "match": "wizard",
+          "excerpt": "…, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the Chosen of Mystra and now dwells in Shad…"
+        },
+        {
+          "line": 8,
+          "column": 108,
+          "match": "wizards",
+          "excerpt": "…late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of becoming wizards -- t…"
+        },
+        {
+          "line": 8,
+          "column": 178,
+          "match": "wizards",
+          "excerpt": "…eep, wizards -- and those bright-eyed with the hope or promise of becoming wizards -- trade muttered tales of lost or hidden Tharnwood.</p>"
+        },
+        {
+          "line": 11,
+          "column": 343,
+          "match": "wizard",
+          "excerpt": "…orge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of them (or was done…"
+        }
+      ]
+    },
+    {
+      "original": "bard",
+      "translation": "бард",
+      "context": "класс",
+      "notes": "Гринвуд, м. · RU-001, RU-015, RU-018, PG-001, PG-004, PG-012, PG-013, PG-014, PG-017, PG-018, PG-021, PG-024, PG-026, PG-028, PG-029, RT-014, RT-017, BK-013, BK-016, BK-017, BK-031, RL-027, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 37,
+          "match": "bards",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elmin…"
+        }
+      ]
+    },
+    {
+      "original": "run",
+      "translation": "бег",
+      "context": "действие D&D 3.5",
+      "notes": "По передвижению, м. · RU-001, RU-007, RU-014, RU-021, RU-025, RU-026, RU-027, RU-028, PG-011, PG-012, PG-014",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 332,
+          "match": "run",
+          "excerpt": "…, as a place to hide treasure, captives, lorebooks -- and as a hidehold to run to when beset or wounded.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "Elven",
+      "translation": "эльфийский",
+      "context": "язык",
+      "notes": "По названию народа, м. · RU-002, RU-028, PG-001, PG-013, PG-024, PG-026, PG-027, PG-030, RT-018, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 75,
+          "match": "elven",
+          "excerpt": "<p align=\"left\">Some tales insist the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon works with them -- or even intend…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 129,
+          "match": "s",
+          "excerpt": "…-- and certainly it appears on no map today -- and others whisper that it's now hidden, cloaked from seeking eyes in a misty \"otherwhere\" through tita…"
+        }
+      ]
+    },
+    {
+      "original": "elves",
+      "translation": "эльф",
+      "context": "народ",
+      "notes": "Гринвуд, м., мн. эльфы · RU-001, RU-004, RU-005, RU-010, RU-016, RU-017, RU-019, RU-020, RU-024, RU-028, PG-001, PG-004, PG-005, PG-008, PG-009, PG-011, PG-012, PG-013, PG-016, PG-020, PG-021, PG-023, PG-024, PG-026, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-010, RT-011, RT-012, RT-013, RT-014, RT-015, BK-011, BK-021, RL-015, RL-016, RL-017, RL-018, RL-029, RL-030, RL-032, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 271,
+          "match": "elves",
+          "excerpt": "…ough titanic spells spun by its folk, the Tharanna, female humans and half-elves who scheme to become the most powerful \"hurlers of the Art\" of all.</p>"
+        },
+        {
+          "line": 12,
+          "column": 405,
+          "match": "elves",
+          "excerpt": "…oon elf by the name of Tharan, who ruled the plateau as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew a…"
+        },
+        {
+          "line": 12,
+          "column": 492,
+          "match": "elves",
+          "excerpt": "…t from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tree citadels for his own, girding his…"
+        },
+        {
+          "line": 12,
+          "column": 755,
+          "match": "elves",
+          "excerpt": "…all eyes from finding him, thus defending him from the reprisals of angry elves or the kin of the women he'd seized).</p>"
+        },
+        {
+          "line": 15,
+          "column": 456,
+          "match": "elves",
+          "excerpt": "…walking in shadows, and others that they can fly but are otherwise normal elves, half-elves, or humans.</p>"
+        },
+        {
+          "line": 15,
+          "column": 468,
+          "match": "elves",
+          "excerpt": "…shadows, and others that they can fly but are otherwise normal elves, half-elves, or humans.</p>"
+        },
+        {
+          "line": 16,
+          "column": 154,
+          "match": "elves",
+          "excerpt": "…cerers do, but sharp disagreements arise over whether they are friendly to elves (and support the founding of new elf realms) or to Alustriel and her dream…"
+        }
+      ]
+    },
+    {
+      "original": "friendly",
+      "translation": "дружелюбный",
+      "context": "отношение НИП D&D 3.5",
+      "notes": "По шкале отношений, согласуется с существом · RU-003, RU-005, PG-019",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 142,
+          "match": "friendly",
+          "excerpt": "…pells as sorcerers do, but sharp disagreements arise over whether they are friendly to elves (and support the founding of new elf realms) or to Alustriel and…"
+        }
+      ]
+    },
+    {
+      "original": "treasure",
+      "translation": "сокровища",
+      "context": "добыча в комнате",
+      "notes": "По заголовкам серии, мн. ч. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-005, PG-007, PG-008, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-018, PG-019, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, RT-003, RT-009, RT-013, RT-015, RT-019, BK-002, BK-007, BK-009, BK-012, BK-013, BK-014, BK-015, BK-017, BK-019, BK-025, BK-026, BK-027, BK-030, BK-031, RL-012, RL-018, RL-025, RL-039, RL-051",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 278,
+          "match": "treasure",
+          "excerpt": "…The Old Mage could keep his now-deserted realm hidden, as a place to hide treasure, captives, lorebooks -- and as a hidehold to run to when beset or wounded.…"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024, RL-025, RL-027, RL-029, RL-030, RL-031, RL-032, RL-035, RL-037, RL-038, RL-039, RL-041, RL-042, RL-043, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 255,
+          "match": "humans",
+          "excerpt": "…\"otherwhere\" through titanic spells spun by its folk, the Tharanna, female humans and half-elves who scheme to become the most powerful \"hurlers of the Art\"…"
+        },
+        {
+          "line": 15,
+          "column": 227,
+          "match": "human",
+          "excerpt": "…mate with mortal men by night and so spawn swanmays, babes they abandon in human villages or switch for stillbirths where women give birth alone. Some say…"
+        },
+        {
+          "line": 15,
+          "column": 478,
+          "match": "humans",
+          "excerpt": "…nd others that they can fly but are otherwise normal elves, half-elves, or humans.</p>"
+        }
+      ]
+    },
+    {
+      "original": "ghost",
+      "translation": "призрак",
+      "context": "бестелесная нежить D&D 3.5",
+      "notes": "Гринвуд, м. · RU-008, RU-015, RU-023, RU-024, PG-005, PG-007, PG-011, PG-012, PG-026, BK-011, BK-019, BK-024, BK-027, BK-031, RL-011, RL-051",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 330,
+          "match": "ghosts",
+          "excerpt": "…stillbirths where women give birth alone. Some say Tharanna can become as ghosts or wraiths, passing through locked doors and walking in shadows, and other…"
+        }
+      ]
+    },
+    {
+      "original": "shadows",
+      "translation": "тень",
+      "context": "бестелесная нежить",
+      "notes": "Проект, ж., мн. тени · RU-008, PG-012",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 393,
+          "match": "shadows",
+          "excerpt": "…n become as ghosts or wraiths, passing through locked doors and walking in shadows, and others that they can fly but are otherwise normal elves, half-elves,…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 365,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 278,
+          "match": "Queen",
+          "excerpt": "…remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends the knee to her sister the Simbul.</p>"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "чёрная фигура W",
+      "notes": "По описанию статуи, м., отдельно от класса · RU-011",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 105,
+          "match": "wizard",
+          "excerpt": "…, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the Chosen of Mystra and now dwells in Shad…"
+        },
+        {
+          "line": 8,
+          "column": 108,
+          "match": "wizards",
+          "excerpt": "…late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of becoming wizards -- t…"
+        },
+        {
+          "line": 8,
+          "column": 178,
+          "match": "wizards",
+          "excerpt": "…eep, wizards -- and those bright-eyed with the hope or promise of becoming wizards -- trade muttered tales of lost or hidden Tharnwood.</p>"
+        },
+        {
+          "line": 11,
+          "column": 343,
+          "match": "wizard",
+          "excerpt": "…orge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of them (or was done…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031, RL-033, RL-043, RL-051",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 275,
+          "match": "dragons",
+          "excerpt": "…nd cloaked by magics so cunning and thickly woven as to confuse even great dragons into not noticing it.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 341,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Hide",
+      "translation": "Скрытность",
+      "context": "навык D&D 3.5, прятаться",
+      "notes": "По смыслу проверки, ж., отдельно от маскировки concealment · RU-022, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-025, PG-026, PG-029, PG-030, RT-021",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 67,
+          "match": "hide",
+          "excerpt": "<p align=\"left\">So it was that the spurned Tharanna could readily hide after Elminster abandoned them. (Or after they were all destroyed, being m…"
+        },
+        {
+          "line": 14,
+          "column": 273,
+          "match": "hide",
+          "excerpt": "…them. The Old Mage could keep his now-deserted realm hidden, as a place to hide treasure, captives, lorebooks -- and as a hidehold to run to when beset or…"
+        }
+      ]
+    },
+    {
+      "original": "wraith",
+      "translation": "привидение",
+      "context": "нежить D&D 3.5",
+      "notes": "По обеим подборкам и forging-the-realms-the-gem-in-the-wall, ср., отдельно от призрака и спектра. В srd-51-monsters «призрак» · RU-027, PG-019, BK-031, RL-051",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 340,
+          "match": "wraiths",
+          "excerpt": "…hs where women give birth alone. Some say Tharanna can become as ghosts or wraiths, passing through locked doors and walking in shadows, and others that they…"
+        }
+      ]
+    },
+    {
+      "original": "spell",
+      "translation": "заклинание",
+      "context": "магия D&D",
+      "notes": "Гринвуд, ср. · RU-001, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-023, RU-024, RU-025, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, RT-021, BK-001, BK-002, BK-004, BK-008, BK-009, BK-010, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-031, BK-032, RL-001, RL-007, RL-011, RL-014, RL-018, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-029, RL-030, RL-034, RL-035, RL-037, RL-042, RL-046, RL-051",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 209,
+          "match": "spells",
+          "excerpt": "…hidden, cloaked from seeking eyes in a misty \"otherwhere\" through titanic spells spun by its folk, the Tharanna, female humans and half-elves who scheme to…"
+        },
+        {
+          "line": 10,
+          "column": 213,
+          "match": "spell",
+          "excerpt": "…or seduced, or kidnapped and held captive until he commanded their love by spell laid upon spell) many beautiful young women.</p>"
+        },
+        {
+          "line": 10,
+          "column": 229,
+          "match": "spell",
+          "excerpt": "…idnapped and held captive until he commanded their love by spell laid upon spell) many beautiful young women.</p>"
+        },
+        {
+          "line": 12,
+          "column": 511,
+          "match": "spells",
+          "excerpt": "…other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tree citadels for his own, girding his realm with many ward…"
+        },
+        {
+          "line": 12,
+          "column": 611,
+          "match": "spells",
+          "excerpt": "…e citadels for his own, girding his realm with many warding and concealing spells to impress Mystra into selecting him as her Chosen (or to keep all eyes fr…"
+        },
+        {
+          "line": 16,
+          "column": 66,
+          "match": "spells",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over whether they are frien…"
+        }
+      ]
+    },
+    {
+      "original": "fly",
+      "translation": "полёт",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-029, RT-018, BK-021, RL-020",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 427,
+          "match": "fly",
+          "excerpt": "…sing through locked doors and walking in shadows, and others that they can fly but are otherwise normal elves, half-elves, or humans.</p>"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023, RL-041",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 203,
+          "match": "Fire",
+          "excerpt": "…s by taking them as his wives and so infusing their bodies with the Sacred Fire of Mystra). Elminster did this for his own pleasure (or to forge a conquer…"
+        }
+      ]
+    },
+    {
+      "original": "mage",
+      "translation": "маг",
+      "context": "владеющий магией, не обязательно волшебник",
+      "notes": "По Гринвуду, м., мага · PG-001, PG-007, PG-009, PG-020, PG-025, PG-027, PG-030, RT-007, RT-009, RT-016, BK-001, BK-002, BK-009, BK-010, BK-011, BK-012, BK-015, BK-016, BK-018, BK-019, BK-021, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-016, RL-022, RL-025, RL-028, RL-030, RL-037, RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 286,
+          "match": "mage",
+          "excerpt": "…Mystra). Elminster did this for his own pleasure (or to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their…"
+        },
+        {
+          "line": 12,
+          "column": 228,
+          "match": "Mage",
+          "excerpt": "…ient tangle of trees in the same manner as the land all about, and the Old Mage -- not so old then, of course -- named it Tharnwood after the elf-prince h…"
+        },
+        {
+          "line": 14,
+          "column": 212,
+          "match": "Mage",
+          "excerpt": "…, being melted entirely away as the cruel Elminster subsumed them. The Old Mage could keep his now-deserted realm hidden, as a place to hide treasure, cap…"
+        }
+      ]
+    },
+    {
+      "original": "sage",
+      "translation": "мудрец",
+      "context": "учёный знаток",
+      "notes": "По проекту, м., мудреца · PG-001, PG-007, PG-009, PG-012, PG-018, PG-021, RT-014, BK-001, BK-007, BK-011, BK-012, BK-013, BK-015, BK-016, BK-018, BK-023, BK-025, BK-026, RL-002, RL-008, RL-012, RL-014, RL-016, RL-027, RL-028, RL-029, RL-030, RL-042, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 47,
+          "match": "sages",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he w…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 443,
+          "match": "realms",
+          "excerpt": "…ed the plateau as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and to…"
+        },
+        {
+          "line": 16,
+          "column": 197,
+          "match": "realms",
+          "excerpt": "…er whether they are friendly to elves (and support the founding of new elf realms) or to Alustriel and her dreams of a new realm of \"Luruar\" -- or not. Some…"
+        },
+        {
+          "line": 19,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "Door",
+      "translation": "дверь",
+      "context": "обозначение на плане склепа",
+      "notes": "По легенде, ж., двери · PG-005, RT-020",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 372,
+          "match": "doors",
+          "excerpt": "…Some say Tharanna can become as ghosts or wraiths, passing through locked doors and walking in shadows, and others that they can fly but are otherwise nor…"
+        }
+      ]
+    },
+    {
+      "original": "Art",
+      "translation": "Искусство",
+      "context": "тайная магия",
+      "notes": "По Гринвуду, ср., Искусства · PG-005, BK-016, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 68,
+          "match": "Art",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the…"
+        },
+        {
+          "line": 6,
+          "column": 332,
+          "match": "Art",
+          "excerpt": "…mans and half-elves who scheme to become the most powerful \"hurlers of the Art\" of all.</p>"
+        },
+        {
+          "line": 16,
+          "column": 46,
+          "match": "Art",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over…"
+        }
+      ]
+    },
+    {
+      "original": "The Sword",
+      "translation": "Меч",
+      "context": "южный край Анауроха",
+      "notes": "По значению, м., Меча · PG-006, PG-023",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 88,
+          "match": "the Sword",
+          "excerpt": "…ft\">A thousand years ago (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnapped and held…"
+        }
+      ]
+    },
+    {
+      "original": "Aglarond",
+      "translation": "Агларонд",
+      "context": "страна у гор Драконьей Челюсти",
+      "notes": "По Гринвуду и тегам, м., Агларонда · PG-010, PG-017, RT-009, BK-016, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 301,
+          "match": "Aglarond",
+          "excerpt": "…e Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends the knee to her sister the Simbul.</p>"
+        }
+      ]
+    },
+    {
+      "original": "archmage",
+      "translation": "архимаг",
+      "context": "Риккин",
+      "notes": "По Гринвуду, м., архимага, в параметрах у автора Wiz24 · PG-012, PG-022, PG-030, BK-002, BK-008, BK-012, BK-013, BK-015, BK-019, BK-021, BK-023, BK-028, RL-037, RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 323,
+          "match": "archmage",
+          "excerpt": "…wn pleasure (or to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of…"
+        }
+      ]
+    },
+    {
+      "original": "arcane spells",
+      "translation": "заклинания тайной магии",
+      "context": "магия Риккина",
+      "notes": "По Гринвуду, мн., заклинаний · PG-012, PG-022, RL-051",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 59,
+          "match": "arcane spells",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over whether they are frien…"
+        }
+      ]
+    },
+    {
+      "original": "silver",
+      "translation": "серебро",
+      "context": "металл",
+      "notes": "В PG-019 материал оружия против снижения урона, в RT-008 добыча в рудниках, ср., серебра · PG-019, RT-008, RT-010, RT-011, RT-013, RT-014, BK-019, BK-021, BK-022, RL-005, RL-013, RL-014, RL-020, RL-033, RL-034, RL-038, RL-049",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 228,
+          "match": "Silver",
+          "excerpt": "…nds to reveal them, in time, as her loyal army to remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 129,
+          "match": "s",
+          "excerpt": "…-- and certainly it appears on no map today -- and others whisper that it's now hidden, cloaked from seeking eyes in a misty \"otherwhere\" through tita…"
+        }
+      ]
+    },
+    {
+      "original": "Mystra",
+      "translation": "Мистра",
+      "context": "преемница Мистрил",
+      "notes": "По Гринвуду, ж., Мистры · PG-023, PG-030, RT-012, BK-023, BK-026, RL-022, RL-026, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 157,
+          "match": "Mystra",
+          "excerpt": "…sist that the meddling wizard Elminster, he who stands among the Chosen of Mystra and now dwells in Shadowdale, briefly ruled a shining realm of female sorc…"
+        },
+        {
+          "line": 11,
+          "column": 211,
+          "match": "Mystra",
+          "excerpt": "…ing them as his wives and so infusing their bodies with the Sacred Fire of Mystra). Elminster did this for his own pleasure (or to forge a conquering mage-a…"
+        },
+        {
+          "line": 11,
+          "column": 475,
+          "match": "Mystra",
+          "excerpt": "…ed of them (or was done with his conquering, and powerful enough to please Mystra and be accepted as her Chosen), he cast them off (or drained their lives a…"
+        },
+        {
+          "line": 12,
+          "column": 629,
+          "match": "Mystra",
+          "excerpt": "…own, girding his realm with many warding and concealing spells to impress Mystra into selecting him as her Chosen (or to keep all eyes from finding him, th…"
+        }
+      ]
+    },
+    {
+      "original": "elven",
+      "translation": "эльфийский",
+      "context": "дом и древние королевства",
+      "notes": "От эльф, прил., не язык · PG-023, PG-024, PG-027, PG-030, RT-004, RT-012, RT-015, RT-017, BK-004, BK-021, RL-015, RL-016, RL-018, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 75,
+          "match": "elven",
+          "excerpt": "<p align=\"left\">Some tales insist the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon works with them -- or even intend…"
+        }
+      ]
+    },
+    {
+      "original": "Wizards",
+      "translation": "Wizards",
+      "context": "сокращённое название издателя в биографии",
+      "notes": "По полному названию, нескл. · PG-025, PG-027, PG-030",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 108,
+          "match": "wizards",
+          "excerpt": "…late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of becoming wizards -- t…"
+        },
+        {
+          "line": 8,
+          "column": 178,
+          "match": "wizards",
+          "excerpt": "…eep, wizards -- and those bright-eyed with the hope or promise of becoming wizards -- trade muttered tales of lost or hidden Tharnwood.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 384,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 318,
+          "match": "down",
+          "excerpt": "…his own pleasure (or to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 129,
+          "match": "s",
+          "excerpt": "…-- and certainly it appears on no map today -- and others whisper that it's now hidden, cloaked from seeking eyes in a misty \"otherwhere\" through tita…"
+        }
+      ]
+    },
+    {
+      "original": "Run",
+      "translation": "Бег",
+      "context": "черта коня",
+      "notes": "По действию run, м., бега, отдельно от действия · PG-029",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 332,
+          "match": "run",
+          "excerpt": "…, as a place to hide treasure, captives, lorebooks -- and as a hidehold to run to when beset or wounded.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "Chosen of Mystra",
+      "translation": "Избранный Мистры",
+      "context": "титул избранных богиней, в том числе Келбена и Эльминстера",
+      "notes": "Гринвуд, м., Избранного · PG-030, BK-023, RL-026, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 147,
+          "match": "Chosen of Mystra",
+          "excerpt": "…(magic) insist that the meddling wizard Elminster, he who stands among the Chosen of Mystra and now dwells in Shadowdale, briefly ruled a shining realm of female sorc…"
+        }
+      ]
+    },
+    {
+      "original": "Chosen",
+      "translation": "Избранный",
+      "context": "краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера",
+      "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 147,
+          "match": "Chosen",
+          "excerpt": "…(magic) insist that the meddling wizard Elminster, he who stands among the Chosen of Mystra and now dwells in Shadowdale, briefly ruled a shining realm of f…"
+        },
+        {
+          "line": 11,
+          "column": 505,
+          "match": "Chosen",
+          "excerpt": "…is conquering, and powerful enough to please Mystra and be accepted as her Chosen), he cast them off (or drained their lives and sorcery in cruel lovemaking…"
+        },
+        {
+          "line": 12,
+          "column": 662,
+          "match": "Chosen",
+          "excerpt": "…warding and concealing spells to impress Mystra into selecting him as her Chosen (or to keep all eyes from finding him, thus defending him from the reprisa…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "преодоление снижения урона",
+      "notes": "По типу СУ, ж., магии, отдельно от домена · PG-030",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 73,
+          "match": "magic",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the Chosen…"
+        },
+        {
+          "line": 11,
+          "column": 48,
+          "match": "magic",
+          "excerpt": "<p align=\"left\">These he reared and trained in magic, awakening their inherent mastery of sorcery (or gave them sorcerous power…"
+        },
+        {
+          "line": 11,
+          "column": 365,
+          "match": "magic",
+          "excerpt": "…-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of them (or was done with his conquering,…"
+        },
+        {
+          "line": 13,
+          "column": 214,
+          "match": "magics",
+          "excerpt": "…ens and nigh-unbroken trees, easily missed by eyes aloft -- and cloaked by magics so cunning and thickly woven as to confuse even great dragons into not not…"
+        }
+      ]
+    },
+    {
+      "original": "Magic",
+      "translation": "Магия",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Магии · PG-030",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 73,
+          "match": "magic",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the Chosen…"
+        },
+        {
+          "line": 11,
+          "column": 48,
+          "match": "magic",
+          "excerpt": "<p align=\"left\">These he reared and trained in magic, awakening their inherent mastery of sorcery (or gave them sorcerous power…"
+        },
+        {
+          "line": 11,
+          "column": 365,
+          "match": "magic",
+          "excerpt": "…-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of them (or was done with his conquering,…"
+        },
+        {
+          "line": 13,
+          "column": 214,
+          "match": "magics",
+          "excerpt": "…ens and nigh-unbroken trees, easily missed by eyes aloft -- and cloaked by magics so cunning and thickly woven as to confuse even great dragons into not not…"
+        }
+      ]
+    },
+    {
+      "original": "Village",
+      "translation": "деревня",
+      "context": "категория поселения",
+      "notes": "По размеру Элмвуда, ж., деревни · RT-003, RT-006, RT-009, BK-001, BK-004, BK-006, BK-007, BK-015, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 233,
+          "match": "villages",
+          "excerpt": "…ith mortal men by night and so spawn swanmays, babes they abandon in human villages or switch for stillbirths where women give birth alone. Some say Tharanna…"
+        }
+      ]
+    },
+    {
+      "original": "Keep",
+      "translation": "твердыня",
+      "context": "сокращение Зентильской твердыни",
+      "notes": "По полному названию, ж., твердыни · RT-003",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 676,
+          "match": "keep",
+          "excerpt": "…oncealing spells to impress Mystra into selecting him as her Chosen (or to keep all eyes from finding him, thus defending him from the reprisals of angry…"
+        },
+        {
+          "line": 14,
+          "column": 223,
+          "match": "keep",
+          "excerpt": "…ted entirely away as the cruel Elminster subsumed them. The Old Mage could keep his now-deserted realm hidden, as a place to hide treasure, captives, lore…"
+        }
+      ]
+    },
+    {
+      "original": "Silver March",
+      "translation": "Серебряные Пределы",
+      "context": "единичная форма названия региона",
+      "notes": "По контексту и заголовку Silver Marches, мн., Пределов · RT-006",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 228,
+          "match": "Silver Marches",
+          "excerpt": "…nds to reveal them, in time, as her loyal army to remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends t…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel",
+      "translation": "Алустриэль",
+      "context": "одна из Семи Сестёр",
+      "notes": "По Гринвуду и Lady Alustriel, ж., Алустриэль · RT-006, RT-016, RT-020, RL-019, RL-020, RL-021, RL-022, RL-025, RL-026, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 97,
+          "match": "Alustriel",
+          "excerpt": "…tales insist the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon works with them -- or even intends to reveal them, in time,…"
+        },
+        {
+          "line": 16,
+          "column": 211,
+          "match": "Alustriel",
+          "excerpt": "…y are friendly to elves (and support the founding of new elf realms) or to Alustriel and her dreams of a new realm of \"Luruar\" -- or not. Some even believe the…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "колдовство чужеземцев",
+      "notes": "По контексту, ж., магии, не тип снижения урона · PG-008, RT-001, RT-005, RT-009, RT-010, RT-011, RT-012, RT-013, RT-015, RT-018, BK-001, BK-002, BK-006, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-023, BK-024, BK-026, BK-029, BK-030, BK-031, BK-032, RL-011, RL-016, RL-019, RL-020, RL-022, RL-023, RL-026, RL-028, RL-029, RL-030, RL-032, RL-035, RL-036, RL-037, RL-042, RL-045, RL-046, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 73,
+          "match": "magic",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elminster, he who stands among the Chosen…"
+        },
+        {
+          "line": 11,
+          "column": 48,
+          "match": "magic",
+          "excerpt": "<p align=\"left\">These he reared and trained in magic, awakening their inherent mastery of sorcery (or gave them sorcerous power…"
+        },
+        {
+          "line": 11,
+          "column": 365,
+          "match": "magic",
+          "excerpt": "…-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of them (or was done with his conquering,…"
+        },
+        {
+          "line": 13,
+          "column": 214,
+          "match": "magics",
+          "excerpt": "…ens and nigh-unbroken trees, easily missed by eyes aloft -- and cloaked by magics so cunning and thickly woven as to confuse even great dragons into not not…"
+        }
+      ]
+    },
+    {
+      "original": "the Simbul",
+      "translation": "Симбул",
+      "context": "наставница в Агларонде",
+      "notes": "По Гринвуду, ж., не склоняется · RT-009, BK-016, RL-026, RL-028, RL-029, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 339,
+          "match": "the Simbul",
+          "excerpt": "…els to her as Queen, much as distant Aglarond bends the knee to her sister the Simbul.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 62,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Silver Marches",
+      "translation": "Серебряные Пределы",
+      "context": "книга о регионе",
+      "notes": "По Гринвуду, мн., Серебряных Пределов. В кавычках · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 228,
+          "match": "Silver Marches",
+          "excerpt": "…nds to reveal them, in time, as her loyal army to remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends t…"
+        }
+      ]
+    },
+    {
+      "original": "League",
+      "translation": "Лига",
+      "context": "союз Серебряных Пределов",
+      "notes": "По Гринвуду, ж., Лиги · RT-016, RT-019, RL-019, RL-021, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 214,
+          "match": "League",
+          "excerpt": "…- or even intends to reveal them, in time, as her loyal army to remake the League of the Silver Marches into a realm that kneels to her as Queen, much as di…"
+        }
+      ]
+    },
+    {
+      "original": "Citadel",
+      "translation": "Цитадель",
+      "context": "сокращённо о Цитадели Фелбарр",
+      "notes": "По полному названию, ж., Цитадели · RT-017",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 538,
+          "match": "citadels",
+          "excerpt": "…olk). Elminster slew all the elves with cunning spells and took their tree citadels for his own, girding his realm with many warding and concealing spells to…"
+        }
+      ]
+    },
+    {
+      "original": "league of the Silver Marches",
+      "translation": "Лига Серебряных Пределов",
+      "context": "объединение городов",
+      "notes": "По RT-016 и региону, ж., Лиги · RT-019, RL-019, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 214,
+          "match": "League of the Silver Marches",
+          "excerpt": "…- or even intends to reveal them, in time, as her loyal army to remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends t…"
+        }
+      ]
+    },
+    {
+      "original": "defending",
+      "translation": "защитный",
+      "context": "свойство оружия",
+      "notes": "По действию, прил., защитного · RT-021",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 713,
+          "match": "defending",
+          "excerpt": "…to selecting him as her Chosen (or to keep all eyes from finding him, thus defending him from the reprisals of angry elves or the kin of the women he'd seized)…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 62,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 65,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 19,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 19,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "цитадель",
+      "context": "укреплённое жилище магов",
+      "notes": "По keeps в BK-001, ж., цитадели · PG-013, PG-014, PG-024, RT-005, BK-002, BK-006, BK-007, BK-009, BK-012, BK-017, BK-019",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 676,
+          "match": "keep",
+          "excerpt": "…oncealing spells to impress Mystra into selecting him as her Chosen (or to keep all eyes from finding him, thus defending him from the reprisals of angry…"
+        },
+        {
+          "line": 14,
+          "column": 223,
+          "match": "keep",
+          "excerpt": "…ted entirely away as the cruel Elminster subsumed them. The Old Mage could keep his now-deserted realm hidden, as a place to hide treasure, captives, lore…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Moderate",
+      "translation": "сносное качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам отдельно · BK-010, BK-011, BK-012, BK-013, BK-015, BK-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 92,
+          "match": "fair",
+          "excerpt": "…At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of be…"
+        },
+        {
+          "line": 12,
+          "column": 457,
+          "match": "Fair",
+          "excerpt": "…as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tre…"
+        }
+      ]
+    },
+    {
+      "original": "Fair",
+      "translation": "сносное качество",
+      "context": "оценка заведения",
+      "notes": "Промежуточная оценка, ср., качества · BK-010, BK-011, BK-012, BK-013, BK-015, BK-019, BK-021, BK-022, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 92,
+          "match": "fair",
+          "excerpt": "…At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of be…"
+        },
+        {
+          "line": 12,
+          "column": 457,
+          "match": "Fair",
+          "excerpt": "…as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tre…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Cheap",
+      "translation": "сносное качество, низкие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам BK-007 и BK-010 · BK-011, BK-019, BK-021, BK-022, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 92,
+          "match": "fair",
+          "excerpt": "…At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of be…"
+        },
+        {
+          "line": 12,
+          "column": 457,
+          "match": "Fair",
+          "excerpt": "…as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tre…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Expensive",
+      "translation": "сносное качество, высокие цены",
+      "context": "оценка таверны",
+      "notes": "По шкале BK-010 · BK-013",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 92,
+          "match": "fair",
+          "excerpt": "…At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promise of be…"
+        },
+        {
+          "line": 12,
+          "column": 457,
+          "match": "Fair",
+          "excerpt": "…as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tre…"
+        }
+      ]
+    },
+    {
+      "original": "revels",
+      "translation": "пир",
+      "context": "в память о писателе",
+      "notes": "По Гринвуду, м., пира · BK-001, BK-008, BK-016, RL-004, RL-006, RL-051",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 82,
+          "match": "revels",
+          "excerpt": "…gn=\"left\">At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope or promi…"
+        }
+      ]
+    },
+    {
+      "original": "MageFair",
+      "translation": "Ярмарка магов",
+      "context": "встреча магов",
+      "notes": "По Гринвуду и «Утраченным преданиям» 4, ж., Ярмарки, мн. MageFairs · BK-016, BK-024, RL-051",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 20,
+          "match": "MageFairs",
+          "excerpt": "<p align=\"left\">At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterde…"
+        }
+      ]
+    },
+    {
+      "original": "swanmay",
+      "translation": "лебединая дева",
+      "context": "вторая посетительница",
+      "notes": "По принятому русскому названию, ж., девы · BK-017, RL-051",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 195,
+          "match": "swanmays",
+          "excerpt": "…shift freely, or steal forth to mate with mortal men by night and so spawn swanmays, babes they abandon in human villages or switch for stillbirths where wome…"
+        }
+      ]
+    },
+    {
+      "original": "Bards",
+      "translation": "Барды",
+      "context": "краткое название отряда",
+      "notes": "По полному названию, мн., Бардов · BK-017",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 37,
+          "match": "bards",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elmin…"
+        }
+      ]
+    },
+    {
+      "original": "prince",
+      "translation": "принц",
+      "context": "титул эльфа",
+      "notes": "По Гринвуду, м., принца · PG-005, PG-011, BK-021, RL-014, RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 299,
+          "match": "prince",
+          "excerpt": "…Old Mage -- not so old then, of course -- named it Tharnwood after the elf-prince he slew to seize it (a moon elf by the name of Tharan, who ruled the plate…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 278,
+          "match": "Queen",
+          "excerpt": "…remake the League of the Silver Marches into a realm that kneels to her as Queen, much as distant Aglarond bends the knee to her sister the Simbul.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Old Mage",
+      "translation": "Старый Маг",
+      "context": "прозвище Эльминстера",
+      "notes": "По обоим словарям Гринвуда, м., Старого Мага · BK-030, RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 224,
+          "match": "Old Mage",
+          "excerpt": "…ancient tangle of trees in the same manner as the land all about, and the Old Mage -- not so old then, of course -- named it Tharnwood after the elf-prince h…"
+        },
+        {
+          "line": 14,
+          "column": 208,
+          "match": "Old Mage",
+          "excerpt": "…oyed, being melted entirely away as the cruel Elminster subsumed them. The Old Mage could keep his now-deserted realm hidden, as a place to hide treasure, cap…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 19,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 19,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 275,
+          "match": "dragons",
+          "excerpt": "…nd cloaked by magics so cunning and thickly woven as to confuse even great dragons into not noticing it.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 517,
+          "match": "cast",
+          "excerpt": "…g, and powerful enough to please Mystra and be accepted as her Chosen), he cast them off (or drained their lives and sorcery in cruel lovemaking, taking t…"
+        },
+        {
+          "line": 16,
+          "column": 54,
+          "match": "cast",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over whether…"
+        }
+      ]
+    },
+    {
+      "original": "III: Know Thy Sources, Part One",
+      "translation": "III. Знай свои источники, часть 1",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По форме обращения, первая половина прогулки, ч. 1 · RL-009",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part One",
+      "translation": "Малые печатни Вотердипа, часть 1",
+      "context": "первый выпуск о печатнях",
+      "notes": "По printing establishment из RL-008, мн., печатен · RL-011",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "II: Titles of Note, Part One",
+      "translation": "II. Примечательные книжки, часть 1",
+      "context": "подзаголовок второго выпуска",
+      "notes": "По обзору изданий, мн., книжек · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast North",
+      "translation": "северное Побережье Мечей",
+      "context": "северная область",
+      "notes": "По Гринвуду, ср., северного Побережья Мечей · RL-012, RL-018, RL-019, RL-051",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 92,
+          "match": "Sword Coast North",
+          "excerpt": "…A thousand years ago (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnapped and held captive unti…"
+        }
+      ]
+    },
+    {
+      "original": "sorcerers",
+      "translation": "чародей",
+      "context": "семеро из цитаты о Рамате",
+      "notes": "По Sorcerer, м., чародея, без указания игровых уровней · RL-013, RL-025, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 234,
+          "match": "sorcerers",
+          "excerpt": "…stra and now dwells in Shadowdale, briefly ruled a shining realm of female sorcerers hight Tharnwood.</p>"
+        },
+        {
+          "line": 16,
+          "column": 76,
+          "match": "sorcerers",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over whether they are friendly to elves…"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part One",
+      "translation": "Рассветное Древо, часть 1",
+      "context": "первый выпуск о замысле эльфов",
+      "notes": "По имени королевства, ср., Рассветного Древа · RL-015",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "bard",
+      "translation": "бард",
+      "context": "странствующий исполнитель баллад",
+      "notes": "По названию занятия, м., барда, отдельно от класса · RL-016, RL-026, RL-027, RL-028, RL-029, RL-042",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 37,
+          "match": "bards",
+          "excerpt": "<p align=\"left\">Centuries ago, some bards and sages learned in the Art (magic) insist that the meddling wizard Elmin…"
+        }
+      ]
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "оружие под плащом Ормсиира",
+      "notes": "По Гринвуду, м., меча · RL-018, RL-020, RL-025",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 92,
+          "match": "Sword",
+          "excerpt": "…A thousand years ago (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnapped and held…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part One",
+      "translation": "Новый возлюбленный Алустриэль, часть 1",
+      "context": "первый выпуск о Ларлейке",
+      "notes": "По сюжетному пояснению lover, м., нового возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Sword",
+      "translation": "Меч",
+      "context": "часть прозвища Ларлейка",
+      "notes": "Метафора остроты ума, м., Меча · RL-019",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 92,
+          "match": "Sword",
+          "excerpt": "…A thousand years ago (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnapped and held…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part One",
+      "translation": "Лунные двери Сильверимуна, часть 1",
+      "context": "первая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-023",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "moon",
+      "translation": "луна",
+      "context": "светило в названии и легендах Сильверимуна",
+      "notes": "По FTR-021, ж., луны · RL-023, RL-024, RL-025, RL-029",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 329,
+          "match": "moon",
+          "excerpt": "…f course -- named it Tharnwood after the elf-prince he slew to seize it (a moon elf by the name of Tharan, who ruled the plateau as his own demesne of elv…"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part One",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию HTML и обыгрыванию имени, мн., Тихих дней · RL-026",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "farm",
+      "translation": "ферма",
+      "context": "хозяйство Шторм",
+      "notes": "По ed-greenwood-elminsters-mysterious-drow-apprentice, ж., фермы · RL-026, RL-029, RL-031, RL-032, RL-043",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 53,
+          "match": "farm",
+          "excerpt": "<p align=\"left\">Tharnwood became no realm of roads, farm-fields, and stone towers, but remained a place of garden-glades, upper-bou…"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part One",
+      "translation": "Островное государство Нимбрал, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию, описанию island realm и названию в BK-017, ср., Островного государства Нимбрал · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Forest",
+      "translation": "лес",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По противопоставлению Wood и Forest, м., леса · RL-031",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 127,
+          "match": "forests",
+          "excerpt": "…h these (forty, sixty, or seventy) women was a great plateau in the upland forests, cloaked in an ancient tangle of trees in the same manner as the land all…"
+        }
+      ]
+    },
+    {
+      "original": "archmage",
+      "translation": "архимаг",
+      "context": "престиж-класс в параметрах Старейшин",
+      "notes": "По Acm и Arch, м., архимага, отдельно от обозначения могущественного мага · RL-037",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 323,
+          "match": "archmage",
+          "excerpt": "…wn pleasure (or to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of…"
+        }
+      ]
+    },
+    {
+      "original": "sorcerer",
+      "translation": "чародейка",
+      "context": "форма названия класса в параметрах Юсейндры",
+      "notes": "По Sorcerer и sorceress, ж., чародейки, по полу героини, общий класс Чародей · RL-037, RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 234,
+          "match": "sorcerers",
+          "excerpt": "…stra and now dwells in Shadowdale, briefly ruled a shining realm of female sorcerers hight Tharnwood.</p>"
+        },
+        {
+          "line": 16,
+          "column": 76,
+          "match": "sorcerers",
+          "excerpt": "<p align=\"left\">All agree they are mighty in Art and cast arcane spells as sorcerers do, but sharp disagreements arise over whether they are friendly to elves…"
+        }
+      ]
+    },
+    {
+      "original": "stone towers",
+      "translation": "каменные башни",
+      "context": "жилища Лордов в Селпире",
+      "notes": "По материалу и форме, мн., башен · RL-037, RL-051",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 70,
+          "match": "stone towers",
+          "excerpt": "<p align=\"left\">Tharnwood became no realm of roads, farm-fields, and stone towers, but remained a place of garden-glades, upper-bough gardens and nigh-unbro…"
+        }
+      ]
+    },
+    {
+      "original": "The Chalice of Serpents, Part One",
+      "translation": "Чаша Змей, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По HTML и названию предмета, ж., Чаши Змей · RL-038",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "wilderlands",
+      "translation": "глушь",
+      "context": "местность за пределами досягаемости дозоров",
+      "notes": "По удалённости от городов, ж., глуши · RL-038, RL-051",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 73,
+          "match": "wilderlands",
+          "excerpt": "<p align=\"left\">A thousand years ago (or six hundred), somewhere in the wilderlands of the Sword Coast North, Elminster gathered to him (or seduced, or kidnap…"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 341,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part One",
+      "translation": "Чёрные тайны, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По шапке HTML и анонсу второй части «Чаши Змей», мн., Чёрных тайн · RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "doors",
+      "translation": "двери",
+      "context": "поверхность для нанесения знаков",
+      "notes": "По месту нанесения, мн., дверей · RL-041, RL-051",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 372,
+          "match": "doors",
+          "excerpt": "…Some say Tharanna can become as ghosts or wraiths, passing through locked doors and walking in shadows, and others that they can fly but are otherwise nor…"
+        }
+      ]
+    },
+    {
+      "original": "The Flourishing Career of Melvos Hammerstars, Part One",
+      "translation": "Блестящая карьера Мелвоса Хаммерстарса, часть 1",
+      "context": "вариант названия первой части в HTML title",
+      "notes": "По общему названию цикла в восьми HTML, ж., карьеры · RL-043",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Melvos Hammerstars, Part One",
+      "translation": "Мелвос Хаммерстарс, часть 1",
+      "context": "заглавие первой части цикла в шапке",
+      "notes": "По очереди и шапке, м., Мелвоса Хаммерстарса · RL-043",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "down",
+      "translation": "усадьба",
+      "context": "богатое сельское подворье",
+      "notes": "По описанию владений купца в обеих первых частях, ж., усадьбы, отдельно от направления Down · RL-043, RL-044, RL-045",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 318,
+          "match": "down",
+          "excerpt": "…his own pleasure (or to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he…"
+        }
+      ]
+    },
+    {
+      "original": "garden",
+      "translation": "сад",
+      "context": "посадки на подворье",
+      "notes": "По окружению дома, м., сада · RL-043, RL-044",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 108,
+          "match": "garden",
+          "excerpt": "…no realm of roads, farm-fields, and stone towers, but remained a place of garden-glades, upper-bough gardens and nigh-unbroken trees, easily missed by eyes…"
+        },
+        {
+          "line": 13,
+          "column": 135,
+          "match": "gardens",
+          "excerpt": "…elds, and stone towers, but remained a place of garden-glades, upper-bough gardens and nigh-unbroken trees, easily missed by eyes aloft -- and cloaked by mag…"
+        }
+      ]
+    },
+    {
+      "original": "bowers",
+      "translation": "кущи",
+      "context": "сембийское название прогулочных садов",
+      "notes": "По обилию ухоженных деревьев и описанию тенистого сада во второй части, мн., кущ, ед. ж. куща · RL-043, RL-044",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 60,
+          "match": "bowers",
+          "excerpt": "<p align=\"left\">At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed…"
+        }
+      ]
+    },
+    {
+      "original": "nobles",
+      "translation": "дворянин",
+      "context": "представитель дворянства",
+      "notes": "По обоим глоссариям Гринвуда, м., дворянина, мн., дворяне · RL-048, RL-050, RL-051",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 74,
+          "match": "nobles",
+          "excerpt": "<p align=\"left\">At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed with the hope…"
+        }
+      ]
+    },
+    {
+      "original": "trade",
+      "translation": "торговать",
+      "context": "совершать сделки с товаром и свидетельствами",
+      "notes": "По занятию Мелвоса, глагол · RL-049, RL-050",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 189,
+          "match": "trade",
+          "excerpt": "…s -- and those bright-eyed with the hope or promise of becoming wizards -- trade muttered tales of lost or hidden Tharnwood.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Trusting in Lore, Part One",
+      "translation": "Можно ли верить преданиям? Часть 1",
+      "context": "заглавие первой из двух статей о Тарнвуде",
+      "notes": "По теме достоверности преданий и выводу второй части, ж., части · RL-051",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Trusting in Lore",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Trusting in Lore",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 1,
+          "column": 31,
+          "match": "Part One",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 43,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Trusting in Lore",
+      "translation": "Можно ли верить преданиям?",
+      "context": "общая часть названия двух выпусков",
+      "notes": "По сопоставлению слухов и свидетельств в двух статьях, вопрос · RL-051",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Trusting in Lore",
+          "excerpt": "Realmslore: Trusting in Lore, Part One"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Trusting in Lore",
+          "excerpt": "<p><b>Realmslore</b> <b>Trusting in Lore, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Legend of Tharnwood",
+      "translation": "Легенда о Тарнвуде",
+      "context": "название раздела о владениях Эльминстера по слухам",
+      "notes": "По характеру повествования, ж., легенды · RL-051",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 20,
+          "match": "The Legend of Tharnwood",
+          "excerpt": "<p align=\"left\"><b>The Legend of Tharnwood</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Tharnwood",
+      "translation": "Тарнвуд",
+      "context": "легендарное лесное владение на северном Побережье Мечей",
+      "notes": "Транскрипция с сохранением созвучия с именем Тарана, м., Тарнвуда, отдельно от фамилии Лоравара · RL-051",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 34,
+          "match": "Tharnwood",
+          "excerpt": "<p align=\"left\"><b>The Legend of Tharnwood</b></p>"
+        },
+        {
+          "line": 5,
+          "column": 250,
+          "match": "Tharnwood",
+          "excerpt": "…lls in Shadowdale, briefly ruled a shining realm of female sorcerers hight Tharnwood.</p>"
+        },
+        {
+          "line": 6,
+          "column": 26,
+          "match": "Tharnwood",
+          "excerpt": "<p align=\"left\">Some say Tharnwood is lost and fallen -- and certainly it appears on no map today -- and othe…"
+        },
+        {
+          "line": 8,
+          "column": 228,
+          "match": "Tharnwood",
+          "excerpt": "…e or promise of becoming wizards -- trade muttered tales of lost or hidden Tharnwood.</p>"
+        },
+        {
+          "line": 12,
+          "column": 275,
+          "match": "Tharnwood",
+          "excerpt": "…land all about, and the Old Mage -- not so old then, of course -- named it Tharnwood after the elf-prince he slew to seize it (a moon elf by the name of Tharan…"
+        },
+        {
+          "line": 13,
+          "column": 17,
+          "match": "Tharnwood",
+          "excerpt": "<p align=\"left\">Tharnwood became no realm of roads, farm-fields, and stone towers, but remained a pl…"
+        },
+        {
+          "line": 17,
+          "column": 36,
+          "match": "Tharnwood",
+          "excerpt": "<p align=\"left\"><i>Read more about Tharnwood next week..</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "female sorcerers",
+      "translation": "чародейки",
+      "context": "жительницы легендарного Тарнвуда",
+      "notes": "По названию класса и прямому указанию пола, мн., чародеек · RL-051",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 227,
+          "match": "female sorcerers",
+          "excerpt": "…n of Mystra and now dwells in Shadowdale, briefly ruled a shining realm of female sorcerers hight Tharnwood.</p>"
+        }
+      ]
+    },
+    {
+      "original": "otherwhere",
+      "translation": "иное место",
+      "context": "тайное местопребывание Тарнвуда",
+      "notes": "По подборке Forging the Realms и кавычкам автора, ср., иного места · RL-051",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 181,
+          "match": "otherwhere",
+          "excerpt": "…others whisper that it's now hidden, cloaked from seeking eyes in a misty \"otherwhere\" through titanic spells spun by its folk, the Tharanna, female humans and…"
+        }
+      ]
+    },
+    {
+      "original": "Tharanna",
+      "translation": "таранны",
+      "context": "жительницы и чародейки Тарнвуда",
+      "notes": "По созвучию с Тараном и Тарнвудом, мн., таранн, со строчной как название жительниц · RL-051",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 238,
+          "match": "Tharanna",
+          "excerpt": "…eyes in a misty \"otherwhere\" through titanic spells spun by its folk, the Tharanna, female humans and half-elves who scheme to become the most powerful \"hurl…"
+        },
+        {
+          "line": 7,
+          "column": 39,
+          "match": "Tharanna",
+          "excerpt": "<p align=\"left\">Some tales insist the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon…"
+        },
+        {
+          "line": 14,
+          "column": 44,
+          "match": "Tharanna",
+          "excerpt": "<p align=\"left\">So it was that the spurned Tharanna could readily hide after Elminster abandoned them. (Or after they were all…"
+        },
+        {
+          "line": 15,
+          "column": 39,
+          "match": "Tharanna",
+          "excerpt": "<p align=\"left\">Those who believe the Tharanna still exist debate their present powers and motives. Some say they shapesh…"
+        },
+        {
+          "line": 15,
+          "column": 307,
+          "match": "Tharanna",
+          "excerpt": "…villages or switch for stillbirths where women give birth alone. Some say Tharanna can become as ghosts or wraiths, passing through locked doors and walking…"
+        }
+      ]
+    },
+    {
+      "original": "hurlers of the Art",
+      "translation": "мечущие чары Искусства",
+      "context": "выражение из легенды о замыслах таранн",
+      "notes": "По образу метания чар и принятому Искусство, мн., мечущих чары · RL-051",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 317,
+          "match": "hurlers of the Art",
+          "excerpt": "…anna, female humans and half-elves who scheme to become the most powerful \"hurlers of the Art\" of all.</p>"
+        }
+      ]
+    },
+    {
+      "original": "elven realm",
+      "translation": "эльфийское государство",
+      "context": "предполагаемая цель таранн",
+      "notes": "По содержанию легенды, ср., государства · RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 75,
+          "match": "elven realm",
+          "excerpt": "<p align=\"left\">Some tales insist the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon works with them -- or even intends to r…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel of Silverymoon",
+      "translation": "Алустриэль из Сильверимуна",
+      "context": "союзница таранн в преданиях",
+      "notes": "По имени и названию города, ж., имя не склоняется · RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 97,
+          "match": "Alustriel of Silverymoon",
+          "excerpt": "…tales insist the Tharanna plot the founding of a new elven realm, and that Alustriel of Silverymoon works with them -- or even intends to reveal them, in time, as her loyal a…"
+        }
+      ]
+    },
+    {
+      "original": "bowers",
+      "translation": "беседки",
+      "context": "уединённые места для разговоров на пирах знати Вотердипа",
+      "notes": "По месту встреч и значению bower, мн., беседок, отдельно от садов в Сембии · RL-051",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 60,
+          "match": "bowers",
+          "excerpt": "<p align=\"left\">At MageFairs and late at night in secluded bowers during nobles' revels in fair Waterdeep, wizards -- and those bright-eyed…"
+        }
+      ]
+    },
+    {
+      "original": "sorcery",
+      "translation": "чародейство",
+      "context": "врождённая способность таранн к магии",
+      "notes": "По происхождению их сил и названию класса, ср., чародейства · RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 91,
+          "match": "sorcery",
+          "excerpt": "…>These he reared and trained in magic, awakening their inherent mastery of sorcery (or gave them sorcerous powers by taking them as his wives and so infusing…"
+        },
+        {
+          "line": 11,
+          "column": 559,
+          "match": "sorcery",
+          "excerpt": "…d be accepted as her Chosen), he cast them off (or drained their lives and sorcery in cruel lovemaking, taking their vitality for his own so he still lives t…"
+        }
+      ]
+    },
+    {
+      "original": "sorcerous powers",
+      "translation": "чародейские силы",
+      "context": "дар Эльминстера жёнам по одной из версий",
+      "notes": "По связи с чародейством, мн., сил · RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 113,
+          "match": "sorcerous powers",
+          "excerpt": "…rained in magic, awakening their inherent mastery of sorcery (or gave them sorcerous powers by taking them as his wives and so infusing their bodies with the Sacred F…"
+        }
+      ]
+    },
+    {
+      "original": "Sacred Fire of Mystra",
+      "translation": "Священный Огонь Мистры",
+      "context": "сила, которой по преданию Эльминстер наделял жён",
+      "notes": "По написанию в легенде, м., Священного Огня, не подменять серебряным огнём из второй части · RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 196,
+          "match": "Sacred Fire of Mystra",
+          "excerpt": "…s powers by taking them as his wives and so infusing their bodies with the Sacred Fire of Mystra). Elminster did this for his own pleasure (or to forge a conquering mage-a…"
+        }
+      ]
+    },
+    {
+      "original": "mage-army",
+      "translation": "войско магов",
+      "context": "завоевательная армия в одном из слухов",
+      "notes": "По составу войска, ср., войска · RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 286,
+          "match": "mage-army",
+          "excerpt": "…Mystra). Elminster did this for his own pleasure (or to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic…"
+        }
+      ]
+    },
+    {
+      "original": "lone wizard",
+      "translation": "волшебник-одиночка",
+      "context": "один из противников Эльминстера в предании",
+      "notes": "По значению и подборке Forging the Realms, м., волшебника-одиночки · RL-051",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 338,
+          "match": "lone wizard",
+          "excerpt": "…to forge a conquering mage-army, with which he struck down archmage after lone wizard, seizing their magic for his own), and when he tired of them (or was done…"
+        }
+      ]
+    },
+    {
+      "original": "elf-prince",
+      "translation": "эльфийский принц",
+      "context": "титул Тарана",
+      "notes": "По происхождению и титулу, м., принца · RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 295,
+          "match": "elf-prince",
+          "excerpt": "…the Old Mage -- not so old then, of course -- named it Tharnwood after the elf-prince he slew to seize it (a moon elf by the name of Tharan, who ruled the plate…"
+        }
+      ]
+    },
+    {
+      "original": "Tharan",
+      "translation": "Таран",
+      "context": "лунный эльф, по легенде правитель плато",
+      "notes": "По созвучию с названием Тарнвуда, м., Тарана · RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 353,
+          "match": "Tharan",
+          "excerpt": "…rnwood after the elf-prince he slew to seize it (a moon elf by the name of Tharan, who ruled the plateau as his own demesne of elves outcast from Evereska a…"
+        }
+      ]
+    },
+    {
+      "original": "the Fair Folk",
+      "translation": "Дивный Народ",
+      "context": "почётное имя эльфов",
+      "notes": "По эпитету эльфов и прописным буквам, м., Дивного Народа · RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 453,
+          "match": "the Fair Folk",
+          "excerpt": "…teau as his own demesne of elves outcast from Evereska and other realms of the Fair Folk). Elminster slew all the elves with cunning spells and took their tree cit…"
+        }
+      ]
+    },
+    {
+      "original": "tree citadels",
+      "translation": "цитадели на деревьях",
+      "context": "укрепления эльфов на плато",
+      "notes": "По описанию лесного владения, мн., цитаделей · RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 533,
+          "match": "tree citadels",
+          "excerpt": "…air Folk). Elminster slew all the elves with cunning spells and took their tree citadels for his own, girding his realm with many warding and concealing spells to…"
+        }
+      ]
+    },
+    {
+      "original": "concealing spells",
+      "translation": "скрывающие заклинания",
+      "context": "чары, прячущие Тарнвуд от глаз",
+      "notes": "По назначению, мн., заклинаний · RL-051",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 600,
+          "match": "concealing spells",
+          "excerpt": "…k their tree citadels for his own, girding his realm with many warding and concealing spells to impress Mystra into selecting him as her Chosen (or to keep all eyes fr…"
+        }
+      ]
+    },
+    {
+      "original": "garden-glades",
+      "translation": "поляны-сады",
+      "context": "сады среди деревьев в Тарнвуде",
+      "notes": "По двум частям авторского обозначения, мн., полян-садов · RL-051",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 108,
+          "match": "garden-glades",
+          "excerpt": "…no realm of roads, farm-fields, and stone towers, but remained a place of garden-glades, upper-bough gardens and nigh-unbroken trees, easily missed by eyes aloft…"
+        }
+      ]
+    },
+    {
+      "original": "upper-bough gardens",
+      "translation": "сады на верхних ветвях",
+      "context": "сады в кронах деревьев",
+      "notes": "По расположению, мн., садов · RL-051",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 123,
+          "match": "upper-bough gardens",
+          "excerpt": "…ads, farm-fields, and stone towers, but remained a place of garden-glades, upper-bough gardens and nigh-unbroken trees, easily missed by eyes aloft -- and cloaked by mag…"
+        }
+      ]
+    },
+    {
+      "original": "subsumed",
+      "translation": "поглотил",
+      "context": "одна из версий гибели чародеек",
+      "notes": "По описанию и пояснению Лаэраль во второй части, глагол поглотить · RL-051",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 189,
+          "match": "subsumed",
+          "excerpt": "…they were all destroyed, being melted entirely away as the cruel Elminster subsumed them. The Old Mage could keep his now-deserted realm hidden, as a place to…"
+        }
+      ]
+    },
+    {
+      "original": "lorebooks",
+      "translation": "книги знаний",
+      "context": "то, что Старый Маг мог хранить в Тарнвуде",
+      "notes": "По назначению книг, мн., книг · RL-051",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 298,
+          "match": "lorebooks",
+          "excerpt": "…keep his now-deserted realm hidden, as a place to hide treasure, captives, lorebooks -- and as a hidehold to run to when beset or wounded.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "hidehold",
+      "translation": "тайное пристанище",
+      "context": "укрытие на случай ранения или нападения",
+      "notes": "По подборке Гринвуда, ср., пристанища · RL-051",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 320,
+          "match": "hidehold",
+          "excerpt": "…realm hidden, as a place to hide treasure, captives, lorebooks -- and as a hidehold to run to when beset or wounded.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "shapeshift",
+      "translation": "менять облик",
+      "context": "предполагаемая способность таранн",
+      "notes": "По подборке Гринвуда, глагольный оборот · RL-051",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 115,
+          "match": "shapeshift",
+          "excerpt": "…haranna still exist debate their present powers and motives. Some say they shapeshift freely, or steal forth to mate with mortal men by night and so spawn swanm…"
+        }
+      ]
+    },
+    {
+      "original": "Luruar",
+      "translation": "Луруар",
+      "context": "государство в мечтах Алустриэль",
+      "notes": "По подборке Гринвуда и написанию в статье о Зентариме, м., Луруара · RL-051",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 255,
+          "match": "Luruar",
+          "excerpt": "…nding of new elf realms) or to Alustriel and her dreams of a new realm of \"Luruar\" -- or not. Some even believe they covertly obey Elminster still and are t…"
+        }
+      ]
+    }
+  ]
+}

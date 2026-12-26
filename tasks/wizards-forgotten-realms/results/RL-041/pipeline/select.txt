@@ -1,0 +1,3789 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+  "title": "Realmslore: The Black Mysteries, Part Two",
+  "terms": [
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 392,
+          "match": "DC",
+          "excerpt": "…a, accompanied by debilitating cramps that seldom last more than 3 rounds (DC 25 Fort save to avoid;",
+          "dcValue": 25
+        }
+      ]
+    },
+    {
+      "original": "Thay",
+      "translation": "Тэй",
+      "context": "Забытые Королевства, регион",
+      "notes": "Forging the Realms · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, PG-030, RT-002, RT-009, RT-020, BK-023, BK-024, BK-030, BK-031, BK-032, RL-019, RL-022, RL-029, RL-037, RL-040",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 31,
+          "match": "THAY",
+          "excerpt": "<p><b>Thaebra:</b> Thaebra (\"THAY-bruh\") is a dark blue, sticky paste that glistens when smeared onto a surf…"
+        }
+      ]
+    },
+    {
+      "original": "Lake of Steam",
+      "translation": "Озеро Пара",
+      "context": "Забытые Королевства, водоём",
+      "notes": "Forging the Realms · PG-013, PG-014, PG-024, PG-025, PG-030, RT-005, RT-012, BK-001, BK-003, BK-005, BK-006, BK-011, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 230,
+          "match": "Lake of Steam",
+          "excerpt": "…d, \"crooked sausage\"-shaped shallow wild plant grows in lands south of the Lake of Steam. Humans consider it inedible but sometimes feed it to pigs and captive sna…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 57,
+          "match": "Forgotten Realms",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "gp",
+      "translation": "зм",
+      "context": "золотая монета",
+      "notes": "Гринвуд, без точки · RU-001, RU-002, RU-005, RU-008, RU-009, RU-010, RU-011, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-028, PG-003, PG-005, PG-009, PG-012, PG-013, PG-014, PG-015, PG-022, PG-023, PG-025, PG-026, PG-027, PG-028, PG-029, RT-014, RT-017, RT-021, BK-016, BK-021, BK-023, RL-006, RL-010, RL-012, RL-013, RL-014, RL-019, RL-024, RL-034, RL-036, RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 352,
+          "match": "gp",
+          "excerpt": "…ed thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can double easily if bo…"
+        },
+        {
+          "line": 8,
+          "column": 934,
+          "match": "gp",
+          "excerpt": "…to individual, or maeraede would cost much more.) Maeraede oil goes for 4 gp for a finger-sized vial containing about 1 ounce. This price can double ea…"
+        },
+        {
+          "line": 18,
+          "column": 85,
+          "match": "gp",
+          "excerpt": "…Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce pot), which is invisible except when heated by a torch, whereu…"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 315,
+          "match": "small",
+          "excerpt": "…plants found in the Shaar and adjoining lands (a tall, broadleaf grass; a small bright yellow ground-flower; and a tumbleweed, though precisely which ones…"
+        },
+        {
+          "line": 7,
+          "column": 310,
+          "match": "small",
+          "excerpt": "…shed in water that contains as much powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounc…"
+        },
+        {
+          "line": 7,
+          "column": 361,
+          "match": "small",
+          "excerpt": "…a as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can double easily if both buyer and…"
+        }
+      ]
+    },
+    {
+      "original": "run",
+      "translation": "бег",
+      "context": "действие D&D 3.5",
+      "notes": "По передвижению, м. · RU-001, RU-007, RU-014, RU-021, RU-025, RU-026, RU-027, RU-028, PG-011, PG-012, PG-014",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 702,
+          "match": "run",
+          "excerpt": "…ardrent-mix fires rarely spread or persist, so such mixes can burn holes, run along seams, and the like.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Common",
+      "translation": "Общий",
+      "context": "язык",
+      "notes": "Гринвуд, м. · RU-002, RU-004, RU-005, RU-010, RU-012, RU-016, RU-018, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-011, PG-013, PG-014, PG-024, PG-026, PG-027, RT-018, RL-006, RL-011, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 138,
+          "match": "common",
+          "excerpt": "…der derived from ground-up \"leap-bugs\" (locustlike hopping insects all too common in lands around the Shining Sea) and is usually sold in 1-pound\"handsacks\"…"
+        }
+      ]
+    },
+    {
+      "original": "light",
+      "translation": "свет",
+      "context": "заклинание",
+      "notes": "По терминологии D&D, м. · RU-003, RU-008, RU-017, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-027, PG-029, RT-017, RT-018, BK-021, RL-020",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 530,
+          "match": "light",
+          "excerpt": "…ed for 1d4 rounds). This unpleasantness always swiftly ends the effects of light drunkenness, and often entirely expels poisons, parasites, and food taints…"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 741,
+          "match": "large",
+          "excerpt": "…a to feed them. A smear of thaebra that weighs a quarter pound is about as large as a modern hamburger patty and will burn for 2 rounds. Each additional qu…"
+        }
+      ]
+    },
+    {
+      "original": "round",
+      "translation": "раунд",
+      "context": "единица времени",
+      "notes": "Гринвуд, м. · RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-017, RU-019, RU-020, RU-022, RU-023, RU-024, RU-025, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-026, PG-029, PG-030, RT-017, BK-007, BK-021, BK-024, BK-030, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 384,
+          "match": "rounds",
+          "excerpt": "…diarrhea, accompanied by debilitating cramps that seldom last more than 3 rounds (DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4…"
+        },
+        {
+          "line": 8,
+          "column": 466,
+          "match": "rounds",
+          "excerpt": "…(DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4 rounds). This unpleasantness always swiftly ends the effects of light drunkenness…"
+        },
+        {
+          "line": 9,
+          "column": 249,
+          "match": "rounds",
+          "excerpt": "…bra has been applied to wood or cloth, it sets such substances alight in 2 rounds (unless water or other oils are splashed on its flame during the 1st round…"
+        },
+        {
+          "line": 9,
+          "column": 325,
+          "match": "round",
+          "excerpt": "…ounds (unless water or other oils are splashed on its flame during the 1st round, which extinguishes that patch of thaebra forever). A thaebra fire causes…"
+        },
+        {
+          "line": 9,
+          "column": 470,
+          "match": "round",
+          "excerpt": "…re causes an intense sensation of heat but no actual damage during the 1st round, but 1d4+2 points of damage per round thereafter when ignited in contact w…"
+        },
+        {
+          "line": 9,
+          "column": 508,
+          "match": "round",
+          "excerpt": "…but no actual damage during the 1st round, but 1d4+2 points of damage per round thereafter when ignited in contact with flesh (or clothes directly worn by…"
+        },
+        {
+          "line": 9,
+          "column": 641,
+          "match": "rounds",
+          "excerpt": "…othes directly worn by a creature), with the flames persisting for as many rounds as there is thaebra to feed them. A smear of thaebra that weighs a quarter…"
+        },
+        {
+          "line": 9,
+          "column": 795,
+          "match": "rounds",
+          "excerpt": "…er pound is about as large as a modern hamburger patty and will burn for 2 rounds. Each additional quarter pound extends the burning time 1 round, but doesn…"
+        },
+        {
+          "line": 9,
+          "column": 860,
+          "match": "round",
+          "excerpt": "…urn for 2 rounds. Each additional quarter pound extends the burning time 1 round, but doesn't generate any more heat. For example a half pound of thaebra b…"
+        },
+        {
+          "line": 9,
+          "column": 962,
+          "match": "rounds",
+          "excerpt": "…any more heat. For example a half pound of thaebra burns for a total of 3 rounds, dealing 2d4+4 points of damage.</p>"
+        },
+        {
+          "line": 14,
+          "column": 35,
+          "match": "rounds",
+          "excerpt": "<p>An ardrent mix smolders for 2 rounds (during which it gives off smoke, due to a reaction with the air around it…"
+        },
+        {
+          "line": 14,
+          "column": 175,
+          "match": "round",
+          "excerpt": "…he air around it and not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time during those 2 rounds…"
+        },
+        {
+          "line": 14,
+          "column": 248,
+          "match": "rounds",
+          "excerpt": "…d round. If water or cold is applied to the mix at any time during those 2 rounds (and the cold effect must be intense enough to deal at least 1 point of da…"
+        },
+        {
+          "line": 14,
+          "column": 399,
+          "match": "rounds",
+          "excerpt": "…of damage), the mix becomes inert and can never ignite. In the 3rd and 4th rounds, the mix deals living creatures in direct contact with it 2d4 points damag…"
+        },
+        {
+          "line": 14,
+          "column": 521,
+          "match": "round",
+          "excerpt": "…t contact with it 2d4 points damage. Damage falls to 1d6 points in the 5th round, 1d4 in the 6th, and then ends. Except when in contact with warm, dry mate…"
+        }
+      ]
+    },
+    {
+      "original": "creature",
+      "translation": "существо",
+      "context": "обитатель подземелья, D&D 3.5",
+      "notes": "По употреблению в проекте, ср. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-007, RT-010, RT-011, RT-013, RT-014, RT-017, BK-003, BK-006, BK-007, BK-014, BK-018, BK-024, BK-025, BK-026, RL-023, RL-024, RL-029, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 436,
+          "match": "creature",
+          "excerpt": "…eldom last more than 3 rounds (DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4 rounds). This unpleasantness always swiftly ends the…"
+        },
+        {
+          "line": 9,
+          "column": 591,
+          "match": "creature",
+          "excerpt": "…ereafter when ignited in contact with flesh (or clothes directly worn by a creature), with the flames persisting for as many rounds as there is thaebra to fee…"
+        },
+        {
+          "line": 14,
+          "column": 428,
+          "match": "creatures",
+          "excerpt": "…nert and can never ignite. In the 3rd and 4th rounds, the mix deals living creatures in direct contact with it 2d4 points damage. Damage falls to 1d6 points in…"
+        }
+      ]
+    },
+    {
+      "original": "bonus",
+      "translation": "бонус",
+      "context": "D&D 3.5, модификатор",
+      "notes": "По серии, м. · RU-002, RU-007, RU-009, RU-010, RU-012, RU-015, RU-018, RU-022, RU-023, RU-024, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-025, PG-026, PG-029, PG-030, RT-014, RT-018, RT-021, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 749,
+          "match": "bonus",
+          "excerpt": "…ure to an injected poison or diseases grants the imbiber a +1 circumstance bonus against the secondary effect of the poison or disease. (This latter effect…"
+        }
+      ]
+    },
+    {
+      "original": "damage",
+      "translation": "урон",
+      "context": "D&D 3.5, параметр атаки",
+      "notes": "Гринвуд, м. · RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-016, RU-018, RU-021, RU-022, RU-023, RU-024, RU-028, PG-002, PG-003, PG-005, PG-008, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-025, PG-026, PG-028, PG-029, PG-030, RT-018, RT-021, BK-018, BK-021, BK-024, BK-026, BK-030, RL-036, RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 448,
+          "match": "damage",
+          "excerpt": "…forever). A thaebra fire causes an intense sensation of heat but no actual damage during the 1st round, but 1d4+2 points of damage per round thereafter when…"
+        },
+        {
+          "line": 9,
+          "column": 497,
+          "match": "damage",
+          "excerpt": "…ion of heat but no actual damage during the 1st round, but 1d4+2 points of damage per round thereafter when ignited in contact with flesh (or clothes direct…"
+        },
+        {
+          "line": 9,
+          "column": 994,
+          "match": "damage",
+          "excerpt": "…lf pound of thaebra burns for a total of 3 rounds, dealing 2d4+4 points of damage.</p>"
+        },
+        {
+          "line": 14,
+          "column": 327,
+          "match": "damage",
+          "excerpt": "…ds (and the cold effect must be intense enough to deal at least 1 point of damage), the mix becomes inert and can never ignite. In the 3rd and 4th rounds, t…"
+        },
+        {
+          "line": 14,
+          "column": 475,
+          "match": "damage",
+          "excerpt": "…ounds, the mix deals living creatures in direct contact with it 2d4 points damage. Damage falls to 1d6 points in the 5th round, 1d4 in the 6th, and then end…"
+        },
+        {
+          "line": 14,
+          "column": 483,
+          "match": "Damage",
+          "excerpt": "…he mix deals living creatures in direct contact with it 2d4 points damage. Damage falls to 1d6 points in the 5th round, 1d4 in the 6th, and then ends. Excep…"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024, RL-025, RL-027, RL-029, RL-030, RL-031, RL-032, RL-035, RL-037, RL-038, RL-039, RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 316,
+          "match": "human",
+          "excerpt": "…n water that contains as much powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). T…"
+        },
+        {
+          "line": 12,
+          "column": 245,
+          "match": "Humans",
+          "excerpt": "…sage\"-shaped shallow wild plant grows in lands south of the Lake of Steam. Humans consider it inedible but sometimes feed it to pigs and captive snakes, who…"
+        },
+        {
+          "line": 13,
+          "column": 381,
+          "match": "human",
+          "excerpt": "…equired) and the mixture is then moistened with the spittle of any mammal (human saliva is most commonly used).</p>"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 353,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "sp",
+      "translation": "см",
+      "context": "серебряная монета",
+      "notes": "Проект, без точки · RU-015, RU-024, RU-026, RU-028, PG-024, PG-030, BK-016, BK-021, BK-022, BK-023, BK-025, RL-013, RL-014, RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 576,
+          "match": "sp",
+          "excerpt": "…y sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cp",
+      "translation": "мм",
+      "context": "медная монета",
+      "notes": "Гринвуд, без точки · RU-015, RU-026, RU-028, BK-021, BK-023, BK-025, RL-041",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 226,
+          "match": "cp",
+          "excerpt": "…ds around the Shining Sea) and is usually sold in 1-pound\"handsacks\" for 1 cp. Nothing likes to eat it, and it resists molds and rotting.</p>"
+        },
+        {
+          "line": 12,
+          "column": 394,
+          "match": "cp",
+          "excerpt": "…es, who seem to find it very nourishing. Tlardras rarely fetch more than 1 cp/lb., but osbra (which is sometimes used as a long-lasting, \"fast\" mauve dy…"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 291,
+          "match": "will",
+          "excerpt": "…of any hue, when washed in water that contains as much powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, pa…"
+        },
+        {
+          "line": 9,
+          "column": 779,
+          "match": "will",
+          "excerpt": "…t weighs a quarter pound is about as large as a modern hamburger patty and will burn for 2 rounds. Each additional quarter pound extends the burning time…"
+        }
+      ]
+    },
+    {
+      "original": "invisible",
+      "translation": "невидимый",
+      "context": "состояние огра-мага",
+      "notes": "По Гринвуду, согласуется с существом · RU-016, PG-001, PG-018, PG-020, PG-026, PG-029, BK-006, BK-009, BK-018, RL-030",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 115,
+          "match": "invisible",
+          "excerpt": "…wn on doors, sometimes in cobrascale ink (12 gp per 1-ounce pot), which is invisible except when heated by a torch, whereupon it flares into coppery orange bri…"
+        }
+      ]
+    },
+    {
+      "original": "Generate",
+      "translation": "Сгенерировать",
+      "context": "кнопка выбора результата",
+      "notes": "По надписи на кнопке · RU-020",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 879,
+          "match": "generate",
+          "excerpt": "…ach additional quarter pound extends the burning time 1 round, but doesn't generate any more heat. For example a half pound of thaebra burns for a total of 3…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 329,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Hide",
+      "translation": "Скрытность",
+      "context": "навык D&D 3.5, прятаться",
+      "notes": "По смыслу проверки, ж., отдельно от маскировки concealment · RU-022, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-025, PG-026, PG-029, PG-030, RT-021",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 121,
+          "match": "hide",
+          "excerpt": "…> Since both ardrent and osbra are found in powdered form, peddlers easily hide them among the vials of spices they offer for sale. The two powders ignite…"
+        }
+      ]
+    },
+    {
+      "original": "Table",
+      "translation": "стол",
+      "context": "круг на плане Мастера",
+      "notes": "По легенде, м. · RU-019, RU-024, RU-028, RL-008, RL-038",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 2,
+          "match": "table",
+          "excerpt": "<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\"> <tr…"
+        },
+        {
+          "line": 22,
+          "column": 16,
+          "match": "table",
+          "excerpt": "</td> </tr> </table>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 243,
+          "match": "water",
+          "excerpt": "…it. It can also bleach to white any known hair, of any hue, when washed in water that contains as much powdered thaebra as will fill a fairly small human p…"
+        },
+        {
+          "line": 9,
+          "column": 264,
+          "match": "water",
+          "excerpt": "…plied to wood or cloth, it sets such substances alight in 2 rounds (unless water or other oils are splashed on its flame during the 1st round, which exting…"
+        },
+        {
+          "line": 14,
+          "column": 185,
+          "match": "water",
+          "excerpt": "…und it and not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time during those 2 rounds (and the c…"
+        }
+      ]
+    },
+    {
+      "original": "cold",
+      "translation": "холод",
+      "context": "B, Ауриовос, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-014, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, BK-021, BK-023, BK-024, RL-041",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 194,
+          "match": "cold",
+          "excerpt": "…d not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time during those 2 rounds (and the cold effe…"
+        },
+        {
+          "line": 14,
+          "column": 264,
+          "match": "cold",
+          "excerpt": "…r or cold is applied to the mix at any time during those 2 rounds (and the cold effect must be intense enough to deal at least 1 point of damage), the mix…"
+        }
+      ]
+    },
+    {
+      "original": "poison",
+      "translation": "яд",
+      "context": "H, сокровища, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-005, PG-008, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-025, PG-026, PG-028, PG-030, RT-021, BK-004, BK-010, BK-011, BK-016, BK-022, BK-027, BK-032, RL-011, RL-012, RL-027, RL-032, RL-039, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 575,
+          "match": "poisons",
+          "excerpt": "…s swiftly ends the effects of light drunkenness, and often entirely expels poisons, parasites, and food taints from a mammal. A dose of maeraede taken after…"
+        },
+        {
+          "line": 8,
+          "column": 693,
+          "match": "poison",
+          "excerpt": "…mammal. A dose of maeraede taken after the initial exposure to an injected poison or diseases grants the imbiber a +1 circumstance bonus against the seconda…"
+        },
+        {
+          "line": 8,
+          "column": 791,
+          "match": "poison",
+          "excerpt": "…ts the imbiber a +1 circumstance bonus against the secondary effect of the poison or disease. (This latter effect varies widely from individual to individua…"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023, RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 393,
+          "match": "fire",
+          "excerpt": "…he 1st round, which extinguishes that patch of thaebra forever). A thaebra fire causes an intense sensation of heat but no actual damage during the 1st ro…"
+        },
+        {
+          "line": 14,
+          "column": 640,
+          "match": "fires",
+          "excerpt": "…when in contact with warm, dry material that readily ignites, ardrent-mix fires rarely spread or persist, so such mixes can burn holes, run along seams, a…"
+        },
+        {
+          "line": 15,
+          "column": 217,
+          "match": "fire",
+          "excerpt": "…ns confirm that many of these are powders that can be thrown into existing fire sources (such as lit braziers in temples to the Firelord) to produce speci…"
+        }
+      ]
+    },
+    {
+      "original": "Set",
+      "translation": "Сет",
+      "context": "бог в Мулхоранде",
+      "notes": "По Гринвуду, м., Сета · PG-002, PG-020",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 57,
+          "match": "set",
+          "excerpt": "<p>Hardened thaebra is very like dried hummus or badly set plaster, and it can be scraped or rubbed off flexible surfaces such as clo…"
+        },
+        {
+          "line": 9,
+          "column": 216,
+          "match": "sets",
+          "excerpt": "…e to instantly arise. If the thaebra has been applied to wood or cloth, it sets such substances alight in 2 rounds (unless water or other oils are splashe…"
+        }
+      ]
+    },
+    {
+      "original": "Sp",
+      "translation": "способность, подобная заклинанию",
+      "context": "помета типа способности",
+      "notes": "По spell-like ability, ж., сокр. Сп. Не серебряная монета · PG-002, PG-003, PG-005, PG-010, PG-011, PG-014, PG-016, PG-017, PG-019, PG-020, PG-025",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 576,
+          "match": "sp",
+          "excerpt": "…y sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Snake",
+      "translation": "Змея",
+      "context": "статья в Бестиарии",
+      "notes": "По заголовку, ж. · PG-002",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 315,
+          "match": "snakes",
+          "excerpt": "…eam. Humans consider it inedible but sometimes feed it to pigs and captive snakes, who seem to find it very nourishing. Tlardras rarely fetch more than 1 cp…"
+        }
+      ]
+    },
+    {
+      "original": "Shining Sea",
+      "translation": "Сияющее море",
+      "context": "море у Вотердипа по тексту автора",
+      "notes": "По Гринвуду, ср., моря, географическое расхождение отмечено · PG-002, PG-007, PG-021, PG-024, BK-001, BK-011, BK-015, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-030, RL-041",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 165,
+          "match": "Shining Sea",
+          "excerpt": "…\"leap-bugs\" (locustlike hopping insects all too common in lands around the Shining Sea) and is usually sold in 1-pound\"handsacks\" for 1 cp. Nothing likes to eat…"
+        }
+      ]
+    },
+    {
+      "original": "Inner Sea",
+      "translation": "Внутреннее море",
+      "context": "море у Кормира и Сембии",
+      "notes": "По Гринвуду, ср., моря · PG-002, PG-003, PG-010, PG-013, RT-008, BK-021, BK-028, RL-027, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 167,
+          "match": "Inner Sea",
+          "excerpt": "…ss distillate of the leaves of a swamp-weed found in the coastlands of the Inner Sea, is usually sold as a purgative. In most mammals even as little as four dr…"
+        }
+      ]
+    },
+    {
+      "original": "poison",
+      "translation": "яд",
+      "context": "заклинание",
+      "notes": "По действию, м., отдельно от вещества · PG-002, PG-011, PG-014, PG-022, PG-025",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 575,
+          "match": "poisons",
+          "excerpt": "…s swiftly ends the effects of light drunkenness, and often entirely expels poisons, parasites, and food taints from a mammal. A dose of maeraede taken after…"
+        },
+        {
+          "line": 8,
+          "column": 693,
+          "match": "poison",
+          "excerpt": "…mammal. A dose of maeraede taken after the initial exposure to an injected poison or diseases grants the imbiber a +1 circumstance bonus against the seconda…"
+        },
+        {
+          "line": 8,
+          "column": 791,
+          "match": "poison",
+          "excerpt": "…ts the imbiber a +1 circumstance bonus against the secondary effect of the poison or disease. (This latter effect varies widely from individual to individua…"
+        }
+      ]
+    },
+    {
+      "original": "flare",
+      "translation": "вспышка",
+      "context": "заклинание",
+      "notes": "По названию, ж. · PG-002, PG-005, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, RT-018, RL-020",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 154,
+          "match": "flares",
+          "excerpt": "…to a reaction with the air around it and not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time du…"
+        },
+        {
+          "line": 18,
+          "column": 169,
+          "match": "flares",
+          "excerpt": "…ounce pot), which is invisible except when heated by a torch, whereupon it flares into coppery orange brightness, only to fade the moment the heat source is…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 11,
+          "match": "About the Author",
+          "excerpt": "<p><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 67,
+          "match": "Realms",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "disease",
+      "translation": "болезнь",
+      "context": "категория эффектов",
+      "notes": "По проекту, ж., болезни · PG-005, PG-012, PG-015, PG-017, PG-019, PG-021, PG-022, PG-025, PG-030, RT-015, BK-018, RL-032, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 703,
+          "match": "diseases",
+          "excerpt": "…dose of maeraede taken after the initial exposure to an injected poison or diseases grants the imbiber a +1 circumstance bonus against the secondary effect of…"
+        },
+        {
+          "line": 8,
+          "column": 801,
+          "match": "disease",
+          "excerpt": "…iber a +1 circumstance bonus against the secondary effect of the poison or disease. (This latter effect varies widely from individual to individual, or maera…"
+        }
+      ]
+    },
+    {
+      "original": "Door",
+      "translation": "дверь",
+      "context": "обозначение на плане склепа",
+      "notes": "По легенде, ж., двери · PG-005, RT-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 46,
+          "match": "doors",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce pot), which is invisible e…"
+        }
+      ]
+    },
+    {
+      "original": "Kossuth",
+      "translation": "Коссут",
+      "context": "божество, жрец которого поднял Кетота",
+      "notes": "По Гринвуду, м., Коссута · PG-005, PG-017, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 84,
+          "match": "Kossuth",
+          "excerpt": "…other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observations confirm that many of…"
+        }
+      ]
+    },
+    {
+      "original": "circumstance bonus",
+      "translation": "ситуационный бонус",
+      "context": "бонус к проверке",
+      "notes": "По механике, м., бонуса · PG-005, PG-007, PG-014, PG-023, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 736,
+          "match": "circumstance bonus",
+          "excerpt": "…initial exposure to an injected poison or diseases grants the imbiber a +1 circumstance bonus against the secondary effect of the poison or disease. (This latter effect…"
+        }
+      ]
+    },
+    {
+      "original": "symbol",
+      "translation": "символ",
+      "context": "заклинание D&D 3.0",
+      "notes": "По группе символов, м., символа · PG-005, PG-010, PG-015, PG-022, RT-018",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 20,
+          "match": "Symbols",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 127,
+          "match": "symbols",
+          "excerpt": "…cal designs as markers so that they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround…"
+        },
+        {
+          "line": 17,
+          "column": 322,
+          "match": "symbol",
+          "excerpt": "…i>do</i> change -- and are widely suspected to tell Order members that the symbol they encircle is false, or has an additional or altered meaning.</p>"
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce…"
+        },
+        {
+          "line": 19,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, foll…"
+        }
+      ]
+    },
+    {
+      "original": "tharch",
+      "translation": "тарх",
+      "context": "административная единица Тэя",
+      "notes": "По термину Тэя, м., тарха · PG-005, PG-017, PG-018, PG-020, RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 354,
+          "match": "tharch",
+          "excerpt": "…of cobrascale ink is a secret known only to certain families in the Thayan tharch of Priador (and, of course, their ruling zulkir) and may have nothing at a…"
+        }
+      ]
+    },
+    {
+      "original": "Shaar",
+      "translation": "Шаар",
+      "context": "земли вокруг Великого Разлома",
+      "notes": "По Гринвуду и тегам, м., Шаара · PG-008, PG-010, PG-024, PG-025, PG-026, BK-001, BK-003, BK-006, BK-008, BK-009, BK-011, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-022, BK-032, RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 261,
+          "match": "Shaar",
+          "excerpt": "…ve a stain. To make it, one boils the roots of certain plants found in the Shaar and adjoining lands (a tall, broadleaf grass; a small bright yellow ground…"
+        }
+      ]
+    },
+    {
+      "original": "Scales",
+      "translation": "Чешуя",
+      "context": "вышибала в «Пыльной крысе»",
+      "notes": "По выдумке о предках, м., Чешуи · PG-009",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 455,
+          "match": "scales",
+          "excerpt": "…course, their ruling zulkir) and may have nothing at all to do with cobra scales.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 243,
+          "match": "water",
+          "excerpt": "…it. It can also bleach to white any known hair, of any hue, when washed in water that contains as much powdered thaebra as will fill a fairly small human p…"
+        },
+        {
+          "line": 9,
+          "column": 264,
+          "match": "water",
+          "excerpt": "…plied to wood or cloth, it sets such substances alight in 2 rounds (unless water or other oils are splashed on its flame during the 1st round, which exting…"
+        },
+        {
+          "line": 14,
+          "column": 185,
+          "match": "water",
+          "excerpt": "…und it and not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time during those 2 rounds (and the c…"
+        }
+      ]
+    },
+    {
+      "original": "heat",
+      "translation": "жар",
+      "context": "особенность ремораза",
+      "notes": "По раскалённому телу, м., жара · PG-011",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 149,
+          "match": "Heat",
+          "excerpt": "…it can be scraped or rubbed off flexible surfaces such as cloth and flesh. Heat, flame, and impacts do nothing to ignite it -- you must drop maeraede oil…"
+        },
+        {
+          "line": 9,
+          "column": 429,
+          "match": "heat",
+          "excerpt": "…t patch of thaebra forever). A thaebra fire causes an intense sensation of heat but no actual damage during the 1st round, but 1d4+2 points of damage per…"
+        },
+        {
+          "line": 9,
+          "column": 897,
+          "match": "heat",
+          "excerpt": "…rter pound extends the burning time 1 round, but doesn't generate any more heat. For example a half pound of thaebra burns for a total of 3 rounds, dealin…"
+        },
+        {
+          "line": 18,
+          "column": 236,
+          "match": "heat",
+          "excerpt": "…upon it flares into coppery orange brightness, only to fade the moment the heat source is withdrawn. The true formula of cobrascale ink is a secret known…"
+        }
+      ]
+    },
+    {
+      "original": "Cold",
+      "translation": "холод",
+      "context": "подтип пришельца",
+      "notes": "По резистентности джинна, м., холода · PG-011",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 194,
+          "match": "cold",
+          "excerpt": "…d not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time during those 2 rounds (and the cold effe…"
+        },
+        {
+          "line": 14,
+          "column": 264,
+          "match": "cold",
+          "excerpt": "…r or cold is applied to the mix at any time during those 2 rounds (and the cold effect must be intense enough to deal at least 1 point of damage), the mix…"
+        }
+      ]
+    },
+    {
+      "original": "plants",
+      "translation": "растения",
+      "context": "тип существ",
+      "notes": "По правилам критических попаданий 3.0, мн., растений · PG-014, PG-016, PG-020, PG-026, PG-027",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 241,
+          "match": "plants",
+          "excerpt": "…Thaebra doesn't leave a stain. To make it, one boils the roots of certain plants found in the Shaar and adjoining lands (a tall, broadleaf grass; a small b…"
+        }
+      ]
+    },
+    {
+      "original": "Feed",
+      "translation": "пожирание",
+      "context": "способность высшего уровня",
+      "notes": "По способу получения бонуса, ср., пожирания · PG-014",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 671,
+          "match": "feed",
+          "excerpt": "…ure), with the flames persisting for as many rounds as there is thaebra to feed them. A smear of thaebra that weighs a quarter pound is about as large as…"
+        },
+        {
+          "line": 12,
+          "column": 287,
+          "match": "feed",
+          "excerpt": "…ands south of the Lake of Steam. Humans consider it inedible but sometimes feed it to pigs and captive snakes, who seem to find it very nourishing. Tlardr…"
+        }
+      ]
+    },
+    {
+      "original": "zulkir",
+      "translation": "зулкир",
+      "context": "титул правителя Тэя",
+      "notes": "По публикациям о Тэе, м., зулкира · PG-015, PG-017, PG-020, PG-030, BK-031, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 402,
+          "match": "zulkir",
+          "excerpt": "…ain families in the Thayan tharch of Priador (and, of course, their ruling zulkir) and may have nothing at all to do with cobra scales.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Thayan",
+      "translation": "тэйский",
+      "context": "из Тэя",
+      "notes": "По Гринвуду, прил. · PG-017, PG-020, PG-028, PG-030, RT-001, RT-009, RT-012, BK-023, RL-022, RL-029, RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 347,
+          "match": "Thayan",
+          "excerpt": "…ormula of cobrascale ink is a secret known only to certain families in the Thayan tharch of Priador (and, of course, their ruling zulkir) and may have nothi…"
+        }
+      ]
+    },
+    {
+      "original": "Wizard Spells/Day",
+      "translation": "заклинания волшебника в день",
+      "context": "число заклинаний за сутки",
+      "notes": "По названию параметра, мн., заклинаний · PG-017",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 110,
+          "match": "day",
+          "excerpt": "…ra as a cosmetic because if smeared on skin, left for the better part of a day, and then removed, it takes most dyes and stains with it. It can also blea…"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 442,
+          "match": "long",
+          "excerpt": "…s rarely fetch more than 1 cp/lb., but osbra (which is sometimes used as a long-lasting, \"fast\" mauve dye in garment-making) is usually sold in carved woo…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 87,
+          "match": "up",
+          "excerpt": "…ent:</b> Ardrent (\"AR-drent\") is a purple-brown powder derived from ground-up \"leap-bugs\" (locustlike hopping insects all too common in lands around the…"
+        },
+        {
+          "line": 14,
+          "column": 161,
+          "match": "up",
+          "excerpt": "…eaction with the air around it and not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time durin…"
+        },
+        {
+          "line": 21,
+          "column": 372,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "You",
+      "translation": "вы",
+      "context": "цель заклинания",
+      "notes": "По обращению к заклинателю, местоимение · PG-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 201,
+          "match": "you",
+          "excerpt": "…ch as cloth and flesh. Heat, flame, and impacts do nothing to ignite it -- you must drop maeraede oil on it (see Thaebra-Maeraede Firebirth Alchemical).<…"
+        }
+      ]
+    },
+    {
+      "original": "Run",
+      "translation": "Бег",
+      "context": "черта коня",
+      "notes": "По действию run, м., бега, отдельно от действия · PG-029",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 702,
+          "match": "run",
+          "excerpt": "…ardrent-mix fires rarely spread or persist, so such mixes can burn holes, run along seams, and the like.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Price",
+      "translation": "цена",
+      "context": "покупная стоимость ключа",
+      "notes": "По значению графы, ж., цены · PG-029, RL-034, RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 400,
+          "match": "price",
+          "excerpt": "…m. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can double easily if both buyer and seller know of the combined combustibl…"
+        },
+        {
+          "line": 8,
+          "column": 992,
+          "match": "price",
+          "excerpt": "…e oil goes for 4 gp for a finger-sized vial containing about 1 ounce. This price can double easily if both buyer and seller know of the combined combustibl…"
+        }
+      ]
+    },
+    {
+      "original": "Cost",
+      "translation": "затраты",
+      "context": "изготовление предмета",
+      "notes": "По расходам золота и опыта, мн., затрат · PG-029, RL-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 344,
+          "match": "costs",
+          "excerpt": "…h powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can double easily…"
+        },
+        {
+          "line": 8,
+          "column": 893,
+          "match": "cost",
+          "excerpt": "…tter effect varies widely from individual to individual, or maeraede would cost much more.) Maeraede oil goes for 4 gp for a finger-sized vial containing…"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "кольцо",
+      "context": "магический предмет бэйнлара",
+      "notes": "По названию предмета, ср., кольца · PG-030, RT-018, BK-010, BK-017, BK-021, BK-031, RL-024, RL-034, RL-037",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 156,
+          "match": "ring",
+          "excerpt": "…t they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround them. These dots have mea…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 243,
+          "match": "water",
+          "excerpt": "…it. It can also bleach to white any known hair, of any hue, when washed in water that contains as much powdered thaebra as will fill a fairly small human p…"
+        },
+        {
+          "line": 9,
+          "column": 264,
+          "match": "water",
+          "excerpt": "…plied to wood or cloth, it sets such substances alight in 2 rounds (unless water or other oils are splashed on its flame during the 1st round, which exting…"
+        },
+        {
+          "line": 14,
+          "column": 185,
+          "match": "water",
+          "excerpt": "…und it and not actual combustion), and then flares up in the 3rd round. If water or cold is applied to the mix at any time during those 2 rounds (and the c…"
+        }
+      ]
+    },
+    {
+      "original": "Keep",
+      "translation": "твердыня",
+      "context": "сокращение Зентильской твердыни",
+      "notes": "По полному названию, ж., твердыни · RT-003",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 99,
+          "match": "keep",
+          "excerpt": "…lchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observations confirm that many of these are po…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 65,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 21,
+          "column": 8,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Symbol",
+      "translation": "Символ",
+      "context": "эмблема Твердыни",
+      "notes": "По рубрике, м., символа, отдельно от заклинания · RT-014",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 20,
+          "match": "Symbols",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 127,
+          "match": "symbols",
+          "excerpt": "…cal designs as markers so that they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround…"
+        },
+        {
+          "line": 17,
+          "column": 322,
+          "match": "symbol",
+          "excerpt": "…i>do</i> change -- and are widely suspected to tell Order members that the symbol they encircle is false, or has an additional or altered meaning.</p>"
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce…"
+        },
+        {
+          "line": 19,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, foll…"
+        }
+      ]
+    },
+    {
+      "original": "lb.",
+      "translation": "фунт",
+      "context": "сокращение в весе предмета",
+      "notes": "По pounds, м., фунта · RU-015, PG-003, PG-005, PG-021, PG-022, RT-017, BK-023, RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 397,
+          "match": "lb.",
+          "excerpt": "…who seem to find it very nourishing. Tlardras rarely fetch more than 1 cp/lb., but osbra (which is sometimes used as a long-lasting, \"fast\" mauve dye in…"
+        }
+      ]
+    },
+    {
+      "original": "order",
+      "translation": "орден",
+      "context": "объединение монахов",
+      "notes": "По контексту, м., ордена · RT-020, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 50,
+          "match": "Order",
+          "excerpt": "<p>Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret…"
+        },
+        {
+          "line": 17,
+          "column": 9,
+          "match": "Order",
+          "excerpt": "<p>The Order of the Black Flame uses a few nonmagical designs as markers so that they c…"
+        },
+        {
+          "line": 17,
+          "column": 299,
+          "match": "Order",
+          "excerpt": "…ts have meanings that <i>do</i> change -- and are widely suspected to tell Order members that the symbol they encircle is false, or has an additional or al…"
+        },
+        {
+          "line": 19,
+          "column": 37,
+          "match": "Order",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next ins…"
+        }
+      ]
+    },
+    {
+      "original": "clergy",
+      "translation": "священнослужитель",
+      "context": "один из служителей богов смерти",
+      "notes": "По контексту, м., священнослужителя · RT-020, BK-003, BK-028, BK-029, RL-035, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 74,
+          "match": "clergy",
+          "excerpt": "<p>Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observations confirm th…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 65,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 21,
+          "column": 8,
+          "match": "Ed",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 68,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 21,
+          "column": 11,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "merchant",
+      "translation": "купец",
+      "context": "торговец, знающий Пограничье",
+      "notes": "По контексту и Merchant’s League, м., купца · RU-001, RU-024, PG-001, PG-002, PG-007, PG-009, PG-010, PG-014, PG-017, PG-019, PG-021, PG-022, PG-024, PG-026, PG-027, PG-028, PG-029, RT-001, RT-002, RT-007, RT-009, RT-010, RT-011, RT-016, RT-020, BK-001, BK-002, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-021, BK-022, BK-023, BK-025, BK-029, BK-031, RL-009, RL-010, RL-017, RL-022, RL-028, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 5,
+          "match": "Merchants",
+          "excerpt": "<p>Merchants sometimes sell thaebra as a cosmetic because if smeared on skin, left for…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 21,
+          "column": 262,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 21,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 21,
+          "column": 295,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "цитадель",
+      "context": "укреплённое жилище магов",
+      "notes": "По keeps в BK-001, ж., цитадели · PG-013, PG-014, PG-024, RT-005, BK-002, BK-006, BK-007, BK-009, BK-012, BK-017, BK-019",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 99,
+          "match": "keep",
+          "excerpt": "…lchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observations confirm that many of these are po…"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "храм",
+      "context": "место поклонения божеству",
+      "notes": "По контексту, м., храма · RU-001, RU-012, RU-015, RU-019, RU-024, RU-026, PG-002, PG-010, PG-012, PG-013, PG-014, PG-015, PG-017, PG-020, PG-023, PG-024, PG-025, PG-027, PG-028, PG-030, RT-003, RT-004, RT-012, RT-020, BK-002, BK-003, BK-005, BK-019, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 255,
+          "match": "temples",
+          "excerpt": "…ers that can be thrown into existing fire sources (such as lit braziers in temples to the Firelord) to produce specific effects, most often fierce, short-liv…"
+        }
+      ]
+    },
+    {
+      "original": "Dealer in Locks, Keys, Chains, Hinges, Coffers, and Lanterns",
+      "translation": "«Торговец замками, ключами, цепями, петлями, ларцами и фонарями»",
+      "context": "часть вывески Беломейера",
+      "notes": "По шести видам товаров, м., торговца · BK-013",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 542,
+          "match": "coffers",
+          "excerpt": "…e dye in garment-making) is usually sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Mysteries",
+      "translation": "Тайны",
+      "context": "заголовок о скрытых диковинах",
+      "notes": "По теме раздела, мн., тайн · BK-017",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 84,
+          "match": "Mysteries",
+          "excerpt": "…pecific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this column.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "snakes",
+      "translation": "змея",
+      "context": "животное в подлеске",
+      "notes": "По контексту, ж., змеи, отдельно от статьи Бестиария · RU-004, RU-020, RU-027, RU-028, BK-018, RL-025, RL-039, RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 315,
+          "match": "snakes",
+          "excerpt": "…eam. Humans consider it inedible but sometimes feed it to pigs and captive snakes, who seem to find it very nourishing. Tlardras rarely fetch more than 1 cp…"
+        }
+      ]
+    },
+    {
+      "original": "1d6",
+      "translation": "1к6",
+      "context": "бросок для пополнения зарядов",
+      "notes": "По обозначению костей проекта, кость о шести гранях · RU-007, RU-009, RU-013, RU-022, RU-024, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, BK-018, BK-024, RL-041",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 499,
+          "match": "1d6",
+          "excerpt": "…ing creatures in direct contact with it 2d4 points damage. Damage falls to 1d6 points in the 5th round, 1d4 in the 6th, and then ends. Except when in con…"
+        }
+      ]
+    },
+    {
+      "original": "roots",
+      "translation": "корень",
+      "context": "лесное сырьё на продажу",
+      "notes": "По типу товара, м., корня · RU-020, PG-029, RT-017, BK-012, BK-013, BK-020, RL-032, RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 224,
+          "match": "roots",
+          "excerpt": "…e its blue color, Thaebra doesn't leave a stain. To make it, one boils the roots of certain plants found in the Shaar and adjoining lands (a tall, broadlea…"
+        }
+      ]
+    },
+    {
+      "original": "symbol",
+      "translation": "знак",
+      "context": "эмблема Лесничих",
+      "notes": "По изображению, м., знака, отдельно от заклинания · RU-008, PG-006, PG-008, PG-024, PG-027, PG-029, BK-019, BK-021, RL-035",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 20,
+          "match": "Symbols",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 127,
+          "match": "symbols",
+          "excerpt": "…cal designs as markers so that they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround…"
+        },
+        {
+          "line": 17,
+          "column": 322,
+          "match": "symbol",
+          "excerpt": "…i>do</i> change -- and are widely suspected to tell Order members that the symbol they encircle is false, or has an additional or altered meaning.</p>"
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce…"
+        },
+        {
+          "line": 19,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, foll…"
+        }
+      ]
+    },
+    {
+      "original": "Black Flame",
+      "translation": "Чёрное Пламя",
+      "context": "рубрика и прозвище Голонстоун",
+      "notes": "По свойству волшебницы, ср., Пламени, согласование по женскому роду · BK-021",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 8,
+          "match": "Black Flame",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 22,
+          "match": "Black Flame",
+          "excerpt": "<p>The Order of the Black Flame uses a few nonmagical designs as markers so that they can silently impart…"
+        },
+        {
+          "line": 18,
+          "column": 5,
+          "match": "Black Flame",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per…"
+        },
+        {
+          "line": 19,
+          "column": 50,
+          "match": "Black Flame",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this co…"
+        }
+      ]
+    },
+    {
+      "original": "black flame",
+      "translation": "чёрное пламя",
+      "context": "особая магия Арондры",
+      "notes": "По описанию, ср., пламени, отдельно от прозвища · BK-021",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 8,
+          "match": "Black Flame",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 22,
+          "match": "Black Flame",
+          "excerpt": "<p>The Order of the Black Flame uses a few nonmagical designs as markers so that they can silently impart…"
+        },
+        {
+          "line": 18,
+          "column": 5,
+          "match": "Black Flame",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per…"
+        },
+        {
+          "line": 19,
+          "column": 50,
+          "match": "Black Flame",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this co…"
+        }
+      ]
+    },
+    {
+      "original": "coffers",
+      "translation": "ларец",
+      "context": "ёмкость с металлическими уголками",
+      "notes": "По примеру названия лавки в проекте, м., ларца · RU-028, RT-015, BK-006, BK-013, BK-022, BK-027, BK-030, RL-038, RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 542,
+          "match": "coffers",
+          "excerpt": "…e dye in garment-making) is usually sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cauldron",
+      "translation": "котёл",
+      "context": "нижняя фигура герба",
+      "notes": "По Гринвуду, м., котла · BK-019, BK-022, RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 446,
+          "match": "cauldron",
+          "excerpt": "…ugh precisely which ones are closely-guarded secrets) together in the same cauldron, stirring constantly.</p>"
+        }
+      ]
+    },
+    {
+      "original": "peddlers",
+      "translation": "коробейник",
+      "context": "поставщик мелочей",
+      "notes": "По Гринвуду, м., коробейника · BK-023, RL-032, RL-038, RL-041",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 105,
+          "match": "peddlers",
+          "excerpt": "…h Alchemical:</b> Since both ardrent and osbra are found in powdered form, peddlers easily hide them among the vials of spices they offer for sale. The two po…"
+        }
+      ]
+    },
+    {
+      "original": "1d4",
+      "translation": "1к4",
+      "context": "длительность в ходах",
+      "notes": "По обозначению костей проекта, четырёхгранная кость · RU-008, RU-015, RU-017, RU-021, RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-012, PG-014, PG-015, PG-019, PG-023, PG-025, PG-026, PG-029, PG-030, RT-018, RT-021, BK-021, BK-024, RL-006, RL-020, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 462,
+          "match": "1d4",
+          "excerpt": "…nds (DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4 rounds). This unpleasantness always swiftly ends the effects of light drun…"
+        },
+        {
+          "line": 9,
+          "column": 481,
+          "match": "1d4",
+          "excerpt": "…n intense sensation of heat but no actual damage during the 1st round, but 1d4+2 points of damage per round thereafter when ignited in contact with flesh…"
+        },
+        {
+          "line": 14,
+          "column": 528,
+          "match": "1d4",
+          "excerpt": "…ct with it 2d4 points damage. Damage falls to 1d6 points in the 5th round, 1d4 in the 6th, and then ends. Except when in contact with warm, dry material…"
+        }
+      ]
+    },
+    {
+      "original": "the Lake",
+      "translation": "Озеро",
+      "context": "краткое название Озера Призраков",
+      "notes": "По полному названию, ср., Озера · BK-030",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 226,
+          "match": "the Lake",
+          "excerpt": "…inned, \"crooked sausage\"-shaped shallow wild plant grows in lands south of the Lake of Steam. Humans consider it inedible but sometimes feed it to pigs and ca…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 21,
+          "column": 262,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 21,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 21,
+          "column": 295,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "II: The Real Tempestra, Part Two",
+      "translation": "II. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок второй части",
+      "notes": "По шапке и title, в RL-005 Part Two повторено, заголовок не склоняется · RL-004",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "III: The Real Tempestra, Part Two",
+      "translation": "III. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок третьей части",
+      "notes": "В title Part Three, в шапке III и Part Two как в RL-004, не склоняется · RL-005",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "IV: Know Thy Sources, Part Two",
+      "translation": "IV. Знай свои источники, часть 2",
+      "context": "подзаголовок четвёртой части",
+      "notes": "Продолжение прогулки из RL-009, ч. 2 · RL-010",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part Two",
+      "translation": "Малые печатни Вотердипа, часть 2",
+      "context": "заглавие второй части",
+      "notes": "По RL-011, мн., печатен · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "III: Titles of Note, Part Two",
+      "translation": "III. Примечательные книжки, часть 2",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По подзаголовку RL-012, мн., книжек · RL-013",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part Two",
+      "translation": "Рассветное Древо, часть 2",
+      "context": "о Тасаре и его мечте",
+      "notes": "По RL-015, ср., Рассветного Древа · RL-016",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "кольцо",
+      "context": "украшение на пальце",
+      "notes": "По предмету, которым стучат по панно, ср., кольца, отдельно от магического предмета · RL-016",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 156,
+          "match": "ring",
+          "excerpt": "…t they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround them. These dots have mea…"
+        }
+      ]
+    },
+    {
+      "original": "coffer",
+      "translation": "ларец",
+      "context": "с монетами купца",
+      "notes": "По FTR-015, FTR-031, FTR-062, м., ларца · RL-017",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 542,
+          "match": "coffers",
+          "excerpt": "…e dye in garment-making) is usually sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        },
+        {
+          "line": 12,
+          "column": 579,
+          "match": "coffer",
+          "excerpt": "…old in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part Two",
+      "translation": "Новый возлюбленный Алустриэль, часть 2",
+      "context": "второй выпуск о Ларлейке",
+      "notes": "По шапке и нумерации, м., нового возлюбленного · RL-020",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Fort",
+      "translation": "Стойкость",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, ж., Стойкости · RL-020, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 398,
+          "match": "Fort",
+          "excerpt": "…ompanied by debilitating cramps that seldom last more than 3 rounds (DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4 rounds). Th…"
+        }
+      ]
+    },
+    {
+      "original": "Thayan",
+      "translation": "тэец",
+      "context": "Ниритарр как житель Тэя",
+      "notes": "По Thayans, м., тэйца, отдельно от прилагательного · RL-022, RL-029",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 347,
+          "match": "Thayan",
+          "excerpt": "…ormula of cobrascale ink is a secret known only to certain families in the Thayan tharch of Priador (and, of course, their ruling zulkir) and may have nothi…"
+        }
+      ]
+    },
+    {
+      "original": "drops",
+      "translation": "передачи",
+      "context": "название доставки через лунную дверь",
+      "notes": "По посылкам, запискам и молоку, мн., передач · RL-023",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 249,
+          "match": "drops",
+          "excerpt": "…ea, is usually sold as a purgative. In most mammals even as little as four drops taken orally causes immediate and violent vomiting and diarrhea, accompani…"
+        },
+        {
+          "line": 9,
+          "column": 84,
+          "match": "drops",
+          "excerpt": "…haebra-Maeraede Firebirth Alchemical: </b>A mere sprinkling (three or more drops) of maeraede oil on thaebra causes a hot white flame to instantly arise. I…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part Two",
+      "translation": "Лунные двери Сильверимуна, часть 2",
+      "context": "вторая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-024",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part Two",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 2",
+      "context": "название второй части цикла",
+      "notes": "По заглавию HTML и первой части, мн., Тихих дней · RL-027",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "used",
+      "translation": "те, кем воспользовались",
+      "context": "о людях, которым полагается ответная помощь",
+      "notes": "По ироническим кавычкам автора, передано глаголом · RL-027",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 432,
+          "match": "used",
+          "excerpt": "…g. Tlardras rarely fetch more than 1 cp/lb., but osbra (which is sometimes used as a long-lasting, \"fast\" mauve dye in garment-making) is usually sold in…"
+        },
+        {
+          "line": 13,
+          "column": 411,
+          "match": "used",
+          "excerpt": "…en moistened with the spittle of any mammal (human saliva is most commonly used).</p>"
+        },
+        {
+          "line": 19,
+          "column": 25,
+          "match": "used",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in…"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "круг",
+      "context": "союз бехолдеров, выдающих себя за Ксуллу",
+      "notes": "По контексту группы заговорщиков, м., круга, отдельно от кольца · RL-028",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 156,
+          "match": "ring",
+          "excerpt": "…t they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround them. These dots have mea…"
+        }
+      ]
+    },
+    {
+      "original": "peddler",
+      "translation": "коробейник",
+      "context": "путешествующий торговец, знакомый Шторм",
+      "notes": "По Гринвуду, м., коробейника · RL-029",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 105,
+          "match": "peddlers",
+          "excerpt": "…h Alchemical:</b> Since both ardrent and osbra are found in powdered form, peddlers easily hide them among the vials of spices they offer for sale. The two po…"
+        }
+      ]
+    },
+    {
+      "original": "Legends, Mysteries, and History",
+      "translation": "Легенды, тайны и история",
+      "context": "подзаголовок первой части",
+      "notes": "По трём темам статьи, мн., легенд, тайн и истории · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 84,
+          "match": "Mysteries",
+          "excerpt": "…pecific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this column.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part Two",
+      "translation": "Островное государство Нимбрал, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По HTML и заглавию первой части, ср., Островного государства Нимбрал · RL-031",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Wood",
+      "translation": "роща",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По различению меньшего и большего массива деревьев, ж., рощи · RL-031",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 198,
+          "match": "wood",
+          "excerpt": "…s a hot white flame to instantly arise. If the thaebra has been applied to wood or cloth, it sets such substances alight in 2 rounds (unless water or othe…"
+        }
+      ]
+    },
+    {
+      "original": "short, lurid romantic tales",
+      "translation": "короткие любовные истории, полные бурных страстей",
+      "context": "обычное содержание нимбральских книжек",
+      "notes": "По характеру сюжетов, мн., историй, ср. романтические истории из второй части · RL-032",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 328,
+          "match": "short",
+          "excerpt": "…n temples to the Firelord) to produce specific effects, most often fierce, short-lived jets of flames that gout in particular directions.</p>"
+        }
+      ]
+    },
+    {
+      "original": "snake",
+      "translation": "змея",
+      "context": "животное, которое должно появиться в Чаше",
+      "notes": "По развязке в части 2, ж., змеи, отдельно от заголовка в Бестиарии · RL-038, RL-039",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 315,
+          "match": "snakes",
+          "excerpt": "…eam. Humans consider it inedible but sometimes feed it to pigs and captive snakes, who seem to find it very nourishing. Tlardras rarely fetch more than 1 cp…"
+        }
+      ]
+    },
+    {
+      "original": "The Chalice of Serpents, Part Two",
+      "translation": "Чаша Змей, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По шапке и заглавию первой части, ж., Чаши Змей · RL-039",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 329,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Black Mysteries",
+      "translation": "Чёрные тайны",
+      "context": "название следующего цикла",
+      "notes": "По незнанию подробностей посторонними и заглавию RL-040, мн., Чёрных тайн · RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 17,
+          "match": "Black Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 29,
+          "match": "Black Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Order of the Black Flame",
+      "translation": "Орден Чёрного Пламени",
+      "context": "объединение, которому посвящён следующий цикл",
+      "notes": "По анонсу и первым абзацам RL-040–042, м., Ордена · RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 9,
+          "match": "Order of the Black Flame",
+          "excerpt": "<p>The Order of the Black Flame uses a few nonmagical designs as markers so that they can silently impart…"
+        },
+        {
+          "line": 19,
+          "column": 37,
+          "match": "Order of the Black Flame",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this co…"
+        }
+      ]
+    },
+    {
+      "original": "Black Flame",
+      "translation": "Чёрное Пламя",
+      "context": "часть названия и знак Ордена",
+      "notes": "По названию в анонсе, ср., Пламени, отдельно от прозвища Арондры и её магии · RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 8,
+          "match": "Black Flame",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 22,
+          "match": "Black Flame",
+          "excerpt": "<p>The Order of the Black Flame uses a few nonmagical designs as markers so that they can silently impart…"
+        },
+        {
+          "line": 18,
+          "column": 5,
+          "match": "Black Flame",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per…"
+        },
+        {
+          "line": 19,
+          "column": 50,
+          "match": "Black Flame",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this co…"
+        }
+      ]
+    },
+    {
+      "original": "Order",
+      "translation": "Орден",
+      "context": "краткое название Ордена Чёрного Пламени",
+      "notes": "По Order members в анонсе и части 1 нового цикла, м., Ордена, отдельно от родового слова · RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 50,
+          "match": "Order",
+          "excerpt": "<p>Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret…"
+        },
+        {
+          "line": 17,
+          "column": 9,
+          "match": "Order",
+          "excerpt": "<p>The Order of the Black Flame uses a few nonmagical designs as markers so that they c…"
+        },
+        {
+          "line": 17,
+          "column": 299,
+          "match": "Order",
+          "excerpt": "…ts have meanings that <i>do</i> change -- and are widely suspected to tell Order members that the symbol they encircle is false, or has an additional or al…"
+        },
+        {
+          "line": 19,
+          "column": 37,
+          "match": "Order",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next ins…"
+        }
+      ]
+    },
+    {
+      "original": "Order members",
+      "translation": "члены Ордена",
+      "context": "посвящённые в тайны Ордена Чёрного Пламени",
+      "notes": "По принадлежности к объединению, мн., членов · RL-039, RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 50,
+          "match": "Order members",
+          "excerpt": "<p>Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observ…"
+        },
+        {
+          "line": 17,
+          "column": 299,
+          "match": "Order members",
+          "excerpt": "…ts have meanings that <i>do</i> change -- and are widely suspected to tell Order members that the symbol they encircle is false, or has an additional or altered me…"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part One",
+      "translation": "Чёрные тайны, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По шапке HTML и анонсу второй части «Чаши Змей», мн., Чёрных тайн · RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Black Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Black Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Firelord",
+      "translation": "Владыка Огня",
+      "context": "титул Коссута",
+      "notes": "По богу огня в portals-of-thay и титулу с прописной буквы, м., Владыки Огня · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 270,
+          "match": "Firelord",
+          "excerpt": "…thrown into existing fire sources (such as lit braziers in temples to the Firelord) to produce specific effects, most often fierce, short-lived jets of flame…"
+        }
+      ]
+    },
+    {
+      "original": "vial",
+      "translation": "флакон",
+      "context": "сосуд для масла или алхимического состава",
+      "notes": "По стеклянному сосуду с крышкой, м., флакона · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 956,
+          "match": "vial",
+          "excerpt": "…raede would cost much more.) Maeraede oil goes for 4 gp for a finger-sized vial containing about 1 ounce. This price can double easily if both buyer and s…"
+        },
+        {
+          "line": 13,
+          "column": 141,
+          "match": "vials",
+          "excerpt": "…and osbra are found in powdered form, peddlers easily hide them among the vials of spices they offer for sale. The two powders ignite only when mixed toge…"
+        }
+      ]
+    },
+    {
+      "original": "alchemicals",
+      "translation": "алхимические составы",
+      "context": "жидкие, пастообразные и сыпучие вещества",
+      "notes": "По перечислению видов, мн., составов · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 23,
+          "match": "alchemicals",
+          "excerpt": "<p>Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all d…"
+        }
+      ]
+    },
+    {
+      "original": "powders",
+      "translation": "порошки",
+      "context": "форма алхимических составов",
+      "notes": "По сыпучей форме, мн., порошков · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 186,
+          "match": "powders",
+          "excerpt": "…rs easily hide them among the vials of spices they offer for sale. The two powders ignite only when mixed together (at least 1 ounce of ardrent, but only a b…"
+        },
+        {
+          "line": 15,
+          "column": 176,
+          "match": "powders",
+          "excerpt": "…ep all details of them secret. Observations confirm that many of these are powders that can be thrown into existing fire sources (such as lit braziers in tem…"
+        }
+      ]
+    },
+    {
+      "original": "clergy of Kossuth",
+      "translation": "священнослужители Коссута",
+      "context": "служители культа, притязающие на исключительное право раздачи составов",
+      "notes": "По clergy и имени бога, мн., священнослужителей · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 74,
+          "match": "clergy of Kossuth",
+          "excerpt": "<p>Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observations confirm that many of…"
+        }
+      ]
+    },
+    {
+      "original": "alchemical pairing",
+      "translation": "пара алхимических составов",
+      "context": "два вещества, которые применяют вместе",
+      "notes": "По примерам в первой и второй частях, ж., пары · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 43,
+          "match": "alchemical pairing",
+          "excerpt": "<p><i>The next most often seen firebirth alchemical pairing is ardrent and osbra.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "thaebra",
+      "translation": "тэйбра",
+      "context": "первое вещество самой частой пары",
+      "notes": "По произношению THAY-bruh во второй части и написанию Thay в проекте, ж., тэ́йбры, ударение на первом слоге · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 117,
+          "match": "thaebra",
+          "excerpt": "…ing=\"0\" cellspacing=\"0\" width=\"590\"> <tr> <td> <p><i>First, take a look at thaebra and maeraede.</i></p>"
+        },
+        {
+          "line": 5,
+          "column": 8,
+          "match": "Thaebra",
+          "excerpt": "<p><b>Thaebra:</b> Thaebra (\"THAY-bruh\") is a dark blue, sticky paste that glistens when…"
+        },
+        {
+          "line": 5,
+          "column": 21,
+          "match": "Thaebra",
+          "excerpt": "<p><b>Thaebra:</b> Thaebra (\"THAY-bruh\") is a dark blue, sticky paste that glistens when smeared onto…"
+        },
+        {
+          "line": 5,
+          "column": 167,
+          "match": "Thaebra",
+          "excerpt": "…meared onto a surface, but soon dries and hardens. Despite its blue color, Thaebra doesn't leave a stain. To make it, one boils the roots of certain plants f…"
+        },
+        {
+          "line": 6,
+          "column": 14,
+          "match": "thaebra",
+          "excerpt": "<p>Hardened thaebra is very like dried hummus or badly set plaster, and it can be scraped or r…"
+        },
+        {
+          "line": 6,
+          "column": 239,
+          "match": "Thaebra",
+          "excerpt": "…d impacts do nothing to ignite it -- you must drop maeraede oil on it (see Thaebra-Maeraede Firebirth Alchemical).</p>"
+        },
+        {
+          "line": 7,
+          "column": 30,
+          "match": "thaebra",
+          "excerpt": "<p>Merchants sometimes sell thaebra as a cosmetic because if smeared on skin, left for the better part of a da…"
+        },
+        {
+          "line": 7,
+          "column": 280,
+          "match": "thaebra",
+          "excerpt": "…nown hair, of any hue, when washed in water that contains as much powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a s…"
+        },
+        {
+          "line": 7,
+          "column": 328,
+          "match": "Thaebra",
+          "excerpt": "…contains as much powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can…"
+        },
+        {
+          "line": 7,
+          "column": 495,
+          "match": "thaebra",
+          "excerpt": "…ily if both buyer and seller know of the combined combustible qualities of thaebra and maeraede (see maeraede), and the buyer reveals any urgency of need.</p…"
+        },
+        {
+          "line": 8,
+          "column": 1087,
+          "match": "thaebra",
+          "excerpt": "…ily if both buyer and seller know of the combined combustible qualities of thaebra and maeraede (see thaebra), and the buyer reveals any urgency of need.</p>"
+        },
+        {
+          "line": 8,
+          "column": 1113,
+          "match": "thaebra",
+          "excerpt": "…er know of the combined combustible qualities of thaebra and maeraede (see thaebra), and the buyer reveals any urgency of need.</p>"
+        },
+        {
+          "line": 9,
+          "column": 8,
+          "match": "Thaebra",
+          "excerpt": "<p><b>Thaebra-Maeraede Firebirth Alchemical: </b>A mere sprinkling (three or more drops)…"
+        },
+        {
+          "line": 9,
+          "column": 110,
+          "match": "thaebra",
+          "excerpt": "…Alchemical: </b>A mere sprinkling (three or more drops) of maeraede oil on thaebra causes a hot white flame to instantly arise. If the thaebra has been appli…"
+        },
+        {
+          "line": 9,
+          "column": 170,
+          "match": "thaebra",
+          "excerpt": "…aeraede oil on thaebra causes a hot white flame to instantly arise. If the thaebra has been applied to wood or cloth, it sets such substances alight in 2 rou…"
+        },
+        {
+          "line": 9,
+          "column": 365,
+          "match": "thaebra",
+          "excerpt": "…lashed on its flame during the 1st round, which extinguishes that patch of thaebra forever). A thaebra fire causes an intense sensation of heat but no actual…"
+        },
+        {
+          "line": 9,
+          "column": 385,
+          "match": "thaebra",
+          "excerpt": "…during the 1st round, which extinguishes that patch of thaebra forever). A thaebra fire causes an intense sensation of heat but no actual damage during the 1…"
+        },
+        {
+          "line": 9,
+          "column": 660,
+          "match": "thaebra",
+          "excerpt": "…by a creature), with the flames persisting for as many rounds as there is thaebra to feed them. A smear of thaebra that weighs a quarter pound is about as l…"
+        },
+        {
+          "line": 9,
+          "column": 693,
+          "match": "thaebra",
+          "excerpt": "…persisting for as many rounds as there is thaebra to feed them. A smear of thaebra that weighs a quarter pound is about as large as a modern hamburger patty…"
+        },
+        {
+          "line": 9,
+          "column": 931,
+          "match": "thaebra",
+          "excerpt": "…e 1 round, but doesn't generate any more heat. For example a half pound of thaebra burns for a total of 3 rounds, dealing 2d4+4 points of damage.</p>"
+        }
+      ]
+    },
+    {
+      "original": "maeraede",
+      "translation": "мейэрейд",
+      "context": "второе вещество самой частой пары",
+      "notes": "По произношению may-urr-AE-dd во второй части, м., мейэре́йда, ударение на третьем слоге · RL-040, RL-041",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 129,
+          "match": "maeraede",
+          "excerpt": "…spacing=\"0\" width=\"590\"> <tr> <td> <p><i>First, take a look at thaebra and maeraede.</i></p>"
+        },
+        {
+          "line": 6,
+          "column": 215,
+          "match": "maeraede",
+          "excerpt": "…d flesh. Heat, flame, and impacts do nothing to ignite it -- you must drop maeraede oil on it (see Thaebra-Maeraede Firebirth Alchemical).</p>"
+        },
+        {
+          "line": 6,
+          "column": 247,
+          "match": "Maeraede",
+          "excerpt": "…s do nothing to ignite it -- you must drop maeraede oil on it (see Thaebra-Maeraede Firebirth Alchemical).</p>"
+        },
+        {
+          "line": 7,
+          "column": 507,
+          "match": "maeraede",
+          "excerpt": "…buyer and seller know of the combined combustible qualities of thaebra and maeraede (see maeraede), and the buyer reveals any urgency of need.</p>"
+        },
+        {
+          "line": 7,
+          "column": 521,
+          "match": "maeraede",
+          "excerpt": "…er know of the combined combustible qualities of thaebra and maeraede (see maeraede), and the buyer reveals any urgency of need.</p>"
+        },
+        {
+          "line": 8,
+          "column": 8,
+          "match": "Maeraede",
+          "excerpt": "<p><b>Maeraede:</b> Maeraede (\"may-urr-AE-dd\") oil, a brownish-orange, translucent, odorl…"
+        },
+        {
+          "line": 8,
+          "column": 22,
+          "match": "Maeraede",
+          "excerpt": "<p><b>Maeraede:</b> Maeraede (\"may-urr-AE-dd\") oil, a brownish-orange, translucent, odorless distillate…"
+        },
+        {
+          "line": 8,
+          "column": 636,
+          "match": "maeraede",
+          "excerpt": "…tirely expels poisons, parasites, and food taints from a mammal. A dose of maeraede taken after the initial exposure to an injected poison or diseases grants…"
+        },
+        {
+          "line": 8,
+          "column": 878,
+          "match": "maeraede",
+          "excerpt": "…sease. (This latter effect varies widely from individual to individual, or maeraede would cost much more.) Maeraede oil goes for 4 gp for a finger-sized vial…"
+        },
+        {
+          "line": 8,
+          "column": 910,
+          "match": "Maeraede",
+          "excerpt": "…s widely from individual to individual, or maeraede would cost much more.) Maeraede oil goes for 4 gp for a finger-sized vial containing about 1 ounce. This p…"
+        },
+        {
+          "line": 8,
+          "column": 1099,
+          "match": "maeraede",
+          "excerpt": "…buyer and seller know of the combined combustible qualities of thaebra and maeraede (see thaebra), and the buyer reveals any urgency of need.</p>"
+        },
+        {
+          "line": 9,
+          "column": 16,
+          "match": "Maeraede",
+          "excerpt": "<p><b>Thaebra-Maeraede Firebirth Alchemical: </b>A mere sprinkling (three or more drops) of maera…"
+        },
+        {
+          "line": 9,
+          "column": 94,
+          "match": "maeraede",
+          "excerpt": "…raede Firebirth Alchemical: </b>A mere sprinkling (three or more drops) of maeraede oil on thaebra causes a hot white flame to instantly arise. If the thaebra…"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part Two",
+      "translation": "Чёрные тайны, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По шапке HTML и заглавию первой части, мн., Чёрных тайн · RL-041",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Black Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Black Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part Two",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part Two",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "THAY-bruh",
+      "translation": "ТЭЙ-бра",
+      "context": "подсказка о произношении слова тэйбра",
+      "notes": "По авторскому ударению на первом слоге и тэйскому названию, ж., тэйбры · RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 31,
+          "match": "THAY-bruh",
+          "excerpt": "<p><b>Thaebra:</b> Thaebra (\"THAY-bruh\") is a dark blue, sticky paste that glistens when smeared onto a surface,…"
+        }
+      ]
+    },
+    {
+      "original": "sticky paste",
+      "translation": "липкая паста",
+      "context": "вид тэйбры",
+      "notes": "По консистенции, ж., пасты · RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 59,
+          "match": "sticky paste",
+          "excerpt": "<p><b>Thaebra:</b> Thaebra (\"THAY-bruh\") is a dark blue, sticky paste that glistens when smeared onto a surface, but soon dries and hardens. Des…"
+        }
+      ]
+    },
+    {
+      "original": "plants",
+      "translation": "растения",
+      "context": "сырьё для получения тэйбры",
+      "notes": "По корням трёх трав, мн., растений, отдельно от типа существ · RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 241,
+          "match": "plants",
+          "excerpt": "…Thaebra doesn't leave a stain. To make it, one boils the roots of certain plants found in the Shaar and adjoining lands (a tall, broadleaf grass; a small b…"
+        }
+      ]
+    },
+    {
+      "original": "broadleaf grass",
+      "translation": "широколиственный злак",
+      "context": "одно из растений для тэйбры",
+      "notes": "По форме листьев и названию растения, м., злака · RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 296,
+          "match": "broadleaf grass",
+          "excerpt": "…he roots of certain plants found in the Shaar and adjoining lands (a tall, broadleaf grass; a small bright yellow ground-flower; and a tumbleweed, though precisely w…"
+        }
+      ]
+    },
+    {
+      "original": "ground-flower",
+      "translation": "цветок, растущий у самой земли",
+      "context": "одно из растений для тэйбры",
+      "notes": "По близости к земле, м., цветка · RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 335,
+          "match": "ground-flower",
+          "excerpt": "…Shaar and adjoining lands (a tall, broadleaf grass; a small bright yellow ground-flower; and a tumbleweed, though precisely which ones are closely-guarded secrets…"
+        }
+      ]
+    },
+    {
+      "original": "tumbleweed",
+      "translation": "перекати-поле",
+      "context": "одно из растений для тэйбры",
+      "notes": "По названию растения, ср., в тексте им. п. · RL-041",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 356,
+          "match": "tumbleweed",
+          "excerpt": "…lands (a tall, broadleaf grass; a small bright yellow ground-flower; and a tumbleweed, though precisely which ones are closely-guarded secrets) together in the…"
+        }
+      ]
+    },
+    {
+      "original": "cloth",
+      "translation": "ткань",
+      "context": "поверхность, с которой снимают тэйбру",
+      "notes": "По гибкой основе, ж., ткани · RL-041",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 132,
+          "match": "cloth",
+          "excerpt": "…set plaster, and it can be scraped or rubbed off flexible surfaces such as cloth and flesh. Heat, flame, and impacts do nothing to ignite it -- you must dr…"
+        },
+        {
+          "line": 9,
+          "column": 206,
+          "match": "cloth",
+          "excerpt": "…white flame to instantly arise. If the thaebra has been applied to wood or cloth, it sets such substances alight in 2 rounds (unless water or other oils ar…"
+        }
+      ]
+    },
+    {
+      "original": "hardened thaebra",
+      "translation": "затвердевшая тэйбра",
+      "context": "паста после высыхания",
+      "notes": "По виду высохшего вещества, ж., тэйбры · RL-041",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 5,
+          "match": "Hardened thaebra",
+          "excerpt": "<p>Hardened thaebra is very like dried hummus or badly set plaster, and it can be scraped or r…"
+        }
+      ]
+    },
+    {
+      "original": "heat",
+      "translation": "жар",
+      "context": "воздействие на высохшую тэйбру",
+      "notes": "По условиям воспламенения, м., жара, отдельно от особенности ремораза · RL-041",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 149,
+          "match": "Heat",
+          "excerpt": "…it can be scraped or rubbed off flexible surfaces such as cloth and flesh. Heat, flame, and impacts do nothing to ignite it -- you must drop maeraede oil…"
+        },
+        {
+          "line": 9,
+          "column": 429,
+          "match": "heat",
+          "excerpt": "…t patch of thaebra forever). A thaebra fire causes an intense sensation of heat but no actual damage during the 1st round, but 1d4+2 points of damage per…"
+        },
+        {
+          "line": 9,
+          "column": 897,
+          "match": "heat",
+          "excerpt": "…rter pound extends the burning time 1 round, but doesn't generate any more heat. For example a half pound of thaebra burns for a total of 3 rounds, dealin…"
+        },
+        {
+          "line": 18,
+          "column": 236,
+          "match": "heat",
+          "excerpt": "…upon it flares into coppery orange brightness, only to fade the moment the heat source is withdrawn. The true formula of cobrascale ink is a secret known…"
+        }
+      ]
+    },
+    {
+      "original": "maeraede oil",
+      "translation": "масло мейэрейд",
+      "context": "второй состав первой пары",
+      "notes": "По произношению may-urr-AE-dd и первой части, ср., масла мейэрейд · RL-041",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 215,
+          "match": "maeraede oil",
+          "excerpt": "…d flesh. Heat, flame, and impacts do nothing to ignite it -- you must drop maeraede oil on it (see Thaebra-Maeraede Firebirth Alchemical).</p>"
+        },
+        {
+          "line": 8,
+          "column": 910,
+          "match": "Maeraede oil",
+          "excerpt": "…s widely from individual to individual, or maeraede would cost much more.) Maeraede oil goes for 4 gp for a finger-sized vial containing about 1 ounce. This price…"
+        },
+        {
+          "line": 9,
+          "column": 94,
+          "match": "maeraede oil",
+          "excerpt": "…raede Firebirth Alchemical: </b>A mere sprinkling (three or more drops) of maeraede oil on thaebra causes a hot white flame to instantly arise. If the thaebra has…"
+        }
+      ]
+    },
+    {
+      "original": "Thaebra-Maeraede Firebirth Alchemical",
+      "translation": "Огнеродный алхимический состав из тэйбры и мейэрейда",
+      "context": "название первого состава и отсылка к его описанию",
+      "notes": "По компонентам первой пары, м., состава · RL-041",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 239,
+          "match": "Thaebra-Maeraede Firebirth Alchemical",
+          "excerpt": "…d impacts do nothing to ignite it -- you must drop maeraede oil on it (see Thaebra-Maeraede Firebirth Alchemical).</p>"
+        },
+        {
+          "line": 9,
+          "column": 8,
+          "match": "Thaebra-Maeraede Firebirth Alchemical",
+          "excerpt": "<p><b>Thaebra-Maeraede Firebirth Alchemical: </b>A mere sprinkling (three or more drops) of maeraede oil on thaebra ca…"
+        }
+      ]
+    },
+    {
+      "original": "cosmetic",
+      "translation": "косметическое средство",
+      "context": "прикрытие при продаже тэйбры",
+      "notes": "По действию пасты, ср., средства · RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 43,
+          "match": "cosmetic",
+          "excerpt": "<p>Merchants sometimes sell thaebra as a cosmetic because if smeared on skin, left for the better part of a day, and then re…"
+        }
+      ]
+    },
+    {
+      "original": "dyes",
+      "translation": "красители",
+      "context": "вещества, удаляемые с кожи",
+      "notes": "По применению тэйбры, мн., красителей · RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 147,
+          "match": "dyes",
+          "excerpt": "…n skin, left for the better part of a day, and then removed, it takes most dyes and stains with it. It can also bleach to white any known hair, of any hue…"
+        }
+      ]
+    },
+    {
+      "original": "powdered thaebra",
+      "translation": "тэйбра в порошке",
+      "context": "средство для обесцвечивания волос",
+      "notes": "По форме применения, ж., тэйбры · RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 271,
+          "match": "powdered thaebra",
+          "excerpt": "…ite any known hair, of any hue, when washed in water that contains as much powdered thaebra as will fill a fairly small human palm. Thaebra usually costs 8 gp for a s…"
+        }
+      ]
+    },
+    {
+      "original": "pot",
+      "translation": "баночка",
+      "context": "тара для тэйбры и чернил",
+      "notes": "По небольшому размеру, ж., баночки · RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 379,
+          "match": "pot",
+          "excerpt": "…airly small human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can double easily if both buyer and seller know of…"
+        },
+        {
+          "line": 18,
+          "column": 100,
+          "match": "pot",
+          "excerpt": "…are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce pot), which is invisible except when heated by a torch, whereupon it flares in…"
+        }
+      ]
+    },
+    {
+      "original": "ounces",
+      "translation": "унция",
+      "context": "мера веса при продаже составов",
+      "notes": "По единицам оригинала, ж., унции · RL-041",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 386,
+          "match": "ounces",
+          "excerpt": "…mall human palm. Thaebra usually costs 8 gp for a small, palm-sized pot (4 ounces). This price can double easily if both buyer and seller know of the combin…"
+        },
+        {
+          "line": 12,
+          "column": 562,
+          "match": "ounces",
+          "excerpt": "…ing) is usually sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "may-urr-AE-dd",
+      "translation": "мей-эр-ЭЙ-д",
+      "context": "подсказка о произношении слова мейэрейд",
+      "notes": "По авторскому ударению на третьем слоге, м., мейэрейда · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 33,
+          "match": "may-urr-AE-dd",
+          "excerpt": "<p><b>Maeraede:</b> Maeraede (\"may-urr-AE-dd\") oil, a brownish-orange, translucent, odorless distillate of the leaves o…"
+        }
+      ]
+    },
+    {
+      "original": "distillate",
+      "translation": "дистиллят",
+      "context": "вид мейэрейда",
+      "notes": "По способу получения, м., дистиллята · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 95,
+          "match": "distillate",
+          "excerpt": "…> Maeraede (\"may-urr-AE-dd\") oil, a brownish-orange, translucent, odorless distillate of the leaves of a swamp-weed found in the coastlands of the Inner Sea, is…"
+        }
+      ]
+    },
+    {
+      "original": "swamp-weed",
+      "translation": "болотная трава",
+      "context": "источник листьев для мейэрейда",
+      "notes": "По месту произрастания, ж., травы · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 125,
+          "match": "swamp-weed",
+          "excerpt": "…il, a brownish-orange, translucent, odorless distillate of the leaves of a swamp-weed found in the coastlands of the Inner Sea, is usually sold as a purgative.…"
+        }
+      ]
+    },
+    {
+      "original": "purgative",
+      "translation": "слабительное",
+      "context": "обычное назначение мейэрейда",
+      "notes": "По прикрытию при продаже, ср., слабительного · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 199,
+          "match": "purgative",
+          "excerpt": "…swamp-weed found in the coastlands of the Inner Sea, is usually sold as a purgative. In most mammals even as little as four drops taken orally causes immediat…"
+        }
+      ]
+    },
+    {
+      "original": "mammals",
+      "translation": "млекопитающие",
+      "context": "существа под действием мейэрейда",
+      "notes": "По категории животных, мн., млекопитающих · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 218,
+          "match": "mammals",
+          "excerpt": "…n the coastlands of the Inner Sea, is usually sold as a purgative. In most mammals even as little as four drops taken orally causes immediate and violent vom…"
+        }
+      ]
+    },
+    {
+      "original": "drops",
+      "translation": "капли",
+      "context": "мера масла мейэрейд",
+      "notes": "По количеству масла, мн., капель, отдельно от тайных передач · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 249,
+          "match": "drops",
+          "excerpt": "…ea, is usually sold as a purgative. In most mammals even as little as four drops taken orally causes immediate and violent vomiting and diarrhea, accompani…"
+        },
+        {
+          "line": 9,
+          "column": 84,
+          "match": "drops",
+          "excerpt": "…haebra-Maeraede Firebirth Alchemical: </b>A mere sprinkling (three or more drops) of maeraede oil on thaebra causes a hot white flame to instantly arise. I…"
+        }
+      ]
+    },
+    {
+      "original": "cramps",
+      "translation": "спазмы",
+      "context": "эффект мейэрейда",
+      "notes": "По проявлению действия масла, мн., спазмов · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 348,
+          "match": "cramps",
+          "excerpt": "…s immediate and violent vomiting and diarrhea, accompanied by debilitating cramps that seldom last more than 3 rounds (DC 25 Fort save to avoid; failure mea…"
+        }
+      ]
+    },
+    {
+      "original": "Fort save",
+      "translation": "спасбросок Стойкости",
+      "context": "спасбросок от действия мейэрейда",
+      "notes": "По сокращённой записи и Fortitude, м., спасброска · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 398,
+          "match": "Fort save",
+          "excerpt": "…ompanied by debilitating cramps that seldom last more than 3 rounds (DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4 rounds). This un…"
+        }
+      ]
+    },
+    {
+      "original": "nauseated",
+      "translation": "тошнота",
+      "context": "состояние D&D 3.5 при провале спасброска",
+      "notes": "По cityscape-features-of-cities и оговорке про sickened в глоссарии, ж., тошноты, отдельно от недомогания · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 448,
+          "match": "nauseated",
+          "excerpt": "…ore than 3 rounds (DC 25 Fort save to avoid; failure means the creature is nauseated for 1d4 rounds). This unpleasantness always swiftly ends the effects of li…"
+        }
+      ]
+    },
+    {
+      "original": "light drunkenness",
+      "translation": "лёгкое опьянение",
+      "context": "эффект, который снимает мейэрейд",
+      "notes": "По описанию действия, ср., опьянения · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 530,
+          "match": "light drunkenness",
+          "excerpt": "…ed for 1d4 rounds). This unpleasantness always swiftly ends the effects of light drunkenness, and often entirely expels poisons, parasites, and food taints from a mamm…"
+        }
+      ]
+    },
+    {
+      "original": "parasites",
+      "translation": "паразиты",
+      "context": "то, что выводит мейэрейд",
+      "notes": "По Гринвуду, мн., паразитов · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 584,
+          "match": "parasites",
+          "excerpt": "…ends the effects of light drunkenness, and often entirely expels poisons, parasites, and food taints from a mammal. A dose of maeraede taken after the initial…"
+        }
+      ]
+    },
+    {
+      "original": "food taints",
+      "translation": "вредные примеси из пищи",
+      "context": "то, что выводит мейэрейд",
+      "notes": "По происхождению, мн., примесей · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 599,
+          "match": "food taints",
+          "excerpt": "…ts of light drunkenness, and often entirely expels poisons, parasites, and food taints from a mammal. A dose of maeraede taken after the initial exposure to an i…"
+        }
+      ]
+    },
+    {
+      "original": "injected poison",
+      "translation": "введённый в тело яд",
+      "context": "источник первичного воздействия",
+      "notes": "По способу попадания, м., яда · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 684,
+          "match": "injected poison",
+          "excerpt": "…s from a mammal. A dose of maeraede taken after the initial exposure to an injected poison or diseases grants the imbiber a +1 circumstance bonus against the seconda…"
+        }
+      ]
+    },
+    {
+      "original": "secondary effect",
+      "translation": "вторичное действие",
+      "context": "то, против чего даёт бонус мейэрейд",
+      "notes": "По противопоставлению первичному воздействию, ср., действия · RL-041",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 767,
+          "match": "secondary effect",
+          "excerpt": "…poison or diseases grants the imbiber a +1 circumstance bonus against the secondary effect of the poison or disease. (This latter effect varies widely from individua…"
+        }
+      ]
+    },
+    {
+      "original": "hot white flame",
+      "translation": "жаркое белое пламя",
+      "context": "вид огня тэйбры",
+      "notes": "По цвету, ср., пламени · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 127,
+          "match": "hot white flame",
+          "excerpt": "…mere sprinkling (three or more drops) of maeraede oil on thaebra causes a hot white flame to instantly arise. If the thaebra has been applied to wood or cloth, it s…"
+        }
+      ]
+    },
+    {
+      "original": "wood",
+      "translation": "дерево",
+      "context": "материал, на который наносят тэйбру",
+      "notes": "По контексту воспламенения, ср., дерева, отдельно от рощи · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 198,
+          "match": "wood",
+          "excerpt": "…s a hot white flame to instantly arise. If the thaebra has been applied to wood or cloth, it sets such substances alight in 2 rounds (unless water or othe…"
+        }
+      ]
+    },
+    {
+      "original": "thaebra fire",
+      "translation": "огонь тэйбры",
+      "context": "результат действия состава",
+      "notes": "По источнику, м., огня · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 385,
+          "match": "thaebra fire",
+          "excerpt": "…during the 1st round, which extinguishes that patch of thaebra forever). A thaebra fire causes an intense sensation of heat but no actual damage during the 1st ro…"
+        }
+      ]
+    },
+    {
+      "original": "1d4+2",
+      "translation": "1к4+2",
+      "context": "урон за раунд от огня тэйбры",
+      "notes": "По записи бросков в проекте, одна четырёхгранная кость плюс два · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 481,
+          "match": "1d4+2",
+          "excerpt": "…n intense sensation of heat but no actual damage during the 1st round, but 1d4+2 points of damage per round thereafter when ignited in contact with flesh (…"
+        }
+      ]
+    },
+    {
+      "original": "quarter pound",
+      "translation": "четверть фунта",
+      "context": "вес порции тэйбры",
+      "notes": "По исходной мере, ж., четверти · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 715,
+          "match": "quarter pound",
+          "excerpt": "…rounds as there is thaebra to feed them. A smear of thaebra that weighs a quarter pound is about as large as a modern hamburger patty and will burn for 2 rounds.…"
+        },
+        {
+          "line": 9,
+          "column": 819,
+          "match": "quarter pound",
+          "excerpt": "…ge as a modern hamburger patty and will burn for 2 rounds. Each additional quarter pound extends the burning time 1 round, but doesn't generate any more heat. For…"
+        }
+      ]
+    },
+    {
+      "original": "2d4+4",
+      "translation": "2к4+4",
+      "context": "суммарный урон от полуфунта тэйбры",
+      "notes": "По примеру Гринвуда, две четырёхгранные кости плюс четыре · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 978,
+          "match": "2d4+4",
+          "excerpt": "…For example a half pound of thaebra burns for a total of 3 rounds, dealing 2d4+4 points of damage.</p>"
+        }
+      ]
+    },
+    {
+      "original": "ardrent",
+      "translation": "ардрент",
+      "context": "порошок из насекомых",
+      "notes": "По подсказке AR-drent, м., а́рдрента · RL-041",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 65,
+          "match": "ardrent",
+          "excerpt": "<p><i>The next most often seen firebirth alchemical pairing is ardrent and osbra.</i></p>"
+        },
+        {
+          "line": 11,
+          "column": 8,
+          "match": "Ardrent",
+          "excerpt": "<p><b>Ardrent:</b> Ardrent (\"AR-drent\") is a purple-brown powder derived from ground-up…"
+        },
+        {
+          "line": 11,
+          "column": 21,
+          "match": "Ardrent",
+          "excerpt": "<p><b>Ardrent:</b> Ardrent (\"AR-drent\") is a purple-brown powder derived from ground-up \"leap-bugs\" (…"
+        },
+        {
+          "line": 13,
+          "column": 8,
+          "match": "Ardrent",
+          "excerpt": "<p><b>Ardrent-Osbra Firebirth Alchemical:</b> Since both ardrent and osbra are found in…"
+        },
+        {
+          "line": 13,
+          "column": 59,
+          "match": "ardrent",
+          "excerpt": "<p><b>Ardrent-Osbra Firebirth Alchemical:</b> Since both ardrent and osbra are found in powdered form, peddlers easily hide them among the…"
+        },
+        {
+          "line": 13,
+          "column": 247,
+          "match": "ardrent",
+          "excerpt": "…sale. The two powders ignite only when mixed together (at least 1 ounce of ardrent, but only a between-the-fingers pinch of osbra is required) and the mixtur…"
+        },
+        {
+          "line": 14,
+          "column": 8,
+          "match": "ardrent",
+          "excerpt": "<p>An ardrent mix smolders for 2 rounds (during which it gives off smoke, due to a react…"
+        },
+        {
+          "line": 14,
+          "column": 628,
+          "match": "ardrent",
+          "excerpt": "…ends. Except when in contact with warm, dry material that readily ignites, ardrent-mix fires rarely spread or persist, so such mixes can burn holes, run alon…"
+        }
+      ]
+    },
+    {
+      "original": "osbra",
+      "translation": "озбра",
+      "context": "порошок из клубней тлардры",
+      "notes": "По подсказке OZ-brah, ж., о́збры · RL-041",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 77,
+          "match": "osbra",
+          "excerpt": "…<p><i>The next most often seen firebirth alchemical pairing is ardrent and osbra.</i></p>"
+        },
+        {
+          "line": 12,
+          "column": 8,
+          "match": "Osbra",
+          "excerpt": "<p><b>Osbra:</b> Osbra (\"OZ-brah\") is the dried, powdered form of the bitter, swift-to…"
+        },
+        {
+          "line": 12,
+          "column": 19,
+          "match": "Osbra",
+          "excerpt": "<p><b>Osbra:</b> Osbra (\"OZ-brah\") is the dried, powdered form of the bitter, swift-to-rot tuber…"
+        },
+        {
+          "line": 12,
+          "column": 406,
+          "match": "osbra",
+          "excerpt": "…to find it very nourishing. Tlardras rarely fetch more than 1 cp/lb., but osbra (which is sometimes used as a long-lasting, \"fast\" mauve dye in garment-ma…"
+        },
+        {
+          "line": 13,
+          "column": 16,
+          "match": "Osbra",
+          "excerpt": "<p><b>Ardrent-Osbra Firebirth Alchemical:</b> Since both ardrent and osbra are found in powder…"
+        },
+        {
+          "line": 13,
+          "column": 71,
+          "match": "osbra",
+          "excerpt": "<p><b>Ardrent-Osbra Firebirth Alchemical:</b> Since both ardrent and osbra are found in powdered form, peddlers easily hide them among the vials of s…"
+        },
+        {
+          "line": 13,
+          "column": 296,
+          "match": "osbra",
+          "excerpt": "…ther (at least 1 ounce of ardrent, but only a between-the-fingers pinch of osbra is required) and the mixture is then moistened with the spittle of any mam…"
+        }
+      ]
+    },
+    {
+      "original": "AR-drent",
+      "translation": "АР-дрент",
+      "context": "подсказка о произношении слова ардрент",
+      "notes": "По ударению автора, м., ардрента · RL-041",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 31,
+          "match": "AR-drent",
+          "excerpt": "<p><b>Ardrent:</b> Ardrent (\"AR-drent\") is a purple-brown powder derived from ground-up \"leap-bugs\" (locustlike…"
+        }
+      ]
+    },
+    {
+      "original": "leap-bugs",
+      "translation": "жуки-прыгуны",
+      "context": "насекомые, из которых получают ардрент",
+      "notes": "По способу передвижения, мн., жуков-прыгунов · RL-041",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 91,
+          "match": "leap-bugs",
+          "excerpt": "…</b> Ardrent (\"AR-drent\") is a purple-brown powder derived from ground-up \"leap-bugs\" (locustlike hopping insects all too common in lands around the Shining Se…"
+        }
+      ]
+    },
+    {
+      "original": "handsacks",
+      "translation": "ручные мешочки",
+      "context": "фунтовая упаковка ардрента",
+      "notes": "По авторскому названию в кавычках, мн., мешочков · RL-041",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 209,
+          "match": "handsacks",
+          "excerpt": "…too common in lands around the Shining Sea) and is usually sold in 1-pound\"handsacks\" for 1 cp. Nothing likes to eat it, and it resists molds and rotting.</p>"
+        }
+      ]
+    },
+    {
+      "original": "OZ-brah",
+      "translation": "ОЗ-бра",
+      "context": "подсказка о произношении слова озбра",
+      "notes": "По звонкому з и ударению автора, ж., озбры · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 27,
+          "match": "OZ-brah",
+          "excerpt": "<p><b>Osbra:</b> Osbra (\"OZ-brah\") is the dried, powdered form of the bitter, swift-to-rot tuber known as t…"
+        }
+      ]
+    },
+    {
+      "original": "tuber",
+      "translation": "клубень",
+      "context": "сырьё для озбры",
+      "notes": "По виду растения, м., клубня · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 93,
+          "match": "tuber",
+          "excerpt": "…Osbra (\"OZ-brah\") is the dried, powdered form of the bitter, swift-to-rot tuber known as the tlardra (\"Tuh-LAR-druh\"). This mauve-skinned, \"crooked sausag…"
+        }
+      ]
+    },
+    {
+      "original": "tlardra",
+      "translation": "тлардра",
+      "context": "горький клубень с бледно-лиловой кожицей",
+      "notes": "По написанию с начальным тл и подсказке, ж., тла́рдры · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 112,
+          "match": "tlardra",
+          "excerpt": "…is the dried, powdered form of the bitter, swift-to-rot tuber known as the tlardra (\"Tuh-LAR-druh\"). This mauve-skinned, \"crooked sausage\"-shaped shallow wil…"
+        },
+        {
+          "line": 12,
+          "column": 360,
+          "match": "Tlardras",
+          "excerpt": "…s feed it to pigs and captive snakes, who seem to find it very nourishing. Tlardras rarely fetch more than 1 cp/lb., but osbra (which is sometimes used as a l…"
+        }
+      ]
+    },
+    {
+      "original": "Tuh-LAR-druh",
+      "translation": "та-ЛАР-дра",
+      "context": "подсказка о произношении слова тлардра",
+      "notes": "По авторскому ударению и вставному гласному, ж., тлардры · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 122,
+          "match": "Tuh-LAR-druh",
+          "excerpt": "…ed, powdered form of the bitter, swift-to-rot tuber known as the tlardra (\"Tuh-LAR-druh\"). This mauve-skinned, \"crooked sausage\"-shaped shallow wild plant grows i…"
+        }
+      ]
+    },
+    {
+      "original": "pigs",
+      "translation": "свиньи",
+      "context": "животные, которых кормят тлардрой",
+      "notes": "По виду, мн., свиней · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 298,
+          "match": "pigs",
+          "excerpt": "…of the Lake of Steam. Humans consider it inedible but sometimes feed it to pigs and captive snakes, who seem to find it very nourishing. Tlardras rarely f…"
+        }
+      ]
+    },
+    {
+      "original": "mauve dye",
+      "translation": "бледно-лиловая краска",
+      "context": "применение озбры",
+      "notes": "По оттенку окрашенной ткани, ж., краски · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 463,
+          "match": "mauve dye",
+          "excerpt": "…han 1 cp/lb., but osbra (which is sometimes used as a long-lasting, \"fast\" mauve dye in garment-making) is usually sold in carved wooden \"slide-top\" flat coffe…"
+        }
+      ]
+    },
+    {
+      "original": "slide-top",
+      "translation": "со сдвижной крышкой",
+      "context": "устройство ларца с озброй",
+      "notes": "По сдвигаемой верхней части, ж., крышки · RL-041",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 526,
+          "match": "slide-top",
+          "excerpt": "…ing, \"fast\" mauve dye in garment-making) is usually sold in carved wooden \"slide-top\" flat coffers that hold 4 ounces, for 1 sp/coffer.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ardrent-Osbra Firebirth Alchemical",
+      "translation": "Огнеродный алхимический состав из ардрента и озбры",
+      "context": "название второго состава",
+      "notes": "По компонентам второй пары, м., состава · RL-041",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 8,
+          "match": "Ardrent-Osbra Firebirth Alchemical",
+          "excerpt": "<p><b>Ardrent-Osbra Firebirth Alchemical:</b> Since both ardrent and osbra are found in powdered form, peddlers eas…"
+        }
+      ]
+    },
+    {
+      "original": "spices",
+      "translation": "пряности",
+      "context": "прикрытие коробейников",
+      "notes": "По Гринвуду, мн., пряностей · RL-041",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 150,
+          "match": "spices",
+          "excerpt": "…a are found in powdered form, peddlers easily hide them among the vials of spices they offer for sale. The two powders ignite only when mixed together (at l…"
+        }
+      ]
+    },
+    {
+      "original": "spittle",
+      "translation": "слюна",
+      "context": "необходимое условие действия второго состава",
+      "notes": "По названию и синониму saliva, ж., слюны · RL-041",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 358,
+          "match": "spittle",
+          "excerpt": "…ers pinch of osbra is required) and the mixture is then moistened with the spittle of any mammal (human saliva is most commonly used).</p>"
+        }
+      ]
+    },
+    {
+      "original": "ardrent mix",
+      "translation": "смесь с ардрентом",
+      "context": "краткое название второго состава",
+      "notes": "По основному компоненту, ж., смеси · RL-041",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 8,
+          "match": "ardrent mix",
+          "excerpt": "<p>An ardrent mix smolders for 2 rounds (during which it gives off smoke, due to a reaction…"
+        }
+      ]
+    },
+    {
+      "original": "living creatures",
+      "translation": "живые существа",
+      "context": "цели действия огнеродной смеси",
+      "notes": "По условию нанесения урона, мн., существ · RL-041",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 421,
+          "match": "living creatures",
+          "excerpt": "…comes inert and can never ignite. In the 3rd and 4th rounds, the mix deals living creatures in direct contact with it 2d4 points damage. Damage falls to 1d6 points in…"
+        }
+      ]
+    },
+    {
+      "original": "2d4",
+      "translation": "2к4",
+      "context": "урон на третьем и четвёртом раундах",
+      "notes": "По записи бросков в проекте, две четырёхгранные кости · RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 978,
+          "match": "2d4",
+          "excerpt": "…For example a half pound of thaebra burns for a total of 3 rounds, dealing 2d4+4 points of damage.</p>"
+        },
+        {
+          "line": 14,
+          "column": 464,
+          "match": "2d4",
+          "excerpt": "…d and 4th rounds, the mix deals living creatures in direct contact with it 2d4 points damage. Damage falls to 1d6 points in the 5th round, 1d4 in the 6th…"
+        }
+      ]
+    },
+    {
+      "original": "braziers",
+      "translation": "жаровни",
+      "context": "источник огня в храмах",
+      "notes": "По месту разведения огня, мн., жаровен · RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 243,
+          "match": "braziers",
+          "excerpt": "…ese are powders that can be thrown into existing fire sources (such as lit braziers in temples to the Firelord) to produce specific effects, most often fierce…"
+        }
+      ]
+    },
+    {
+      "original": "jets of flames",
+      "translation": "струи пламени",
+      "context": "эффект некоторых редких порошков",
+      "notes": "По направленному действию, мн., струй · RL-041",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 340,
+          "match": "jets of flames",
+          "excerpt": "…the Firelord) to produce specific effects, most often fierce, short-lived jets of flames that gout in particular directions.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Black Flame Symbols",
+      "translation": "Знаки Чёрного Пламени",
+      "context": "подзаголовок о знаках Ордена",
+      "notes": "По функции оповещения и заглавию Ордена, мн., Знаков · RL-041",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 8,
+          "match": "Black Flame Symbols",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 18,
+          "column": 5,
+          "match": "Black Flame symbols",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce…"
+        }
+      ]
+    },
+    {
+      "original": "symbols",
+      "translation": "знаки",
+      "context": "условные рисунки Ордена",
+      "notes": "По значению и третьей части, мн., знаков, отдельно от заклинания · RL-041",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 20,
+          "match": "Symbols",
+          "excerpt": "<p><b>Black Flame Symbols</b></p>"
+        },
+        {
+          "line": 17,
+          "column": 127,
+          "match": "symbols",
+          "excerpt": "…cal designs as markers so that they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround…"
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce…"
+        },
+        {
+          "line": 19,
+          "column": 17,
+          "match": "symbols",
+          "excerpt": "<p><i>Specific symbols used by the Order of the Black Flame, and more about their Mysteries, foll…"
+        }
+      ]
+    },
+    {
+      "original": "ring of dots",
+      "translation": "круг из точек",
+      "context": "дополнительная отметка вокруг знака",
+      "notes": "По форме и расположению, м., круга · RL-041",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 156,
+          "match": "ring of dots",
+          "excerpt": "…t they can silently impart information. These symbols seldom change, but a ring of dots (some doubled or trebled) often surround them. These dots have meanings th…"
+        }
+      ]
+    },
+    {
+      "original": "doors",
+      "translation": "двери",
+      "context": "поверхность для нанесения знаков",
+      "notes": "По месту нанесения, мн., дверей · RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 46,
+          "match": "doors",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce pot), which is invisible e…"
+        }
+      ]
+    },
+    {
+      "original": "cobrascale ink",
+      "translation": "чернила «Кобровая чешуя»",
+      "context": "невидимые чернила Ордена",
+      "notes": "По названию и сомнению автора насчёт состава, мн., чернил · RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 66,
+          "match": "cobrascale ink",
+          "excerpt": "<p>Black Flame symbols are usually drawn on doors, sometimes in cobrascale ink (12 gp per 1-ounce pot), which is invisible except when heated by a torch,…"
+        },
+        {
+          "line": 18,
+          "column": 282,
+          "match": "cobrascale ink",
+          "excerpt": "…only to fade the moment the heat source is withdrawn. The true formula of cobrascale ink is a secret known only to certain families in the Thayan tharch of Priador…"
+        }
+      ]
+    },
+    {
+      "original": "torch",
+      "translation": "факел",
+      "context": "источник тепла для проявления знаков",
+      "notes": "По способу проявления, м., факела · RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 149,
+          "match": "torch",
+          "excerpt": "…le ink (12 gp per 1-ounce pot), which is invisible except when heated by a torch, whereupon it flares into coppery orange brightness, only to fade the mome…"
+        }
+      ]
+    },
+    {
+      "original": "cobra scales",
+      "translation": "чешуя кобры",
+      "context": "предполагаемый компонент чернил",
+      "notes": "По сомнению о связи с настоящей чешуёй, ж., чешуи · RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 449,
+          "match": "cobra scales",
+          "excerpt": "…nd, of course, their ruling zulkir) and may have nothing at all to do with cobra scales.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Mysteries",
+      "translation": "тайны Ордена",
+      "context": "сведения, недоступные непосвящённым",
+      "notes": "По анонсу RL-039, мн., тайн, отдельно от одноимённой рубрики о скрытых диковинах · RL-041",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part Two"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part Two</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 84,
+          "match": "Mysteries",
+          "excerpt": "…pecific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this column.</i></p>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "RL-043",
+  "slug": "realmslore-melvos-hammerstars-part-1",
+  "hashes": {
+    "draft": "0ce5d4996c415f57473ef64b09ac9d2f2d31f20fac71ea89d87443f680c3123c",
+    "snapshot": "6b8a11a5f7c2d4f2eea9b5057ad8d75d217b4e9fc45f65343ba05f18a324f93a",
+    "glossary": "60d4cb517f51bda8d23eb2650f9b0c2b303db352cb0c064a6fe4b21f4deb5600"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "darth",
+      "proposed": "дарт",
+      "current": [
+        "Дарт"
+      ]
+    },
+    {
+      "name": "down",
+      "proposed": "усадьба",
+      "current": [
+        "вниз"
+      ]
+    },
+    {
+      "name": "yards",
+      "proposed": "дворы",
+      "current": [
+        "ярд"
+      ]
+    }
+  ]
+}

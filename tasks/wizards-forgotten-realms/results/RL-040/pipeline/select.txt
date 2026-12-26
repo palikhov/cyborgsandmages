@@ -1,0 +1,2188 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+  "title": "Realmslore: The Black Mysteries, Part One",
+  "terms": [
+    {
+      "original": "Striker",
+      "translation": "Атакующий",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 245,
+          "match": "striker",
+          "excerpt": "…flame-hued garment, or a means of making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alc…"
+        }
+      ]
+    },
+    {
+      "original": "Thay",
+      "translation": "Тэй",
+      "context": "Забытые Королевства, регион",
+      "notes": "Forging the Realms · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, PG-030, RT-002, RT-009, RT-020, BK-023, BK-024, BK-030, BK-031, BK-032, RL-019, RL-022, RL-029, RL-037, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 45,
+          "match": "Thay",
+          "excerpt": "<p align=\"left\">As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wi…"
+        },
+        {
+          "line": 6,
+          "column": 426,
+          "match": "Thay",
+          "excerpt": "…and the like) remain matters of wild misinformation among the ignorant of Thay -- and of course, almost all folk who dwell in other lands.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Faerûn, Faerun",
+      "translation": "Фаэрун",
+      "context": "Забытые Королевства, материк",
+      "notes": "Forging the Realms · RU-001, RU-006, RU-014, RU-015, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-029, PG-030, RT-001, RT-002, RT-003, RT-004, RT-008, RT-011, RT-012, RT-013, RT-014, RT-015, RT-018, RT-020, BK-001, BK-002, BK-003, BK-006, BK-007, BK-008, BK-009, BK-010, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-024, BK-026, BK-027, BK-031, RL-003, RL-011, RL-015, RL-016, RL-017, RL-025, RL-026, RL-030, RL-032, RL-033, RL-036, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 64,
+          "match": "Faerûn",
+          "excerpt": "<p align=\"left\">As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the mo…"
+        }
+      ]
+    },
+    {
+      "original": "Unapproachable East",
+      "translation": "Недоступный Восток",
+      "context": "Забытые Королевства, регион",
+      "notes": "mulmaster-and-the-east · RT-009",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 115,
+          "match": "Unapproachable East",
+          "excerpt": "…come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Fai…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "класс D&D",
+      "notes": "Гринвуд, Wiz, м. · RU-001, RU-003, RU-005, RU-010, RU-013, RU-014, RU-015, RU-019, RU-020, RU-021, RU-027, RU-028, PG-001, PG-002, PG-003, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-002, RT-005, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-017, BK-002, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-030, BK-031, RL-014, RL-020, RL-022, RL-024, RL-027, RL-028, RL-030, RL-035, RL-036, RL-037",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 122,
+          "match": "Wizards",
+          "excerpt": "…ay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Fla…"
+        },
+        {
+          "line": 4,
+          "column": 297,
+          "match": "Wizard",
+          "excerpt": "…ers and crafters chilled by the sneering menace of the nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 4,
+          "column": 355,
+          "match": "Wizards",
+          "excerpt": "…rest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 11,
+          "column": 21,
+          "match": "Wizards",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their f…"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 125,
+          "match": "small",
+          "excerpt": "…ils and \"firebirth\" alchemicals (liquid oils, oily pastes, and powders) in small, ornate glass vials with metal screw-caps pierced so as to not allow air o…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 301,
+          "match": "s",
+          "excerpt": "…flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that ign…"
+        }
+      ]
+    },
+    {
+      "original": "reach",
+      "translation": "досягаемость",
+      "context": "параметр атаки",
+      "notes": "Гринвуд, ж. · RU-004, RU-011, RU-025, RU-026, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-029, PG-030, BK-009",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 216,
+          "match": "reach",
+          "excerpt": "…ass vials with metal screw-caps pierced so as to not allow air or water to reach their contents, but to allow a fine chain to pass through the cap so the v…"
+        }
+      ]
+    },
+    {
+      "original": "cover",
+      "translation": "укрытие",
+      "context": "D&D 3.5, защита в бою",
+      "notes": "По использованию стола, ср. · RU-007, RU-014, RU-017, RU-022, RU-023, PG-005, PG-025, BK-018",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 522,
+          "match": "cover",
+          "excerpt": "…alchemical pairing is thaebra and maeraede because they both have other, \"cover\" uses.</p>"
+        }
+      ]
+    },
+    {
+      "original": "open/close",
+      "translation": "открыть/закрыть",
+      "context": "заклинание D&D 3.5",
+      "notes": "По двум действиям, не склоняется · RU-008, RU-028, PG-005, PG-007, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, RT-018, RL-020",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 514,
+          "match": "opens",
+          "excerpt": "…ing sleeves (put on over the head and lacking fastenings or a \"front\" that opens) of flame hue.</p>"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 365,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "чёрная фигура W",
+      "notes": "По описанию статуи, м., отдельно от класса · RU-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 122,
+          "match": "Wizards",
+          "excerpt": "…ay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Fla…"
+        },
+        {
+          "line": 4,
+          "column": 297,
+          "match": "Wizard",
+          "excerpt": "…ers and crafters chilled by the sneering menace of the nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 4,
+          "column": 355,
+          "match": "Wizards",
+          "excerpt": "…rest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 11,
+          "column": 21,
+          "match": "Wizards",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their f…"
+        }
+      ]
+    },
+    {
+      "original": "Red Wizard",
+      "translation": "Красный Волшебник",
+      "context": "представитель организации и фигурка Archfiends 37/60",
+      "notes": "Гринвуд, м., R на плане · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, RT-003, RT-009, RT-012, BK-010, BK-016, BK-019, BK-021, BK-023, BK-024, BK-032, RL-022, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 118,
+          "match": "Red Wizards",
+          "excerpt": "…f Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Fla…"
+        },
+        {
+          "line": 4,
+          "column": 293,
+          "match": "Red Wizard",
+          "excerpt": "…keepers and crafters chilled by the sneering menace of the nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 4,
+          "column": 351,
+          "match": "Red Wizards",
+          "excerpt": "…nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 11,
+          "column": 17,
+          "match": "Red Wizards",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their f…"
+        }
+      ]
+    },
+    {
+      "original": "Red Wizards",
+      "translation": "Красные Волшебники",
+      "context": "организация Красных Волшебников Тэя",
+      "notes": "По Гринвуду, мн., полная форма в тегах · RU-014, PG-005, PG-015, PG-017, PG-018, PG-020, RT-001, RT-002, RT-009, RT-012, BK-002, BK-003, BK-019, BK-021, BK-024, BK-030, RL-019, RL-029, RL-037, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 118,
+          "match": "Red Wizards",
+          "excerpt": "…f Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Fla…"
+        },
+        {
+          "line": 4,
+          "column": 351,
+          "match": "Red Wizards",
+          "excerpt": "…nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 11,
+          "column": 17,
+          "match": "Red Wizards",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their f…"
+        }
+      ]
+    },
+    {
+      "original": "Faiths and Pantheons",
+      "translation": "Faiths and Pantheons",
+      "context": "книга о религиях Королевств",
+      "notes": "По проекту оставлено название издания для поиска · RU-015, PG-016, PG-022, BK-006, RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 206,
+          "match": "Faiths and Pantheons",
+          "excerpt": "…ast </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Faiths and Pantheons</i> (pages 35-37) provides specifics of the worship of Kossuth the Firelor…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 341,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "tentacle",
+      "translation": "щупальце",
+      "context": "чем верёвочник хватает добычу",
+      "notes": "Описательное обозначение нити, ср., щупальца · RU-025, RU-026, PG-014, PG-030, BK-017, BK-032",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 32,
+          "match": "tentacles",
+          "excerpt": "<p align=\"left\">As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land of th…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 207,
+          "match": "water",
+          "excerpt": "…ornate glass vials with metal screw-caps pierced so as to not allow air or water to reach their contents, but to allow a fine chain to pass through the cap…"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 211,
+          "match": "fire",
+          "excerpt": "…curved knife of the Order), or a flame-hued garment, or a means of making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig,…"
+        },
+        {
+          "line": 8,
+          "column": 303,
+          "match": "fire",
+          "excerpt": "…lint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that ignite w…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, sf, h…"
+        }
+      ]
+    },
+    {
+      "original": "Kossuth",
+      "translation": "Коссут",
+      "context": "божество, жрец которого поднял Кетота",
+      "notes": "По Гринвуду, м., Коссута · PG-005, PG-017, RL-040",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 255,
+          "match": "Kossuth",
+          "excerpt": "…hen asked to do so by persons making substantial donations to the glory of Kossuth.</p>"
+        },
+        {
+          "line": 6,
+          "column": 282,
+          "match": "Kossuth",
+          "excerpt": "…aiths and Pantheons</i> (pages 35-37) provides specifics of the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like…"
+        },
+        {
+          "line": 11,
+          "column": 147,
+          "match": "Kossuth",
+          "excerpt": "…never admit or confirm their flame-producing qualities (for the clergy of Kossuth consider doing so as an affront to the Firelord; these clergy believe only…"
+        },
+        {
+          "line": 11,
+          "column": 330,
+          "match": "Kossuth",
+          "excerpt": "…pensing such substances, and all others who do so profane the holy gift of Kossuth). Thus, information about alchemicals is scanty, and supplies are hard to…"
+        }
+      ]
+    },
+    {
+      "original": "fear",
+      "translation": "страх",
+      "context": "заклинание из книги Кетота",
+      "notes": "По названию и функции в D&D, м. · PG-005, PG-011, PG-015, PG-019, PG-022, PG-023, PG-025, RL-012, RL-020",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 363,
+          "match": "fear",
+          "excerpt": "…ghty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Fear",
+      "translation": "Страх",
+      "context": "сверхъестественная способность Джингарнда",
+      "notes": "По эффекту, м., Страха, не запись о заклинании · PG-007",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 363,
+          "match": "fear",
+          "excerpt": "…ghty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 207,
+          "match": "water",
+          "excerpt": "…ornate glass vials with metal screw-caps pierced so as to not allow air or water to reach their contents, but to allow a fine chain to pass through the cap…"
+        }
+      ]
+    },
+    {
+      "original": "holy",
+      "translation": "святой",
+      "context": "свойство оружия и предметов",
+      "notes": "По противопоставлению нечестивому, прил. · PG-014",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 317,
+          "match": "holy",
+          "excerpt": "…should be dispensing such substances, and all others who do so profane the holy gift of Kossuth). Thus, information about alchemicals is scanty, and suppl…"
+        }
+      ]
+    },
+    {
+      "original": "zulkir",
+      "translation": "зулкир",
+      "context": "титул правителя Тэя",
+      "notes": "По публикациям о Тэе, м., зулкира · PG-015, PG-017, PG-020, PG-030, BK-031, RL-040",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 159,
+          "match": "zulkirs",
+          "excerpt": "…this mysterious Order seems to go looking for faults in even the mightiest zulkirs -- but only when asked to do so by persons making substantial donations to…"
+        }
+      ]
+    },
+    {
+      "original": "Red",
+      "translation": "Красный Волшебник",
+      "context": "престиж-класс в параметрах",
+      "notes": "По Red Wizard, м., Красного Волшебника · PG-015",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 118,
+          "match": "Red",
+          "excerpt": "…f Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the B…"
+        },
+        {
+          "line": 4,
+          "column": 293,
+          "match": "Red",
+          "excerpt": "…keepers and crafters chilled by the sneering menace of the nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p…"
+        },
+        {
+          "line": 4,
+          "column": 351,
+          "match": "Red",
+          "excerpt": "…nearest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 9,
+          "column": 249,
+          "match": "red",
+          "excerpt": "…nly to all eyes. Most often, it takes the form of a breechclout or sash of red or orange cloth, usually silk, of a vari-hued finish that can catch \"highl…"
+        },
+        {
+          "line": 11,
+          "column": 17,
+          "match": "Red",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm…"
+        }
+      ]
+    },
+    {
+      "original": "alchemist’s fire",
+      "translation": "алхимический огонь",
+      "context": "горючее арки",
+      "notes": "По названию предмета, м., огня · PG-017, RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 291,
+          "match": "alchemist's fire",
+          "excerpt": "…(such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that ignite w…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 301,
+          "match": "s",
+          "excerpt": "…flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that ign…"
+        }
+      ]
+    },
+    {
+      "original": "Wizards",
+      "translation": "Wizards",
+      "context": "сокращённое название издателя в биографии",
+      "notes": "По полному названию, нескл. · PG-025, PG-027, PG-030",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 122,
+          "match": "Wizards",
+          "excerpt": "…ay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Fla…"
+        },
+        {
+          "line": 4,
+          "column": 355,
+          "match": "Wizards",
+          "excerpt": "…rest haughty Red Wizard find it comforting to know there are folk even Red Wizards fear.</p>"
+        },
+        {
+          "line": 11,
+          "column": 21,
+          "match": "Wizards",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their f…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 384,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 301,
+          "match": "s",
+          "excerpt": "…flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that ign…"
+        }
+      ]
+    },
+    {
+      "original": "alchemist",
+      "translation": "алхимик",
+      "context": "ремесло Алекура",
+      "notes": "По профессии, м., алхимика · PG-027",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 291,
+          "match": "alchemist",
+          "excerpt": "…(such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that i…"
+        }
+      ]
+    },
+    {
+      "original": "Chosen",
+      "translation": "Избранный",
+      "context": "Келбен или Лаэраль",
+      "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 256,
+          "match": "chosen",
+          "excerpt": "…bodies is just a pretty tale, not the truth. Some Black Flame zealots have chosen to have themselves so branded as a mark of piety, but by no means does the…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 207,
+          "match": "water",
+          "excerpt": "…ornate glass vials with metal screw-caps pierced so as to not allow air or water to reach their contents, but to allow a fine chain to pass through the cap…"
+        }
+      ]
+    },
+    {
+      "original": "chain",
+      "translation": "кольчуга",
+      "context": "сокращённое название доспеха ополченцев",
+      "notes": "По chainmail, ж., кольчуги · RU-017, RT-013",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 258,
+          "match": "chain",
+          "excerpt": "…as to not allow air or water to reach their contents, but to allow a fine chain to pass through the cap so the vial can act as a pendant, or clipped to ch…"
+        },
+        {
+          "line": 10,
+          "column": 336,
+          "match": "chains",
+          "excerpt": "…in to pass through the cap so the vial can act as a pendant, or clipped to chains worn under clothing.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 65,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Rumor",
+      "translation": "Слух",
+      "context": "рубрика о свойствах предмета",
+      "notes": "По сообщению учеников, м., слуха · RT-018, RT-019, BK-015",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 78,
+          "match": "rumors",
+          "excerpt": "…align=\"left\">As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic w…"
+        },
+        {
+          "line": 6,
+          "column": 65,
+          "match": "rumors",
+          "excerpt": "<p align=\"left\">Wherefore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourceb…"
+        }
+      ]
+    },
+    {
+      "original": "order",
+      "translation": "орден",
+      "context": "объединение монахов",
+      "notes": "По контексту, м., ордена · RT-020, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 182,
+          "match": "Order",
+          "excerpt": "…and of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering…"
+        },
+        {
+          "line": 5,
+          "column": 100,
+          "match": "Order",
+          "excerpt": "…lthy merchants raise thoughtful eyebrows upon hearing that this mysterious Order seems to go looking for faults in even the mightiest zulkirs -- but only w…"
+        },
+        {
+          "line": 6,
+          "column": 82,
+          "match": "Order",
+          "excerpt": "…gn=\"left\">Wherefore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 an…"
+        },
+        {
+          "line": 7,
+          "column": 75,
+          "match": "Order",
+          "excerpt": "<p align=\"left\">Let it be said first that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a…"
+        },
+        {
+          "line": 7,
+          "column": 338,
+          "match": "Order",
+          "excerpt": "…to have themselves so branded as a mark of piety, but by no means does the Order require it and neither do members make it a popular practice.</p>"
+        },
+        {
+          "line": 8,
+          "column": 17,
+          "match": "Order",
+          "excerpt": "<p align=\"left\">Order members are required to make every effort to have on their persons one of…"
+        },
+        {
+          "line": 8,
+          "column": 157,
+          "match": "Order",
+          "excerpt": "…persons one of three things at all times: a kukri (the curved knife of the Order), or a flame-hued garment, or a means of making fire (such as a flint and…"
+        },
+        {
+          "line": 9,
+          "column": 88,
+          "match": "Order",
+          "excerpt": "…ft\">The \"flame-hued\" garb usually serves as an undergarment, except during Order rituals of worship in temples or shrines, and the member need not display…"
+        },
+        {
+          "line": 9,
+          "column": 378,
+          "match": "Order",
+          "excerpt": "…sh that can catch \"highlights\" from nearby radiances. During rituals, most Order members wear only a simple robe with wrist-length, flowing sleeves (put on…"
+        }
+      ]
+    },
+    {
+      "original": "clergy",
+      "translation": "священнослужитель",
+      "context": "один из служителей богов смерти",
+      "notes": "По контексту, м., священнослужителя · RT-020, BK-003, BK-028, BK-029, RL-035, RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 137,
+          "match": "clergy",
+          "excerpt": "…, and they never admit or confirm their flame-producing qualities (for the clergy of Kossuth consider doing so as an affront to the Firelord; these clergy b…"
+        },
+        {
+          "line": 11,
+          "column": 210,
+          "match": "clergy",
+          "excerpt": "…e clergy of Kossuth consider doing so as an affront to the Firelord; these clergy believe only <i>they</i> should be dispensing such substances, and all oth…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 65,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 68,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "merchant",
+      "translation": "купец",
+      "context": "торговец, знающий Пограничье",
+      "notes": "По контексту и Merchant’s League, м., купца · RU-001, RU-024, PG-001, PG-002, PG-007, PG-009, PG-010, PG-014, PG-017, PG-019, PG-021, PG-022, PG-024, PG-026, PG-027, PG-028, PG-029, RT-001, RT-002, RT-007, RT-009, RT-010, RT-011, RT-016, RT-020, BK-001, BK-002, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-021, BK-022, BK-023, BK-025, BK-029, BK-031, RL-009, RL-010, RL-017, RL-022, RL-028, RL-040",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 30,
+          "match": "merchants",
+          "excerpt": "<p align=\"left\">Some wealthy merchants raise thoughtful eyebrows upon hearing that this mysterious Order seems to…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 14,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 14,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "храм",
+      "context": "место поклонения божеству",
+      "notes": "По контексту, м., храма · RU-001, RU-012, RU-015, RU-019, RU-024, RU-026, PG-002, PG-010, PG-012, PG-013, PG-014, PG-015, PG-017, PG-020, PG-023, PG-024, PG-025, PG-027, PG-028, PG-030, RT-003, RT-004, RT-012, RT-020, BK-002, BK-003, BK-005, BK-019, RL-040",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 116,
+          "match": "temples",
+          "excerpt": "…ually serves as an undergarment, except during Order rituals of worship in temples or shrines, and the member need not display it openly to all eyes. Most of…"
+        }
+      ]
+    },
+    {
+      "original": "shrine",
+      "translation": "святилище",
+      "context": "место поклонения Красному Рыцарю",
+      "notes": "По контексту, ср., святилища · PG-002, PG-005, PG-011, PG-014, PG-024, PG-026, PG-027, PG-028, RT-012, RT-013, RT-019, BK-003, BK-005, BK-009, BK-016, BK-027, RL-034, RL-040",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 127,
+          "match": "shrines",
+          "excerpt": "…s as an undergarment, except during Order rituals of worship in temples or shrines, and the member need not display it openly to all eyes. Most often, it tak…"
+        }
+      ]
+    },
+    {
+      "original": "Dealer in Locks, Keys, Chains, Hinges, Coffers, and Lanterns",
+      "translation": "«Торговец замками, ключами, цепями, петлями, ларцами и фонарями»",
+      "context": "часть вывески Беломейера",
+      "notes": "По шести видам товаров, м., торговца · BK-013",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 336,
+          "match": "chains",
+          "excerpt": "…in to pass through the cap so the vial can act as a pendant, or clipped to chains worn under clothing.</p>"
+        }
+      ]
+    },
+    {
+      "original": "sourcebook",
+      "translation": "справочник",
+      "context": "книга о чудовищах",
+      "notes": "По Гринвуду, м., справочника · RU-003, PG-016, BK-014, RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 139,
+          "match": "sourcebook",
+          "excerpt": "…rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Faiths and Pantheo…"
+        }
+      ]
+    },
+    {
+      "original": "crafters",
+      "translation": "ремесленник",
+      "context": "городские мастера",
+      "notes": "По Гринвуду, м., ремесленника, также craftfolk · BK-005, BK-015, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 230,
+          "match": "crafters",
+          "excerpt": "…ic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering menace of the nearest haughty Red Wizard find it c…"
+        }
+      ]
+    },
+    {
+      "original": "chain",
+      "translation": "цепь",
+      "context": "товар ремесленников",
+      "notes": "По назначению и № 19, ж., цепи, отдельно от кольчуги · RU-008, RU-009, RU-020, RU-028, PG-006, RT-003, RT-005, RT-016, BK-015, BK-025, RL-027, RL-036, RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 258,
+          "match": "chain",
+          "excerpt": "…as to not allow air or water to reach their contents, but to allow a fine chain to pass through the cap so the vial can act as a pendant, or clipped to ch…"
+        },
+        {
+          "line": 10,
+          "column": 336,
+          "match": "chains",
+          "excerpt": "…in to pass through the cap so the vial can act as a pendant, or clipped to chains worn under clothing.</p>"
+        }
+      ]
+    },
+    {
+      "original": "shopkeeper",
+      "translation": "лавочник",
+      "context": "городской торговец",
+      "notes": "По Гринвуду, м., лавочника · BK-010, BK-016, RL-015, RL-016, RL-017, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 214,
+          "match": "shopkeepers",
+          "excerpt": "…the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering menace of the nearest haughty Red Wiz…"
+        }
+      ]
+    },
+    {
+      "original": "Mysteries",
+      "translation": "Тайны",
+      "context": "заголовок о скрытых диковинах",
+      "notes": "По теме раздела, мн., тайн · BK-017",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Black Flame",
+      "translation": "Чёрное Пламя",
+      "context": "рубрика и прозвище Голонстоун",
+      "notes": "По свойству волшебницы, ср., Пламени, согласование по женскому роду · BK-021",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 195,
+          "match": "Black Flame",
+          "excerpt": "…d Wizards. Some of the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering menace of the near…"
+        },
+        {
+          "line": 6,
+          "column": 95,
+          "match": "Black Flame",
+          "excerpt": "…refore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Bla…"
+        },
+        {
+          "line": 6,
+          "column": 178,
+          "match": "Black Flame",
+          "excerpt": "…ame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Faiths and Pantheons</i> (pages 35-37) provides specifics…"
+        },
+        {
+          "line": 7,
+          "column": 88,
+          "match": "Black Flame",
+          "excerpt": "…ft\">Let it be said first that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on…"
+        },
+        {
+          "line": 7,
+          "column": 112,
+          "match": "black flame",
+          "excerpt": "…that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on their bodies is just a…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "Black Flame",
+          "excerpt": "…rand) somewhere on their bodies is just a pretty tale, not the truth. Some Black Flame zealots have chosen to have themselves so branded as a mark of piety, but…"
+        }
+      ]
+    },
+    {
+      "original": "black flame",
+      "translation": "чёрное пламя",
+      "context": "особая магия Арондры",
+      "notes": "По описанию, ср., пламени, отдельно от прозвища · BK-021",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 195,
+          "match": "Black Flame",
+          "excerpt": "…d Wizards. Some of the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering menace of the near…"
+        },
+        {
+          "line": 6,
+          "column": 95,
+          "match": "Black Flame",
+          "excerpt": "…refore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Bla…"
+        },
+        {
+          "line": 6,
+          "column": 178,
+          "match": "Black Flame",
+          "excerpt": "…ame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Faiths and Pantheons</i> (pages 35-37) provides specifics…"
+        },
+        {
+          "line": 7,
+          "column": 88,
+          "match": "Black Flame",
+          "excerpt": "…ft\">Let it be said first that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on…"
+        },
+        {
+          "line": 7,
+          "column": 112,
+          "match": "black flame",
+          "excerpt": "…that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on their bodies is just a…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "Black Flame",
+          "excerpt": "…rand) somewhere on their bodies is just a pretty tale, not the truth. Some Black Flame zealots have chosen to have themselves so branded as a mark of piety, but…"
+        }
+      ]
+    },
+    {
+      "original": "ritual",
+      "translation": "ритуал",
+      "context": "способ зарядить палочку",
+      "notes": "По Гринвуду, м., ритуала · RU-012, RU-024, PG-008, PG-012, PG-016, PG-018, PG-021, PG-024, PG-026, PG-028, RT-007, BK-024, RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 331,
+          "match": "rituals",
+          "excerpt": "…ecifics of the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like) remain matters of wild misinformation among the…"
+        },
+        {
+          "line": 9,
+          "column": 94,
+          "match": "rituals",
+          "excerpt": "…e \"flame-hued\" garb usually serves as an undergarment, except during Order rituals of worship in temples or shrines, and the member need not display it openl…"
+        },
+        {
+          "line": 9,
+          "column": 364,
+          "match": "rituals",
+          "excerpt": "…vari-hued finish that can catch \"highlights\" from nearby radiances. During rituals, most Order members wear only a simple robe with wrist-length, flowing sle…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 274,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 14,
+          "column": 286,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 14,
+          "column": 307,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "III: Know Thy Sources, Part One",
+      "translation": "III. Знай свои источники, часть 1",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По форме обращения, первая половина прогулки, ч. 1 · RL-009",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part One",
+      "translation": "Малые печатни Вотердипа, часть 1",
+      "context": "первый выпуск о печатнях",
+      "notes": "По printing establishment из RL-008, мн., печатен · RL-011",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "II: Titles of Note, Part One",
+      "translation": "II. Примечательные книжки, часть 1",
+      "context": "подзаголовок второго выпуска",
+      "notes": "По обзору изданий, мн., книжек · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part One",
+      "translation": "Рассветное Древо, часть 1",
+      "context": "первый выпуск о замысле эльфов",
+      "notes": "По имени королевства, ср., Рассветного Древа · RL-015",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part One",
+      "translation": "Новый возлюбленный Алустриэль, часть 1",
+      "context": "первый выпуск о Ларлейке",
+      "notes": "По сюжетному пояснению lover, м., нового возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "rumor",
+      "translation": "слух",
+      "context": "одно из средств Ларлейка",
+      "notes": "По способу влияния, м., слуха, отдельно от заголовка врезки · RL-021, RL-028, RL-029, RL-030, RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 78,
+          "match": "rumors",
+          "excerpt": "…align=\"left\">As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic w…"
+        },
+        {
+          "line": 6,
+          "column": 65,
+          "match": "rumors",
+          "excerpt": "<p align=\"left\">Wherefore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourceb…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part One",
+      "translation": "Лунные двери Сильверимуна, часть 1",
+      "context": "первая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-023",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part One",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию HTML и обыгрыванию имени, мн., Тихих дней · RL-026",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "pendant",
+      "translation": "подвеска",
+      "context": "предмет для слежки за Каладней",
+      "notes": "По Гринвуду, ж., подвески · RL-029, RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 313,
+          "match": "pendant",
+          "excerpt": "…but to allow a fine chain to pass through the cap so the vial can act as a pendant, or clipped to chains worn under clothing.</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part One",
+      "translation": "Островное государство Нимбрал, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию, описанию island realm и названию в BK-017, ср., Островного государства Нимбрал · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Legends, Mysteries, and History",
+      "translation": "Легенды, тайны и история",
+      "context": "подзаголовок первой части",
+      "notes": "По трём темам статьи, мн., легенд, тайн и истории · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 23,
+          "match": "Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 35,
+          "match": "Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Chalice of Serpents, Part One",
+      "translation": "Чаша Змей, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По HTML и названию предмета, ж., Чаши Змей · RL-038",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 341,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Black Mysteries",
+      "translation": "Чёрные тайны",
+      "context": "название следующего цикла",
+      "notes": "По незнанию подробностей посторонними и заглавию RL-040, мн., Чёрных тайн · RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 17,
+          "match": "Black Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 29,
+          "match": "Black Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Order of the Black Flame",
+      "translation": "Орден Чёрного Пламени",
+      "context": "объединение, которому посвящён следующий цикл",
+      "notes": "По анонсу и первым абзацам RL-040–042, м., Ордена · RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 182,
+          "match": "Order of the Black Flame",
+          "excerpt": "…and of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering menace of the near…"
+        },
+        {
+          "line": 6,
+          "column": 82,
+          "match": "Order of the Black Flame",
+          "excerpt": "…gn=\"left\">Wherefore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Bla…"
+        },
+        {
+          "line": 7,
+          "column": 75,
+          "match": "Order of the Black Flame",
+          "excerpt": "<p align=\"left\">Let it be said first that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on…"
+        }
+      ]
+    },
+    {
+      "original": "Black Flame",
+      "translation": "Чёрное Пламя",
+      "context": "часть названия и знак Ордена",
+      "notes": "По названию в анонсе, ср., Пламени, отдельно от прозвища Арондры и её магии · RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 195,
+          "match": "Black Flame",
+          "excerpt": "…d Wizards. Some of the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering menace of the near…"
+        },
+        {
+          "line": 6,
+          "column": 95,
+          "match": "Black Flame",
+          "excerpt": "…refore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Bla…"
+        },
+        {
+          "line": 6,
+          "column": 178,
+          "match": "Black Flame",
+          "excerpt": "…ame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Faiths and Pantheons</i> (pages 35-37) provides specifics…"
+        },
+        {
+          "line": 7,
+          "column": 88,
+          "match": "Black Flame",
+          "excerpt": "…ft\">Let it be said first that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on…"
+        },
+        {
+          "line": 7,
+          "column": 112,
+          "match": "black flame",
+          "excerpt": "…that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on their bodies is just a…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "Black Flame",
+          "excerpt": "…rand) somewhere on their bodies is just a pretty tale, not the truth. Some Black Flame zealots have chosen to have themselves so branded as a mark of piety, but…"
+        }
+      ]
+    },
+    {
+      "original": "Order",
+      "translation": "Орден",
+      "context": "краткое название Ордена Чёрного Пламени",
+      "notes": "По Order members в анонсе и части 1 нового цикла, м., Ордена, отдельно от родового слова · RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 182,
+          "match": "Order",
+          "excerpt": "…and of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Flame, since shopkeepers and crafters chilled by the sneering…"
+        },
+        {
+          "line": 5,
+          "column": 100,
+          "match": "Order",
+          "excerpt": "…lthy merchants raise thoughtful eyebrows upon hearing that this mysterious Order seems to go looking for faults in even the mightiest zulkirs -- but only w…"
+        },
+        {
+          "line": 6,
+          "column": 82,
+          "match": "Order",
+          "excerpt": "…gn=\"left\">Wherefore the time has come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 an…"
+        },
+        {
+          "line": 7,
+          "column": 75,
+          "match": "Order",
+          "excerpt": "<p align=\"left\">Let it be said first that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a…"
+        },
+        {
+          "line": 7,
+          "column": 338,
+          "match": "Order",
+          "excerpt": "…to have themselves so branded as a mark of piety, but by no means does the Order require it and neither do members make it a popular practice.</p>"
+        },
+        {
+          "line": 8,
+          "column": 17,
+          "match": "Order",
+          "excerpt": "<p align=\"left\">Order members are required to make every effort to have on their persons one of…"
+        },
+        {
+          "line": 8,
+          "column": 157,
+          "match": "Order",
+          "excerpt": "…persons one of three things at all times: a kukri (the curved knife of the Order), or a flame-hued garment, or a means of making fire (such as a flint and…"
+        },
+        {
+          "line": 9,
+          "column": 88,
+          "match": "Order",
+          "excerpt": "…ft\">The \"flame-hued\" garb usually serves as an undergarment, except during Order rituals of worship in temples or shrines, and the member need not display…"
+        },
+        {
+          "line": 9,
+          "column": 378,
+          "match": "Order",
+          "excerpt": "…sh that can catch \"highlights\" from nearby radiances. During rituals, most Order members wear only a simple robe with wrist-length, flowing sleeves (put on…"
+        }
+      ]
+    },
+    {
+      "original": "Order members",
+      "translation": "члены Ордена",
+      "context": "посвящённые в тайны Ордена Чёрного Пламени",
+      "notes": "По принадлежности к объединению, мн., членов · RL-039, RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 17,
+          "match": "Order members",
+          "excerpt": "<p align=\"left\">Order members are required to make every effort to have on their persons one of three th…"
+        },
+        {
+          "line": 9,
+          "column": 378,
+          "match": "Order members",
+          "excerpt": "…sh that can catch \"highlights\" from nearby radiances. During rituals, most Order members wear only a simple robe with wrist-length, flowing sleeves (put on over th…"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part One",
+      "translation": "Чёрные тайны, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По шапке HTML и анонсу второй части «Чаши Змей», мн., Чёрных тайн · RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Black Mysteries",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Black Mysteries",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 1,
+          "column": 34,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Black Mysteries, Part One"
+        },
+        {
+          "line": 3,
+          "column": 46,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Black Mysteries, Part One</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Land of the Red Wizards",
+      "translation": "Страна Красных Волшебников",
+      "context": "прозвание Тэя",
+      "notes": "По названию объединения и прописной букве, ж., Страны Красных Волшебников · RL-040",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 106,
+          "match": "Land of the Red Wizards",
+          "excerpt": "…tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land of the Red Wizards. Some of the most energetic whisperings concern the Order of the Black Fla…"
+        }
+      ]
+    },
+    {
+      "original": "donations",
+      "translation": "пожертвования",
+      "context": "дары во славу Коссута",
+      "notes": "По религиозной цели даров, мн., пожертвований · RL-040",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 229,
+          "match": "donations",
+          "excerpt": "…iest zulkirs -- but only when asked to do so by persons making substantial donations to the glory of Kossuth.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Unapproachable East",
+      "translation": "Unapproachable East",
+      "context": "название справочника D&D о восточных землях",
+      "notes": "По impiltur-the-forgotten-kingdom и ссылке на страницы книги, не склоняется, отдельно от региона Недоступный Восток · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 115,
+          "match": "Unapproachable East",
+          "excerpt": "…come to impart more than rumors about the Order of the Black Flame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Fai…"
+        }
+      ]
+    },
+    {
+      "original": "Black Flame zealots",
+      "translation": "ревнители Чёрного Пламени",
+      "context": "члены Ордена, престиж-класс в справочнике",
+      "notes": "По названию Ордена и религиозному рвению, мн., ревнителей · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 178,
+          "match": "Black Flame zealots",
+          "excerpt": "…ame. The <i>Unapproachable East </i>sourcebook (pages 21 and 22) describes Black Flame zealots, and <i>Faiths and Pantheons</i> (pages 35-37) provides specifics of the w…"
+        },
+        {
+          "line": 7,
+          "column": 231,
+          "match": "Black Flame zealots",
+          "excerpt": "…rand) somewhere on their bodies is just a pretty tale, not the truth. Some Black Flame zealots have chosen to have themselves so branded as a mark of piety, but by no me…"
+        }
+      ]
+    },
+    {
+      "original": "worship of Kossuth",
+      "translation": "почитание Коссута",
+      "context": "служение богу огня",
+      "notes": "По религиозному контексту, ср., почитания · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 271,
+          "match": "worship of Kossuth",
+          "excerpt": "…s, and <i>Faiths and Pantheons</i> (pages 35-37) provides specifics of the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like…"
+        }
+      ]
+    },
+    {
+      "original": "Firelord",
+      "translation": "Владыка Огня",
+      "context": "титул Коссута",
+      "notes": "По богу огня в portals-of-thay и титулу с прописной буквы, м., Владыки Огня · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 294,
+          "match": "Firelord",
+          "excerpt": "…ntheons</i> (pages 35-37) provides specifics of the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like) remain matt…"
+        },
+        {
+          "line": 11,
+          "column": 194,
+          "match": "Firelord",
+          "excerpt": "…ualities (for the clergy of Kossuth consider doing so as an affront to the Firelord; these clergy believe only <i>they</i> should be dispensing such substance…"
+        }
+      ]
+    },
+    {
+      "original": "Kossuth the Firelord",
+      "translation": "Коссут, Владыка Огня",
+      "context": "имя и титул бога",
+      "notes": "По общему словарю и титулу, м., Коссута, Владыки Огня · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 282,
+          "match": "Kossuth the Firelord",
+          "excerpt": "…aiths and Pantheons</i> (pages 35-37) provides specifics of the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like) remain matt…"
+        }
+      ]
+    },
+    {
+      "original": "garb",
+      "translation": "одежда",
+      "context": "облачение членов Ордена",
+      "notes": "По описанию нижней одежды и мантии, ж., одежды · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 325,
+          "match": "garb",
+          "excerpt": "…des specifics of the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like) remain matters of wild misinformation…"
+        },
+        {
+          "line": 9,
+          "column": 34,
+          "match": "garb",
+          "excerpt": "<p align=\"left\">The \"flame-hued\" garb usually serves as an undergarment, except during Order rituals of worship…"
+        }
+      ]
+    },
+    {
+      "original": "watchwords",
+      "translation": "пароли",
+      "context": "средства взаимного опознания членов Ордена",
+      "notes": "По Гринвуду и третьей части, мн., паролей · RL-040",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 340,
+          "match": "watchwords",
+          "excerpt": "…f the worship of Kossuth the Firelord. Yet smaller details (garb, rituals, watchwords, and the like) remain matters of wild misinformation among the ignorant of…"
+        }
+      ]
+    },
+    {
+      "original": "black flame-shaped tattoo",
+      "translation": "татуировка в виде чёрного пламени",
+      "context": "предполагаемый знак члена Ордена",
+      "notes": "По виду знака и поверью, ж., татуировки · RL-040",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 112,
+          "match": "black flame-shaped tattoo",
+          "excerpt": "…that the belief that a member of the Order of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on their bodies is just a pretty tale, n…"
+        }
+      ]
+    },
+    {
+      "original": "brand",
+      "translation": "клеймо",
+      "context": "выжженное изображение пламени",
+      "notes": "По способу нанесения, ср., клейма · RL-040",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 155,
+          "match": "brand",
+          "excerpt": "…of the Black Flame must bear a black flame-shaped tattoo (or preferably a brand) somewhere on their bodies is just a pretty tale, not the truth. Some Blac…"
+        }
+      ]
+    },
+    {
+      "original": "mark of piety",
+      "translation": "знак благочестия",
+      "context": "смысл добровольного клеймения",
+      "notes": "По цели ревнителей, м., знака · RL-040",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 298,
+          "match": "mark of piety",
+          "excerpt": "…h. Some Black Flame zealots have chosen to have themselves so branded as a mark of piety, but by no means does the Order require it and neither do members make it…"
+        }
+      ]
+    },
+    {
+      "original": "kukri",
+      "translation": "кукри",
+      "context": "изогнутый нож Ордена",
+      "notes": "По dnd-3e-phb-chapter-7-equipment, м., не склоняется · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 126,
+          "match": "kukri",
+          "excerpt": "…every effort to have on their persons one of three things at all times: a kukri (the curved knife of the Order), or a flame-hued garment, or a means of ma…"
+        }
+      ]
+    },
+    {
+      "original": "curved knife",
+      "translation": "изогнутый нож",
+      "context": "традиционное оружие Ордена",
+      "notes": "По описанию кукри, м., ножа · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 137,
+          "match": "curved knife",
+          "excerpt": "…rt to have on their persons one of three things at all times: a kukri (the curved knife of the Order), or a flame-hued garment, or a means of making fire (such as…"
+        }
+      ]
+    },
+    {
+      "original": "flame-hued garment",
+      "translation": "одежда цвета пламени",
+      "context": "один из трёх предметов по требованию Ордена",
+      "notes": "По перечислению и оттенкам, ж., одежды · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 170,
+          "match": "flame-hued garment",
+          "excerpt": "…f three things at all times: a kukri (the curved knife of the Order), or a flame-hued garment, or a means of making fire (such as a flint and a steel striker, a vial of…"
+        }
+      ]
+    },
+    {
+      "original": "flint",
+      "translation": "кремень",
+      "context": "средство добывания огня",
+      "notes": "По Гринвуду и dnd-3e-phb-chapter-7-equipment, м., кремня · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 227,
+          "match": "flint",
+          "excerpt": "…the Order), or a flame-hued garment, or a means of making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire…"
+        }
+      ]
+    },
+    {
+      "original": "steel striker",
+      "translation": "стальное огниво",
+      "context": "часть набора для высекания искры",
+      "notes": "По dnd-3e-phb-chapter-7-equipment и материалу, ср., огнива · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 239,
+          "match": "steel striker",
+          "excerpt": "…or a flame-hued garment, or a means of making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alc…"
+        }
+      ]
+    },
+    {
+      "original": "vial",
+      "translation": "флакон",
+      "context": "сосуд для масла или алхимического состава",
+      "notes": "По стеклянному сосуду с крышкой, м., флакона · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 256,
+          "match": "vial",
+          "excerpt": "…garment, or a means of making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical…"
+        },
+        {
+          "line": 10,
+          "column": 145,
+          "match": "vials",
+          "excerpt": "…alchemicals (liquid oils, oily pastes, and powders) in small, ornate glass vials with metal screw-caps pierced so as to not allow air or water to reach the…"
+        },
+        {
+          "line": 10,
+          "column": 295,
+          "match": "vial",
+          "excerpt": "…h their contents, but to allow a fine chain to pass through the cap so the vial can act as a pendant, or clipped to chains worn under clothing.</p>"
+        }
+      ]
+    },
+    {
+      "original": "flammable oil",
+      "translation": "горючее масло",
+      "context": "средство для разведения огня",
+      "notes": "По свойству вещества, ср., масла · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 264,
+          "match": "flammable oil",
+          "excerpt": "…or a means of making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known…"
+        },
+        {
+          "line": 10,
+          "column": 39,
+          "match": "flammable oils",
+          "excerpt": "<p align=\"left\">Members usually carry flammable oils and \"firebirth\" alchemicals (liquid oils, oily pastes, and powders) in sma…"
+        }
+      ]
+    },
+    {
+      "original": "tindertwig",
+      "translation": "трутовица",
+      "context": "алхимический предмет для разведения огня",
+      "notes": "По dnd-3e-phb-chapter-7-equipment и описанию палочки, ж., трутовицы · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 279,
+          "match": "tindertwig",
+          "excerpt": "…making fire (such as a flint and a steel striker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern l…"
+        }
+      ]
+    },
+    {
+      "original": "alchemical substances",
+      "translation": "алхимические вещества",
+      "context": "то, что вспыхивает при смешивании",
+      "notes": "По общему названию из перечня, мн., веществ · RL-040",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 324,
+          "match": "alchemical substances",
+          "excerpt": "…ker, a vial of flammable oil, tindertwig, alchemist's fire, or some of the alchemical substances known in eastern lands that ignite when mixed with each other).</p>"
+        }
+      ]
+    },
+    {
+      "original": "undergarment",
+      "translation": "нижняя одежда",
+      "context": "обычное употребление одежды цвета пламени",
+      "notes": "По скрытому ношению, ж., одежды · RL-040",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 60,
+          "match": "undergarment",
+          "excerpt": "<p align=\"left\">The \"flame-hued\" garb usually serves as an undergarment, except during Order rituals of worship in temples or shrines, and the mem…"
+        }
+      ]
+    },
+    {
+      "original": "breechclout",
+      "translation": "набедренная повязка",
+      "context": "один из видов одежды цвета пламени",
+      "notes": "По покрою, ж., повязки · RL-040",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 226,
+          "match": "breechclout",
+          "excerpt": "…need not display it openly to all eyes. Most often, it takes the form of a breechclout or sash of red or orange cloth, usually silk, of a vari-hued finish that c…"
+        }
+      ]
+    },
+    {
+      "original": "sash",
+      "translation": "кушак",
+      "context": "вид пояса из яркой ткани",
+      "notes": "По предмету одежды, м., кушака · RL-040",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 241,
+          "match": "sash",
+          "excerpt": "…y it openly to all eyes. Most often, it takes the form of a breechclout or sash of red or orange cloth, usually silk, of a vari-hued finish that can catch…"
+        }
+      ]
+    },
+    {
+      "original": "silk",
+      "translation": "шёлк",
+      "context": "обычная ткань для повязок и кушаков",
+      "notes": "По материалу, м., шёлка · RL-040",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 278,
+          "match": "silk",
+          "excerpt": "…it takes the form of a breechclout or sash of red or orange cloth, usually silk, of a vari-hued finish that can catch \"highlights\" from nearby radiances.…"
+        }
+      ]
+    },
+    {
+      "original": "firebirth alchemicals",
+      "translation": "огнеродные алхимические составы",
+      "context": "вещества, дающие огонь при смешивании",
+      "notes": "По firebirth и действию составов во второй части, мн., составов · RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 41,
+          "match": "firebirth alchemicals",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their flame-producing qualities (for the…"
+        }
+      ]
+    },
+    {
+      "original": "alchemicals",
+      "translation": "алхимические составы",
+      "context": "жидкие, пастообразные и сыпучие вещества",
+      "notes": "По перечислению видов, мн., составов · RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 70,
+          "match": "alchemicals",
+          "excerpt": "<p align=\"left\">Members usually carry flammable oils and \"firebirth\" alchemicals (liquid oils, oily pastes, and powders) in small, ornate glass vials with…"
+        },
+        {
+          "line": 11,
+          "column": 51,
+          "match": "alchemicals",
+          "excerpt": "<p align=\"left\">Red Wizards do not sell firebirth alchemicals, and they never admit or confirm their flame-producing qualities (for the…"
+        },
+        {
+          "line": 11,
+          "column": 364,
+          "match": "alchemicals",
+          "excerpt": "…thers who do so profane the holy gift of Kossuth). Thus, information about alchemicals is scanty, and supplies are hard to come by. The most often encountered al…"
+        },
+        {
+          "line": 12,
+          "column": 60,
+          "match": "alchemicals",
+          "excerpt": "<p align=\"left\"><i>More about thaebra, maeraede, and other alchemicals follows in the next installment of this column.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "liquid oils",
+      "translation": "жидкие масла",
+      "context": "форма алхимических составов",
+      "notes": "По консистенции, мн., масел · RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 83,
+          "match": "liquid oils",
+          "excerpt": "…n=\"left\">Members usually carry flammable oils and \"firebirth\" alchemicals (liquid oils, oily pastes, and powders) in small, ornate glass vials with metal screw-c…"
+        }
+      ]
+    },
+    {
+      "original": "oily pastes",
+      "translation": "маслянистые пасты",
+      "context": "форма алхимических составов",
+      "notes": "По консистенции, мн., паст · RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 96,
+          "match": "oily pastes",
+          "excerpt": "…ers usually carry flammable oils and \"firebirth\" alchemicals (liquid oils, oily pastes, and powders) in small, ornate glass vials with metal screw-caps pierced s…"
+        }
+      ]
+    },
+    {
+      "original": "powders",
+      "translation": "порошки",
+      "context": "форма алхимических составов",
+      "notes": "По сыпучей форме, мн., порошков · RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 113,
+          "match": "powders",
+          "excerpt": "…flammable oils and \"firebirth\" alchemicals (liquid oils, oily pastes, and powders) in small, ornate glass vials with metal screw-caps pierced so as to not a…"
+        }
+      ]
+    },
+    {
+      "original": "metal screw-caps",
+      "translation": "металлические винтовые крышки",
+      "context": "крышки флаконов с отверстиями для цепочки",
+      "notes": "По способу крепления и материалу, мн., крышек · RL-040",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 156,
+          "match": "metal screw-caps",
+          "excerpt": "…(liquid oils, oily pastes, and powders) in small, ornate glass vials with metal screw-caps pierced so as to not allow air or water to reach their contents, but to al…"
+        }
+      ]
+    },
+    {
+      "original": "clergy of Kossuth",
+      "translation": "священнослужители Коссута",
+      "context": "служители культа, притязающие на исключительное право раздачи составов",
+      "notes": "По clergy и имени бога, мн., священнослужителей · RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 137,
+          "match": "clergy of Kossuth",
+          "excerpt": "…, and they never admit or confirm their flame-producing qualities (for the clergy of Kossuth consider doing so as an affront to the Firelord; these clergy believe only…"
+        }
+      ]
+    },
+    {
+      "original": "holy gift of Kossuth",
+      "translation": "священный дар Коссута",
+      "context": "святыня, которую оскверняют посторонние",
+      "notes": "По верованию духовенства, м., дара · RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 317,
+          "match": "holy gift of Kossuth",
+          "excerpt": "…should be dispensing such substances, and all others who do so profane the holy gift of Kossuth). Thus, information about alchemicals is scanty, and supplies are hard to…"
+        }
+      ]
+    },
+    {
+      "original": "alchemical pairing",
+      "translation": "пара алхимических составов",
+      "context": "два вещества, которые применяют вместе",
+      "notes": "По примерам в первой и второй частях, ж., пары · RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 448,
+          "match": "alchemical pairing",
+          "excerpt": "…ls is scanty, and supplies are hard to come by. The most often encountered alchemical pairing is thaebra and maeraede because they both have other, \"cover\" uses.</p>"
+        }
+      ]
+    },
+    {
+      "original": "thaebra",
+      "translation": "тэйбра",
+      "context": "первое вещество самой частой пары",
+      "notes": "По произношению THAY-bruh во второй части и написанию Thay в проекте, ж., тэ́йбры, ударение на первом слоге · RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 470,
+          "match": "thaebra",
+          "excerpt": "…lies are hard to come by. The most often encountered alchemical pairing is thaebra and maeraede because they both have other, \"cover\" uses.</p>"
+        },
+        {
+          "line": 12,
+          "column": 31,
+          "match": "thaebra",
+          "excerpt": "<p align=\"left\"><i>More about thaebra, maeraede, and other alchemicals follows in the next installment of this c…"
+        }
+      ]
+    },
+    {
+      "original": "maeraede",
+      "translation": "мейэрейд",
+      "context": "второе вещество самой частой пары",
+      "notes": "По произношению may-urr-AE-dd во второй части, м., мейэре́йда, ударение на третьем слоге · RL-040",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 482,
+          "match": "maeraede",
+          "excerpt": "…d to come by. The most often encountered alchemical pairing is thaebra and maeraede because they both have other, \"cover\" uses.</p>"
+        },
+        {
+          "line": 12,
+          "column": 40,
+          "match": "maeraede",
+          "excerpt": "<p align=\"left\"><i>More about thaebra, maeraede, and other alchemicals follows in the next installment of this column.</i>…"
+        }
+      ]
+    }
+  ]
+}

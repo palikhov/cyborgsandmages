@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "id": "RL-041",
+      "sha": "7bbf03a9fd6dcc7e5957476470852c28e8310fef218a1f2a017e032180da0b16",
+      "source": "Many other, rarer alchemicals are known, but Order members and other clergy of Kossuth try to keep all details of them secret. Observations confirm that many of these are powders that can be thrown into existing fire sources (such as lit braziers in temples to the Firelord) to produce specific effects, most often fierce, short-lived jets of flames that gout in particular directions.",
+      "mdx": "Известно немало других, более редких алхимических составов, но члены Ордена и прочие священнослужители Коссута стараются держать все подробности о них в тайне. Как подтверждают наблюдения, многие из этих составов — порошки, которые можно бросить в уже разведённый огонь (например, в зажжённые жаровни в храмах Владыки Огня), чтобы вызвать определённый эффект. Чаще всего это мощные, но недолговечные струи пламени, бьющие в определённых направлениях."
+    },
+    {
+      "id": "RL-044",
+      "sha": "133535cd75c4f23c08a9a758401fd97c8e0779e8cc37c45fb739cb9d5ae99ba5",
+      "source": "In the poorest areas, crumbling tallhouses are entirely given over to rental accommodations. Each room is usually let to a single person, who (if lacking a family) often subleases to up to six other roommates. Cooking-hearths are shared (or braziers are used on balconies also hosting clothes hung to dry), and sanitation consists of water buckets lugged from the harbor or common well-pumps, and \"nightsoil\" buckets casually dumped off the balcony into the street, or lowered to a passing nightsoil wagon.",
+      "mdx": "В беднейших кварталах обветшалые многоэтажные дома целиком отданы под съёмное жильё. Каждую комнату обычно сдают одному человеку, а тот, если у него нет семьи, нередко за плату подселяет к себе ещё до шести жильцов. Готовят на общих очагах (или на жаровнях на балконах, где заодно сушат бельё). Вся санитария сводится к вёдрам с водой, которые таскают из гавани или от насосов на общих колодцах, да к вёдрам с «ночным золотом». «Золото» запросто выплёскивают с балкона на улицу или спускают вёдра к проезжающей мимо ассенизаторской повозке."
+    }
+  ],
+  "old": "| braziers | жаровни | источник огня в храмах | По месту разведения огня, мн., жаровен · RL-041, RL-044 |",
+  "new": "| braziers | жаровни | источник огня в храмах и на балконах жилых домов | По месту разведения огня, мн., жаровен · RL-041, RL-044 |",
+  "RL-041": [
+    193,
+    191,
+    {
+      "original": "braziers",
+      "translation": "жаровни",
+      "context": "источник огня в храмах и на балконах жилых домов",
+      "notes": "По месту разведения огня, мн., жаровен · RL-041, RL-044"
+    }
+  ],
+  "RL-044": [
+    152,
+    146,
+    {
+      "original": "braziers",
+      "translation": "жаровни",
+      "context": "источник огня в храмах и на балконах жилых домов",
+      "notes": "По месту разведения огня, мн., жаровен · RL-041, RL-044"
+    }
+  ]
+}

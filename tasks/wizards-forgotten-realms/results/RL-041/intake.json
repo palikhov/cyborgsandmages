@@ -1,0 +1,472 @@
+{
+  "id": "RL-041",
+  "slug": "realmslore-the-black-mysteries-part-2",
+  "hashes": {
+    "draft": "5649a9aaaa9381f12a9b327ee33d858f43f798c2fe36077f35d8dd1c13ea7768",
+    "snapshot": "0bc2336715a355e96728393fafe031b5435ddabfe123d431e86a95948fd5dc5c",
+    "glossary": "6f2e8ad4c7881f2517e623550341ab398e9c07d0a2abebc97c067013109af80b"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "The Black Mysteries, Part Two",
+      "proposed": "Чёрные тайны, часть 2",
+      "current": [
+        "Чёрные тайны, часть 2"
+      ]
+    },
+    {
+      "name": "THAY-bruh",
+      "proposed": "ТЭЙ-бра",
+      "current": [
+        "ТЭЙ-бра"
+      ]
+    },
+    {
+      "name": "sticky paste",
+      "proposed": "липкая паста",
+      "current": [
+        "липкая паста"
+      ]
+    },
+    {
+      "name": "plants",
+      "proposed": "растения",
+      "current": [
+        "растения"
+      ]
+    },
+    {
+      "name": "broadleaf grass",
+      "proposed": "широколиственный злак",
+      "current": [
+        "широколиственный злак"
+      ]
+    },
+    {
+      "name": "ground-flower",
+      "proposed": "цветок, растущий у самой земли",
+      "current": [
+        "цветок, растущий у самой земли"
+      ]
+    },
+    {
+      "name": "tumbleweed",
+      "proposed": "перекати-поле",
+      "current": [
+        "перекати-поле"
+      ]
+    },
+    {
+      "name": "cloth",
+      "proposed": "ткань",
+      "current": [
+        "ткань"
+      ]
+    },
+    {
+      "name": "hardened thaebra",
+      "proposed": "затвердевшая тэйбра",
+      "current": [
+        "затвердевшая тэйбра"
+      ]
+    },
+    {
+      "name": "heat",
+      "proposed": "жар",
+      "current": [
+        "жар"
+      ]
+    },
+    {
+      "name": "maeraede oil",
+      "proposed": "масло мейэрейд",
+      "current": [
+        "масло мейэрейд"
+      ]
+    },
+    {
+      "name": "Thaebra-Maeraede Firebirth Alchemical",
+      "proposed": "Огнеродный алхимический состав из тэйбры и мейэрейда",
+      "current": [
+        "Огнеродный алхимический состав из тэйбры и мейэрейда"
+      ]
+    },
+    {
+      "name": "cosmetic",
+      "proposed": "косметическое средство",
+      "current": [
+        "косметическое средство"
+      ]
+    },
+    {
+      "name": "dyes",
+      "proposed": "красители",
+      "current": [
+        "красители"
+      ]
+    },
+    {
+      "name": "powdered thaebra",
+      "proposed": "тэйбра в порошке",
+      "current": [
+        "тэйбра в порошке"
+      ]
+    },
+    {
+      "name": "pot",
+      "proposed": "баночка",
+      "current": [
+        "баночка"
+      ]
+    },
+    {
+      "name": "ounces",
+      "proposed": "унция",
+      "current": [
+        "унция"
+      ]
+    },
+    {
+      "name": "may-urr-AE-dd",
+      "proposed": "мей-эр-ЭЙ-д",
+      "current": [
+        "мей-эр-ЭЙ-д"
+      ]
+    },
+    {
+      "name": "distillate",
+      "proposed": "дистиллят",
+      "current": [
+        "дистиллят"
+      ]
+    },
+    {
+      "name": "swamp-weed",
+      "proposed": "болотная трава",
+      "current": [
+        "болотная трава"
+      ]
+    },
+    {
+      "name": "purgative",
+      "proposed": "слабительное",
+      "current": [
+        "слабительное"
+      ]
+    },
+    {
+      "name": "mammals",
+      "proposed": "млекопитающие",
+      "current": [
+        "млекопитающие"
+      ]
+    },
+    {
+      "name": "drops",
+      "proposed": "капли",
+      "current": [
+        "передачи",
+        "капли"
+      ]
+    },
+    {
+      "name": "cramps",
+      "proposed": "спазмы",
+      "current": [
+        "спазмы"
+      ]
+    },
+    {
+      "name": "Fort save",
+      "proposed": "спасбросок Стойкости",
+      "current": [
+        "спасбросок Стойкости"
+      ]
+    },
+    {
+      "name": "nauseated",
+      "proposed": "тошнота",
+      "current": [
+        "тошнота"
+      ]
+    },
+    {
+      "name": "light drunkenness",
+      "proposed": "лёгкое опьянение",
+      "current": [
+        "лёгкое опьянение"
+      ]
+    },
+    {
+      "name": "parasites",
+      "proposed": "паразиты",
+      "current": [
+        "паразиты"
+      ]
+    },
+    {
+      "name": "food taints",
+      "proposed": "вредные примеси из пищи",
+      "current": [
+        "вредные примеси из пищи"
+      ]
+    },
+    {
+      "name": "injected poison",
+      "proposed": "введённый в тело яд",
+      "current": [
+        "введённый в тело яд"
+      ]
+    },
+    {
+      "name": "secondary effect",
+      "proposed": "вторичное действие",
+      "current": [
+        "вторичное действие"
+      ]
+    },
+    {
+      "name": "hot white flame",
+      "proposed": "жаркое белое пламя",
+      "current": [
+        "жаркое белое пламя"
+      ]
+    },
+    {
+      "name": "wood",
+      "proposed": "дерево",
+      "current": [
+        "роща",
+        "дерево"
+      ]
+    },
+    {
+      "name": "thaebra fire",
+      "proposed": "огонь тэйбры",
+      "current": [
+        "огонь тэйбры"
+      ]
+    },
+    {
+      "name": "1d4+2",
+      "proposed": "1к4+2",
+      "current": [
+        "1к4+2"
+      ]
+    },
+    {
+      "name": "quarter pound",
+      "proposed": "четверть фунта",
+      "current": [
+        "четверть фунта"
+      ]
+    },
+    {
+      "name": "2d4+4",
+      "proposed": "2к4+4",
+      "current": [
+        "2к4+4"
+      ]
+    },
+    {
+      "name": "ardrent",
+      "proposed": "ардрент",
+      "current": [
+        "ардрент"
+      ]
+    },
+    {
+      "name": "osbra",
+      "proposed": "озбра",
+      "current": [
+        "озбра"
+      ]
+    },
+    {
+      "name": "AR-drent",
+      "proposed": "АР-дрент",
+      "current": [
+        "АР-дрент"
+      ]
+    },
+    {
+      "name": "leap-bugs",
+      "proposed": "жуки-прыгуны",
+      "current": [
+        "жуки-прыгуны"
+      ]
+    },
+    {
+      "name": "handsacks",
+      "proposed": "ручные мешочки",
+      "current": [
+        "ручные мешочки"
+      ]
+    },
+    {
+      "name": "OZ-brah",
+      "proposed": "ОЗ-бра",
+      "current": [
+        "ОЗ-бра"
+      ]
+    },
+    {
+      "name": "tuber",
+      "proposed": "клубень",
+      "current": [
+        "клубень"
+      ]
+    },
+    {
+      "name": "tlardra",
+      "proposed": "тлардра",
+      "current": [
+        "тлардра"
+      ]
+    },
+    {
+      "name": "Tuh-LAR-druh",
+      "proposed": "та-ЛАР-дра",
+      "current": [
+        "та-ЛАР-дра"
+      ]
+    },
+    {
+      "name": "pigs",
+      "proposed": "свиньи",
+      "current": [
+        "свиньи"
+      ]
+    },
+    {
+      "name": "mauve dye",
+      "proposed": "бледно-лиловая краска",
+      "current": [
+        "бледно-лиловая краска"
+      ]
+    },
+    {
+      "name": "slide-top",
+      "proposed": "со сдвижной крышкой",
+      "current": [
+        "со сдвижной крышкой"
+      ]
+    },
+    {
+      "name": "Ardrent-Osbra Firebirth Alchemical",
+      "proposed": "Огнеродный алхимический состав из ардрента и озбры",
+      "current": [
+        "Огнеродный алхимический состав из ардрента и озбры"
+      ]
+    },
+    {
+      "name": "spices",
+      "proposed": "пряности",
+      "current": [
+        "пряности"
+      ]
+    },
+    {
+      "name": "spittle",
+      "proposed": "слюна",
+      "current": [
+        "слюна"
+      ]
+    },
+    {
+      "name": "ardrent mix",
+      "proposed": "смесь с ардрентом",
+      "current": [
+        "смесь с ардрентом"
+      ]
+    },
+    {
+      "name": "living creatures",
+      "proposed": "живые существа",
+      "current": [
+        "живые существа"
+      ]
+    },
+    {
+      "name": "2d4",
+      "proposed": "2к4",
+      "current": [
+        "2к4"
+      ]
+    },
+    {
+      "name": "braziers",
+      "proposed": "жаровни",
+      "current": [
+        "жаровни"
+      ]
+    },
+    {
+      "name": "jets of flames",
+      "proposed": "струи пламени",
+      "current": [
+        "струи пламени"
+      ]
+    },
+    {
+      "name": "Black Flame Symbols",
+      "proposed": "Знаки Чёрного Пламени",
+      "current": [
+        "Знаки Чёрного Пламени"
+      ]
+    },
+    {
+      "name": "symbols",
+      "proposed": "знаки",
+      "current": [
+        "знаки"
+      ]
+    },
+    {
+      "name": "ring of dots",
+      "proposed": "круг из точек",
+      "current": [
+        "круг из точек"
+      ]
+    },
+    {
+      "name": "doors",
+      "proposed": "двери",
+      "current": [
+        "двери"
+      ]
+    },
+    {
+      "name": "cobrascale ink",
+      "proposed": "чернила «Кобровая чешуя»",
+      "current": [
+        "чернила «Кобровая чешуя»"
+      ]
+    },
+    {
+      "name": "torch",
+      "proposed": "факел",
+      "current": [
+        "факел"
+      ]
+    },
+    {
+      "name": "cobra scales",
+      "proposed": "чешуя кобры",
+      "current": [
+        "чешуя кобры"
+      ]
+    },
+    {
+      "name": "Mysteries",
+      "proposed": "тайны Ордена",
+      "current": [
+        "Тайны",
+        "тайны Ордена"
+      ]
+    }
+  ]
+}

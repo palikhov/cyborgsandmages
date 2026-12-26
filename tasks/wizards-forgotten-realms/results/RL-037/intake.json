@@ -1,0 +1,28 @@
+{
+  "id": "RL-037",
+  "slug": "realmslore-the-realm-of-nimbral-part-8",
+  "hashes": {
+    "draft": "44ba651ccc98725b752ea6cdf57df8e7562424dfd5234d3e78268a29e6cdbbad",
+    "snapshot": "cf233c0a1f8e7b1e812d446817ef47e20cab0cd0f120860c072efd1b16233b5f",
+    "glossary": "df7148ae2dc60df951322ca41f0110e868ead9114ec08fe987eaf5d32f0ee4d2"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elders",
+      "proposed": "Старейшины",
+      "current": [
+        "старейшина"
+      ]
+    },
+    {
+      "name": "sorcerer",
+      "proposed": "чародей",
+      "current": [
+        "Чародей"
+      ]
+    }
+  ]
+}

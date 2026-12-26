@@ -1,0 +1,28 @@
+{
+  "id": "RL-050",
+  "slug": "realmslore-melvos-hammerstars-part-8",
+  "hashes": {
+    "draft": "8dd869749722dc18a1dc978e8f866716c5dabc6c94da1fd0fe7735e8c54750ef",
+    "snapshot": "27f2a31e6d57935c7f62b3c90a3c8c03ee79102133ecef0911d1ed65df576f58",
+    "glossary": "3ddc7e8804fd716a6e5197194fca0ef3aadd56b1bcdb08ba5e9ad77c60045fe5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "forgery",
+      "proposed": "подделка",
+      "current": [
+        "Подделка"
+      ]
+    },
+    {
+      "name": "shoes",
+      "proposed": "башмаки",
+      "current": [
+        "подкова"
+      ]
+    }
+  ]
+}

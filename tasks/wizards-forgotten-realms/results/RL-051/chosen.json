@@ -1,0 +1,261 @@
+{
+  "changes": [
+    [
+      "| Chosen of Mystra | Избранный Мистры | титул Келбена |",
+      "| Chosen of Mystra | Избранный Мистры | титул избранных богиней, в том числе Келбена и Эльминстера |"
+    ],
+    [
+      "| Chosen | Избранный | Келбен или Лаэраль |",
+      "| Chosen | Избранный | краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера |"
+    ]
+  ],
+  "references": {
+    "PG-030": {
+      "source": "b7a5ced9e2816747f29f7b1140c476014812b349c4afb712c04948b43b9f892e",
+      "article": "86b83e3421e1b30d70fd85333a43c6f14f3821a202470914304bedab2a3a3868",
+      "picked": 581,
+      "related": 605,
+      "chosen": [
+        {
+          "original": "Chosen of Mystra",
+          "translation": "Избранный Мистры",
+          "context": "титул избранных богиней, в том числе Келбена и Эльминстера",
+          "notes": "Гринвуд, м., Избранного · PG-030, BK-023, RL-026, RL-051",
+          "occurrences": [
+            {
+              "line": 4,
+              "column": 358,
+              "match": "Chosen of Mystra",
+              "excerpt": "…r group, though they share many of the same goals. Led by the iconoclastic Chosen of Mystra, former Master Harper, ex-Lord of Waterdeep, and incredibly powerful and k…"
+            },
+            {
+              "line": 40,
+              "column": 270,
+              "match": "Chosen of Mystra",
+              "excerpt": "…le halfling Rog 6) had his family fortune saved by the Blackstaff when the Chosen of Mystra revealed a Zhent plot to take over the family's shipping business (among m…"
+            }
+          ]
+        },
+        {
+          "original": "Chosen",
+          "translation": "Избранный",
+          "context": "краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера",
+          "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028, RL-051",
+          "occurrences": [
+            {
+              "line": 4,
+              "column": 358,
+              "match": "Chosen",
+              "excerpt": "…r group, though they share many of the same goals. Led by the iconoclastic Chosen of Mystra, former Master Harper, ex-Lord of Waterdeep, and incredibly powe…"
+            },
+            {
+              "line": 6,
+              "column": 430,
+              "match": "Chosen",
+              "excerpt": "…he promptly resigned his position in the group, as did his wife and fellow Chosen, Laeral Silverhand.</p>"
+            },
+            {
+              "line": 40,
+              "column": 270,
+              "match": "Chosen",
+              "excerpt": "…le halfling Rog 6) had his family fortune saved by the Blackstaff when the Chosen of Mystra revealed a Zhent plot to take over the family's shipping busines…"
+            },
+            {
+              "line": 73,
+              "column": 90,
+              "match": "chosen",
+              "excerpt": "…ty of Moonstars \"missions\" are nothing more than reconnaissance of targets chosen by the Blackstaff or Laeral. Agents surreptitiously observe their targets…"
+            }
+          ]
+        }
+      ],
+      "context": [
+        "» Арунсун, ниспровергатель устоев, Избранный Мистры, в прошлом мастер Арфистов и од",
+        "его жена Лаэраль Сильверхэнд, тоже Избранная.",
+        "рик разрушил Зентильскую твердыню, Избранный Мистры раскрыл заговор зентов. Те соби"
+      ],
+      "original": [
+        "ame goals. Led by the iconoclastic Chosen of Mystra, former Master Harper, ex-Lord",
+        " group, as did his wife and fellow Chosen, Laeral Silverhand. These events caused ",
+        "e saved by the Blackstaff when the Chosen of Mystra revealed a Zhent plot to take "
+      ]
+    },
+    "BK-023": {
+      "source": "e9f9785b4a97ef1b508258b0538208c245396e970b375b64348a1fab76c8a9c7",
+      "article": "37e9577ed77bd6951235965ab4a1d0226b2dc0cfb6bccdae728ff06ef794950f",
+      "picked": 303,
+      "related": 299,
+      "chosen": [
+        {
+          "original": "Chosen of Mystra",
+          "translation": "Избранный Мистры",
+          "context": "титул избранных богиней, в том числе Келбена и Эльминстера",
+          "notes": "Гринвуд, м., Избранного · PG-030, BK-023, RL-026, RL-051",
+          "occurrences": [
+            {
+              "line": 27,
+              "column": 627,
+              "match": "Chosen of Mystra",
+              "excerpt": "…utside the border of the wards. Flyndara, as the creator of the wards, and Chosen of Mystra and other accomplished masters of Weave manipulation are exceptions). Note…"
+            }
+          ]
+        },
+        {
+          "original": "Chosen",
+          "translation": "Избранный",
+          "context": "краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера",
+          "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028, RL-051",
+          "occurrences": [
+            {
+              "line": 27,
+              "column": 627,
+              "match": "Chosen",
+              "excerpt": "…utside the border of the wards. Flyndara, as the creator of the wards, and Chosen of Mystra and other accomplished masters of Weave manipulation are excepti…"
+            }
+          ]
+        }
+      ],
+      "context": [
+        "ма Флиндара как создательница чар, Избранные Мистры и другие искусные мастера обращ"
+      ],
+      "original": [
+        ", as the creator of the wards, and Chosen of Mystra and other accomplished masters"
+      ]
+    },
+    "RL-022": {
+      "source": "4076242699c1e42099bd9be2ab43088825cac32bee6cb123f64de7c2a363cac1",
+      "article": "d32832094ee05a7b04feb0df525a56222d3fba0c0fe67495a9c7545544646ab1",
+      "picked": 127,
+      "related": 123,
+      "chosen": [
+        {
+          "original": "Chosen",
+          "translation": "Избранный",
+          "context": "краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера",
+          "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028, RL-051",
+          "occurrences": [
+            {
+              "line": 7,
+              "column": 32,
+              "match": "Chosen",
+              "excerpt": "<p align=\"LEFT\">Were she not a Chosen, her mind afire with Mystra's power and armored with her obligations to th…"
+            }
+          ]
+        }
+      ],
+      "context": [
+        "Не будь Алустриэль Избранной, она открыла бы возлюбленным все свои "
+      ],
+      "original": [
+        "re to remain close. Were she not a Chosen, her mind afire with Mystra's power and "
+      ]
+    },
+    "RL-026": {
+      "source": "faafaefa84e531c995284485ff869b5088c1c0eb187f9cc8da773a7d26dfebf3",
+      "article": "0be0ad054b202726bfc567e8889360ba355526d1a19ef8fb4041564ba60697ad",
+      "picked": 155,
+      "related": 142,
+      "chosen": [
+        {
+          "original": "Chosen of Mystra",
+          "translation": "Избранный Мистры",
+          "context": "титул избранных богиней, в том числе Келбена и Эльминстера",
+          "notes": "Гринвуд, м., Избранного · PG-030, BK-023, RL-026, RL-051",
+          "occurrences": [
+            {
+              "line": 8,
+              "column": 200,
+              "match": "Chosen of Mystra",
+              "excerpt": "…oings of Storm Silverhand. Many spy on her from time to time, but like all Chosen of Mystra, the Bard of Shadowdale is protected against persistent spying by the magi…"
+            },
+            {
+              "line": 13,
+              "column": 33,
+              "match": "Chosen of Mystra",
+              "excerpt": "<p align=\"left\">Like all of the Chosen of Mystra, Storm need not sleep if important needs press; she can call on the Weave…"
+            }
+          ]
+        },
+        {
+          "original": "Chosen",
+          "translation": "Избранный",
+          "context": "краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера",
+          "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028, RL-051",
+          "occurrences": [
+            {
+              "line": 8,
+              "column": 200,
+              "match": "Chosen",
+              "excerpt": "…oings of Storm Silverhand. Many spy on her from time to time, but like all Chosen of Mystra, the Bard of Shadowdale is protected against persistent spying b…"
+            },
+            {
+              "line": 10,
+              "column": 526,
+              "match": "Chosen",
+              "excerpt": "…einforcements aid her almost immediately. (Magical attempts to contact any Chosen are also monitored by servants of Mystra, who do so almost entirely to dis…"
+            },
+            {
+              "line": 10,
+              "column": 708,
+              "match": "Chosen",
+              "excerpt": "…or important omissions, and they report these immediately to the contacted Chosen. Elminster, the Simbul, and Qilué are among the Chosen who dislike such \"m…"
+            },
+            {
+              "line": 10,
+              "column": 763,
+              "match": "Chosen",
+              "excerpt": "…ly to the contacted Chosen. Elminster, the Simbul, and Qilué are among the Chosen who dislike such \"meddling,\" whereas Storm, Dove, Alustriel, and Laeral al…"
+            },
+            {
+              "line": 13,
+              "column": 33,
+              "match": "Chosen",
+              "excerpt": "<p align=\"left\">Like all of the Chosen of Mystra, Storm need not sleep if important needs press; she can call on…"
+            }
+          ]
+        }
+      ],
+      "context": [
+        " Барда Тенистой Долины, как и всех Избранных Мистры, оберегают с помощью магии тарс",
+        " попытками связаться с кем-либо из Избранных при помощи магии. Делают они это почти",
+        "метят, они тут же сообщают тому из Избранных, к кому обратились. Среди Избранных, к",
+        "Как и все Избранные Мистры, Шторм может обходиться без сна"
+      ],
+      "original": [
+        "er from time to time, but like all Chosen of Mystra, the Bard of Shadowdale is pro",
+        ". (Magical attempts to contact any Chosen are also monitored by servants of Mystra",
+        "these immediately to the contacted Chosen. Elminster, the Simbul, and Qilué are am",
+        "ong the Chosen who dislike such \"meddling,\" whereas Sto",
+        "ence those who do. Like all of the Chosen of Mystra, Storm need not sleep if impor"
+      ]
+    },
+    "RL-028": {
+      "source": "266ae9481f548ef4edd64f90e83a0d4a17d35606648c35ce4ba2e63e59b5f725",
+      "article": "04de62d9d8bd52873a2a11f97f9fe686f32f6186c31c982b4eba7e64ee314c5a",
+      "picked": 182,
+      "related": 160,
+      "chosen": [
+        {
+          "original": "Chosen",
+          "translation": "Избранный",
+          "context": "краткая форма титула Избранных Мистры, в том числе Келбена, Лаэраль, Алустриэль, Шторм и Эльминстера",
+          "notes": "Гринвуд, м. или ж., Избранная · PG-030, BK-023, RL-022, RL-026, RL-028, RL-051",
+          "occurrences": [
+            {
+              "line": 4,
+              "column": 37,
+              "match": "Chosen",
+              "excerpt": "<p align=\"left\">Storm's status as a Chosen, one of the Seven Sisters, and position among Harpers as a much-loved seni…"
+            }
+          ]
+        }
+      ],
+      "context": [
+        "Шторм — Избранная, одна из Семи Сестёр. Среди Арфистов о"
+      ],
+      "original": [
+        "y Ed Greenwood Storm's status as a Chosen, one of the Seven Sisters, and position "
+      ]
+    }
+  }
+}

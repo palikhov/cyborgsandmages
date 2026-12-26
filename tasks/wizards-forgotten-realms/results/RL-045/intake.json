@@ -1,0 +1,28 @@
+{
+  "id": "RL-045",
+  "slug": "realmslore-melvos-hammerstars-part-3",
+  "hashes": {
+    "draft": "463057034df5726f21c51d55a5f2757198ceb9c242c7503dc07544959efe7533",
+    "snapshot": "c8a6863289c0e5f50233fa92be7463015e869d1d975d7c00f08888a05cbf85ae",
+    "glossary": "31caf9875f92ea94e377959334fff81c67ecbb054786c05daf92762aeaec35a5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "trade rivals",
+      "proposed": "конкуренты",
+      "current": [
+        "соперники по торговле"
+      ]
+    },
+    {
+      "name": "Windhowl",
+      "proposed": "Вой Ветра",
+      "current": [
+        "Вой Ветра"
+      ]
+    }
+  ]
+}

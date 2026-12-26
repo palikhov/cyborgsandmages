@@ -1,0 +1,71 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Trusting in Lore 1.html",
+      "title": "Realmslore: Trusting in Lore, Part One",
+      "printId": "dnd/rl/20050608a",
+      "sha256": "8fc98f2d826fcf7cb64f83b376c23b59518fc815b09fbf7944784363f0b51e89",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Trusting in Lore, Part One By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050608a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050608a&dcmp=ILC-RSSDND&pf=true",
+      "date": "2005-06-08",
+      "by": "Ed Greenwood",
+      "first": "The Legend of Tharnwood",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a\">Trusting in Lore, Part One</a> (2005-06-08)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a\">Trusting in Lore, Part One</a> (2005-06-08)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-051",
+      "characterNames": {},
+      "title": "Realmslore: Trusting in Lore, Part One",
+      "x": "dnd/rl/20050608a",
+      "date": "2005-06-08",
+      "heading": "Trusting in Lore, Part One By Ed Greenwood",
+      "start": "The Legend of Tharnwood Centuries ago, some bards and sages learn",
+      "beforeBio": "Read more about Tharnwood next week.."
+    },
+    {
+      "id": "RL-052",
+      "characterNames": {},
+      "title": "Realmslore: Trusting in Lore, Part Two",
+      "x": "dnd/rl/20050615a",
+      "date": "2005-06-15",
+      "heading": "Trusting in Lore, Part Two By Ed Greenwood",
+      "start": "Revealing the Truth Laeral of Waterdeep recently visited Candleke",
+      "beforeBio": "sip has built into the fanciful Tharnwood lore of today. The diligent monk of Candlekeep warns that much trusted lore of Faerûn may contain as many distortions."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20050608a",
+    "realmslore-trusting-in-lore-part-1",
+    "Realmslore: Trusting in Lore, Part One",
+    "Trusting in Lore, Part One",
+    "Realmslore Trusting in Lore, Part One By Ed Greenwood",
+    "The Legend of Tharnwood",
+    "Read more about Tharnwood next week..",
+    "Предания Королевств. Можно ли верить преданиям? Часть 1"
+  ],
+  "hits": [],
+  "snapshot": "f13cee637f7e537b1b6c611db7516fa6b3a3f2a66ff04ff6810a2bb04d67724c",
+  "draft": "422be89d23dc2367facdf2f41a1a62a850bc2c1e4786f7c9873b0417501b5bb4",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 17,
+    "b": 4,
+    "i": 2,
+    "img": 1
+  },
+  "articleBlocks": 17
+}

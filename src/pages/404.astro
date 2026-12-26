@@ -1,5 +1,6 @@
 ---
 import SingleLayout from "~layouts/SingleLayout.astro";
+import logo from "../../public/images/decoration/logo-small.webp?url";
 ---
 
 <SingleLayout
@@ -7,15 +8,19 @@ import SingleLayout from "~layouts/SingleLayout.astro";
 	description="404 - Страница не найдена">
 	<div class="prose prose-xl mx-auto flex flex-col justify-center py-10 text-center">
 		<img
-			src="/images/decoration/logo.png"
-			class="mx-auto h-auto w-32"
+			src={logo}
+			alt=""
+			width="128"
+			height="118"
+			class="mx-auto h-[118px] w-32 object-cover"
 		/>
 		<h1 class="!my-0">404</h1>
 
-		<p>Страница не найдена. Возможно она была перемещена.</p>
+		<p>Страница не найдена. Возможно, она была перемещена.</p>
 		<p>
-			Попробуйте посмотреть на наших архивных сайтах - https://cyborgsandmages.wordpress.com/ или
-			https://archivecyborgsandmages.wordpress.com/
+			Попробуйте <a href="/search/">поиск по сайту</a> или загляните в архивы
+			<a href="https://cyborgsandmages.wordpress.com/">Киборгов и Чародеев</a> и
+			<a href="https://archivecyborgsandmages.wordpress.com/">старых публикаций</a>.
 		</p>
 	</div>
 </SingleLayout>

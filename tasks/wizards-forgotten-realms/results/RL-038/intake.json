@@ -1,0 +1,49 @@
+{
+  "id": "RL-038",
+  "slug": "realmslore-the-chalice-of-serpents-part-1",
+  "hashes": {
+    "draft": "7cad79e298e04639d239a6315db70c2ed3bc8c9b1876f9339d27e54e10253b8e",
+    "snapshot": "e486f9b9339a89fe9c400c13513c0fd3e6da29752ec4475421c219d85c94a43c",
+    "glossary": "db95725c3ce9b25b1ed616314e76edc7c6d8372ed3f989dab0f3661729da2604"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "deity",
+      "proposed": "божество",
+      "current": [
+        "божество"
+      ]
+    },
+    {
+      "name": "divine power",
+      "proposed": "божественная сила",
+      "current": [
+        "божественная сила"
+      ]
+    },
+    {
+      "name": "chair",
+      "proposed": "стул",
+      "current": [
+        "кресло"
+      ]
+    },
+    {
+      "name": "prayer",
+      "proposed": "молитва",
+      "current": [
+        "молитва"
+      ]
+    },
+    {
+      "name": "snake",
+      "proposed": "змея",
+      "current": [
+        "Змея"
+      ]
+    }
+  ]
+}

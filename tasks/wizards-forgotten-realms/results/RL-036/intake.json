@@ -1,0 +1,22 @@
+{
+  "id": "RL-036",
+  "slug": "realmslore-the-realm-of-nimbral-part-7",
+  "hashes": {
+    "draft": "8fd0b783ce1902b97f846da99ef986cc7ea5ad94c9d2963660f014950ae5106a",
+    "snapshot": "ebc9a7b91dbb4fac6b04d4e30cd23317c87967026b3d3ea7f49ad2f140a1f0c0",
+    "glossary": "a42fb193ac9e8b5b2278abe6b81cfaf27d20679f453e14dc90d51e112f40a8ce"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Knight",
+      "proposed": "Рыцарь",
+      "current": [
+        "рыцарь",
+        "Рыцарь"
+      ]
+    }
+  ]
+}

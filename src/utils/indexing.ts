@@ -22,6 +22,7 @@ const redirectPaths = new Set(Object.keys(legacyTags).map(tag => "/tags/" + enco
 
 export function isIndexablePath(pathname: string) {
 	const path = pathname.replace(/\/$/, "");
+	if (path === "/404" || path === "/404.html") return false;
 	if (path === "/search" || path === "/seven-hexes" || redirectPaths.has(path)) return false;
 	return !path.startsWith("/posts/") || !isPlaceholder(path.slice("/posts/".length));
 }

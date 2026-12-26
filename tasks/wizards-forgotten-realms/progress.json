@@ -18955,7 +18955,7 @@
   },
   "RL-035": {
     "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 6.html",
@@ -18967,10 +18967,14 @@
       }
     ],
     "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035\\article-78ccd633b7111033b5cd9d05c03641676d13c1b7826fc5ad3fb9f7ada9599311.json",
-    "step": "fidelity",
-    "next": "Сверить текст и передать независимому редактору",
+    "step": "check",
     "checks": {
-      "select": true
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "parts": [
       {
@@ -19003,6 +19007,1037 @@
     "glossary": "The Realm of Nimbral, Part Six, Of Heralds and of the Nimbrese Character, tabards, triangular tabards, white piping, high boots, belt, Leira's holy symbol, winged shield, Sign of the Realm, white three-pointed star, human left hand, stationary Heralds, forest cottages, names of office, heraldic offices, Fyrefelen, Ormen, Ohndivur, Tethmor, Ramrath, Curstallyon, Durlance, Nimsur, Mhanrued, Esdul, Lyaparce, Bromtor, Skannajh, Rauthaven, Hoathal, Sombor, Statharn, Nimith, Ultaunt, Vindal, Taerash, Suthhaven, Thuldroun, Arevar, wanderers, Maunthar, Vorlmaer, Culree, Honthallow, Voyagers, human skulls, To Be Nimbrese, and How Things Got This Way, Church of Leira, the Deceiver, Priests of the Deceiver, spell-workshops, enclave, Selpir, fortress towers, Loss of Leira, fishing, forestry, dream deceptions, hallucinatory drugs, Master Dreamweavers, the Fall, trompe l'oeil, cloaks, A life lost in dreams is a life wasted, Time spent deceiving could better be spent achieving",
     "termUsage": "106 значений, первые употребления и решения в отчёте.",
     "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-6.mdx",
-    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035\\publication.json"
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-035\\publication.json",
+    "fidelity": "Проверены крой и чары накидки, направление лучей под 45 градусов, левая рука справа и звёздочки. Поимённо сверены 12 должностей с портами и четыре странствующих Герольда, автор сомневается в точном числе. Сохранены девять дней отдыха, дома, имена на службе, предполагаемое происхождение прозвищ. Сопоставлены участники распри, заточение в Селпире, подмена супругов, роли обманщиков, перемена нравов, стороны плаща и поговорки.",
+    "independent": "[Отчёт независимого редактора](independent.md) проверен через [повторный intake](intake.json). Приняты оба предложения. В № 8 устранён повтор «держали», уточнена длительность подчинения, в № 10 упрощена связь между выдумкой, рассказами и обманом зрения.",
+    "proofreading": "Перечитаны описание, названия, оговорки, перечень по старшинству, заголовки и биография. В поговорках сохранены повтор и рифма, в рассказе о прошлом различены нимбраны и нимбральцы, в описании плащей оставлен термин trompe l'oeil.",
+    "recheck": "[14 блоков, порядок 28 имён](numbers.json), [106 пар](glossary-cross.json), 66 новых. Подборки 107 и 87/38/30, затем 171 и 156/38/30. [Правки](editorial-diff.json) сверены в контексте падения церкви и новой жизни островитян. Второй редактор подтвердил обе правки в итоговом MDX по SHA-256, новые подборки и 106 пар без замечаний.",
+    "sourceReview": "Проверены handoff, [снимок и локальный HTML](parts.json) Nijineko. Эд Гринвуд, часть 6, x=dnd/rl/20041027a в печатной ссылке, 27 октября 2004 года по шапке и ES-reference. Сопоставлены [восемь частей](nimbral.json), оба реестра, slug, заглавия, адреса и фрагменты. Дублей нет. Анонс части 5 соответствует обеим темам шестой. В части 8 упомянуты тюрьма в Селпире и корабли Путешественников.",
+    "formatReview": "Шапка, два раздела из таблицы 590, перечень в авторском порядке, две поговорки, анонс и биография. Курсив предмета и французского термина сохранён. Нет ссылок и приложений.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Реестр пополнился одной записью о шестой части, адреса и автор верны. Сторонних правок нет."
+  },
+  "RL-036": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-036",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 7.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Seven",
+        "printId": "dnd/rl/20041110a",
+        "sha256": "bf3cf87336627a4eed334ddb0e0c097915742c6c3a46486582a6be27f18ca234",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-036\\article-def6c1cff5394e6dc677e761b513ff6aeea76dc9722ce89793d86d8d5f501e16.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 7.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Seven",
+        "printId": "dnd/rl/20041110a",
+        "sha256": "bf3cf87336627a4eed334ddb0e0c097915742c6c3a46486582a6be27f18ca234",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Realm of Nimbral, Part Seven The Knightse Character By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20041110a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20041110a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20041110a&pf=true",
+        "date": "2004-11-10",
+        "by": "Ed Greenwood",
+        "first": "The Knights of Nimbral patrol the skies and coastal waters of the realm in patrols of 3-6 pegas",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041110a\">The Realm of Nimbral, Part Seven</a> (2004-11-10)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041110a\">Realmslore: The Realm of Nimbral, Part Seven</a> (2004-11-10)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041110a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 7",
+    "glossary": "The Realm of Nimbral, Part Seven, The Knightse Character, pegasi riders, novices, shifts, sunsigh, maerntop, maerntop moot, full muster, weapons, horns, general cry, alarm-horn, rally-call, ranks, Commander, Knight, Novice, first among equals, practice suits, Knights of the Flying Hunt, battle-steels, +1 glass full plate, Note to DM, full Knighthood, Storm Armor, awakened magic, invulnerable, +2 invulnerable glass full plate, magic armor augmentations, fortification, moderate, ironguard, greater, ironguard, lesser, reflecting, shield of arrow deflection, water walking, senior Knights, mass teleport, hurl clubs, heavy lances, critical damage",
+    "termUsage": "107 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-7.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-036\\publication.json",
+    "fidelity": "Сверены 3–6 всадников, один или два новичка, три смены, раз в семь дней от 2 до 40 Рыцарей по HTML, всего чуть больше 75 предположительно. Два сигнала и три звания. У доспехов +1 и +2 сверены части, постоянное падение пёрышком, неуязвимость, сопротивление электричеству 10, цены 5 050 и 47 050 зм. Проверены девять улучшений, число применений, уровень, пять образов и сопротивление 13, перенос Охоты, палицы 1к10 и 1к8 на цепи со штрафом −2 без критического урона, семь палочек, обе обязанности кодекса.",
+    "independent": "[Редактор](independent.md) сверил [принятый черновик](intake.json). В № 5–6 уточнена рекомендуемая доступность предметов вместо выдачи, в № 9 изменён порядок слов с сохранением предположительности, в № 10 добавлено heavy lances. Учтено замечание о звании Knight.",
+    "proofreading": "Отдельно вычитаны расписание, сигналы, звания, правила, примечания Мастеру, перечень, анонс и биография. Разведены Рыцарь как член Охоты и среднее звание. Сверены малая и высшая железная защита, свойство щита и характеристика сопротивления заклинаниям.",
+    "recheck": "[14 блоков, числа, девять улучшений и семь заклинаний по порядку](numbers.json), [107 пар](glossary-cross.json), 41 новая. Подборки 154 и 132/69/54, затем 195 и 184/69/54. [Все правки](editorial-diff.json) сопоставлены с окружением. Редактор подтвердил по SHA-256 новый текст, обе подборки и 107 пар без замечаний.",
+    "sourceReview": "Проверены handoff, [снимок и локальный HTML](parts.json) Nijineko. Эд Гринвуд, часть 7, x=dnd/rl/20041110a в печатной ссылке, 10 ноября 2004 года по шапке и ES-reference. Сопоставлены [восемь частей](nimbral.json), оба реестра, slug, заглавия, адреса и фрагменты. Дублей нет. Опечатка The Knightse Character сохранена в снимке и ключе. По контексту и анонсу части 6 переведено «О характере Рыцарей». Рубрика из title и строки над заглавием включена до перевода.",
+    "formatReview": "Все абзацы из таблицы 590 с шапкой, двумя примечаниями Мастеру, анонсом и биографией. Восемь br в одном абзаце превращены в нумерованный список из девяти пунктов. Сохранены курсив и исходные механики. Нет авторских ссылок и вложений.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). В реестре сверены название, автор и адреса седьмой части. Обратных замен нет."
+  },
+  "RL-037": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-037",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 8.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Eight",
+        "printId": "dnd/rl/20041124a",
+        "sha256": "56df49d95e318cae958b6037d2e690545b06440af6cbd21171a8ea49f17f4e98",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-037\\article-92c043d01561d4d6923db26b1e2c19f989f98883512a45c934e7d8a9b82669c7.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Realm of Nimbral 8.html",
+        "title": "Realmslore: The Realm of Nimbral, Part Eight",
+        "printId": "dnd/rl/20041124a",
+        "sha256": "56df49d95e318cae958b6037d2e690545b06440af6cbd21171a8ea49f17f4e98",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Realm of Nimbral, Part Eight The Nimbral Lords By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20041124a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20041124a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20041124a&pf=true",
+        "date": "2004-11-24",
+        "by": "Ed Greenwood",
+        "first": "The Nimbral Lords rule Sea Haven, and they speak and act through their Heralds and Knights whil",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041124a\">The Realm of Nimbral, Part Eight</a> (2004-11-24)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041124a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Островное государство Нимбрал, часть 8",
+    "glossary": "The Realm of Nimbral, Part Eight, The Nimbral Lords, prison, arcane arts, magical research, Elders, Ardanthe, archmage, Skouloun, Mardamaun, Yusendre, sorcerer, Belaurant, ring of blinking, bracer of blinking, bloodstained bandage, battle items, staff of fiery power, staff of mighty force, leggings, staff of rapid barrage, tattoos, wicker baskets, staff of cosmos, scrying from afar, active spells, intruder, refuge, Lords of Nimbral, mainland beings, consensus, voting, vote, hermits, Starshot, portal-trap, ruins, stone towers, living spaces, pantries, storage rooms, labyrinth, Voyager",
+    "termUsage": "97 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-realm-of-nimbral-part-8.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-037\\publication.json",
+    "fidelity": "В Селпире 26 архимагов и 16 учеников, пять Старейшин. Проверены последовательность характеристик, произношение имени Юсейндры, 11 значений уровней, маскировка и действие предметов, три назначения заклинаний, два основания для личного вмешательства. Ученики получают один голос на всех при единогласии, Старейшины по два, прочие Лорды по одному. Сверены оба способа переброски, защитные чары, корабли, лабиринт Звёздного Выстрела и дикая магия.",
+    "independent": "[Независимая проверка](independent.md) по [тем же файлам](intake.json) не выявила ошибок текста. Учтено предложение редактора о разных значениях archmage в № 3 и 4.",
+    "proofreading": "Перечитаны шапка, описание, портреты Старейшин, правила совещаний, отношение к чужакам, строения, подвалы и биография. Старейшины отделены от старейшин городских советов, чародейка согласована с полом Юсейндры, отдельно отмечены престиж-класс архимага и тайная магия.",
+    "recheck": "[14 блоков и пять наборов параметров](numbers.json), [97 пар](glossary-cross.json), 43 новых. Подборки 115 и 98/67/63, затем 157 и 155/67/63. [В MDX изменена только дата](editorial-diff.json). Редактор сверил контрольные суммы, дату, уточнения arcane arts, archmage и sorcerer, обе подборки и 97 пар. По замечанию редактора в отчёте исправлена унаследованная от другого примера помета. В № 3 полная форма Red Wizards of Thay, сверена по снимку, тег не назначен.",
+    "sourceReview": "Проверены handoff, [снимок и локальный HTML](parts.json) Nijineko. Эд Гринвуд, часть 8, x=dnd/rl/20041124a в печатной ссылке, 24 ноября 2004 года по шапке и ES-reference. Сопоставлены [восемь частей](nimbral.json), оба реестра, slug, заглавия, адреса и фрагменты. Дублей нет. В шапке рубрика отдельно от заглавия. Анонс в RL-036 называет часть последней, 8 декабря начинается другой цикл. Упоминания Скулуна и Юсейндры в двух хронологиях проекта даны только по-английски.",
+    "formatReview": "Шапка, 11 абзацев из таблицы 590 и биография. Строка с разделителем исключена. Нет анонса следующего выпуска, ссылок внутри текста и приложений. Авторское выделение названий и курсив английских форм проверены.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверены английское и русское названия, адреса и автор части 8 в реестре. Ссылок на неготовые материалы нет."
+  },
+  "RL-038": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-038",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Chalice of Serpents 1.html",
+        "title": "Realmslore: The Chalice of Serpents, Part One",
+        "printId": "dnd/rl/20041208a",
+        "sha256": "f8544cdc5ba1d2188f2bcd8078edd022537768b16913fe77aa2d5ac18936ff82",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-038\\article-e73130af3cf213d89a686cca3aefe51f0ad2029dac11bca246a6686f5bbc97ad.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Chalice of Serpents 1.html",
+        "title": "Realmslore: The Chalice of Serpents, Part One",
+        "printId": "dnd/rl/20041208a",
+        "sha256": "f8544cdc5ba1d2188f2bcd8078edd022537768b16913fe77aa2d5ac18936ff82",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Chalice of Serpents, Part One By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20041208a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20041208a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20041208a&pf=true",
+        "date": "2004-12-08",
+        "by": "Ed Greenwood",
+        "first": "For years, tavern-talk in the Western Heartlands of the Realms settled on the subject of an anc",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041208a\">The Chalice of Serpents, Part One</a> (2004-12-08)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041208a\">Realmslore: The Chalice of Serpents, Part One</a> (2004-12-08)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041208a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Чаша Змей, часть 1",
+    "glossary": "The Chalice of Serpents, Part One, Chalice of Serpents, God of Gold, holy chalice, chalice, clerics of Waukeen, deity, divine power, wilderlands, bows, coppers, pleasure-ladies, small-traders, Darvith, Taleene, Raldemarr, Darvith Raldemarr, Taleene Raldemarr, sundries, metal bowls, mirrors, buckles, Guardians of the Chalice of Serpents, magic cup, divine advice, gold box, chair, Darvis, prayer, Divine One, anoint, two-handled metal cup, bowl, metal dome, alehouses, lamp, oil-lamp, reflector, domed lid, lid, slot, offering, holy images, snake",
+    "termUsage": "84 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-chalice-of-serpents-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-038\\publication.json",
+    "fidelity": "Сопоставлены слухи, осторожность при клериках Вокин, четыре города и попутчики караванов, товары и наценка, два условия опасности, ларец и стул, молитва и реакция на малейшее внимание. В речи Дарвита сверены относительный возраст чаши и божества, забытое имя, помазание, ядовитость и обязанность предлагать услуги. Проверены размеры, освещение, крышка, медь или серебро вместо золота, мысленные образы, змея и ирония в финале.",
+    "independent": "[Редактор](independent.md) проверил [переданные версии](intake.json). Оба предложения приняты. В № 6 убран повтор, сохранены свойства всех товаров. В № 9 слова Дарвита о себе выделены парными тире, помазаны оба Хранителя.",
+    "proofreading": "Перечитаны шапка, рассказ, высокий слог Дарвита, финал, анонс и биография. Единственное Darvis признано опечаткой по трём Darvith в этом же абзаце и семи в продолжении. В рассказе Дарвит, в словаре оба варианта. Молитва, божество, божественная сила, стул и змея разграничены с игровыми терминами и условными обозначениями.",
+    "recheck": "[19 блоков и варианты имён обеих частей](numbers.json), [84 пары](glossary-cross.json), 44 новых. Подборки 107 и 82/38/37, затем 151 и 134/38/37. [Обе правки](editorial-diff.json) проверены в контексте торговли и торжественной речи. Редактор сверил результат по SHA-256, обе подборки, правки и все 84 пары без замечаний.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) в UTF-8. В части 1 Эд Гринвуд, x=dnd/rl/20041208a в печатной ссылке, 8 декабря 2004 по шапке и ES-reference. Сверены обе части, анонс, начало продолжения от 19 января 2005, реестры и поиск по URL, slug, заголовкам и фрагментам. Дублей нет.",
+    "formatReview": "Подзаголовка нет. Из таблицы 590 взяты рассказ с репликами, анонс и биография. Сохранён курсив двух глагольных акцентов, анонса и английской формы класса. Внутри рассказа ссылок и файлов нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверены оба адреса в записи части 1. Другие статьи не затронуты."
+  },
+  "RL-039": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-039",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Chalice of Serpents 2.html",
+        "title": "Realmslore: The Chalice of Serpents, Part Two",
+        "printId": "dnd/rl/20050119a",
+        "sha256": "f40a789574c8228919cfb93fea0f256ff80b790830b82669ddad3e4c247616b2",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-039\\article-b6a9af0a7100b7a28c0f9b80f5534eab5f60fae01932d6a015615993369b8043.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Chalice of Serpents 2.html",
+        "title": "Realmslore: The Chalice of Serpents, Part Two",
+        "printId": "dnd/rl/20050119a",
+        "sha256": "f40a789574c8228919cfb93fea0f256ff80b790830b82669ddad3e4c247616b2",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Chalice of Serpents, Part Two By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050119a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050119a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050119a&pf=true",
+        "date": "2005-01-19",
+        "by": "Ed Greenwood",
+        "first": "After warning patrons of the tavern that a snake will magically appear among them, Darvith Rald",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050119a\">The Chalice of Serpents, Part Two</a> (2005-01-19)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050119a\">The Chalice of Serpents, Part Two</a> (2005-01-19)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050119a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Чаша Змей, часть 2",
+    "glossary": "The Chalice of Serpents, Part Two, patrons, questioner, investment, deed, Raldemarrs, Holy Serpent, Reply of the God, poisonous, Anointed, holy cup, festival charlatan, Holy Reply, fanged snake, the Serpent, caravan escort, rooms, upper chamber, sap, larger chamber, collapsible floor, studs, trained snake, venom, immunity, immunity to its venom, regional lore, lost and buried treasure tales, Waterdhavian noble, Black Mysteries, Order of the Black Flame, Black Flame, Order, Order members",
+    "termUsage": "73 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-chalice-of-serpents-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-039\\publication.json",
+    "fidelity": "Проверено ограничение в один вопрос за ночь на человека, тема решения, оба способа обращения и ответа, роль каждого Помазанника, условия безопасности, поведение хозяев и зрителей, круг вокруг крышки и очерёдность действий после укуса. Сверены расходы семьи, оба отделения крышки, любые две кнопки, невосприимчивость ещё к двум видам яда, предания и выдуманные ответы. Сохранены происхождение чаши, двадцать лет молвы, жена и старшая дочь.",
+    "independent": "[Независимый отчёт](independent.md) совпал по [обеим суммам](intake.json). В № 4 упрощено заверение в безопасности. В № 12 названы оба отделения и уточнено, что плоская именно внутренняя сторона крышки. Оба замечания приняты.",
+    "proofreading": "Перечитаны описание, речь, рассказ об обряде и его разгадке, финал, анонс и биография. В № 6 уточнено, что вопрошающему дают осмотреть чашу до того, как её накроют крышкой. Древесный сок отделён от названия оружия. Чёрное Пламя в названии Ордена отделено от прозвища и магии Арондры.",
+    "recheck": "[19 блоков и анонс следующей статьи](numbers.json), [73 пары](glossary-cross.json), 34 новых. Подборки 98 и 88/37/25, затем 132 и 128/37/25. [Правки](editorial-diff.json) проверены с репликами до представления, осмотром чаши и устройством крышки. Редактор подтвердил итоговую версию по SHA-256, все три правки, обе подборки и 73 пары. Замечаний нет.",
+    "sourceReview": "Локальный HTML Nijineko UTF-8, [шапка, снимок и обе части](parts.json). Эд Гринвуд, в печатной ссылке x=dnd/rl/20050119a, 19 января 2005 по дате и ES-reference. Анонс продолжает RL-038 и открывает тему RL-040. В реестрах и поиске по slug, адресам, названиям и фрагментам дублей нет.",
+    "formatReview": "Таблица 590 без отдельного подзаголовка. Сохранены речь, курсив при обещании Дарвита и в описании публики, отдельные заключение, анонс и биография. Содержательных ссылок и приложений нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Проверены заголовки обеих частей в реестре и адрес продолжения. Существующие публикации не менялись."
+  },
+  "RL-040": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-040",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 1.html",
+        "title": "Realmslore: The Black Mysteries, Part One",
+        "printId": "dnd/rl/20050126a",
+        "sha256": "e12c7c38dba4c01d09e64c15fe181eec8430421b0bc373db7aa6c858c59fb691",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-040\\article-30bd717807bd91dc5c4619c6af342fabdbd49a2ddba53677b3ae35ba8f5b62ed.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 1.html",
+        "title": "Realmslore: The Black Mysteries, Part One",
+        "printId": "dnd/rl/20050126a",
+        "sha256": "e12c7c38dba4c01d09e64c15fe181eec8430421b0bc373db7aa6c858c59fb691",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Black Mysteries, Part One By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050126a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050126a&pf=true",
+        "date": "2005-01-26",
+        "by": "Ed Greenwood",
+        "first": "As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land o",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a\">The Black Mysteries, Part One</a> (2005-01-26)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a\">The Black Mysteries, Part One</a> (2005-01-26)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Чёрные тайны, часть 1",
+    "glossary": "The Black Mysteries, Part One, Land of the Red Wizards, donations, Unapproachable East, Black Flame zealots, worship of Kossuth, Firelord, Kossuth the Firelord, garb, watchwords, black flame-shaped tattoo, brand, mark of piety, kukri, curved knife, flame-hued garment, flint, steel striker, vial, flammable oil, tindertwig, alchemical substances, undergarment, breechclout, sash, silk, firebirth alchemicals, alchemicals, liquid oils, oily pastes, powders, metal screw-caps, clergy of Kossuth, holy gift of Kossuth, alchemical pairing, thaebra, maeraede, cover uses",
+    "termUsage": "70 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-black-mysteries-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-040\\publication.json",
+    "fidelity": "Сверены слухи, торговля и страх перед Орденом, условность действий против зулкиров, страницы 21 и 22, 35–37, опровержение поверья о клейме. Членам Ордена следует стараться постоянно носить одну из трёх вещей. Проверены пять примеров средств добывания огня, оттенки, исключение из обычая носить нижнюю одежду, рукава, покрой, три формы составов, герметичность и два способа носить флакон. Сохранены отрицания и мнение священнослужителей о раздаче веществ.",
+    "independent": "[Независимая сверка](independent.md) по [этой версии](intake.json). Принято предложение в № 8 объединить идущие подряд скобки, сохранив английское соответствие и перечисление.",
+    "proofreading": "Вычитаны шапка, слухи, абзацы о снаряжении, анонс и биография. Unapproachable East здесь книга, ср. перевод об Импилтуре. Трутовица и кукри по главе 7 о снаряжении. В № 9 при первом упоминании даны обе английские формы, тэйбра и мейэрейд по THAY-bruh и may-urr-AE-dd из второй части.",
+    "recheck": "[12 блоков и страницы](numbers.json), [70 пар](glossary-cross.json), 38 новых. Подборки 76 и 64/33/31, затем 113 и 111/33/31. В [исправленных абзацах](editorial-diff.json) сохранены три формы составов и их второе назначение. Редактор сверил с RL-041, подтвердил по SHA-256 итоговый текст, обе правки, подборки и 70 пар без замечаний.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 1, x=dnd/rl/20050126a в печатной ссылке, 26 января 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Проверены все три части, анонс в RL-039 и разъяснения о произношении в RL-041.",
+    "formatReview": "Шапка без подзаголовка, восемь абзацев таблицы 590 до анонса, анонс, биография. Выделены названия книг, авторский акцент на местоимении, оригиналы механик. Номера страниц из статьи приведены без добавления ссылок. Вложений нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверено название цикла с анонсом и новой записью реестра. Остальные материалы не изменены."
+  },
+  "RL-041": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-041",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 2.html",
+        "title": "Realmslore: The Black Mysteries, Part Two",
+        "printId": "dnd/rl/20050202a",
+        "sha256": "96f89073173230807c78a1cea6bb2696613a837d6c93340c22a6a9120daea925",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-041\\article-b12543e61c313159e8758cc5a20356b30e13425a66c62d2c3ec09f307aa95437.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 2.html",
+        "title": "Realmslore: The Black Mysteries, Part Two",
+        "printId": "dnd/rl/20050202a",
+        "sha256": "96f89073173230807c78a1cea6bb2696613a837d6c93340c22a6a9120daea925",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Black Mysteries, Part Two By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050202a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050202a&pf=true",
+        "date": "2005-02-02",
+        "by": "Ed Greenwood",
+        "first": "First, take a look at thaebra and maeraede.",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050202a\">The Black Mysteries, Part Two</a> (2005-02-02)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050202a\">The Black Mysteries, Part Two</a> (2005-02-02)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Чёрные тайны, часть 2",
+    "glossary": "The Black Mysteries, Part Two, THAY-bruh, sticky paste, plants, broadleaf grass, ground-flower, tumbleweed, cloth, hardened thaebra, heat, maeraede oil, Thaebra-Maeraede Firebirth Alchemical, cosmetic, dyes, powdered thaebra, pot, ounces, may-urr-AE-dd, distillate, swamp-weed, purgative, mammals, drops, cramps, Fort save, nauseated, light drunkenness, parasites, food taints, injected poison, secondary effect, hot white flame, wood, thaebra fire, 1d4+2, quarter pound, 2d4+4, ardrent, osbra, AR-drent, leap-bugs, handsacks, OZ-brah, tuber, tlardra, Tuh-LAR-druh, pigs, mauve dye, slide-top, Ardrent-Osbra Firebirth Alchemical, spices, spittle, ardrent mix, living creatures, 2d4, braziers, jets of flames, Black Flame Symbols, symbols, ring of dots, doors, cobrascale ink, torch, cobra scales, Mysteries",
+    "termUsage": "123 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-black-mysteries-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-041\\publication.json",
+    "fidelity": "В двух парах сверены все свойства, меры и цены, оба случая удвоения цены. Стойкость КС 25, тошнота 1к4 раундов, +1 против вторичного действия. Проверены отсутствие урона в первом раунде, последующие 1к4+2 и пример 2к4+4. Сверены условия прекращения второго эффекта, в третьем и четвёртом раундах по 2к4, в пятом 1к6, в шестом 1к4. Проверены редкие составы, три возможных значения круга из точек, 12 зм за унцию чернил, их проявление и угасание, семьи Приадора и зулкир.",
+    "independent": "[Независимая сверка](independent.md) подтверждена [по контрольным суммам](intake.json). Приняты все три предложения. № 5 устранена калька о цвете волос, в № 6 восстановлено первичное воздействие, контакт с источником болезни отделён от заражения. В № 12 выправлено перечисление примеров.",
+    "proofreading": "Отдельно прочитаны описание, шесть статей о веществах и смесях, переходы, знаки и биография. В названиях проверены пять подсказок произношения. Тошнота отдельно от недомогания, капли от тайных передач, растения от типа существ, дерево от рощи, жар от особенности чудовища, тайны Ордена от рубрики.",
+    "recheck": "[19 блоков и шесть формул](numbers.json), [123 пары](glossary-cross.json), 65 новых. Подборки 125 и 116/46/44, затем 190 и 188/46/44. Все 65 совпадений повторного intake соответствуют внесённым строкам, первичных совпадений пять. В № 5 и 6 цена после веса, в № 9 фунт обозначен словом, в № 12 раунд до урона. Сверены [правки](editorial-diff.json) в контексте. Редактор подтвердил по SHA-256 текст, три правки, подборки и 123 пары. «Введённого в организм» сохранено как равнозначное «введённого в тело» в контексте действия яда.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 2, x=dnd/rl/20050202a в печатной ссылке, 2 февраля 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сопоставлены анонсы первой и второй частей с началами второй и третьей.",
+    "formatReview": "Шапка и 18 непустых абзацев таблицы 590. Сохранены шесть выделенных названий, текстовые отсылки, курсив переходов, заголовок о знаках, анонс и биография. Отдельных гиперссылок и приложений нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Сверены запись части 2 и заголовок серии. План не затронул соседние статьи."
+  },
+  "RL-042": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-042",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 3.html",
+        "title": "Realmslore: The Black Mysteries, Part Three",
+        "printId": "dnd/rl/20050209a",
+        "sha256": "b03a13e25a7716aa46fd2610e970e029c61b55f78e115c01459eefc34b594cdd",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-042\\article-7a261fc7a61c16e99a0f838732bb77af71c9f927c6aee060950976b68b253133.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 3.html",
+        "title": "Realmslore: The Black Mysteries, Part Three",
+        "printId": "dnd/rl/20050209a",
+        "sha256": "b03a13e25a7716aa46fd2610e970e029c61b55f78e115c01459eefc34b594cdd",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Black Mysteries, Part Three By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050209a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050209a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050209a&pf=true",
+        "date": "2005-02-09",
+        "by": "Ed Greenwood",
+        "first": "Members of the Order of the Black Flame seldom advertise their presence or reveal their identit",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050209a\">The Black Mysteries, Part Three</a> (2005-02-09)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050209a\">The Black Mysteries, Part Three</a> (2005-02-09)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050209a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Чёрные тайны, часть 3",
+    "glossary": "The Black Mysteries, Part Three, A confused foe is a weak foe, nonmembers, Larbran, The Order can be contacted, or messages left for it or received from it, here, Muzmyr, Cache of the Order here, Urude, Friend of the Order lives here, A member of the Order lives here, Zaerel, This is the place, for the mission, this is the dwelling of the person you're assigned to slay, Just here is the danger/hidden thing you were warned about, ward-spell, baneful magic, Black Names, false names, code-names, Ember, Falcon, Baerem, Windtooth, Baerem Windtooth, Hindul, Ahrnstone, Hindul Ahrnstone, Mevvur, Iliphond, Mevvur Iliphond, Durlar, Meleer, Durlar Meleer, Orsarrin, Mulkth, Orsarrin Mulkth, Rospur, Eldree, Rospur Eldree, recognition words, pass-phrases, Wise sages have said that . . ., An old bard once told me . . ., avauntance, dadacky, indubitably, lambent, meynd, smur, teeled, Behold a light where there is no brightness, Black is the devourer, Dread is the mark of wisdom, Good is the night that holds both flame and fang, In darkness, seek a bright flame, No word is sharper than a whisper, One lord over bright and dark, Triumph is a black burning, Truth is a dark thing, Oaths of the Order, swearings-by, curses, By the flame that dieth not, Firelord forfend, Steel within and flame the shroud, Ashes!, Bloodflame!, Burn me!, Douse all!, Mark of the god!, Quench!",
+    "termUsage": "96 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-black-mysteries-part-3.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-042\\publication.json",
+    "fidelity": "Проверены девиз, все три значения ларбрана, углы 45 градусов, отношение сторон 1 к 3 и ориентация, круг у E и кружки у N, разница одного и двух урудов, X вместо зрачка, три зэйрела и линии опасности. Сохранены три подсказки произношения, шесть псевдонимов и обе причины повторного употребления имён. Сверены условия смены паролей, проверка случайного совпадения, две вводные фразы, семь опознавательных слов с пятью пояснениями, девять изречений, три клятвы, шесть ругательств.",
+    "independent": "[Независимая сверка](independent.md) подтверждена [суммами версий](intake.json). В № 3 принято замечание о нападении с кукри. Убран вывод о неизбежном ранении, перестроено начало фразы.",
+    "proofreading": "Отдельно прочитаны описание, знаки, имена, условия опознания и реплики, биография. Различены кличка Уголёк и имя Эмбер, ответ и зачин, клятва и брань, повеление Погаси! и название заклинания. Редкие слова снабжены оригиналами.",
+    "recheck": "[22 блока, 26 строк в трёх цитатах](numbers.json), [96 пар](glossary-cross.json), добавлено 72. Подборки 86 и 79/39/32, затем 158 и 155/39/32. [Правка](editorial-diff.json) сохраняет ход мысли от неизвестности к знакам Ордена. При повторной проверке редактор подтвердил № 2–4, хеши, обе подборки и все пары без замечаний.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 3, x=dnd/rl/20050209a в печатной ссылке, 9 февраля 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сопоставлены анонс второй части, описание знаков, завершение цикла у биографии и переход к другому циклу в RL-043.",
+    "formatReview": "Шапка и 21 непустой абзац таблицы 590. Четыре подзаголовка с биографией, две курсивные рубрики и три цитаты. Проверены 23 переноса, переход от клятв к ругательствам внутри последней цитаты. Внутри текста ссылок нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-043": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-043",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 1.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part One",
+        "printId": "dnd/rl/20050216a",
+        "sha256": "66bca9b62cdece78342a0fe5d3a46c7e20cb43d1b753c2c39c01b8d19e393e78",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-043\\article-cbcdd9b23d317c8bd5efce4e10fc6b4f899133a24ce4367f9a55e3561901d8df.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 1.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part One",
+        "printId": "dnd/rl/20050216a",
+        "sha256": "66bca9b62cdece78342a0fe5d3a46c7e20cb43d1b753c2c39c01b8d19e393e78",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part One A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050216a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050216a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050216a&pf=true",
+        "date": "2005-02-16",
+        "by": "Ed Greenwood",
+        "first": "Upcountry Sembia",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050216a\">Melvos Hammerstars, Part One</a> (2005-02-16)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050216a\">Melvos Hammerstars, Part One</a> (2005-02-16)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050216a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 1",
+    "glossary": "The Flourishing Career of Melvos Hammerstars, Part One, Melvos Hammerstars, Part One, Melvos, Hammerstars, Melvos Hammerstars, A Flourishing Career, Upcountry Sembia, upcountry, tallhouse, darth, neighborhood, down, rich compound, compounds, rental properties, businesses, trade deals, non-Sembians, the Land of Rich Fat Merchants, dwelling, outhouse, coach-shed, woodpile, garden, guesthouse, steads, cottages, yards, tripods, snares, drying frames, vegetable gardens, servants' huts, root-cellars, barn, bowers, gazebo, pleasure gardens, evenspires, greenwalks, arndels, cabins, country estates, hunts, Blackeagles, Dragontowers, Greatturrets, mill, wayhamlet, allgoods, allgoods shop, mast spars, roofbeams, red-dragon-breath, chickens, young horses, cattle, bogs, tangles, cart-lanes, stiles, thornbushes, vines, barrows, raspberry canes, dressed stone, guard paths, pit-full-of-sharp-spikes traps",
+    "termUsage": "113 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-043\\publication.json",
+    "fidelity": "Сверены владения и занятия купца, прозвание страны, все постройки подворий, дворовые принадлежности и сады, три поместья, тракт и условия возникновения деревушки. В № 8 две перемены в пейзаже и обе причины лесных пожаров. В № 9 редеющие хищники и пять видов добычи, young относится к обоим видам молодняка. В № 10–13 водоёмы и дороги, полевые ограды, внешний и внутренний откосы стен, способ подъёма тачек, защитные посадки, два ограничения и ловушки в прошлом.",
+    "independent": "[Редактор](independent.md) проверил [те же версии](intake.json). Приняты три замечания. В № 7 расстояние между дворами дано отдельной фразой, в № 8 убраны лишние реи, mast spars передано как корабельные мачты. В № 9 упрощено перечисление, восстановлен оттенок чрезмерного усердия.",
+    "proofreading": "При отдельной вычитке выправлены перечисление в № 3 и оборот о ловушках в № 13. Местные дарт и усадьба отличены от имени Дарт и направления вниз, дворы от ярдов, тачки от кургана. Выбор совомедведя по основному словарю. Сембия раскрыта, Саэрлун только назван.",
+    "recheck": "[16 блоков и выделения](numbers.json), [113 пар](glossary-cross.json), 68 новых с учётом пояснения gazebo. Подборки 114 и 99/38/47, затем 181 и 173/38/47. [Правки](editorial-diff.json) сверены с описанием торговых сделок, причинами вырубки леса, путями зверей и расположением ловушек. Редактор повторно проверил № 3, 7–9 и 13, запись о мачтах, подборки, суммы и все 113 пар. Замечаний нет.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 1, x=dnd/rl/20050216a в печатной ссылке, 16 февраля 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сопоставлены все восемь частей RL-043–050. HTML title даёт полный вариант с карьерой, в шапке заголовок из очереди и отдельный подзаголовок. Обе формы внесены. В анонсах RL-045, 046, 049 Mervos, во всех заголовках и в самом тексте Melvos. Анонс «на будущей неделе» оставлен по оригиналу, фактическая дата RL-044 — 2 марта.",
+    "formatReview": "Шапка и 15 содержательных абзацев таблицы 590, две ступени заголовков. Проверены 13 выделений местных наименований, анонс, биография и тройной повтор. Ссылок в тексте нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-044": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-044",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 2.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Two",
+        "printId": "dnd/rl/20050302a",
+        "sha256": "9129c824353a378d4cc8ec893b4da024dc0639cd61923f6e071f478ca3f5c273",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-044\\article-8460787073df8189dbcd4dcaab154e276a5e993a91585a0a6ff55a87485a6278.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 2.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Two",
+        "printId": "dnd/rl/20050302a",
+        "sha256": "9129c824353a378d4cc8ec893b4da024dc0639cd61923f6e071f478ca3f5c273",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Two A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050302a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050302a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050302a&pf=true",
+        "date": "2005-03-02",
+        "by": "Ed Greenwood",
+        "first": "Hall and House",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050302a\">Melvos Hammerstars, Part Two</a> (2005-03-02)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050302a\">Melvos Hammerstars, Part Two</a> (2005-03-02)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050302a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 2",
+    "glossary": "Melvos Hammerstars, Part Two, The Flourishing Career of Melvos Hammerstars, Part Two, Hall and House, Thelnwalk, moot, Mulhessen, Saerb, Rattlebones Ride, Olturret, grouse, bedchamber suites, servants' wing, trade partners, trade rivals, lacerunning, trade agreements, private armies, Hammerstars Hall, Hammerstars House, middle classes, cooking-hearths, well-pumps, nightsoil, nightsoil wagon, cesspools, jakes, tenants, longtongue, warmshoulders, readykettle, taxes, fees",
+    "termUsage": "80 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-044\\publication.json",
+    "fidelity": "Северная сторона Телнвока, полдня верхом на восток при чистой дороге, гать и Олтуррет. Сверены куща, конюшня, лес, гости, дичь, семь покоев, крыло и зал, все три одновременные забавы, отрицание и незаконные занятия. Соблюдение соглашений за границей отделено от двух условий вмешательства, в границы включены гавани и прибрежные воды. Проверены названия домов, 3–6 этажей при среднем 4, ширина, до шести дополнительных жильцов, две альтернативы для каждого удобства, расположение лавок, услуги и тайный постой на день-другой для одного или двух человек, три варианта заселения.",
+    "independent": "[Версии совпадают](intake.json). Приняты замечания [редактора](independent.md). В № 5 упрощена фраза о назначении имения и выправлено перечисление. В № 8 восстановлен средний класс, смежные дома описаны без домысла о перепаде высот. В № 9 и 10 учтены жаровни, насосы и подвал. Для жаровен уточнён контекст в строке RL-041, здесь их используют на балконах для готовки.",
+    "proofreading": "Отдельно вычитаны описание, местная география, услуги, длинные перечни и шутки. Различены развилка и сходка, праща и перевязь, спальни и покои со спальнями, загородное и городское владения, доход и общественное положение.",
+    "recheck": "[14 блоков и выделения](numbers.json), [80 пар](glossary-cross.json), 32 новых. Перед переводом 104 и 89/41/39, при приёмке 120 и 105/41/39, после дополнений 152 и 146/41/39. [Правки](editorial-diff.json) сопоставлены с № 4–6 и 7–9. Редактор подтвердил № 5 и 8, все пары и расширение контекста жаровен. [Зависимость от RL-041](braziers.json) проверена по обоим MDX и снимкам. Сохранены прежние подборки RL-041, обновлены обе для RL-041 (193 и 191 текущая) и RL-044 (152 и 146 текущих). Во всех четырёх указан уточнённый контекст, перевод не менялся.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 2, x=dnd/rl/20050302a в печатной ссылке, 2 марта 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. Отсылка RL-043 ведёт из деревни в город, здесь оба владения. В анонсе названа следующая неделя, по шапке RL-045 вышла 16 марта. Авторская формулировка сохранена.",
+    "formatReview": "Шапка и 13 непустых абзацев таблицы 590, три заголовка, три местных названия промыслов курсивом, анонс и биография. Гиперссылок нет. Кнопка ZIP вне статьи предлагает саму страницу.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-045": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-045",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 3.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Three",
+        "printId": "dnd/rl/20050316a",
+        "sha256": "b5bf49e65ed30a0d274fd59674a9110de7ea471663edc458504ec04182b2374b",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-045\\article-ac03cd0b47d9974267d8cc9632d01834a28e984865ee8d757ce94dbdee063440.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 3.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Three",
+        "printId": "dnd/rl/20050316a",
+        "sha256": "b5bf49e65ed30a0d274fd59674a9110de7ea471663edc458504ec04182b2374b",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Three A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050316a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050316a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050316a&pf=true",
+        "date": "2005-03-16",
+        "by": "Ed Greenwood",
+        "first": "Taxes, Fees, and Avoiding Them",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050316a\">Melvos Hammerstars, Part Three</a> (2005-03-16)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050316a\">Melvos Hammerstars, Part Three</a> (2005-03-16)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050316a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 3",
+    "glossary": "Melvos Hammerstars, Part Three, The Flourishing Career of Melvos Hammerstars, Part Three, Taxes, Fees, and Avoiding Them, license, business license, stabling license, animal stall, goods taxes, gate passage, docking, head tax, hovels, outbuildings, trade cabals, squeeze, pluck, diseases, Sundultarm, Sundultarm Street, Windhowl, rooftop statues, land deed transfers, registering ships, income tax, private business transactions, gate passage or docking fees, pots, wagon, ship hold, merchant ship, government, good traders, authorities, wine-blending, kegs, throatslake, tile-roof-fixing, cobbler, cobbler's shop, Olanthiir, Olanthiir's Fine Feet, Scorneel, Scorneel Street, part ownership, coinring, investors, syndicate, holding company, Sundul, Sundul Full Palm, rental tallhouses, Pranthar, Pranthar's Street, few little forgotten things, Mervos",
+    "termUsage": "100 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-3.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-045\\publication.json",
+    "fidelity": "Проверены сборы с каждого стойла и ежегодная подушная подать независимо от услуг. Комната или лачуга 1 см, этаж 1 зм, дом от 3 до 5 зм, превышение более чем втрое, 18, 25 и 45 зм в год. Две причины избегать особняка, раз в декаду до шести ночей лишь в четыре самых тёплых месяца, три исключения. Проверены восточная сторона улицы, северо-запад Саэрлуна, происхождение названия. Нет общего подоходного налога и сбора с частных сделок. Заявлено 242 горшка, отправлено 248. Переданы ложное описание груза и сокрытие целых судов. Не менее девяти из десяти, четыре группы, от которых скрывают сведения, четыре открытых дела, два дома, девять вкладчиков и пять шестых скрытого дохода.",
+    "independent": "По [отчёту](independent.md) и [версиям](intake.json) приняты все замечания. Для trade rivals в № 5 и 10 использована строка из RL-044. В № 8 исправлен порядок слов. В № 11 починка крыш обозначена как побочное дело. В RL-047 Мелвос руководит бригадой, здесь не сказано, что он сам чинит крыши.",
+    "proofreading": "Вычитаны описание, ставки, оговорки, купеческие шутки и перечисление дел. Различены два места Вой Ветра (RL-010 и RL-045), дарт и Дарт, корабли и фигуры, болезни горожан и категория эффектов. Проверены имена, адреса, «горлопрохлада» и «Полная ладонь Сундула».",
+    "recheck": "[15 блоков и ряд ставок](numbers.json), [100 пар](glossary-cross.json), 55 новых. Подборки 96 и 87/47/40, при приёмке 112 и 102/47/40, затем 166 и 165/47/40. [Изменения](editorial-diff.json) прочитаны с условиями отъезда и кругом соперников, примерами грузов и соседними видами заработка. Редактор подтвердил № 5, 8, 10 и 11, обе подборки, хеши и все сто пар.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 3, x=dnd/rl/20050316a в печатной ссылке, 16 марта 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. При первом появлении Mervos в № 13 добавлено как вариант Melvos. Продолжение о монетных кругах и уловках купцов соответствует анонсу. Сверены контекст ремонта крыш в RL-047 и соотношение доходов в обеих статьях.",
+    "formatReview": "Шапка и 14 непустых абзацев таблицы 590. Три заголовка, курсив у монетного круга и двух современных сравнений, у анонса, биография. В тексте нет гиперссылок.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-046": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-046",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 4.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Four",
+        "printId": "dnd/rl/20050330a",
+        "sha256": "922868913c57aca41f314d2c53642c5ca39a003e6411bb1c47e2ae218371bdd2",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-046\\article-a668b1206f69a0aec57e5382812d242e71390c31025310253b00132ea06c1b13.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 4.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Four",
+        "printId": "dnd/rl/20050330a",
+        "sha256": "922868913c57aca41f314d2c53642c5ca39a003e6411bb1c47e2ae218371bdd2",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Four A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050330a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050330a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050330a&pf=true",
+        "date": "2005-03-30",
+        "by": "Ed Greenwood",
+        "first": "There's Nothing so Useful to a Sembian as a Secret",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050330a\">Melvos Hammerstars, Part Four</a> (2005-03-30)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050330a\">Melvos Hammerstars, Part Four</a> (2005-03-30)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050330a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 4",
+    "glossary": "The Flourishing Career of Melvos Hammerstars, Part Four, Melvos Hammerstars, Part Four, There's Nothing so Useful to a Sembian as a Secret, everyone's out to get them, missed top coin, backers surety, backers, surety, healing bonds, kidnapping, insurance, healshields, casting, raising from the dead, deed-claims, grudgecoins, swindles, investment cabals, smallholders, scrip, Part Seven, tax official, scrutaar, watcher, pursespy, central records office, the House of Ravens, Castle Parchment, government, privacy fee, Penalties, demand, until the morrow, running from the Claws, Claws, bailiffs, veils, gloves",
+    "termUsage": "83 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-4.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-046\\publication.json",
+    "fidelity": "Сверены все условия действий поверенных, приоритет письменных указаний, 4 см за регистрацию. Различены страховка и предоплата храму для себя или указанного лица. Проверены все услуги, срок по закладной, возможность забрать дом, осуждение отказа от платы. В № 8 и 9 сохранены три наименования чиновника, два одинаковых экземпляра, архив в Ордулине, взятка за задержку, стоимость двух экземпляров плюс медная монета, декада на наружной стене, 2 зм за тайну и делёж пополам. Проверены три способа нарушить запрет, 25, 50, 75 зм и дальнейший рост, оплата монетой до полудня следующего дня после требования, изъятие и сценические Когти.",
+    "independent": "[Редактор](independent.md) работал с [теми же версиями](intake.json). Приняты оба предложения. В № 7 облегчена фраза о чужих деньгах и своей выгоде. В № 10 уточнено, что срок распространяется на любой долг перед казной, в том числе не связанный со штрафом за список.",
+    "proofreading": "Прочитаны описание, присловье, текст и биография. Проверены термины о поручительстве и храмовых услугах. Долевое свидетельство отличается от листка RL-024, правительство от казны, Когти от клешни и ползающих когтей, приставы от Попечителей. Полдень по общему словарю. В № 11 даны английские названия существа и типа.",
+    "recheck": "[14 блоков, числа, выделения](numbers.json), [83 пары](glossary-cross.json), 38 новых. Подборки 110 и 90/54/46, при приёмке 128 и 108/54/46, затем 166 и 153/54/46. [Правки](editorial-diff.json) сверены с шуткой о ростовщиках и последующим описанием бегства от приставов. Редактор подтвердил правки в окружении № 6–11, срок и суммы, обе подборки и совпадение хешей. Замечаний не осталось.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 4, x=dnd/rl/20050330a в печатной ссылке, 30 марта 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. Упомянутое в № 8 долевое свидетельство действительно разобрано в RL-049, анонс № 12 о домовладельцах подтверждён RL-047.",
+    "formatReview": "Шапка и 13 непустых абзацев таблицы 590. Три заголовка, выделенные автором слова и термины переданы курсивом, как и анонс. Переход к седьмой части без гиперссылки по оригиналу. Вне статьи кнопка загрузки той же статьи в ZIP.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-047": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-047",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 5.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Five",
+        "printId": "dnd/rl/20050413a",
+        "sha256": "d8a3930e72047f68e87526d674b5f29fdbcf406da5ed97d6de074b6c184efcc2",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-047\\article-e0dbf32be1ea6237d101e240d839c53a726a2563f57edcdc55d461925aa07f0e.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 5.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Five",
+        "printId": "dnd/rl/20050413a",
+        "sha256": "d8a3930e72047f68e87526d674b5f29fdbcf406da5ed97d6de074b6c184efcc2",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Five A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050413a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050413a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050413a&pf=true",
+        "date": "2005-04-13",
+        "by": "Ed Greenwood",
+        "first": "The Silent Landlord",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050413a\">Melvos Hammerstars, Part Five</a> (2005-04-13)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050413a\">Melvos Hammerstars, Part Five</a> (2005-04-13)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050413a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 5",
+    "glossary": "Melvos Hammerstars, Part Five, The Flourishing Career of Melvos Hammerstars, Part Five, The Silent Landlord, landlord, business ventures, Saerloonian, silent partner, rental income, government agents, business partner, Darmeer, Horath, Darmeer Horath, docks, by-the-room, unseen boots, subleases, lodgers, Tarmrose, Tarmrose & Sons, importing firm, smuggling, spirits, import duties, cover cargoes, factor, traveling factor, trade agent, suite, hidey-hole, on caravan, rent collector, heirs, deed-claimants, Manynets Lane, windstorm, tumbledown, building collapse, surety, insurance, fire bond, street gang, watch-money, Bellmaur, Bellmaur Street, half-floor suites, monthly rents, funny business, seamstress, ground floor, full-floor rental living suites, Lharal, of the Needles, Lharal of the Needles, madam, high-coin brothel, bedwarmers, warming fees, struggling-up-from-lowcoin, lending coin",
+    "termUsage": "111 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-5.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-047\\publication.json",
+    "fidelity": "Четыре открытых дела дают одну шестую дохода, что соответствует скрытым пяти шестым в RL-045. Проверены три здания Хората, три комнаты по шесть жильцов максимум, контора вестгейтской фирмы и убежище в другом доме. Сверены уплата через фактора, отсутствие наследников, притязания кредиторов и исключение для держателей закладных. Два риска не покрыты, полис есть только на случай пожара. Дозор оплачивается каждую декаду за слежку, уговор о поджоге касается развалин. На Беллмор до 12 зм в месяц за половину этажа, одна пустая квартира на четыре этажа, три варианта использования. Плата за вымышленного жильца и молчание в обмен на часть доли швеи, оба гостя освобождены от платы. Сверены своевременность налогов и цель скупки соседних зданий.",
+    "independent": "[Редактор](independent.md) проверил [те же версии](intake.json). Все замечания приняты. В № 8 убран лишний вывод о чистой прибыли и упрощена фраза об уходе за домом, постоянная договорённость отделена от давности. В № 10 устранён повтор. В № 6 учтены власти, в № 8 и 10 указаны контексты страхования здания и первого этажа жилого дома.",
+    "proofreading": "Отдельно прочитаны описание, вступление, сделки и анонс. Проверены перекличка тайного домовладельца с тайным компаньоном и игра слов о постели, местоимения при смене действующих лиц, отрицания, шутка о налогах и смысл cozen. Различены наркотики и снадобья, правительство и казна.",
+    "recheck": "[14 блоков и выделения](numbers.json), [111 пар](glossary-cross.json), 60 новых. Подборки 79 и 75/44/36, при приёмке 100 и 96/44/36, затем 158 и 163/44/36. [Правки](editorial-diff.json) сопоставлены с условиями уплаты, назначением дозора и расположением квартир. Редактор подтвердил № 8 и 10, уточнения к словарю, все пары, обе новые подборки и хеши.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 5, x=dnd/rl/20050413a в печатной ссылке, 13 апреля 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. Сверены открытые занятия из RL-045, закладные и анонс в RL-046, переход к займам в RL-048. Следующая публикация 27 апреля, авторское «на будущей неделе» сохранено.",
+    "formatReview": "Шапка и 13 непустых абзацев таблицы 590, три заголовка, оба выделенных отрицания, курсив обозначений и усилений, анонса, биография. Внутренних ссылок нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-048": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-048",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos hammerstars 6.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Six",
+        "printId": "dnd/rl/20050427a",
+        "sha256": "c4287fd9574f63e1a7f25d28cc0780d88d38a5413a718a9baef2207ff0e37533",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-048\\article-20ebc08ae605d0054f49ee808beff528f95029c81b0c55c200b1137d6bf55bc1.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos hammerstars 6.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Six",
+        "printId": "dnd/rl/20050427a",
+        "sha256": "c4287fd9574f63e1a7f25d28cc0780d88d38a5413a718a9baef2207ff0e37533",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Six A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050427a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050427a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050427a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2005-04-27",
+        "by": "Ed Greenwood",
+        "first": "The Likable Lender",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050427a\">Melvos Hammerstars, Part Six</a> (2005-04-27)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050427a\">Melvos Hammerstars, Part Six</a> (2005-04-27)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050427a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 6",
+    "glossary": "The Flourishing Career of Melvos Hammerstars, Part Six, Melvos Hammerstars, Part Six, The Likable Lender, lender, big ones, cointossing, short-term loans, interest fees, cash-flow troubles, perishables, cointoss, debt, principal, borrower, interest rates, licensed moneylenders, high-risk loans, clauses, government officials, variances, private bankers, banking licenses, robbery by government, deposits, withdrawals, slaughter-thefts, magical seals, tallies, government-issued checks, IOUs, electrum plaques, government banker, witnesses, self-styled nobles, nobles, claim",
+    "termUsage": "77 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-6.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-048\\publication.json",
+    "fidelity": "Исключение для показательного наказания и поощрение начальства, ежедневные мелкие займы кроме очень богатых, срочность закупки, сокрытие дохода. Проверены четверть суммы, обе причины, вдвое меньшая ставка, налоги и условия изменения договора. За три десятилетия лицензии отзывают после смерти, наследники и кредиторы их не получают. За вклад 10 см, за снятие 20 см. Сверены обе цели найма волшебников, защита, материал и размер бирок, именной обмен, свидетели, погашение, новая бирка кредитору и равенство сборов. В № 9 три варианта обеспечения. Вероятная описка «the borrower writes up a claim … and gives it to the borrower». В переводе документ передаётся заимодавцу. Передача самому себе противоречила бы последующему возврату бумаги заёмщику или её совместному сожжению.",
+    "independent": "[Независимая проверка](independent.md) подтверждена [хешами](intake.json). Согласовано чтение спорной фразы № 9. В № 8 принято предложение о частоте убийств в сокращённой форме.",
+    "proofreading": "Вычитаны описание, шутка о монетке, два вида займов, правила выдачи и обмена бирок, анонс и биография. Уточнены отличия заимодавца от профессионального ростовщика, банковского сбора от процентов, купчей от поступка, класса волшебника от издателя и фигуры.",
+    "recheck": "[12 блоков и суммы](numbers.json), [77 пар](glossary-cross.json), 36 новых. Подборки 87 и 69/30/34, при приёмке 102 и 84/30/34, затем 138 и 128/30/34. [Изменение](editorial-diff.json) сверено с причинами частых убийств и назначением реформы. Редактор подтвердил № 8–9, включая чтение «заимодавцу», условия обмена, обе подборки, все 77 пар и хеши.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 6, x=dnd/rl/20050427a в печатной ссылке, 27 апреля 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. В URL для печати перед pf передан dcmp=ILC-RSSDND. Ключ x совпадает с указателем, в MDX адрес очереди. Переходы о домовладении и торговле сверены с RL-047 и RL-049. Автор обещает продолжение на следующей неделе, следующая дата 11 мая.",
+    "formatReview": "Шапка, 11 содержательных абзацев таблицы 590, три заголовка, сохранены выделение срочности, курсив двух терминов и анонса, биография. Ссылок в тексте нет. Вне его ZIP самой статьи.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-049": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-049",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 7.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Seven",
+        "printId": "dnd/rl/20050511a",
+        "sha256": "ead18d74059e221ebf45489818b14a99de54ad2c4c21ce5397fbf0197bc27229",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-049\\article-d8cabccd6679640f319abff2773bab160e96d76205f30e36b535f75cbf738b67.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 7.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Seven",
+        "printId": "dnd/rl/20050511a",
+        "sha256": "ead18d74059e221ebf45489818b14a99de54ad2c4c21ce5397fbf0197bc27229",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Seven A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050511a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050511a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050511a&pf=true",
+        "date": "2005-05-11",
+        "by": "Ed Greenwood",
+        "first": "The Tireless Trader",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050511a\">Melvos Hammerstars, Part Seven</a> (2005-05-11)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050511a\">Melvos Hammerstars, Part Seven</a> (2005-05-11)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050511a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 7",
+    "glossary": "Melvos Hammerstars, Part Seven, The Flourishing Career of Melvos Hammerstars, Part Seven, The Tireless Trader, trader, trading circles, street credit, metal enough, Morlos, the Mad Merchant, Morlos the Mad Merchant, There's metal enough in his bottom for him to hold down that throne, scrip trading, trading, grease, commerce, market-stall, goods, futures trading, smallmerchant, Tharvos, share, cargoes, lanterns, dockside clubs, traders' clubs, entry rules, ship's captain, fleet owner, cornering the market, price-rigging, ruler, senior courtier, This is a leap into madness, but we see no lack of leapers!, property deeds, deed registries, license-triads, bribing, blackmailing, Sembian licenses, tin, zinc, wrist-chains, neck-chains, Raven and Silver, personal registry number, Lawkeepers, registry lists, secret questions, trade, wines, blank ledger books, inks, windowpanes, metal frames, fluted edges, rings, rods, window-bars, weatherpouches, toggle-thong-fastening overflaps, hardtar, foodstuffs, fashion garments",
+    "termUsage": "114 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-7.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-049\\publication.json",
+    "fidelity": "Крупные займы и доверие, старая шутка о металле, ограниченная аналогия с фьючерсами. Проверены две причины продажи Тарвосом, клубы и доступ. Из 50 зм немедленно получает около 45, теряя 5. Сверены три варианта выдачи документа, отсутствие цены 50 зм, сведения о фонарях и сроке, создание нехватки. Две трети и меньше, прыжок и прыгуны. Проверены реестры, подбор трёх чиновников, меры против подкупа и шантажа, три металла и две цепочки на выбор, герб, имя, должность, номер, вопросы. Сопоставлены перечень грузов, рамки, стержни, кольца, клапаны, застёжки, пределы защиты, риск задержки товара и надзор за торговцами травами.",
+    "independent": "[Сверка](independent.md) [той же версии](intake.json) принята. В № 11 кольца прикреплены к краям рамок, расположение вдоль желобков не указано. В № 12 «смоляки» обособлены как ещё одно название той же категории товаров.",
+    "proofreading": "Отдельно вычитаны описание, шутки, торговые операции и устройство вещей. В № 7 снято лишнее уточнение «в жизни». В № 10 «Ворон и серебро» подтверждено [статьёй о геральдике Сембии](../../../../src/content/posts/forgotten-realms/ed-greenwood-bold-blazons-to-strike-the-eye-the-heraldry-of-sembia-in-1499-dr.mdx), строка 42. Смазка отделена от заклинания, крепёжные кольца от украшений, стержни от жезлов, яды от заклинания.",
+    "recheck": "[15 блоков, суммы и курсив](numbers.json), [114 пар](glossary-cross.json), 63 новых. Подборки 124 и 101/48/39, при приёмке 132 и 109/48/39, затем 191 и 176/48/39. [Правки](editorial-diff.json) сверены с условиями перепродажи, креплением рамок и опасениями купца. Редактор подтвердил № 7, 11 и 12, каждую из 114 пар, обе подборки и контрольные суммы.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 7, x=dnd/rl/20050511a в печатной ссылке, 11 мая 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. Сверены отсылка из RL-046 и продолжение о торговле обувью RL-050. Обещание следующей недели сохранено, фактический интервал до выпуска 25 мая две недели.",
+    "formatReview": "Шапка, 14 непустых абзацев таблицы 590, три заголовка. Сохранены пьеса и курсивный акцент на троне, названия, старая цитата, анонс и биография. Гиперссылок в тексте нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-050": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-050",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 8.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Eight",
+        "printId": "dnd/rl/20050525a",
+        "sha256": "e7efe5357ba198255e78440f965211ee31484466bd620164554b25602ad78775",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-050\\article-5016fe850713475de31dc5e19b23da5cbfb5abfd3ad560722e84c65a3241f62f.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Melvos Hammerstars 8.html",
+        "title": "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Eight",
+        "printId": "dnd/rl/20050525a",
+        "sha256": "e7efe5357ba198255e78440f965211ee31484466bd620164554b25602ad78775",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Melvos Hammerstars, Part Eight A Flourishing Career By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050525a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050525a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050525a&pf=true",
+        "date": "2005-05-25",
+        "by": "Ed Greenwood",
+        "first": "Secrets, Shady and Otherwise",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050525a\">Melvos Hammerstars, Part Eight</a> (2005-05-25)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050525a\">Melvos Hammerstars, Part Eight</a> (2005-05-25)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050525a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Мелвос Хаммерстарс, часть 8",
+    "glossary": "The Flourishing Career of Melvos Hammerstars, Part Eight, Melvos Hammerstars, Part Eight, Secrets, Shady and Otherwise, trade secrets, demands for goods, fads, shadywork, forgery, intimidation, vandals, arsonists, footwear, shoes, clogs, Ravaerigo Reland Cobbling, Ravaerigo Reland, Ravaerigo, Reland, repairers, Shastra Iluarel, Shastra, Iluarel, Manytrails House, trade envoy, Manytrails, Yhauntan, guild awards, Marlus Evenndren Designs, Marlus Evenndren, Marlus, Evenndren, slippers, sandals, Ilbrelm Nasker, Ilbrelm, Nasker, Work fast, do much in a day, keep prices low, candles, The Six Coins, westfront, The Dolphinrun, Dolphin Market, wharf, Maskynel's, Maskynel, Sevilandar, Sevilandar Stride, The Stride, North Market, Haeriburt Tanvelro, Haeriburt, Tanvelro, textiles, Storn Reskilar, Storn, Reskilar, goods containers, jugs, bottles, price-fixing, state of war, official shortage, need of Saerloon",
+    "termUsage": "114 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-melvos-hammerstars-part-8.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-050\\publication.json",
+    "fidelity": "Сопоставлены сведения о поставках, спросе и моде, цели найма, категории преступников, знание рынка, риск покупателя свидетельства. Все четыре поставщика, города, покупатели, портреты и ремёсла, обе подсказки произношения, три группы клиентов Дома Многих Троп, награды и подарки гильдий, девиз Наскера и оговорка о сроке службы обуви. Проверены обе западные стороны улиц, юго-запад, развилка пристани, оба рынка, два союзника и пять видов тары. Скупка через мнимые фирмы, мнение купцов, два исключения и условие выгоды.",
+    "independent": "[Независимая сверка](independent.md) принята [по хешам](intake.json). Учтены все замечания. В № 3 устранено созвучие, в № 6 перечислены ремёсла семьи без предположения, что каждый занят всеми тремя. В № 7 выправлен оборот с фамилией. Учтён спрос на товары. В № 10 runs — глагол, существительное из BK-016 служит только ориентиром для названия проезда.",
+    "proofreading": "Прочитаны описание, повествование, четыре пункта списка и биография. Проверены склонение имён, три названия улиц с краткой формой проспекта, клубы, рынки, Сторн и его тёзка. Отдельно различены подделка и навык, башмаки и подковы, запах и нюх, спрос и требование.",
+    "recheck": "[14 блоков, список, 6 переносов и скобки](numbers.json), [114 пар](glossary-cross.json), 63 новых. Подборки 120 и 96/39/43, при приёмке 131 и 107/39/43, затем 194 и 177/39/43. [Исправленные фразы](editorial-diff.json) прочитаны с соседними, сверены виды сведений, имена обоих поставщиков, семьи и ремёсла. Редактор подтвердил № 3, 6, 7 и 10, уточнения словаря, все пары, подборки и хеши без замечаний.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 8, x=dnd/rl/20050525a в печатной ссылке, 25 мая 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. В восьми частях сверены оба варианта заглавий, подзаголовок и написание Melvos. Mervos встречается лишь в анонсах RL-045, 046 и 049. Отсылка из RL-049 подтверждена, цикл заканчивается без анонса. Следующий — Trusting in Lore. У галереи и календаря той же даты другой ключ dnd/frx.",
+    "formatReview": "Шапка и девять абзацев таблицы 590, четыре пункта списка. По две строки br после первых трёх пунктов переданы интервалами. Следующий абзац самостоятельный. В № 4 снята лишняя закрывающая скобка за financial disaster. Сохранены курсив и произношение. Гиперссылок нет. ZIP самой статьи за пределами текста.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-051": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-051",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Trusting in Lore 1.html",
+        "title": "Realmslore: Trusting in Lore, Part One",
+        "printId": "dnd/rl/20050608a",
+        "sha256": "8fc98f2d826fcf7cb64f83b376c23b59518fc815b09fbf7944784363f0b51e89",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-051\\article-a01720a0c0435c3ee438e5770a342ced9a82eae5fb54fac0def0b0c9a27e20b2.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Trusting in Lore 1.html",
+        "title": "Realmslore: Trusting in Lore, Part One",
+        "printId": "dnd/rl/20050608a",
+        "sha256": "8fc98f2d826fcf7cb64f83b376c23b59518fc815b09fbf7944784363f0b51e89",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Trusting in Lore, Part One By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050608a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050608a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2005-06-08",
+        "by": "Ed Greenwood",
+        "first": "The Legend of Tharnwood",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a\">Trusting in Lore, Part One</a> (2005-06-08)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a\">Trusting in Lore, Part One</a> (2005-06-08)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Можно ли верить преданиям? Часть 1",
+    "glossary": "Trusting in Lore, Part One, Trusting in Lore, The Legend of Tharnwood, Tharnwood, female sorcerers, otherwhere, Tharanna, hurlers of the Art, elven realm, Alustriel of Silverymoon, bowers, sorcery, sorcerous powers, Sacred Fire of Mystra, mage-army, lone wizard, elf-prince, Tharan, the Fair Folk, tree citadels, warding spells, concealing spells, garden-glades, upper-bough gardens, subsumed, lorebooks, hidehold, shapeshift, Luruar",
+    "termUsage": "81 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-trusting-in-lore-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-051\\publication.json",
+    "fidelity": "Проверены все версии легенды о владении Эльминстера. Возраст предания, три оценки числа женщин и три способа их собрать, пробуждение дара, брак и Священный Огонь Мистры, долголетие и мотивы таранн. Различены гипотезы о войске и империи Алустриэль, противниках, эльфах Эверески, принце Таране, мести родичей и замысле Мистры, судьбе государства и подмене детей. Сверены Луруар, девы-лебеди и оба вида нежити. Значение subsumed проверено по второй части.",
+    "independent": "[Рецензия](independent.md) совпала [по версиям](intake.json). Замечания учтены. В № 6 изменён оборот о будущем, в № 9 порядок слов, в № 10 «по имени» без предположения о почестях убитому принцу. Охранные заклинания сверены с RL-042 и RL-052. Тег Алустриэль обоснован № 5 и 14.",
+    "proofreading": "Вычитаны вопросы к читателю, переходы между рассказчиками, перечни версий и финал. Сверены имена и прозвания, беседки и кущи. В общем словаре расширены пояснения к Chosen и Chosen of Mystra без изменения перевода. Для пяти связанных статей проверены контексты, повторены обе подборки и [сохранены результаты](chosen.json).",
+    "recheck": "Сопоставлены [17 блоков и числа](numbers.json), [81 пара](glossary-cross.json), 29 новых. Обе подборки 113 и 93/69/63, при приёмке 114 и 94/69/63, после пополнения 142 и 133/69/63. [Правки](editorial-diff.json) сверены в окружении со снимком и второй частью. Независимый редактор подтвердил № 6, 9 и 10, тег, уточнения к Избранным, обе подборки и все пары.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 1, x=dnd/rl/20050608a в печатной ссылке, 8 июня 2005 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Дополнительный dcmp=ILC-RSSDND не меняет x. Первая из двух частей между Melvos и The Laughing Lass. Анонс проверен по началу RL-052.",
+    "formatReview": "В таблице 590 шестнадцать абзацев после шапки, единственный внутренний заголовок «Легенда о Тарнвуде». Врезок и ссылок нет. В конце анонса убрана лишняя точка. ZIP всей страницы находится за пределами текста.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Пустые списки изображений и приложений подтверждены.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
   }
 }

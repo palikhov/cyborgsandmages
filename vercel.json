@@ -63,6 +63,36 @@
 	],
 	"redirects": [
 		{
+			"source": "/feed{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/rss.xml",
+			"permanent": true
+		},
+		{
+			"source": "/category/articles/our-materials/cored20rpg{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/core-d20/1/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/07/dnd-economy-part-1{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/articles/economy-dnd-model-1/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/08/ekonomicheskaya-model-pyatoj-redakczii-chast-2{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/articles/economy-dnd-model-2/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/10/perevod-eshhyo-101-lovushka-temnoklyka-grimtooth-traps-too-chast-2{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/articles/grimtooth-traps-too-part2/",
+			"permanent": true
+		},
+		{
 			"source": "/:section(articles|translations|core-d20|forgotten-realms|sage-advice|srd){/}?",
 			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
 			"destination": "https://cyborgsandmages.com/:section/1/",
@@ -96,6 +126,31 @@
 			"source": "/:path(.*)",
 			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
 			"destination": "https://cyborgsandmages.com/:path*",
+			"permanent": true
+		},
+		{
+			"source": "/feed{/}?",
+			"destination": "/rss.xml",
+			"permanent": true
+		},
+		{
+			"source": "/category/articles/our-materials/cored20rpg{/}?",
+			"destination": "/core-d20/1/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/07/dnd-economy-part-1{/}?",
+			"destination": "/posts/articles/economy-dnd-model-1/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/08/ekonomicheskaya-model-pyatoj-redakczii-chast-2{/}?",
+			"destination": "/posts/articles/economy-dnd-model-2/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/10/perevod-eshhyo-101-lovushka-temnoklyka-grimtooth-traps-too-chast-2{/}?",
+			"destination": "/posts/articles/grimtooth-traps-too-part2/",
 			"permanent": true
 		},
 		{

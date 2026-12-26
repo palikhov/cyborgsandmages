@@ -1,0 +1,36 @@
+{
+  "id": "RL-039",
+  "slug": "realmslore-the-chalice-of-serpents-part-2",
+  "hashes": {
+    "draft": "52b8d58e2ba6abf9b4f8ba709783ad4503e62b32750baccbf3f1fb13389d264d",
+    "snapshot": "94c395f24985cd0c3ef988c3bc58fe17c9e972aff4a41074ed5c73ca7f4b6cd5",
+    "glossary": "dd3954d9b8e0808287bec4fce17c8ef34f4bfd6469d5a28e8c3f0c51cedb5341"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "sap",
+      "proposed": "древесный сок",
+      "current": [
+        "дубинка"
+      ]
+    },
+    {
+      "name": "Black Flame",
+      "proposed": "Чёрное Пламя",
+      "current": [
+        "Чёрное Пламя",
+        "чёрное пламя"
+      ]
+    },
+    {
+      "name": "Order",
+      "proposed": "Орден",
+      "current": [
+        "орден"
+      ]
+    }
+  ]
+}

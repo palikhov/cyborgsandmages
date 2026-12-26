@@ -1,0 +1,42 @@
+{
+  "id": "RL-046",
+  "slug": "realmslore-melvos-hammerstars-part-4",
+  "hashes": {
+    "draft": "79ab19d565cc8413d6b75a2816b31a2513cff3e42426afac459e3c4f3ac36174",
+    "snapshot": "db1c83368d97fd064fcb82867f4b191db53c6103eac87f1820a3f83ee3ccf056",
+    "glossary": "35dda4f912450947a08f3528938e29a6b307ca00dcccd66560890795e81cb8c7"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "scrip",
+      "proposed": "долевое свидетельство",
+      "current": [
+        "листок"
+      ]
+    },
+    {
+      "name": "government",
+      "proposed": "правительство",
+      "current": [
+        "казна"
+      ]
+    },
+    {
+      "name": "Claws",
+      "proposed": "Когти",
+      "current": [
+        "клешня"
+      ]
+    },
+    {
+      "name": "bailiffs",
+      "proposed": "судебные приставы",
+      "current": [
+        "Попечители"
+      ]
+    }
+  ]
+}

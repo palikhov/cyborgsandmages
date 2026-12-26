@@ -1,0 +1,78 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Black Mysteries 1.html",
+      "title": "Realmslore: The Black Mysteries, Part One",
+      "printId": "dnd/rl/20050126a",
+      "sha256": "e12c7c38dba4c01d09e64c15fe181eec8430421b0bc373db7aa6c858c59fb691",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore The Black Mysteries, Part One By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050126a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050126a&pf=true",
+      "date": "2005-01-26",
+      "by": "Ed Greenwood",
+      "first": "As the trading tentacles of Thay spread across Faerûn, so do rumors and gossip about the Land o",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a\">The Black Mysteries, Part One</a> (2005-01-26)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a\">The Black Mysteries, Part One</a> (2005-01-26)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-040",
+      "title": "Realmslore: The Black Mysteries, Part One",
+      "x": "dnd/rl/20050126a",
+      "date": "2005-01-26",
+      "heading": "The Black Mysteries, Part One By Ed Greenwood",
+      "start": "As the trading tentacles of Thay spread across Faerûn, so do rumo",
+      "beforeBio": "More about thaebra, maeraede, and other alchemicals follows in the next installment of this column."
+    },
+    {
+      "id": "RL-041",
+      "title": "Realmslore: The Black Mysteries, Part Two",
+      "x": "dnd/rl/20050202a",
+      "date": "2005-02-02",
+      "heading": "The Black Mysteries, Part Two By Ed Greenwood",
+      "start": "First, take a look at thaebra and maeraede. Thaebra: Thaebra (\"TH",
+      "beforeBio": "Specific symbols used by the Order of the Black Flame, and more about their Mysteries, follow in the next installment of this column."
+    },
+    {
+      "id": "RL-042",
+      "title": "Realmslore: The Black Mysteries, Part Three",
+      "x": "dnd/rl/20050209a",
+      "date": "2005-02-09",
+      "heading": "The Black Mysteries, Part Three By Ed Greenwood",
+      "start": "Members of the Order of the Black Flame seldom advertise their pr",
+      "beforeBio": "el within and flame the shroud.\" Curses used by Order members include the following: \"Ashes!\" \"Bloodflame!\" \"Burn me!\" \"Douse all!\" \"Mark of the god!\" \"Quench!\""
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20050126a",
+    "realmslore-the-black-mysteries-part-1",
+    "Realmslore: The Black Mysteries, Part One",
+    "The Black Mysteries, Part One",
+    "Realmslore The Black Mysteries, Part One By Ed Greenwood",
+    "As the trading tentacles of Thay spread across Faerûn, so do rumors an",
+    "aede, and other alchemicals follows in the next installment of this column.",
+    "Предания Королевств. Чёрные тайны, часть 1"
+  ],
+  "hits": [],
+  "snapshot": "f62639c389d79fad91dfae1ccb836cd9f81bb1720b89194677d901c026f9e38f",
+  "draft": "7e6d5660d29fe73cfcf126e673dac567175886adce3aac2fdde77842526caa0d",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 12,
+    "i": 5,
+    "img": 1,
+    "b": 3
+  },
+  "articleBlocks": 12
+}
