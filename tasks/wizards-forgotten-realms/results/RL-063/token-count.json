@@ -1,0 +1,14 @@
+{
+  "method": "remove matched hrefs, re.findall [a-z0-9]+ , lowercase",
+  "handOff": 2011,
+  "check": 2010,
+  "nonAscii": [
+    [
+      "sêlune",
+      [
+        "s",
+        "lune"
+      ]
+    ]
+  ]
+}

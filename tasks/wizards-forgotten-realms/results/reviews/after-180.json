@@ -1,0 +1,677 @@
+{
+  "items": [
+    {
+      "id": "RL-060",
+      "state": "done",
+      "title": "Предания Королевств. Добромонета, часть 2",
+      "originalTitle": "The Coinkind (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-08-17",
+      "date": "2026-12-27T01:20:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050817a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050817a",
+          "dnd/rl/20050817a",
+          "The Coinkind (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4076147cdb2b3d0dd04b0ab4e0e9a9b3535f9e326bfe7e853e49821bff55b31d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/dndacc/881590000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 116,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-всё-было-на-самом-деле",
+        "об-авторе"
+      ],
+      "references": 115,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Coinkind (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050817a",
+      "mdxSha256": "dd73f1eb35293f354b7082f2b3f8850f997186585ab547594c4a8873aed6ad85",
+      "draftSha256": "616ed6adf494b2c0886a275eb69eb5e37ebaaeb6c5f2347ed9d76bb9d50e6c78",
+      "snapshotSha256": "f3b3324b3466ef9529249c301484a2821683df293cabe74d82514dd3d5e1fd67",
+      "new": 52,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-061",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 1",
+      "originalTitle": "Uthmere (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-08-31",
+      "date": "2026-12-27T01:24:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050831a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050831a",
+          "dnd/rl/20050831a",
+          "Uthmere (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fe8ca47b268a5ef7645b31b7006628a17757a77e625ce8362a8d0d6ae5c6181b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 173,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "всё-что-душе-угодно",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "об-авторе"
+      ],
+      "references": 172,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050831a",
+      "mdxSha256": "bea5b868573e7882fff7093b15c2ec88f41e9970c4e3252dc50278ff4a4db21f",
+      "draftSha256": "058c9074170f208025ab125d5206b92f5384fc5276f957ad91970551d45cf097",
+      "snapshotSha256": "6f2f301dc7d94ba8e089fec8523aa9d7a4752406e1486d16d4e7ff4f6c8fcee6",
+      "new": 84,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-062",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 2",
+      "originalTitle": "Uthmere (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-09-14",
+      "date": "2026-12-27T01:27:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050914a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050914a",
+          "dnd/rl/20050914a",
+          "Uthmere (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "80de6bcb6c649f29034c0a78dc1b30863e361b1c361994a8281150f6e3ba9ea5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 174,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-бросается-в-глаза-в-утмире",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "об-авторе"
+      ],
+      "references": 174,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050914a",
+      "mdxSha256": "60f5ee19fbc9a75a7f4455b48fa3f71008a5d2276f416bc8ecd51259b2606d12",
+      "draftSha256": "ddc76cd01da931d401b7503ddabdb77c494d8dd4b6560f5bf08371032b568eae",
+      "snapshotSha256": "4a321fe76d52f4a4375b2cdfbae1b2e3a595f5332de2f2f56a41b0d96d6a4d4c",
+      "new": 108,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-063",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 3",
+      "originalTitle": "Uthmere (Part Three)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-09-28",
+      "date": "2026-12-27T01:32:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050928a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050928a",
+          "dnd/rl/20050928a",
+          "Uthmere (Part Three)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e3fedb7626cb2309d75bff1779c40a02f34461e0b40cd9f6db1bdcf586106f10",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 200,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "утмир-днём-и-ночью",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "об-авторе"
+      ],
+      "references": 200,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Three) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050928a",
+      "mdxSha256": "e1aeea5f1f819465f9dc85bb187f5f3acc1a3670f13046f1f0219d55577accee",
+      "draftSha256": "87220175927aed4dbe9922f4173b27a7b674430120c85fa6127ab2a15ec71faa",
+      "snapshotSha256": "963587bbb300ab19da458493757f9289af12a3b13bf20a80470c3331ef45dbb9",
+      "new": 109,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-064",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 4",
+      "originalTitle": "Uthmere (Part Four)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-10-12",
+      "date": "2026-12-27T01:35:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051012a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051012a",
+          "dnd/rl/20051012a",
+          "Uthmere (Part Four)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bbe18e7e1c0e2bb2a37195f055cb4767054955e08a07a6e4fbe83c43a7b92d99",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 176,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-посмотреть-в-первую-очередь",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 176,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Four) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051012a",
+      "mdxSha256": "dff4588aafdfd4118ed8bc394ff00f09de832bac3ef93401fa7d5a04777fe73b",
+      "draftSha256": "0d9e9dfdc9dd6f72339467ede553dbc561875f54557468e49c19bd61032da82b",
+      "snapshotSha256": "7cc9b1c52ca8f3c537cfbd2a41665f6226a33e0809c2bb9a71bda2df9047ca2b",
+      "new": 90,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-065",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 5",
+      "originalTitle": "Uthmere (Part Five)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-10-26",
+      "date": "2026-12-27T01:37:51+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051026a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051026a",
+          "dnd/rl/20051026a",
+          "Uthmere (Part Five)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ada2c5e0100891bea8c6747c6fbb28a4501c8fe39411cfb5116949d25f0a68a4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 115,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-посмотреть-во-вторую-очередь",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 115,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Five) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051026a",
+      "mdxSha256": "11488b8f239956d6ffd075cb3dbb80ccba279b0b2798c5a09c47e848d64d2d80",
+      "draftSha256": "22361aee6e4da7b747ce624a84d5b1078b0d99e3f80a123585f2de3581de161e",
+      "snapshotSha256": "545f40b4e2003e0fc4750353a7d18f06b6d238150d3761780e188b5544e16601",
+      "new": 56,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-066",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 6",
+      "originalTitle": "Uthmere (Part Six)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-11-09",
+      "date": "2026-12-27T01:41:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051109a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051109a",
+          "dnd/rl/20051109a",
+          "Uthmere (Part Six)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "22f4f606198443bf75fd5df044d024763530d9bc1dc83f23f8ddeeaaae09bfc5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 137,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "где-остановиться",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 137,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Six) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051109a",
+      "mdxSha256": "c77dc7eebcf84dd135563ec2c75361f71102aab56c8adf96c0ffbdf56a26c7ca",
+      "draftSha256": "73584857a63f5267ab83d77845e21080431263b7e81b669e72e0d231f68ab688",
+      "snapshotSha256": "2ee32323c2046a7492e68f47bf3909d689163b4369ddbef7ddda9a49b980bd73",
+      "new": 67,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-067",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 7",
+      "originalTitle": "Uthmere (Part Seven)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-11-23",
+      "date": "2026-12-27T01:44:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051123a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051123a",
+          "dnd/rl/20051123a",
+          "Uthmere (Part Seven)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b0106c79097ea8a0e0ca2b46e67559c2c2be02359769cfeac0053416a197b32a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 146,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "где-ещё-остановиться",
+        "дворец-лорда-утлейна",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "об-авторе"
+      ],
+      "references": 146,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Seven) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051123a",
+      "mdxSha256": "017c798c17dac4261de7862ae300ee69723575b807cd9ac4c521348248ba6e94",
+      "draftSha256": "15c8632c2502f94bfad58d73b98d1345087c48fd16be0c2d57fe2e65f4578177",
+      "snapshotSha256": "d80e86302e62cf9da09f135a7b7235a5a804249686ec750de7f10841e602a1d0",
+      "new": 65,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-068",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 8",
+      "originalTitle": "Uthmere (Part Eight)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-12-07",
+      "date": "2026-12-27T01:49:44+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051207a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051207a",
+          "dnd/rl/20051207a",
+          "Uthmere (Part Eight)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1c5ef556ea49505422a766fdac901f3a7124202358f76c3b8ada61c2afbb69f7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9",
+        "#10"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 203,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "высокий-престол",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "об-авторе"
+      ],
+      "references": 202,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Eight) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051207a",
+      "mdxSha256": "76931168cb37de94a3e93cd785e8d75610c7a2acef083a7d79d7e69be9bae9bc",
+      "draftSha256": "a11fd0229bc465088d0d60fa5c607c41faa1ec67b2e827e05e0646c4dd7a30f1",
+      "snapshotSha256": "12705f5b5b115df846641dcefddd6b2dac205daea88c330874be9f3e2bc6b70d",
+      "new": 86,
+      "changedLines": 6
+    },
+    {
+      "id": "RL-069",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 9",
+      "originalTitle": "Uthmere (Part Nine)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-12-21",
+      "date": "2026-12-27T01:53:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051221a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051221a",
+          "dnd/rl/20051221a",
+          "Uthmere (Part Nine)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "724732f1ad1d9d9cd44f59e2f07b071b485ad6f7121d14ec85ce873c2e984179",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 142,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "тень-растёт",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "об-авторе"
+      ],
+      "references": 142,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Nine) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051221a",
+      "mdxSha256": "6948301e7e2a56fc5e38b9e09d7ea11fecd69f9ef913d7feeaa57bb2816e4071",
+      "draftSha256": "4bbf6dfcf6b32c807d3f028bedd6e894135ed7259d9f2092a1cf44b94fabe38c",
+      "snapshotSha256": "717b1ff8bec3708532f355b57bda6985c13f3d7e30ec5d0239dc155d6d40a543",
+      "new": 64,
+      "changedLines": 4
+    }
+  ],
+  "pairs": 1582,
+  "uniqueImages": 0,
+  "new": 781,
+  "changedLines": 42
+}

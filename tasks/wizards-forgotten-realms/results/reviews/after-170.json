@@ -1,0 +1,556 @@
+{
+  "items": [
+    {
+      "id": "RL-050",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 8",
+      "originalTitle": "Melvos Hammerstars, Part Eight",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-05-25",
+      "date": "2026-12-26T18:15:44+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050525a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050525a",
+          "dnd/rl/20050525a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Eight"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ffaf5aa3fc4b2bce769ce5f6deeaed24e23b1deccfac0cee69cc498550130f3a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 114,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "тайны-тёмные-и-не-очень",
+        "об-авторе"
+      ],
+      "references": 114,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Eight A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050525a",
+      "mdxSha256": "3245c3e82152b9c48018c3be0cc4eb341474db080c8007fbe75b3f858e79d5c4",
+      "draftSha256": "8dd869749722dc18a1dc978e8f866716c5dabc6c94da1fd0fe7735e8c54750ef",
+      "snapshotSha256": "27f2a31e6d57935c7f62b3c90a3c8c03ee79102133ecef0911d1ed65df576f58",
+      "new": 63,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-051",
+      "state": "done",
+      "title": "Предания Королевств. Можно ли верить преданиям? Часть 1",
+      "originalTitle": "Trusting in Lore, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-08",
+      "date": "2026-12-26T18:21:29+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+          "dnd/rl/20050608a",
+          "Realmslore: Trusting in Lore, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "67627dd6357bf7808f495a127a1e358b48aedd060db85028062191dbb560c781",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 81,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда-о-тарнвуде",
+        "об-авторе"
+      ],
+      "references": 78,
+      "incoming": [],
+      "sourceHeading": "Realmslore Trusting in Lore, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050608a",
+      "mdxSha256": "0488275b93c2cb214d499254f665c537432340edb9609597f7877d2fdd386432",
+      "draftSha256": "422be89d23dc2367facdf2f41a1a62a850bc2c1e4786f7c9873b0417501b5bb4",
+      "snapshotSha256": "f13cee637f7e537b1b6c611db7516fa6b3a3f2a66ff04ff6810a2bb04d67724c",
+      "new": 29,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-052",
+      "state": "done",
+      "title": "Предания Королевств. Можно ли верить преданиям? Часть 2",
+      "originalTitle": "Trusting in Lore, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-15",
+      "date": "2026-12-27T00:50:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050615a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050615a",
+          "dnd/rl/20050615a",
+          "Realmslore: Trusting in Lore, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "56ff08eaedc67b0e48709cfd2fa513f4a5edbc2f87ac9296a0f24c4b7b90afe6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 107,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-открылась-правда",
+        "об-авторе"
+      ],
+      "references": 104,
+      "incoming": [],
+      "sourceHeading": "Realmslore Trusting in Lore, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050615a",
+      "mdxSha256": "32338284d4cbd0f417f68ca06bc75f3930293e5ca581dbf1e8c2a1f32829bcc7",
+      "draftSha256": "ed28da97780977a34b8927a1ba38128a2905bb3ea0b7228ad2baefbfbd54327a",
+      "snapshotSha256": "62aceaee091d1adfb109750e63c66590dbaf30d1b7304196166227725f2881e6",
+      "new": 49,
+      "changedLines": 1
+    },
+    {
+      "id": "RL-053",
+      "state": "done",
+      "title": "Предания Королевств. «Хохотушка», часть 1",
+      "originalTitle": "Laughing Lass, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-22",
+      "date": "2026-12-27T00:55:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050622a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050622a",
+          "dnd/rl/20050622a",
+          "Realmslore: Laughing Lass, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "816a6786a64279101763e96f706cb10cacc10eee3567d2f006aa515d3a3ebb06",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-из-слухов-рождается-блистательная-легенда",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Realmslore Laughing Lass, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050622a",
+      "mdxSha256": "67b2e3ec3d70d1bd2e0ee63a3644d7d3fdafadeefde7d4fe8a8ba9cf80b693ff",
+      "draftSha256": "604c1bd511a885c4e22b0e0aa8380be340de8d0ad1455176369e5c4b4fa8e809",
+      "snapshotSha256": "fab00dd982def4bacc87d1dfbe9d553cbb48e79efa43cd6fa24fd73f244575e0",
+      "new": 40,
+      "changedLines": 10
+    },
+    {
+      "id": "RL-054",
+      "state": "done",
+      "title": "Предания Королевств. «Хохотушка», часть 2",
+      "originalTitle": "Laughing Lass, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-29",
+      "date": "2026-12-27T00:58:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050629a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050629a",
+          "dnd/rl/20050629a",
+          "Realmslore: Laughing Lass, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9d514c696f8c271be36400c82c38c85d4f139952f813c8e37f6c31eaa91d7525",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 124,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "правда",
+        "об-авторе"
+      ],
+      "references": 122,
+      "incoming": [],
+      "sourceHeading": "Realmslore Laughing Lass, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050629a",
+      "mdxSha256": "c28545e34e6e6a13d4500f0287bc56daf46fa3bf85948a79a05dc21e4307701f",
+      "draftSha256": "a65f658fa44edb31199ebd50ca474196a5a2dc979a9cfd5b90491a98bf8728ea",
+      "snapshotSha256": "bbbb0854041fc85e516e31f269da2e47041851fd0f91f833800492ccec3b9ac2",
+      "new": 51,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-055",
+      "state": "done",
+      "title": "Предания Королевств. Злодейские приманки, часть 1",
+      "originalTitle": "Villainous Lures, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-06",
+      "date": "2026-12-27T01:01:16+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050706a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050706a",
+          "dnd/rl/20050706a",
+          "Realmslore: Villainous Lures, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0441dc947e61bcb3ec7c6a1813115fb490486da4eb496aee7419f23e2113c378",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "мелкая-рыбёшка",
+        "об-авторе"
+      ],
+      "references": 90,
+      "incoming": [],
+      "sourceHeading": "Realmslore Villainous Lures, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050706a",
+      "mdxSha256": "6dedc6c3176e8fd4c4f4ff9ba6a0c14e4ecb9b10de9a0669a07f1db1925f7e5e",
+      "draftSha256": "c86660501372fd8d40ee8976a0554aedf45b2a2cc4f8cf4ab373dd04aa2e3267",
+      "snapshotSha256": "fcf4b70d9bb5af946634f113f20cad4917a9c195d7208124228c5668638eb39e",
+      "new": 52,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-056",
+      "state": "done",
+      "title": "Предания Королевств. Злодейские приманки, часть 2",
+      "originalTitle": "Villainous Lures, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-13",
+      "date": "2026-12-27T01:04:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050713a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050713a",
+          "dnd/rl/20050713a",
+          "Villainous Lures, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "613c36ac95cac3f780045099949660a5dd49b42485bda8800cb79c08ec87d78f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/178720000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 99,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "крупная-рыба",
+        "об-авторе"
+      ],
+      "references": 97,
+      "incoming": [],
+      "sourceHeading": "Realmslore Villainous Lures, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050713a",
+      "mdxSha256": "82fc59dcbbe7cfcbfe4868a81003c3eb70490ecb39c554eb86a4ead1dd4f85c6",
+      "draftSha256": "24129a1c2962cae531c384f450b530c039726afeed4e466aee61609787d7b9aa",
+      "snapshotSha256": "5c621df6a3b5aab088827ee65b422264e30283030d69054a57f82ecccce0e7de",
+      "new": 48,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-057",
+      "state": "done",
+      "title": "Предания Королевств. Городская стража Вотердипа, часть 1",
+      "originalTitle": "The City Watch of Waterdeep, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-20",
+      "date": "2026-12-27T01:08:13+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050720a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050720a",
+          "dnd/rl/20050720a",
+          "The City Watch of Waterdeep, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cc940b231c4ed4f9513691b06a179b93a1f0e9c87e9ce39b1663b5da8959424f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 143,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "знай-свою-стражу",
+        "об-авторе"
+      ],
+      "references": 141,
+      "incoming": [],
+      "sourceHeading": "Realmslore The City Watch of Waterdeep, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050720a",
+      "mdxSha256": "8085001cc82ef99e885c417dbaadf71ae5d346d2d67c23fc57b1bcf00ffea3fb",
+      "draftSha256": "be0438fff060e2734d7b85bae321610f3e2d24e28b14f24c83045268296add18",
+      "snapshotSha256": "cf369ba920985e6c4b3d480a43df4e942e8bde014cadcb7bf730ef0c6f73bde5",
+      "new": 81,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-058",
+      "state": "done",
+      "title": "Предания Королевств. Городская стража Вотердипа, часть 2",
+      "originalTitle": "The City Watch of Waterdeep, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-27",
+      "date": "2026-12-27T01:11:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050727a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050727a",
+          "dnd/rl/20050727a",
+          "The City Watch of Waterdeep, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "271f05f6735a3025eab3237a57672ff7cbfd896fe0e03005ce2f857d40c9a8d1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 119,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "всякая-всячина-о-страже",
+        "формы-обращения",
+        "отдание-чести",
+        "жалованье",
+        "об-авторе"
+      ],
+      "references": 118,
+      "incoming": [],
+      "sourceHeading": "Realmslore The City Watch of Waterdeep, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050727a",
+      "mdxSha256": "8c1b06954cb1eb555d12c6215f313124c4b55cc29232713abf840229b914484a",
+      "draftSha256": "0c02f07116c2b4e6be209967d3a84bb6200e9c9a684f02e8e25826c15fa2c01f",
+      "snapshotSha256": "3d3c5202f21495dfc6e33e0ee171640abbd9c4b9e2ba79383e63c487d4e153c1",
+      "new": 62,
+      "changedLines": 7
+    },
+    {
+      "id": "RL-059",
+      "state": "done",
+      "title": "Предания Королевств. Добромонета, часть 1",
+      "originalTitle": "The Coinkind (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-08-03",
+      "date": "2026-12-27T01:15:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050803a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050803a",
+          "dnd/rl/20050803a",
+          "The Coinkind (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "99405a1277427cce1d320e2d97c05793febb7a290b8bb068bb6a06b469f2ed64",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Coinkind (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050803a",
+      "mdxSha256": "c6e27c6d9ab83243fe329bc4c06ba592405c1f004420a42ccbd923da5355cf70",
+      "draftSha256": "56f5dc3ca95bbf1a7c6b8e6f6b8b838f8ecb3e92d370ada8d471c446b1fdb18f",
+      "snapshotSha256": "69c4f88a1c737e769db16ca75999db46d0bdb78dbf8eb202682e05d56dedc106",
+      "new": 40,
+      "changedLines": 3
+    }
+  ],
+  "pairs": 1063,
+  "uniqueImages": 0,
+  "new": 515,
+  "changedLines": 46
+}

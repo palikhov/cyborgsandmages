@@ -158,6 +158,10 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx`
 
+## <http://archive.wizards.com/default.asp?x=products/dndacc/881590000>
+
+- `src/content/posts/forgotten-realms/realmslore-the-coinkind-part-2.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=products/dndacc/881690000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
@@ -260,12 +264,17 @@
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-17-the-ice-prison.mdx`
 
+## <http://archive.wizards.com/default.asp?x=products/fracc/178720000>
+
+- `src/content/posts/forgotten-realms/realmslore-villainous-lures-part-2.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=products/fracc/179290000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-2-down-on-their-luck.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/fracc/881620000>
 
+- `src/content/posts/forgotten-realms/realmslore-the-city-watch-of-waterdeep-part-2.mdx`
 - `src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx`

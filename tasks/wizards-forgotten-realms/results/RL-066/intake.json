@@ -1,0 +1,22 @@
+{
+  "id": "RL-066",
+  "slug": "realmslore-uthmere-part-6",
+  "hashes": {
+    "draft": "73584857a63f5267ab83d77845e21080431263b7e81b669e72e0d231f68ab688",
+    "snapshot": "2ee32323c2046a7492e68f47bf3909d689163b4369ddbef7ddda9a49b980bd73",
+    "glossary": "d4bb982c2f1370f60dc0c2ca0c69e3e177774c6edc357f4b07a8bb9722c1d6b9"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "wood",
+      "proposed": "дрова",
+      "current": [
+        "роща",
+        "дерево"
+      ]
+    }
+  ]
+}

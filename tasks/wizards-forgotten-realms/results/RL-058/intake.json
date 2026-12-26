@@ -1,0 +1,43 @@
+{
+  "id": "RL-058",
+  "slug": "realmslore-the-city-watch-of-waterdeep-part-2",
+  "hashes": {
+    "draft": "0c02f07116c2b4e6be209967d3a84bb6200e9c9a684f02e8e25826c15fa2c01f",
+    "snapshot": "3d3c5202f21495dfc6e33e0ee171640abbd9c4b9e2ba79383e63c487d4e153c1",
+    "glossary": "cc8d438bd27713a2efe732821e046d41bb74a4adf0041b4b3166453eeeff959b"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "mob",
+      "proposed": "толпа",
+      "current": [
+        "толпа"
+      ]
+    },
+    {
+      "name": "sir",
+      "proposed": "«сэр»",
+      "current": [
+        "сэр",
+        "сударь"
+      ]
+    },
+    {
+      "name": "titles",
+      "proposed": "звания",
+      "current": [
+        "титулы"
+      ]
+    },
+    {
+      "name": "temple",
+      "proposed": "висок",
+      "current": [
+        "храм"
+      ]
+    }
+  ]
+}

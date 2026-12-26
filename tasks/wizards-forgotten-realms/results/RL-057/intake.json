@@ -1,0 +1,64 @@
+{
+  "id": "RL-057",
+  "slug": "realmslore-the-city-watch-of-waterdeep-part-1",
+  "hashes": {
+    "draft": "be0438fff060e2734d7b85bae321610f3e2d24e28b14f24c83045268296add18",
+    "snapshot": "cf369ba920985e6c4b3d480a43df4e942e8bde014cadcb7bf730ef0c6f73bde5",
+    "glossary": "ac56fb910162544180fb5ffc92798e6a45b50a2075b70aaaa00e7480c246db71"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "search",
+      "proposed": "поиски",
+      "current": [
+        "Поиск"
+      ]
+    },
+    {
+      "name": "sir",
+      "proposed": "сударь",
+      "current": [
+        "сэр"
+      ]
+    },
+    {
+      "name": "sword",
+      "proposed": "меч",
+      "current": [
+        "меч",
+        "Меч"
+      ]
+    },
+    {
+      "name": "commander",
+      "proposed": "командир",
+      "current": [
+        "Командир"
+      ]
+    },
+    {
+      "name": "watchlord",
+      "proposed": "лорд Стражи",
+      "current": [
+        "лорд-дозорный"
+      ]
+    },
+    {
+      "name": "immunity",
+      "proposed": "иммунитет",
+      "current": [
+        "иммунитет"
+      ]
+    },
+    {
+      "name": "magistrate",
+      "proposed": "магистр",
+      "current": [
+        "судья"
+      ]
+    }
+  ]
+}

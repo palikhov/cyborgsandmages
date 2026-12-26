@@ -1,0 +1,50 @@
+{
+  "id": "RL-062",
+  "slug": "realmslore-uthmere-part-2",
+  "hashes": {
+    "draft": "ddc76cd01da931d401b7503ddabdb77c494d8dd4b6560f5bf08371032b568eae",
+    "snapshot": "4a321fe76d52f4a4375b2cdfbae1b2e3a595f5332de2f2f56a41b0d96d6a4d4c",
+    "glossary": "38b707262f23dcaab8be1e045941ff5ff743e3dacf74021fcda197e882dde3ad"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "port",
+      "proposed": "порт",
+      "current": [
+        "Порт"
+      ]
+    },
+    {
+      "name": "leggings",
+      "proposed": "ноговицы",
+      "current": [
+        "поножи"
+      ]
+    },
+    {
+      "name": "Cudgel",
+      "proposed": "Дубинка",
+      "current": [
+        "дубинка"
+      ]
+    },
+    {
+      "name": "death",
+      "proposed": "смертная казнь",
+      "current": [
+        "Смерть",
+        "смерть"
+      ]
+    },
+    {
+      "name": "braziers",
+      "proposed": "жаровни",
+      "current": [
+        "жаровни"
+      ]
+    }
+  ]
+}

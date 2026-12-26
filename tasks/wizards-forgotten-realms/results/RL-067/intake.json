@@ -1,0 +1,21 @@
+{
+  "id": "RL-067",
+  "slug": "realmslore-uthmere-part-7",
+  "hashes": {
+    "draft": "15c8632c2502f94bfad58d73b98d1345087c48fd16be0c2d57fe2e65f4578177",
+    "snapshot": "d80e86302e62cf9da09f135a7b7235a5a804249686ec750de7f10841e602a1d0",
+    "glossary": "31a7df38511ab419fc141f60b4cef5eb3ab129b9a18642d6de467175dad9d813"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "wings",
+      "proposed": "крылья",
+      "current": [
+        "флигели"
+      ]
+    }
+  ]
+}

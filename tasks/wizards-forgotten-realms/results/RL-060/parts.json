@@ -1,0 +1,81 @@
+{
+  "parts": [
+    {
+      "file": ".agent-tmp/wizards-fr-job/ahead/198d8702f7d488a36d06eb148d072f57d191bfa8e351a28cc487bd0aec76995b.html",
+      "sourceUrl": "https://web.archive.org/web/20161101073756id_/http://archive.wizards.com/default.asp?x=dnd/rl/20050817a",
+      "sha256": "198d8702f7d488a36d06eb148d072f57d191bfa8e351a28cc487bd0aec76995b",
+      "title": "The Coinkind (Part Two)",
+      "printId": "dnd/rl/20050817a",
+      "textCopy": {
+        "file": "originals/wizards-forgotten-realms/RL/Coinkind 2.html",
+        "title": "The Coinkind (Part Two)",
+        "printId": "dnd/rl/20050817a",
+        "sha256": "1a6f28a04a99f26d8435b78c8afac1d9441d51411cacc86163a7b416695b4406"
+      },
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore The Coinkind (Part Two) By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050817a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050817a",
+      "print": "http://archive.wizards.com/default.asp?x=dnd/rl/20050817a&pf=true",
+      "date": "2005-08-17",
+      "by": "Ed Greenwood",
+      "first": "The Reality",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050817a\">The Coinkind (Part Two)</a> (2005-08-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050817a\">The Coinkind (Part Two)</a> (2005-08-17)</li>"
+      ],
+      "links": [
+        "http://archive.wizards.com/default.asp?x=products/dndacc/881590000"
+      ],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-059",
+      "characterNames": {},
+      "title": "The Coinkind (Part One)",
+      "x": "dnd/rl/20050803a",
+      "date": "2005-08-03",
+      "heading": "The Coinkind (Part One) By Ed Greenwood",
+      "start": "The Legend Word is spreading fast of a series of mysterious gift-",
+      "beforeBio": "Who is behind these acts of kindness? Find out next week."
+    },
+    {
+      "id": "RL-060",
+      "characterNames": {},
+      "title": "The Coinkind (Part Two)",
+      "x": "dnd/rl/20050817a",
+      "date": "2005-08-17",
+      "heading": "The Coinkind (Part Two) By Ed Greenwood",
+      "start": "The Reality Elminster found the truth about the Coinkind to be ra",
+      "beforeBio": " of coinage to those in need. He suspects she helps shopkeepers and crafters because her father made his millions exploiting such people, but it's only a guess."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20050817a",
+    "realmslore-the-coinkind-part-2",
+    "The Coinkind (Part Two)",
+    "The Coinkind (Part Two)",
+    "Realmslore The Coinkind (Part Two) By Ed Greenwood",
+    "The Reality",
+    "her father made his millions exploiting such people, but it's only a guess.",
+    "Предания Королевств. Добромонета, часть 2"
+  ],
+  "hits": [],
+  "snapshot": "f3b3324b3466ef9529249c301484a2821683df293cabe74d82514dd3d5e1fd67",
+  "draft": "616ed6adf494b2c0886a275eb69eb5e37ebaaeb6c5f2347ed9d76bb9d50e6c78",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "p": 16,
+    "b": 4,
+    "i": 9,
+    "a": 1,
+    "img": 2
+  },
+  "articleBlocks": 16
+}

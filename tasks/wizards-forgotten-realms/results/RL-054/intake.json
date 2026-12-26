@@ -1,0 +1,42 @@
+{
+  "id": "RL-054",
+  "slug": "realmslore-laughing-lass-part-2",
+  "hashes": {
+    "draft": "a65f658fa44edb31199ebd50ca474196a5a2dc979a9cfd5b90491a98bf8728ea",
+    "snapshot": "bbbb0854041fc85e516e31f269da2e47041851fd0f91f833800492ccec3b9ac2",
+    "glossary": "65326d87803bfa283405ea269841a86055474411c7b3a871e669835dec19b082"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "ribs",
+      "proposed": "шпангоуты",
+      "current": [
+        "рёбра"
+      ]
+    },
+    {
+      "name": "spars",
+      "proposed": "рангоут",
+      "current": [
+        "жердь"
+      ]
+    },
+    {
+      "name": "cabins",
+      "proposed": "каюты",
+      "current": [
+        "избушки"
+      ]
+    },
+    {
+      "name": "modifier",
+      "proposed": "модификатор",
+      "current": [
+        "модификатор"
+      ]
+    }
+  ]
+}

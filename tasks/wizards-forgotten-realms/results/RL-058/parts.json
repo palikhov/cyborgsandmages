@@ -1,0 +1,81 @@
+{
+  "parts": [
+    {
+      "file": ".agent-tmp/wizards-fr-job/ahead/b7ba644e68243d92ae74b6c43c20890519b7f0ec4ae544fb3d3ad6861d3077b4.html",
+      "sourceUrl": "https://web.archive.org/web/20161101073651id_/http://archive.wizards.com/default.asp?x=dnd/rl/20050727a",
+      "sha256": "b7ba644e68243d92ae74b6c43c20890519b7f0ec4ae544fb3d3ad6861d3077b4",
+      "title": "The City Watch of Waterdeep, Part Two",
+      "printId": "dnd/rl/20050727a",
+      "textCopy": {
+        "file": "originals/wizards-forgotten-realms/RL/City Watch of Waterdeep 2.html",
+        "title": "The City Watch of Waterdeep, Part Two",
+        "printId": "dnd/rl/20050727a",
+        "sha256": "bcecbb7e39aa44b28b5bc2876617be77b892b2fbaf8a927e7b483917ea1dd730"
+      },
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore The City Watch of Waterdeep, Part Two By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050727a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050727a",
+      "print": "http://archive.wizards.com/default.asp?x=dnd/rl/20050727a&pf=true",
+      "date": "2005-07-27",
+      "by": "Ed Greenwood",
+      "first": "Watch Sundries",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050727a\">The City Watch of Waterdeep, Part Two</a> (2005-07-27)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050727a\">The City Watch of Waterdeep, Part Two</a> (2005-07-27)</li>"
+      ],
+      "links": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000"
+      ],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-057",
+      "characterNames": {},
+      "title": "The City Watch of Waterdeep, Part One",
+      "x": "dnd/rl/20050720a",
+      "date": "2005-07-20",
+      "heading": "The City Watch of Waterdeep, Part One By Ed Greenwood",
+      "start": "Know Thy Watch Waterdeep has both a standing army (the City Guard",
+      "beforeBio": "Read about salutes, forms of address, and more in next week's article."
+    },
+    {
+      "id": "RL-058",
+      "characterNames": {},
+      "title": "The City Watch of Waterdeep, Part Two",
+      "x": "dnd/rl/20050727a",
+      "date": "2005-07-27",
+      "heading": "The City Watch of Waterdeep, Part Two By Ed Greenwood",
+      "start": "Watch Sundries Watch members inevitably become experts in particu",
+      "beforeBio": "To learn more about the City Watch, please read City of Splendors: Waterdeep , a Forgotten Realms supplement."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20050727a",
+    "realmslore-the-city-watch-of-waterdeep-part-2",
+    "The City Watch of Waterdeep, Part Two",
+    "The City Watch of Waterdeep, Part Two",
+    "Realmslore The City Watch of Waterdeep, Part Two By Ed Greenwood",
+    "Watch Sundries",
+    ", please read City of Splendors: Waterdeep , a Forgotten Realms supplement.",
+    "Предания Королевств. Городская стража Вотердипа, часть 2"
+  ],
+  "hits": [],
+  "snapshot": "3d3c5202f21495dfc6e33e0ee171640abbd9c4b9e2ba79383e63c487d4e153c1",
+  "draft": "0c02f07116c2b4e6be209967d3a84bb6200e9c9a684f02e8e25826c15fa2c01f",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "p": 28,
+    "b": 8,
+    "i": 4,
+    "a": 1,
+    "img": 2
+  },
+  "articleBlocks": 28
+}

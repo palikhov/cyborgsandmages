@@ -1,0 +1,74 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Villainous Lures 2.html",
+      "title": "Villainous Lures, Part Two",
+      "printId": "dnd/rl/20050713a",
+      "sha256": "8620637d9d2fc63ce7f7cf9be79b06b112f3864ca3d0d9e925d28827c20064fb",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Villainous Lures, Part Two By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050713a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050713a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050713a&dcmp=ILC-RSSDND&pf=true",
+      "date": "2005-07-13",
+      "by": "Ed Greenwood",
+      "first": "Big Fish",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050713a\">Villainous Lures, Part Two</a> (2005-07-13)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050713a\">Villainous Lures, Part Two</a> (2005-07-13)</li>"
+      ],
+      "links": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/178720000"
+      ],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-055",
+      "characterNames": {},
+      "title": "Realmslore: Villainous Lures, Part One",
+      "x": "dnd/rl/20050706a",
+      "date": "2005-07-06",
+      "heading": "Villainous Lures, Part One By Ed Greenwood",
+      "start": "Small Fry Full accounts of the tall tales and deceptions practice",
+      "beforeBio": "Villains can come in more subtle versions. Find out more about the possibilities for evil deeds in next week's article."
+    },
+    {
+      "id": "RL-056",
+      "characterNames": {},
+      "title": "Villainous Lures, Part Two",
+      "x": "dnd/rl/20050713a",
+      "date": "2005-07-13",
+      "heading": "Villainous Lures, Part Two By Ed Greenwood",
+      "start": "Big Fish The most terrifying villains of lore and ballad are arch",
+      "beforeBio": "Learn more about villains in Champions of Ruin , a Forgotten Realms supplement."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20050713a",
+    "realmslore-villainous-lures-part-2",
+    "Villainous Lures, Part Two",
+    "Villainous Lures, Part Two",
+    "Realmslore Villainous Lures, Part Two By Ed Greenwood",
+    "Big Fish",
+    "n more about villains in Champions of Ruin , a Forgotten Realms supplement.",
+    "Предания Королевств. Злодейские приманки, часть 2"
+  ],
+  "hits": [],
+  "snapshot": "5c621df6a3b5aab088827ee65b422264e30283030d69054a57f82ecccce0e7de",
+  "draft": "24129a1c2962cae531c384f450b530c039726afeed4e466aee61609787d7b9aa",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 16,
+    "b": 5,
+    "i": 4,
+    "a": 1,
+    "img": 1
+  },
+  "articleBlocks": 16
+}

@@ -1,0 +1,4136 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060111a",
+  "title": "Rural Realms Architecture (Part One)",
+  "terms": [
+    {
+      "original": "Waterdeep",
+      "translation": "Вотердип",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 33,
+          "match": "Waterdeep",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, nar…"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast",
+      "translation": "Побережье Мечей",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 43,
+          "match": "Sword Coast",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space permits…"
+        },
+        {
+          "line": 18,
+          "column": 180,
+          "match": "Sword Coast",
+          "excerpt": "…mshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames crossed dia…"
+        }
+      ]
+    },
+    {
+      "original": "portal",
+      "translation": "портал",
+      "context": "Забытые Королевства, магический переход",
+      "notes": "Forging the Realms · RU-001, RU-004, RU-014, RU-016, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-010, RT-014, RT-015, RT-018, BK-003, BK-009, BK-014, BK-016, BK-026, BK-028, RL-012, RL-025, RL-028, RL-029, RL-030, RL-037, RL-054, RL-055, RL-060, RL-070",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 42,
+          "match": "portal",
+          "excerpt": "<p align=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at win…"
+        }
+      ]
+    },
+    {
+      "original": "Moonsea",
+      "translation": "Лунное море",
+      "context": "Забытые Королевства, озеро и прилегающий регион",
+      "notes": "Forging the Realms · PG-004, PG-010, PG-018, PG-019, PG-022, PG-023, PG-030, RT-002, RT-003, RL-016, RL-028, RL-029, RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 69,
+          "match": "Moonsea",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space permits (in other words, in al…"
+        }
+      ]
+    },
+    {
+      "original": "Faerûn, Faerun",
+      "translation": "Фаэрун",
+      "context": "Забытые Королевства, материк",
+      "notes": "Forging the Realms · RU-001, RU-006, RU-014, RU-015, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-029, PG-030, RT-001, RT-002, RT-003, RT-004, RT-008, RT-011, RT-012, RT-013, RT-014, RT-015, RT-018, RT-020, BK-001, BK-002, BK-003, BK-006, BK-007, BK-008, BK-009, BK-010, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-024, BK-026, BK-027, BK-031, RL-003, RL-011, RL-015, RL-016, RL-017, RL-025, RL-026, RL-030, RL-032, RL-033, RL-036, RL-040, RL-052, RL-054, RL-064, RL-068, RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 44,
+          "match": "Faerûn",
+          "excerpt": "<p align=\"left\">In settlements anywhere in Faerûn, local materials predominate, because they're easiest and cheapest for bui…"
+        }
+      ]
+    },
+    {
+      "original": "the Vast",
+      "translation": "Простор",
+      "context": "Забытые Королевства, регион",
+      "notes": "Гринвуд · PG-007, PG-012, PG-017, PG-019, PG-030, RT-010, RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 111,
+          "match": "the Vast",
+          "excerpt": "…in some areas (notably near Loudwater and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 302,
+          "match": "small",
+          "excerpt": "…ith rough-cast metal frames crossed diagonally by three or four bars, with small panes of glass leaded into place between the bars.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Cormyr",
+      "translation": "Кормир",
+      "context": "королевство",
+      "notes": "Гринвуд, м., род. Кормира · RU-002, PG-002, PG-003, PG-006, PG-007, PG-022, PG-027, RT-002, RT-004, RT-005, RT-010, BK-013, RL-001, RL-005, RL-025, RL-027, RL-028, RL-029, RL-053, RL-056, RL-059, RL-070",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 34,
+          "match": "Cormyr",
+          "excerpt": "<p align=\"left\"><b>The Dragon of Cormyr looked at his wife with something akin to a frown deep in his eyes. \"Why,…"
+        }
+      ]
+    },
+    {
+      "original": "Common",
+      "translation": "Общий",
+      "context": "язык",
+      "notes": "Гринвуд, м. · RU-002, RU-004, RU-005, RU-010, RU-012, RU-016, RU-018, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-011, PG-013, PG-014, PG-024, PG-026, PG-027, RT-018, RL-006, RL-011, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 831,
+          "match": "common",
+          "excerpt": "…ants to get the walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (i…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 385,
+          "match": "s",
+          "excerpt": "…raming, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settlement in all the Realms looks like either s…"
+        },
+        {
+          "line": 13,
+          "column": 572,
+          "match": "s",
+          "excerpt": "…ividually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-by-side.<…"
+        },
+        {
+          "line": 22,
+          "column": 60,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>Not bored yet? Remember, your character's survival could depend on knowing how fast yon roof will burn, or if that w…"
+        }
+      ]
+    },
+    {
+      "original": "Huge",
+      "translation": "Огромный",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-028, PG-002, PG-005, PG-008, PG-010, PG-011, PG-012, PG-014, PG-030",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 474,
+          "match": "huge",
+          "excerpt": "…lanted to protect entrances (to keep dwellers from being entombed alive by huge snowdrifts), and roofs are steeply pitched to prevent too much snow from b…"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 318,
+          "match": "large",
+          "excerpt": "…r with leather straps. Merchants often sell them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollowed out with chisels to…"
+        },
+        {
+          "line": 20,
+          "column": 527,
+          "match": "Large",
+          "excerpt": "…r it to form a pocket, for carrying to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and eve…"
+        },
+        {
+          "line": 20,
+          "column": 695,
+          "match": "large",
+          "excerpt": "…ws tend to have long narrow panes (vertical, diagonal, or horizontal) with large expanses of glass reserved for palaces and the mansions of the very wealth…"
+        }
+      ]
+    },
+    {
+      "original": "Survival",
+      "translation": "Выживание",
+      "context": "навык D&D 3.5",
+      "notes": "Устоявшееся название, ср. · RU-005, RU-015, RU-027, RU-028, PG-002, PG-029, RL-020",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 62,
+          "match": "survival",
+          "excerpt": "<p align=\"left\"><i>Not bored yet? Remember, your character's survival could depend on knowing how fast yon roof will burn, or if that window ove…"
+        }
+      ]
+    },
+    {
+      "original": "round",
+      "translation": "раунд",
+      "context": "единица времени",
+      "notes": "Гринвуд, м. · RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-017, RU-019, RU-020, RU-022, RU-023, RU-024, RU-025, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-026, PG-029, PG-030, RT-017, BK-007, BK-021, BK-024, BK-030, RL-041",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 640,
+          "match": "round",
+          "excerpt": "…ly guarded secrets. Building timbers are usually squared, rather than left round, to minimize gaps that let cold breezes in -- unless a builder is in a hur…"
+        }
+      ]
+    },
+    {
+      "original": "character",
+      "translation": "персонаж",
+      "context": "D&D, действующее лицо игры",
+      "notes": "По употреблению в проекте, м. · RU-001, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-013, RU-014, RU-015, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-026, PG-029, RT-014, RT-016, RT-018, RT-021, BK-007, BK-021, BK-024, RL-070",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 50,
+          "match": "character",
+          "excerpt": "<p align=\"left\"><i>Not bored yet? Remember, your character's survival could depend on knowing how fast yon roof will burn, or if that…"
+        }
+      ]
+    },
+    {
+      "original": "level",
+      "translation": "уровень",
+      "context": "уровень персонажа, D&D 3.5",
+      "notes": "По серии, м. · RU-002, RU-003, RU-007, RU-008, RU-010, RU-012, RU-013, RU-014, RU-015, RU-018, RU-019, RU-021, RU-022, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-017, RT-018, RT-019, BK-001, BK-002, BK-003, BK-007, BK-019, BK-021, BK-022, BK-023, BK-025, RL-024, RL-027, RL-029, RL-036, RL-037",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 357,
+          "match": "level",
+          "excerpt": "…y Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settlement in all the Re…"
+        }
+      ]
+    },
+    {
+      "original": "party",
+      "translation": "группа",
+      "context": "участники приключения",
+      "notes": "Гринвуд, ж. · RU-001, RU-002, RU-007, RU-011, RU-012, RU-015, RU-016, RU-020, RU-023, RU-028, PG-001, PG-003, PG-004, PG-009, PG-010, PG-011, PG-012, PG-015, PG-017, PG-019, PG-022, PG-025, PG-027, PG-028, PG-030, RT-011, RT-017, RT-018, RT-021",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 69,
+          "match": "parties",
+          "excerpt": "<p align=\"left\"><b>\"No,\" she agreed, \"of course not. Unlike certain parties to this conversation, <i>I </i>haven't yet been thrown out of this particu…"
+        }
+      ]
+    },
+    {
+      "original": "layer",
+      "translation": "слой",
+      "context": "часть Бездны",
+      "notes": "Гринвуд, м. · RU-008",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 58,
+          "match": "layer",
+          "excerpt": "<p align=\"left\">Where metal is dear but wood plentiful, \"layer\" windows are made by carving out a \"tray\" of precise shapes to hold availa…"
+        },
+        {
+          "line": 19,
+          "column": 285,
+          "match": "layer",
+          "excerpt": "…ct with the seasons). The pieces are held in by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 20,
+          "column": 187,
+          "match": "layers",
+          "excerpt": "…transport these wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Me…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 115,
+          "match": "space",
+          "excerpt": "…he Sword Coast North and the Moonsea North, log buildings are the norm. If space permits (in other words, in almost every isolated farmhouse, or \"steading\"…"
+        },
+        {
+          "line": 25,
+          "column": 378,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "line",
+      "translation": "линия",
+      "context": "форма области действия молнии",
+      "notes": "По геометрии заклинания, ж. · RU-010, RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 132,
+          "match": "line",
+          "excerpt": "…ble, and root cellars are dug into hillsides where stones are available to line them, which helps keep entrances secure against digging animals. Sometimes…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 90,
+          "match": "Queen",
+          "excerpt": "…\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all blessed To…"
+        }
+      ]
+    },
+    {
+      "original": "Opposed",
+      "translation": "встречная проверка",
+      "context": "проверка против результата другого существа",
+      "notes": "По механике третьей редакции, ж. · RU-007, RU-012, RU-025, RU-028, PG-005",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 445,
+          "match": "opposed",
+          "excerpt": "…ofessional builders (those who take coin to raise buildings for others, as opposed to building their own structures and just hiring others to help), the prec…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031, RL-033, RL-043, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 83,
+          "match": "Dragon",
+          "excerpt": "…n=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all bles…"
+        },
+        {
+          "line": 9,
+          "column": 24,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>The Dragon of Cormyr looked at his wife with something akin to a frown deep in his ey…"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 513,
+          "match": "will",
+          "excerpt": "…s fastened over it to form a pocket, for carrying to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rura…"
+        },
+        {
+          "line": 22,
+          "column": 113,
+          "match": "will",
+          "excerpt": "…ember, your character's survival could depend on knowing how fast yon roof will burn, or if that window over there can be plunged through in one swift, cl…"
+        },
+        {
+          "line": 22,
+          "column": 218,
+          "match": "will",
+          "excerpt": "…ver there can be plunged through in one swift, clean dive! Our next column will examine roofs. Yes, roofs.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Wolf",
+      "translation": "волк",
+      "context": "миниатюра Harbinger 37/80",
+      "notes": "По названию существа, м. · RU-017, PG-015, PG-019, RT-017",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 844,
+          "match": "wolf",
+          "excerpt": "…he walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other wor…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "crush",
+      "translation": "сдавливание",
+      "context": "урон при падении стены",
+      "notes": "По виду воздействия, ср. · RU-021",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 592,
+          "match": "crushes",
+          "excerpt": "…ched to prevent too much snow from building up and causing a collapse that crushes, suffocates, or buries the folk inside.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Board",
+      "translation": "доска",
+      "context": "коричневая черта, переход через воду",
+      "notes": "По назначению, ж. · RU-022",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 215,
+          "match": "boards",
+          "excerpt": "…oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants often sell them in \"…"
+        }
+      ]
+    },
+    {
+      "original": "Table",
+      "translation": "стол",
+      "context": "круг на плане Мастера",
+      "notes": "По легенде, м. · RU-019, RU-024, RU-028, RL-008, RL-038",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 2,
+          "match": "table",
+          "excerpt": "<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\">"
+        },
+        {
+          "line": 28,
+          "column": 3,
+          "match": "table",
+          "excerpt": "</table>"
+        }
+      ]
+    },
+    {
+      "original": "Calimshan",
+      "translation": "Калимшан",
+      "context": "страна торговцев пряностями",
+      "notes": "Обе подборки, м., Калимшана · RU-024, PG-002, PG-003, PG-011, PG-012, PG-020, PG-025, BK-001, BK-002, BK-006, BK-008, BK-011, BK-012, BK-015, BK-021, BK-028, BK-029, RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 101,
+          "match": "Calimshan",
+          "excerpt": "…ass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword…"
+        }
+      ]
+    },
+    {
+      "original": "Toril",
+      "translation": "Торил",
+      "context": "мир",
+      "notes": "Гринвуд, м., Торила · RU-028, PG-001, PG-009, PG-010, PG-013, PG-020, PG-027, RT-013, BK-021, RL-070",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 168,
+          "match": "Toril",
+          "excerpt": "…en murmured, staring up at windows she did not know, \"where in all blessed Toril <i>are</i> we?\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "earth",
+      "translation": "земля",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-005",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 331,
+          "match": "earth",
+          "excerpt": "…ected from prevailing winter winds by \"stormshields\" (berms) of sheltering earth planted with strong, squat sorts of trees. Trees are usually planted to pr…"
+        }
+      ]
+    },
+    {
+      "original": "poor",
+      "translation": "плохая",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 150,
+          "match": "poor",
+          "excerpt": "…and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall covered with shu…"
+        }
+      ]
+    },
+    {
+      "original": "cold",
+      "translation": "холод",
+      "context": "B, Ауриовос, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-014, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, BK-021, BK-023, BK-024, RL-041",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 673,
+          "match": "cold",
+          "excerpt": "…ers are usually squared, rather than left round, to minimize gaps that let cold breezes in -- unless a builder is in a hurry, or lacks help enough, and ju…"
+        }
+      ]
+    },
+    {
+      "original": "crush",
+      "translation": "раздавливание",
+      "context": "особая атака дракона",
+      "notes": "По действию, ср., отдельно от сдавливания стеной · RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 592,
+          "match": "crushes",
+          "excerpt": "…ched to prevent too much snow from building up and causing a collapse that crushes, suffocates, or buries the folk inside.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Secomber",
+      "translation": "Секомбер",
+      "context": "поселение к северо-западу",
+      "notes": "По Гринвуду, м., Секомбера · PG-001, RT-006, RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 243,
+          "match": "Secomber",
+          "excerpt": "…that cantilever out over the streets on which they front. Many streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood framing, amid pal…"
+        },
+        {
+          "line": 21,
+          "column": 79,
+          "match": "Secomber",
+          "excerpt": "…align=\"left\">Mica can be gleaned in some areas (notably near Loudwater and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural f…"
+        }
+      ]
+    },
+    {
+      "original": "In the Realms",
+      "translation": "В Королевствах",
+      "context": "подраздел об истории офидианов",
+      "notes": "По названию сеттинга, предложный падеж · PG-002, PG-005",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 588,
+          "match": "in the Realms",
+          "excerpt": "…t in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-by-side.</p>"
+        },
+        {
+          "line": 18,
+          "column": 68,
+          "match": "in the Realms",
+          "excerpt": "<p align=\"left\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, a…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Keep Out",
+      "translation": "Не пускать",
+      "context": "категория заявителей",
+      "notes": "По решению смотрителей · PG-003",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 314,
+          "match": "keep out",
+          "excerpt": "…ut winter shutters on the outside, and louvered shutters on the inside. To keep out dust and insects, old clothing is wetted down and hung over the louvers, s…"
+        }
+      ]
+    },
+    {
+      "original": "Tethyr",
+      "translation": "Тетир",
+      "context": "страна на побережье",
+      "notes": "По Гринвуду, м., Тетира · PG-003, PG-004, PG-006, PG-012, PG-014, PG-025, RT-012, BK-007, BK-011, BK-013, BK-017, BK-032, RL-004, RL-019, RL-022, RL-027, RL-030, RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 115,
+          "match": "Tethyr",
+          "excerpt": "…fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword Coast), wi…"
+        }
+      ]
+    },
+    {
+      "original": "Loudwater",
+      "translation": "Лаудуотер",
+      "context": "город",
+      "notes": "По Гринвуду, м., Лаудуотера · PG-004, PG-026, PG-029, RT-006, RT-015, RT-016, RT-017, RT-019, RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 65,
+          "match": "Loudwater",
+          "excerpt": "<p align=\"left\">Mica can be gleaned in some areas (notably near Loudwater and Secomber, and in the Vilhon and the Vast) for use in windows, but most…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 7,
+          "match": "Realms",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 31,
+          "match": "Realms",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 8,
+          "column": 435,
+          "match": "Realms",
+          "excerpt": "…el cottages. However, it's very wrong to think every settlement in all the Realms looks like either sort of street.</p>"
+        },
+        {
+          "line": 13,
+          "column": 595,
+          "match": "Realms",
+          "excerpt": "…re instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-by-side.</p>"
+        },
+        {
+          "line": 14,
+          "column": 35,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler an…"
+        },
+        {
+          "line": 15,
+          "column": 199,
+          "match": "Realms",
+          "excerpt": "…mits (in other words, in almost every isolated farmhouse, or \"steading\" in Realms-speak), these homes are dug into hillsides or protected from prevailing wi…"
+        },
+        {
+          "line": 18,
+          "column": 75,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, a…"
+        },
+        {
+          "line": 20,
+          "column": 95,
+          "match": "Realms",
+          "excerpt": "…glass pieces and fragments of all sizes are sold in markets all across the Realms. Merchants transport these wrapped in oilcloth or scraps of old clothing a…"
+        },
+        {
+          "line": 25,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Door",
+      "translation": "дверь",
+      "context": "обозначение на плане склепа",
+      "notes": "По легенде, ж., двери · PG-005, RT-020",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 181,
+          "match": "door",
+          "excerpt": "…s. \"Why, Fee,\" he replied, \"in Immersea, of course. Right outside the back door of the Five Fine Fish. Don't you --\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Re",
+      "translation": "Ра",
+      "context": "бог солнца, отец Гора",
+      "notes": "По форме Гор-Ра у Гринвуда, м., не склоняется · PG-005",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 94,
+          "match": "re",
+          "excerpt": "…settlements anywhere in Faerûn, local materials predominate, because they're easiest and cheapest for builders to get. Anyone standing on a street in m…"
+        },
+        {
+          "line": 13,
+          "column": 436,
+          "match": "re",
+          "excerpt": "…ideas home, or relocate to distant places and want to dwell in \"what they're used to.\" Moreover, buildings are almost always raised individually: Excep…"
+        }
+      ]
+    },
+    {
+      "original": "The Sword",
+      "translation": "Меч",
+      "context": "южный край Анауроха",
+      "notes": "По значению, м., Меча · PG-006, PG-023",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 39,
+          "match": "the Sword",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space pe…"
+        },
+        {
+          "line": 18,
+          "column": 176,
+          "match": "the Sword",
+          "excerpt": "…Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames cross…"
+        }
+      ]
+    },
+    {
+      "original": "animal",
+      "translation": "животное",
+      "context": "жертва жестокости, источник крови для ключа или зверь",
+      "notes": "По типу D&D, ср., животного · PG-006, PG-010, PG-011, PG-016, PG-019, PG-020, PG-024, PG-026, PG-027, PG-029, RT-020, BK-028, RL-067",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 193,
+          "match": "animals",
+          "excerpt": "…available to line them, which helps keep entrances secure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where s…"
+        }
+      ]
+    },
+    {
+      "original": "Cold",
+      "translation": "холод",
+      "context": "подтип пришельца",
+      "notes": "По резистентности джинна, м., холода · PG-011",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 673,
+          "match": "cold",
+          "excerpt": "…ers are usually squared, rather than left round, to minimize gaps that let cold breezes in -- unless a builder is in a hurry, or lacks help enough, and ju…"
+        }
+      ]
+    },
+    {
+      "original": "Animal",
+      "translation": "Животные",
+      "context": "домен Бафомета",
+      "notes": "По области власти, мн., Животных · PG-014",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 193,
+          "match": "animals",
+          "excerpt": "…available to line them, which helps keep entrances secure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where s…"
+        }
+      ]
+    },
+    {
+      "original": "sap",
+      "translation": "дубинка",
+      "context": "оружие, также blackjack",
+      "notes": "По описанию для несмертельного урона, ж., дубинки · PG-014",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 141,
+          "match": "saps",
+          "excerpt": "…) is usually used to seal all gaps between the logs. In many places, local saps or boiled-leaf distillates are added to slather to make it more glue-like…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 385,
+          "match": "s",
+          "excerpt": "…raming, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settlement in all the Realms looks like either s…"
+        },
+        {
+          "line": 13,
+          "column": 572,
+          "match": "s",
+          "excerpt": "…ividually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-by-side.<…"
+        },
+        {
+          "line": 22,
+          "column": 60,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>Not bored yet? Remember, your character's survival could depend on knowing how fast yon roof will burn, or if that w…"
+        }
+      ]
+    },
+    {
+      "original": "The Moonsea",
+      "translation": "Лунное море",
+      "context": "книга о регионе",
+      "notes": "По названию региона, ср., название в кавычках · PG-022",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 65,
+          "match": "the Moonsea",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space permits (in other words, in al…"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 261,
+          "match": "long",
+          "excerpt": "…see a wide variety of buildings. This variety of building styles is due to long-established overland trade: Merchants and pilgrims see things they like el…"
+        },
+        {
+          "line": 20,
+          "column": 636,
+          "match": "long",
+          "excerpt": "…expensive luxuries to most rural folk, and even urban windows tend to have long narrow panes (vertical, diagonal, or horizontal) with large expanses of gl…"
+        }
+      ]
+    },
+    {
+      "original": "lord",
+      "translation": "лорд",
+      "context": "условный титул энта",
+      "notes": "По авторским кавычкам, м., лорда · PG-024",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 72,
+          "match": "lord",
+          "excerpt": "<p align=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"wher…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 114,
+          "match": "up",
+          "excerpt": "…he portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all blessed Toril <i>are</i> we?\"</…"
+        },
+        {
+          "line": 15,
+          "column": 561,
+          "match": "up",
+          "excerpt": "…fts), and roofs are steeply pitched to prevent too much snow from building up and causing a collapse that crushes, suffocates, or buries the folk inside…"
+        },
+        {
+          "line": 17,
+          "column": 778,
+          "match": "up",
+          "excerpt": "…ilder is in a hurry, or lacks help enough, and just wants to get the walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs,…"
+        },
+        {
+          "line": 25,
+          "column": 397,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 364,
+          "match": "down",
+          "excerpt": "…utters on the inside. To keep out dust and insects, old clothing is wetted down and hung over the louvers, stretched tight and overlapped to prevent gaps.…"
+        }
+      ]
+    },
+    {
+      "original": "Roof",
+      "translation": "крыша",
+      "context": "храм, зона без номера",
+      "notes": "По названию, ж., крыши · PG-025, RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 496,
+          "match": "roofs",
+          "excerpt": "…ances (to keep dwellers from being entombed alive by huge snowdrifts), and roofs are steeply pitched to prevent too much snow from building up and causing…"
+        },
+        {
+          "line": 22,
+          "column": 108,
+          "match": "roof",
+          "excerpt": "…? Remember, your character's survival could depend on knowing how fast yon roof will burn, or if that window over there can be plunged through in one swif…"
+        },
+        {
+          "line": 22,
+          "column": 231,
+          "match": "roofs",
+          "excerpt": "…be plunged through in one swift, clean dive! Our next column will examine roofs. Yes, roofs.</i></p>"
+        },
+        {
+          "line": 22,
+          "column": 243,
+          "match": "roofs",
+          "excerpt": "…through in one swift, clean dive! Our next column will examine roofs. Yes, roofs.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 385,
+          "match": "s",
+          "excerpt": "…raming, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settlement in all the Realms looks like either s…"
+        },
+        {
+          "line": 13,
+          "column": 572,
+          "match": "s",
+          "excerpt": "…ividually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-by-side.<…"
+        },
+        {
+          "line": 22,
+          "column": 60,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>Not bored yet? Remember, your character's survival could depend on knowing how fast yon roof will burn, or if that w…"
+        }
+      ]
+    },
+    {
+      "original": "You",
+      "translation": "вы",
+      "context": "цель заклинания",
+      "notes": "По обращению к заклинателю, местоимение · PG-029",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 215,
+          "match": "you",
+          "excerpt": "…ersea, of course. Right outside the back door of the Five Fine Fish. Don't you --\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Earth",
+      "translation": "Земля",
+      "context": "дескриптор заклинания",
+      "notes": "По стихии, ж., Земли, отдельно от домена · PG-029",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 331,
+          "match": "earth",
+          "excerpt": "…ected from prevailing winter winds by \"stormshields\" (berms) of sheltering earth planted with strong, squat sorts of trees. Trees are usually planted to pr…"
+        }
+      ]
+    },
+    {
+      "original": "Area",
+      "translation": "область",
+      "context": "параметр заклинания",
+      "notes": "По охвату, ж., области · PG-029",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 79,
+          "match": "areas",
+          "excerpt": "…align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler and more alike, thanks to a limited array of…"
+        },
+        {
+          "line": 17,
+          "column": 951,
+          "match": "areas",
+          "excerpt": "…and other predators are a problem (in other words, in most rural northland areas), and short walls of this sort are also built to serve as windbreaks where…"
+        },
+        {
+          "line": 21,
+          "column": 45,
+          "match": "areas",
+          "excerpt": "<p align=\"left\">Mica can be gleaned in some areas (notably near Loudwater and Secomber, and in the Vilhon and the Vast) for…"
+        }
+      ]
+    },
+    {
+      "original": "Market",
+      "translation": "Рынок",
+      "context": "место у театра в Вотердипе",
+      "notes": "По Гринвуду, м., Рынка · PG-030, RL-007, RL-009, RL-010, RL-014",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 72,
+          "match": "markets",
+          "excerpt": "<p align=\"left\">So glass pieces and fragments of all sizes are sold in markets all across the Realms. Merchants transport these wrapped in oilcloth or sc…"
+        }
+      ]
+    },
+    {
+      "original": "Keep",
+      "translation": "твердыня",
+      "context": "сокращение Зентильской твердыни",
+      "notes": "По полному названию, ж., твердыни · RT-003",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 75,
+          "match": "keeps",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple…"
+        },
+        {
+          "line": 15,
+          "column": 431,
+          "match": "keep",
+          "excerpt": "…, squat sorts of trees. Trees are usually planted to protect entrances (to keep dwellers from being entombed alive by huge snowdrifts), and roofs are stee…"
+        },
+        {
+          "line": 16,
+          "column": 155,
+          "match": "keep",
+          "excerpt": "…re dug into hillsides where stones are available to line them, which helps keep entrances secure against digging animals. Sometimes the cellars are dug ri…"
+        },
+        {
+          "line": 21,
+          "column": 314,
+          "match": "keep",
+          "excerpt": "…ut winter shutters on the outside, and louvered shutters on the inside. To keep out dust and insects, old clothing is wetted down and hung over the louver…"
+        }
+      ]
+    },
+    {
+      "original": "parties",
+      "translation": "вечеринка",
+      "context": "каламбур о Правящей партии",
+      "notes": "Второе значение party в паре с Ruling Party, ж., вечеринки, не группа искателей приключений · RT-008, BK-016, BK-019, BK-029, RL-066",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 69,
+          "match": "parties",
+          "excerpt": "<p align=\"left\"><b>\"No,\" she agreed, \"of course not. Unlike certain parties to this conversation, <i>I </i>haven't yet been thrown out of this particu…"
+        }
+      ]
+    },
+    {
+      "original": "lord",
+      "translation": "лорд",
+      "context": "титул правителей и знатных особ",
+      "notes": "По титулу, м., лорда, отдельно от условного титула энта · RT-011, RT-016, BK-001, BK-002, BK-006, BK-010, BK-011, BK-012, BK-017, BK-019, BK-028, BK-029, BK-032, RL-007, RL-008, RL-010, RL-011, RL-021, RL-052, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 72,
+          "match": "lord",
+          "excerpt": "<p align=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"wher…"
+        }
+      ]
+    },
+    {
+      "original": "Vilhon",
+      "translation": "Предел",
+      "context": "краткое название Вилхонского Предела",
+      "notes": "По полному названию и употреблению в пакете, м., Предела · RT-011, BK-006, BK-021, BK-026, RL-053",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 100,
+          "match": "Vilhon",
+          "excerpt": "…be gleaned in some areas (notably near Loudwater and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows th…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 72,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 25,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Window",
+      "translation": "окно",
+      "context": "знак на плане",
+      "notes": "По изображению, ср., окна · RT-020, RL-070",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 120,
+          "match": "windows",
+          "excerpt": "…tal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all blessed Toril <i>are</i> we?\"</b></p>"
+        },
+        {
+          "line": 18,
+          "column": 17,
+          "match": "Window",
+          "excerpt": "<p align=\"left\">Window glass (made from fine sand) is widely known in the Realms, but expensive.…"
+        },
+        {
+          "line": 18,
+          "column": 194,
+          "match": "windows",
+          "excerpt": "…yr (and less prevalently elsewhere, as ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames crossed diagonally by…"
+        },
+        {
+          "line": 19,
+          "column": 65,
+          "match": "windows",
+          "excerpt": "<p align=\"left\">Where metal is dear but wood plentiful, \"layer\" windows are made by carving out a \"tray\" of precise shapes to hold available piece…"
+        },
+        {
+          "line": 20,
+          "column": 615,
+          "match": "windows",
+          "excerpt": "…f glass are rare and expensive luxuries to most rural folk, and even urban windows tend to have long narrow panes (vertical, diagonal, or horizontal) with la…"
+        },
+        {
+          "line": 20,
+          "column": 801,
+          "match": "window",
+          "excerpt": "…d for palaces and the mansions of the very wealthy, or for a single \"grand window\" in slightly less luxurious residences.</p>"
+        },
+        {
+          "line": 21,
+          "column": 132,
+          "match": "windows",
+          "excerpt": "…ly near Loudwater and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall c…"
+        },
+        {
+          "line": 21,
+          "column": 171,
+          "match": "windows",
+          "excerpt": "…the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall covered with shutters: stout winter shut…"
+        },
+        {
+          "line": 22,
+          "column": 135,
+          "match": "window",
+          "excerpt": "…s survival could depend on knowing how fast yon roof will burn, or if that window over there can be plunged through in one swift, clean dive! Our next colum…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 72,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 25,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 75,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 25,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "merchant",
+      "translation": "купец",
+      "context": "торговец, знающий Пограничье",
+      "notes": "По контексту и Merchant’s League, м., купца · RU-001, RU-024, PG-001, PG-002, PG-007, PG-009, PG-010, PG-014, PG-017, PG-019, PG-021, PG-022, PG-024, PG-026, PG-027, PG-028, PG-029, RT-001, RT-002, RT-007, RT-009, RT-010, RT-011, RT-016, RT-020, BK-001, BK-002, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-021, BK-022, BK-023, BK-025, BK-029, BK-031, RL-009, RL-010, RL-017, RL-022, RL-028, RL-040, RL-041, RL-043, RL-044, RL-045, RL-047, RL-048, RL-049, RL-050, RL-053, RL-055, RL-056, RL-060, RL-061, RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 294,
+          "match": "Merchants",
+          "excerpt": "…This variety of building styles is due to long-established overland trade: Merchants and pilgrims see things they like elsewhere and bring the ideas home, or r…"
+        },
+        {
+          "line": 20,
+          "column": 103,
+          "match": "Merchants",
+          "excerpt": "…eces and fragments of all sizes are sold in markets all across the Realms. Merchants transport these wrapped in oilcloth or scraps of old clothing and laid in…"
+        },
+        {
+          "line": 20,
+          "column": 266,
+          "match": "Merchants",
+          "excerpt": "…rs in wood \"presses\" of boards bound tightly together with leather straps. Merchants often sell them in \"tomes\" (named for the large books they resemble): two…"
+        }
+      ]
+    },
+    {
+      "original": "settlements",
+      "translation": "поселения",
+      "context": "поле описания владений",
+      "notes": "По содержанию списка, мн., поселений · RU-019, RU-026, RU-027, PG-005, PG-013, PG-019, PG-023, PG-024, PG-027, RT-012, RT-017, RT-019, BK-001, BK-002, BK-006, BK-007, BK-008, BK-013, BK-015, BK-020, BK-022, BK-027, BK-030, BK-031, BK-032, RL-031, RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 20,
+          "match": "settlements",
+          "excerpt": "<p align=\"left\">In settlements anywhere in Faerûn, local materials predominate, because they're easiest a…"
+        }
+      ]
+    },
+    {
+      "original": "keeps",
+      "translation": "цитадель",
+      "context": "укрепление, которое может перевернуть магия",
+      "notes": "По типу укрепления, ж., цитадели · BK-001, BK-004",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 75,
+          "match": "keeps",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 25,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 25,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 25,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "castle",
+      "translation": "замок",
+      "context": "укреплённая резиденция",
+      "notes": "По контексту, м., замка · RU-001, RU-011, RU-020, PG-001, PG-005, PG-007, PG-008, PG-012, PG-024, RT-012, RT-013, BK-001, BK-002, BK-003, BK-006, BK-010, BK-012, BK-013, BK-016, BK-029, RL-013, RL-014, RL-032, RL-054, RL-064, RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 68,
+          "match": "castle",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with mu…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "цитадель",
+      "context": "укреплённое жилище магов",
+      "notes": "По keeps в BK-001, ж., цитадели · PG-013, PG-014, PG-024, RT-005, BK-002, BK-006, BK-007, BK-009, BK-012, BK-017, BK-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 75,
+          "match": "keeps",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple…"
+        },
+        {
+          "line": 15,
+          "column": 431,
+          "match": "keep",
+          "excerpt": "…, squat sorts of trees. Trees are usually planted to protect entrances (to keep dwellers from being entombed alive by huge snowdrifts), and roofs are stee…"
+        },
+        {
+          "line": 16,
+          "column": 155,
+          "match": "keep",
+          "excerpt": "…re dug into hillsides where stones are available to line them, which helps keep entrances secure against digging animals. Sometimes the cellars are dug ri…"
+        },
+        {
+          "line": 21,
+          "column": 314,
+          "match": "keep",
+          "excerpt": "…ut winter shutters on the outside, and louvered shutters on the inside. To keep out dust and insects, old clothing is wetted down and hung over the louver…"
+        }
+      ]
+    },
+    {
+      "original": "warbands",
+      "translation": "боевой отряд",
+      "context": "наёмные силы сатрапов",
+      "notes": "По роли в набегах, м., отряда · BK-002, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 866,
+          "match": "warbands",
+          "excerpt": "…. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other words, in most rural northlan…"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "храм",
+      "context": "место поклонения божеству",
+      "notes": "По контексту, м., храма · RU-001, RU-012, RU-015, RU-019, RU-024, RU-026, PG-002, PG-010, PG-012, PG-013, PG-014, PG-015, PG-017, PG-020, PG-023, PG-024, PG-025, PG-027, PG-028, PG-030, RT-003, RT-004, RT-012, RT-020, BK-002, BK-003, BK-005, BK-019, RL-040, RL-041, RL-046, RL-054, RL-055, RL-057, RL-063, RL-064, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 545,
+          "match": "temple",
+          "excerpt": "…re almost always raised individually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings s…"
+        }
+      ]
+    },
+    {
+      "original": "Poor/Cheap",
+      "translation": "плохое качество, низкие цены",
+      "context": "оценка заведения",
+      "notes": "Сначала качество, затем цены, см. также BK-010 и BK-011 · BK-007, BK-010, BK-011, BK-021",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 150,
+          "match": "poor",
+          "excerpt": "…and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall covered with shu…"
+        }
+      ]
+    },
+    {
+      "original": "Poor",
+      "translation": "плохое качество",
+      "context": "оценка заведения",
+      "notes": "По шкале качества, ср., качества, отдельно от манёвренности · BK-007, BK-010, BK-011, BK-015, BK-021",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 150,
+          "match": "poor",
+          "excerpt": "…and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall covered with shu…"
+        }
+      ]
+    },
+    {
+      "original": "tavern",
+      "translation": "таверна",
+      "context": "место выпивки в городе",
+      "notes": "По функции, ж., таверны · RU-018, PG-001, PG-002, PG-007, PG-017, PG-022, RT-004, RT-005, RT-010, RT-017, RT-021, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-019, BK-021, BK-022, BK-023, BK-026, BK-027, BK-028, BK-029, BK-031, BK-032, RL-001, RL-005, RL-009, RL-011, RL-012, RL-013, RL-014, RL-016, RL-036, RL-038, RL-039, RL-043, RL-047, RL-049, RL-057, RL-059, RL-061, RL-063, RL-064, RL-066, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 155,
+          "match": "tavern",
+          "excerpt": "…this conversation, <i>I </i>haven't yet been thrown out of this particular tavern.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Excellent/Expensive",
+      "translation": "превосходное качество, высокие цены",
+      "context": "оценка заведения",
+      "notes": "По шкале Гринвуда с существительными как в BK-007 · BK-010, BK-011, BK-015, BK-021, BK-022, BK-029, BK-031",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 87,
+          "match": "expensive",
+          "excerpt": "…eft\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread…"
+        },
+        {
+          "line": 20,
+          "column": 561,
+          "match": "expensive",
+          "excerpt": "…g to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and even urban windows tend to have long narr…"
+        }
+      ]
+    },
+    {
+      "original": "Expensive",
+      "translation": "высокие цены",
+      "context": "оценка стоимости",
+      "notes": "По Expensive у Гринвуда, мн., цен · BK-010, BK-011, BK-012, BK-013, BK-015, BK-021, BK-022, BK-025, BK-029, BK-031",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 87,
+          "match": "expensive",
+          "excerpt": "…eft\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread…"
+        },
+        {
+          "line": 20,
+          "column": 561,
+          "match": "expensive",
+          "excerpt": "…g to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and even urban windows tend to have long narr…"
+        }
+      ]
+    },
+    {
+      "original": "Poor/Expensive",
+      "translation": "плохое качество, высокие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам отдельно · BK-010",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 150,
+          "match": "poor",
+          "excerpt": "…and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall covered with shu…"
+        },
+        {
+          "line": 18,
+          "column": 87,
+          "match": "expensive",
+          "excerpt": "…eft\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread…"
+        },
+        {
+          "line": 20,
+          "column": 561,
+          "match": "expensive",
+          "excerpt": "…g to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and even urban windows tend to have long narr…"
+        }
+      ]
+    },
+    {
+      "original": "architecture",
+      "translation": "архитектура",
+      "context": "область знаний Турбальда",
+      "notes": "По сокращённой записи, ж., архитектуры, без дополнения про инженерное дело · PG-001, PG-004, PG-007, RT-010, BK-011, RL-065, RL-070",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 14,
+          "match": "Architecture",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 38,
+          "match": "Architecture",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 13,
+          "column": 552,
+          "match": "architecture",
+          "excerpt": "…st always raised individually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-…"
+        }
+      ]
+    },
+    {
+      "original": "Good/Expensive",
+      "translation": "хорошее качество, высокие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам BK-009–010 · BK-011, BK-012, BK-013, BK-022, BK-025, BK-029",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 87,
+          "match": "expensive",
+          "excerpt": "…eft\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread…"
+        },
+        {
+          "line": 20,
+          "column": 561,
+          "match": "expensive",
+          "excerpt": "…g to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and even urban windows tend to have long narr…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Expensive",
+      "translation": "сносное качество, высокие цены",
+      "context": "оценка таверны",
+      "notes": "По шкале BK-010 · BK-013",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 87,
+          "match": "expensive",
+          "excerpt": "…eft\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, as ideas spread…"
+        },
+        {
+          "line": 20,
+          "column": 561,
+          "match": "expensive",
+          "excerpt": "…g to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and even urban windows tend to have long narr…"
+        }
+      ]
+    },
+    {
+      "original": "warband",
+      "translation": "боевой отряд",
+      "context": "вооружённые рыцари",
+      "notes": "По Гринвуду, м., отряда · BK-014",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 866,
+          "match": "warbands",
+          "excerpt": "…. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other words, in most rural northlan…"
+        }
+      ]
+    },
+    {
+      "original": "Poor/Moderate",
+      "translation": "плохое качество, умеренные цены",
+      "context": "оценка таверны",
+      "notes": "По сочетанию шкал качества и цен BK-009–010 · BK-015",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 150,
+          "match": "poor",
+          "excerpt": "…and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows that are simply holes in the wall covered with shu…"
+        }
+      ]
+    },
+    {
+      "original": "tome",
+      "translation": "фолиант",
+      "context": "ценная книга",
+      "notes": "По Гринвуду, м., фолианта · RU-024, PG-024, PG-030, RT-011, RT-014, BK-016, BK-027, RL-007",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 296,
+          "match": "tomes",
+          "excerpt": "…bound tightly together with leather straps. Merchants often sell them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollow…"
+        }
+      ]
+    },
+    {
+      "original": "palace",
+      "translation": "дворец",
+      "context": "новое здание двора",
+      "notes": "По Гринвуду, м., дворца · PG-008, PG-011, PG-012, PG-025, RT-011, BK-008, BK-010, BK-013, BK-016, BK-022, RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 732,
+          "match": "palaces",
+          "excerpt": "…rtical, diagonal, or horizontal) with large expanses of glass reserved for palaces and the mansions of the very wealthy, or for a single \"grand window\" in sl…"
+        }
+      ]
+    },
+    {
+      "original": "streets",
+      "translation": "улица",
+      "context": "дорога от края долины к пристаням",
+      "notes": "По направлению, ж., улицы · RU-014, PG-001, PG-006, PG-010, PG-019, PG-025, PG-027, RT-011, RT-015, BK-010, BK-011, BK-015, BK-016, BK-017, BK-019, BK-021, BK-022, BK-029, RL-001, RL-002, RL-006, RL-016, RL-017, RL-023, RL-044, RL-045, RL-047, RL-057, RL-058, RL-061, RL-062, RL-063, RL-065, RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 22,
+          "match": "streets",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters…"
+        },
+        {
+          "line": 8,
+          "column": 198,
+          "match": "streets",
+          "excerpt": "…udor-framed houses with multiple upper floors that cantilever out over the streets on which they front. Many streets in Secomber look like pleasant rows of t…"
+        },
+        {
+          "line": 8,
+          "column": 232,
+          "match": "streets",
+          "excerpt": "…pper floors that cantilever out over the streets on which they front. Many streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood frami…"
+        }
+      ]
+    },
+    {
+      "original": "mansions",
+      "translation": "особняк",
+      "context": "жильё богатых горожан",
+      "notes": "По Гринвуду, м., особняка · PG-002, PG-025, PG-029, RT-015, BK-003, BK-008, BK-016, BK-018, BK-021, BK-027, RL-001, RL-014, RL-043, RL-044, RL-045, RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 748,
+          "match": "mansions",
+          "excerpt": "…, or horizontal) with large expanses of glass reserved for palaces and the mansions of the very wealthy, or for a single \"grand window\" in slightly less luxur…"
+        }
+      ]
+    },
+    {
+      "original": "speaker",
+      "translation": "спикер",
+      "context": "должность лорда Мостов",
+      "notes": "По Гринвуду, м., спикера · BK-017, BK-027",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 42,
+          "match": "speakers",
+          "excerpt": "<p align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler and more al…"
+        }
+      ]
+    },
+    {
+      "original": "houses",
+      "translation": "дом",
+      "context": "купеческий род",
+      "notes": "По Гринвуду, м., дома · RT-001, BK-019, BK-021, BK-022, BK-031, RL-024",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 135,
+          "match": "houses",
+          "excerpt": "…walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the streets on which t…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 90,
+          "match": "Queen",
+          "excerpt": "…\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all blessed To…"
+        }
+      ]
+    },
+    {
+      "original": "The Countryside",
+      "translation": "Сельские края",
+      "context": "подзаголовок второй части Хокгарта",
+      "notes": "По описанию сельской местности, мн., краёв · BK-027",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 20,
+          "match": "the countryside",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm…"
+        }
+      ]
+    },
+    {
+      "original": "predators",
+      "translation": "хищник",
+      "context": "звери, угрожающие стадам",
+      "notes": "По роли, м., хищника · BK-028, RL-018, RL-032, RL-043, RL-053, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 886,
+          "match": "predators",
+          "excerpt": "…ckades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other words, in most rural northland areas), and short w…"
+        }
+      ]
+    },
+    {
+      "original": "goblinkin",
+      "translation": "гоблины и их родня",
+      "context": "племена из земель Тантара",
+      "notes": "По goblins and their kin в № 19, мн. · BK-028, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 856,
+          "match": "goblinkin",
+          "excerpt": "…<i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other words, in most rural…"
+        }
+      ]
+    },
+    {
+      "original": "markets",
+      "translation": "рынок",
+      "context": "у башен",
+      "notes": "По месту торговли, м., рынка · BK-028, RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 72,
+          "match": "markets",
+          "excerpt": "<p align=\"left\">So glass pieces and fragments of all sizes are sold in markets all across the Realms. Merchants transport these wrapped in oilcloth or sc…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 25,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 25,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 25,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Filfaeril",
+      "translation": "Филфаэрил",
+      "context": "имя королевы",
+      "notes": "По Гринвуду, ж., не склоняется · RL-002, RL-029, RL-070",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 20,
+          "match": "Filfaeril",
+          "excerpt": "<p align=\"left\"><b>Filfaeril crooked an eyebrow at him.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "seal",
+      "translation": "печать",
+      "context": "печать Хансибла для документов",
+      "notes": "По контексту подделки, ж., печати · RL-006, RL-027, RL-048",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 87,
+          "match": "seal",
+          "excerpt": "…eft\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all gaps between the logs. In many places, local saps or boiled-leaf disti…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 83,
+          "match": "Dragon",
+          "excerpt": "…n=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all bles…"
+        },
+        {
+          "line": 9,
+          "column": 24,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>The Dragon of Cormyr looked at his wife with something akin to a frown deep in his ey…"
+        }
+      ]
+    },
+    {
+      "original": "press",
+      "translation": "печатный станок",
+      "context": "оборудование печатника",
+      "notes": "По функции, м., станка · RL-008",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 203,
+          "match": "presses",
+          "excerpt": "…wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants often sel…"
+        }
+      ]
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 237,
+          "match": "cast",
+          "excerpt": "…s spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames crossed diagonally by three or four bars, with small panes of…"
+        }
+      ]
+    },
+    {
+      "original": "Castle",
+      "translation": "Замок",
+      "context": "сокращение названия замка Вотердип",
+      "notes": "По Castle Waterdeep из RU-020, м., Замка · RL-008, RL-014",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 68,
+          "match": "castle",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with mu…"
+        }
+      ]
+    },
+    {
+      "original": "III: Know Thy Sources, Part One",
+      "translation": "III. Знай свои источники, часть 1",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По форме обращения, первая половина прогулки, ч. 1 · RL-009",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Palace",
+      "translation": "Дворец",
+      "context": "резиденция городских властей",
+      "notes": "По контексту Вотердипа, м., Дворца, отдельно от Сюзейла · RL-010, RL-058",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 732,
+          "match": "palaces",
+          "excerpt": "…rtical, diagonal, or horizontal) with large expanses of glass reserved for palaces and the mansions of the very wealthy, or for a single \"grand window\" in sl…"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part One",
+      "translation": "Малые печатни Вотердипа, часть 1",
+      "context": "первый выпуск о печатнях",
+      "notes": "По printing establishment из RL-008, мн., печатен · RL-011",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Beyond the Dark Door: Sewers, Cellars, and Secret Passages of Castle Ward",
+      "translation": "«За тёмной дверью. Канализация, подвалы и тайные ходы Замкового района»",
+      "context": "книжка о подземельях",
+      "notes": "По топониму, предложное название · RL-011",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 71,
+          "match": "cellars",
+          "excerpt": "<p align=\"left\">Barns are similarly protected when possible, and root cellars are dug into hillsides where stones are available to line them, which help…"
+        },
+        {
+          "line": 16,
+          "column": 216,
+          "match": "cellars",
+          "excerpt": "…, which helps keep entrances secure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where stone isn't so handy or…"
+        }
+      ]
+    },
+    {
+      "original": "cellars",
+      "translation": "подвал",
+      "context": "часть дома",
+      "notes": "По помещению, м., подвала · RL-011, RL-023, RL-024, RL-025, RL-037, RL-044, RL-058, RL-062",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 71,
+          "match": "cellars",
+          "excerpt": "<p align=\"left\">Barns are similarly protected when possible, and root cellars are dug into hillsides where stones are available to line them, which help…"
+        },
+        {
+          "line": 16,
+          "column": 216,
+          "match": "cellars",
+          "excerpt": "…, which helps keep entrances secure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where stone isn't so handy or…"
+        }
+      ]
+    },
+    {
+      "original": "tomes",
+      "translation": "том",
+      "context": "брошюра с претензиями на учёность",
+      "notes": "По ироническому контексту, м., тома, не ценный фолиант · RL-011, RL-013, RL-014",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 296,
+          "match": "tomes",
+          "excerpt": "…bound tightly together with leather straps. Merchants often sell them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollow…"
+        }
+      ]
+    },
+    {
+      "original": "II: Titles of Note, Part One",
+      "translation": "II. Примечательные книжки, часть 1",
+      "context": "подзаголовок второго выпуска",
+      "notes": "По обзору изданий, мн., книжек · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast North",
+      "translation": "северное Побережье Мечей",
+      "context": "северная область",
+      "notes": "По Гринвуду, ср., северного Побережья Мечей · RL-012, RL-018, RL-019, RL-051, RL-052, RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 43,
+          "match": "Sword Coast North",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space permits (in ot…"
+        }
+      ]
+    },
+    {
+      "original": "Speakers",
+      "translation": "представители",
+      "context": "говорят от имени печатни",
+      "notes": "По функции в фирме, мн., представителей, не титул в Пограничье · RL-014",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 42,
+          "match": "speakers",
+          "excerpt": "<p align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler and more al…"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part One",
+      "translation": "Рассветное Древо, часть 1",
+      "context": "первый выпуск о замысле эльфов",
+      "notes": "По имени королевства, ср., Рассветного Древа · RL-015",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "оружие под плащом Ормсиира",
+      "notes": "По Гринвуду, м., меча · RL-018, RL-020, RL-025, RL-064",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 43,
+          "match": "Sword",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space pe…"
+        },
+        {
+          "line": 18,
+          "column": 180,
+          "match": "Sword",
+          "excerpt": "…mshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames cross…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part One",
+      "translation": "Новый возлюбленный Алустриэль, часть 1",
+      "context": "первый выпуск о Ларлейке",
+      "notes": "По сюжетному пояснению lover, м., нового возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Sword",
+      "translation": "Меч",
+      "context": "часть прозвища Ларлейка",
+      "notes": "Метафора остроты ума, м., Меча · RL-019",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 43,
+          "match": "Sword",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space pe…"
+        },
+        {
+          "line": 18,
+          "column": 180,
+          "match": "Sword",
+          "excerpt": "…mshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames cross…"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part One",
+      "translation": "Лунные двери Сильверимуна, часть 1",
+      "context": "первая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-023",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "log buildings",
+      "translation": "бревенчатые дома",
+      "context": "ранняя застройка Сильверимуна",
+      "notes": "По способу строительства, мн., домов · RL-023, RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 84,
+          "match": "log buildings",
+          "excerpt": "…=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space permits (in other words, in almost every isolated f…"
+        }
+      ]
+    },
+    {
+      "original": "mansion",
+      "translation": "особняк",
+      "context": "прежнее назначение гостевого дома",
+      "notes": "По Гринвуду, м., особняка · RL-024, RL-025, RL-028, RL-044, RL-045, RL-047",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 748,
+          "match": "mansions",
+          "excerpt": "…, or horizontal) with large expanses of glass reserved for palaces and the mansions of the very wealthy, or for a single \"grand window\" in slightly less luxur…"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part One",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию HTML и обыгрыванию имени, мн., Тихих дней · RL-026",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "farmhouse",
+      "translation": "дом на ферме",
+      "context": "место, где находится кухня Шторм",
+      "notes": "По месту действия, м., дома · RL-026, RL-029, RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 171,
+          "match": "farmhouse",
+          "excerpt": "…s are the norm. If space permits (in other words, in almost every isolated farmhouse, or \"steading\" in Realms-speak), these homes are dug into hillsides or pro…"
+        }
+      ]
+    },
+    {
+      "original": "used",
+      "translation": "те, кем воспользовались",
+      "context": "о людях, которым полагается ответная помощь",
+      "notes": "По ироническим кавычкам автора, передано глаголом · RL-027",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 439,
+          "match": "used",
+          "excerpt": "…eas home, or relocate to distant places and want to dwell in \"what they're used to.\" Moreover, buildings are almost always raised individually: Except in…"
+        },
+        {
+          "line": 17,
+          "column": 79,
+          "match": "used",
+          "excerpt": "…align=\"left\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all gaps between the logs. In many places, local saps or boiled-le…"
+        },
+        {
+          "line": 20,
+          "column": 521,
+          "match": "used",
+          "excerpt": "…ed over it to form a pocket, for carrying to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk,…"
+        }
+      ]
+    },
+    {
+      "original": "wolf",
+      "translation": "волк",
+      "context": "хищник в сравнении Алафондара",
+      "notes": "По образу волка в стаде, м., волка, отдельно от миниатюры · RL-029, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 844,
+          "match": "wolf",
+          "excerpt": "…he walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other wor…"
+        }
+      ]
+    },
+    {
+      "original": "Immersea",
+      "translation": "Иммерси",
+      "context": "город у дороги, где переодевались тэйцы",
+      "notes": "По Гринвуду, м., не склоняется · RL-029, RL-070",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 137,
+          "match": "Immersea",
+          "excerpt": "…th something akin to a frown deep in his eyes. \"Why, Fee,\" he replied, \"in Immersea, of course. Right outside the back door of the Five Fine Fish. Don't you -…"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part One",
+      "translation": "Островное государство Нимбрал, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию, описанию island realm и названию в BK-017, ср., Островного государства Нимбрал · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Wood",
+      "translation": "роща",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По различению меньшего и большего массива деревьев, ж., рощи · RL-031",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 304,
+          "match": "wood",
+          "excerpt": "…ny streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, i…"
+        },
+        {
+          "line": 19,
+          "column": 41,
+          "match": "wood",
+          "excerpt": "<p align=\"left\">Where metal is dear but wood plentiful, \"layer\" windows are made by carving out a \"tray\" of precise sha…"
+        },
+        {
+          "line": 19,
+          "column": 185,
+          "match": "wood",
+          "excerpt": "…recise shapes to hold available pieces of glass (loosely, to allow for the wood to expand and contract with the seasons). The pieces are held in by an ove…"
+        },
+        {
+          "line": 19,
+          "column": 294,
+          "match": "wood",
+          "excerpt": "…he seasons). The pieces are held in by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 19,
+          "column": 328,
+          "match": "wood",
+          "excerpt": "…n by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 20,
+          "column": 197,
+          "match": "wood",
+          "excerpt": "…these wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants…"
+        },
+        {
+          "line": 20,
+          "column": 360,
+          "match": "wood",
+          "excerpt": "…l them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollowed out with chisels to form a cavity before the second piece is…"
+        }
+      ]
+    },
+    {
+      "original": "short, lurid romantic tales",
+      "translation": "короткие любовные истории, полные бурных страстей",
+      "context": "обычное содержание нимбральских книжек",
+      "notes": "По характеру сюжетов, мн., историй, ср. романтические истории из второй части · RL-032",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 963,
+          "match": "short",
+          "excerpt": "…edators are a problem (in other words, in most rural northland areas), and short walls of this sort are also built to serve as windbreaks where natural top…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbrian life, coin, and livings",
+      "translation": "нимбрийский уклад жизни, монеты и заработки",
+      "context": "анонс следующего выпуска",
+      "notes": "По авторскому Nimbrian в анонсе, м., уклада · RL-032",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 406,
+          "match": "coin",
+          "excerpt": "…ilding, each autumn. Where there are professional builders (those who take coin to raise buildings for others, as opposed to building their own structures…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbrian Life, Coin, and Livings",
+      "translation": "Нимбрийский уклад жизни, монеты и заработки",
+      "context": "подзаголовок четвёртой части",
+      "notes": "По анонсу предыдущего выпуска с тем же Nimbrian, м., уклада · RL-033",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 406,
+          "match": "coin",
+          "excerpt": "…ilding, each autumn. Where there are professional builders (those who take coin to raise buildings for others, as opposed to building their own structures…"
+        }
+      ]
+    },
+    {
+      "original": "books",
+      "translation": "книги",
+      "context": "товары в портах Нимбрала",
+      "notes": "По списку покупок, мн., книг · RL-033, RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 324,
+          "match": "books",
+          "excerpt": "…leather straps. Merchants often sell them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollowed out with chisels to form…"
+        }
+      ]
+    },
+    {
+      "original": "Lord",
+      "translation": "Лорд",
+      "context": "один из правителей Нимбрала",
+      "notes": "По Nimbral Lords и титулу с прописной буквы, м., Лорда · RL-034, RL-036, RL-037",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 72,
+          "match": "lord",
+          "excerpt": "<p align=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"wher…"
+        }
+      ]
+    },
+    {
+      "original": "The Chalice of Serpents, Part One",
+      "translation": "Чаша Змей, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По HTML и названию предмета, ж., Чаши Змей · RL-038",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "sap",
+      "translation": "древесный сок",
+      "context": "клейкая масса в отделении для монет",
+      "notes": "По свойствам при нагревании, м., сока, отдельно от оружия · RL-039, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 141,
+          "match": "saps",
+          "excerpt": "…) is usually used to seal all gaps between the logs. In many places, local saps or boiled-leaf distillates are added to slather to make it more glue-like…"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part One",
+      "translation": "Чёрные тайны, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По шапке HTML и анонсу второй части «Чаши Змей», мн., Чёрных тайн · RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "distillate",
+      "translation": "дистиллят",
+      "context": "вид мейэрейда",
+      "notes": "По способу получения, м., дистиллята · RL-041, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 161,
+          "match": "distillates",
+          "excerpt": "…seal all gaps between the logs. In many places, local saps or boiled-leaf distillates are added to slather to make it more glue-like and slower to dry, crack, a…"
+        }
+      ]
+    },
+    {
+      "original": "wood",
+      "translation": "дерево",
+      "context": "материал, на который наносят тэйбру",
+      "notes": "По контексту воспламенения, ср., дерева, отдельно от рощи · RL-041, RL-062, RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 304,
+          "match": "wood",
+          "excerpt": "…ny streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, i…"
+        },
+        {
+          "line": 19,
+          "column": 41,
+          "match": "wood",
+          "excerpt": "<p align=\"left\">Where metal is dear but wood plentiful, \"layer\" windows are made by carving out a \"tray\" of precise sha…"
+        },
+        {
+          "line": 19,
+          "column": 185,
+          "match": "wood",
+          "excerpt": "…recise shapes to hold available pieces of glass (loosely, to allow for the wood to expand and contract with the seasons). The pieces are held in by an ove…"
+        },
+        {
+          "line": 19,
+          "column": 294,
+          "match": "wood",
+          "excerpt": "…he seasons). The pieces are held in by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 19,
+          "column": 328,
+          "match": "wood",
+          "excerpt": "…n by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 20,
+          "column": 197,
+          "match": "wood",
+          "excerpt": "…these wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants…"
+        },
+        {
+          "line": 20,
+          "column": 360,
+          "match": "wood",
+          "excerpt": "…l them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollowed out with chisels to form a cavity before the second piece is…"
+        }
+      ]
+    },
+    {
+      "original": "The Flourishing Career of Melvos Hammerstars, Part One",
+      "translation": "Блестящая карьера Мелвоса Хаммерстарса, часть 1",
+      "context": "вариант названия первой части в HTML title",
+      "notes": "По общему названию цикла в восьми HTML, ж., карьеры · RL-043",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Melvos Hammerstars, Part One",
+      "translation": "Мелвос Хаммерстарс, часть 1",
+      "context": "заглавие первой части цикла в шапке",
+      "notes": "По очереди и шапке, м., Мелвоса Хаммерстарса · RL-043",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "upcountry",
+      "translation": "глубинка",
+      "context": "сельские края Сембии",
+      "notes": "По подборке Гринвуда и авторскому пояснению rural, ж., глубинки · RL-043, RL-070",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 67,
+          "match": "upcountry",
+          "excerpt": "<p align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler and more alike, thanks to a limited a…"
+        }
+      ]
+    },
+    {
+      "original": "down",
+      "translation": "усадьба",
+      "context": "богатое сельское подворье",
+      "notes": "По описанию владений купца в обеих первых частях, ж., усадьбы, отдельно от направления Down · RL-043, RL-044, RL-045",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 364,
+          "match": "down",
+          "excerpt": "…utters on the inside. To keep out dust and insects, old clothing is wetted down and hung over the louvers, stretched tight and overlapped to prevent gaps.…"
+        }
+      ]
+    },
+    {
+      "original": "cottages",
+      "translation": "домишки",
+      "context": "жилища на бедных подворьях и в деревушках",
+      "notes": "По размерам и описанию, мн., домишек · RL-043, RL-061",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 363,
+          "match": "cottages",
+          "excerpt": "…r (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settlement in all the Realms look…"
+        }
+      ]
+    },
+    {
+      "original": "barn",
+      "translation": "амбар",
+      "context": "возможная хозяйственная постройка",
+      "notes": "По месту хранения урожая, м., амбара · RL-043, RL-070",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 17,
+          "match": "Barns",
+          "excerpt": "<p align=\"left\">Barns are similarly protected when possible, and root cellars are dug into hills…"
+        }
+      ]
+    },
+    {
+      "original": "trade",
+      "translation": "торговать",
+      "context": "совершать сделки с товаром и свидетельствами",
+      "notes": "По занятию Мелвоса, глагол · RL-049, RL-050",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 287,
+          "match": "trade",
+          "excerpt": "…dings. This variety of building styles is due to long-established overland trade: Merchants and pilgrims see things they like elsewhere and bring the ideas…"
+        }
+      ]
+    },
+    {
+      "original": "metal frames",
+      "translation": "металлические рамки",
+      "context": "крепления отдельных стёкол",
+      "notes": "По материалу и отличию от больших рам, мн., рамок · RL-049",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 242,
+          "match": "metal frames",
+          "excerpt": "…ead from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames crossed diagonally by three or four bars, with small panes of glass leaded…"
+        }
+      ]
+    },
+    {
+      "original": "Secrets, Shady and Otherwise",
+      "translation": "Тайны, тёмные и не очень",
+      "context": "раздел о тайнах торговли купца",
+      "notes": "По игре со словом shady и переходу от тайных источников к уловкам, мн., тайн · RL-050",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 576,
+          "match": "secrets",
+          "excerpt": "…others to help), the precise mix of slathers tend to be jealously guarded secrets. Building timbers are usually squared, rather than left round, to minimize…"
+        }
+      ]
+    },
+    {
+      "original": "Trusting in Lore, Part One",
+      "translation": "Можно ли верить преданиям? Часть 1",
+      "context": "заглавие первой из двух статей о Тарнвуде",
+      "notes": "По теме достоверности преданий и выводу второй части, ж., части · RL-051",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "удел",
+      "context": "людское владение на северном Побережье Мечей",
+      "notes": "По неопределённому статусу в кавычках, владение людей в отличие от крепости и трюма, м., удела · RL-052",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 127,
+          "match": "hold",
+          "excerpt": "…ful, \"layer\" windows are made by carving out a \"tray\" of precise shapes to hold available pieces of glass (loosely, to allow for the wood to expand and co…"
+        }
+      ]
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 7,
+          "match": "Realms",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 31,
+          "match": "Realms",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 8,
+          "column": 435,
+          "match": "Realms",
+          "excerpt": "…el cottages. However, it's very wrong to think every settlement in all the Realms looks like either sort of street.</p>"
+        },
+        {
+          "line": 13,
+          "column": 595,
+          "match": "Realms",
+          "excerpt": "…re instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-by-side.</p>"
+        },
+        {
+          "line": 14,
+          "column": 35,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler an…"
+        },
+        {
+          "line": 15,
+          "column": 199,
+          "match": "Realms",
+          "excerpt": "…mits (in other words, in almost every isolated farmhouse, or \"steading\" in Realms-speak), these homes are dug into hillsides or protected from prevailing wi…"
+        },
+        {
+          "line": 18,
+          "column": 75,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (and less prevalently elsewhere, a…"
+        },
+        {
+          "line": 20,
+          "column": 95,
+          "match": "Realms",
+          "excerpt": "…glass pieces and fragments of all sizes are sold in markets all across the Realms. Merchants transport these wrapped in oilcloth or scraps of old clothing a…"
+        },
+        {
+          "line": 25,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Laughing Lass, Part One",
+      "translation": "«Хохотушка», часть 1",
+      "context": "название первой из двух статей о затонувшем корабле",
+      "notes": "По названию каракки и нумерации Гринвуда, ж., части · RL-053",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "cellar",
+      "translation": "погреб",
+      "context": "подземное помещение под замком",
+      "notes": "По обстановке и расположению, м., погреба · RL-054",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 71,
+          "match": "cellars",
+          "excerpt": "<p align=\"left\">Barns are similarly protected when possible, and root cellars are dug into hillsides where stones are available to line them, which help…"
+        },
+        {
+          "line": 16,
+          "column": 216,
+          "match": "cellars",
+          "excerpt": "…, which helps keep entrances secure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where stone isn't so handy or…"
+        }
+      ]
+    },
+    {
+      "original": "Villainous Lures, Part One",
+      "translation": "Злодейские приманки, часть 1",
+      "context": "название первой статьи о злодеях",
+      "notes": "По образу приманки и номеру части, ж., части · RL-055",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "library",
+      "translation": "библиотека",
+      "context": "сравнение с размерами Вотердипа",
+      "notes": "По Гринвуду, ж., библиотеки · RL-055",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 128,
+          "match": "libraries",
+          "excerpt": "…nleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance storie…"
+        }
+      ]
+    },
+    {
+      "original": "trade",
+      "translation": "торговля",
+      "context": "занятие жертвы",
+      "notes": "По контексту лишения дела, ж., торговли, отдельно от глагола · RL-055, RL-062, RL-063, RL-067, RL-068, RL-069, RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 287,
+          "match": "trade",
+          "excerpt": "…dings. This variety of building styles is due to long-established overland trade: Merchants and pilgrims see things they like elsewhere and bring the ideas…"
+        }
+      ]
+    },
+    {
+      "original": "houses",
+      "translation": "дом",
+      "context": "дворянский род",
+      "notes": "По house у Гринвуда, м., дома, отдельно от купеческого рода · RL-056",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 135,
+          "match": "houses",
+          "excerpt": "…walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the streets on which t…"
+        }
+      ]
+    },
+    {
+      "original": "The City Watch of Waterdeep, Part One",
+      "translation": "Городская стража Вотердипа, часть 1",
+      "context": "название первой статьи о Страже",
+      "notes": "По названию службы и нумерации Гринвуда, ж., части · RL-057",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "второе звание Стражи",
+      "notes": "По образу оружия и паре с армаром, м., меча, не оружие · RL-057",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 43,
+          "match": "Sword",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space pe…"
+        },
+        {
+          "line": 18,
+          "column": 180,
+          "match": "Sword",
+          "excerpt": "…mshan and Tethyr (and less prevalently elsewhere, as ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames cross…"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "висок",
+      "context": "место, по которому стражник стучит пальцем",
+      "notes": "По анатомии жеста, м., виска, отдельно от храма · RL-058",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 545,
+          "match": "temple",
+          "excerpt": "…re almost always raised individually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings s…"
+        }
+      ]
+    },
+    {
+      "original": "glue",
+      "translation": "клей",
+      "context": "средство для скрепления рассыпающейся замазки",
+      "notes": "По назначению, м., клея · RL-060, RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 210,
+          "match": "glue",
+          "excerpt": "…local saps or boiled-leaf distillates are added to slather to make it more glue-like and slower to dry, crack, and crumble away; slather must usually be r…"
+        }
+      ]
+    },
+    {
+      "original": "castle keep",
+      "translation": "главная башня замка",
+      "context": "сравнение с обликом Колокольни",
+      "notes": "По архитектурному описанию высокой узкой башни, ж., башни · RL-064, RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 68,
+          "match": "castle keeps",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple…"
+        }
+      ]
+    },
+    {
+      "original": "wood",
+      "translation": "дрова",
+      "context": "топливо для отопления комнат",
+      "notes": "По связи с трутницей, мн., дров, отдельно от дерева как материала · RL-066",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 304,
+          "match": "wood",
+          "excerpt": "…ny streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, i…"
+        },
+        {
+          "line": 19,
+          "column": 41,
+          "match": "wood",
+          "excerpt": "<p align=\"left\">Where metal is dear but wood plentiful, \"layer\" windows are made by carving out a \"tray\" of precise sha…"
+        },
+        {
+          "line": 19,
+          "column": 185,
+          "match": "wood",
+          "excerpt": "…recise shapes to hold available pieces of glass (loosely, to allow for the wood to expand and contract with the seasons). The pieces are held in by an ove…"
+        },
+        {
+          "line": 19,
+          "column": 294,
+          "match": "wood",
+          "excerpt": "…he seasons). The pieces are held in by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 19,
+          "column": 328,
+          "match": "wood",
+          "excerpt": "…n by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        },
+        {
+          "line": 20,
+          "column": 197,
+          "match": "wood",
+          "excerpt": "…these wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants…"
+        },
+        {
+          "line": 20,
+          "column": 360,
+          "match": "wood",
+          "excerpt": "…l them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollowed out with chisels to form a cavity before the second piece is…"
+        }
+      ]
+    },
+    {
+      "original": "Eyes",
+      "translation": "Очи",
+      "context": "кратко о носителях звания Бдительное Око",
+      "notes": "По составу патруля, мн., Очей, ед. Око · RL-069",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 103,
+          "match": "eyes",
+          "excerpt": "…on of Cormyr looked at his wife with something akin to a frown deep in his eyes. \"Why, Fee,\" he replied, \"in Immersea, of course. Right outside the back d…"
+        }
+      ]
+    },
+    {
+      "original": "Rural Realms Architecture (Part One)",
+      "translation": "Сельская архитектура Королевств, часть 1",
+      "context": "первая из четырёх статей об устройстве сельских домов и поселений",
+      "notes": "По Realms, architecture и авторской нумерации, ж., части · RL-070",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Rural Realms Architecture (Part One)",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Rural Realms Architecture (Part One)",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Rural Realms Architecture",
+      "translation": "Сельская архитектура Королевств",
+      "context": "название цикла RL-070–073",
+      "notes": "По предмету и словарному названию мира, ж., архитектуры · RL-070",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Rural Realms Architecture",
+          "excerpt": "Rural Realms Architecture (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Rural Realms Architecture",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "blue mists",
+      "translation": "голубая дымка",
+      "context": "сопровождает переход королевской четы через портал",
+      "notes": "По цвету и повтору в RL-073 и RL-074, ж., дымки · RL-070",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 24,
+          "match": "blue mists",
+          "excerpt": "<p align=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, sta…"
+        }
+      ]
+    },
+    {
+      "original": "My lord",
+      "translation": "«государь мой»",
+      "context": "обращение Филфаэрил к мужу, королю Кормира",
+      "notes": "По семейной беседе и титулу в RL-071, звательный оборот, не обращение к лорду Утмира · RL-070",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 69,
+          "match": "My lord",
+          "excerpt": "<p align=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"wher…"
+        }
+      ]
+    },
+    {
+      "original": "Dragon Queen",
+      "translation": "Королева Дракона",
+      "context": "прозвание Филфаэрил, жены короля Кормира",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., Королевы Дракона, отдельно от WN-027 и Тиамат · RL-070",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 83,
+          "match": "Dragon Queen",
+          "excerpt": "…n=\"left\"><b>The blue mists of the portal faded around them. \"My lord,\" the Dragon Queen murmured, staring up at windows she did not know, \"where in all blessed To…"
+        }
+      ]
+    },
+    {
+      "original": "walled castle keeps",
+      "translation": "обнесённые стенами главные башни замков",
+      "context": "с чем Гринвуд сравнивает застройку Вотердипа",
+      "notes": "По castle keep из RL-064 и стенам вокруг башен, мн., башен · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 61,
+          "match": "walled castle keeps",
+          "excerpt": "<p align=\"left\">Some streets in Waterdeep resemble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple…"
+        }
+      ]
+    },
+    {
+      "original": "Tudor-framed houses",
+      "translation": "фахверковые дома в тюдоровском стиле",
+      "context": "тип домов на улицах Вотердипа",
+      "notes": "По сочетанию внешнего каркаса и штукатурки, мн., домов · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 122,
+          "match": "Tudor-framed houses",
+          "excerpt": "…mble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the streets on which t…"
+        }
+      ]
+    },
+    {
+      "original": "Tudor",
+      "translation": "тюдоровский стиль",
+      "context": "сравнение фаэрунских построек с земной архитектурой",
+      "notes": "По подборке Гринвуда, м., стиля · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 122,
+          "match": "Tudor",
+          "excerpt": "…mble a row of walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the stre…"
+        },
+        {
+          "line": 8,
+          "column": 284,
+          "match": "Tudor",
+          "excerpt": "…which they front. Many streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level c…"
+        }
+      ]
+    },
+    {
+      "original": "houses",
+      "translation": "дома",
+      "context": "жилые здания",
+      "notes": "По строительному контексту, мн., домов, отдельно от торговых и дворянских родов · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 135,
+          "match": "houses",
+          "excerpt": "…walled castle keeps interrupted by clusters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the streets on which t…"
+        }
+      ]
+    },
+    {
+      "original": "upper floors",
+      "translation": "верхние этажи",
+      "context": "этажи, которые могут выступать за фасад",
+      "notes": "По описанию выступов, мн., этажей · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 156,
+          "match": "upper floors",
+          "excerpt": "…interrupted by clusters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the streets on which they front. Many streets in…"
+        }
+      ]
+    },
+    {
+      "original": "cantilever out",
+      "translation": "нависать",
+      "context": "о выступающих над улицей этажах",
+      "notes": "По выносу этажей над улицей, глагол, несов. · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 174,
+          "match": "cantilever out",
+          "excerpt": "…sters of tall, narrow, Tudor-framed houses with multiple upper floors that cantilever out over the streets on which they front. Many streets in Secomber look like p…"
+        }
+      ]
+    },
+    {
+      "original": "outside dark wood framing",
+      "translation": "наружный каркас из тёмного дерева",
+      "context": "видимая часть фахверкового дома",
+      "notes": "По описанию фасадов Секомбера, м., каркаса · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 291,
+          "match": "outside dark wood framing",
+          "excerpt": "…hey front. Many streets in Secomber look like pleasant rows of tidy Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, it's very…"
+        }
+      ]
+    },
+    {
+      "original": "stucco",
+      "translation": "штукатурка",
+      "context": "покрытие стен и состав для заделки щелей",
+      "notes": "По описанию домов в Секомбере и бревенчатых домов, ж., штукатурки · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 337,
+          "match": "stucco",
+          "excerpt": "…pleasant rows of tidy Tudor (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settl…"
+        },
+        {
+          "line": 17,
+          "column": 60,
+          "match": "stucco",
+          "excerpt": "<p align=\"left\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all gaps between the logs. In many places, local…"
+        }
+      ]
+    },
+    {
+      "original": "cottages",
+      "translation": "домики",
+      "context": "жилые дома на улицах Секомбера",
+      "notes": "По pleasant и tidy, мн., домиков, без оттенка бедности · RL-070",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 363,
+          "match": "cottages",
+          "excerpt": "…r (outside dark wood framing, amid pale or white stucco) one- or two-level cottages. However, it's very wrong to think every settlement in all the Realms look…"
+        }
+      ]
+    },
+    {
+      "original": "Dragon of Cormyr",
+      "translation": "Дракон Кормира",
+      "context": "прозвание мужа Филфаэрил, короля Азуна IV",
+      "notes": "По Cormyr, парному Dragon Queen и RL-071, м., Дракона Кормира · RL-070",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 24,
+          "match": "Dragon of Cormyr",
+          "excerpt": "<p align=\"left\"><b>The Dragon of Cormyr looked at his wife with something akin to a frown deep in his eyes. \"Why,…"
+        }
+      ]
+    },
+    {
+      "original": "Fee",
+      "translation": "Фи",
+      "context": "домашнее имя королевы Филфаэрил",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., не склоняется · RL-070",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 115,
+          "match": "Fee",
+          "excerpt": "…looked at his wife with something akin to a frown deep in his eyes. \"Why, Fee,\" he replied, \"in Immersea, of course. Right outside the back door of the…"
+        }
+      ]
+    },
+    {
+      "original": "back door",
+      "translation": "чёрный ход",
+      "context": "задняя дверь таверны",
+      "notes": "По месту выхода из портала, м., хода · RL-070",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 176,
+          "match": "back door",
+          "excerpt": "…s eyes. \"Why, Fee,\" he replied, \"in Immersea, of course. Right outside the back door of the Five Fine Fish. Don't you --\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Five Fine Fish",
+      "translation": "«Пять первосортных рыбин»",
+      "context": "таверна в Иммерси",
+      "notes": "По значению и повтору согласных в названии Five Fine Fish, сочетание с числительным, «Пяти первосортных рыбин» · RL-070",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 193,
+          "match": "Five Fine Fish",
+          "excerpt": "…,\" he replied, \"in Immersea, of course. Right outside the back door of the Five Fine Fish. Don't you --\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "local materials",
+      "translation": "местные материалы",
+      "context": "самые доступные материалы для строительства",
+      "notes": "По стоимости и доступности, мн., материалов · RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 52,
+          "match": "local materials",
+          "excerpt": "<p align=\"left\">In settlements anywhere in Faerûn, local materials predominate, because they're easiest and cheapest for builders to get. Any…"
+        }
+      ]
+    },
+    {
+      "original": "builders",
+      "translation": "строители",
+      "context": "те, кто возводит здания",
+      "notes": "По роду деятельности, мн., строителей · RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 122,
+          "match": "builders",
+          "excerpt": "…rûn, local materials predominate, because they're easiest and cheapest for builders to get. Anyone standing on a street in most cities can see a wide variety…"
+        },
+        {
+          "line": 14,
+          "column": 188,
+          "match": "builders",
+          "excerpt": "…and more alike, thanks to a limited array of building materials and fewer builders. These builders often cling to what they know or copy what they can see lo…"
+        },
+        {
+          "line": 14,
+          "column": 204,
+          "match": "builders",
+          "excerpt": "…thanks to a limited array of building materials and fewer builders. These builders often cling to what they know or copy what they can see locally.</p>"
+        },
+        {
+          "line": 17,
+          "column": 381,
+          "match": "builders",
+          "excerpt": "…ast one place in every building, each autumn. Where there are professional builders (those who take coin to raise buildings for others, as opposed to building…"
+        }
+      ]
+    },
+    {
+      "original": "building styles",
+      "translation": "стили застройки",
+      "context": "архитектурные различия между домами",
+      "notes": "По разнообразию вида домов, мн., стилей · RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 235,
+          "match": "building styles",
+          "excerpt": "…street in most cities can see a wide variety of buildings. This variety of building styles is due to long-established overland trade: Merchants and pilgrims see thin…"
+        }
+      ]
+    },
+    {
+      "original": "overland trade",
+      "translation": "сухопутная торговля",
+      "context": "причина распространения строительных идей",
+      "notes": "По движению людей и товаров по суше, ж., торговли · RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 278,
+          "match": "overland trade",
+          "excerpt": "…y of buildings. This variety of building styles is due to long-established overland trade: Merchants and pilgrims see things they like elsewhere and bring the ideas…"
+        }
+      ]
+    },
+    {
+      "original": "pilgrims",
+      "translation": "паломники",
+      "context": "путешественники, заимствующие приёмы строительства",
+      "notes": "По соседству с купцами, мн., паломников · RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 308,
+          "match": "pilgrims",
+          "excerpt": "…f building styles is due to long-established overland trade: Merchants and pilgrims see things they like elsewhere and bring the ideas home, or relocate to di…"
+        }
+      ]
+    },
+    {
+      "original": "royal or temple architecture",
+      "translation": "королевские и храмовые постройки",
+      "context": "редкое исключение из правила индивидуальной застройки",
+      "notes": "По видам архитектуры, мн., построек · RL-070",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 536,
+          "match": "royal or temple architecture",
+          "excerpt": "…ildings are almost always raised individually: Except in rare instances of royal or temple architecture, there's no such thing in the Realms as identical buildings standing side-…"
+        }
+      ]
+    },
+    {
+      "original": "backland",
+      "translation": "«глушь»",
+      "context": "местное обозначение сельской местности",
+      "notes": "По смыслу удалённых мест и паре с upcountry, ж., глуши · RL-070",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 53,
+          "match": "backland",
+          "excerpt": "<p align=\"left\">In rural (to most Realms speakers, \"backland\" or \"upcountry\") areas buildings tend to be simpler and more alike, thanks…"
+        }
+      ]
+    },
+    {
+      "original": "building materials",
+      "translation": "строительные материалы",
+      "context": "то, из чего возводят здания",
+      "notes": "По ограниченному выбору в глубинке, мн., материалов · RL-070",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 159,
+          "match": "building materials",
+          "excerpt": "…buildings tend to be simpler and more alike, thanks to a limited array of building materials and fewer builders. These builders often cling to what they know or copy w…"
+        }
+      ]
+    },
+    {
+      "original": "Moonsea North",
+      "translation": "Север Лунного моря",
+      "context": "сельские края у Лунного моря",
+      "notes": "По подборке Гринвуда и Moonsea, м., Севера Лунного моря · RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 69,
+          "match": "Moonsea North",
+          "excerpt": "<p align=\"left\">In the countryside of the Sword Coast North and the Moonsea North, log buildings are the norm. If space permits (in other words, in almost e…"
+        }
+      ]
+    },
+    {
+      "original": "steading",
+      "translation": "«хутор»",
+      "context": "местное название отдельно стоящего дома на ферме",
+      "notes": "По подборке Гринвуда и объяснению автора, м., хутора · RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 186,
+          "match": "steading",
+          "excerpt": "…If space permits (in other words, in almost every isolated farmhouse, or \"steading\" in Realms-speak), these homes are dug into hillsides or protected from pr…"
+        }
+      ]
+    },
+    {
+      "original": "stormshields",
+      "translation": "«заслоны от бурь»",
+      "context": "местное название насыпей, защищающих от зимнего ветра",
+      "notes": "По защитной функции и пояснению berms, мн., заслонов · RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 295,
+          "match": "stormshields",
+          "excerpt": "…homes are dug into hillsides or protected from prevailing winter winds by \"stormshields\" (berms) of sheltering earth planted with strong, squat sorts of trees. Tr…"
+        }
+      ]
+    },
+    {
+      "original": "berms",
+      "translation": "земляные валы",
+      "context": "пояснение слова stormshields",
+      "notes": "По виду насыпи с деревьями, мн., валов · RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 310,
+          "match": "berms",
+          "excerpt": "…nto hillsides or protected from prevailing winter winds by \"stormshields\" (berms) of sheltering earth planted with strong, squat sorts of trees. Trees are…"
+        }
+      ]
+    },
+    {
+      "original": "snowdrifts",
+      "translation": "сугробы",
+      "context": "опасность для входов в дома",
+      "notes": "По описанию снежных заносов, мн., сугробов · RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 479,
+          "match": "snowdrifts",
+          "excerpt": "…d to protect entrances (to keep dwellers from being entombed alive by huge snowdrifts), and roofs are steeply pitched to prevent too much snow from building up…"
+        }
+      ]
+    },
+    {
+      "original": "steeply pitched",
+      "translation": "с крутыми скатами",
+      "context": "о крышах бревенчатых домов",
+      "notes": "По предотвращению скопления снега, оборот · RL-070",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 506,
+          "match": "steeply pitched",
+          "excerpt": "…keep dwellers from being entombed alive by huge snowdrifts), and roofs are steeply pitched to prevent too much snow from building up and causing a collapse that crus…"
+        }
+      ]
+    },
+    {
+      "original": "root cellars",
+      "translation": "погреба для корнеплодов",
+      "context": "хранилища на склонах или под полом",
+      "notes": "По назначению и способу устройства, мн., погребов · RL-070",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 66,
+          "match": "root cellars",
+          "excerpt": "<p align=\"left\">Barns are similarly protected when possible, and root cellars are dug into hillsides where stones are available to line them, which help…"
+        }
+      ]
+    },
+    {
+      "original": "cellars",
+      "translation": "погреба",
+      "context": "кратко о хранилищах для корнеплодов",
+      "notes": "По root cellars и cellar, мн., погребов, в том числе отдельно от дома · RL-070",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 71,
+          "match": "cellars",
+          "excerpt": "<p align=\"left\">Barns are similarly protected when possible, and root cellars are dug into hillsides where stones are available to line them, which help…"
+        },
+        {
+          "line": 16,
+          "column": 216,
+          "match": "cellars",
+          "excerpt": "…, which helps keep entrances secure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where stone isn't so handy or…"
+        }
+      ]
+    },
+    {
+      "original": "dirt floors",
+      "translation": "земляные полы",
+      "context": "полы домов, под которыми роют погреба",
+      "notes": "По материалу и способу устройства погребов, мн., полов · RL-070",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 247,
+          "match": "dirt floors",
+          "excerpt": "…cure against digging animals. Sometimes the cellars are dug right into the dirt floors of homes where stone isn't so handy or easily won.</p>"
+        }
+      ]
+    },
+    {
+      "original": "mud",
+      "translation": "глина",
+      "context": "влажная земля для заделки стыков",
+      "notes": "По употреблению в качестве штукатурки, ж., глины · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 19,
+          "match": "mud",
+          "excerpt": "<p align=\"left\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all g…"
+        },
+        {
+          "line": 17,
+          "column": 26,
+          "match": "mud",
+          "excerpt": "<p align=\"left\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all gaps bet…"
+        }
+      ]
+    },
+    {
+      "original": "pebbles",
+      "translation": "камешки",
+      "context": "добавка к глине",
+      "notes": "По подборке Гринвуда и назначению, мн., камешков · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 41,
+          "match": "pebbles",
+          "excerpt": "<p align=\"left\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all gaps between the logs. In m…"
+        }
+      ]
+    },
+    {
+      "original": "slather",
+      "translation": "«обмазка»",
+      "context": "местное название штукатурки из глины или глины с камешками",
+      "notes": "По способу нанесения и назначению, ж., обмазки · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 50,
+          "match": "slather",
+          "excerpt": "<p align=\"left\">A mud or mud-mixed-with-pebbles \"slather\" (stucco) is usually used to seal all gaps between the logs. In many place…"
+        },
+        {
+          "line": 17,
+          "column": 186,
+          "match": "slather",
+          "excerpt": "…e logs. In many places, local saps or boiled-leaf distillates are added to slather to make it more glue-like and slower to dry, crack, and crumble away; slat…"
+        },
+        {
+          "line": 17,
+          "column": 264,
+          "match": "slather",
+          "excerpt": "…ther to make it more glue-like and slower to dry, crack, and crumble away; slather must usually be reapplied in at least one place in every building, each au…"
+        },
+        {
+          "line": 17,
+          "column": 538,
+          "match": "slathers",
+          "excerpt": "…g their own structures and just hiring others to help), the precise mix of slathers tend to be jealously guarded secrets. Building timbers are usually squared…"
+        }
+      ]
+    },
+    {
+      "original": "logs",
+      "translation": "брёвна",
+      "context": "стеновой материал на севере",
+      "notes": "По конструкции сруба, мн., брёвен · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 113,
+          "match": "logs",
+          "excerpt": "…th-pebbles \"slather\" (stucco) is usually used to seal all gaps between the logs. In many places, local saps or boiled-leaf distillates are added to slathe…"
+        },
+        {
+          "line": 17,
+          "column": 821,
+          "match": "logs",
+          "excerpt": "…and just wants to get the walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are…"
+        }
+      ]
+    },
+    {
+      "original": "boiled-leaf distillates",
+      "translation": "дистилляты из отвара листьев",
+      "context": "добавка к обмазке",
+      "notes": "По способу получения, мн., дистиллятов · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 149,
+          "match": "boiled-leaf distillates",
+          "excerpt": "…ally used to seal all gaps between the logs. In many places, local saps or boiled-leaf distillates are added to slather to make it more glue-like and slower to dry, crack, a…"
+        }
+      ]
+    },
+    {
+      "original": "professional builders",
+      "translation": "строители по найму",
+      "context": "строят за плату для других",
+      "notes": "По пояснению о работе за деньги, мн., строителей · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 368,
+          "match": "professional builders",
+          "excerpt": "…lied in at least one place in every building, each autumn. Where there are professional builders (those who take coin to raise buildings for others, as opposed to building…"
+        }
+      ]
+    },
+    {
+      "original": "squared",
+      "translation": "обтёсанные на четыре грани",
+      "context": "брёвна для стен без больших щелей",
+      "notes": "По квадратному сечению в отличие от круглого, причастие, мн. · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 614,
+          "match": "squared",
+          "excerpt": "…lathers tend to be jealously guarded secrets. Building timbers are usually squared, rather than left round, to minimize gaps that let cold breezes in -- unle…"
+        }
+      ]
+    },
+    {
+      "original": "Shieldwalls",
+      "translation": "«защитные стены»",
+      "context": "местное название бревенчатых частоколов",
+      "notes": "По функции против хищников и ветра, мн., стен · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 794,
+          "match": "Shieldwalls",
+          "excerpt": "…rry, or lacks help enough, and just wants to get the walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and…"
+        }
+      ]
+    },
+    {
+      "original": "stockades of logs",
+      "translation": "частоколы из брёвен",
+      "context": "расшифровка Shieldwalls",
+      "notes": "По конструкции ограждений, мн., частоколов · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 808,
+          "match": "stockades of logs",
+          "excerpt": "…help enough, and just wants to get the walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are…"
+        }
+      ]
+    },
+    {
+      "original": "wolf packs",
+      "translation": "волчьи стаи",
+      "context": "опасность в северной глубинке",
+      "notes": "По коллективной охоте, мн., стай · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 844,
+          "match": "wolf packs",
+          "excerpt": "…he walls up <i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other words, in…"
+        }
+      ]
+    },
+    {
+      "original": "goblinkin warbands",
+      "translation": "боевые отряды гоблинов и их родни",
+      "context": "опасность на севере",
+      "notes": "По двум словарным частям, мн., отрядов · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 856,
+          "match": "goblinkin warbands",
+          "excerpt": "…<i>now</i>. \"Shieldwalls\" (stockades of logs) are common where wolf packs, goblinkin warbands, and other predators are a problem (in other words, in most rural northlan…"
+        }
+      ]
+    },
+    {
+      "original": "windbreaks",
+      "translation": "заслоны от ветра",
+      "context": "защитная роль коротких частоколов",
+      "notes": "По назначению, мн., заслонов · RL-070",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 1015,
+          "match": "windbreaks",
+          "excerpt": "…northland areas), and short walls of this sort are also built to serve as windbreaks where natural topography doesn't provide one.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Window glass",
+      "translation": "оконное стекло",
+      "context": "материал для заполнения окон",
+      "notes": "По составу и использованию, ср., стекла · RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 17,
+          "match": "Window glass",
+          "excerpt": "<p align=\"left\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Cal…"
+        }
+      ]
+    },
+    {
+      "original": "fine sand",
+      "translation": "мелкий песок",
+      "context": "сырьё для стекла",
+      "notes": "По крупности песчинок, м., песка · RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 41,
+          "match": "fine sand",
+          "excerpt": "<p align=\"left\">Window glass (made from fine sand) is widely known in the Realms, but expensive. In Calimshan and Tethyr (an…"
+        }
+      ]
+    },
+    {
+      "original": "rough-cast metal frames",
+      "translation": "грубо отлитые металлические рамы",
+      "context": "основа прямоугольных окон",
+      "notes": "По литью металла и масштабу, мн., рам · RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 231,
+          "match": "rough-cast metal frames",
+          "excerpt": "…s ideas spread from the Sword Coast), windows tend to be rectangular, with rough-cast metal frames crossed diagonally by three or four bars, with small panes of glass leaded…"
+        }
+      ]
+    },
+    {
+      "original": "bars",
+      "translation": "прутья",
+      "context": "диагональные детали оконной рамы",
+      "notes": "По конструкции окна, мн., прутьев · RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 291,
+          "match": "bars",
+          "excerpt": "…tangular, with rough-cast metal frames crossed diagonally by three or four bars, with small panes of glass leaded into place between the bars.</p>"
+        },
+        {
+          "line": 18,
+          "column": 353,
+          "match": "bars",
+          "excerpt": "…hree or four bars, with small panes of glass leaded into place between the bars.</p>"
+        }
+      ]
+    },
+    {
+      "original": "panes of glass",
+      "translation": "стёкла",
+      "context": "отдельные части остекления",
+      "notes": "По заполнению просветов, мн., стёкол · RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 308,
+          "match": "panes of glass",
+          "excerpt": "…ugh-cast metal frames crossed diagonally by three or four bars, with small panes of glass leaded into place between the bars.</p>"
+        },
+        {
+          "line": 20,
+          "column": 533,
+          "match": "panes of glass",
+          "excerpt": "…o form a pocket, for carrying to the building where it will be used. Large panes of glass are rare and expensive luxuries to most rural folk, and even urban windows…"
+        }
+      ]
+    },
+    {
+      "original": "leaded into place",
+      "translation": "закреплённые свинцом",
+      "context": "крепление небольших стёкол в раме",
+      "notes": "По свинцовому переплёту, причастие, мн. · RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 323,
+          "match": "leaded into place",
+          "excerpt": "…frames crossed diagonally by three or four bars, with small panes of glass leaded into place between the bars.</p>"
+        }
+      ]
+    },
+    {
+      "original": "tray",
+      "translation": "«поднос»",
+      "context": "деревянная основа окна с гнёздами по форме стёкол",
+      "notes": "По авторскому сравнению, м., подноса · RL-070",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 100,
+          "match": "tray",
+          "excerpt": "…tal is dear but wood plentiful, \"layer\" windows are made by carving out a \"tray\" of precise shapes to hold available pieces of glass (loosely, to allow fo…"
+        }
+      ]
+    },
+    {
+      "original": "wood scraps",
+      "translation": "обрезки дерева",
+      "context": "элементы поверх краёв стёкол",
+      "notes": "По креплению, мн., обрезков · RL-070",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 294,
+          "match": "wood scraps",
+          "excerpt": "…he seasons). The pieces are held in by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        }
+      ]
+    },
+    {
+      "original": "sheet",
+      "translation": "«лист»",
+      "context": "цельная деревянная накладка на окно",
+      "notes": "По противопоставлению отдельным обрезкам, м., листа · RL-070",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 318,
+          "match": "sheet",
+          "excerpt": "…are held in by an overlapping-their-edges layer of wood scraps, or even a \"sheet\" of wood precisely carved.</p>"
+        }
+      ]
+    },
+    {
+      "original": "oilcloth",
+      "translation": "клеёнка",
+      "context": "обёртка для стекла при перевозке",
+      "notes": "По торговому применению, ж., клеёнки · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 140,
+          "match": "oilcloth",
+          "excerpt": "…old in markets all across the Realms. Merchants transport these wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards b…"
+        }
+      ]
+    },
+    {
+      "original": "presses",
+      "translation": "«прессы»",
+      "context": "связки досок для перевозки стекла",
+      "notes": "По сжатию досок ремнями, мн., прессов, не печатные станки · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 203,
+          "match": "presses",
+          "excerpt": "…wrapped in oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants often sel…"
+        }
+      ]
+    },
+    {
+      "original": "boards",
+      "translation": "доски",
+      "context": "части деревянного пресса",
+      "notes": "По описанию конструкции, мн., досок · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 215,
+          "match": "boards",
+          "excerpt": "…oilcloth or scraps of old clothing and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants often sell them in \"…"
+        }
+      ]
+    },
+    {
+      "original": "leather straps",
+      "translation": "кожаные ремни",
+      "context": "стягивают доски пресса",
+      "notes": "По материалу и назначению, мн., ремней · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 250,
+          "match": "leather straps",
+          "excerpt": "…and laid in layers in wood \"presses\" of boards bound tightly together with leather straps. Merchants often sell them in \"tomes\" (named for the large books they rese…"
+        }
+      ]
+    },
+    {
+      "original": "tomes",
+      "translation": "«фолианты»",
+      "context": "деревянные футляры для продажи стекла",
+      "notes": "По сравнению с большими книгами и tome, мн., фолиантов, отдельно от настоящих книг · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 296,
+          "match": "tomes",
+          "excerpt": "…bound tightly together with leather straps. Merchants often sell them in \"tomes\" (named for the large books they resemble): two pieces of wood, one hollow…"
+        }
+      ]
+    },
+    {
+      "original": "chisels",
+      "translation": "стамески",
+      "context": "инструмент для выдалбливания выемки",
+      "notes": "По работе с деревом, мн., стамесок · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 388,
+          "match": "chisels",
+          "excerpt": "…the large books they resemble): two pieces of wood, one hollowed out with chisels to form a cavity before the second piece is fastened over it to form a poc…"
+        }
+      ]
+    },
+    {
+      "original": "grand window",
+      "translation": "«парадное окно»",
+      "context": "одно большое окно в менее роскошном доме",
+      "notes": "По исключению для широкого остекления, ср., окна · RL-070",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 795,
+          "match": "grand window",
+          "excerpt": "…eserved for palaces and the mansions of the very wealthy, or for a single \"grand window\" in slightly less luxurious residences.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Mica",
+      "translation": "слюда",
+      "context": "материал для окон",
+      "notes": "По минералу, ж., слюды · RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 17,
+          "match": "Mica",
+          "excerpt": "<p align=\"left\">Mica can be gleaned in some areas (notably near Loudwater and Secomber, and in…"
+        }
+      ]
+    },
+    {
+      "original": "the Vilhon",
+      "translation": "Вилхонский Предел",
+      "context": "местность, где собирают слюду",
+      "notes": "По Vilhon Reach в общем словаре, здесь при единственном упоминании полный топоним, м., Вилхонского Предела · RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 96,
+          "match": "the Vilhon",
+          "excerpt": "…can be gleaned in some areas (notably near Loudwater and Secomber, and in the Vilhon and the Vast) for use in windows, but most poor rural folk have windows th…"
+        }
+      ]
+    },
+    {
+      "original": "shutters",
+      "translation": "ставни",
+      "context": "прикрывают оконный проём в деревенском доме",
+      "notes": "По назначению и употреблению в RL-062, мн., ставней · RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 226,
+          "match": "shutters",
+          "excerpt": "…oor rural folk have windows that are simply holes in the wall covered with shutters: stout winter shutters on the outside, and louvered shutters on the inside…"
+        },
+        {
+          "line": 21,
+          "column": 249,
+          "match": "shutters",
+          "excerpt": "…dows that are simply holes in the wall covered with shutters: stout winter shutters on the outside, and louvered shutters on the inside. To keep out dust and…"
+        },
+        {
+          "line": 21,
+          "column": 287,
+          "match": "shutters",
+          "excerpt": "…covered with shutters: stout winter shutters on the outside, and louvered shutters on the inside. To keep out dust and insects, old clothing is wetted down a…"
+        }
+      ]
+    },
+    {
+      "original": "winter shutters",
+      "translation": "зимние ставни",
+      "context": "прочные наружные ставни",
+      "notes": "По сезону и положению, мн., ставней · RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 242,
+          "match": "winter shutters",
+          "excerpt": "…ave windows that are simply holes in the wall covered with shutters: stout winter shutters on the outside, and louvered shutters on the inside. To keep out dust and…"
+        }
+      ]
+    },
+    {
+      "original": "louvered shutters",
+      "translation": "решётчатые ставни",
+      "context": "внутренние ставни с наклонными планками",
+      "notes": "По устройству жалюзи, мн., ставней · RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 278,
+          "match": "louvered shutters",
+          "excerpt": "…the wall covered with shutters: stout winter shutters on the outside, and louvered shutters on the inside. To keep out dust and insects, old clothing is wetted down a…"
+        }
+      ]
+    },
+    {
+      "original": "louvers",
+      "translation": "планки",
+      "context": "элементы решётчатых ставней",
+      "notes": "По устройству жалюзи, мн., планок · RL-070",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 387,
+          "match": "louvers",
+          "excerpt": "…o keep out dust and insects, old clothing is wetted down and hung over the louvers, stretched tight and overlapped to prevent gaps.</p>"
+        }
+      ]
+    }
+  ]
+}

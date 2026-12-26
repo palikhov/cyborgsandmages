@@ -1,0 +1,28 @@
+{
+  "id": "RL-060",
+  "slug": "realmslore-the-coinkind-part-2",
+  "hashes": {
+    "draft": "616ed6adf494b2c0886a275eb69eb5e37ebaaeb6c5f2347ed9d76bb9d50e6c78",
+    "snapshot": "f3b3324b3466ef9529249c301484a2821683df293cabe74d82514dd3d5e1fd67",
+    "glossary": "a79395f764cbef4744a2a14a2907e3238b409b1dfd7b6236283f4e286d8aca37"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "disguise",
+      "proposed": "переодевание",
+      "current": [
+        "Маскировка"
+      ]
+    },
+    {
+      "name": "fees",
+      "proposed": "плата",
+      "current": [
+        "сборы"
+      ]
+    }
+  ]
+}

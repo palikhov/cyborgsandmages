@@ -1,0 +1,35 @@
+{
+  "id": "RL-055",
+  "slug": "realmslore-villainous-lures-part-1",
+  "hashes": {
+    "draft": "c86660501372fd8d40ee8976a0554aedf45b2a2cc4f8cf4ab373dd04aa2e3267",
+    "snapshot": "fcf4b70d9bb5af946634f113f20cad4917a9c195d7208124228c5668638eb39e",
+    "glossary": "474dba82c76b78b49a8b0c9cb6978deceb1160aed38b722b3781ff74eac1c39e"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "surety",
+      "proposed": "обеспечение долга",
+      "current": [
+        "гарантия"
+      ]
+    },
+    {
+      "name": "trade",
+      "proposed": "торговля",
+      "current": [
+        "торговать"
+      ]
+    },
+    {
+      "name": "defenses",
+      "proposed": "защита",
+      "current": [
+        "Оборона"
+      ]
+    }
+  ]
+}

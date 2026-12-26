@@ -1,0 +1,28 @@
+{
+  "id": "RL-070",
+  "slug": "realmslore-rural-realms-architecture-part-1",
+  "hashes": {
+    "draft": "52bd2bab4062e72ab1b570046333447aa6a753c0c43ffd38f533c79f8a537ddd",
+    "snapshot": "433f886f687764db6dda67abbdef2162b004320b4bca65c425283e60858492d6",
+    "glossary": "cae56fac3b4e6faa7b80f667f65d2c5d892ef0bcc0fa0523fb3dd84f52f824a3"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "houses",
+      "proposed": "дома",
+      "current": [
+        "дом"
+      ]
+    },
+    {
+      "name": "tomes",
+      "proposed": "«фолианты»",
+      "current": [
+        "том"
+      ]
+    }
+  ]
+}

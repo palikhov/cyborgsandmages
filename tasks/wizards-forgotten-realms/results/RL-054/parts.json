@@ -1,0 +1,73 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Laughing Lass 2.html",
+      "title": "Realmslore: Laughing Lass, Part Two",
+      "printId": "dnd/rl/20050629a",
+      "sha256": "a6cbd3b8e275efe0af313ad89734da1b9039d07956568388dc4e48a73e0908ad",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Laughing Lass, Part Two By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20050629a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20050629a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20050629a&pf=true",
+      "date": "2005-06-29",
+      "by": "Ed Greenwood",
+      "first": "The Truth",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050629a\">Laughing Lass, Part Two</a> (2005-06-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050629a\">Laughing Lass, Part Two</a> (2005-06-29)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-053",
+      "characterNames": {},
+      "title": "Realmslore: Laughing Lass, Part One",
+      "x": "dnd/rl/20050622a",
+      "date": "2005-06-22",
+      "heading": "Laughing Lass, Part One By Ed Greenwood",
+      "start": "Rumors into Shining Legend By far the most perilous stretch of wa",
+      "beforeBio": "Find out more about the Laughing Lass next week.."
+    },
+    {
+      "id": "RL-054",
+      "characterNames": {},
+      "title": "Realmslore: Laughing Lass, Part Two",
+      "x": "dnd/rl/20050629a",
+      "date": "2005-06-29",
+      "heading": "Laughing Lass, Part Two By Ed Greenwood",
+      "start": "The Truth The roiling tides of Churning Bay wash occasional rags ",
+      "beforeBio": " check to ensure that they mix it in its proper ratio. Failure results in a botched batch. If added to traps, the modifier to the trap's Challenge Rating is +4."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20050629a",
+    "realmslore-laughing-lass-part-2",
+    "Realmslore: Laughing Lass, Part Two",
+    "Laughing Lass, Part Two",
+    "Realmslore Laughing Lass, Part Two By Ed Greenwood",
+    "The Truth",
+    "atch. If added to traps, the modifier to the trap's Challenge Rating is +4.",
+    "Предания Королевств. «Хохотушка», часть 2"
+  ],
+  "hits": [],
+  "snapshot": "bbbb0854041fc85e516e31f269da2e47041851fd0f91f833800492ccec3b9ac2",
+  "draft": "a65f658fa44edb31199ebd50ca474196a5a2dc979a9cfd5b90491a98bf8728ea",
+  "elements": {
+    "tr": 3,
+    "td": 11,
+    "p": 22,
+    "b": 9,
+    "i": 13,
+    "a": 3,
+    "table": 1,
+    "img": 1
+  },
+  "articleBlocks": 22
+}

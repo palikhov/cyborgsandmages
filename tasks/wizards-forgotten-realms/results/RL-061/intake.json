@@ -1,0 +1,36 @@
+{
+  "id": "RL-061",
+  "slug": "realmslore-uthmere-part-1",
+  "hashes": {
+    "draft": "058c9074170f208025ab125d5206b92f5384fc5276f957ad91970551d45cf097",
+    "snapshot": "6f2f301dc7d94ba8e089fec8523aa9d7a4752406e1486d16d4e7ff4f6c8fcee6",
+    "glossary": "0c75878cf151c118ef3d49cba3527244936ab182a8a05718ae4998894d312396"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "the Dale",
+      "proposed": "Долина",
+      "current": [
+        "Долина",
+        "долина"
+      ]
+    },
+    {
+      "name": "scales",
+      "proposed": "чешуйки",
+      "current": [
+        "Чешуя"
+      ]
+    },
+    {
+      "name": "agent",
+      "proposed": "агент",
+      "current": [
+        "поверенная"
+      ]
+    }
+  ]
+}

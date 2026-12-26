@@ -1,0 +1,42 @@
+{
+  "id": "RL-052",
+  "slug": "realmslore-trusting-in-lore-part-2",
+  "hashes": {
+    "draft": "ed28da97780977a34b8927a1ba38128a2905bb3ea0b7228ad2baefbfbd54327a",
+    "snapshot": "62aceaee091d1adfb109750e63c66590dbaf30d1b7304196166227725f2881e6",
+    "glossary": "f920abc3e6b7a63c6e936577d30c1d9ca69fa64546b70b38ebf783e1a2b2f9d8"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Tharnwood",
+      "proposed": "Тарнвуд",
+      "current": [
+        "Тарнвуд"
+      ]
+    },
+    {
+      "name": "realms",
+      "proposed": "королевства",
+      "current": [
+        "Королевства"
+      ]
+    },
+    {
+      "name": "ladies",
+      "proposed": "дамы",
+      "current": [
+        "леди"
+      ]
+    },
+    {
+      "name": "dark rituals",
+      "proposed": "тёмные ритуалы",
+      "current": [
+        "Тёмные ритуалы"
+      ]
+    }
+  ]
+}

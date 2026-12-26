@@ -1,0 +1,57 @@
+{
+  "id": "RL-068",
+  "slug": "realmslore-uthmere-part-8",
+  "hashes": {
+    "draft": "a11fd0229bc465088d0d60fa5c607c41faa1ec67b2e827e05e0646c4dd7a30f1",
+    "snapshot": "12705f5b5b115df846641dcefddd6b2dac205daea88c330874be9f3e2bc6b70d",
+    "glossary": "4588b55b51ad3585b1708fc4d1b3075bfdb99ae9065dbb3a6bfc9e807cfcd6d8"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "diplomacy",
+      "proposed": "дипломатия",
+      "current": [
+        "Дипломатия"
+      ]
+    },
+    {
+      "name": "alertness",
+      "proposed": "наблюдательность",
+      "current": [
+        "Бдительность"
+      ]
+    },
+    {
+      "name": "Master",
+      "proposed": "мастер",
+      "current": [
+        "«хозяин»",
+        "Мастер"
+      ]
+    },
+    {
+      "name": "curtain",
+      "proposed": "«занавес»",
+      "current": [
+        "занавес"
+      ]
+    },
+    {
+      "name": "the Seven",
+      "proposed": "Семеро",
+      "current": [
+        "Семеро"
+      ]
+    },
+    {
+      "name": "Truce",
+      "proposed": "Трусс",
+      "current": [
+        "перемирие"
+      ]
+    }
+  ]
+}

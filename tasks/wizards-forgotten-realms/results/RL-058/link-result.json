@@ -1,0 +1,36 @@
+{
+  "product": {
+    "url": "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+    "title": "City of Splendors: Waterdeep",
+    "before": {
+      "url": "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+      "normalizedUrl": "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+      "translations": [],
+      "externalReferences": [
+        {
+          "line": 271,
+          "url": "http://archive.wizards.com/default.asp?x=products/fracc/881620000",
+          "paths": [
+            "src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx",
+            "src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx",
+            "src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx"
+          ]
+        }
+      ],
+      "ambiguousTranslation": false,
+      "needsVerification": {
+        "translations": [],
+        "externalReferences": []
+      }
+    },
+    "directRequest": false
+  },
+  "files": [
+    "src/content/posts/forgotten-realms/realmslore-the-city-watch-of-waterdeep-part-2.mdx",
+    "src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx",
+    "src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx",
+    "src/content/posts/forgotten-realms/undermountain-room-3-antimagic-room.mdx"
+  ],
+  "article": "8c1b06954cb1eb555d12c6215f313124c4b55cc29232713abf840229b914484a",
+  "urls": 0
+}

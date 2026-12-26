@@ -1,0 +1,14 @@
+{
+  "method": "[a-z0-9]+",
+  "ascii": 1469,
+  "check": 1468,
+  "nonAscii": [
+    [
+      "faerûn",
+      [
+        "faer",
+        "n"
+      ]
+    ]
+  ]
+}

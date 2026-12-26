@@ -1,0 +1,57 @@
+{
+  "id": "RL-063",
+  "slug": "realmslore-uthmere-part-3",
+  "hashes": {
+    "draft": "87220175927aed4dbe9922f4173b27a7b674430120c85fa6127ab2a15ec71faa",
+    "snapshot": "963587bbb300ab19da458493757f9289af12a3b13bf20a80470c3331ef45dbb9",
+    "glossary": "78ed6100f626188215f621f268871d2ed45890a00e125bb97918d8b47fc9c93f"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "mending",
+      "proposed": "штопка",
+      "current": [
+        "починка"
+      ]
+    },
+    {
+      "name": "paddles",
+      "proposed": "лопатки",
+      "current": [
+        "лопатка"
+      ]
+    },
+    {
+      "name": "the Palace",
+      "proposed": "Дворец",
+      "current": [
+        "дворец"
+      ]
+    },
+    {
+      "name": "scales",
+      "proposed": "чешуя",
+      "current": [
+        "Чешуя",
+        "чешуйки"
+      ]
+    },
+    {
+      "name": "trade goods",
+      "proposed": "товары",
+      "current": [
+        "товары для обмена"
+      ]
+    },
+    {
+      "name": "robes",
+      "proposed": "халаты",
+      "current": [
+        "мантии"
+      ]
+    }
+  ]
+}

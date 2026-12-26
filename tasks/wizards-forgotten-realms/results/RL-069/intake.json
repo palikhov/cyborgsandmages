@@ -1,0 +1,35 @@
+{
+  "id": "RL-069",
+  "slug": "realmslore-uthmere-part-9",
+  "hashes": {
+    "draft": "4bbf6dfcf6b32c807d3f028bedd6e894135ed7259d9f2092a1cf44b94fabe38c",
+    "snapshot": "717b1ff8bec3708532f355b57bda6985c13f3d7e30ec5d0239dc155d6d40a543",
+    "glossary": "a37b8b6469f2855a593313b7b708f93d028cf2ef879f23054d445d32c51669af"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "enforcers",
+      "proposed": "головорезы",
+      "current": [
+        "исполнители решений"
+      ]
+    },
+    {
+      "name": "Helm",
+      "proposed": "Шлем",
+      "current": [
+        "Хельм"
+      ]
+    },
+    {
+      "name": "Gauntlet",
+      "proposed": "Рукавица",
+      "current": [
+        "латная рукавица"
+      ]
+    }
+  ]
+}

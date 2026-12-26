@@ -1,0 +1,21 @@
+{
+  "id": "RL-053",
+  "slug": "realmslore-laughing-lass-part-1",
+  "hashes": {
+    "draft": "604c1bd511a885c4e22b0e0aa8380be340de8d0ad1455176369e5c4b4fa8e809",
+    "snapshot": "fab00dd982def4bacc87d1dfbe9d553cbb48e79efa43cd6fa24fd73f244575e0",
+    "glossary": "ff076af7af6c7e3b4449e7ac212d9498c2fa02af11924e5bdcacb5c5044119b6"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "society",
+      "proposed": "общество",
+      "current": [
+        "Общество"
+      ]
+    }
+  ]
+}

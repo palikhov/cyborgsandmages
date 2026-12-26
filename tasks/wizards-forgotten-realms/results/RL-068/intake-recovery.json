@@ -1,0 +1,39 @@
+{
+  "before": {
+    "cacheDir": "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-1ECnex",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Uthmere 8.html",
+        "title": "Uthmere (Part Eight)",
+        "printId": "dnd/rl/20051207a",
+        "sha256": "1526dce1183f6b96ec75c803b1c86805618188e16d9692e7ba39438668b57c89"
+      }
+    ],
+    "step": "source",
+    "next": "Сверить URL, заголовок и границы"
+  },
+  "previousEmpty": true,
+  "after": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-068",
+  "snapshot": "12705f5b5b115df846641dcefddd6b2dac205daea88c330874be9f3e2bc6b70d",
+  "draft": "a11fd0229bc465088d0d60fa5c607c41faa1ec67b2e827e05e0646c4dd7a30f1",
+  "priceCheck": [
+    [
+      "здание",
+      5
+    ],
+    [
+      "корабль",
+      10
+    ],
+    [
+      "животное",
+      1
+    ],
+    [
+      "заход",
+      2
+    ]
+  ],
+  "source": "1526dce1183f6b96ec75c803b1c86805618188e16d9692e7ba39438668b57c89"
+}

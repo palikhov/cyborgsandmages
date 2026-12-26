@@ -1,0 +1,26 @@
+{
+  "product": {
+    "url": "http://archive.wizards.com/default.asp?x=products/fracc/178720000",
+    "title": "Champions of Ruin",
+    "before": {
+      "url": "http://archive.wizards.com/default.asp?x=products/fracc/178720000",
+      "normalizedUrl": "http://archive.wizards.com/default.asp?x=products/fracc/178720000",
+      "translations": [],
+      "externalReferences": [],
+      "ambiguousTranslation": false,
+      "needsVerification": {
+        "translations": [],
+        "externalReferences": []
+      }
+    },
+    "directRequest": false,
+    "file": "originals/wizards-forgotten-realms/RU/Room 6-Undeath Trap.html",
+    "sha256": "0ba1958d20fa058234aeacdc5d09a60450ac70d549bebd654fc0914bcd629246",
+    "matches": 2
+  },
+  "files": [
+    "src/content/posts/forgotten-realms/realmslore-villainous-lures-part-2.mdx"
+  ],
+  "article": "82fc59dcbbe7cfcbfe4868a81003c3eb70490ecb39c554eb86a4ead1dd4f85c6",
+  "urls": 1
+}

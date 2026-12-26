@@ -1,0 +1,51 @@
+{
+  "id": "RL-064",
+  "slug": "realmslore-uthmere-part-4",
+  "hashes": {
+    "draft": "0d9e9dfdc9dd6f72339467ede553dbc561875f54557468e49c19bd61032da82b",
+    "snapshot": "7cc9b1c52ca8f3c537cfbd2a41665f6226a33e0809c2bb9a71bda2df9047ca2b",
+    "glossary": "2c9cd8eaa4a2b1189e1a42a2f9be618d85c260a9372bcf8128d50b2861c496b0"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "bells",
+      "proposed": "колокола",
+      "current": [
+        "колокольчики"
+      ]
+    },
+    {
+      "name": "the Hall",
+      "proposed": "Чертог",
+      "current": [
+        "Дом"
+      ]
+    },
+    {
+      "name": "school",
+      "proposed": "школа",
+      "current": [
+        "школа магии"
+      ]
+    },
+    {
+      "name": "scales",
+      "proposed": "весы",
+      "current": [
+        "Чешуя",
+        "чешуйки",
+        "чешуя"
+      ]
+    },
+    {
+      "name": "sanctuary",
+      "proposed": "святилище",
+      "current": [
+        "убежище"
+      ]
+    }
+  ]
+}

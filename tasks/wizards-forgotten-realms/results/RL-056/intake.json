@@ -1,0 +1,36 @@
+{
+  "id": "RL-056",
+  "slug": "realmslore-villainous-lures-part-2",
+  "hashes": {
+    "draft": "24129a1c2962cae531c384f450b530c039726afeed4e466aee61609787d7b9aa",
+    "snapshot": "5c621df6a3b5aab088827ee65b422264e30283030d69054a57f82ecccce0e7de",
+    "glossary": "e6e9a5a3ccdefdd2e164086199c52d2ab0a42d03cfac5b011f4476aae4057cc1"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "houses",
+      "proposed": "дом",
+      "current": [
+        "дом"
+      ]
+    },
+    {
+      "name": "rope",
+      "proposed": "канаты",
+      "current": [
+        "верёвка"
+      ]
+    },
+    {
+      "name": "fear",
+      "proposed": "страх",
+      "current": [
+        "страх",
+        "Страх"
+      ]
+    }
+  ]
+}
