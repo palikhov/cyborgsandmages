@@ -8,6 +8,7 @@ import {
 	estimate,
 	footprint,
 	example,
+	garahPlan,
 	generate,
 	monthlyRooms,
 	repairRate,
@@ -113,20 +114,41 @@ test("empty and partially rented buildings still incur full expenses", () => {
 	assert.equal(half.first, -half.expenses - half.repair);
 });
 
-const inn = { ...shop, grade: "C", ward: 1, street: 0, plot: 1500, space: 3000, wear: 3, repair: 0, idle: 0 };
+const inn = {
+	...shop,
+	grade: "C",
+	ward: 1,
+	street: 0,
+	floors: 2,
+	plot: garahPlan.floorArea,
+	space: 2 * garahPlan.floorArea,
+	wear: 3,
+	repair: 0,
+	idle: 0
+};
+
+test("Garah's two pentagonal floors are valued by their mapped area", () => {
+	assert.equal(inn.plot, 4000);
+	assert.equal(inn.space, 8000);
+	const result = estimate(inn);
+	assert.equal(result.lot.toFixed(2), "9066.67");
+	assert.equal(result.building, result.lot);
+	assert.equal(result.upkeep, 272);
+	assert.equal(result.tax, 136);
+});
 
 test("Garah charges for rooms with board, while ingredients are per guest", () => {
 	const rooms = roomRental(true);
 	assert.deepEqual(monthlyRooms(rooms), { count: 8, occupied: 8, lodging: 64.8, board: 24, food: 14.4, gross: 88.8 });
 	const full = estimate({ ...inn, rooms });
-	assert.equal(full.net, 739.8);
-	assert.equal(full.expenses, 153);
+	assert.equal(full.net.toFixed(2), "484.80");
+	assert.equal(full.expenses, 408);
 	assert.equal(full.first, full.net);
 	rooms.guests = 2;
 	const pairs = estimate({ ...inn, rooms });
 	assert.equal(pairs.current, full.current);
 	assert.equal(pairs.currentFood, 28.8);
-	assert.equal(pairs.net, 567);
+	assert.equal(pairs.net, 312);
 });
 
 test("occupancy scales revenue and food only, not fixed costs", () => {
@@ -135,10 +157,10 @@ test("occupancy scales revenue and food only, not fixed costs", () => {
 	const partial = estimate({ ...inn, rooms, share: 0, rate: 0 });
 	assert.equal(partial.current, 66.6);
 	assert.equal(partial.currentFood, 10.8);
-	assert.equal((partial.net / 12).toFixed(2), "43.05");
+	assert.equal((partial.net / 12).toFixed(2), "21.80");
 	rooms.occupancy = 0;
 	const vacant = estimate({ ...inn, rooms });
-	assert.equal(vacant.net, -153);
+	assert.equal(vacant.net, -408);
 	assert.equal(vacant.currentFood, 0);
 });
 

@@ -121,6 +121,9 @@ export function example() {
 	return generate(2, () => dice.shift()!);
 }
 
+// The pentagonal plan covers about 160 five-foot squares per floor.
+export const garahPlan = { width: 41, depth: 82, floorArea: 160 * 5 * 5 };
+
 export const defaults = { rate: 1, share: 100, upkeep: 2, other: 0, tax: 0.75 };
 // Campaign rates in silver per room per tenday, before board.
 export const roomTypes = [

@@ -8,6 +8,7 @@
 		estimate,
 		example,
 		footprint,
+		garahPlan,
 		generate,
 		monthlyRooms,
 		repairRate,
@@ -84,7 +85,10 @@
 		street = 0;
 		house = { ...house, use: 5, title: uses.C[4], floors: 2, wear: 3 };
 		custom = true;
-		depthInput = 50;
+		widthInput = garahPlan.width;
+		depthInput = garahPlan.depth;
+		plotInput = garahPlan.floorArea;
+		spaceInput = garahPlan.floorArea * house.floors;
 		rooms = roomRental(true);
 		byRoom = true;
 		garahExample = true;
@@ -168,11 +172,12 @@
 		["Чистый доход за год", result.net, result.after]
 	] as const;
 	function save() {
+		const lengthUnit = metric ? " м" : " фт";
 		const text = [
 			title,
 			description,
 			conditions[house.wear].name,
-			"Размеры здания " + fmt.format(widthInput) + " × " + fmt.format(depthInput) + (metric ? " м" : " футов"),
+			`Фасад ${fmt.format(widthInput)}${lengthUnit}, глубина ${fmt.format(depthInput)}${lengthUnit}`,
 			custom ? "" : house.tower + " " + house.note,
 			"Участок " + fmt.format(plot * scale) + " " + unit + ", все этажи " + fmt.format(space * scale) + " " + unit,
 			"Покупка " + money(result.purchase) + ", включая сборы " + money(result.fee),
@@ -333,6 +338,9 @@
 						bind:checked={house.commercial} /> Коммерческое использование</label>
 			</div>
 		</div>
+		{#if garahExample && plotInput != null && spaceInput != null}
+			<small>У пансиона пять наружных стен. Площади участка и этажей заданы вручную по плану.</small>
+		{/if}
 		<details>
 			<summary
 				>Площадь {geometry
