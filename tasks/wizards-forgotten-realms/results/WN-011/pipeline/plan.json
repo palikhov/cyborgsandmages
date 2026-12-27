@@ -1,0 +1,23 @@
+{
+  "id": "WN-011",
+  "digest": "9fb5f812f2876bf5764e314ab2ca68d7a545c6e3de2ce42b45e8eeae0af987ba",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 1,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

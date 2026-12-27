@@ -1,0 +1,29 @@
+{
+  "id": "MC-010",
+  "slug": "mintipers-chapbook-part-10-chroniclers-compendium",
+  "hashes": {
+    "draft": "11a6daaf9645973fdcae544006f2c17848c329457422af5de4d17d28c5564af6",
+    "snapshot": "d5d6690b4478644146fdb4ce00064df910c5639420e1b6a94dad696e1432ac11",
+    "glossary": "3e708f6d24e1f196ba24daed812c6b097bf605ba6e6f5347627f371321366017"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "low-light vision",
+      "proposed": "сумеречное зрение",
+      "current": [
+        "Сумеречное зрение"
+      ]
+    },
+    {
+      "name": "Level",
+      "proposed": "уровень",
+      "current": [
+        "уровень",
+        "ярус"
+      ]
+    }
+  ]
+}

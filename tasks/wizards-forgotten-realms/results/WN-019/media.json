@@ -1,0 +1,63 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_249_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/1d598c7a86c19382db53234188e988d6ad0fae7daa99332221e7739903816be1.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101195706id_/http://archive.wizards.com/dnd/images/dragon_249_med.jpg",
+      "sha256": "1d598c7a86c19382db53234188e988d6ad0fae7daa99332221e7739903816be1",
+      "width": 186,
+      "height": 235,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "width": 88,
+      "height": 76,
+      "match": "public/images/wyrms-of-the-north-arauthator-1.jpg"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_249_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\1d598c7a86c19382db53234188e988d6ad0fae7daa99332221e7739903816be1.jpg",
+      "width": 186,
+      "height": 235
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "path": "public/images/wyrms-of-the-north-arauthator-1.jpg",
+      "url": "/images/wyrms-of-the-north-arauthator-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 88,
+      "height": 76
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/dragon_249_med.jpg",
+      "path": "public/images/wyrms-of-the-north-nurvureem-1.jpg",
+      "url": "/images/wyrms-of-the-north-nurvureem-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 186,
+      "height": 235
+    }
+  ]
+}

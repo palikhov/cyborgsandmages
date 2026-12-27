@@ -1,0 +1,61 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/RP1Nov03.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/207f7c2cb3e8a3732f2bb6f129b04c7dc39302a94ee11dad59ad75af737450eb.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101193759id_/http://archive.wizards.com/dnd/images/RP1Nov03.jpg",
+      "sha256": "207f7c2cb3e8a3732f2bb6f129b04c7dc39302a94ee11dad59ad75af737450eb",
+      "width": 200,
+      "height": 218,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/RP2Nov03.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/2b06c47912ff9bb48633d97dc26d7c4586395a7ff15c29c8d6f6df90163cdf1a.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101193759id_/http://archive.wizards.com/dnd/images/RP2Nov03.jpg",
+      "sha256": "2b06c47912ff9bb48633d97dc26d7c4586395a7ff15c29c8d6f6df90163cdf1a",
+      "width": 200,
+      "height": 300,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/RP1Nov03.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\207f7c2cb3e8a3732f2bb6f129b04c7dc39302a94ee11dad59ad75af737450eb.jpg",
+      "width": 200,
+      "height": 218
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/RP2Nov03.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\2b06c47912ff9bb48633d97dc26d7c4586395a7ff15c29c8d6f6df90163cdf1a.jpg",
+      "width": 200,
+      "height": 300
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/RP1Nov03.jpg",
+      "path": "public/images/realms-personalities-nashyim-of-the-desolated-wood-1.jpg",
+      "url": "/images/realms-personalities-nashyim-of-the-desolated-wood-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 200,
+      "height": 218
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/RP2Nov03.jpg",
+      "path": "public/images/realms-personalities-nashyim-of-the-desolated-wood-2.jpg",
+      "url": "/images/realms-personalities-nashyim-of-the-desolated-wood-2.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 200,
+      "height": 300
+    }
+  ]
+}

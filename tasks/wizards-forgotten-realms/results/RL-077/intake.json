@@ -1,0 +1,409 @@
+{
+  "id": "RL-077",
+  "slug": "realmslore-everyday-writing-in-the-realms-part-1",
+  "hashes": {
+    "draft": "4ac36b69154c2d5bf33ad21557150db39d1e14b6566a4495de58426473f21413",
+    "snapshot": "e6d362688d024fc097bd2ff8317fea0d9dabca23c9a743398440d0fcd26d17f4",
+    "glossary": "e4b7aec401277b542bc9fe7c6e529b3cacb1cf729a6da578864ae08e930fd29c"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Everyday Writing in the Realms (Part One)",
+      "proposed": "Предания Королевств. Письмо в повседневной жизни Королевств, часть 1",
+      "current": [
+        "Предания Королевств. Письмо в повседневной жизни Королевств, часть 1"
+      ]
+    },
+    {
+      "name": "Everyday Writing in the Realms (Part One)",
+      "proposed": "Письмо в повседневной жизни Королевств, часть 1",
+      "current": [
+        "Письмо в повседневной жизни Королевств, часть 1"
+      ]
+    },
+    {
+      "name": "Everyday Writing in the Realms",
+      "proposed": "Письмо в повседневной жизни Королевств",
+      "current": [
+        "Письмо в повседневной жизни Королевств"
+      ]
+    },
+    {
+      "name": "daylight",
+      "proposed": "дневной свет",
+      "current": [
+        "дневной свет"
+      ]
+    },
+    {
+      "name": "Queens of Cormyr",
+      "proposed": "королевы Кормира",
+      "current": [
+        "королевы Кормира"
+      ]
+    },
+    {
+      "name": "ghostlight",
+      "proposed": "призрачный свет",
+      "current": [
+        "призрачный свет"
+      ]
+    },
+    {
+      "name": "belt-dagger",
+      "proposed": "поясной кинжал",
+      "current": [
+        "поясной кинжал"
+      ]
+    },
+    {
+      "name": "tortoise",
+      "proposed": "сухопутная черепаха",
+      "current": [
+        "сухопутная черепаха"
+      ]
+    },
+    {
+      "name": "shell",
+      "proposed": "панцирь",
+      "current": [
+        "панцирь"
+      ]
+    },
+    {
+      "name": "script",
+      "proposed": "письмена",
+      "current": [
+        "письмена"
+      ]
+    },
+    {
+      "name": "The message unread, should have been",
+      "proposed": "«Какое послание не прочёл, то и стоило прочесть»",
+      "current": [
+        "«Какое послание не прочёл, то и стоило прочесть»"
+      ]
+    },
+    {
+      "name": "tonguelashed",
+      "proposed": "отхлестать языком",
+      "current": [
+        "отхлестать языком"
+      ]
+    },
+    {
+      "name": "Daethor Wrote This",
+      "proposed": "«Это написал Даэтор»",
+      "current": [
+        "«Это написал Даэтор»"
+      ]
+    },
+    {
+      "name": "Daethor",
+      "proposed": "Даэтор",
+      "current": [
+        "Даэтор"
+      ]
+    },
+    {
+      "name": "Old High Wyrm",
+      "proposed": "древневерхнедраконий язык",
+      "current": [
+        "древневерхнедраконий язык"
+      ]
+    },
+    {
+      "name": "Purple Dragon",
+      "proposed": "Пурпурный Дракон",
+      "current": [
+        "Пурпурный Дракон"
+      ]
+    },
+    {
+      "name": "daily broadsheets",
+      "proposed": "ежедневные газетные листки",
+      "current": [
+        "ежедневные газетные листки"
+      ]
+    },
+    {
+      "name": "hidden caches",
+      "proposed": "тайники",
+      "current": [
+        "тайники"
+      ]
+    },
+    {
+      "name": "caskets",
+      "proposed": "ларцы",
+      "current": [
+        "ларцы"
+      ]
+    },
+    {
+      "name": "Eyehouses",
+      "proposed": "Дома для глаз",
+      "current": [
+        "Дома для глаз"
+      ]
+    },
+    {
+      "name": "drawings",
+      "proposed": "рисунки",
+      "current": [
+        "рисунки"
+      ]
+    },
+    {
+      "name": "Darraeker's Eye",
+      "proposed": "«Око Даррекера»",
+      "current": [
+        "«Око Даррекера»"
+      ]
+    },
+    {
+      "name": "Darraeker",
+      "proposed": "Даррекер",
+      "current": [
+        "Даррекер"
+      ]
+    },
+    {
+      "name": "Mooroo's Spices & Wines",
+      "proposed": "«Пряности и вина Муру»",
+      "current": [
+        "«Пряности и вина Муру»"
+      ]
+    },
+    {
+      "name": "Mooroo",
+      "proposed": "Муру",
+      "current": [
+        "Муру"
+      ]
+    },
+    {
+      "name": "Dathchant Engravings",
+      "proposed": "«Гравюры Датчанта»",
+      "current": [
+        "«Гравюры Датчанта»"
+      ]
+    },
+    {
+      "name": "Dathchant",
+      "proposed": "Датчант",
+      "current": [
+        "Датчант"
+      ]
+    },
+    {
+      "name": "Street of Bells",
+      "proposed": "улица Колоколов",
+      "current": [
+        "улица Колоколов"
+      ]
+    },
+    {
+      "name": "Larelko's Splendors",
+      "proposed": "«Великолепие Ларелко»",
+      "current": [
+        "«Великолепие Ларелко»"
+      ]
+    },
+    {
+      "name": "Larelko",
+      "proposed": "Ларелко",
+      "current": [
+        "Ларелко"
+      ]
+    },
+    {
+      "name": "Old Dwarf",
+      "proposed": "«Старый дварф»",
+      "current": [
+        "«Старый дварф»"
+      ]
+    },
+    {
+      "name": "Muremettor's",
+      "proposed": "«У Муреметтора»",
+      "current": [
+        "«У Муреметтора»"
+      ]
+    },
+    {
+      "name": "Muremettor",
+      "proposed": "Муреметтор",
+      "current": [
+        "Муреметтор"
+      ]
+    },
+    {
+      "name": "Black Stag",
+      "proposed": "«Чёрный олень»",
+      "current": [
+        "«Чёрный олень»"
+      ]
+    },
+    {
+      "name": "counter",
+      "proposed": "прилавок",
+      "current": [
+        "кормовой подзор",
+        "прилавок"
+      ]
+    },
+    {
+      "name": "viewing fee",
+      "proposed": "плата за просмотр",
+      "current": [
+        "плата за просмотр"
+      ]
+    },
+    {
+      "name": "from the back",
+      "proposed": "«из подсобки»",
+      "current": [
+        "«из подсобки»"
+      ]
+    },
+    {
+      "name": "copies",
+      "proposed": "копии",
+      "current": [
+        "копии"
+      ]
+    },
+    {
+      "name": "facsimile",
+      "proposed": "воспроизведение",
+      "current": [
+        "воспроизведение"
+      ]
+    },
+    {
+      "name": "swift sketch",
+      "proposed": "беглый набросок",
+      "current": [
+        "беглый набросок"
+      ]
+    },
+    {
+      "name": "rough facsimile",
+      "proposed": "грубая копия",
+      "current": [
+        "грубая копия"
+      ]
+    },
+    {
+      "name": "black ink",
+      "proposed": "чёрные чернила",
+      "current": [
+        "чёрные чернила"
+      ]
+    },
+    {
+      "name": "white ground",
+      "proposed": "белый фон",
+      "current": [
+        "белый фон"
+      ]
+    },
+    {
+      "name": "colored copies",
+      "proposed": "цветные копии",
+      "current": [
+        "цветные копии"
+      ]
+    },
+    {
+      "name": "Paper",
+      "proposed": "Бумага",
+      "current": [
+        "Бумага"
+      ]
+    },
+    {
+      "name": "rag paper",
+      "proposed": "тряпичная бумага",
+      "current": [
+        "тряпичная бумага"
+      ]
+    },
+    {
+      "name": "legal documents",
+      "proposed": "юридические документы",
+      "current": [
+        "юридические документы"
+      ]
+    },
+    {
+      "name": "royal proclamations",
+      "proposed": "королевские указы",
+      "current": [
+        "королевские указы"
+      ]
+    },
+    {
+      "name": "hide",
+      "proposed": "шкура",
+      "current": [
+        "Скрытность",
+        "шкура"
+      ]
+    },
+    {
+      "name": "squirrels",
+      "proposed": "белки",
+      "current": [
+        "белки"
+      ]
+    },
+    {
+      "name": "calves",
+      "proposed": "телята",
+      "current": [
+        "телята"
+      ]
+    },
+    {
+      "name": "vellum",
+      "proposed": "велень",
+      "current": [
+        "велень"
+      ]
+    },
+    {
+      "name": "calfskin",
+      "proposed": "телячья кожа",
+      "current": [
+        "телячья кожа"
+      ]
+    },
+    {
+      "name": "sheepskin",
+      "proposed": "овечья кожа",
+      "current": [
+        "овечья кожа"
+      ]
+    },
+    {
+      "name": "goatskin",
+      "proposed": "козья кожа",
+      "current": [
+        "козья кожа"
+      ]
+    },
+    {
+      "name": "sheet",
+      "proposed": "лист",
+      "current": [
+        "«лист»",
+        "лист"
+      ]
+    }
+  ]
+}

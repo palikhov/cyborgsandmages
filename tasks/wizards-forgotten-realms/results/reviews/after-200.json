@@ -1,0 +1,590 @@
+{
+  "items": [
+    {
+      "id": "RL-080",
+      "state": "done",
+      "title": "Предания Королевств. Бдительный барон, часть 2",
+      "originalTitle": "The Vigilant Baron (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-31",
+      "date": "2026-12-27T02:32:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060531a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060531a",
+          "dnd/rl/20060531a",
+          "Realmslore: The Vigilant Baron (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d7f971b57bd40c9d54febb1557c7026f5b066e90548be868fc4401c6e7d44803",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 136,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 134,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Vigilant Baron (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060531a",
+      "mdxSha256": "861035f85cd1d8ef1abac9b4fe3cf98f56252bef2054a0561aaa956bce27c117",
+      "draftSha256": "a2edcf8a9c59ace991e7ae683bce4714c91825db549ced27a25b8af465a4d25b",
+      "snapshotSha256": "c7a812d8c4801a67b9d6ccd790a6f7e4fc3e5eafe070a09a13e7a76bc72a3a86",
+      "new": 32,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-081",
+      "state": "done",
+      "title": "Предания Королевств. Тайные убежища, часть 1",
+      "originalTitle": "Safeholds (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-14",
+      "date": "2026-12-27T02:35:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060614a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060614a",
+          "dnd/rl/20060614a",
+          "Realmslore: Safeholds (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1b32dbaec9d912a519f2a291c22b21a16a2c5481c636f75c76aefbb1462116ae",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 94,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "Realmslore Safeholds (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060614a",
+      "mdxSha256": "678489cfe92f721f04b270dd38c20d21420b62de127cb03bb1d00f280ee8ef08",
+      "draftSha256": "bf77822bf0dd83e4908364e8c5c630910542d287eda060258262d913be634d49",
+      "snapshotSha256": "422b5f1b76d7ad004ad3f1ea47a170aa3bdfc24b444650d4dad643206e82fb80",
+      "new": 44,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-082",
+      "state": "done",
+      "title": "Предания Королевств. Тайные убежища, часть 2",
+      "originalTitle": "Safeholds (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-28",
+      "date": "2026-12-27T02:37:32+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060628a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060628a",
+          "dnd/rl/20060628a",
+          "Realmslore: Safeholds (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "854be439aa2f58896fe69f5d8d61d5a0a3af83f85ec0828437cb7e2940521ca1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 94,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "Realmslore Safeholds (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060628a",
+      "mdxSha256": "18dc0e225d8f1f3c28a54875deb0dd6391143a9177e0a8e8a748db7b2fda28c2",
+      "draftSha256": "f51c300612a7a1ba218a3aa130c158aa1d55a45c097d99ee987dc9ec33c0df72",
+      "snapshotSha256": "a80bc0f72f347c93e99c33ee72b0d86652e4980106f2afa2038dfb7db4307633",
+      "new": 34,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-083",
+      "state": "done",
+      "title": "Предания Королевств. Тайные убежища, часть 3",
+      "originalTitle": "Safeholds (Part Three)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-12",
+      "date": "2026-12-27T02:40:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060712a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060712a",
+          "dnd/rl/20060712a",
+          "Realmslore: Safeholds (Part Three)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ea6476847dd6ce6926995444b00348e8bcfa9107170f1f69e1b4faf726259fb5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/dndacc/178620000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/885987200"
+      ],
+      "count": 2,
+      "files": {},
+      "terms": 93,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "создание-тайного-убежища",
+        "разрушение-тайных-убежищ",
+        "об-авторе"
+      ],
+      "references": 92,
+      "incoming": [],
+      "sourceHeading": "Realmslore Safeholds (Part Three) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060712a",
+      "mdxSha256": "20368887551331b6d4661223e04f1ef146f82bb00b270843ef3c0c6d769448be",
+      "draftSha256": "a62146750160117f2ab80d33bb05f5350f59d228f4568e888645c63dac857afe",
+      "snapshotSha256": "fd9d8141f18d931629010c17d534835a1f9dca8ee9153e21ff0e9f6408416939",
+      "new": 33,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-084",
+      "state": "done",
+      "title": "Предания Королевств. Семберхолм, часть 1",
+      "originalTitle": "Semberholme (Part 1)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-27",
+      "date": "2026-12-27T02:45:51+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+          "dnd/rl/20060727a",
+          "Realmslore: Semberholme (Part 1)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0e626f99228d6e64e844529471ac9f003e2dd037bafd21d45b6abf0c6f3d0880",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда-и-тайна",
+        "об-авторе"
+      ],
+      "references": 92,
+      "incoming": [
+        "src/content/posts\\translations\\flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx"
+      ],
+      "sourceHeading": "Realmslore Semberholme (Part 1) Legend and Mystery By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060727a",
+      "mdxSha256": "ee71463d3e00317a68958f662324575b4809e08b10ca6799a7a2f84cbc41d2a9",
+      "draftSha256": "03c49791a5d4fb9b8bd95a8de164fca2b075d185e540e4b25c3528ece057b765",
+      "snapshotSha256": "12154a984f53d549da41736eb867c63a5e1a8c43a46d41bf899f913201ba697e",
+      "new": 27,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-085",
+      "state": "done",
+      "title": "Предания Королевств. Семберхолм, часть 2",
+      "originalTitle": "Semberholme (Part 2)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-09",
+      "date": "2026-12-27T02:49:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060809a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060809a",
+          "dnd/rl/20060809a",
+          "Realmslore: Semberholme (Part 2)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8a9e699ff44e9166214138ff3e4f3dce5b990f9531c20460a5f624d9c274c027",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 126,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда-и-тайна",
+        "об-авторе"
+      ],
+      "references": 126,
+      "incoming": [],
+      "sourceHeading": "Realmslore Semberholme (Part 2) Legend and Mystery By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060809a",
+      "mdxSha256": "d29de418d8e9f33db48b459500b66182ae87d26cf47bc82b4ffc1808d7ba4dde",
+      "draftSha256": "cf3decbaa4c28beaa78bb10ecbb969a56a6fd32e00cfce46e3ab4b0a18cfc6df",
+      "snapshotSha256": "983fa824ae19a0e64478a09da16a91f1ecfb9f8a2f2950e51ef9ad9ca31a9a36",
+      "new": 52,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-086",
+      "state": "done",
+      "title": "Предания Королевств. Государственные визиты в Кормир, часть 1",
+      "originalTitle": "State Visits to Cormyr (Part 1)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-23",
+      "date": "2026-12-27T02:54:46+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060823a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060823a",
+          "dnd/rl/20060823a",
+          "Realmslore: State Visits to Cormyr (Part 1)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d79e35ccb90a51121562e5ffe56d879cdd882a6a819bf8c30d73ed70575057e6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 139,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "1-предварительные-приготовления",
+        "королевские-кухни",
+        "лорд-верховный-маршал-или-исполняющий-обязанности-лорда-протектора-королевства",
+        "придворный-волшебник",
+        "придворные-герольды",
+        "распорядитель-увеселений",
+        "младшие-секретари-протокола",
+        "кастелянша-и-секретари-лестниц",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 139,
+      "incoming": [],
+      "sourceHeading": "Realmslore State Visits to Cormyr (Part 1) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060823a",
+      "mdxSha256": "2785c1075ec64d46ed38264a68a6d2ec248371b08a665a3109473028e4e35acd",
+      "draftSha256": "402d958e45edadcdd2935a12e1843160ae52d920eccce5d6d83bc010cff17f03",
+      "snapshotSha256": "42c0c8f2a708e939ad983ffb5d272eb0659b3eedc805265d98049a7e82db0778",
+      "new": 83,
+      "changedLines": 7
+    },
+    {
+      "id": "RL-087",
+      "state": "done",
+      "title": "Предания Королевств. Государственные визиты в Кормир, часть 2",
+      "originalTitle": "State Visits to Cormyr (Part 2)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-09-06",
+      "date": "2026-12-27T02:56:58+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060906a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060906a",
+          "dnd/rl/20060906a",
+          "Realmslore: State Visits to Cormyr (Part 2)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fb0d613d9e5f37da4fbab51d1765ce5aa609382e33c5c845c8511eb8171a44c2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 133,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "2-объявление-о-визите",
+        "3-прибытие",
+        "4-представление-ко-двору",
+        "5-государственный-пир",
+        "6-протокольное-совещание",
+        "7-королевская-аудиенция",
+        "8-приём",
+        "примечания",
+        "1",
+        "2",
+        "об-авторе"
+      ],
+      "references": 133,
+      "incoming": [],
+      "sourceHeading": "Realmslore State Visits to Cormyr (Part 2) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060906a",
+      "mdxSha256": "9bc5aad69da7bddb6b2002a2e60bbd3055a3c88052e53899a5b7d06deb1b1b4a",
+      "draftSha256": "1f6aa9c9bfb66e73bf9d6cdc38e9c08ed1c8ef8b8e4836a2aea88cc097f2ad4f",
+      "snapshotSha256": "fe257e6b9a230f5e7430d62e5dfab613ede34aca9520165d1b035a24228f120d",
+      "new": 70,
+      "changedLines": 7
+    },
+    {
+      "id": "RL-088",
+      "state": "done",
+      "title": "Предания Королевств. «Подмигивающий глаз», часть 1",
+      "originalTitle": "The Winking Eye (Part 1)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-09-20",
+      "date": "2026-12-27T03:00:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060920a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060920a",
+          "dnd/rl/20060920a",
+          "Realmslore: The Winking Eye (Part 1)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d04669d3c8c00e0b3a63d1564552a3e9926abc6a021fb802891eafd1d1bd7ebf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 108,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 107,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Winking Eye (Part 1) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060920a",
+      "mdxSha256": "76864f944bc0719547510d3168b24080b6b441457d368cc015e3ae76e4c970a4",
+      "draftSha256": "77efb1fd6117e0a3b8899317c8735b339c8449d94691054caeb8d2db547611c3",
+      "snapshotSha256": "3d9968cf9158ea80dd8acde9a01bea8ec788e06b1380b3caf760ea31e76ee73e",
+      "new": 34,
+      "changedLines": 8
+    },
+    {
+      "id": "RL-089",
+      "state": "done",
+      "title": "Предания Королевств. «Подмигивающий глаз», часть 2",
+      "originalTitle": "The Winking Eye (Part 2)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-10-04",
+      "date": "2026-12-27T03:03:57+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/200601004a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/200601004a",
+          "dnd/rl/200601004a",
+          "Realmslore: The Winking Eye (Part 2)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fc39a20a6eee44a909cd48c8dba70395103cb749c77468d1674a73d1d54e3d6f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 160,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "об-авторе"
+      ],
+      "references": 159,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Winking Eye (Part 2) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/200601004a",
+      "mdxSha256": "6574427e0e5e00b4a2ead8347d056e13de272cd36b2878315954112349ededdf",
+      "draftSha256": "6b652b3d36eb94281c42134a3815ea12b9cddecf36425a6ab6dcf64ec233f92b",
+      "snapshotSha256": "a28b3c3a5d8d6aaaa639ce07f9c140dec32aaccc99d8251475e6d3e7be5b82b4",
+      "new": 64,
+      "changedLines": 6
+    }
+  ],
+  "pairs": 1175,
+  "uniqueImages": 0,
+  "new": 473,
+  "changedLines": 48
+}

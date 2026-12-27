@@ -1,0 +1,38 @@
+{
+  "id": "MC-004",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829d",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 4.html",
+      "title": "Mintiper's Chapbook - Part 4: Crypt of the Black Hand",
+      "printId": "dnd/mc/mc20010829d",
+      "sha256": "7659440b0a0e3a7a0d540b09f0fe27aabef2e6dec54356fa2397100bb3d43c25",
+      "encoding": "utf-8",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Mint_4.jpg",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 4.jpg",
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/Mint_4.jpg",
+      "sha256": "ae765077921993a900da4bf8771e109123ea5ab4386c0ccbb0abb02f7124618f",
+      "width": 356,
+      "height": 195,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

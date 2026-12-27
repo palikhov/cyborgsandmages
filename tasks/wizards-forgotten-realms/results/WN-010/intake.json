@@ -1,0 +1,526 @@
+{
+  "id": "WN-010",
+  "slug": "wyrms-of-the-north-iymrith",
+  "hashes": {
+    "draft": "247abafa1c325db6540871fbe9b6cbae144717747ce7bc02c85db5d76b7f8107",
+    "snapshot": "ce16c7f14c602106ce616cc9784515ed97ecfa5141d2a541132e239948228d22",
+    "glossary": "dbc385406cadd3bd9be2e1cef38ec01bb7f5e6c76461f701c5d43d519e466fb1"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [
+    {
+      "severity": "error",
+      "line": 89,
+      "excerpt": "…электричества (line of electricity) длиной 120 футов, КС спасброска (save DC) 33), раздавливание (crush), устрашающее присутствие (frightful presence),…",
+      "message": "Проверьте «DC». Словарное сокращение для Difficulty Class — КС.",
+      "source": "line of electricity, save DC 33), crush, frightful presence, spell-like abilities, spells, tail sweep;"
+    }
+  ],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Iymrith, \"The Dragon of the Statues\"",
+      "proposed": "Змии Севера. Имрит, Драконица Статуй",
+      "current": [
+        "Змии Севера. Имрит, Драконица Статуй"
+      ]
+    },
+    {
+      "name": "Iymrith, “The Dragon of the Statues”",
+      "proposed": "Имрит, Драконица Статуй",
+      "current": [
+        "Имрит, Драконица Статуй"
+      ]
+    },
+    {
+      "name": "Iymrith",
+      "proposed": "Имрит",
+      "current": [
+        "Имрит"
+      ]
+    },
+    {
+      "name": "The Dragon of the Statues",
+      "proposed": "Драконица Статуй",
+      "current": [
+        "Драконица Статуй"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #242",
+      "proposed": "журнал Dragon № 242",
+      "current": [
+        "журнал Dragon № 242"
+      ]
+    },
+    {
+      "name": "the Doom of the Desert",
+      "proposed": "Погибель Пустыни",
+      "current": [
+        "Погибель Пустыни"
+      ]
+    },
+    {
+      "name": "the Chill Sands",
+      "proposed": "Стылые Пески",
+      "current": [
+        "Стылые Пески"
+      ]
+    },
+    {
+      "name": "Dragon of the Statues",
+      "proposed": "Драконица Статуй",
+      "current": [
+        "Драконица Статуй"
+      ]
+    },
+    {
+      "name": "force burn",
+      "proposed": "силовой ожог",
+      "current": [
+        "силовой ожог"
+      ]
+    },
+    {
+      "name": "D.R.",
+      "proposed": "ЛД",
+      "current": [
+        "ЛД"
+      ]
+    },
+    {
+      "name": "Greypeak Mountains",
+      "proposed": "Серые Пики",
+      "current": [
+        "Серые Пики"
+      ]
+    },
+    {
+      "name": "Desertsedge",
+      "proposed": "Пустынный Край",
+      "current": [
+        "Пустынный Край"
+      ]
+    },
+    {
+      "name": "dragonslayers",
+      "proposed": "драконоборец",
+      "current": [
+        "драконоборец"
+      ]
+    },
+    {
+      "name": "Iymrith's Lair",
+      "proposed": "Логово Имрит",
+      "current": [
+        "Логово Имрит"
+      ]
+    },
+    {
+      "name": "windbreak dune",
+      "proposed": "«ветрозащитная дюна»",
+      "current": [
+        "«ветрозащитная дюна»"
+      ]
+    },
+    {
+      "name": "stonehurling engines",
+      "proposed": "«камнемёты»",
+      "current": [
+        "«камнемёты»"
+      ]
+    },
+    {
+      "name": "trebuchets",
+      "proposed": "требушет",
+      "current": [
+        "требушет"
+      ]
+    },
+    {
+      "name": "teeter-totter pitfall traps",
+      "proposed": "ловчие ямы с опрокидывающимися крышками",
+      "current": [
+        "ловчие ямы с опрокидывающимися крышками"
+      ]
+    },
+    {
+      "name": "Iymrith's Domain",
+      "proposed": "Владения Имрит",
+      "current": [
+        "Владения Имрит"
+      ]
+    },
+    {
+      "name": "Greycloak Hills",
+      "proposed": "Холмы Серого Плаща",
+      "current": [
+        "Холмы Серого Плаща"
+      ]
+    },
+    {
+      "name": "The Deeds of Iymrith",
+      "proposed": "Деяния Имрит",
+      "current": [
+        "Деяния Имрит"
+      ]
+    },
+    {
+      "name": "mechanical body",
+      "proposed": "механическое тело",
+      "current": [
+        "механическое тело"
+      ]
+    },
+    {
+      "name": "flowstone",
+      "proposed": "текучий камень",
+      "current": [
+        "текучий камень"
+      ]
+    },
+    {
+      "name": "snow rothé",
+      "proposed": "снежный ротэ",
+      "current": [
+        "снежный ротэ"
+      ]
+    },
+    {
+      "name": "farscrying",
+      "proposed": "дальнее магическое наблюдение",
+      "current": [
+        "дальнее магическое наблюдение"
+      ]
+    },
+    {
+      "name": "the Company of the Flame Spider",
+      "proposed": "отряд «Пламенный Паук»",
+      "current": [
+        "отряд «Пламенный Паук»"
+      ]
+    },
+    {
+      "name": "Flame Spider",
+      "proposed": "Пламенный Паук",
+      "current": [
+        "Пламенный Паук"
+      ]
+    },
+    {
+      "name": "Merchant League",
+      "proposed": "Купеческая лига",
+      "current": [
+        "Купеческая лига"
+      ]
+    },
+    {
+      "name": "Flame Spiders",
+      "proposed": "Пламенные Пауки",
+      "current": [
+        "Пламенные Пауки"
+      ]
+    },
+    {
+      "name": "the Towers Unattainable",
+      "proposed": "Недосягаемые Башни",
+      "current": [
+        "Недосягаемые Башни"
+      ]
+    },
+    {
+      "name": "Amnians",
+      "proposed": "амнцы",
+      "current": [
+        "амнийцы"
+      ]
+    },
+    {
+      "name": "incantations",
+      "proposed": "слова заклинаний",
+      "current": [
+        "слова заклинаний"
+      ]
+    },
+    {
+      "name": "lyrmith",
+      "proposed": "Имрит",
+      "current": [
+        "Имрит"
+      ]
+    },
+    {
+      "name": "Brotherhood of the Arcane",
+      "proposed": "Тайное Братство",
+      "current": [
+        "Тайное Братство"
+      ]
+    },
+    {
+      "name": "Iymrithian",
+      "proposed": "Имрит",
+      "current": [
+        "Имрит"
+      ]
+    },
+    {
+      "name": "spell-duels",
+      "proposed": "магический поединок",
+      "current": [
+        "магический поединок"
+      ]
+    },
+    {
+      "name": "area-effect damaging spell",
+      "proposed": "заклинание, которое наносит урон по площади",
+      "current": [
+        "заклинание, которое наносит урон по площади"
+      ]
+    },
+    {
+      "name": "giant clam",
+      "proposed": "гигантская тридакна",
+      "current": [
+        "гигантская тридакна"
+      ]
+    },
+    {
+      "name": "wizards-for-hire",
+      "proposed": "наёмные волшебники",
+      "current": [
+        "наёмные волшебники"
+      ]
+    },
+    {
+      "name": "Tathtlan of Neverwinter",
+      "proposed": "Татлан из Невервинтера",
+      "current": [
+        "Татлан из Невервинтера"
+      ]
+    },
+    {
+      "name": "Tathtlan",
+      "proposed": "Татлан",
+      "current": [
+        "Татлан"
+      ]
+    },
+    {
+      "name": "scrying stone",
+      "proposed": "камень магического наблюдения",
+      "current": [
+        "камень магического наблюдения"
+      ]
+    },
+    {
+      "name": "dragon-shape",
+      "proposed": "облик дракона",
+      "current": [
+        "облик дракона"
+      ]
+    },
+    {
+      "name": "ancient blue dragon",
+      "proposed": "древний синий дракон",
+      "current": [
+        "древний синий дракон"
+      ]
+    },
+    {
+      "name": "line of electricity",
+      "proposed": "линия электричества",
+      "current": [
+        "линия электричества"
+      ]
+    },
+    {
+      "name": "save DC",
+      "proposed": "КС спасброска",
+      "current": [
+        "КС спасброска"
+      ]
+    },
+    {
+      "name": "Knowledge (local -- Anauroch)",
+      "proposed": "Знание (местность — Анаурох)",
+      "current": [
+        "Знание (местность — Анаурох)"
+      ]
+    },
+    {
+      "name": "Improved Critical (bite)",
+      "proposed": "Улучшенный критический удар (укус)",
+      "current": [
+        "Улучшенный критический удар (укус)"
+      ]
+    },
+    {
+      "name": "hallucinatory terrain",
+      "proposed": "иллюзорная местность",
+      "current": [
+        "иллюзорная местность"
+      ]
+    },
+    {
+      "name": "Mestil's acid breath",
+      "proposed": "кислотное дыхание Местила",
+      "current": [
+        "кислотное дыхание Местила"
+      ]
+    },
+    {
+      "name": "Mestil",
+      "proposed": "Местил",
+      "current": [
+        "Местил"
+      ]
+    },
+    {
+      "name": "flame sands",
+      "proposed": "пламенные пески",
+      "current": [
+        "пламенные пески"
+      ]
+    },
+    {
+      "name": "Dhulark's glassstrike",
+      "proposed": "стеклянный удар Дуларка",
+      "current": [
+        "стеклянный удар Дуларка"
+      ]
+    },
+    {
+      "name": "Dhulark",
+      "proposed": "Дуларк",
+      "current": [
+        "Дуларк"
+      ]
+    },
+    {
+      "name": "Presper's spell matrix",
+      "proposed": "матрица заклинаний Преспера",
+      "current": [
+        "матрица заклинаний Преспера"
+      ]
+    },
+    {
+      "name": "Presper",
+      "proposed": "Преспер",
+      "current": [
+        "Преспер"
+      ]
+    },
+    {
+      "name": "gargoyle-creation spell",
+      "proposed": "заклинание создания горгулий",
+      "current": [
+        "заклинание создания горгулий"
+      ]
+    },
+    {
+      "name": "Alamanther's return",
+      "proposed": "возвращение Аламантера",
+      "current": [
+        "возвращение Аламантера"
+      ]
+    },
+    {
+      "name": "Alamanther",
+      "proposed": "Аламантер",
+      "current": [
+        "Аламантер"
+      ]
+    },
+    {
+      "name": "Iymrith's Magic",
+      "proposed": "Магия Имрит",
+      "current": [
+        "Магия Имрит"
+      ]
+    },
+    {
+      "name": "Fortitude half",
+      "proposed": "Стойкость уменьшает урон вдвое",
+      "current": [
+        "Стойкость уменьшает урон вдвое"
+      ]
+    },
+    {
+      "name": "Craft (gemsmithing)",
+      "proposed": "Ремесло (огранка самоцветов)",
+      "current": [
+        "Ремесло (огранка самоцветов)"
+      ]
+    },
+    {
+      "name": "Will partial",
+      "proposed": "Воля частично отменяет действие",
+      "current": [
+        "Воля частично отменяет действие"
+      ]
+    },
+    {
+      "name": "prepared spells",
+      "proposed": "подготовленные заклинания",
+      "current": [
+        "подготовленные заклинания"
+      ]
+    },
+    {
+      "name": "spell storing",
+      "proposed": "хранение заклинаний",
+      "current": [
+        "хранение заклинаний"
+      ]
+    },
+    {
+      "name": "matrix",
+      "proposed": "матрица",
+      "current": [
+        "матрица"
+      ]
+    },
+    {
+      "name": "d4",
+      "proposed": "к4",
+      "current": [
+        "к4"
+      ]
+    },
+    {
+      "name": "Iymrith's Fate",
+      "proposed": "Судьба Имрит",
+      "current": [
+        "Судьба Имрит"
+      ]
+    },
+    {
+      "name": "Amaretto Float",
+      "proposed": "амаретто с мороженым",
+      "current": [
+        "амаретто с мороженым"
+      ]
+    },
+    {
+      "name": "pralines'n'cream",
+      "proposed": "сливочное мороженое с пралине",
+      "current": [
+        "сливочное мороженое с пралине"
+      ]
+    },
+    {
+      "name": "royal blue",
+      "proposed": "королевский синий",
+      "current": [
+        "королевский синий"
+      ]
+    },
+    {
+      "name": "Ed's blush",
+      "proposed": "«румянец Эда»",
+      "current": [
+        "«румянец Эда»"
+      ]
+    }
+  ]
+}

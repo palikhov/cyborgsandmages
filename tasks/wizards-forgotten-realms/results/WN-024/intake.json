@@ -1,0 +1,684 @@
+{
+  "id": "WN-024",
+  "slug": "wyrms-of-the-north-saryndalaghlothtor",
+  "hashes": {
+    "draft": "75f3e9c6e735885c4dbc53ff96ea4a4f3ae711cbea9f0acd32dcd7016628f287",
+    "snapshot": "360b0ebca80a57d227c35d605466b475381e46aa8f2b406812935f603dc32ba9",
+    "glossary": "d53890958c77b71787f88e8e7e3245ba9b530da52cdc91d76a023f8c60ceea87"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Saryndalaghlothtor, \"Lady Gemcloak\"",
+      "proposed": "Змии Севера. Сариндалаглоттор, леди Самоцветный Плащ",
+      "current": [
+        "Змии Севера. Сариндалаглоттор, леди Самоцветный Плащ"
+      ]
+    },
+    {
+      "name": "Saryndalaghlothtor, “Lady Gemcloak”",
+      "proposed": "Сариндалаглоттор, леди Самоцветный Плащ",
+      "current": [
+        "Сариндалаглоттор, леди Самоцветный Плащ"
+      ]
+    },
+    {
+      "name": "Lady Gemcloak",
+      "proposed": "леди Самоцветный Плащ",
+      "current": [
+        "леди Самоцветный Плащ"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #254",
+      "proposed": "журнал Dragon № 254",
+      "current": [
+        "журнал Dragon № 254"
+      ]
+    },
+    {
+      "name": "Watchful Axe",
+      "proposed": "«Бдительный топор»",
+      "current": [
+        "«Бдительный топор»"
+      ]
+    },
+    {
+      "name": "round-and-rounds",
+      "proposed": "«кружила»",
+      "current": [
+        "«кружила»"
+      ]
+    },
+    {
+      "name": "Crostar's Vigil",
+      "proposed": "Дозор Кростара",
+      "current": [
+        "Дозор Кростара"
+      ]
+    },
+    {
+      "name": "Crostar",
+      "proposed": "Кростар",
+      "current": [
+        "Кростар"
+      ]
+    },
+    {
+      "name": "crystal dragon",
+      "proposed": "хрустальный дракон",
+      "current": [
+        "хрустальный дракон"
+      ]
+    },
+    {
+      "name": "prospectors",
+      "proposed": "старатели",
+      "current": [
+        "старатели"
+      ]
+    },
+    {
+      "name": "caravan encampments",
+      "proposed": "караванные стоянки",
+      "current": [
+        "караванные стоянки"
+      ]
+    },
+    {
+      "name": "Kreeth",
+      "proposed": "Крит",
+      "current": [
+        "Крит"
+      ]
+    },
+    {
+      "name": "Mirabarran",
+      "proposed": "мирабарский",
+      "current": [
+        "мирабарский"
+      ]
+    },
+    {
+      "name": "gem-traders",
+      "proposed": "торговцы самоцветами",
+      "current": [
+        "торговцы самоцветами"
+      ]
+    },
+    {
+      "name": "Gulathkond",
+      "proposed": "Гулатконд",
+      "current": [
+        "Гулатконд"
+      ]
+    },
+    {
+      "name": "Jammaer",
+      "proposed": "Джаммаэр",
+      "current": [
+        "Джаммаэр"
+      ]
+    },
+    {
+      "name": "Ten Towns",
+      "proposed": "Десять Городов",
+      "current": [
+        "Десять Городов"
+      ]
+    },
+    {
+      "name": "\"Breakneck\" pits",
+      "proposed": "ямы-«шееломки»",
+      "current": [
+        "ямы-«шееломки»"
+      ]
+    },
+    {
+      "name": "Haelbaran Stormshoulder",
+      "proposed": "Хаэлбаран Буреплечий",
+      "current": [
+        "Хаэлбаран Буреплечий"
+      ]
+    },
+    {
+      "name": "Haelbaran",
+      "proposed": "Хаэлбаран",
+      "current": [
+        "Хаэлбаран"
+      ]
+    },
+    {
+      "name": "Stormshoulder",
+      "proposed": "Буреплечий",
+      "current": [
+        "Буреплечий"
+      ]
+    },
+    {
+      "name": "Mirabarrans",
+      "proposed": "мирабарцы",
+      "current": [
+        "мирабарцы"
+      ]
+    },
+    {
+      "name": "dwarven hold",
+      "proposed": "дварфийская твердыня",
+      "current": [
+        "дварфийская твердыня"
+      ]
+    },
+    {
+      "name": "hold",
+      "proposed": "твердыня",
+      "current": [
+        "удел",
+        "«держание»",
+        "трюм",
+        "твердыня"
+      ]
+    },
+    {
+      "name": "House of the Axe",
+      "proposed": "Дом Топора",
+      "current": [
+        "Дом Топора"
+      ]
+    },
+    {
+      "name": "The Axemother",
+      "proposed": "Мать Топоров",
+      "current": [
+        "Мать Топоров"
+      ]
+    },
+    {
+      "name": "clan",
+      "proposed": "клан",
+      "current": [
+        "клан"
+      ]
+    },
+    {
+      "name": "Tarltus Ulforge",
+      "proposed": "Тарлтус Ульфордж",
+      "current": [
+        "Тарлтус Ульфордж"
+      ]
+    },
+    {
+      "name": "Tarltus",
+      "proposed": "Тарлтус",
+      "current": [
+        "Тарлтус"
+      ]
+    },
+    {
+      "name": "Ulforge",
+      "proposed": "Ульфордж",
+      "current": [
+        "Ульфордж"
+      ]
+    },
+    {
+      "name": "Shaelee",
+      "proposed": "Шейли",
+      "current": [
+        "Шейли"
+      ]
+    },
+    {
+      "name": "Argaut's Brain",
+      "proposed": "мозг Аргаута",
+      "current": [
+        "мозг Аргаута"
+      ]
+    },
+    {
+      "name": "Argaut",
+      "proposed": "Аргаут",
+      "current": [
+        "Аргаут"
+      ]
+    },
+    {
+      "name": "Saryndalaghlothtor's Lair",
+      "proposed": "Логово Сариндалаглоттор",
+      "current": [
+        "Логово Сариндалаглоттор"
+      ]
+    },
+    {
+      "name": "Home-hold",
+      "proposed": "«Родная твердыня»",
+      "current": [
+        "«Родная твердыня»"
+      ]
+    },
+    {
+      "name": "Wyrmslumber",
+      "proposed": "«Сон Змия»",
+      "current": [
+        "«Сон Змия»"
+      ]
+    },
+    {
+      "name": "Theller's Anvil",
+      "proposed": "«Наковальня Теллера»",
+      "current": [
+        "«Наковальня Теллера»"
+      ]
+    },
+    {
+      "name": "Theller",
+      "proposed": "Теллер",
+      "current": [
+        "Теллер"
+      ]
+    },
+    {
+      "name": "Blackrun",
+      "proposed": "«Чёрный Ход»",
+      "current": [
+        "«Чёрный Ход»"
+      ]
+    },
+    {
+      "name": "Eldock's Rest",
+      "proposed": "«Отдых Элдока»",
+      "current": [
+        "«Отдых Элдока»"
+      ]
+    },
+    {
+      "name": "Eldock",
+      "proposed": "Элдок",
+      "current": [
+        "Элдок"
+      ]
+    },
+    {
+      "name": "The Maw",
+      "proposed": "Пасть",
+      "current": [
+        "Пасть"
+      ]
+    },
+    {
+      "name": "Bryn Crag",
+      "proposed": "скала Брин",
+      "current": [
+        "скала Брин"
+      ]
+    },
+    {
+      "name": "\"roll-boulder\" deadfalls",
+      "proposed": "«валуноскаты»",
+      "current": [
+        "«валуноскаты»"
+      ]
+    },
+    {
+      "name": "rockfalls",
+      "proposed": "«обвалы»",
+      "current": [
+        "камнепады",
+        "«обвалы»"
+      ]
+    },
+    {
+      "name": "the Slither",
+      "proposed": "Скользун",
+      "current": [
+        "Скользун"
+      ]
+    },
+    {
+      "name": "the House",
+      "proposed": "Дом",
+      "current": [
+        "«Дом»",
+        "Дом"
+      ]
+    },
+    {
+      "name": "Dwarves of the Ring",
+      "proposed": "дварфы Кольца",
+      "current": [
+        "дварфы Кольца"
+      ]
+    },
+    {
+      "name": "the Ring",
+      "proposed": "Кольцо",
+      "current": [
+        "Кольцо"
+      ]
+    },
+    {
+      "name": "Corthold Flamehand",
+      "proposed": "Кортхолд Огнерукий",
+      "current": [
+        "Кортхолд Огнерукий"
+      ]
+    },
+    {
+      "name": "Corthold",
+      "proposed": "Кортхолд",
+      "current": [
+        "Кортхолд"
+      ]
+    },
+    {
+      "name": "Flamehand",
+      "proposed": "Огнерукий",
+      "current": [
+        "Огнерукий"
+      ]
+    },
+    {
+      "name": "Ieilhalla",
+      "proposed": "Иейлхалла",
+      "current": [
+        "Иейлхалла"
+      ]
+    },
+    {
+      "name": "master forgers",
+      "proposed": "мастера-кузнецы",
+      "current": [
+        "мастера-кузнецы"
+      ]
+    },
+    {
+      "name": "Auldrymbrei",
+      "proposed": "Олдримбрей",
+      "current": [
+        "Олдримбрей"
+      ]
+    },
+    {
+      "name": "way-sentries",
+      "proposed": "часовые",
+      "current": [
+        "часовые"
+      ]
+    },
+    {
+      "name": "alarm gongs",
+      "proposed": "набатные гонги",
+      "current": [
+        "набатные гонги"
+      ]
+    },
+    {
+      "name": "warhorns",
+      "proposed": "боевые рога",
+      "current": [
+        "боевые рога"
+      ]
+    },
+    {
+      "name": "Saryndalaghlothtor's Domain",
+      "proposed": "Владения Сариндалаглоттор",
+      "current": [
+        "Владения Сариндалаглоттор"
+      ]
+    },
+    {
+      "name": "Old Man Crag",
+      "proposed": "скала Старик",
+      "current": [
+        "скала Старик"
+      ]
+    },
+    {
+      "name": "Barlaerl's Crag",
+      "proposed": "скала Барлаэрла",
+      "current": [
+        "скала Барлаэрла"
+      ]
+    },
+    {
+      "name": "Barlaerl",
+      "proposed": "Барлаэрл",
+      "current": [
+        "Барлаэрл"
+      ]
+    },
+    {
+      "name": "Tannath's Tor",
+      "proposed": "вершина Танната",
+      "current": [
+        "вершина Танната"
+      ]
+    },
+    {
+      "name": "Tannath",
+      "proposed": "Таннат",
+      "current": [
+        "Таннат"
+      ]
+    },
+    {
+      "name": "Ammirar's Blade",
+      "proposed": "Клинок Аммирара",
+      "current": [
+        "Клинок Аммирара"
+      ]
+    },
+    {
+      "name": "Ammirar",
+      "proposed": "Аммирар",
+      "current": [
+        "Аммирар"
+      ]
+    },
+    {
+      "name": "The Doings of Saryndalaghlothtor",
+      "proposed": "Занятия Сариндалаглоттор",
+      "current": [
+        "Занятия Сариндалаглоттор"
+      ]
+    },
+    {
+      "name": "20d12+100",
+      "proposed": "20к12+100",
+      "current": [
+        "20к12+100"
+      ]
+    },
+    {
+      "name": "1d4+5",
+      "proposed": "1к4+5",
+      "current": [
+        "1к4+5"
+      ]
+    },
+    {
+      "name": "Base Attack",
+      "proposed": "базовый бонус атаки",
+      "current": [
+        "базовый бонус атаки"
+      ]
+    },
+    {
+      "name": "cone of brilliant light",
+      "proposed": "конус яркого света",
+      "current": [
+        "конус яркого света"
+      ]
+    },
+    {
+      "name": "Sleight of Hand",
+      "proposed": "Ловкость рук",
+      "current": [
+        "Ловкость рук"
+      ]
+    },
+    {
+      "name": "12d6",
+      "proposed": "12к6",
+      "current": [
+        "12к6"
+      ]
+    },
+    {
+      "name": "Telepathy",
+      "proposed": "телепатия",
+      "current": [
+        "телепатия"
+      ]
+    },
+    {
+      "name": "lesser mindlink",
+      "proposed": "малая связь разумов",
+      "current": [
+        "малая связь разумов"
+      ]
+    },
+    {
+      "name": "brain lock",
+      "proposed": "блокировка разума",
+      "current": [
+        "блокировка разума"
+      ]
+    },
+    {
+      "name": "Telepathy power",
+      "proposed": "сила телепатии",
+      "current": [
+        "сила телепатии"
+      ]
+    },
+    {
+      "name": "electric jolt",
+      "proposed": "электрический разряд",
+      "current": [
+        "электрический разряд"
+      ]
+    },
+    {
+      "name": "Horizikaul's cough",
+      "proposed": "кашель Хоризикаула",
+      "current": [
+        "кашель Хоризикаула"
+      ]
+    },
+    {
+      "name": "Horizikaul",
+      "proposed": "Хоризикаул",
+      "current": [
+        "Хоризикаул"
+      ]
+    },
+    {
+      "name": "Shelgarn's persistent blade",
+      "proposed": "неотступный клинок Шелгарна",
+      "current": [
+        "неотступный клинок Шелгарна"
+      ]
+    },
+    {
+      "name": "Shelgarn",
+      "proposed": "Шелгарн",
+      "current": [
+        "Шелгарн"
+      ]
+    },
+    {
+      "name": "Saryndalaghlothtor's Magic",
+      "proposed": "Магия Сариндалаглоттор",
+      "current": [
+        "Магия Сариндалаглоттор"
+      ]
+    },
+    {
+      "name": "sallet",
+      "proposed": "салад",
+      "current": [
+        "салад"
+      ]
+    },
+    {
+      "name": "wizard spells",
+      "proposed": "заклинания волшебника",
+      "current": [
+        "заклинания волшебника"
+      ]
+    },
+    {
+      "name": "bonus spell slots",
+      "proposed": "бонусные ячейки заклинаний",
+      "current": [
+        "бонусные ячейки заклинаний"
+      ]
+    },
+    {
+      "name": "metamagicked spells",
+      "proposed": "заклинания, изменённые метамагией",
+      "current": [
+        "заклинания, изменённые метамагией"
+      ]
+    },
+    {
+      "name": "1d6+1",
+      "proposed": "1к6+1",
+      "current": [
+        "1к6+1"
+      ]
+    },
+    {
+      "name": "bonus spells",
+      "proposed": "бонусные заклинания",
+      "current": [
+        "бонусные заклинания"
+      ]
+    },
+    {
+      "name": "Intelligence drain",
+      "proposed": "вытягивание Интеллекта",
+      "current": [
+        "вытягивание Интеллекта"
+      ]
+    },
+    {
+      "name": "Bigby's forceful hand",
+      "proposed": "силовая рука Бигби",
+      "current": [
+        "силовая рука Бигби"
+      ]
+    },
+    {
+      "name": "strong transmutation",
+      "proposed": "сильная аура преобразования",
+      "current": [
+        "сильная аура преобразования"
+      ]
+    },
+    {
+      "name": "Saryndalaghlothtor's Fate",
+      "proposed": "Судьба Сариндалаглоттор",
+      "current": [
+        "Судьба Сариндалаглоттор"
+      ]
+    },
+    {
+      "name": "Thalagyrt",
+      "proposed": "Талагирт",
+      "current": [
+        "Талагирт"
+      ]
+    },
+    {
+      "name": "gemfire",
+      "proposed": "самоцветный огонь",
+      "current": [
+        "самоцветный огонь"
+      ]
+    }
+  ]
+}

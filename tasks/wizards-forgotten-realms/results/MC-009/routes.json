@@ -1,0 +1,49 @@
+{
+  "id": "MC-009",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20011031a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 9.html",
+      "title": "Mintiper's Chapbook - Part 9: Hall of Mists",
+      "printId": "dnd/mc/mc20011031a",
+      "sha256": "af298a300bb90b3a7f0677b05ad4e4d537e83e7873a1c91c95f6e40b37c5f926",
+      "encoding": "utf-8",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/hall_of_mists_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/5e5a3a0122463fb5c074eaade97bfeb84c630ce2c19d69685e463aedcc0a497d.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205152id_/http://archive.wizards.com/dnd/images/hall_of_mists_med.jpg",
+      "sha256": "5e5a3a0122463fb5c074eaade97bfeb84c630ce2c19d69685e463aedcc0a497d",
+      "width": 262,
+      "height": 214,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [
+    {
+      "url": "http://www.wizards.com/dnd/images/hall_of_mists.jpg",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 9.jpg",
+      "sourceUrl": "http://www.wizards.com/dnd/images/hall_of_mists.jpg",
+      "sha256": "651249d9ea35b99374569d582ee723b5fb910322cb60e8a24b3e0fa7b147c0f6",
+      "width": 600,
+      "height": 482,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "issues": []
+}

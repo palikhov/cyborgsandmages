@@ -1,0 +1,254 @@
+{
+  "id": "RL-082",
+  "slug": "realmslore-safeholds-part-2",
+  "hashes": {
+    "draft": "f51c300612a7a1ba218a3aa130c158aa1d55a45c097d99ee987dc9ec33c0df72",
+    "snapshot": "a80bc0f72f347c93e99c33ee72b0d86652e4980106f2afa2038dfb7db4307633",
+    "glossary": "0fa0d08758b729184b929695c266f8bda5b3119cf5a741fc05fbcc7b6947ea50"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Safeholds (Part Two)",
+      "proposed": "Предания Королевств. Тайные убежища, часть 2",
+      "current": [
+        "Предания Королевств. Тайные убежища, часть 2"
+      ]
+    },
+    {
+      "name": "Safeholds (Part Two)",
+      "proposed": "Тайные убежища, часть 2",
+      "current": [
+        "Тайные убежища, часть 2"
+      ]
+    },
+    {
+      "name": "bed",
+      "proposed": "кровать",
+      "current": [
+        "кровать"
+      ]
+    },
+    {
+      "name": "dragon",
+      "proposed": "дракон",
+      "current": [
+        "дракон"
+      ]
+    },
+    {
+      "name": "permanent extradimensional space",
+      "proposed": "постоянный внепространственный карман",
+      "current": [
+        "постоянный внепространственный карман"
+      ]
+    },
+    {
+      "name": "pocket",
+      "proposed": "«карман»",
+      "current": [
+        "«карман»"
+      ]
+    },
+    {
+      "name": "opaque portals",
+      "proposed": "непрозрачные порталы",
+      "current": [
+        "непрозрачные порталы"
+      ]
+    },
+    {
+      "name": "closet",
+      "proposed": "чулан",
+      "current": [
+        "чулан"
+      ]
+    },
+    {
+      "name": "planar interpenetrations",
+      "proposed": "взаимопроникновение планов",
+      "current": [
+        "взаимопроникновение планов"
+      ]
+    },
+    {
+      "name": "temporary extradimensional space",
+      "proposed": "временный внепространственный карман",
+      "current": [
+        "временный внепространственный карман"
+      ]
+    },
+    {
+      "name": "hidden space",
+      "proposed": "«потайное пространство»",
+      "current": [
+        "«потайное пространство»"
+      ]
+    },
+    {
+      "name": "divinations",
+      "proposed": "заклинания школы прорицания",
+      "current": [
+        "предсказание",
+        "заклинания школы прорицания"
+      ]
+    },
+    {
+      "name": "planar traits",
+      "proposed": "свойства плана",
+      "current": [
+        "свойства плана"
+      ]
+    },
+    {
+      "name": "mundane items",
+      "proposed": "обычные предметы",
+      "current": [
+        "обычные предметы"
+      ]
+    },
+    {
+      "name": "carpeting",
+      "proposed": "ковры",
+      "current": [
+        "ковры"
+      ]
+    },
+    {
+      "name": "paneling",
+      "proposed": "обшивка",
+      "current": [
+        "обшивка"
+      ]
+    },
+    {
+      "name": "creature-sized portal",
+      "proposed": "портал размером с существо",
+      "current": [
+        "портал размером с существо"
+      ]
+    },
+    {
+      "name": "portal keys",
+      "proposed": "ключи портала",
+      "current": [
+        "ключи портала"
+      ]
+    },
+    {
+      "name": "command items",
+      "proposed": "предметы для управления порталом",
+      "current": [
+        "предметы для управления порталом"
+      ]
+    },
+    {
+      "name": "lock",
+      "proposed": "«запереть»",
+      "current": [
+        "«запереть»"
+      ]
+    },
+    {
+      "name": "main portal",
+      "proposed": "главный портал",
+      "current": [
+        "главный портал"
+      ]
+    },
+    {
+      "name": "missiles",
+      "proposed": "снаряды",
+      "current": [
+        "снаряды"
+      ]
+    },
+    {
+      "name": "invisible links",
+      "proposed": "невидимые каналы",
+      "current": [
+        "невидимые каналы"
+      ]
+    },
+    {
+      "name": "creator of the safehold",
+      "proposed": "создатель тайного убежища",
+      "current": [
+        "создатель тайного убежища"
+      ]
+    },
+    {
+      "name": "enspelled stone",
+      "proposed": "зачарованный камень",
+      "current": [
+        "зачарованный камень"
+      ]
+    },
+    {
+      "name": "airflow portals",
+      "proposed": "вентиляционные порталы",
+      "current": [
+        "вентиляционные порталы"
+      ]
+    },
+    {
+      "name": "wall of the safehold",
+      "proposed": "стена тайного убежища",
+      "current": [
+        "стена тайного убежища"
+      ]
+    },
+    {
+      "name": "convection currents",
+      "proposed": "конвекционные потоки",
+      "current": [
+        "конвекционные потоки"
+      ]
+    },
+    {
+      "name": "prying eyes",
+      "proposed": "посторонние глаза",
+      "current": [
+        "любопытные глаза",
+        "посторонние глаза"
+      ]
+    },
+    {
+      "name": "experimental spells",
+      "proposed": "экспериментальные заклинания",
+      "current": [
+        "экспериментальные заклинания"
+      ]
+    },
+    {
+      "name": "battle spells",
+      "proposed": "боевые заклинания",
+      "current": [
+        "боевые заклинания"
+      ]
+    },
+    {
+      "name": "throw-closets",
+      "proposed": "чуланы для всякой всячины",
+      "current": [
+        "чуланы для всякой всячины"
+      ]
+    },
+    {
+      "name": "contraband",
+      "proposed": "контрабанда",
+      "current": [
+        "контрабанда"
+      ]
+    },
+    {
+      "name": "stash space",
+      "proposed": "«тайник»",
+      "current": [
+        "«тайник»"
+      ]
+    }
+  ]
+}

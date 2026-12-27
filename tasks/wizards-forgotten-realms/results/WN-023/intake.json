@@ -1,0 +1,842 @@
+{
+  "id": "WN-023",
+  "slug": "wyrms-of-the-north-raulothim",
+  "hashes": {
+    "draft": "eba949cc2593a1a090f169e20812cadb7521e4dccc704c90c32ab92f91ed9537",
+    "snapshot": "a5ed61e6825bed7546f518a89d8b736ac710517cc2495de8b8d95aac890155bb",
+    "glossary": "c4b17e78346d2ac6e1acbb71a5269faca3ce64cfc89e9244ceae970f491182ce"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Raulothim, \"The Silent Shadow\"",
+      "proposed": "Змии Севера. Раулотим, Безмолвная Тень",
+      "current": [
+        "Змии Севера. Раулотим, Безмолвная Тень"
+      ]
+    },
+    {
+      "name": "Raulothim, “The Silent Shadow”",
+      "proposed": "Раулотим, Безмолвная Тень",
+      "current": [
+        "Раулотим, Безмолвная Тень"
+      ]
+    },
+    {
+      "name": "Raulothim",
+      "proposed": "Раулотим",
+      "current": [
+        "Раулотим"
+      ]
+    },
+    {
+      "name": "The Silent Shadow",
+      "proposed": "Безмолвная Тень",
+      "current": [
+        "Безмолвная Тень"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #253",
+      "proposed": "журнал Dragon № 253",
+      "current": [
+        "журнал Dragon № 253"
+      ]
+    },
+    {
+      "name": "emerald dragon",
+      "proposed": "изумрудный дракон",
+      "current": [
+        "изумрудный дракон"
+      ]
+    },
+    {
+      "name": "barbarian",
+      "proposed": "варвар",
+      "current": [
+        "варвар",
+        "«Варвар»"
+      ]
+    },
+    {
+      "name": "watching spirit",
+      "proposed": "дух-наблюдатель",
+      "current": [
+        "дух-наблюдатель"
+      ]
+    },
+    {
+      "name": "totem spirit",
+      "proposed": "тотемный дух",
+      "current": [
+        "тотемный дух"
+      ]
+    },
+    {
+      "name": "sorcerous brotherhoods",
+      "proposed": "колдовское братство",
+      "current": [
+        "колдовское братство"
+      ]
+    },
+    {
+      "name": "great emerald wyrm",
+      "proposed": "великий изумрудный Змий",
+      "current": [
+        "великий изумрудный Змий"
+      ]
+    },
+    {
+      "name": "Pit of Stars",
+      "proposed": "Звёздная Яма",
+      "current": [
+        "Звёздная Яма"
+      ]
+    },
+    {
+      "name": "the Pit",
+      "proposed": "Яма",
+      "current": [
+        "Яма"
+      ]
+    },
+    {
+      "name": "Xardmount",
+      "proposed": "Ксардмаунт",
+      "current": [
+        "Ксардмаунт"
+      ]
+    },
+    {
+      "name": "Axard",
+      "proposed": "Аксард",
+      "current": [
+        "Аксард"
+      ]
+    },
+    {
+      "name": "spelljamming",
+      "proposed": "путешествие на спеллджаммере",
+      "current": [
+        "путешествие на спеллджаммере"
+      ]
+    },
+    {
+      "name": "worlds",
+      "proposed": "мир",
+      "current": [
+        "мир"
+      ]
+    },
+    {
+      "name": "guardian spells",
+      "proposed": "охранное заклинание",
+      "current": [
+        "охранное заклинание"
+      ]
+    },
+    {
+      "name": "Wyrm of Axard",
+      "proposed": "Змий Аксарда",
+      "current": [
+        "Змий Аксарда"
+      ]
+    },
+    {
+      "name": "rod of flailing",
+      "proposed": "жезл-цеп",
+      "current": [
+        "жезл-цеп"
+      ]
+    },
+    {
+      "name": "mace of smiting",
+      "proposed": "булава сокрушения",
+      "current": [
+        "булава сокрушения"
+      ]
+    },
+    {
+      "name": "staff of evocation",
+      "proposed": "посох воплощения",
+      "current": [
+        "посох воплощения"
+      ]
+    },
+    {
+      "name": "wand of hold monster",
+      "proposed": "волшебная палочка удержания чудовища",
+      "current": [
+        "волшебная палочка удержания чудовища"
+      ]
+    },
+    {
+      "name": "wand of baleful polymorph",
+      "proposed": "волшебная палочка пагубного превращения",
+      "current": [
+        "волшебная палочка пагубного превращения"
+      ]
+    },
+    {
+      "name": "float and fire",
+      "proposed": "«парить и стрелять»",
+      "current": [
+        "«парить и стрелять»"
+      ]
+    },
+    {
+      "name": "neck-sack",
+      "proposed": "мешочек на шее",
+      "current": [
+        "мешочек на шее"
+      ]
+    },
+    {
+      "name": "Taerserr",
+      "proposed": "Таэрсерр",
+      "current": [
+        "Таэрсерр"
+      ]
+    },
+    {
+      "name": "Holgerstead",
+      "proposed": "Холгерстед",
+      "current": [
+        "Холгерстед"
+      ]
+    },
+    {
+      "name": "lantern",
+      "proposed": "фонарь",
+      "current": [
+        "фонарь"
+      ]
+    },
+    {
+      "name": "Blucklo Taerserr",
+      "proposed": "Блакло Таэрсерр",
+      "current": [
+        "Блакло Таэрсерр"
+      ]
+    },
+    {
+      "name": "lordling",
+      "proposed": "мелкий лорд",
+      "current": [
+        "мелкий лорд"
+      ]
+    },
+    {
+      "name": "magical command phrases",
+      "proposed": "волшебная командная фраза",
+      "current": [
+        "волшебная командная фраза"
+      ]
+    },
+    {
+      "name": "sanctums",
+      "proposed": "святилище",
+      "current": [
+        "святилище"
+      ]
+    },
+    {
+      "name": "gatewatch",
+      "proposed": "«дозор у врат»",
+      "current": [
+        "«дозор у врат»"
+      ]
+    },
+    {
+      "name": "Raulothim's Lair",
+      "proposed": "Логово Раулотима",
+      "current": [
+        "Логово Раулотима"
+      ]
+    },
+    {
+      "name": "falling-block traps",
+      "proposed": "ловушка с падающими каменными глыбами",
+      "current": [
+        "ловушка с падающими каменными глыбами"
+      ]
+    },
+    {
+      "name": "automaton",
+      "proposed": "автомат",
+      "current": [
+        "автомат"
+      ]
+    },
+    {
+      "name": "servitors",
+      "proposed": "слуга",
+      "current": [
+        "слуга"
+      ]
+    },
+    {
+      "name": "living stone",
+      "proposed": "«живой камень»",
+      "current": [
+        "«живой камень»"
+      ]
+    },
+    {
+      "name": "sleeping perches",
+      "proposed": "«ночлег»",
+      "current": [
+        "«насест для сна»"
+      ]
+    },
+    {
+      "name": "animated quill pen",
+      "proposed": "оживлённое магией писчее перо",
+      "current": [
+        "оживлённое магией писчее перо"
+      ]
+    },
+    {
+      "name": "Myth Drannan",
+      "proposed": "из Миф Драннора",
+      "current": [
+        "из Миф Драннора"
+      ]
+    },
+    {
+      "name": "bloodfire",
+      "proposed": "огонь в крови",
+      "current": [
+        "огонь в крови"
+      ]
+    },
+    {
+      "name": "Maerithlee Ieirmitarym",
+      "proposed": "Маэритли Иэйрмитарим",
+      "current": [
+        "Маэритли Иэйрмитарим"
+      ]
+    },
+    {
+      "name": "Golothmiir",
+      "proposed": "Голотмир",
+      "current": [
+        "Голотмир"
+      ]
+    },
+    {
+      "name": "Argonyar in Amn",
+      "proposed": "«Аргоньяр в Амне»",
+      "current": [
+        "«Аргоньяр в Амне»"
+      ]
+    },
+    {
+      "name": "Argonyar",
+      "proposed": "Аргоньяр",
+      "current": [
+        "Аргоньяр"
+      ]
+    },
+    {
+      "name": "stasis clone",
+      "proposed": "клон в стазисе",
+      "current": [
+        "клон в стазисе"
+      ]
+    },
+    {
+      "name": "helm of supreme wizardry",
+      "proposed": "шлем высшего волшебства",
+      "current": [
+        "шлем высшего волшебства"
+      ]
+    },
+    {
+      "name": "spellcraft",
+      "proposed": "магия",
+      "current": [
+        "Знание заклинаний",
+        "магия"
+      ]
+    },
+    {
+      "name": "Saryndalaghlothtor",
+      "proposed": "Сариндалаглоттор",
+      "current": [
+        "Сариндалаглоттор"
+      ]
+    },
+    {
+      "name": "Raulothim's Domain",
+      "proposed": "Владения Раулотима",
+      "current": [
+        "Владения Раулотима"
+      ]
+    },
+    {
+      "name": "Raulothym",
+      "proposed": "Раулотим",
+      "current": [
+        "Раулотим"
+      ]
+    },
+    {
+      "name": "great wyrm emerald dragon",
+      "proposed": "изумрудный дракон, великий Змий",
+      "current": [
+        "изумрудный дракон, великий Змий"
+      ]
+    },
+    {
+      "name": "Autohypnosis",
+      "proposed": "Самогипноз",
+      "current": [
+        "Самогипноз"
+      ]
+    },
+    {
+      "name": "Craft (cartography)",
+      "proposed": "Ремесло (картография)",
+      "current": [
+        "Ремесло (картография)"
+      ]
+    },
+    {
+      "name": "Knowledge (North geography)",
+      "proposed": "Знание (география — Север)",
+      "current": [
+        "Знание (география — Север)"
+      ]
+    },
+    {
+      "name": "Knowledge (North local)",
+      "proposed": "Знание (местность — Север)",
+      "current": [
+        "Знание (местность — Север)"
+      ]
+    },
+    {
+      "name": "Improved Counterspell",
+      "proposed": "Улучшенное контрзаклинание",
+      "current": [
+        "Улучшенное контрзаклинание"
+      ]
+    },
+    {
+      "name": "Reactive Counterspell",
+      "proposed": "Ответное контрзаклинание",
+      "current": [
+        "Ответное контрзаклинание"
+      ]
+    },
+    {
+      "name": "object reading",
+      "proposed": "чтение предмета",
+      "current": [
+        "чтение предмета"
+      ]
+    },
+    {
+      "name": "augmented invisibility",
+      "proposed": "усиленная невидимость",
+      "current": [
+        "усиленная невидимость"
+      ]
+    },
+    {
+      "name": "fog cloud",
+      "proposed": "туманное облако",
+      "current": [
+        "туманное облако"
+      ]
+    },
+    {
+      "name": "nondetection",
+      "proposed": "необнаружимость",
+      "current": [
+        "необнаружимость"
+      ]
+    },
+    {
+      "name": "shield of prudence",
+      "proposed": "щит благоразумия",
+      "current": [
+        "щит благоразумия"
+      ]
+    },
+    {
+      "name": "Raoulothym",
+      "proposed": "Раулотим",
+      "current": [
+        "Раулотим"
+      ]
+    },
+    {
+      "name": "Clairsentience",
+      "proposed": "ясновосприятие",
+      "current": [
+        "ясновосприятие"
+      ]
+    },
+    {
+      "name": "primary discipline",
+      "proposed": "основная дисциплина",
+      "current": [
+        "основная дисциплина"
+      ]
+    },
+    {
+      "name": "cloud of bewilderment",
+      "proposed": "облако замешательства",
+      "current": [
+        "облако замешательства"
+      ]
+    },
+    {
+      "name": "summon undead II",
+      "proposed": "призыв нежити II",
+      "current": [
+        "призыв нежити II"
+      ]
+    },
+    {
+      "name": "Khelben's suspended silence",
+      "proposed": "отложенная тишина Келбена",
+      "current": [
+        "отложенная тишина Келбена"
+      ]
+    },
+    {
+      "name": "Ghorus Toth's metal melt",
+      "proposed": "плавление металла Горуса Тота",
+      "current": [
+        "плавление металла Горуса Тота"
+      ]
+    },
+    {
+      "name": "Ghorus Toth",
+      "proposed": "Горус Тот",
+      "current": [
+        "Горус Тот"
+      ]
+    },
+    {
+      "name": "catfall",
+      "proposed": "кошачье падение",
+      "current": [
+        "кошачье падение"
+      ]
+    },
+    {
+      "name": "know direction",
+      "proposed": "определение направления",
+      "current": [
+        "определение направления"
+      ]
+    },
+    {
+      "name": "trinket",
+      "proposed": "безделушка",
+      "current": [
+        "безделушка"
+      ]
+    },
+    {
+      "name": "compression",
+      "proposed": "сжатие",
+      "current": [
+        "сжатие"
+      ]
+    },
+    {
+      "name": "destiny dissonance",
+      "proposed": "разлад судьбы",
+      "current": [
+        "разлад судьбы"
+      ]
+    },
+    {
+      "name": "grease",
+      "proposed": "смазка",
+      "current": [
+        "смазка"
+      ]
+    },
+    {
+      "name": "vigor",
+      "proposed": "жизненная сила",
+      "current": [
+        "жизненная сила"
+      ]
+    },
+    {
+      "name": "augury",
+      "proposed": "гадание",
+      "current": [
+        "гадание"
+      ]
+    },
+    {
+      "name": "control body",
+      "proposed": "управление телом",
+      "current": [
+        "управление телом"
+      ]
+    },
+    {
+      "name": "ectoplasmic cocoon",
+      "proposed": "эктоплазменный кокон",
+      "current": [
+        "эктоплазменный кокон"
+      ]
+    },
+    {
+      "name": "claws of the vampire",
+      "proposed": "когти вампира",
+      "current": [
+        "когти вампира"
+      ]
+    },
+    {
+      "name": "greater concussion",
+      "proposed": "высшее сотрясение",
+      "current": [
+        "высшее сотрясение"
+      ]
+    },
+    {
+      "name": "ubiquitous vision",
+      "proposed": "круговое зрение",
+      "current": [
+        "круговое зрение"
+      ]
+    },
+    {
+      "name": "whitefire",
+      "proposed": "белое пламя",
+      "current": [
+        "белое пламя"
+      ]
+    },
+    {
+      "name": "aura sight",
+      "proposed": "видение аур",
+      "current": [
+        "видение аур"
+      ]
+    },
+    {
+      "name": "dismissal",
+      "proposed": "изгнание",
+      "current": [
+        "изгнание"
+      ]
+    },
+    {
+      "name": "mass concussion",
+      "proposed": "массовое сотрясение",
+      "current": [
+        "массовое сотрясение"
+      ]
+    },
+    {
+      "name": "ectoplasmic armor",
+      "proposed": "эктоплазменный доспех",
+      "current": [
+        "эктоплазменный доспех"
+      ]
+    },
+    {
+      "name": "greater domination",
+      "proposed": "высшее подчинение",
+      "current": [
+        "высшее подчинение"
+      ]
+    },
+    {
+      "name": "true seeing",
+      "proposed": "истинное зрение",
+      "current": [
+        "истинное зрение"
+      ]
+    },
+    {
+      "name": "improved vigor",
+      "proposed": "улучшенная жизненная сила",
+      "current": [
+        "улучшенная жизненная сила"
+      ]
+    },
+    {
+      "name": "remote view trap",
+      "proposed": "ловушка для наблюдения на расстоянии",
+      "current": [
+        "ловушка для наблюдения на расстоянии"
+      ]
+    },
+    {
+      "name": "divert teleport",
+      "proposed": "перенаправление телепортации",
+      "current": [
+        "перенаправление телепортации"
+      ]
+    },
+    {
+      "name": "foresight",
+      "proposed": "предвидение",
+      "current": [
+        "предвидение"
+      ]
+    },
+    {
+      "name": "mind blank",
+      "proposed": "сокрытие разума",
+      "current": [
+        "сокрытие разума"
+      ]
+    },
+    {
+      "name": "metafaculty",
+      "proposed": "метаспособность",
+      "current": [
+        "метаспособность"
+      ]
+    },
+    {
+      "name": "true telekinesis",
+      "proposed": "истинный телекинез",
+      "current": [
+        "истинный телекинез"
+      ]
+    },
+    {
+      "name": "Attack/Defense Modes",
+      "proposed": "способы атаки и защиты",
+      "current": [
+        "способы атаки и защиты"
+      ]
+    },
+    {
+      "name": "Clairsentience power",
+      "proposed": "сила дисциплины ясновосприятия",
+      "current": [
+        "сила дисциплины ясновосприятия"
+      ]
+    },
+    {
+      "name": "Raulothim's Magic",
+      "proposed": "Магия Раулотима",
+      "current": [
+        "Магия Раулотима"
+      ]
+    },
+    {
+      "name": "Forcebarb",
+      "proposed": "багор чистой силы",
+      "current": [
+        "багор чистой силы"
+      ]
+    },
+    {
+      "name": "force object",
+      "proposed": "предмет из чистой силы",
+      "current": [
+        "предмет из чистой силы"
+      ]
+    },
+    {
+      "name": "Shimmermantle",
+      "proposed": "мерцающая мантия",
+      "current": [
+        "мерцающая мантия"
+      ]
+    },
+    {
+      "name": "effective damage",
+      "proposed": "условный урон",
+      "current": [
+        "условный урон"
+      ]
+    },
+    {
+      "name": "monk",
+      "proposed": "монах",
+      "current": [
+        "монах"
+      ]
+    },
+    {
+      "name": "stunning attack",
+      "proposed": "ошеломляющая атака",
+      "current": [
+        "ошеломляющая атака"
+      ]
+    },
+    {
+      "name": "Raulothim's Fate",
+      "proposed": "Судьба Раулотима",
+      "current": [
+        "Судьба Раулотима"
+      ]
+    },
+    {
+      "name": "Robes of Doom",
+      "proposed": "«Мантии Погибели»",
+      "current": [
+        "«Мантии Погибели»"
+      ]
+    },
+    {
+      "name": "chartered adventuring companies",
+      "proposed": "действующие по хартии отряды искателей приключений",
+      "current": [
+        "действующие по хартии отряды искателей приключений"
+      ]
+    },
+    {
+      "name": "Bendever's Talons",
+      "proposed": "«Когти Бендевера»",
+      "current": [
+        "«Когти Бендевера»"
+      ]
+    },
+    {
+      "name": "Bendever",
+      "proposed": "Бендевер",
+      "current": [
+        "Бендевер"
+      ]
+    },
+    {
+      "name": "The Bold Broadswords of Mirabar",
+      "proposed": "«Отважные Палаши Мирабара»",
+      "current": [
+        "«Отважные Палаши Мирабара»"
+      ]
+    },
+    {
+      "name": "explosive trap",
+      "proposed": "взрывная ловушка",
+      "current": [
+        "взрывная ловушка"
+      ]
+    },
+    {
+      "name": "cursed magic items",
+      "proposed": "проклятые магические предметы",
+      "current": [
+        "проклятые магические предметы"
+      ]
+    },
+    {
+      "name": "overfoes",
+      "proposed": "«сверхвраги»",
+      "current": [
+        "«сверхвраги»"
+      ]
+    }
+  ]
+}

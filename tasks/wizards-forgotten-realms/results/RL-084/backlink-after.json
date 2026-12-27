@@ -1,0 +1,38 @@
+{
+  "original": {
+    "sha": "6ef983b56fe5c9abc28c0a559efea73cfde0e1b7ff0b41818713622a8433590a",
+    "links": [
+      "https://www.flutesloot.com/formulas-for-crafting-popular-magic-items-in-5e/",
+      "/posts/translations/flutesloot-how-to-craft-magic-items-5e",
+      "https://answers.google.com/answers/threadview?id=339720",
+      "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a"
+    ],
+    "check": {
+      "ok": false,
+      "errors": [
+        "Canonical original URL: Remove tracking, fragment and trailing slash"
+      ],
+      "warnings": [],
+      "images": 0
+    },
+    "assets": {}
+  },
+  "replaced": {
+    "sha": "f416ac712d829877d9e5615a1a24132c2d894fd8fe8d18cfbd859c30ca4d4e42",
+    "links": [
+      "https://www.flutesloot.com/formulas-for-crafting-popular-magic-items-in-5e/",
+      "/posts/translations/flutesloot-how-to-craft-magic-items-5e",
+      "https://answers.google.com/answers/threadview?id=339720",
+      "/posts/forgotten-realms/realmslore-semberholme-part-1"
+    ],
+    "check": {
+      "ok": false,
+      "errors": [
+        "Canonical original URL: Remove tracking, fragment and trailing slash"
+      ],
+      "warnings": [],
+      "images": 0
+    },
+    "assets": {}
+  }
+}

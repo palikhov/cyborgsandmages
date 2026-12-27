@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "url": "http://archive.wizards.com/default.asp?x=products/dndacc/178620000",
+      "title": "Weapons of Legacy",
+      "before": {
+        "url": "http://archive.wizards.com/default.asp?x=products/dndacc/178620000",
+        "normalizedUrl": "http://archive.wizards.com/default.asp?x=products/dndacc/178620000",
+        "translations": [],
+        "externalReferences": [],
+        "ambiguousTranslation": false,
+        "needsVerification": {
+          "translations": [],
+          "externalReferences": []
+        }
+      },
+      "directRequest": false
+    },
+    {
+      "url": "http://archive.wizards.com/default.asp?x=products/dndacc/885987200",
+      "title": "Spell Compendium",
+      "before": {
+        "url": "http://archive.wizards.com/default.asp?x=products/dndacc/885987200",
+        "normalizedUrl": "http://archive.wizards.com/default.asp?x=products/dndacc/885987200",
+        "translations": [],
+        "externalReferences": [],
+        "ambiguousTranslation": false,
+        "needsVerification": {
+          "translations": [],
+          "externalReferences": []
+        }
+      },
+      "directRequest": false
+    }
+  ],
+  "files": [
+    "src/content/posts/forgotten-realms/realmslore-safeholds-part-3.mdx"
+  ],
+  "article": "20368887551331b6d4661223e04f1ef146f82bb00b270843ef3c0c6d769448be",
+  "urls": 2
+}

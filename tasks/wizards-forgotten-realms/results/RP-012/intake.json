@@ -1,0 +1,30 @@
+{
+  "id": "RP-012",
+  "slug": "realms-personalities-methrammar-aerasume",
+  "hashes": {
+    "draft": "5f5ea39e83c1bd1d2e405a36dd56672a006fc189df4cc9ece9ef29da13608834",
+    "snapshot": "a401798c7a40aca48a06b418592a16b5308242f6744b0f27c2022eed94b3b1d7",
+    "glossary": "b9d96a3f0b0f28674b24727e8ec0a46c7d286f2ccd457fed72a344d1715722f6"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "master",
+      "proposed": "хозяин",
+      "current": [
+        "«хозяин»",
+        "Мастер",
+        "мастер"
+      ]
+    },
+    {
+      "name": "See Invisibility",
+      "proposed": "Видение невидимого",
+      "current": [
+        "видение невидимого"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "original": [
+    "/default.asp?x=dnd/wn/20011121a",
+    "/dnd/images/Wyrms_North_territories.jpg",
+    "/default.asp?x=dnd/wn/20011205a",
+    "/default.asp?x=dnd/wn/20020130a",
+    "/default.asp?x=dnd/wn/20020227a",
+    "/default.asp?x=dnd/wn/20020327a",
+    "/default.asp?x=dnd/wn/20020522a",
+    "/default.asp?x=dnd/wn/20030618a",
+    "/default.asp?x=dnd/wn/20030129a",
+    "/default.asp?x=dnd/wn/20020828a",
+    "/default.asp?x=dnd/wn/20020925a",
+    "/default.asp?x=dnd/wn/20021023a",
+    "/default.asp?x=dnd/wn/20021120a",
+    "/default.asp?x=dnd/wn/20021218a",
+    "/default.asp?x=dnd/wn/20030226a",
+    "/default.asp?x=dnd/wn/20030326a",
+    "/default.asp?x=dnd/wn/20030423a",
+    "/default.asp?x=dnd/wn/20030521a",
+    "/default.asp?x=dnd/wn/20030716a",
+    "/default.asp?x=dnd/wn/20030730a",
+    "/default.asp?x=dnd/wn/20030827a",
+    "/default.asp?x=dnd/wn/20030910a",
+    "/default.asp?x=dnd/wn/20031022a",
+    "/default.asp?x=dnd/wn/20031119a",
+    "/default.asp?x=dnd/wn/20031217a",
+    "/default.asp?x=dnd/wn/20031231a",
+    "/default.asp?x=dnd/wn/20040128a",
+    "/default.asp?x=dnd/wn/20040225a",
+    "/default.asp?x=dnd/wn/20040310a",
+    "/default.asp?x=dnd/wn/20040421a",
+    "/leaving.asp?url=http://www.seankreynolds.com&origin=dnd_wn_20041201a"
+  ],
+  "snapshot": [
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20011121a",
+    "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20011205a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20020130a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20020227a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20020327a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20020522a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030618a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030129a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20020828a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20020925a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20021023a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20021120a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20021218a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030226a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030326a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030423a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030521a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030716a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030730a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030827a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20030910a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20031022a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20031119a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20031217a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20031231a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20040128a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20040225a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20040310a",
+    "http://archive.wizards.com/default.asp?x=dnd/wn/20040421a",
+    "http://www.seankreynolds.com"
+  ],
+  "internal": [
+    {
+      "id": "WN-001",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn",
+      "source": "/default.asp?x=dnd/wn/20011121a",
+      "label": "Arauthator",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-arauthator",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-arauthator.mdx",
+      "sha": "4a48ec0f1c897f2176fb289150d48c828f80fd6ce3faf244cc6a093834b78d84"
+    },
+    {
+      "id": "WN-002",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn",
+      "source": "/default.asp?x=dnd/wn/20011205a",
+      "label": "Arveiaturace",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-arveiaturace",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-arveiaturace.mdx",
+      "sha": "00a73c84e97ff3b2caa2c72abbd181a71fe40dee91e56d1b89e5fe0143a01c40"
+    },
+    {
+      "id": "WN-003",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn",
+      "source": "/default.asp?x=dnd/wn/20020130a",
+      "label": "Balagos",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-balagos",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-balagos.mdx",
+      "sha": "905986c89b11aa27a034efa73fea94b7022a42e4c1470dbce92803cf60a296a5"
+    },
+    {
+      "id": "WN-004",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn",
+      "source": "/default.asp?x=dnd/wn/20020227a",
+      "label": "Claugiyliamatar",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar.mdx",
+      "sha": "65f373108c376d4cea09562b23a1e642821c7b45e770f9094af320b3c9a48ddf"
+    },
+    {
+      "id": "WN-005",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn",
+      "source": "/default.asp?x=dnd/wn/20020327a",
+      "label": "Daurgothoth",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-daurgothoth",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-daurgothoth.mdx",
+      "sha": "b10c3b952c13f93aa415a45ec97940fe12383e2db7d3b6ecf4721f94d04e71a9"
+    },
+    {
+      "id": "WN-006",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+      "source": "/default.asp?x=dnd/wn/20020522a",
+      "label": "Deszeldaryndun Silverwing",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-deszeldaryndun-silverwing",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-deszeldaryndun-silverwing.mdx",
+      "sha": "873d989c5e124c2e2cf9aae627c82c817689b5ae8d2b4b65c972bf050a1fc107"
+    },
+    {
+      "id": "WN-017",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030618a",
+      "source": "/default.asp?x=dnd/wn/20030618a",
+      "label": "Eldenser",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-eldenser",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-eldenser.mdx",
+      "sha": "5c7e9f5bc09a3ad82ec325f845e25faf6b3afb75af4651ee4e43bb7c48d15eee"
+    },
+    {
+      "id": "WN-012",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030129wn",
+      "source": "/default.asp?x=dnd/wn/20030129a",
+      "label": "Felgolos",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-felgolos",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-felgolos.mdx",
+      "sha": "b9af351aad04cc84ecc0dfbb9fda0f2746d6f9a53ceb0a52306399964c2e8cf3"
+    },
+    {
+      "id": "WN-007",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn",
+      "source": "/default.asp?x=dnd/wn/20020828a",
+      "label": "Galadaeros",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-galadaeros",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-galadaeros.mdx",
+      "sha": "8b96b32894e8f853a5056002bfdd73384909d361c3562b14b15e01133fb2b101"
+    },
+    {
+      "id": "WN-008",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020925wn",
+      "source": "/default.asp?x=dnd/wn/20020925a",
+      "label": "Gaulauntyr",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr.mdx",
+      "sha": "66c20bb7403e6cc4a513546e0677a314311860d68952ea7cbf1b8461f0e98b46"
+    },
+    {
+      "id": "WN-009",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021023wn",
+      "source": "/default.asp?x=dnd/wn/20021023a",
+      "label": "Hoondarrh",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-hoondarrh",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-hoondarrh.mdx",
+      "sha": "f791e86e64e468f14a8c4b651f929fcfcee209154c6e29fb3b47b8fd88517b6f"
+    },
+    {
+      "id": "WN-010",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021120wn",
+      "source": "/default.asp?x=dnd/wn/20021120a",
+      "label": "Iymrith",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-iymrith",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-iymrith.mdx",
+      "sha": "e42db8be70c5b2115abbe0b339c9757290470ac6da88ace0f59d7dd6e575ee83"
+    },
+    {
+      "id": "WN-011",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021218wn",
+      "source": "/default.asp?x=dnd/wn/20021218a",
+      "label": "Jalanvaloss",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss.mdx",
+      "sha": "bf2d2775a3f7eeac61214eaccd428a721f06d279fbe52d73765e91a58b707abc"
+    },
+    {
+      "id": "WN-013",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030226wn",
+      "source": "/default.asp?x=dnd/wn/20030226a",
+      "label": "Klauth",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-klauth",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-klauth.mdx",
+      "sha": "d071e4f99b3630cb8b2f6d588fadc09ca5f81ca4e4c9e9137f003265ee133fd5"
+    },
+    {
+      "id": "WN-014",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030326a",
+      "source": "/default.asp?x=dnd/wn/20030326a",
+      "label": "Lhammaruntosz",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz.mdx",
+      "sha": "3fb2d5f8bfb3796ae792f51dcc3883f5b7184ced8ae67ade98f0df17798a89f6"
+    },
+    {
+      "id": "WN-015",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030423a",
+      "source": "/default.asp?x=dnd/wn/20030423a",
+      "label": "Malaeragoth",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-malaeragoth",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-malaeragoth.mdx",
+      "sha": "d4d7d517b9698a1a10ea8a939e5f83ce501529f3ee8ef3df954154f08da8a1d0"
+    },
+    {
+      "id": "WN-016",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030521a",
+      "source": "/default.asp?x=dnd/wn/20030521a",
+      "label": "Miirym",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-miirym",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-miirym.mdx",
+      "sha": "64847eb5ce7f5e71d47e4a80f77e4bab8bb4157f4837a61db9402d78129d383b"
+    },
+    {
+      "id": "WN-018",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030716a",
+      "source": "/default.asp?x=dnd/wn/20030716a",
+      "label": "Mornauguth",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-mornauguth",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-mornauguth.mdx",
+      "sha": "41d69ab016da7deb36d2654ac6f12ec1920cafff5bcc32d6c688fa8c13a6841c"
+    },
+    {
+      "id": "WN-019",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030730a",
+      "source": "/default.asp?x=dnd/wn/20030730a",
+      "label": "Nurvureem",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-nurvureem",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-nurvureem.mdx",
+      "sha": "4a8626e8c24e90b7feb7fe47c7ae58d454f86e12cc9b9f5c8f206dc472c13948"
+    },
+    {
+      "id": "WN-020",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030827a",
+      "source": "/default.asp?x=dnd/wn/20030827a",
+      "label": "Nymmurh",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-nymmurh",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-nymmurh.mdx",
+      "sha": "9912642e2f96e460764e3c77ed6487dc2afaad2144ecac2bdbae35c459f0daf3"
+    },
+    {
+      "id": "WN-021",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030910a",
+      "source": "/default.asp?x=dnd/wn/20030910a",
+      "label": "Olothontor",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-olothontor",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-olothontor.mdx",
+      "sha": "ae384f14203c89b97b193b8591dad71f36478b32e4b04b2daa5d6a66fd1efecc"
+    },
+    {
+      "id": "WN-022",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031022a",
+      "source": "/default.asp?x=dnd/wn/20031022a",
+      "label": "Palarandusk",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-palarandusk",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-palarandusk.mdx",
+      "sha": "7d788bedf34d2b6b17e8e7b28eeb6ceee309e30bc7d55dbde28ce2f0d8021f49"
+    },
+    {
+      "id": "WN-023",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031119a",
+      "source": "/default.asp?x=dnd/wn/20031119a",
+      "label": "Raulothim",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-raulothim",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-raulothim.mdx",
+      "sha": "8f6bb24ed8776ee407d5f0036092089419a55cd5780542005479f2fd45a7acf5"
+    },
+    {
+      "id": "WN-024",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031217a",
+      "source": "/default.asp?x=dnd/wn/20031217a",
+      "label": "Saryndalaghlothtor",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-saryndalaghlothtor",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-saryndalaghlothtor.mdx",
+      "sha": "b4c5bb0e17a1a79a8f915202d47c3009516d0ef594591b728e9e6c02bf1adde1"
+    },
+    {
+      "id": "WN-025",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031231a",
+      "source": "/default.asp?x=dnd/wn/20031231a",
+      "label": "Thalagyrt",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-thalagyrt",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-thalagyrt.mdx",
+      "sha": "a55374079b3eb2de03cc81bae9f751d24a7c4fbfb08508199e4c6cd002a33d93"
+    },
+    {
+      "id": "WN-026",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040128a",
+      "source": "/default.asp?x=dnd/wn/20040128a",
+      "label": "Tostyn Alaerthmaugh",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-tostyn-alaerthmaugh",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-tostyn-alaerthmaugh.mdx",
+      "sha": "4e651e0e34df82d7ef298f9053a74d7a2995d247bbda2cf62acb25178c197960"
+    },
+    {
+      "id": "WN-027",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040225a",
+      "source": "/default.asp?x=dnd/wn/20040225a",
+      "label": "Valamaradace",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-valamaradace",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-valamaradace.mdx",
+      "sha": "2ce4263524ef60769ba42527c10290e93f665182322d48ca385a1d96dff99708"
+    },
+    {
+      "id": "WN-028",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040310a",
+      "source": "/default.asp?x=dnd/wn/20040310a",
+      "label": "Voaraghamanthar",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-voaraghamanthar",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-voaraghamanthar.mdx",
+      "sha": "5362324d704d397eab086ad948b6f0e58d10bebb0e83f193c54712018b2ea2c9"
+    },
+    {
+      "id": "WN-029",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040421a",
+      "source": "/default.asp?x=dnd/wn/20040421a",
+      "label": "Zundaerazylym",
+      "target": "/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym",
+      "file": "src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx",
+      "sha": "2d7521c2910d94a142410f2d1753befaf903936e0317f2a583c433028c2ecf35"
+    }
+  ]
+}

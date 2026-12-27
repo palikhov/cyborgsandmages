@@ -1,0 +1,39 @@
+{
+  "id": "WN-004",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Claugiyliamatar Old Gnawbone.html",
+      "title": "Wyrms of the North: Claugiyliamatar, \"Old Gnawbone\"",
+      "printId": "dnd/wn/20020227a",
+      "listedId": "fr/fx20020227wn",
+      "encoding": "utf-8",
+      "sha256": "1c56707b73193d89f96c8f922c5d985729c32137671b8c0a796be1d35f671e76",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_233_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/8eb6122d7afea1e34bb3615b2419113eab71ab8c10e92c44efb1b3ba0ca7f152.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101200324id_/http://archive.wizards.com/dnd/images/dragon_233_med.jpg",
+      "sha256": "8eb6122d7afea1e34bb3615b2419113eab71ab8c10e92c44efb1b3ba0ca7f152",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

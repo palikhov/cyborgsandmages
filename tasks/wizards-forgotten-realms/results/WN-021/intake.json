@@ -1,0 +1,421 @@
+{
+  "id": "WN-021",
+  "slug": "wyrms-of-the-north-olothontor",
+  "hashes": {
+    "draft": "bff790ed9777ce2cc4dacb490e1334d4ca03907daa14a7b224a3278ade90680c",
+    "snapshot": "c52e0cae0771c2967507c8f4189836b28ea308e3182c785b9381554f590e09c0",
+    "glossary": "002d1d299302de7ca4b18516c8c21e17b6fc4056858bac25a492217be5b60d7c"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Olothontor, \"The Minstrel Wyrm\"",
+      "proposed": "Змии Севера. Олоторнтор, Змий-Менестрель",
+      "current": [
+        "Змии Севера. Олоторнтор, Змий-Менестрель"
+      ]
+    },
+    {
+      "name": "Olothontor, “The Minstrel Wyrm”",
+      "proposed": "Олоторнтор, Змий-Менестрель",
+      "current": [
+        "Олоторнтор, Змий-Менестрель"
+      ]
+    },
+    {
+      "name": "Olothontor",
+      "proposed": "Олоторнтор",
+      "current": [
+        "Олоторнтор"
+      ]
+    },
+    {
+      "name": "The Minstrel Wyrm",
+      "proposed": "Змий-Менестрель",
+      "current": [
+        "Змий-Менестрель"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #251",
+      "proposed": "журнал Dragon № 251",
+      "current": [
+        "журнал Dragon № 251"
+      ]
+    },
+    {
+      "name": "Olothontor the Old",
+      "proposed": "Олоторнтор Старый",
+      "current": [
+        "Олоторнтор Старый"
+      ]
+    },
+    {
+      "name": "the Old",
+      "proposed": "Старый",
+      "current": [
+        "Старый"
+      ]
+    },
+    {
+      "name": "Oh, Come, Let Me Sing",
+      "proposed": "«О, дайте мне спеть»",
+      "current": [
+        "«О, дайте мне спеть»"
+      ]
+    },
+    {
+      "name": "drinking ballad",
+      "proposed": "застольная баллада",
+      "current": [
+        "застольная баллада"
+      ]
+    },
+    {
+      "name": "the Wyrm of Minstrelry",
+      "proposed": "Змий Песенного Искусства",
+      "current": [
+        "Змий Песенного Искусства"
+      ]
+    },
+    {
+      "name": "lady bard",
+      "proposed": "женщина-бард",
+      "current": [
+        "женщина-бард"
+      ]
+    },
+    {
+      "name": "defensive dome",
+      "proposed": "защитный купол",
+      "current": [
+        "защитный купол"
+      ]
+    },
+    {
+      "name": "lightning bolt",
+      "proposed": "молния",
+      "current": [
+        "молния"
+      ]
+    },
+    {
+      "name": "Oebryn Evergar",
+      "proposed": "Эбрин Эвергар",
+      "current": [
+        "Эбрин Эвергар"
+      ]
+    },
+    {
+      "name": "Evergar",
+      "proposed": "Эвергар",
+      "current": [
+        "Эвергар"
+      ]
+    },
+    {
+      "name": "camel",
+      "proposed": "верблюд",
+      "current": [
+        "верблюд"
+      ]
+    },
+    {
+      "name": "Glaerikim's Band",
+      "proposed": "«Отряд Глейрикима»",
+      "current": [
+        "«Отряд Глейрикима»"
+      ]
+    },
+    {
+      "name": "Glaerikim",
+      "proposed": "Глейриким",
+      "current": [
+        "Глейриким"
+      ]
+    },
+    {
+      "name": "ballista-bolt",
+      "proposed": "баллистная стрела",
+      "current": [
+        "баллистная стрела"
+      ]
+    },
+    {
+      "name": "Duthchanna of Athkatla",
+      "proposed": "Датчанна из Аткатлы",
+      "current": [
+        "Датчанна из Аткатлы"
+      ]
+    },
+    {
+      "name": "Duthchanna",
+      "proposed": "Датчанна",
+      "current": [
+        "Датчанна"
+      ]
+    },
+    {
+      "name": "Harper bard",
+      "proposed": "бард из Арфистов",
+      "current": [
+        "бард из Арфистов"
+      ]
+    },
+    {
+      "name": "Schalalla Irdree",
+      "proposed": "Шалалла Ирдри",
+      "current": [
+        "Шалалла Ирдри"
+      ]
+    },
+    {
+      "name": "Schalalla",
+      "proposed": "Шалалла",
+      "current": [
+        "Шалалла"
+      ]
+    },
+    {
+      "name": "Olothontor's Lair",
+      "proposed": "Логово Олоторнтора",
+      "current": [
+        "Логово Олоторнтора"
+      ]
+    },
+    {
+      "name": "Mount Araddyn",
+      "proposed": "гора Араддин",
+      "current": [
+        "гора Араддин"
+      ]
+    },
+    {
+      "name": "Coast Road",
+      "proposed": "Береговая дорога",
+      "current": [
+        "Прибрежная дорога"
+      ]
+    },
+    {
+      "name": "Endrigul",
+      "proposed": "Эндригул",
+      "current": [
+        "Эндригул"
+      ]
+    },
+    {
+      "name": "Roevryn Taluth",
+      "proposed": "Роеврин Талут",
+      "current": [
+        "Роеврин Талут"
+      ]
+    },
+    {
+      "name": "Taluth",
+      "proposed": "Талут",
+      "current": [
+        "Талут"
+      ]
+    },
+    {
+      "name": "Gnome King",
+      "proposed": "король гномов",
+      "current": [
+        "король гномов"
+      ]
+    },
+    {
+      "name": "Karlus \"Goldgoblet\" Dlinshoulder",
+      "proposed": "Карлус Длиншолдер по прозвищу Золотой Кубок",
+      "current": [
+        "Карлус Длиншолдер по прозвищу Золотой Кубок"
+      ]
+    },
+    {
+      "name": "Karlus",
+      "proposed": "Карлус",
+      "current": [
+        "Карлус"
+      ]
+    },
+    {
+      "name": "Goldgoblet",
+      "proposed": "Золотой Кубок",
+      "current": [
+        "Золотой Кубок"
+      ]
+    },
+    {
+      "name": "Dlinshoulder",
+      "proposed": "Длиншолдер",
+      "current": [
+        "Длиншолдер"
+      ]
+    },
+    {
+      "name": "pebble wind",
+      "proposed": "галечный вихрь",
+      "current": [
+        "галечный вихрь"
+      ]
+    },
+    {
+      "name": "magic musical instruments",
+      "proposed": "волшебные музыкальные инструменты",
+      "current": [
+        "волшебные музыкальные инструменты"
+      ]
+    },
+    {
+      "name": "warrior woman",
+      "proposed": "воительница",
+      "current": [
+        "воительница"
+      ]
+    },
+    {
+      "name": "companion creatures",
+      "proposed": "существа-спутники",
+      "current": [
+        "существа-спутники"
+      ]
+    },
+    {
+      "name": "Olothontor's Domain",
+      "proposed": "Владения Олоторнтора",
+      "current": [
+        "Владения Олоторнтора"
+      ]
+    },
+    {
+      "name": "The Deeds of Olothontor",
+      "proposed": "Деяния Олоторнтора",
+      "current": [
+        "Деяния Олоторнтора"
+      ]
+    },
+    {
+      "name": "music boxes",
+      "proposed": "музыкальная шкатулка",
+      "current": [
+        "музыкальная шкатулка"
+      ]
+    },
+    {
+      "name": "Ingeireirautha",
+      "proposed": "Ингейрейраута",
+      "current": [
+        "Ингейрейраута"
+      ]
+    },
+    {
+      "name": "Olothontor the Dreamer",
+      "proposed": "Олоторнтор Мечтатель",
+      "current": [
+        "Олоторнтор Мечтатель"
+      ]
+    },
+    {
+      "name": "the Dreamer",
+      "proposed": "Мечтатель",
+      "current": [
+        "Мечтатель"
+      ]
+    },
+    {
+      "name": "very old blue dragon",
+      "proposed": "очень старый синий дракон",
+      "current": [
+        "очень старый синий дракон"
+      ]
+    },
+    {
+      "name": "Perform (sing)",
+      "proposed": "Выступление (пение)",
+      "current": [
+        "Выступление (пение)"
+      ]
+    },
+    {
+      "name": "unattended",
+      "proposed": "оставленный без присмотра",
+      "current": [
+        "оставленный без присмотра"
+      ]
+    },
+    {
+      "name": "normal light",
+      "proposed": "обычное освещение",
+      "current": [
+        "обычное освещение"
+      ]
+    },
+    {
+      "name": "ghostharp",
+      "proposed": "призрачная арфа",
+      "current": [
+        "призрачная арфа"
+      ]
+    },
+    {
+      "name": "amplify",
+      "proposed": "усиление звука",
+      "current": [
+        "усиление звука"
+      ]
+    },
+    {
+      "name": "Olothontor's Magic",
+      "proposed": "Магия Олоторнтора",
+      "current": [
+        "Магия Олоторнтора"
+      ]
+    },
+    {
+      "name": "hung spells",
+      "proposed": "«подвешенные» заклинания",
+      "current": [
+        "«подвешенные» заклинания"
+      ]
+    },
+    {
+      "name": "Air",
+      "proposed": "воздух",
+      "current": [
+        "воздух",
+        "Воздух"
+      ]
+    },
+    {
+      "name": "checked",
+      "proposed": "остановленный",
+      "current": [
+        "остановленный"
+      ]
+    },
+    {
+      "name": "Olothontor's Fate",
+      "proposed": "Судьба Олоторнтора",
+      "current": [
+        "Судьба Олоторнтора"
+      ]
+    },
+    {
+      "name": "talking lion",
+      "proposed": "говорящий лев",
+      "current": [
+        "говорящий лев"
+      ]
+    },
+    {
+      "name": "Steven Domkowski",
+      "proposed": "Стивен Домковски",
+      "current": [
+        "Стивен Домковски"
+      ]
+    }
+  ]
+}

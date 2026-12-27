@@ -1,0 +1,94 @@
+{
+  "original": {
+    "diag": [],
+    "sha": "dcedaafc0eaf377eb3107d59223a0f4df2fd0df11883e47d0d53fadd4655210f",
+    "links": [
+      "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020807z",
+      "#об-авторе",
+      "https://web.archive.org/web/20161101074822/http://archive.wizards.com/default.asp?x=dnd/rp/20020717a",
+      "#блуждающий-портал",
+      "#портал-для-побега-пиратки",
+      "#портал-воссоединения-эльфов",
+      "#авернаск-угрюмый-портал"
+    ],
+    "check": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "images": 5
+    },
+    "assets": {
+      "public/images/portal-master-portals-1.jpg": [
+        206,
+        210,
+        "3fa1bc7f2139738d1b3b8e946a564244b2c21d88861345c64d7f09c369e7d568"
+      ],
+      "public/images/portal-master-portals-2.jpg": [
+        500,
+        324,
+        "9a15e1726798417db80dd1823482adbfce133667c212bacaf7f372cf3208fd5d"
+      ],
+      "public/images/portal-master-portals-3.jpg": [
+        368,
+        347,
+        "96d3b95dce055adfbef0ba938fcf4a62841224884f833ef681d4729a9f82de16"
+      ],
+      "public/images/portal-master-portals-4.jpg": [
+        277,
+        452,
+        "60651f6e8336b9e298aca07fa80656e36deb097b88bf2102695bb463efa7b4e9"
+      ],
+      "public/images/portal-master-portals-5.jpg": [
+        500,
+        342,
+        "c78784005ff290d2a123e10fd0a75d0a993ed88eba65b512cc63d53964108c64"
+      ]
+    }
+  },
+  "replaced": {
+    "diag": [],
+    "sha": "abb180e2dfbea4cb4bae6301f5ff2bfa3e0b6bde282bb1efc1aa1589bf31d38c",
+    "links": [
+      "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/pg20020807z",
+      "#об-авторе",
+      "/posts/forgotten-realms/realms-personalities-jhaurmael-riversedge",
+      "#блуждающий-портал",
+      "#портал-для-побега-пиратки",
+      "#портал-воссоединения-эльфов",
+      "#авернаск-угрюмый-портал"
+    ],
+    "check": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "images": 5
+    },
+    "assets": {
+      "public/images/portal-master-portals-1.jpg": [
+        206,
+        210,
+        "3fa1bc7f2139738d1b3b8e946a564244b2c21d88861345c64d7f09c369e7d568"
+      ],
+      "public/images/portal-master-portals-2.jpg": [
+        500,
+        324,
+        "9a15e1726798417db80dd1823482adbfce133667c212bacaf7f372cf3208fd5d"
+      ],
+      "public/images/portal-master-portals-3.jpg": [
+        368,
+        347,
+        "96d3b95dce055adfbef0ba938fcf4a62841224884f833ef681d4729a9f82de16"
+      ],
+      "public/images/portal-master-portals-4.jpg": [
+        277,
+        452,
+        "60651f6e8336b9e298aca07fa80656e36deb097b88bf2102695bb463efa7b4e9"
+      ],
+      "public/images/portal-master-portals-5.jpg": [
+        500,
+        342,
+        "c78784005ff290d2a123e10fd0a75d0a993ed88eba65b512cc63d53964108c64"
+      ]
+    }
+  }
+}

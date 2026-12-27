@@ -1,0 +1,26 @@
+{
+  "id": "RP-014",
+  "digest": "725353ec7c89eccb53fa80c52712661eea52aca84148e25137cc20dd909cdd20",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/realms-personalities-selinah-varhast.mdx",
+    "changedFiles": [
+      "src/content/posts/forgotten-realms/portals-in-time.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [
+      "src/content/posts/forgotten-realms/portals-in-time.mdx"
+    ],
+    "addedExternalUrls": 1,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realms-personalities-selinah-varhast",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

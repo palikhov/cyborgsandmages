@@ -63,9 +63,32 @@
 
 - `src/content/posts/translations/angrygm-monster-building-202.mdx`
 
+## <http://archive.wizards.com/catalog/product.asp?88686>
+
+- `src/content/posts/forgotten-realms/realms-personalities-thordek-stonebreaker.mdx`
+
+## <http://archive.wizards.com/catalog/product.asp?TSR11550>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx`
+
+## <http://archive.wizards.com/catalog/product.asp?TSR11551>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx`
+
+## <http://archive.wizards.com/catalog/product.asp?TSR11552>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx`
+
 ## <http://archive.wizards.com/catalog/product.asp?WTC11964>
 
+- `src/content/posts/forgotten-realms/realms-personalities-thordek-stonebreaker.mdx`
 - `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-felgolos.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-hoondarrh.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-nurvureem.mdx`
 
 ## <http://archive.wizards.com/catalog/product.asp?wtc11832>
 
@@ -73,8 +96,11 @@
 
 ## <http://archive.wizards.com/catalog/product.asp?wtc11836>
 
+- `src/content/posts/forgotten-realms/realms-personalities-methrammar-aerasume.mdx`
 - `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 - `src/content/posts/forgotten-realms/the-winding-serpent.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx`
 
 ## <http://archive.wizards.com/catalog/product.asp?wtc11989>
 
@@ -92,9 +118,9 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-14-the-morgue.mdx`
 
-## <http://archive.wizards.com/default.asp?x=dnd/rl/20060727a>
+## <http://archive.wizards.com/default.asp?x=dnd/mm/20040328a>
 
-- `src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c>
 
@@ -158,6 +184,10 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-17-the-ice-prison.mdx`
 
+## <http://archive.wizards.com/default.asp?x=products/dndacc/178620000>
+
+- `src/content/posts/forgotten-realms/realmslore-safeholds-part-3.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=products/dndacc/179210000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx`
@@ -169,6 +199,10 @@
 ## <http://archive.wizards.com/default.asp?x=products/dndacc/881690000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
+
+## <http://archive.wizards.com/default.asp?x=products/dndacc/885987200>
+
+- `src/content/posts/forgotten-realms/realmslore-safeholds-part-3.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=products/dndacc/886610000>
 
@@ -262,6 +296,10 @@
 - `src/content/posts/forgotten-realms/undermountain-room-21-moving-day.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-22-cavern-part-1.mdx`
 
+## <http://archive.wizards.com/default.asp?x=products/fracc/176650000>
+
+- `src/content/posts/forgotten-realms/realms-personalities-nashyim-of-the-desolated-wood.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=products/fracc/177380000>
 
 - `src/content/posts/forgotten-realms/undermountain-room-11-a-cold-welcome.mdx`
@@ -311,9 +349,18 @@
 
 - `src/content/posts/forgotten-realms/portals-in-ruins.mdx`
 
+## <http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a>
+
+- `src/content/posts/forgotten-realms/realms-personalities-ashemmi.mdx`
+- `src/content/posts/forgotten-realms/realms-personalities-malark.mdx`
+
 ## <http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip>
 
 - `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
+
+## <http://archive.wizards.com/dnd/main.asp?x=dnd/psi/welcome,3>
+
+- `src/content/posts/forgotten-realms/realms-personalities-selinah-varhast.mdx`
 
 ## <http://archive.wizards.com/dnd/main.asp?x=fr/welcome,3>
 
@@ -325,6 +372,8 @@
 
 ## <http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp>
 
+- `src/content/posts/forgotten-realms/realms-personalities-ashemmi.mdx`
+- `src/content/posts/forgotten-realms/realms-personalities-malark.mdx`
 - `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 
 ## <http://archive.wizards.com/leaving.asp?url=http://www.adobe.com/products/acrobat/&origin=dnd_ru_20050309b>
@@ -2338,6 +2387,12 @@
 
 - `src/content/posts/translations/tribality-monk-class-part-six.mdx`
 
+## <http://www.absinthe-literary-review.com>
+
+- `src/content/posts/forgotten-realms/realms-personalities-akordia-pharn.mdx`
+- `src/content/posts/forgotten-realms/realms-personalities-teliene-coloara.mdx`
+- `src/content/posts/forgotten-realms/realms-personalities-thordek-stonebreaker.mdx`
+
 ## <http://www.acaeum.com/ddindexes/rulebooks.html>
 
 - `src/content/posts/translations/alexandrian-nomenclature-dnd-editions.mdx`
@@ -2734,6 +2789,10 @@
 ## <http://www.anarchydice.com/2016/01/26/5e-character-archetypes-woe-bearer-rogue>
 
 - `src/content/posts/translations/tribality-rogue-class-part-six.mdx`
+
+## <http://www.andycollins.net>
+
+- `src/content/posts/forgotten-realms/realms-personalities-methrammar-aerasume.mdx`
 
 ## <http://www.atlas-games.com/arm5>
 
@@ -4259,6 +4318,16 @@
 
 - `src/content/posts/translations/enrich-your-campaign-with-kingdom-events.mdx`
 
+## <http://www.seankreynolds.com>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-by-dragons-ruled-and-divided.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-eldenser.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-felgolos.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-miirym.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-mornauguth.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-nurvureem.mdx`
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-nymmurh.mdx`
+
 ## <http://www.shamusyoung.com/twentysidedtale?p=1010>
 
 - `src/content/posts/translations/alexandrian-running-combat.mdx`
@@ -4286,6 +4355,12 @@
 ## <http://www.statisticslectures.com/topics/multiplicationrule>
 
 - `src/content/posts/translations/delta-spells-through-the-ages-contact-other-plane.mdx`
+
+## <http://www.strangehorizons.com>
+
+- `src/content/posts/forgotten-realms/realms-personalities-akordia-pharn.mdx`
+- `src/content/posts/forgotten-realms/realms-personalities-teliene-coloara.mdx`
+- `src/content/posts/forgotten-realms/realms-personalities-thordek-stonebreaker.mdx`
 
 ## <http://www.superdan.net/software/gridmapper>
 
@@ -4384,6 +4459,22 @@
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
 
+## <http://www.wizards.com/catalog/product.asp?88169>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-daurgothoth.mdx`
+
+## <http://www.wizards.com/catalog/product.asp?88268>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr.mdx`
+
+## <http://www.wizards.com/catalog/product.asp?wtc11832>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-balagos.mdx`
+
+## <http://www.wizards.com/catalog/product.asp?wtc11836>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-daurgothoth.mdx`
+
 ## <http://www.wizards.com/d20>
 
 - `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
@@ -4415,6 +4506,10 @@
 ## <http://www.wizards.com/dnd/TOC.aspx?x=dnd/4new/drtoc/429>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-4-wyvern-tor.mdx`
+
+## <http://www.wizards.com/dnd/article.asp?x=dnd/we/we20010330a>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-daurgothoth.mdx`
 
 ## <http://www.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip>
 
@@ -14514,22 +14609,6 @@
 
 - `src/content/posts/translations/alexandrian-how-to-use-melan-diagram.mdx`
 
-## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b>
-
-- `src/content/posts/forgotten-realms/portals-in-time.mdx`
-
-## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b>
-
-- `src/content/posts/forgotten-realms/portals-in-time.mdx`
-
-## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp>
-
-- `src/content/posts/forgotten-realms/portals-in-time.mdx`
-
-## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp>
-
-- `src/content/posts/forgotten-realms/portals-in-time.mdx`
-
 ## <https://web.archive.org/web/20160511175527/http://dndadventurersleague.org/rage-of-demons-pregens>
 
 - `src/content/posts/translations/ludus-ludorum-big-three-ability-scores.mdx`
@@ -14537,10 +14616,6 @@
 ## <https://web.archive.org/web/20160514151126/http://dndadventurersleague.org/elemental-evil-pregens>
 
 - `src/content/posts/translations/ludus-ludorum-big-three-ability-scores.mdx`
-
-## <https://web.archive.org/web/20161101074822/http://archive.wizards.com/default.asp?x=dnd/rp/20020717a>
-
-- `src/content/posts/forgotten-realms/portal-master-portals.mdx`
 
 ## <https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c>
 
@@ -18110,6 +18185,10 @@
 ## <https://www.scribd.com/document/464641849/Homebrew-Rules>
 
 - `src/content/posts/translations/e5e-alternative-class-features.mdx`
+
+## <https://www.seankreynolds.com>
+
+- `src/content/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss.mdx`
 
 ## <https://www.skullsplitterdice.com/blogs/andrars-rumblings/ultimate-necromancers-guide>
 

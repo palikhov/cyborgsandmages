@@ -1,0 +1,507 @@
+{
+  "id": "RL-087",
+  "slug": "realmslore-state-visits-to-cormyr-part-2",
+  "hashes": {
+    "draft": "1f6aa9c9bfb66e73bf9d6cdc38e9c08ed1c8ef8b8e4836a2aea88cc097f2ad4f",
+    "snapshot": "fe257e6b9a230f5e7430d62e5dfab613ede34aca9520165d1b035a24228f120d",
+    "glossary": "37c5b872b27aaebda874ffb7c256f0eeff637500e93ada02ec7544067abcf240"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: State Visits to Cormyr (Part 2)",
+      "proposed": "Предания Королевств. Государственные визиты в Кормир, часть 2",
+      "current": [
+        "Предания Королевств. Государственные визиты в Кормир, часть 2"
+      ]
+    },
+    {
+      "name": "State Visits to Cormyr (Part 2)",
+      "proposed": "Государственные визиты в Кормир, часть 2",
+      "current": [
+        "Государственные визиты в Кормир, часть 2"
+      ]
+    },
+    {
+      "name": "King of all Cormyr",
+      "proposed": "король всего Кормира",
+      "current": [
+        "король всего Кормира"
+      ]
+    },
+    {
+      "name": "Slaver",
+      "proposed": "«Рабовладелица»",
+      "current": [
+        "«Рабовладелица»"
+      ]
+    },
+    {
+      "name": "Barbarian",
+      "proposed": "«Варвар»",
+      "current": [
+        "варвар",
+        "«Варвар»"
+      ]
+    },
+    {
+      "name": "2. Proclamation",
+      "proposed": "2. Объявление о визите",
+      "current": [
+        "2. Объявление о визите"
+      ]
+    },
+    {
+      "name": "Proclamation",
+      "proposed": "объявление о визите",
+      "current": [
+        "объявление о визите"
+      ]
+    },
+    {
+      "name": "Master of the Rolls",
+      "proposed": "хранитель свитков",
+      "current": [
+        "хранитель свитков"
+      ]
+    },
+    {
+      "name": "reports of performance",
+      "proposed": "донесения об исполнении",
+      "current": [
+        "донесения об исполнении"
+      ]
+    },
+    {
+      "name": "public proclamations",
+      "proposed": "объявления для всеобщего сведения",
+      "current": [
+        "объявления для всеобщего сведения"
+      ]
+    },
+    {
+      "name": "utter",
+      "proposed": "«оглашать»",
+      "current": [
+        "«оглашать»"
+      ]
+    },
+    {
+      "name": "deputations",
+      "proposed": "депутации",
+      "current": [
+        "депутации"
+      ]
+    },
+    {
+      "name": "malcontents",
+      "proposed": "недовольные",
+      "current": [
+        "недовольные"
+      ]
+    },
+    {
+      "name": "former countrymen",
+      "proposed": "бывшие соотечественники",
+      "current": [
+        "бывшие соотечественники"
+      ]
+    },
+    {
+      "name": "trade envoys",
+      "proposed": "торговые посланники",
+      "current": [
+        "торговые посланники"
+      ]
+    },
+    {
+      "name": "Posting",
+      "proposed": "вывешивание объявлений",
+      "current": [
+        "вывешивание объявлений"
+      ]
+    },
+    {
+      "name": "local court officers",
+      "proposed": "местные придворные чины",
+      "current": [
+        "местные придворные чины"
+      ]
+    },
+    {
+      "name": "court officers",
+      "proposed": "придворные чины",
+      "current": [
+        "придворные чины"
+      ]
+    },
+    {
+      "name": "utterance",
+      "proposed": "оглашение",
+      "current": [
+        "оглашение"
+      ]
+    },
+    {
+      "name": "3. Arrival",
+      "proposed": "3. Прибытие",
+      "current": [
+        "3. Прибытие"
+      ]
+    },
+    {
+      "name": "Arrival",
+      "proposed": "прибытие",
+      "current": [
+        "прибытие"
+      ]
+    },
+    {
+      "name": "fanfares",
+      "proposed": "фанфары",
+      "current": [
+        "фанфары"
+      ]
+    },
+    {
+      "name": "speeches of welcome",
+      "proposed": "приветственные речи",
+      "current": [
+        "приветственные речи"
+      ]
+    },
+    {
+      "name": "parade",
+      "proposed": "парад",
+      "current": [
+        "парад"
+      ]
+    },
+    {
+      "name": "escorted procession",
+      "proposed": "шествие в сопровождении эскорта",
+      "current": [
+        "шествие в сопровождении эскорта"
+      ]
+    },
+    {
+      "name": "royal residence",
+      "proposed": "королевская резиденция",
+      "current": [
+        "королевская резиденция"
+      ]
+    },
+    {
+      "name": "citadel",
+      "proposed": "цитадель",
+      "current": [
+        "Цитадель",
+        "цитадель"
+      ]
+    },
+    {
+      "name": "naval base at Marsember",
+      "proposed": "военно-морская база в Марсембере",
+      "current": [
+        "военно-морская база в Марсембере"
+      ]
+    },
+    {
+      "name": "Master of the Horse",
+      "proposed": "шталмейстер",
+      "current": [
+        "шталмейстер"
+      ]
+    },
+    {
+      "name": "covered coaches",
+      "proposed": "крытые кареты",
+      "current": [
+        "крытые кареты"
+      ]
+    },
+    {
+      "name": "open coaches",
+      "proposed": "открытые кареты",
+      "current": [
+        "открытые кареты"
+      ]
+    },
+    {
+      "name": "closed coaches",
+      "proposed": "закрытые кареты",
+      "current": [
+        "закрытые кареты"
+      ]
+    },
+    {
+      "name": "Court War Wizard",
+      "proposed": "придворный Боевой маг",
+      "current": [
+        "придворный Боевой маг"
+      ]
+    },
+    {
+      "name": "protective escort",
+      "proposed": "охранный эскорт",
+      "current": [
+        "охранный эскорт"
+      ]
+    },
+    {
+      "name": "shieldings",
+      "proposed": "защитные чары",
+      "current": [
+        "защитные чары"
+      ]
+    },
+    {
+      "name": "outland party",
+      "proposed": "иностранная делегация",
+      "current": [
+        "иностранная делегация"
+      ]
+    },
+    {
+      "name": "uniformed escort",
+      "proposed": "эскорт в форменном обмундировании",
+      "current": [
+        "эскорт в форме"
+      ]
+    },
+    {
+      "name": "4. Presentation to the Court",
+      "proposed": "4. Представление ко двору",
+      "current": [
+        "4. Представление ко двору"
+      ]
+    },
+    {
+      "name": "Presentation to the Court",
+      "proposed": "представление ко двору",
+      "current": [
+        "представление ко двору"
+      ]
+    },
+    {
+      "name": "Presentation",
+      "proposed": "представление",
+      "current": [
+        "представление"
+      ]
+    },
+    {
+      "name": "exchange of gifts",
+      "proposed": "обмен дарами",
+      "current": [
+        "обмен дарами"
+      ]
+    },
+    {
+      "name": "Royal Pages",
+      "proposed": "королевские пажи",
+      "current": [
+        "королевские пажи"
+      ]
+    },
+    {
+      "name": "Stewards",
+      "proposed": "дворецкие",
+      "current": [
+        "управляющий",
+        "дворецкие"
+      ]
+    },
+    {
+      "name": "Gentlemen Ushers",
+      "proposed": "церемониймейстеры",
+      "current": [
+        "церемониймейстеры"
+      ]
+    },
+    {
+      "name": "5. State Feast",
+      "proposed": "5. Государственный пир",
+      "current": [
+        "5. Государственный пир"
+      ]
+    },
+    {
+      "name": "State Feast",
+      "proposed": "государственный пир",
+      "current": [
+        "государственный пир"
+      ]
+    },
+    {
+      "name": "Servers",
+      "proposed": "подавальщики",
+      "current": [
+        "подавальщики"
+      ]
+    },
+    {
+      "name": "6. Protocol Meeting",
+      "proposed": "6. Протокольное совещание",
+      "current": [
+        "6. Протокольное совещание"
+      ]
+    },
+    {
+      "name": "Protocol Meeting",
+      "proposed": "протокольное совещание",
+      "current": [
+        "протокольное совещание"
+      ]
+    },
+    {
+      "name": "absolute concealment",
+      "proposed": "полная маскировка",
+      "current": [
+        "полная маскировка"
+      ]
+    },
+    {
+      "name": "protocol of extreme discretion",
+      "proposed": "правила особой осмотрительности",
+      "current": [
+        "правила особой осмотрительности"
+      ]
+    },
+    {
+      "name": "7. Royal Audience",
+      "proposed": "7. Королевская аудиенция",
+      "current": [
+        "7. Королевская аудиенция"
+      ]
+    },
+    {
+      "name": "Royal Audience",
+      "proposed": "королевская аудиенция",
+      "current": [
+        "королевская аудиенция"
+      ]
+    },
+    {
+      "name": "attendants",
+      "proposed": "сопровождающие",
+      "current": [
+        "сопровождающие"
+      ]
+    },
+    {
+      "name": "functionaries",
+      "proposed": "чиновники",
+      "current": [
+        "чиновники"
+      ]
+    },
+    {
+      "name": "Master of Rolls",
+      "proposed": "хранитель свитков",
+      "current": [
+        "хранитель свитков"
+      ]
+    },
+    {
+      "name": "8. Reception",
+      "proposed": "8. Приём",
+      "current": [
+        "8. Приём"
+      ]
+    },
+    {
+      "name": "Reception",
+      "proposed": "приём",
+      "current": [
+        "приём"
+      ]
+    },
+    {
+      "name": "regalia",
+      "proposed": "регалии",
+      "current": [
+        "регалии"
+      ]
+    },
+    {
+      "name": "archivist",
+      "proposed": "архивариус",
+      "current": [
+        "архивариус"
+      ]
+    },
+    {
+      "name": "Scribes Royal",
+      "proposed": "королевские писцы",
+      "current": [
+        "королевские писцы"
+      ]
+    },
+    {
+      "name": "The Long Road Home",
+      "proposed": "«Долгая дорога домой»",
+      "current": [
+        "«Долгая дорога домой»"
+      ]
+    },
+    {
+      "name": "The Best of the Realms Book II: The Stories of Ed Greenwood",
+      "proposed": "«Лучшее из Королевств II. Рассказы Эда Гринвуда»",
+      "current": [
+        "«Лучшее из Королевств II. Рассказы Эда Гринвуда»"
+      ]
+    },
+    {
+      "name": "Royal Palace",
+      "proposed": "Королевский дворец",
+      "current": [
+        "Королевский дворец"
+      ]
+    },
+    {
+      "name": "Lake Azoun",
+      "proposed": "«озеро Азуна»",
+      "current": [
+        "«озеро Азуна»"
+      ]
+    },
+    {
+      "name": "the Court",
+      "proposed": "Двор",
+      "current": [
+        "Двор"
+      ]
+    },
+    {
+      "name": "\"the Court\"",
+      "proposed": "«двор»",
+      "current": [
+        "«двор»"
+      ]
+    },
+    {
+      "name": "spying",
+      "proposed": "«шпионаж»",
+      "current": [
+        "«шпионаж»"
+      ]
+    },
+    {
+      "name": "full concealment",
+      "proposed": "полная маскировка",
+      "current": [
+        "полная маскировка"
+      ]
+    },
+    {
+      "name": "disguised watchers",
+      "proposed": "переодетые наблюдатели",
+      "current": [
+        "переодетые наблюдатели"
+      ]
+    }
+  ]
+}

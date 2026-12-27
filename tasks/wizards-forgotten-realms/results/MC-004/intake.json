@@ -1,0 +1,961 @@
+{
+  "id": "MC-004",
+  "slug": "mintipers-chapbook-part-4-crypt-of-the-black-hand",
+  "hashes": {
+    "draft": "8abdf4b5ceb84ca60311ec14a7c3d787b997a3bcba94cc2f5decb492832d0023",
+    "snapshot": "21f2f84300ed6d69b6fc9775a2a9badbc49db5cdb92d30c65806a16444822269",
+    "glossary": "cfe71be79b5df4d6c6fdd218fe658b5a574b79beef1f7994c5823d3696b1645d"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Mintiper's Chapbook - Part 4: Crypt of the Black Hand",
+      "proposed": "Записки Минтипера. Часть 4. Склеп Чёрной Длани",
+      "current": [
+        "Записки Минтипера. Часть 4. Склеп Чёрной Длани"
+      ]
+    },
+    {
+      "name": "Part 4: Crypt of the Black Hand",
+      "proposed": "Часть 4. Склеп Чёрной Длани",
+      "current": [
+        "Часть 4. Склеп Чёрной Длани"
+      ]
+    },
+    {
+      "name": "Crypt of the Black Hand",
+      "proposed": "Склеп Чёрной Длани",
+      "current": [
+        "Склеп Чёрной Длани"
+      ]
+    },
+    {
+      "name": "the Black Hand",
+      "proposed": "Чёрная Длань",
+      "current": [
+        "Чёрная Длань"
+      ]
+    },
+    {
+      "name": "catacombs",
+      "proposed": "катакомбы",
+      "current": [
+        "катакомбы"
+      ]
+    },
+    {
+      "name": "ghoul pack",
+      "proposed": "стая упырей",
+      "current": [
+        "стая упырей"
+      ]
+    },
+    {
+      "name": "flesh-eaters",
+      "proposed": "пожиратели плоти",
+      "current": [
+        "пожиратели плоти"
+      ]
+    },
+    {
+      "name": "safehold",
+      "proposed": "убежище",
+      "current": [
+        "тайное убежище",
+        "убежище"
+      ]
+    },
+    {
+      "name": "glabrezu",
+      "proposed": "глабрезу",
+      "current": [
+        "глабрезу"
+      ]
+    },
+    {
+      "name": "cistern",
+      "proposed": "цистерна",
+      "current": [
+        "цистерна"
+      ]
+    },
+    {
+      "name": "Lady Luck",
+      "proposed": "Госпожа Удача",
+      "current": [
+        "Госпожа Удача"
+      ]
+    },
+    {
+      "name": "Black Lord",
+      "proposed": "Чёрный Властелин",
+      "current": [
+        "Чёрный Властелин"
+      ]
+    },
+    {
+      "name": "pool",
+      "proposed": "бассейн",
+      "current": [
+        "пруд",
+        "бассейн"
+      ]
+    },
+    {
+      "name": "sarcophagi",
+      "proposed": "саркофаги",
+      "current": [
+        "саркофаги"
+      ]
+    },
+    {
+      "name": "Lord of Darkness",
+      "proposed": "Властелин Тьмы",
+      "current": [
+        "Властелин Тьмы"
+      ]
+    },
+    {
+      "name": "Ederan Nharimlur",
+      "proposed": "Эдеран Нхаримлур",
+      "current": [
+        "Эдеран Нхаримлур"
+      ]
+    },
+    {
+      "name": "Ederan",
+      "proposed": "Эдеран",
+      "current": [
+        "Эдеран"
+      ]
+    },
+    {
+      "name": "Nharimlur",
+      "proposed": "Нхаримлур",
+      "current": [
+        "Нхаримлур"
+      ]
+    },
+    {
+      "name": "igneous plug",
+      "proposed": "вулканический останец",
+      "current": [
+        "вулканический останец"
+      ]
+    },
+    {
+      "name": "Ascal’s Horn",
+      "proposed": "Рог Аскала",
+      "current": [
+        "Рог Аскала"
+      ]
+    },
+    {
+      "name": "Ascal",
+      "proposed": "Аскал",
+      "current": [
+        "Аскал"
+      ]
+    },
+    {
+      "name": "narrative epic",
+      "proposed": "эпическая поэма",
+      "current": [
+        "эпическая поэма"
+      ]
+    },
+    {
+      "name": "Hellstorm",
+      "proposed": "«Адская буря»",
+      "current": [
+        "«Адская буря»"
+      ]
+    },
+    {
+      "name": "ghoul-hold",
+      "proposed": "твердыня упырей",
+      "current": [
+        "твердыня упырей"
+      ]
+    },
+    {
+      "name": "raid",
+      "proposed": "набег",
+      "current": [
+        "облава",
+        "набег"
+      ]
+    },
+    {
+      "name": "Journal of Ilygaard Stormhawk, Druid of the Tall Trees Circle",
+      "proposed": "«Дневник Ильгаарда Штормового Ястреба, друида Круга Высоких Деревьев»",
+      "current": [
+        "«Дневник Ильгаарда Штормового Ястреба, друида Круга Высоких Деревьев»"
+      ]
+    },
+    {
+      "name": "Ilygaard Stormhawk",
+      "proposed": "Ильгаард Штормовой Ястреб",
+      "current": [
+        "Ильгаард Штормовой Ястреб"
+      ]
+    },
+    {
+      "name": "Ilygaard",
+      "proposed": "Ильгаард",
+      "current": [
+        "Ильгаард"
+      ]
+    },
+    {
+      "name": "Stormhawk",
+      "proposed": "Штормовой Ястреб",
+      "current": [
+        "Штормовой Ястреб"
+      ]
+    },
+    {
+      "name": "Tall Trees Circle",
+      "proposed": "Круг Высоких Деревьев",
+      "current": [
+        "Круг Высоких Деревьев"
+      ]
+    },
+    {
+      "name": "Noura",
+      "proposed": "Нура",
+      "current": [
+        "Нура"
+      ]
+    },
+    {
+      "name": "Brotherhood of the Black Hand",
+      "proposed": "Братство Чёрной Длани",
+      "current": [
+        "Братство Чёрной Длани"
+      ]
+    },
+    {
+      "name": "the Brotherhood",
+      "proposed": "Братство",
+      "current": [
+        "Братство"
+      ]
+    },
+    {
+      "name": "Year of the Cowl",
+      "proposed": "Год Капюшона",
+      "current": [
+        "Год Капюшона"
+      ]
+    },
+    {
+      "name": "High Palace of Silverymoon",
+      "proposed": "Высокий дворец Сильверимуна",
+      "current": [
+        "Высокий дворец Сильверимуна"
+      ]
+    },
+    {
+      "name": "High Mage Ederan",
+      "proposed": "верховный маг Эдеран",
+      "current": [
+        "верховный маг Эдеран"
+      ]
+    },
+    {
+      "name": "staff of Silverymoon",
+      "proposed": "посох Сильверимуна",
+      "current": [
+        "посох Сильверимуна"
+      ]
+    },
+    {
+      "name": "chain mail glove of Taarnahm the Vigilant",
+      "proposed": "кольчужная перчатка Таарнама Бдительного",
+      "current": [
+        "кольчужная перчатка Таарнама Бдительного"
+      ]
+    },
+    {
+      "name": "Taarnahm the Vigilant",
+      "proposed": "Таарнам Бдительный",
+      "current": [
+        "Таарнам Бдительный"
+      ]
+    },
+    {
+      "name": "Taarnahm",
+      "proposed": "Таарнам",
+      "current": [
+        "Таарнам"
+      ]
+    },
+    {
+      "name": "the Vigilant",
+      "proposed": "Бдительный",
+      "current": [
+        "Бдительный"
+      ]
+    },
+    {
+      "name": "Tasmia’s necklace",
+      "proposed": "ожерелье Тасмии",
+      "current": [
+        "ожерелье Тасмии"
+      ]
+    },
+    {
+      "name": "Tasmia",
+      "proposed": "Тасмия",
+      "current": [
+        "Тасмия"
+      ]
+    },
+    {
+      "name": "Brothers",
+      "proposed": "братья",
+      "current": [
+        "братья"
+      ]
+    },
+    {
+      "name": "Year of Thorns",
+      "proposed": "Год Шипов",
+      "current": [
+        "Год Шипов"
+      ]
+    },
+    {
+      "name": "places of power",
+      "proposed": "места силы",
+      "current": [
+        "«Места силы»",
+        "места силы"
+      ]
+    },
+    {
+      "name": "lesser assemblies",
+      "proposed": "малые залы собраний",
+      "current": [
+        "малые залы собраний",
+        "Малые залы собраний"
+      ]
+    },
+    {
+      "name": "Annals of the Helmstar Company",
+      "proposed": "«Летописи отряда Звёздного Шлема»",
+      "current": [
+        "«Летописи отряда Звёздного Шлема»"
+      ]
+    },
+    {
+      "name": "Helmstar Company",
+      "proposed": "отряд Звёздного Шлема",
+      "current": [
+        "отряд Звёздного Шлема"
+      ]
+    },
+    {
+      "name": "Helmstar",
+      "proposed": "Звёздный Шлем",
+      "current": [
+        "Звёздный Шлем"
+      ]
+    },
+    {
+      "name": "Dark Lord",
+      "proposed": "Тёмный Властелин",
+      "current": [
+        "Тёмный Властелин"
+      ]
+    },
+    {
+      "name": "the Crypt",
+      "proposed": "Склеп",
+      "current": [
+        "Склеп"
+      ]
+    },
+    {
+      "name": "holy hand of Bane",
+      "proposed": "священная длань Бейна",
+      "current": [
+        "священная длань Бейна"
+      ]
+    },
+    {
+      "name": "Catseye",
+      "proposed": "Кошачий Глаз",
+      "current": [
+        "Кошачий Глаз"
+      ]
+    },
+    {
+      "name": "find familiar",
+      "proposed": "поиск фамильяра",
+      "current": [
+        "поиск фамильяра"
+      ]
+    },
+    {
+      "name": "Year of Portents Perilous",
+      "proposed": "Год Грозных Предзнаменований",
+      "current": [
+        "Год Грозных Предзнаменований"
+      ]
+    },
+    {
+      "name": "exit gate",
+      "proposed": "врата для выхода",
+      "current": [
+        "врата для выхода"
+      ]
+    },
+    {
+      "name": "Mistmaster",
+      "proposed": "Мастер Туманов",
+      "current": [
+        "Владыка Туманов"
+      ]
+    },
+    {
+      "name": "Citadel of Mists",
+      "proposed": "Цитадель Туманов",
+      "current": [
+        "Цитадель Туманов"
+      ]
+    },
+    {
+      "name": "Cryshana Fireglen",
+      "proposed": "Кришана Огненная Лощина",
+      "current": [
+        "Кришана Огненная Лощина"
+      ]
+    },
+    {
+      "name": "Cryshana",
+      "proposed": "Кришана",
+      "current": [
+        "Кришана"
+      ]
+    },
+    {
+      "name": "Fireglen",
+      "proposed": "Огненная Лощина",
+      "current": [
+        "Огненная Лощина"
+      ]
+    },
+    {
+      "name": "Spellviper",
+      "proposed": "Змей Чар",
+      "current": [
+        "Змей Чар"
+      ]
+    },
+    {
+      "name": "Gatekeeper’s Crystal",
+      "proposed": "Кристалл Привратника",
+      "current": [
+        "Кристалл Привратника"
+      ]
+    },
+    {
+      "name": "citadel-town",
+      "proposed": "город-крепость",
+      "current": [
+        "город-крепость"
+      ]
+    },
+    {
+      "name": "Turlang’s Calling",
+      "proposed": "Призыв Турланга",
+      "current": [
+        "Призыв Турланга"
+      ]
+    },
+    {
+      "name": "module",
+      "proposed": "модуль",
+      "current": [
+        "модуль"
+      ]
+    },
+    {
+      "name": "Mintiper’s Chapbook #2: The Tree of Wailing Souls",
+      "proposed": "«Записки Минтипера. Часть 2. Древо стенающих душ»",
+      "current": [
+        "«Записки Минтипера. Часть 2. Древо стенающих душ»"
+      ]
+    },
+    {
+      "name": "chieftain",
+      "proposed": "вождь",
+      "current": [
+        "вождь"
+      ]
+    },
+    {
+      "name": "Khytor Moramu",
+      "proposed": "Хайтор Мораму",
+      "current": [
+        "Хайтор Мораму"
+      ]
+    },
+    {
+      "name": "Khytor",
+      "proposed": "Хайтор",
+      "current": [
+        "Хайтор"
+      ]
+    },
+    {
+      "name": "Moramu",
+      "proposed": "Мораму",
+      "current": [
+        "Мораму"
+      ]
+    },
+    {
+      "name": "madness",
+      "proposed": "безумие",
+      "current": [
+        "безумие"
+      ]
+    },
+    {
+      "name": "Pandemonium",
+      "proposed": "Пандемониум",
+      "current": [
+        "Пандемониум"
+      ]
+    },
+    {
+      "name": "carriorchids",
+      "proposed": "орхидеи-падальщицы",
+      "current": [
+        "орхидеи-падальщицы"
+      ]
+    },
+    {
+      "name": "carriorchid",
+      "proposed": "орхидея-падальщица",
+      "current": [
+        "орхидея-падальщица"
+      ]
+    },
+    {
+      "name": "blessed",
+      "proposed": "благословение",
+      "current": [
+        "благословение"
+      ]
+    },
+    {
+      "name": "mindrot",
+      "proposed": "гниль разума",
+      "current": [
+        "гниль разума"
+      ]
+    },
+    {
+      "name": "humanoids",
+      "proposed": "гуманоиды",
+      "current": [
+        "гуманоиды"
+      ]
+    },
+    {
+      "name": "saving throw vs. poison",
+      "proposed": "спасбросок от яда",
+      "current": [
+        "спасбросок от яда"
+      ]
+    },
+    {
+      "name": "Shadow Thieves",
+      "proposed": "Теневые Воры",
+      "current": [
+        "Теневые Воры"
+      ]
+    },
+    {
+      "name": "putressence",
+      "proposed": "гнилая эссенция",
+      "current": [
+        "гнилая эссенция"
+      ]
+    },
+    {
+      "name": "cure disease",
+      "proposed": "излечение болезней",
+      "current": [
+        "излечение болезней"
+      ]
+    },
+    {
+      "name": "feverbalm",
+      "proposed": "жаробальзам",
+      "current": [
+        "жаробальзам"
+      ]
+    },
+    {
+      "name": "mother’sleaf",
+      "proposed": "материнский лист",
+      "current": [
+        "материнский лист"
+      ]
+    },
+    {
+      "name": "Darkbringer",
+      "proposed": "Несущий Тьму",
+      "current": [
+        "Несущий Тьму"
+      ]
+    },
+    {
+      "name": "slow rot",
+      "proposed": "замедление гниения",
+      "current": [
+        "замедление гниения"
+      ]
+    },
+    {
+      "name": "priest spell",
+      "proposed": "жреческое заклинание",
+      "current": [
+        "жреческое заклинание"
+      ]
+    },
+    {
+      "name": "Tome of Magic",
+      "proposed": "Tome of Magic",
+      "current": [
+        "Том магии",
+        "Tome of Magic"
+      ]
+    },
+    {
+      "name": "cistern gate",
+      "proposed": "врата в цистерне",
+      "current": [
+        "врата в цистерне"
+      ]
+    },
+    {
+      "name": "Lesser Assemblies",
+      "proposed": "Малые залы собраний",
+      "current": [
+        "малые залы собраний",
+        "Малые залы собраний"
+      ]
+    },
+    {
+      "name": "Deep Garrisons",
+      "proposed": "Глубинные гарнизоны",
+      "current": [
+        "Глубинные гарнизоны"
+      ]
+    },
+    {
+      "name": "Black Hand Gate",
+      "proposed": "Врата Чёрной Длани",
+      "current": [
+        "Врата Чёрной Длани"
+      ]
+    },
+    {
+      "name": "animate",
+      "proposed": "ожить",
+      "current": [
+        "ожить"
+      ]
+    },
+    {
+      "name": "specters",
+      "proposed": "спектры",
+      "current": [
+        "спектры"
+      ]
+    },
+    {
+      "name": "secret compartment",
+      "proposed": "тайник",
+      "current": [
+        "тайник"
+      ]
+    },
+    {
+      "name": "spell librams",
+      "proposed": "книги заклинаний",
+      "current": [
+        "книги заклинаний"
+      ]
+    },
+    {
+      "name": "Aunglor kiira",
+      "proposed": "киира дома Аунглор",
+      "current": [
+        "киира дома Аунглор"
+      ]
+    },
+    {
+      "name": "Aunglor",
+      "proposed": "Аунглор",
+      "current": [
+        "Аунглор"
+      ]
+    },
+    {
+      "name": "kiira",
+      "proposed": "киира",
+      "current": [
+        "киира"
+      ]
+    },
+    {
+      "name": "Jaluster’s pipestaff",
+      "proposed": "посох-свирель Джаластера",
+      "current": [
+        "посох-трубка Джаластера"
+      ]
+    },
+    {
+      "name": "Jaluster",
+      "proposed": "Джаластер",
+      "current": [
+        "Джаластер"
+      ]
+    },
+    {
+      "name": "pipestaff",
+      "proposed": "посох-свирель",
+      "current": [
+        "посох-трубка"
+      ]
+    },
+    {
+      "name": "Scrolls Ardentym",
+      "proposed": "Свитки Ардентима",
+      "current": [
+        "Свитки Ардентима"
+      ]
+    },
+    {
+      "name": "Ardentym",
+      "proposed": "Ардентим",
+      "current": [
+        "Ардентим"
+      ]
+    },
+    {
+      "name": "Circle of Flames",
+      "proposed": "Круг Пламени",
+      "current": [
+        "Круг Пламени"
+      ]
+    },
+    {
+      "name": "Wood-Riders of Turlang",
+      "proposed": "Лесные Всадники Турланга",
+      "current": [
+        "Лесные Всадники Турланга"
+      ]
+    },
+    {
+      "name": "Shoonach",
+      "proposed": "Шуунах",
+      "current": [
+        "Шуунах"
+      ]
+    },
+    {
+      "name": "Year of Shadows",
+      "proposed": "Год Теней",
+      "current": [
+        "Год Теней"
+      ]
+    },
+    {
+      "name": "The Wilderness: The North",
+      "proposed": "The Wilderness: The North",
+      "current": [
+        "The Wilderness: The North"
+      ]
+    },
+    {
+      "name": "Brothers of the Black Hand",
+      "proposed": "братья Чёрной Длани",
+      "current": [
+        "братья Чёрной Длани"
+      ]
+    },
+    {
+      "name": "High holy hands of Bane",
+      "proposed": "высшие священные длани Бейна",
+      "current": [
+        "высшие священные длани Бейна"
+      ]
+    },
+    {
+      "name": "FA1 – Halls of the High King",
+      "proposed": "FA1 — Halls of the High King",
+      "current": [
+        "FA1 — Halls of the High King"
+      ]
+    },
+    {
+      "name": "Halls of the High King",
+      "proposed": "Halls of the High King",
+      "current": [
+        "Halls of the High King"
+      ]
+    },
+    {
+      "name": "Encyclopedia Magica: Volume 2",
+      "proposed": "Encyclopedia Magica: Volume 2",
+      "current": [
+        "Encyclopedia Magica: Volume 2"
+      ]
+    },
+    {
+      "name": "Volume 2",
+      "proposed": "Volume 2",
+      "current": [
+        "Volume 2"
+      ]
+    },
+    {
+      "name": "Ecamane Truesilver",
+      "proposed": "Экамейн Трусильвер",
+      "current": [
+        "Экамейн Трусильвер"
+      ]
+    },
+    {
+      "name": "Ecamane",
+      "proposed": "Экамейн",
+      "current": [
+        "Экамейн"
+      ]
+    },
+    {
+      "name": "Truesilver",
+      "proposed": "Трусильвер",
+      "current": [
+        "Трусильверы",
+        "Трусильвер"
+      ]
+    },
+    {
+      "name": "Fall of Myth of Drannor",
+      "proposed": "Fall of Myth of Drannor",
+      "current": [
+        "Fall of Myth of Drannor"
+      ]
+    },
+    {
+      "name": "Seven Sisters",
+      "proposed": "Seven Sisters",
+      "current": [
+        "Семь Сестёр",
+        "Seven Sisters"
+      ]
+    },
+    {
+      "name": "Dragon Annual #1",
+      "proposed": "Dragon Annual № 1",
+      "current": [
+        "Dragon Annual № 1"
+      ]
+    },
+    {
+      "name": "Dragon Annual",
+      "proposed": "Dragon Annual",
+      "current": [
+        "Dragon Annual"
+      ]
+    },
+    {
+      "name": "House Aunglor",
+      "proposed": "дом Аунглор",
+      "current": [
+        "дом Аунглор"
+      ]
+    },
+    {
+      "name": "Clan Archmage",
+      "proposed": "архимаг клана",
+      "current": [
+        "архимаг клана"
+      ]
+    },
+    {
+      "name": "Ecaeris Aunglor",
+      "proposed": "Экаэрис Аунглор",
+      "current": [
+        "Экаэрис Аунглор"
+      ]
+    },
+    {
+      "name": "Ecaeris",
+      "proposed": "Экаэрис",
+      "current": [
+        "Экаэрис"
+      ]
+    },
+    {
+      "name": "Fall of Myth Drannor",
+      "proposed": "Fall of Myth Drannor",
+      "current": [
+        "Fall of Myth Drannor"
+      ]
+    },
+    {
+      "name": "Lady Ecaeris Aunglor",
+      "proposed": "леди Экаэрис Аунглор",
+      "current": [
+        "леди Экаэрис Аунглор"
+      ]
+    },
+    {
+      "name": "orizon",
+      "proposed": "оризон",
+      "current": [
+        "оризон"
+      ]
+    },
+    {
+      "name": "Maerstar",
+      "proposed": "Маэрстар",
+      "current": [
+        "Маэрстар"
+      ]
+    },
+    {
+      "name": "Pages from the Mages",
+      "proposed": "Pages from the Mages",
+      "current": [
+        "Pages from the Mages"
+      ]
+    },
+    {
+      "name": "Year of the Ominous Oracle",
+      "proposed": "Год Зловещего Оракула",
+      "current": [
+        "Год Зловещего Оракула"
+      ]
+    },
+    {
+      "name": "Deep Garrisons I",
+      "proposed": "Глубинные гарнизоны I",
+      "current": [
+        "Глубинные гарнизоны I"
+      ]
+    }
+  ]
+}

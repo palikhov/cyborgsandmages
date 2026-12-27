@@ -1,0 +1,519 @@
+{
+  "id": "WN-020",
+  "slug": "wyrms-of-the-north-nymmurh",
+  "hashes": {
+    "draft": "0725cad59e06555c6c104b3cd043c43d629a0750a139c3e7a81d461b2dbb9b83",
+    "snapshot": "8b38690c7a7fd6e33c7b8d213ab2d6485f689a2a2330d19b87d93a6ff92fe3f3",
+    "glossary": "0658ae4b344a24b61d9f2f2a4b8e8e5c1b8a217684d65d5813975bb809579c23"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Nymmurh, \"The Wyrm Who Watches\"",
+      "proposed": "Змии Севера. Ниммурх, Змий, что наблюдает",
+      "current": [
+        "Змии Севера. Ниммурх, Змий, что наблюдает"
+      ]
+    },
+    {
+      "name": "Nymmurh, “The Wyrm Who Watches”",
+      "proposed": "Ниммурх, Змий, что наблюдает",
+      "current": [
+        "Ниммурх, Змий, что наблюдает"
+      ]
+    },
+    {
+      "name": "Nymmurh",
+      "proposed": "Ниммурх",
+      "current": [
+        "Ниммурх"
+      ]
+    },
+    {
+      "name": "The Wyrm Who Watches",
+      "proposed": "Змий, что наблюдает",
+      "current": [
+        "Змий, что наблюдает"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #250",
+      "proposed": "журнал Dragon № 250",
+      "current": [
+        "журнал Dragon № 250"
+      ]
+    },
+    {
+      "name": "Lady Ravithara Silmerhelve",
+      "proposed": "леди Равитара Сильмерхельв",
+      "current": [
+        "леди Равитара Сильмерхельв"
+      ]
+    },
+    {
+      "name": "Ravithara Silmerhelve",
+      "proposed": "Равитара Сильмерхельв",
+      "current": [
+        "Равитара Сильмерхельв"
+      ]
+    },
+    {
+      "name": "Ravithara",
+      "proposed": "Равитара",
+      "current": [
+        "Равитара"
+      ]
+    },
+    {
+      "name": "Lord Laerlos Silmerhelve",
+      "proposed": "лорд Лаэрлос Сильмерхельв",
+      "current": [
+        "лорд Лаэрлос Сильмерхельв"
+      ]
+    },
+    {
+      "name": "Laerlos Silmerhelve",
+      "proposed": "Лаэрлос Сильмерхельв",
+      "current": [
+        "Лаэрлос Сильмерхельв"
+      ]
+    },
+    {
+      "name": "the Silmerhelves",
+      "proposed": "Сильмерхельвы",
+      "current": [
+        "Сильмерхельвы"
+      ]
+    },
+    {
+      "name": "Emmeros Silmerhelve",
+      "proposed": "Эммерос Сильмерхельв",
+      "current": [
+        "Эммерос Сильмерхельв"
+      ]
+    },
+    {
+      "name": "Emmeros",
+      "proposed": "Эммерос",
+      "current": [
+        "Эммерос"
+      ]
+    },
+    {
+      "name": "Lord Laerlos",
+      "proposed": "лорд Лаэрлос",
+      "current": [
+        "лорд Лаэрлос"
+      ]
+    },
+    {
+      "name": "fourth cousin",
+      "proposed": "пятиюродная сестра",
+      "current": [
+        "пятиюродная сестра"
+      ]
+    },
+    {
+      "name": "ancient bronze dragon",
+      "proposed": "древний бронзовый дракон",
+      "current": [
+        "древний бронзовый дракон"
+      ]
+    },
+    {
+      "name": "magic mirrors",
+      "proposed": "волшебные зеркала",
+      "current": [
+        "волшебные зеркала"
+      ]
+    },
+    {
+      "name": "country estate",
+      "proposed": "загородное имение",
+      "current": [
+        "загородное имение"
+      ]
+    },
+    {
+      "name": "Helvenblade House",
+      "proposed": "усадьба Хельвенблейд",
+      "current": [
+        "усадьба Хельвенблейд"
+      ]
+    },
+    {
+      "name": "Helvenblade",
+      "proposed": "Хельвенблейд",
+      "current": [
+        "Хельвенблейд"
+      ]
+    },
+    {
+      "name": "Westbridge",
+      "proposed": "Вестбридж",
+      "current": [
+        "Вестбридж"
+      ]
+    },
+    {
+      "name": "portholes",
+      "proposed": "«иллюминаторы»",
+      "current": [
+        "«иллюминаторы»"
+      ]
+    },
+    {
+      "name": "last ride",
+      "proposed": "«последний полёт»",
+      "current": [
+        "«последний полёт»"
+      ]
+    },
+    {
+      "name": "stormsword",
+      "proposed": "меч бури",
+      "current": [
+        "меч бури"
+      ]
+    },
+    {
+      "name": "Dragon Magazine Annual #1",
+      "proposed": "ежегодник журнала Dragon № 1",
+      "current": [
+        "ежегодник журнала Dragon № 1"
+      ]
+    },
+    {
+      "name": "temporary portal",
+      "proposed": "временный портал",
+      "current": [
+        "временный портал"
+      ]
+    },
+    {
+      "name": "portal trip",
+      "proposed": "«путешествие сквозь портал»",
+      "current": [
+        "«путешествие сквозь портал»"
+      ]
+    },
+    {
+      "name": "scrying-globe",
+      "proposed": "шар наблюдения",
+      "current": [
+        "шар наблюдения"
+      ]
+    },
+    {
+      "name": "portal magic",
+      "proposed": "магия порталов",
+      "current": [
+        "магия порталов"
+      ]
+    },
+    {
+      "name": "Northreckoning",
+      "proposed": "летоисчисление Севера",
+      "current": [
+        "летоисчисление Севера"
+      ]
+    },
+    {
+      "name": "larder-isle",
+      "proposed": "остров-кладовая",
+      "current": [
+        "остров-кладовая"
+      ]
+    },
+    {
+      "name": "the haunted portrait trick",
+      "proposed": "«фокус с привидением в портрете»",
+      "current": [
+        "«фокус с привидением в портрете»"
+      ]
+    },
+    {
+      "name": "Lady Saerista Silmerhelve",
+      "proposed": "леди Саэриста Сильмерхельв",
+      "current": [
+        "леди Саэриста Сильмерхельв"
+      ]
+    },
+    {
+      "name": "Saerista Silmerhelve",
+      "proposed": "Саэриста Сильмерхельв",
+      "current": [
+        "Саэриста Сильмерхельв"
+      ]
+    },
+    {
+      "name": "Saerista",
+      "proposed": "Саэриста",
+      "current": [
+        "Саэриста"
+      ]
+    },
+    {
+      "name": "Bloskrin Thuulbrin",
+      "proposed": "Блоскрин Туулбрин",
+      "current": [
+        "Блоскрин Туулбрин"
+      ]
+    },
+    {
+      "name": "Bloskrin",
+      "proposed": "Блоскрин",
+      "current": [
+        "Блоскрин"
+      ]
+    },
+    {
+      "name": "Thuulbrin",
+      "proposed": "Туулбрин",
+      "current": [
+        "Туулбрин"
+      ]
+    },
+    {
+      "name": "Fine Fur-Dealer Extraordinaire",
+      "proposed": "Непревзойдённый Торговец Отборными Мехами",
+      "current": [
+        "Непревзойдённый Торговец Отборными Мехами"
+      ]
+    },
+    {
+      "name": "Nymmurh's Lair",
+      "proposed": "Логово Ниммурха",
+      "current": [
+        "Логово Ниммурха"
+      ]
+    },
+    {
+      "name": "the Pit",
+      "proposed": "Яма",
+      "current": [
+        "Яма"
+      ]
+    },
+    {
+      "name": "meenlock",
+      "proposed": "минлок",
+      "current": [
+        "минлок"
+      ]
+    },
+    {
+      "name": "spikes",
+      "proposed": "шипы",
+      "current": [
+        "шипы"
+      ]
+    },
+    {
+      "name": "titans",
+      "proposed": "титаны",
+      "current": [
+        "титаны"
+      ]
+    },
+    {
+      "name": "Annaclathaer",
+      "proposed": "Аннаклатаэр",
+      "current": [
+        "Аннаклатаэр"
+      ]
+    },
+    {
+      "name": "marl",
+      "proposed": "марл",
+      "current": [
+        "Марл",
+        "марл"
+      ]
+    },
+    {
+      "name": "signal chime",
+      "proposed": "«сигнальный колокольчик»",
+      "current": [
+        "«сигнальный колокольчик»"
+      ]
+    },
+    {
+      "name": "the Guardian of the Silmerhelves",
+      "proposed": "«Хранитель Сильмерхельвов»",
+      "current": [
+        "«Хранитель Сильмерхельвов»"
+      ]
+    },
+    {
+      "name": "Nymmurh's Domain",
+      "proposed": "Владения Ниммурха",
+      "current": [
+        "Владения Ниммурха"
+      ]
+    },
+    {
+      "name": "The Deeds of Nymmurh",
+      "proposed": "Деяния Ниммурха",
+      "current": [
+        "Деяния Ниммурха"
+      ]
+    },
+    {
+      "name": "feeding frenzy",
+      "proposed": "«пищевое неистовство»",
+      "current": [
+        "«пищевое неистовство»"
+      ]
+    },
+    {
+      "name": "tankard-coaster",
+      "proposed": "подставка под кружку",
+      "current": [
+        "подставка под кружку"
+      ]
+    },
+    {
+      "name": "33d12+231",
+      "proposed": "33к12+231",
+      "current": [
+        "33к12+231"
+      ]
+    },
+    {
+      "name": "Knowledge (history -- Waterdeep)",
+      "proposed": "Знание (история Вотердипа)",
+      "current": [
+        "Знание (история Вотердипа)"
+      ]
+    },
+    {
+      "name": "Knowledge (local -- Waterdeep)",
+      "proposed": "Знание (местность — Вотердип)",
+      "current": [
+        "Знание (местность — Вотердип)"
+      ]
+    },
+    {
+      "name": "Knowledge (nobility and royalty -- Waterdeep)",
+      "proposed": "Знание (знать и королевские дома Вотердипа)",
+      "current": [
+        "Знание (знать и королевские дома Вотердипа)"
+      ]
+    },
+    {
+      "name": "Arcane Preparation",
+      "proposed": "Подготовка заклинаний тайной магии",
+      "current": [
+        "Подготовка заклинаний тайной магии"
+      ]
+    },
+    {
+      "name": "Improved Critical (claw)",
+      "proposed": "Улучшенный критический удар (коготь)",
+      "current": [
+        "Улучшенный критический удар (коготь)"
+      ]
+    },
+    {
+      "name": "20d6",
+      "proposed": "20к6",
+      "current": [
+        "20к6"
+      ]
+    },
+    {
+      "name": "morale penalty",
+      "proposed": "штраф боевого духа",
+      "current": [
+        "штраф боевого духа"
+      ]
+    },
+    {
+      "name": "jumpgout",
+      "proposed": "скачущий столп пламени",
+      "current": [
+        "скачущий столп пламени"
+      ]
+    },
+    {
+      "name": "Lutzaen's frequent jaunt",
+      "proposed": "частые перемещения Лутцаэна",
+      "current": [
+        "частые перемещения Лутцаэна"
+      ]
+    },
+    {
+      "name": "Lutzaen",
+      "proposed": "Лутцаэн",
+      "current": [
+        "Лутцаэн"
+      ]
+    },
+    {
+      "name": "Nymmurh's Magic",
+      "proposed": "Магия Ниммурха",
+      "current": [
+        "Магия Ниммурха"
+      ]
+    },
+    {
+      "name": "scrying-link spells",
+      "proposed": "заклинания, создающие связь для магического наблюдения",
+      "current": [
+        "заклинания, создающие связь для магического наблюдения"
+      ]
+    },
+    {
+      "name": "15d6",
+      "proposed": "15к6",
+      "current": [
+        "15к6"
+      ]
+    },
+    {
+      "name": "7d6",
+      "proposed": "7к6",
+      "current": [
+        "7к6"
+      ]
+    },
+    {
+      "name": "Reflex one-quarter",
+      "proposed": "при успешном спасброске Реакции четверть урона",
+      "current": [
+        "при успешном спасброске Реакции четверть урона"
+      ]
+    },
+    {
+      "name": "Nymmurh's Fate",
+      "proposed": "Судьба Ниммурха",
+      "current": [
+        "Судьба Ниммурха"
+      ]
+    },
+    {
+      "name": "mind-scrying crown",
+      "proposed": "корона для чтения мыслей",
+      "current": [
+        "корона для чтения мыслей"
+      ]
+    },
+    {
+      "name": "Alien Plant World",
+      "proposed": "«Мир инопланетных растений»",
+      "current": [
+        "«Мир инопланетных растений»"
+      ]
+    },
+    {
+      "name": "miniatures",
+      "proposed": "миниатюра",
+      "current": [
+        "миниатюра"
+      ]
+    }
+  ]
+}

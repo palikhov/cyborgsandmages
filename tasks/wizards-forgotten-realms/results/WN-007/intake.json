@@ -1,0 +1,21 @@
+{
+  "id": "WN-007",
+  "slug": "wyrms-of-the-north-galadaeros",
+  "hashes": {
+    "draft": "3e0867f183cffbe301f1905d840bc7204480d48533fe312baaf9d314407b7fc6",
+    "snapshot": "cd06c2fd591ee7734d17c160a80970557c92e465e3f1ef054bb5e36f22dc02f9",
+    "glossary": "6a04e4c7ff015ff18901fbc75fd0974bd04157e54990802afe06e91b46299efd"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "the Company",
+      "proposed": "отряд",
+      "current": [
+        "отряд"
+      ]
+    }
+  ]
+}

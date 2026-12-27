@@ -1,0 +1,680 @@
+{
+  "id": "WN-017",
+  "slug": "wyrms-of-the-north-eldenser",
+  "hashes": {
+    "draft": "e5dbfefe4754fffbc784149093dfb477cd0516fad4487895a0e120af29774154",
+    "snapshot": "920427fef5b0e1b38b04353a4b65636033660966ae2f61af15efa0589d81be3c",
+    "glossary": "92e16471533c1226b74dd8e6e0ba52d6435c4c2bcc5f71c8ece62fd4472986f8"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Eldenser, \"The Worm Who Hides in Blades\"",
+      "proposed": "Змии Севера. Элденсер, Змий, что таится в клинках",
+      "current": [
+        "Змии Севера. Элденсер, Змий, что таится в клинках"
+      ]
+    },
+    {
+      "name": "Eldenser, “The Worm Who Hides in Blades”",
+      "proposed": "Элденсер, Змий, что таится в клинках",
+      "current": [
+        "Элденсер, Змий, что таится в клинках"
+      ]
+    },
+    {
+      "name": "Eldenser",
+      "proposed": "Элденсер",
+      "current": [
+        "Элденсер"
+      ]
+    },
+    {
+      "name": "the Worm Who Hides in Blades",
+      "proposed": "Змий, что таится в клинках",
+      "current": [
+        "Змий, что таится в клинках"
+      ]
+    },
+    {
+      "name": "Worm",
+      "proposed": "Змий",
+      "current": [
+        "Змий"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #237",
+      "proposed": "журнал Dragon № 237",
+      "current": [
+        "журнал Dragon № 237"
+      ]
+    },
+    {
+      "name": "amethyst great wyrm",
+      "proposed": "великий аметистовый Змий",
+      "current": [
+        "великий аметистовый Змий"
+      ]
+    },
+    {
+      "name": "sentience",
+      "proposed": "разум",
+      "current": [
+        "разум"
+      ]
+    },
+    {
+      "name": "blade",
+      "proposed": "клинок",
+      "current": [
+        "клинок"
+      ]
+    },
+    {
+      "name": "edged weapon",
+      "proposed": "оружие с заточенным лезвием",
+      "current": [
+        "оружие с заточенным лезвием"
+      ]
+    },
+    {
+      "name": "ancient black dragon",
+      "proposed": "древний чёрный дракон",
+      "current": [
+        "древний чёрный дракон"
+      ]
+    },
+    {
+      "name": "the Purple Dragon",
+      "proposed": "Пурпурный Дракон",
+      "current": [
+        "Пурпурный Дракон"
+      ]
+    },
+    {
+      "name": "Tharnor of the North",
+      "proposed": "Тарнор с Севера",
+      "current": [
+        "Тарнор с Севера"
+      ]
+    },
+    {
+      "name": "Tharnor",
+      "proposed": "Тарнор",
+      "current": [
+        "Тарнор"
+      ]
+    },
+    {
+      "name": "Lorragauth",
+      "proposed": "Лоррагаут",
+      "current": [
+        "Лоррагаут"
+      ]
+    },
+    {
+      "name": "the Lurker",
+      "proposed": "Затаившийся",
+      "current": [
+        "Затаившийся"
+      ]
+    },
+    {
+      "name": "Arnaglym of Arrabar",
+      "proposed": "Арнаглим из Аррабара",
+      "current": [
+        "Арнаглим из Аррабара"
+      ]
+    },
+    {
+      "name": "Arnaglym",
+      "proposed": "Арнаглим",
+      "current": [
+        "Арнаглим"
+      ]
+    },
+    {
+      "name": "hammerbeam ceiling",
+      "proposed": "перекрытие с выступающими балками",
+      "current": [
+        "перекрытие с выступающими балками"
+      ]
+    },
+    {
+      "name": "metal object",
+      "proposed": "металлический предмет",
+      "current": [
+        "металлический предмет"
+      ]
+    },
+    {
+      "name": "1277 DR",
+      "proposed": "1277 ЛД",
+      "current": [
+        "1277 ЛД"
+      ]
+    },
+    {
+      "name": "Eldenser's Lair",
+      "proposed": "Логово Элденсера",
+      "current": [
+        "Логово Элденсера"
+      ]
+    },
+    {
+      "name": "Witch-Queen of Aglarond",
+      "proposed": "королева-ведьма Агларонда",
+      "current": [
+        "королева-ведьма Агларонда"
+      ]
+    },
+    {
+      "name": "stasis",
+      "proposed": "стазис",
+      "current": [
+        "стазис"
+      ]
+    },
+    {
+      "name": "automaton guardians",
+      "proposed": "стражи-автоматы",
+      "current": [
+        "стражи-автоматы"
+      ]
+    },
+    {
+      "name": "Eldenser's Domain",
+      "proposed": "Владения Элденсера",
+      "current": [
+        "Владения Элденсера"
+      ]
+    },
+    {
+      "name": "The Deeds of Eldenser",
+      "proposed": "Деяния Элденсера",
+      "current": [
+        "Деяния Элденсера"
+      ]
+    },
+    {
+      "name": "great cat",
+      "proposed": "крупная кошка",
+      "current": [
+        "крупная кошка"
+      ]
+    },
+    {
+      "name": "Ossavitor's Way",
+      "proposed": "Путь Оссавитора",
+      "current": [
+        "Путь Оссавитора"
+      ]
+    },
+    {
+      "name": "Ossavitor",
+      "proposed": "Оссавитор",
+      "current": [
+        "Оссавитор"
+      ]
+    },
+    {
+      "name": "the Way",
+      "proposed": "Путь",
+      "current": [
+        "Путь"
+      ]
+    },
+    {
+      "name": "dracolichdom",
+      "proposed": "превращение в драколича",
+      "current": [
+        "превращение в драколича"
+      ]
+    },
+    {
+      "name": "great wyrm amethyst dragon",
+      "proposed": "великий Змий, аметистовый дракон",
+      "current": [
+        "великий Змий, аметистовый дракон"
+      ]
+    },
+    {
+      "name": "amethyst telekinesis",
+      "proposed": "аметистовый телекинез",
+      "current": [
+        "аметистовый телекинез"
+      ]
+    },
+    {
+      "name": "line of concussive force",
+      "proposed": "линия ударной силы",
+      "current": [
+        "линия ударной силы"
+      ]
+    },
+    {
+      "name": "explosive gem",
+      "proposed": "взрывной самоцвет",
+      "current": [
+        "взрывной самоцвет"
+      ]
+    },
+    {
+      "name": "attack modes",
+      "proposed": "способы атаки",
+      "current": [
+        "способы атаки"
+      ]
+    },
+    {
+      "name": "defense modes",
+      "proposed": "способы защиты",
+      "current": [
+        "способы защиты"
+      ]
+    },
+    {
+      "name": "force resistant",
+      "proposed": "устойчивость к чистой силе",
+      "current": [
+        "устойчивость к чистой силе"
+      ]
+    },
+    {
+      "name": "PR",
+      "proposed": "сопротивление псионическим силам",
+      "current": [
+        "сопротивление псионическим силам"
+      ]
+    },
+    {
+      "name": "Knowledge (psionics)",
+      "proposed": "Знание (псионика)",
+      "current": [
+        "Знание (псионика)"
+      ]
+    },
+    {
+      "name": "Psicraft",
+      "proposed": "Знание псионических сил",
+      "current": [
+        "Знание псионических сил"
+      ]
+    },
+    {
+      "name": "Extend Power",
+      "proposed": "Продление силы",
+      "current": [
+        "Продление силы"
+      ]
+    },
+    {
+      "name": "Persistent Power",
+      "proposed": "Стойкая сила",
+      "current": [
+        "Стойкая сила"
+      ]
+    },
+    {
+      "name": "Power Penetration",
+      "proposed": "Проникновение сил",
+      "current": [
+        "Проникновение сил"
+      ]
+    },
+    {
+      "name": "Psionic Weapon",
+      "proposed": "Псионическое оружие",
+      "current": [
+        "Псионическое оружие"
+      ]
+    },
+    {
+      "name": "Quicken Power",
+      "proposed": "Ускорение силы",
+      "current": [
+        "Ускорение силы"
+      ]
+    },
+    {
+      "name": "tons",
+      "proposed": "тонна",
+      "current": [
+        "тонна"
+      ]
+    },
+    {
+      "name": "crystalline violet lozenge",
+      "proposed": "ромбовидный фиолетовый кристалл",
+      "current": [
+        "ромбовидный фиолетовый кристалл"
+      ]
+    },
+    {
+      "name": "impact damage",
+      "proposed": "урон от удара",
+      "current": [
+        "урон от удара"
+      ]
+    },
+    {
+      "name": "stomp",
+      "proposed": "топот",
+      "current": [
+        "топот"
+      ]
+    },
+    {
+      "name": "body equilibrium",
+      "proposed": "равновесие тела",
+      "current": [
+        "равновесие тела"
+      ]
+    },
+    {
+      "name": "suggestion",
+      "proposed": "внушение",
+      "current": [
+        "внушение"
+      ]
+    },
+    {
+      "name": "saving throw bonus",
+      "proposed": "бонус к спасброскам",
+      "current": [
+        "бонус к спасброскам"
+      ]
+    },
+    {
+      "name": "Low-Light Vison",
+      "proposed": "сумеречное зрение",
+      "current": [
+        "Сумеречное зрение"
+      ]
+    },
+    {
+      "name": "psionic abilities",
+      "proposed": "псионические способности",
+      "current": [
+        "псионические способности"
+      ]
+    },
+    {
+      "name": "savant",
+      "proposed": "знаток",
+      "current": [
+        "знаток"
+      ]
+    },
+    {
+      "name": "key ability score",
+      "proposed": "значение ключевой характеристики",
+      "current": [
+        "значение ключевой характеристики"
+      ]
+    },
+    {
+      "name": "detect psionics",
+      "proposed": "обнаружение псионики",
+      "current": [
+        "обнаружение псионики"
+      ]
+    },
+    {
+      "name": "talons",
+      "proposed": "когти",
+      "current": [
+        "когти"
+      ]
+    },
+    {
+      "name": "biocurrent",
+      "proposed": "биоток",
+      "current": [
+        "биоток"
+      ]
+    },
+    {
+      "name": "minor creation",
+      "proposed": "малое сотворение",
+      "current": [
+        "малое сотворение"
+      ]
+    },
+    {
+      "name": "sever the tie",
+      "proposed": "разрыв связи",
+      "current": [
+        "разрыв связи"
+      ]
+    },
+    {
+      "name": "charm monster",
+      "proposed": "очарование чудовища",
+      "current": [
+        "очарование чудовища"
+      ]
+    },
+    {
+      "name": "control sound",
+      "proposed": "управление звуком",
+      "current": [
+        "управление звуком"
+      ]
+    },
+    {
+      "name": "improved biofeedback",
+      "proposed": "улучшенная биологическая обратная связь",
+      "current": [
+        "улучшенная биологическая обратная связь"
+      ]
+    },
+    {
+      "name": "mindlink",
+      "proposed": "связь разумов",
+      "current": [
+        "связь разумов"
+      ]
+    },
+    {
+      "name": "amplified invisibility",
+      "proposed": "усиленная невидимость",
+      "current": [
+        "усиленная невидимость"
+      ]
+    },
+    {
+      "name": "dissolving touch",
+      "proposed": "растворяющее прикосновение",
+      "current": [
+        "растворяющее прикосновение"
+      ]
+    },
+    {
+      "name": "energy barrier",
+      "proposed": "энергетическая преграда",
+      "current": [
+        "энергетическая преграда"
+      ]
+    },
+    {
+      "name": "matter rearrangement",
+      "proposed": "перестройка материи",
+      "current": [
+        "перестройка материи"
+      ]
+    },
+    {
+      "name": "steelsteal",
+      "proposed": "вселение в клинок",
+      "current": [
+        "вселение в клинок"
+      ]
+    },
+    {
+      "name": "breath of the dragon",
+      "proposed": "дыхание дракона",
+      "current": [
+        "дыхание дракона"
+      ]
+    },
+    {
+      "name": "bright and deadly ring",
+      "proposed": "сияющее и смертоносное кольцо",
+      "current": [
+        "сияющее и смертоносное кольцо"
+      ]
+    },
+    {
+      "name": "disintegrate",
+      "proposed": "распад",
+      "current": [
+        "распад",
+        "обращать в прах"
+      ]
+    },
+    {
+      "name": "energy conversion",
+      "proposed": "преобразование энергии",
+      "current": [
+        "преобразование энергии"
+      ]
+    },
+    {
+      "name": "power turning",
+      "proposed": "отражение сил",
+      "current": [
+        "отражение сил"
+      ]
+    },
+    {
+      "name": "sequester",
+      "proposed": "сокрытие",
+      "current": [
+        "сокрытие"
+      ]
+    },
+    {
+      "name": "matter manipulation",
+      "proposed": "управление материей",
+      "current": [
+        "управление материей"
+      ]
+    },
+    {
+      "name": "shadow body",
+      "proposed": "теневое тело",
+      "current": [
+        "теневое тело"
+      ]
+    },
+    {
+      "name": "Eldenser's Fate",
+      "proposed": "Судьба Элденсера",
+      "current": [
+        "Судьба Элденсера"
+      ]
+    },
+    {
+      "name": "Eldenser's Magic",
+      "proposed": "Магия Элденсера",
+      "current": [
+        "Магия Элденсера"
+      ]
+    },
+    {
+      "name": "mind-powers",
+      "proposed": "силы разума",
+      "current": [
+        "силы разума"
+      ]
+    },
+    {
+      "name": "Metacreativity",
+      "proposed": "Метатворчество",
+      "current": [
+        "Метатворчество"
+      ]
+    },
+    {
+      "name": "Au",
+      "proposed": "звуковой",
+      "current": [
+        "звуковой"
+      ]
+    },
+    {
+      "name": "Vi",
+      "proposed": "зрительный",
+      "current": [
+        "зрительный"
+      ]
+    },
+    {
+      "name": "until discharged",
+      "proposed": "до разрядки",
+      "current": [
+        "до разрядки"
+      ]
+    },
+    {
+      "name": "Power Resistence",
+      "proposed": "сопротивление псионическим силам",
+      "current": [
+        "сопротивление псионическим силам"
+      ]
+    },
+    {
+      "name": "Complete discharge",
+      "proposed": "полная разрядка",
+      "current": [
+        "полная разрядка"
+      ]
+    },
+    {
+      "name": "Staggered discharge",
+      "proposed": "поэтапная разрядка",
+      "current": [
+        "поэтапная разрядка"
+      ]
+    },
+    {
+      "name": "Psychoportation",
+      "proposed": "Психопортация",
+      "current": [
+        "Психопортация"
+      ]
+    },
+    {
+      "name": "incorporeal creature",
+      "proposed": "бестелесное существо",
+      "current": [
+        "бестелесное существо"
+      ]
+    },
+    {
+      "name": "somatic components",
+      "proposed": "соматические компоненты",
+      "current": [
+        "соматические компоненты"
+      ]
+    },
+    {
+      "name": "intelligent blade",
+      "proposed": "разумный клинок",
+      "current": [
+        "разумный клинок"
+      ]
+    },
+    {
+      "name": "item's ego",
+      "proposed": "Эго предмета",
+      "current": [
+        "Эго предмета"
+      ]
+    }
+  ]
+}

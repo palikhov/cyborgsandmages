@@ -1,0 +1,381 @@
+{
+  "id": "RL-085",
+  "slug": "realmslore-semberholme-part-2",
+  "hashes": {
+    "draft": "cf3decbaa4c28beaa78bb10ecbb969a56a6fd32e00cfce46e3ab4b0a18cfc6df",
+    "snapshot": "983fa824ae19a0e64478a09da16a91f1ecfb9f8a2f2950e51ef9ad9ca31a9a36",
+    "glossary": "f1cb520aabdf234f25aeb87711bd23bb3ce98b70be942768294159293dbf8a06"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Semberholme (Part 2)",
+      "proposed": "Предания Королевств. Семберхолм, часть 2",
+      "current": [
+        "Предания Королевств. Семберхолм, часть 2"
+      ]
+    },
+    {
+      "name": "Semberholme (Part 2)",
+      "proposed": "Семберхолм, часть 2",
+      "current": [
+        "Семберхолм, часть 2"
+      ]
+    },
+    {
+      "name": "awed and privileged and elsewhere",
+      "proposed": "«потрясён, польщён и где-нибудь в другом месте»",
+      "current": [
+        "«потрясён, польщён и где-нибудь в другом месте»"
+      ]
+    },
+    {
+      "name": "My queen",
+      "proposed": "«королева моя»",
+      "current": [
+        "«королева моя»"
+      ]
+    },
+    {
+      "name": "Vangerdahast's ring",
+      "proposed": "кольцо Вангердагаста",
+      "current": [
+        "кольцо Вангердагаста"
+      ]
+    },
+    {
+      "name": "Tel-quessir",
+      "proposed": "Тель’Квессир",
+      "current": [
+        "Тель’Квессир"
+      ]
+    },
+    {
+      "name": "the Tangletrees",
+      "proposed": "Запутанные Деревья",
+      "current": [
+        "Запутанные Деревья"
+      ]
+    },
+    {
+      "name": "barrier maze",
+      "proposed": "защитный лабиринт",
+      "current": [
+        "защитный лабиринт"
+      ]
+    },
+    {
+      "name": "Aubaerus the Ravenmaster",
+      "proposed": "Аубаэрус Повелитель Воронов",
+      "current": [
+        "Аубаэрус Повелитель Воронов"
+      ]
+    },
+    {
+      "name": "Aubaerus",
+      "proposed": "Аубаэрус",
+      "current": [
+        "Аубаэрус"
+      ]
+    },
+    {
+      "name": "the Ravenmaster",
+      "proposed": "Повелитель Воронов",
+      "current": [
+        "Повелитель Воронов"
+      ]
+    },
+    {
+      "name": "Shunning of Semberholme",
+      "proposed": "«Отваживание чужаков от Семберхолма»",
+      "current": [
+        "«Отваживание чужаков от Семберхолма»"
+      ]
+    },
+    {
+      "name": "tree homes",
+      "proposed": "дома на деревьях",
+      "current": [
+        "дома на деревьях"
+      ]
+    },
+    {
+      "name": "cache caves",
+      "proposed": "пещеры-тайники",
+      "current": [
+        "пещеры-тайники"
+      ]
+    },
+    {
+      "name": "gardening",
+      "proposed": "«садоводство»",
+      "current": [
+        "работа в саду",
+        "«садоводство»"
+      ]
+    },
+    {
+      "name": "tangles",
+      "proposed": "переплетения ветвей",
+      "current": [
+        "путаницы",
+        "переплетения ветвей"
+      ]
+    },
+    {
+      "name": "in the Sember",
+      "proposed": "«в Сембере»",
+      "current": [
+        "«в Сембере»"
+      ]
+    },
+    {
+      "name": "Aluiantl",
+      "proposed": "Алуиантл",
+      "current": [
+        "Алуиантл"
+      ]
+    },
+    {
+      "name": "Llanthorn",
+      "proposed": "Лланторн",
+      "current": [
+        "Лланторн"
+      ]
+    },
+    {
+      "name": "Muirllar",
+      "proposed": "Муирллар",
+      "current": [
+        "Муирллар"
+      ]
+    },
+    {
+      "name": "carnivorous forest life",
+      "proposed": "хищные лесные растения",
+      "current": [
+        "хищные лесные растения"
+      ]
+    },
+    {
+      "name": "spike-pits",
+      "proposed": "ловчие ямы с кольями",
+      "current": [
+        "ловчие ямы с кольями"
+      ]
+    },
+    {
+      "name": "needletrunk trees",
+      "proposed": "иглостволы",
+      "current": [
+        "иглостволы"
+      ]
+    },
+    {
+      "name": "deadfalls",
+      "proposed": "давящие ловушки",
+      "current": [
+        "давящие ловушки"
+      ]
+    },
+    {
+      "name": "Alok Silverspear",
+      "proposed": "Алок Серебряное Копьё",
+      "current": [
+        "Алок Серебряное Копьё"
+      ]
+    },
+    {
+      "name": "Alok",
+      "proposed": "Алок",
+      "current": [
+        "Алок"
+      ]
+    },
+    {
+      "name": "Silverspear",
+      "proposed": "Серебряное Копьё",
+      "current": [
+        "Серебряное Копьё"
+      ]
+    },
+    {
+      "name": "fell undeath magic",
+      "proposed": "зловещая магия нежизни",
+      "current": [
+        "зловещая магия нежизни"
+      ]
+    },
+    {
+      "name": "Luvon Greencloak",
+      "proposed": "Лувон Зелёный Плащ",
+      "current": [
+        "Лувон Зелёный Плащ"
+      ]
+    },
+    {
+      "name": "Luvon",
+      "proposed": "Лувон",
+      "current": [
+        "Лувон"
+      ]
+    },
+    {
+      "name": "Greencloak",
+      "proposed": "Зелёный Плащ",
+      "current": [
+        "Зелёный Плащ"
+      ]
+    },
+    {
+      "name": "treasure-hunters",
+      "proposed": "охотники за сокровищами",
+      "current": [
+        "охотники за сокровищами"
+      ]
+    },
+    {
+      "name": "trazaethe",
+      "proposed": "тразаэт",
+      "current": [
+        "тразаэт"
+      ]
+    },
+    {
+      "name": "trazaith",
+      "proposed": "тразайт",
+      "current": [
+        "тразайт"
+      ]
+    },
+    {
+      "name": "living tree homes",
+      "proposed": "«дома из живых деревьев»",
+      "current": [
+        "«дома из живых деревьев»"
+      ]
+    },
+    {
+      "name": "rope-bridges",
+      "proposed": "верёвочные мосты",
+      "current": [
+        "верёвочные мосты"
+      ]
+    },
+    {
+      "name": "ladders",
+      "proposed": "лестницы",
+      "current": [
+        "лестницы"
+      ]
+    },
+    {
+      "name": "miior",
+      "proposed": "мииор",
+      "current": [
+        "мииор"
+      ]
+    },
+    {
+      "name": "shared flower",
+      "proposed": "«общий цветок»",
+      "current": [
+        "«общий цветок»"
+      ]
+    },
+    {
+      "name": "Sember elves",
+      "proposed": "семберские эльфы",
+      "current": [
+        "семберские эльфы"
+      ]
+    },
+    {
+      "name": "adornments",
+      "proposed": "украшения",
+      "current": [
+        "украшения"
+      ]
+    },
+    {
+      "name": "magnifying lens",
+      "proposed": "увеличительное стекло",
+      "current": [
+        "увеличительное стекло"
+      ]
+    },
+    {
+      "name": "carry-cavity",
+      "proposed": "отделение",
+      "current": [
+        "отделение"
+      ]
+    },
+    {
+      "name": "medicinal or magical powder",
+      "proposed": "лекарственный или волшебный порошок",
+      "current": [
+        "лекарственный или волшебный порошок"
+      ]
+    },
+    {
+      "name": "lantern of revealing",
+      "proposed": "фонарь обнаружения",
+      "current": [
+        "фонарь обнаружения"
+      ]
+    },
+    {
+      "name": "periapt of proof against poison",
+      "proposed": "амулет защиты от яда",
+      "current": [
+        "амулет защиты от яда"
+      ]
+    },
+    {
+      "name": "supplies",
+      "proposed": "припасы",
+      "current": [
+        "поставки",
+        "припасы"
+      ]
+    },
+    {
+      "name": "bandages",
+      "proposed": "бинты",
+      "current": [
+        "бинты"
+      ]
+    },
+    {
+      "name": "clean water",
+      "proposed": "чистая вода",
+      "current": [
+        "чистая вода"
+      ]
+    },
+    {
+      "name": "splints",
+      "proposed": "шины",
+      "current": [
+        "шины"
+      ]
+    },
+    {
+      "name": "blankets",
+      "proposed": "одеяла",
+      "current": [
+        "одеяла"
+      ]
+    },
+    {
+      "name": "cots",
+      "proposed": "походные кровати",
+      "current": [
+        "походные кровати"
+      ]
+    }
+  ]
+}

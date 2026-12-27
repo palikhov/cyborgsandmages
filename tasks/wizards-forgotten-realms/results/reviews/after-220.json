@@ -1,0 +1,827 @@
+{
+  "items": [
+    {
+      "id": "MC-008",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 8. Древо-Прародитель",
+      "originalTitle": "Part 8: Grandfather Tree",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T04:22:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+          "dnd/mc/mc20010829h",
+          "Mintiper's Chapbook - Part 8: Grandfather Tree"
+        ]
+      ],
+      "local": 1,
+      "checksum": "03a3fd072128a2792b3a6e829dc9d772eef77a2069f8ff054fbd73f9ba5dfb6a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-8-grandfather-tree-1.jpg": {
+          "sha": "0b000f43f8f8d62ecda4ce772ad30c8d3ab5b46a801eb6cccf5b7ef5ce357d8f",
+          "width": 143,
+          "height": 267,
+          "alt": "Древо-Прародитель, его корни и Зал Туманов"
+        },
+        "public/images/mintipers-chapbook-part-8-grandfather-tree-2.jpg": {
+          "sha": "39eab3f6aa34b919277d842e61cf1c762ba2447a547fc146e8cea8187fc7b5b4",
+          "width": 456,
+          "height": 848,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 356,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "древо-прародитель",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "источники",
+        "введение",
+        "древо-прародитель-1"
+      ],
+      "references": 354,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\mintipers-chapbook-part-9-hall-of-mists.mdx"
+      ],
+      "sourceHeading": "Mintiper's Chapbook Part 8: Grandfather Tree by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829h",
+      "printId": "dnd/mc/mc20010829h",
+      "mdxSha256": "0aff9d8f79596941acafbd9771ac208d8d4e5f35749f7fc480c23c11aa5e3d33",
+      "draftSha256": "48d5083dc994c45eef02e1f58ad243891251e309795bbe9f8be46e267c63a6b7",
+      "snapshotSha256": "da0ebe2bbf0941eb9394c95f6ee64c1ff6958adef553f2a8ed9188e6da8ef01b",
+      "new": 150,
+      "changedLines": 16
+    },
+    {
+      "id": "MC-009",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 9. Зал Туманов",
+      "originalTitle": "Part 9: Hall of Mists",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-10-31",
+      "date": "2026-12-27T04:29:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20011031a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20011031a",
+          "dnd/mc/mc20011031a",
+          "Mintiper's Chapbook - Part 9: Hall of Mists"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7b6081b005cf8f2049ed4913d0354892ea78cb4d155e686d2fd445eb293784a9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8"
+      ],
+      "inside": [
+        "/posts/forgotten-realms/mintipers-chapbook-part-2-tree-of-wailing-souls",
+        "/posts/forgotten-realms/mintipers-chapbook-part-8-grandfather-tree"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-9-hall-of-mists-1.jpg": {
+          "sha": "5e5a3a0122463fb5c074eaade97bfeb84c630ce2c19d69685e463aedcc0a497d",
+          "width": 262,
+          "height": 214,
+          "alt": "Зал Туманов под корнями Древа-Прародителя"
+        },
+        "public/images/mintipers-chapbook-part-9-hall-of-mists-2.jpg": {
+          "sha": "651249d9ea35b99374569d582ee723b5fb910322cb60e8a24b3e0fa7b147c0f6",
+          "width": 600,
+          "height": 482,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 248,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "зал-туманов",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "источники",
+        "введение",
+        "зал-туманов-1"
+      ],
+      "references": 246,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 9: Hall of Mists by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20011031a",
+      "printId": "dnd/mc/mc20011031a",
+      "mdxSha256": "22a8a2e68e31f4fbc45890e0234de6769071924d252f2228622f5eb51ac38d89",
+      "draftSha256": "a5ed1508cc6b8569be0795f82380d7a955d349924f312dc37dbab147492a5fcb",
+      "snapshotSha256": "a5450b1d22fb0c04abe84116d5b35631d0166e0e9c1690f97805f06c726b767f",
+      "new": 110,
+      "changedLines": 19
+    },
+    {
+      "id": "MC-010",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 10. Справочник летописца",
+      "originalTitle": "Part 10: Chronicler’s Compendium",
+      "author": "Eric L. Boyd",
+      "listedDate": "2002-01-30",
+      "date": "2026-12-27T04:35:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20020130a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20020130a",
+          "dnd/mc/mc20020130a",
+          "Mintiper's Chapbook - Part 10: Chronicler's Compendium"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ef9d4287eddb83bfda3c76775b249ff5f0d82067d708933f1e61ff9afb919cec",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        }
+      },
+      "terms": 433,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "справочник-летописца",
+        "записки-минтипера-часть-1",
+        "записки-минтипера-часть-2",
+        "записки-минтипера-часть-3",
+        "записки-минтипера-часть-4",
+        "записки-минтипера-часть-5",
+        "записки-минтипера-часть-7",
+        "записки-минтипера-часть-8",
+        "записки-минтипера-часть-9"
+      ],
+      "references": 426,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 10: Chronicler's Compendium By Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20020130a",
+      "printId": "dnd/mc/mc20020130a",
+      "mdxSha256": "90abcad0fc46838ad2bf285f9ea70691c7bb019a6fbfd08fa8c234fab2a82e5f",
+      "draftSha256": "11a6daaf9645973fdcae544006f2c17848c329457422af5de4d17d28c5564af6",
+      "snapshotSha256": "d5d6690b4478644146fdb4ce00064df910c5639420e1b6a94dad696e1432ac11",
+      "new": 96,
+      "changedLines": 16
+    },
+    {
+      "id": "WN-001",
+      "state": "done",
+      "title": "Змии Севера. Араутатор, Старая Белая Смерть",
+      "originalTitle": "Arauthator, “Old White Death”",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-11-21",
+      "date": "2026-12-27T04:41:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn",
+          "dnd/wn/20011121a",
+          "Wyrms of the North: Arauthator, \"Old White Death\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "1f71e1e928b88f6bd40bfb0505a2d2861f8732a7d0f50063d9988af03c162217",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-arauthator-2.jpg": {
+          "sha": "b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 230"
+        }
+      },
+      "terms": 391,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-араутатора",
+        "владения-араутатора",
+        "деяния-араутатора",
+        "судьба-араутатора",
+        "магия-араутатора",
+        "морозный-вихрь",
+        "таяние-льда",
+        "оковы-крыльев",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "references": 379,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 11/21/2001 Arauthator, \"Old White Death\" Dragon Magazine #230 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20011121wn",
+      "printId": "dnd/wn/20011121a",
+      "mdxSha256": "4a48ec0f1c897f2176fb289150d48c828f80fd6ce3faf244cc6a093834b78d84",
+      "draftSha256": "5d2206417c20049909c89bd8a558d24b6483717726a9a5aff220cacb6bf98a7f",
+      "snapshotSha256": "63a1a147f5c53d3967d79d452fc42373889855b479cba0c374c7cf23bbd279ed",
+      "new": 113,
+      "changedLines": 17
+    },
+    {
+      "id": "WN-002",
+      "state": "done",
+      "title": "Змии Севера. Арвейатурас, Белый Змий",
+      "originalTitle": "Arveiaturace, “The White Wyrm”",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-12-05",
+      "date": "2026-12-27T04:53:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn",
+          "dnd/wn/20011205a",
+          "Wyrms of the North: Arveiaturace, \"The White Wyrm\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "63a76b28b3301e5dbcce7b24a9f719d0dd9417ec0f03490410e0617109168dd4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-arveiaturace-1.jpg": {
+          "sha": "9d760647a48383b210823649871c41c443c81c7d7f7dee58d74401599679f6c7",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 231"
+        }
+      },
+      "terms": 351,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-арвейатурас",
+        "владения-арвейатурас",
+        "деяния-арвейатурас",
+        "судьба-арвейатурас",
+        "магия-арвейатурас",
+        "пробуждение-издали",
+        "новые-магические-предметы"
+      ],
+      "references": 339,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-balagos.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 12/05/2001 Arveiaturace, \"The White Wyrm\" Dragon Magazine #231 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20011205wn",
+      "printId": "dnd/wn/20011205a",
+      "mdxSha256": "00a73c84e97ff3b2caa2c72abbd181a71fe40dee91e56d1b89e5fe0143a01c40",
+      "draftSha256": "9d3733fbb060ef7a583c4a852b4fa646ed6e6107d2e37bf9782efe54808f3364",
+      "snapshotSha256": "76a7f74e055ea6ae670e4ffe8942f57f3f3f545eb90c9f9c97968e6399572ee9",
+      "new": 76,
+      "changedLines": 17
+    },
+    {
+      "id": "WN-003",
+      "state": "done",
+      "title": "Змии Севера. Балагос, Летучее Пламя",
+      "originalTitle": "Balagos, “The Flying Flame”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-01-30",
+      "date": "2026-12-27T04:59:50+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn",
+          "dnd/wn/20020130a",
+          "Wyrms of the North: Balagos, \"The Flying Flame\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "fbec4ddb42b7b3e92bd889cb6edb72142eca996aefca5a1c14951af9e9266dac",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/wyrms-of-the-north-arveiaturace"
+      ],
+      "outside": [
+        "http://www.wizards.com/catalog/product.asp?wtc11832"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-balagos-1.jpg": {
+          "sha": "93667517944722fb5e9b58a200c44c4c46e151fe22ce161a64a541c4c1fd4e51",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 232"
+        }
+      },
+      "terms": 451,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-летучего-пламени",
+        "владения-балагоса",
+        "деяния-балагоса",
+        "судьба-балагоса",
+        "магия-балагоса",
+        "удушающий-коготь",
+        "новые-черты",
+        "долгое-дыхание-общая-general",
+        "бодрствование-общая",
+        "об-авторе"
+      ],
+      "references": 439,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 01/30/2002 Balagos, \"The Flying Flame\" Dragon Magazine #232 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020130wn",
+      "printId": "dnd/wn/20020130a",
+      "mdxSha256": "905986c89b11aa27a034efa73fea94b7022a42e4c1470dbce92803cf60a296a5",
+      "draftSha256": "41dc72c78eba69e4172a50d3fcb3fb61491f0446389d7c894e4b4cbc78a74ccc",
+      "snapshotSha256": "2397f6d3420b55d07d25bb7cb283d9cb669b62059821b1c947869e8799b70828",
+      "new": 120,
+      "changedLines": 41
+    },
+    {
+      "id": "WN-004",
+      "state": "done",
+      "title": "Змии Севера. Клаугилияматар, Старая Костегрызка",
+      "originalTitle": "Claugiyliamatar, “Old Gnawbone”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-02-27",
+      "date": "2026-12-27T05:08:47+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn",
+          "dnd/wn/20020227a",
+          "Wyrms of the North: Claugiyliamatar, \"Old Gnawbone\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "5c39a2aeae32e8a508daa117d8993bb1c8a7897f5bd879900d7aff5ff6d37ac0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-claugiyliamatar-1.jpg": {
+          "sha": "8eb6122d7afea1e34bb3615b2419113eab71ab8c10e92c44efb1b3ba0ca7f152",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 233"
+        }
+      },
+      "terms": 426,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-клаугилияматар",
+        "владения-клаугилияматар",
+        "деяния-клаугилияматар",
+        "судьба-клаугилияматар",
+        "магия-клаугилияматар",
+        "силовые-когти",
+        "малый-огненный-шар",
+        "примечание",
+        "1",
+        "об-авторе"
+      ],
+      "references": 415,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 02/27/2002 Claugiyliamatar, \"Old Gnawbone\" Dragon Magazine #233 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020227wn",
+      "printId": "dnd/wn/20020227a",
+      "mdxSha256": "65f373108c376d4cea09562b23a1e642821c7b45e770f9094af320b3c9a48ddf",
+      "draftSha256": "64bfc0b7d4818c065f0327e49a4e2ff69fcce9da2fa7c0a1eaf880b8e8d61be2",
+      "snapshotSha256": "276f68e8a6c22ffe7142c29c1f901d52065a17aabb321b0ca8c2965bb4ed5b43",
+      "new": 85,
+      "changedLines": 44
+    },
+    {
+      "id": "WN-005",
+      "state": "done",
+      "title": "Змии Севера. Даурготот, Ползучая Гибель",
+      "originalTitle": "Daurgothoth, “The Creeping Doom”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-03-27",
+      "date": "2026-12-27T05:17:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn",
+          "dnd/wn/20020327a",
+          "Wyrms of the North: Daurgothoth, \"The Creeping Doom\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "117e89d14b63025ee5748f51dfbd08fb71d3f70e20d4fb931225e301110ed56c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.wizards.com/dnd/article.asp?x=dnd/we/we20010330a",
+        "http://www.wizards.com/catalog/product.asp?88169"
+      ],
+      "count": 3,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-daurgothoth-1.jpg": {
+          "sha": "a3e21a4b550f686583448bbfcca9716c4c21b8c0883d547548cc2ec0142a98bc",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 234"
+        }
+      },
+      "terms": 641,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-даурготота",
+        "владения-даурготота",
+        "деяния-даурготота",
+        "судьба-даурготота",
+        "магия-даурготота",
+        "разжижение-костей",
+        "проекция-иного-образа",
+        "костяные-чудовища",
+        "костяной-скрытень",
+        "бой",
+        "костяное-жало",
+        "бой-1",
+        "об-авторе"
+      ],
+      "references": 627,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 03/27/2002 Daurgothoth, \"The Creeping Doom\" Dragon Magazine #234 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020327wn",
+      "printId": "dnd/wn/20020327a",
+      "mdxSha256": "b10c3b952c13f93aa415a45ec97940fe12383e2db7d3b6ecf4721f94d04e71a9",
+      "draftSha256": "bd1ce22203b77094520e2c100bba5d8e9d568ad5245051e7193460ee6078af49",
+      "snapshotSha256": "c3ff39402e3772a4984932fe9e5b3f2e7b0b74f3ef382c6727f1386d9440c855",
+      "new": 106,
+      "changedLines": 33
+    },
+    {
+      "id": "WN-006",
+      "state": "done",
+      "title": "Змии Севера. Деззелдариндун Сереброкрыл",
+      "originalTitle": "Deszeldaryndun Silverwing",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-05-22",
+      "date": "2026-12-27T05:22:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+          "dnd/wn/20020522a",
+          "Wyrms of the North: Deszeldaryndun"
+        ]
+      ],
+      "local": 1,
+      "checksum": "23238c6139f30e5bd88fcac99b8768e7b62f42ec65c7a678c0f1102067dd8c6a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-deszeldaryndun-silverwing-1.jpg": {
+          "sha": "06817198d6974add363b770025044ea6eb98478cc552f0a49ec9ca7090b7219d",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 236"
+        }
+      },
+      "terms": 438,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-деззелдариндуна",
+        "владения-деззелдариндуна",
+        "деяния-деззелдариндуна",
+        "судьба-деззелдариндуна",
+        "магия-деззелдариндуна",
+        "мягкое-дыхание",
+        "сторожевая-труба",
+        "ледяная-лапа",
+        "волшебная-память",
+        "проекция-нескольких-образов",
+        "об-авторе"
+      ],
+      "references": 427,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 05/22/2002 Deszeldaryndun Dragon Magazine #236 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020522wn",
+      "printId": "dnd/wn/20020522a",
+      "mdxSha256": "873d989c5e124c2e2cf9aae627c82c817689b5ae8d2b4b65c972bf050a1fc107",
+      "draftSha256": "56551712196f6e2ed33a1d7ab8b3cde1659a75798cc7f1e0e5e6f57e0f45d5c2",
+      "snapshotSha256": "41595a18c19e6859c35109f93e374be52ff44e5283b4638981c14b17b441fe24",
+      "new": 82,
+      "changedLines": 29
+    },
+    {
+      "id": "WN-007",
+      "state": "done",
+      "title": "Змии Севера. Галадэрос, Закатное Пламя",
+      "originalTitle": "Galadaeros, “Sunset Flame”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-08-28",
+      "date": "2026-12-27T05:31:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn",
+          "dnd/wn/20020828a",
+          "Wyrms of the North: Galadaeros, \"Sunset Flame\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "45d0d910d2839893cf2e1ff5c0bfbf57c774ae80bafe3036d535c2398d011eb8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-galadaeros-1.jpg": {
+          "sha": "c00b4fda309d400c916001f2b4e21347dbe53bf9b46a429158d5406a25674fdd",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 239"
+        }
+      },
+      "terms": 423,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-галадэроса",
+        "владения-галадэроса",
+        "деяния-галадэроса",
+        "судьба-галадэроса",
+        "магия-галадэроса",
+        "чешуйные-шпоры",
+        "подхват-когтями",
+        "об-авторе"
+      ],
+      "references": 413,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 08/28/2002 Galadaeros, \"Sunset Flame\" Dragon Magazine #239 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20020828wn",
+      "printId": "dnd/wn/20020828a",
+      "mdxSha256": "8b96b32894e8f853a5056002bfdd73384909d361c3562b14b15e01133fb2b101",
+      "draftSha256": "3e0867f183cffbe301f1905d840bc7204480d48533fe312baaf9d314407b7fc6",
+      "snapshotSha256": "cd06c2fd591ee7734d17c160a80970557c92e465e3f1ef054bb5e36f22dc02f9",
+      "new": 161,
+      "changedLines": 33
+    }
+  ],
+  "pairs": 4158,
+  "uniqueImages": 13,
+  "new": 1099,
+  "changedLines": 265
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RL-083",
+  "digest": "db56193acfed5ccedadadabf780dab6310569f99bebf0edfd0358af79084883b",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/realmslore-safeholds-part-3.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 2,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-safeholds-part-3",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

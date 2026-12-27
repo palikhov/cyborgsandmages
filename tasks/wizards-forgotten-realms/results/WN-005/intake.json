@@ -1,0 +1,28 @@
+{
+  "id": "WN-005",
+  "slug": "wyrms-of-the-north-daurgothoth",
+  "hashes": {
+    "draft": "bd1ce22203b77094520e2c100bba5d8e9d568ad5245051e7193460ee6078af49",
+    "snapshot": "c3ff39402e3772a4984932fe9e5b3f2e7b0b74f3ef382c6727f1386d9440c855",
+    "glossary": "961173ca04ae411108c0982c301accfa2eacab60e6d5066e5cf446adf777d9e8"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "High Road",
+      "proposed": "Высокая дорога",
+      "current": [
+        "Высокая дорога"
+      ]
+    },
+    {
+      "name": "astral projection",
+      "proposed": "астральная проекция",
+      "current": [
+        "астральная проекция"
+      ]
+    }
+  ]
+}

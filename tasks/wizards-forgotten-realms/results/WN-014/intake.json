@@ -1,0 +1,702 @@
+{
+  "id": "WN-014",
+  "slug": "wyrms-of-the-north-lhammaruntosz",
+  "hashes": {
+    "draft": "cd0f02952a24e9d8588507795c212259510ccb12e3ca979b6b966789c3f4d71c",
+    "snapshot": "eaed0d64a27acc234fba6e4f93d3cf17e7fef7ad8839773692e2c72518a831ad",
+    "glossary": "5400ced3eb8e2a7ed121c8b8ce19111765479be50836d6e0cbabdc1c4c3a702a"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Lhammaruntosz, \"Claws of the Coast\"",
+      "proposed": "Змии Севера. Лхаммарунтос, Когти Побережья",
+      "current": [
+        "Змии Севера. Лхаммарунтос, Когти Побережья"
+      ]
+    },
+    {
+      "name": "Lhammaruntosz, “Claws of the Coast”",
+      "proposed": "Лхаммарунтос, Когти Побережья",
+      "current": [
+        "Лхаммарунтос, Когти Побережья"
+      ]
+    },
+    {
+      "name": "Lhammaruntosz",
+      "proposed": "Лхаммарунтос",
+      "current": [
+        "Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "Claws of the Coast",
+      "proposed": "Когти Побережья",
+      "current": [
+        "Когти Побережья"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #245",
+      "proposed": "журнал Dragon № 245",
+      "current": [
+        "журнал Dragon № 245"
+      ]
+    },
+    {
+      "name": "Draconic Names",
+      "proposed": "Драконьи имена",
+      "current": [
+        "Драконьи имена"
+      ]
+    },
+    {
+      "name": "usename",
+      "proposed": "«обиходное имя»",
+      "current": [
+        "«обиходное имя»"
+      ]
+    },
+    {
+      "name": "secret syllables",
+      "proposed": "«тайные слоги»",
+      "current": [
+        "«тайные слоги»"
+      ]
+    },
+    {
+      "name": "Mist",
+      "proposed": "Туман",
+      "current": [
+        "туман",
+        "Туман"
+      ]
+    },
+    {
+      "name": "Bloodbror",
+      "proposed": "Бладброр",
+      "current": [
+        "Бладброр"
+      ]
+    },
+    {
+      "name": "namesake",
+      "proposed": "«тёзка»",
+      "current": [
+        "«тёзка»"
+      ]
+    },
+    {
+      "name": "ancient wyrms",
+      "proposed": "древние Змии",
+      "current": [
+        "древние драконы"
+      ]
+    },
+    {
+      "name": "Lhammarar",
+      "proposed": "Лхаммарар",
+      "current": [
+        "Лхаммарар"
+      ]
+    },
+    {
+      "name": "Tauntzoth",
+      "proposed": "Таунцот",
+      "current": [
+        "Таунцот"
+      ]
+    },
+    {
+      "name": "The Claws of the Coast",
+      "proposed": "Когти Побережья",
+      "current": [
+        "Когти Побережья"
+      ]
+    },
+    {
+      "name": "merchant shipping line",
+      "proposed": "морская торговля на собственных судах",
+      "current": [
+        "морская торговля на собственных судах"
+      ]
+    },
+    {
+      "name": "buyers",
+      "proposed": "скупщики",
+      "current": [
+        "скупщики"
+      ]
+    },
+    {
+      "name": "cargo-escort agents",
+      "proposed": "агенты, сопровождающие грузы",
+      "current": [
+        "агенты, сопровождающие грузы"
+      ]
+    },
+    {
+      "name": "acid-ball explosions",
+      "proposed": "взрывы кислотных шаров",
+      "current": [
+        "взрывы кислотных шаров"
+      ]
+    },
+    {
+      "name": "wands of energy substititon (acid) fireball",
+      "proposed": "волшебные палочки огненного шара с Заменой энергии (кислота)",
+      "current": [
+        "волшебные палочки огненного шара с Заменой энергии (кислота)"
+      ]
+    },
+    {
+      "name": "fast mail",
+      "proposed": "«скорая почта»",
+      "current": [
+        "«скорая почта»"
+      ]
+    },
+    {
+      "name": "dropline",
+      "proposed": "«почтовая снасть»",
+      "current": [
+        "«почтовая снасть»"
+      ]
+    },
+    {
+      "name": "mesh bag",
+      "proposed": "сетчатый мешок",
+      "current": [
+        "сетчатый мешок"
+      ]
+    },
+    {
+      "name": "Mother Wyrm",
+      "proposed": "Матушка Драконица",
+      "current": [
+        "Матушка Драконица"
+      ]
+    },
+    {
+      "name": "Scaly Eye",
+      "proposed": "«Чешуйчатое Око»",
+      "current": [
+        "«Чешуйчатое Око»"
+      ]
+    },
+    {
+      "name": "The Scaly Eye",
+      "proposed": "Чешуйчатое Око",
+      "current": [
+        "Чешуйчатое Око"
+      ]
+    },
+    {
+      "name": "Scaly Eye banner",
+      "proposed": "знамя «Чешуйчатого Ока»",
+      "current": [
+        "знамя «Чешуйчатого Ока»"
+      ]
+    },
+    {
+      "name": "pennant",
+      "proposed": "вымпел",
+      "current": [
+        "вымпел"
+      ]
+    },
+    {
+      "name": "dragon scales",
+      "proposed": "драконьи чешуйки",
+      "current": [
+        "драконьи чешуйки"
+      ]
+    },
+    {
+      "name": "ship captains",
+      "proposed": "капитаны кораблей",
+      "current": [
+        "капитаны кораблей"
+      ]
+    },
+    {
+      "name": "Essegn Anarvible of Neverwinter",
+      "proposed": "Эссегн Анарвибл из Невервинтера",
+      "current": [
+        "Эссегн Анарвибл из Невервинтера"
+      ]
+    },
+    {
+      "name": "Essegn Anarvible",
+      "proposed": "Эссегн Анарвибл",
+      "current": [
+        "Эссегн Анарвибл"
+      ]
+    },
+    {
+      "name": "Essegn",
+      "proposed": "Эссегн",
+      "current": [
+        "Эссегн"
+      ]
+    },
+    {
+      "name": "Anarvible",
+      "proposed": "Анарвибл",
+      "current": [
+        "Анарвибл"
+      ]
+    },
+    {
+      "name": "Rethnor Redcloak",
+      "proposed": "Ретнор Красный Плащ",
+      "current": [
+        "Ретнор Красный Плащ"
+      ]
+    },
+    {
+      "name": "Rethnor",
+      "proposed": "Ретнор",
+      "current": [
+        "Ретнор"
+      ]
+    },
+    {
+      "name": "The Rise of Lhammaruntosz",
+      "proposed": "Как возвысилась Лхаммарунтос",
+      "current": [
+        "Как возвысилась Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "Tauntzoth of the Rocks",
+      "proposed": "Таунцот со Скал",
+      "current": [
+        "Таунцот со Скал"
+      ]
+    },
+    {
+      "name": "the Rocks",
+      "proposed": "Скалы",
+      "current": [
+        "Скалы"
+      ]
+    },
+    {
+      "name": "Finback",
+      "proposed": "Плавник",
+      "current": [
+        "Плавник"
+      ]
+    },
+    {
+      "name": "overdragon",
+      "proposed": "дракон-владыка",
+      "current": [
+        "дракон-владыка"
+      ]
+    },
+    {
+      "name": "the Unseen",
+      "proposed": "Незримый",
+      "current": [
+        "Незримый"
+      ]
+    },
+    {
+      "name": "Dark Doom",
+      "proposed": "«Тёмный Рок»",
+      "current": [
+        "«Тёмный Рок»"
+      ]
+    },
+    {
+      "name": "Rauthra",
+      "proposed": "Раутра",
+      "current": [
+        "Раутра"
+      ]
+    },
+    {
+      "name": "the Curse of the Unseen",
+      "proposed": "«Проклятие Незримого»",
+      "current": [
+        "«Проклятие Незримого»"
+      ]
+    },
+    {
+      "name": "The Wandering Wyrm",
+      "proposed": "«Странствующая драконица»",
+      "current": [
+        "«Странствующая драконица»"
+      ]
+    },
+    {
+      "name": "Aldersound Bucklebar",
+      "proposed": "Олдерсаунд Баклбар",
+      "current": [
+        "Олдерсаунд Баклбар"
+      ]
+    },
+    {
+      "name": "Aldersound",
+      "proposed": "Олдерсаунд",
+      "current": [
+        "Олдерсаунд"
+      ]
+    },
+    {
+      "name": "Bucklebar",
+      "proposed": "Баклбар",
+      "current": [
+        "Баклбар"
+      ]
+    },
+    {
+      "name": "Broken Bone",
+      "proposed": "Сломанная Кость",
+      "current": [
+        "Сломанная Кость"
+      ]
+    },
+    {
+      "name": "Broken Bone orc horde",
+      "proposed": "орочья орда Сломанной Кости",
+      "current": [
+        "орочья орда Сломанной Кости"
+      ]
+    },
+    {
+      "name": "wyrm gliding by night",
+      "proposed": "«дракон, скользящий в ночи»",
+      "current": [
+        "«дракон, скользящий в ночи»"
+      ]
+    },
+    {
+      "name": "Havilar Culdorn",
+      "proposed": "Хавилар Кулдорн",
+      "current": [
+        "Хавилар Кулдорн"
+      ]
+    },
+    {
+      "name": "Havilar",
+      "proposed": "Хавилар",
+      "current": [
+        "Хавилар"
+      ]
+    },
+    {
+      "name": "Culdorn",
+      "proposed": "Кулдорн",
+      "current": [
+        "Кулдорн"
+      ]
+    },
+    {
+      "name": "Blackbacks Trading Coster",
+      "proposed": "торговое товарищество «Черноспинки»",
+      "current": [
+        "торговое товарищество «Черноспинки»"
+      ]
+    },
+    {
+      "name": "Blackbacks",
+      "proposed": "«Черноспинки»",
+      "current": [
+        "«Черноспинки»"
+      ]
+    },
+    {
+      "name": "Battle of Blazing Sails",
+      "proposed": "битва Пылающих Парусов",
+      "current": [
+        "битва Пылающих Парусов"
+      ]
+    },
+    {
+      "name": "resting lair",
+      "proposed": "«логово для отдыха»",
+      "current": [
+        "«логово для отдыха»"
+      ]
+    },
+    {
+      "name": "Skarlthoon",
+      "proposed": "Скарлтун",
+      "current": [
+        "Скарлтун"
+      ]
+    },
+    {
+      "name": "Snarljaws",
+      "proposed": "Рычепасть",
+      "current": [
+        "Рычепасть"
+      ]
+    },
+    {
+      "name": "Velen",
+      "proposed": "Велен",
+      "current": [
+        "Велен"
+      ]
+    },
+    {
+      "name": "merchant fleet",
+      "proposed": "торговый флот",
+      "current": [
+        "торговый флот"
+      ]
+    },
+    {
+      "name": "Draeth",
+      "proposed": "Дрейт",
+      "current": [
+        "Дрейт"
+      ]
+    },
+    {
+      "name": "Leilon",
+      "proposed": "Лейлон",
+      "current": [
+        "Лейлон"
+      ]
+    },
+    {
+      "name": "Astlarthe",
+      "proposed": "Астларта",
+      "current": [
+        "Астларта"
+      ]
+    },
+    {
+      "name": "Dlareen",
+      "proposed": "Дларин",
+      "current": [
+        "Дларин"
+      ]
+    },
+    {
+      "name": "Mother",
+      "proposed": "«Матушка»",
+      "current": [
+        "Матушка",
+        "«Матушка»"
+      ]
+    },
+    {
+      "name": "Luskanite",
+      "proposed": "лусканский",
+      "current": [
+        "лусканский"
+      ]
+    },
+    {
+      "name": "very old",
+      "proposed": "очень старый",
+      "current": [
+        "очень старый"
+      ]
+    },
+    {
+      "name": "Dragon Sage",
+      "proposed": "«Знаток Драконов»",
+      "current": [
+        "«Знаток Драконов»"
+      ]
+    },
+    {
+      "name": "cables",
+      "proposed": "тросы",
+      "current": [
+        "тросы"
+      ]
+    },
+    {
+      "name": "keel-trunks",
+      "proposed": "«килевые тумбы»",
+      "current": [
+        "«килевые тумбы»"
+      ]
+    },
+    {
+      "name": "deck-rail",
+      "proposed": "фальшборт",
+      "current": [
+        "фальшборт"
+      ]
+    },
+    {
+      "name": "Mother Claws",
+      "proposed": "Матушка Когти",
+      "current": [
+        "Матушка Когти"
+      ]
+    },
+    {
+      "name": "Lhammaruntosz's Lair",
+      "proposed": "Логово Лхаммарунтос",
+      "current": [
+        "Логово Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "hoard-lair",
+      "proposed": "логово-сокровищница",
+      "current": [
+        "логово-сокровищница"
+      ]
+    },
+    {
+      "name": "Lathtarl's Lantern",
+      "proposed": "Фонарь Латтарла",
+      "current": [
+        "Фонарь Латтарла"
+      ]
+    },
+    {
+      "name": "Lathtarl",
+      "proposed": "Латтарл",
+      "current": [
+        "Латтарл"
+      ]
+    },
+    {
+      "name": "Inglas Pholdaruk",
+      "proposed": "Инглас Фолдарук",
+      "current": [
+        "Инглас Фолдарук"
+      ]
+    },
+    {
+      "name": "Inglas",
+      "proposed": "Инглас",
+      "current": [
+        "Инглас"
+      ]
+    },
+    {
+      "name": "Pholdaruk",
+      "proposed": "Фолдарук",
+      "current": [
+        "Фолдарук"
+      ]
+    },
+    {
+      "name": "Lhammaruntosz's Domain",
+      "proposed": "Владения Лхаммарунтос",
+      "current": [
+        "Владения Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "The Deeds of Lhammaruntosz",
+      "proposed": "Деяния Лхаммарунтос",
+      "current": [
+        "Деяния Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "very old bronze dragon",
+      "proposed": "очень старый бронзовый дракон",
+      "current": [
+        "очень старый бронзовый дракон"
+      ]
+    },
+    {
+      "name": "healing burst",
+      "proposed": "всплеск исцеления",
+      "current": [
+        "всплеск исцеления"
+      ]
+    },
+    {
+      "name": "Lhammaruntosz's Fate",
+      "proposed": "Судьба Лхаммарунтос",
+      "current": [
+        "Судьба Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "weredragonhood",
+      "proposed": "способность стать «драконом-оборотнем»",
+      "current": [
+        "способность стать «драконом-оборотнем»"
+      ]
+    },
+    {
+      "name": "weredragon-humans",
+      "proposed": "люди, способные обращаться в драконов",
+      "current": [
+        "люди, способные обращаться в драконов"
+      ]
+    },
+    {
+      "name": "slave-steed",
+      "proposed": "подневольный скакун",
+      "current": [
+        "подневольный скакун"
+      ]
+    },
+    {
+      "name": "Lhammaruntosz's Magic",
+      "proposed": "Магия Лхаммарунтос",
+      "current": [
+        "Магия Лхаммарунтос"
+      ]
+    },
+    {
+      "name": "acid-ball wand",
+      "proposed": "«палочка кислотного шара»",
+      "current": [
+        "«палочка кислотного шара»"
+      ]
+    },
+    {
+      "name": "Malaeragoth",
+      "proposed": "Малаэрагот",
+      "current": [
+        "Малаэрагот"
+      ]
+    },
+    {
+      "name": "Game Resources",
+      "proposed": "Материалы для игры",
+      "current": [
+        "Материалы для игры"
+      ]
+    },
+    {
+      "name": "Tolkien",
+      "proposed": "Толкин",
+      "current": [
+        "Толкин"
+      ]
+    },
+    {
+      "name": "Dunsany",
+      "proposed": "Дансени",
+      "current": [
+        "Дансени"
+      ]
+    },
+    {
+      "name": "Leiber",
+      "proposed": "Лейбер",
+      "current": [
+        "Лейбер"
+      ]
+    },
+    {
+      "name": "Zelazny",
+      "proposed": "Желязны",
+      "current": [
+        "Желязны"
+      ]
+    }
+  ]
+}

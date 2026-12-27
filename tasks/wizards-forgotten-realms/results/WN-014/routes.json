@@ -1,0 +1,39 @@
+{
+  "id": "WN-014",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030326a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Lhammaruntosz Claws of Coast.html",
+      "title": "Wyrms of the North: Lhammaruntosz, \"Claws of the Coast\"",
+      "printId": "dnd/wn/20030326a",
+      "listedId": "dnd/wn/20030326a",
+      "encoding": "utf-8",
+      "sha256": "2592bfd1353353216bb5c6df9cd784d5a7f078004a78ff6455d2a5c905aae6ec",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_245_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/c08c9412868c38eb87d93529a5be394ff3827ab35f3044ad044235a47dc3064c.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101194606id_/http://archive.wizards.com/dnd/images/dragon_245_med.jpg",
+      "sha256": "c08c9412868c38eb87d93529a5be394ff3827ab35f3044ad044235a47dc3064c",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

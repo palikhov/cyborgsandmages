@@ -1,0 +1,41 @@
+{
+  "id": "WN-015",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030423a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Malaeragoth Dragon Unseen.html",
+      "title": "Wyrms of the North: Malaeragoth, \"The Dragon Unseen\"",
+      "printId": "dnd/wn/20030423a",
+      "listedId": "dnd/wn/20030423a",
+      "encoding": "windows-1252",
+      "sha256": "88dd06b763a175187b2eeb5ab966bbacd16ed09bee648af4103f209dc7cc7c2e",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "displayWidth": 87,
+      "displayHeight": 76,
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_246_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/f02464e731e9a06443a9716532313adc0c34d1e7003f5e527c503504249826bd.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101195801id_/http://archive.wizards.com/dnd/images/dragon_246_med.jpg",
+      "sha256": "f02464e731e9a06443a9716532313adc0c34d1e7003f5e527c503504249826bd",
+      "width": 186,
+      "height": 235,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

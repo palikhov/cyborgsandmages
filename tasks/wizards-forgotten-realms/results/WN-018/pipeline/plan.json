@@ -1,0 +1,23 @@
+{
+  "id": "WN-018",
+  "digest": "6825b2542caf2b2931f739ccae119aa430936488e409dbd2481e8b5d7ab54120",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/wyrms-of-the-north-mornauguth.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/wyrms-of-the-north-mornauguth",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

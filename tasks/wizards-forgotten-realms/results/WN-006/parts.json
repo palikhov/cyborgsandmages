@@ -1,0 +1,631 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Deszeldaryndun.html",
+      "title": "Wyrms of the North: Deszeldaryndun",
+      "printId": "dnd/wn/20020522a",
+      "listedId": "fr/fx20020522wn",
+      "encoding": "utf-8",
+      "sha256": "7cc8e53c15e194e6c01b6a83cec7cce9a64fce2501bf8031e1fe316d3f051d46",
+      "type": "html",
+      "headline": "Wyrms of the North 05/22/2002 Deszeldaryndun Dragon Magazine #236 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+      "print": "http://www.wizards.com/default.asp?x=dnd/wn/20020522a&pf=true",
+      "date": "2002-05-22",
+      "by": "Ed Greenwood",
+      "first": "The pryings of Volo (polished somewhat by Elminster, whose eyebrows rose on more than one occas",
+      "last": "bsite with the addition of game statistics and updated spells and magic items for the new D&D .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn\">Deszeldaryndun Silverwing</a> (2002-05-22)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn\">Wyrms of the North: Deszeldaryndun Silverwing</a> (2002-05-22)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+          "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+          "alt": null,
+          "html": [
+            "88",
+            null
+          ],
+          "linked": false
+        },
+        {
+          "url": "http://www.wizards.com/dnd/images/dragon_236_med.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/06817198d6974add363b770025044ea6eb98478cc552f0a49ec9ca7090b7219d.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101200508id_/http://archive.wizards.com/dnd/images/dragon_236_med.jpg",
+          "sha256": "06817198d6974add363b770025044ea6eb98478cc552f0a49ec9ca7090b7219d",
+          "width": 186,
+          "height": 236,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/dragon_236_med.jpg",
+          "alt": null,
+          "html": [
+            "186",
+            "236"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "WN-001",
+      "date": "2001-11-21",
+      "x": "fr/fx20011121wn",
+      "printId": "dnd/wn/20011121a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20011121a&pf=true"
+      ],
+      "html": "Wyrms of the North: Arauthator, \"Old White Death\"",
+      "header": "Wyrms of the North 11/21/2001 Arauthator, \"Old White Death\" Dragon Magazine #230 By Ed Greenwood with supplementary material provided by Eric L. Boyd ",
+      "slug": "wyrms-of-the-north-arauthator",
+      "body": "590",
+      "sha256": "34c0ee5fabe1a6463893522a6877ffb048058b23c00956ab55efcd3dbca974e4",
+      "encoding": "utf-8",
+      "length": 23126,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-002",
+      "date": "2001-12-05",
+      "x": "fr/fx20011205wn",
+      "printId": "dnd/wn/20011205a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20011205a&pf=true"
+      ],
+      "html": "Wyrms of the North: Arveiaturace, \"The White Wyrm\"",
+      "header": "Wyrms of the North 12/05/2001 Arveiaturace, \"The White Wyrm\" Dragon Magazine #231 By Ed Greenwood with supplementary material provided by Eric L. Boyd ",
+      "slug": "wyrms-of-the-north-arveiaturace",
+      "body": "590",
+      "sha256": "68a81e804feb60939ef07968f3b88e28ceec19b8ab9b13b263cb4bc443bd6edb",
+      "encoding": "utf-8",
+      "length": 21822,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-003",
+      "date": "2002-01-30",
+      "x": "fr/fx20020130wn",
+      "printId": "dnd/wn/20020130a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20020130a&pf=true"
+      ],
+      "html": "Wyrms of the North: Balagos, \"The Flying Flame\"",
+      "header": "Wyrms of the North 01/30/2002 Balagos, \"The Flying Flame\" Dragon Magazine #232 By Ed Greenwood with supplementary material provided by Eric L. Boyd ",
+      "slug": "wyrms-of-the-north-balagos",
+      "body": "590",
+      "sha256": "a0d1a73b85c3525bb42b2b18fd193219157f38c278c4ea6f27aa1adb3b3cb37e",
+      "encoding": "utf-8",
+      "length": 29119,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-004",
+      "date": "2002-02-27",
+      "x": "fr/fx20020227wn",
+      "printId": "dnd/wn/20020227a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20020227a&pf=true"
+      ],
+      "html": "Wyrms of the North: Claugiyliamatar, \"Old Gnawbone\"",
+      "header": "Wyrms of the North 02/27/2002 Claugiyliamatar, \"Old Gnawbone\" Dragon Magazine #233 By Ed Greenwood with supplementary material provided by Eric L. Boyd ",
+      "slug": "wyrms-of-the-north-claugiyliamatar",
+      "body": "590",
+      "sha256": "1c56707b73193d89f96c8f922c5d985729c32137671b8c0a796be1d35f671e76",
+      "encoding": "utf-8",
+      "length": 29629,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-005",
+      "date": "2002-03-27",
+      "x": "fr/fx20020327wn",
+      "printId": "dnd/wn/20020327a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20020327a&pf=true"
+      ],
+      "html": "Wyrms of the North: Daurgothoth, \"The Creeping Doom\"",
+      "header": "Wyrms of the North 03/27/2002 Daurgothoth, \"The Creeping Doom\" Dragon Magazine #234 By Ed Greenwood with supplementary material provided by Eric L. Boyd ",
+      "slug": "wyrms-of-the-north-daurgothoth",
+      "body": "590",
+      "sha256": "12b6c7f4c9a99bfa47bb9d2554fc1e09a353c4b2e6d374445804230e918617c0",
+      "encoding": "utf-8",
+      "length": 34708,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-006",
+      "date": "2002-05-22",
+      "x": "fr/fx20020522wn",
+      "printId": "dnd/wn/20020522a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20020522a&pf=true"
+      ],
+      "html": "Wyrms of the North: Deszeldaryndun",
+      "header": "Wyrms of the North 05/22/2002 Deszeldaryndun Dragon Magazine #236 By Ed Greenwood with supplementary material provided by Eric L. Boyd ",
+      "slug": "wyrms-of-the-north-deszeldaryndun-silverwing",
+      "body": "590",
+      "sha256": "7cc8e53c15e194e6c01b6a83cec7cce9a64fce2501bf8031e1fe316d3f051d46",
+      "encoding": "utf-8",
+      "length": 24565,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-007",
+      "date": "2002-08-28",
+      "x": "fr/fx20020828wn",
+      "printId": "dnd/wn/20020828a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20020828a&pf=true"
+      ],
+      "html": "Wyrms of the North: Galadaeros, \"Sunset Flame\"",
+      "header": "Wyrms of the North 08/28/2002 Galadaeros, \"Sunset Flame\" Dragon Magazine #239 By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-galadaeros",
+      "body": "590",
+      "sha256": "350b7792a300f3fd71660efde2e34f9d1806688ea0a4556466122aaf577bc67c",
+      "encoding": "utf-8",
+      "length": 28462,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-008",
+      "date": "2002-09-25",
+      "x": "fr/fx20020925wn",
+      "printId": "fr/fx20020925wn",
+      "printed": [
+        "article.asp?x=fr/fx20020925wn,0",
+        "article.asp?x=fr/fx20020925wn,0"
+      ],
+      "html": "Forgotten Realms - Wyrms of the North: Gaulauntyr",
+      "header": "Wyrms of the North Gaulauntyr, \"Glorytongue\" Dragon Magazine #240 By Ed Greenwood with supplementary material provided by Sean K Reynolds The investig",
+      "slug": "wyrms-of-the-north-gaulauntyr",
+      "body": "580",
+      "sha256": "45d3fb01a450223a5b10710f701d4ad28869eebb2bf2ff9e71a2e47c31d04047",
+      "encoding": "utf-8",
+      "length": 21178,
+      "images": 3,
+      "linked": 0
+    },
+    {
+      "id": "WN-009",
+      "date": "2002-10-23",
+      "x": "fr/fx20021023wn",
+      "printId": "dnd/wn/20021023a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20021023a&pf=true"
+      ],
+      "html": "Wyrms of the North: Hoondarrh, \"Red Rage\"",
+      "header": "Wyrms of the North 10/23/2002 Hoondarrh, \"Red Rage\" Dragon Magazine #241 By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-hoondarrh",
+      "body": "590",
+      "sha256": "40c6e8691c46bb1956b10270f4bfed45f7b960b7ef2c419d051c631bbffac9c0",
+      "encoding": "utf-8",
+      "length": 28158,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-010",
+      "date": "2002-11-20",
+      "x": "fr/fx20021120wn",
+      "printId": "dnd/wn/20021120a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20021120a&pf=true"
+      ],
+      "html": "Wyrms of the North: Iymrith, \"The Dragon of the Statues\"",
+      "header": "Wyrms of the North 11/20/2002 Iymrith, \"The Dragon of the Statues\" Dragon Magazine #242 By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-iymrith",
+      "body": "590",
+      "sha256": "e78ef63a57e624e218ccbc45bce27e2524cc16aca347cab6bbc989012b67cd4a",
+      "encoding": "utf-8",
+      "length": 28153,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-011",
+      "date": "2002-12-18",
+      "x": "fr/fx20021218wn",
+      "printId": "dnd/wn/20021218a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20021218a&pf=true"
+      ],
+      "html": "Wyrms of the North: Jalanvaloss, \"The Wyrm of Many Spells\"",
+      "header": "Wyrms of the North 12/18/2002 Jalanvaloss, \"The Wyrm of Many Spells\" Dragon Magazine #243 By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-jalanvaloss",
+      "body": "590",
+      "sha256": "102ab69a1568c3dde43287e09b6bf83b296d38155621a8ae94a385dabd7c148f",
+      "encoding": "utf-8",
+      "length": 21710,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-012",
+      "date": "2003-01-29",
+      "x": "fr/fx20030129wn",
+      "printId": "dnd/wn/20030129a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030129a&pf=true"
+      ],
+      "html": "Wyrms of the North: Felgolos, \"The Flying Misfortune\"",
+      "header": "Wyrms of the North 01/29/2003 Felgolos, \"The Flying Misfortune\" Dragon Magazine #238 By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-felgolos",
+      "body": "590",
+      "sha256": "56c1ab47d02351894a6b45fa9659633c2da9b9ab99ee4f7af83a8b1fb1a77433",
+      "encoding": "utf-8",
+      "length": 21685,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-013",
+      "date": "2003-02-26",
+      "x": "fr/fx20030226wn",
+      "printId": "dnd/wn/20030226a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030226a&pf=true"
+      ],
+      "html": "Wyrms of the North: Klauth, \"Old Snarl\"",
+      "header": "Wyrms of the North 02/26/2003 Klauth, \"Old Snarl\" Dragon Magazine #244 By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-klauth",
+      "body": "590",
+      "sha256": "33ffba2f47ca1f52636d589e909079f3e48f0d4c64c526bf2c613719aa9b8154",
+      "encoding": "utf-8",
+      "length": 24303,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-014",
+      "date": "2003-03-26",
+      "x": "dnd/wn/20030326a",
+      "printId": "dnd/wn/20030326a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030326a&pf=true"
+      ],
+      "html": "Wyrms of the North: Lhammaruntosz, \"Claws of the Coast\"",
+      "header": "Wyrms of the North 03/26/2003 Lhammaruntosz, \"Claws of the Coast\" (Dragon Magazine #245) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-lhammaruntosz",
+      "body": "590",
+      "sha256": "2592bfd1353353216bb5c6df9cd784d5a7f078004a78ff6455d2a5c905aae6ec",
+      "encoding": "utf-8",
+      "length": 26554,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-015",
+      "date": "2003-04-23",
+      "x": "dnd/wn/20030423a",
+      "printId": "dnd/wn/20030423a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030423a&pf=true"
+      ],
+      "html": "Wyrms of the North: Malaeragoth, \"The Dragon Unseen\"",
+      "header": "Wyrms of the North Thalagyrt, \"Old Lord Memory\" Saryndalaghlothtor, \"Lady Gemcloak\" Raulothim, \"The Silent Shadow\" Palarandusk, \"The Unseen Protector\" Olothontor, \"The Minstrel Wyrm\" Nymmurh, \"The Wyrm Who Watches\" Nurvureem, \"The Dark Lady\" Mornauguth, \"The Moor Dragon\" Eldenser, \"The Worm Who Hides in Blades\" Miirym, \"The Sentinel Wyrm\" Malaeragoth, \"The Dragon Unseen\" Lhammaruntosz, \"Claws of the Coast\" Klauth, \"Old Snarl\" Felgolos, \"The Flying Misfortune\" Jalanvaloss, \"The Wyrm of Many Spells\" Iymrith, \"The Dragon of the Statues\" Hoondarrh, \"Red Rage\" Gaulauntyr, \"Glorytongue\" Galadaeros, \"Sunset Flame\" Deszeldaryndun Silverwing Daurgothoth, \"The Creeping Doom\" Claugiyliamatar, \"Old Gnawbone\" Balagos, \"The Flying Flame\" Arveiaturace, \"The White Wyrm\" Arauthator, \"Old White Death\"",
+      "slug": "wyrms-of-the-north-malaeragoth",
+      "body": "570",
+      "sha256": "88dd06b763a175187b2eeb5ab966bbacd16ed09bee648af4103f209dc7cc7c2e",
+      "encoding": "windows-1252",
+      "length": 24117,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-016",
+      "date": "2003-05-21",
+      "x": "dnd/wn/20030521a",
+      "printId": "dnd/wn/20030521a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030521a&pf=true"
+      ],
+      "html": "Wyrms of the North: Miirym, \"The Sentinel Wyrm\"",
+      "header": "Wyrms of the North 05/21/2003 Miirym, \"The Sentinel Wyrm\" (Dragon Magazine #247) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-miirym",
+      "body": "590",
+      "sha256": "2c273205f09c91f1d57a9883e7080cd03c25d85c36d4861bb899ad06e303e70f",
+      "encoding": "utf-8",
+      "length": 31569,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-017",
+      "date": "2003-06-18",
+      "x": "dnd/wn/20030618a",
+      "printId": "dnd/wn/20030618a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030618a&pf=true"
+      ],
+      "html": "Wyrms of the North: Eldenser, \"The Worm Who Hides in Blades\"",
+      "header": "Wyrms of the North Thalagyrt, \"Old Lord Memory\" Saryndalaghlothtor, \"Lady Gemcloak\" Raulothim, \"The Silent Shadow\" Palarandusk, \"The Unseen Protector\" Olothontor, \"The Minstrel Wyrm\" Nymmurh, \"The Wyrm Who Watches\" Nurvureem, \"The Dark Lady\" Mornauguth, \"The Moor Dragon\" Eldenser, \"The Worm Who Hides in Blades\" Miirym, \"The Sentinel Wyrm\" Malaeragoth, \"The Dragon Unseen\" Lhammaruntosz, \"Claws of the Coast\" Klauth, \"Old Snarl\" Felgolos, \"The Flying Misfortune\" Jalanvaloss, \"The Wyrm of Many Spells\" Iymrith, \"The Dragon of the Statues\" Hoondarrh, \"Red Rage\" Gaulauntyr, \"Glorytongue\" Galadaeros, \"Sunset Flame\" Deszeldaryndun Silverwing Daurgothoth, \"The Creeping Doom\" Claugiyliamatar, \"Old Gnawbone\" Balagos, \"The Flying Flame\" Arveiaturace, \"The White Wyrm\" Arauthator, \"Old White Death\"",
+      "slug": "wyrms-of-the-north-eldenser",
+      "body": "570",
+      "sha256": "e9237c63a2856385d1e2f5194a7d50e9197be59e7d0e4399e67632e9a69c9878",
+      "encoding": "windows-1252",
+      "length": 25784,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-018",
+      "date": "2003-07-16",
+      "x": "dnd/wn/20030716a",
+      "printId": "dnd/wn/20030716a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030716a&pf=true"
+      ],
+      "html": "Wyrms of the North: Mornauguth, \"The Moor Dragon\"",
+      "header": "Wyrms of the North 07/16/2003 Mornauguth, \"The Moor Dragon\" (Dragon Magazine #248) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-mornauguth",
+      "body": "590",
+      "sha256": "27fa8d70e79ef5dda063d887eda5b3b3234fbe18286861659905d79f1f5c09e2",
+      "encoding": "utf-8",
+      "length": 22698,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-019",
+      "date": "2003-07-30",
+      "x": "dnd/wn/20030730a",
+      "printId": "dnd/wn/20030730a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030730a&pf=true"
+      ],
+      "html": "Wyrms of the North: Nurvureem, \"The Dark Lady\"",
+      "header": "Wyrms of the North 07/30/2003 Nurvureem, \"The Dark Lady\" (Dragon Magazine #249) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-nurvureem",
+      "body": "590",
+      "sha256": "33874af6b7a498e837285f6c62fcfbbcb7ebd99738a601cf1df4ea9c3c64e5d7",
+      "encoding": "utf-8",
+      "length": 26171,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-020",
+      "date": "2003-08-27",
+      "x": "dnd/wn/20030827a",
+      "printId": "dnd/wn/20030827a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030827a&pf=true"
+      ],
+      "html": "Wyrms of the North: Nymmurh, \"The Wyrm Who Watches\"",
+      "header": "Wyrms of the North 08/27/2003 Nymmurh, \"The Wyrm Who Watches\" (Dragon Magazine #250) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-nymmurh",
+      "body": "590",
+      "sha256": "b51589bdfadfd572409010bc43a167a8d39c107268344631960abd1fc605f1f8",
+      "encoding": "utf-8",
+      "length": 25588,
+      "images": 2,
+      "linked": 0
+    },
+    {
+      "id": "WN-021",
+      "date": "2003-09-10",
+      "x": "dnd/wn/20030910a",
+      "printId": "dnd/wn/20030910a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20030910a&pf=true"
+      ],
+      "html": "Wyrms of the North: Olothontor, \"The Minstrel Wyrm\"",
+      "header": "Wyrms of the North 09/10/2003 Olothontor, \"The Minstrel Wyrm\" (Dragon Magazine #251) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-olothontor",
+      "body": "590",
+      "sha256": "61f9f19f928804d2e70d818b328d7cf14b0a8cacd47566c57ec135321f963b03",
+      "encoding": "utf-8",
+      "length": 24382,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-022",
+      "date": "2003-10-22",
+      "x": "dnd/wn/20031022a",
+      "printId": "dnd/wn/20031022a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20031022a&pf=true"
+      ],
+      "html": "Wyrms of the North: Palarandusk, \"The Unseen Protector\"",
+      "header": "Wyrms of the North 10/22/2003 Palarandusk, \"The Unseen Protector\" (Dragon Magazine #252) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-palarandusk",
+      "body": "590",
+      "sha256": "0fb829564a160875ac91ded874eda60a589b563870d57a016121d124acf78c68",
+      "encoding": "utf-8",
+      "length": 25505,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-023",
+      "date": "2003-11-19",
+      "x": "dnd/wn/20031119a",
+      "printId": "dnd/wn/20031119a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20031119a&pf=true"
+      ],
+      "html": "Wyrms of the North: Raulothim, \"The Silent Shadow\"",
+      "header": "Wyrms of the North Thalagyrt, \"Old Lord Memory\" Saryndalaghlothtor, \"Lady Gemcloak\" Raulothim, \"The Silent Shadow\" Palarandusk, \"The Unseen Protector\" Olothontor, \"The Minstrel Wyrm\" Nymmurh, \"The Wyrm Who Watches\" Nurvureem, \"The Dark Lady\" Mornauguth, \"The Moor Dragon\" Eldenser, \"The Worm Who Hides in Blades\" Miirym, \"The Sentinel Wyrm\" Malaeragoth, \"The Dragon Unseen\" Lhammaruntosz, \"Claws of the Coast\" Klauth, \"Old Snarl\" Felgolos, \"The Flying Misfortune\" Jalanvaloss, \"The Wyrm of Many Spells\" Iymrith, \"The Dragon of the Statues\" Hoondarrh, \"Red Rage\" Gaulauntyr, \"Glorytongue\" Galadaeros, \"Sunset Flame\" Deszeldaryndun Silverwing Daurgothoth, \"The Creeping Doom\" Claugiyliamatar, \"Old Gnawbone\" Balagos, \"The Flying Flame\" Arveiaturace, \"The White Wyrm\" Arauthator, \"Old White Death\"",
+      "slug": "wyrms-of-the-north-raulothim",
+      "body": "570",
+      "sha256": "45ec14c6d7165f7aa67145b786a5f739fca4f55bb9adb754fd38c77214585a2b",
+      "encoding": "windows-1252",
+      "length": 26388,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-024",
+      "date": "2003-12-17",
+      "x": "dnd/wn/20031217a",
+      "printId": "dnd/wn/20031217a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20031217a&pf=true"
+      ],
+      "html": "Wyrms of the North: Saryndalaghlothtor, \"Lady Gemcloak\"",
+      "header": "Wyrms of the North 12/17/2003 Saryndalaghlothtor, \"Lady Gemcloak\" (Dragon Magazine #254) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-saryndalaghlothtor",
+      "body": "590",
+      "sha256": "0f89fea750310f0cf827d82ce9b7779755f42167de1d6b1a19f79e56ac0df76a",
+      "encoding": "utf-8",
+      "length": 26887,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-025",
+      "date": "2003-12-31",
+      "x": "dnd/wn/20031231a",
+      "printId": "dnd/wn/20031231a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20031231a&pf=true"
+      ],
+      "html": "Wyrms of the North: Thalagyrt, \"Old Lord Memory\"",
+      "header": "Wyrms of the North 12/31/2003 Thalagyrt, \"Old Lord Memory\" (Dragon Magazine #255) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-thalagyrt",
+      "body": "590",
+      "sha256": "59f84d3c192fd85465c9419578af3a05de81f12c3b07d4d1446189b389c3986c",
+      "encoding": "utf-8",
+      "length": 26520,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-026",
+      "date": "2004-01-28",
+      "x": "dnd/wn/20040128a",
+      "printId": "dnd/wn/20040128a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20040128a&pf=true"
+      ],
+      "html": "Wyrms of the North: Tostyn Alaerthmaugh, \"the Silver Flame\"",
+      "header": "Wyrms of the North 01/28/2004 Tostyn Alaerthmaugh, \"the Silver Flame\" (Dragon Magazine #256) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-tostyn-alaerthmaugh",
+      "body": "590",
+      "sha256": "7577bb46cda6ed84295c7bf6e616366ed655bb8c731f13e104daec557bd2352b",
+      "encoding": "utf-8",
+      "length": 24124,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-027",
+      "date": "2004-02-25",
+      "x": "dnd/wn/20040225a",
+      "printId": "dnd/wn/20040225a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20040225a&pf=true"
+      ],
+      "html": "Wyrms of the North: Valamaradace, \"the Dragon Queen\"",
+      "header": "Wyrms of the North 02/25/2004 Valamaradace, \"the Dragon Queen\" (Dragon Magazine #257) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-valamaradace",
+      "body": "590",
+      "sha256": "62bcd05b32f29da2c0284d602d0321b5dd8755f6a30fce4e795641763754a101",
+      "encoding": "utf-8",
+      "length": 27178,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-028",
+      "date": "2004-03-10",
+      "x": "dnd/wn/20040310a",
+      "printId": "dnd/wn/20040310a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20040310a&pf=true"
+      ],
+      "html": "Wyrms of the North: Voaraghamanthar, \"the Black Death\"",
+      "header": "Wyrms of the North 03/10/2004 Voaraghamanthar, \"the Black Death\" (Dragon Magazine #258) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-voaraghamanthar",
+      "body": "590",
+      "sha256": "de19f18b1debad97f600f4aaa9fe8012887fa26b6a4f3e55504157b97f136abd",
+      "encoding": "utf-8",
+      "length": 25096,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-029",
+      "date": "2004-04-21",
+      "x": "dnd/wn/20040421a",
+      "printId": "dnd/wn/20040421a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20040421a&pf=true"
+      ],
+      "html": "Wyrms of the North: Zundaerazylym, the \"Laughing Wyrm\"",
+      "header": "Wyrms of the North 04/21/2004 Zundaerazylym, the \"Laughing Wyrm\" (Dragon Magazine #259) By Ed Greenwood with supplementary material provided by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-zundaerazylym",
+      "body": "590",
+      "sha256": "ebaa1148bdfe86c4d9c603bcd62daa600a0aa36cec7ed6713cd85ad065b6b838",
+      "encoding": "utf-8",
+      "length": 23196,
+      "images": 1,
+      "linked": 0
+    },
+    {
+      "id": "WN-030",
+      "date": "2004-12-01",
+      "x": "dnd/wn/20041201a",
+      "printId": "dnd/wn/20041201a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/wn/20041201a&pf=true"
+      ],
+      "html": "Wyrms of the North: By Dragons Ruled and Divided",
+      "header": "Wyrms of the North 12/01/2004 By Dragons Ruled and Divided The Draconic Domains of the Sword Coast North By Ed Greenwood, updated by Sean K Reynolds ",
+      "slug": "wyrms-of-the-north-by-dragons-ruled-and-divided",
+      "body": "590",
+      "sha256": "3743406bf1f21f498146e9d7a3723059e03d28dba0cd5e2fe65b1f30e6f45e73",
+      "encoding": "utf-8",
+      "length": 53921,
+      "images": 2,
+      "linked": 1
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20020522wn",
+    "dnd/wn/20020522a",
+    "wyrms-of-the-north-deszeldaryndun-silverwing",
+    "Wyrms of the North: Deszeldaryndun",
+    "Deszeldaryndun Silverwing",
+    "Deszeldaryndun Silverwing",
+    "Wyrms of the North 05/22/2002 Deszeldaryndun Dragon Magazine #236 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+    "Some have heard that Deszeldaryndun has participated in the adventures",
+    "In return, Alustriel renders aid to both Silverwing and Valamaradace w",
+    "Змии Севера. Деззелдариндун Сереброкрыл"
+  ],
+  "hits": [],
+  "snapshot": "41595a18c19e6859c35109f93e374be52ff44e5283b4638981c14b17b441fe24",
+  "draft": "56551712196f6e2ed33a1d7ab8b3cde1659a75798cc7f1e0e5e6f57e0f45d5c2",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 72,
+    "img": 2,
+    "i": 59,
+    "b": 55,
+    "br": 33
+  },
+  "articleBlocks": 72
+}

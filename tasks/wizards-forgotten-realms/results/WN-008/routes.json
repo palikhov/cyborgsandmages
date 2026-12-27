@@ -1,0 +1,51 @@
+{
+  "id": "WN-008",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020925wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Gaulauntyr Glorytongue.html",
+      "title": "Forgotten Realms - Wyrms of the North: Gaulauntyr",
+      "printId": "fr/fx20020925wn",
+      "listedId": "fr/fx20020925wn",
+      "encoding": "utf-8",
+      "sha256": "45d3fb01a450223a5b10710f701d4ad28869eebb2bf2ff9e71a2e47c31d04047",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_72dpi.gif",
+      "file": ".agent-tmp/wizards-fr-job/ahead/811a763e2ecae05976ab0f1317d6512228fb7ef7a9c8d8635be0de7273ed5839.gif",
+      "sourceUrl": "https://web.archive.org/web/20161101201551id_/http://archive.wizards.com/dnd/images/Dragon_72dpi.gif",
+      "sha256": "811a763e2ecae05976ab0f1317d6512228fb7ef7a9c8d8635be0de7273ed5839",
+      "width": 150,
+      "height": 57,
+      "format": "gif",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "displayWidth": 87,
+      "displayHeight": 76,
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_240_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/df972cdef293dea14e6d34911c9303982ce0d24bafbf619256109c20e25faaa9.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101201232im_/http://archive.wizards.com/dnd/images/dragon_240_med.jpg",
+      "sha256": "df972cdef293dea14e6d34911c9303982ce0d24bafbf619256109c20e25faaa9",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

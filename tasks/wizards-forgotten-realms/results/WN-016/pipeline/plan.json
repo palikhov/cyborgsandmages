@@ -1,0 +1,23 @@
+{
+  "id": "WN-016",
+  "digest": "f5fd0b8b97f315dcf4b1d84ef2637e2b6faa0e4f26c65124e73d2a67bf07609d",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/wyrms-of-the-north-miirym.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/wyrms-of-the-north-miirym",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

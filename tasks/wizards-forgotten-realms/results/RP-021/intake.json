@@ -1,0 +1,417 @@
+{
+  "id": "RP-021",
+  "slug": "realms-personalities-nashyim-of-the-desolated-wood",
+  "hashes": {
+    "draft": "e7a1adef9dba644953f2f42a1f567c18977978b6e14c9e040dd75fa1e101f76b",
+    "snapshot": "c1c05cded20970e0a30f52f9f106d387cce2bfbe2782ab476c595e2ead60ec0f",
+    "glossary": "d1c82ed1ce0ed05611551f90776d6999130574c8a59ac49af935ef0192d09dc5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms Personalities: Nashyim of the Desolated Wood",
+      "proposed": "Личности Королевств. Нашим из Опустошённого леса",
+      "current": [
+        "Личности Королевств. Нашим из Опустошённого леса"
+      ]
+    },
+    {
+      "name": "Nashyim of the Desolated Wood",
+      "proposed": "Нашим из Опустошённого леса",
+      "current": [
+        "Нашим из Опустошённого леса"
+      ]
+    },
+    {
+      "name": "Nashyim",
+      "proposed": "Нашим",
+      "current": [
+        "Нашим"
+      ]
+    },
+    {
+      "name": "the Desolated Wood",
+      "proposed": "Опустошённый лес",
+      "current": [
+        "Опустошённый лес"
+      ]
+    },
+    {
+      "name": "volodni",
+      "proposed": "володни",
+      "current": [
+        "володни"
+      ]
+    },
+    {
+      "name": "pine folk",
+      "proposed": "сосновый народ",
+      "current": [
+        "сосновый народ"
+      ]
+    },
+    {
+      "name": "Talona's blight",
+      "proposed": "мор Талоны",
+      "current": [
+        "мор Талоны"
+      ]
+    },
+    {
+      "name": "blight",
+      "proposed": "мор",
+      "current": [
+        "увядание",
+        "болезнь растений",
+        "мор"
+      ]
+    },
+    {
+      "name": "blightspawned creatures",
+      "proposed": "порождения мора",
+      "current": [
+        "порождения мора"
+      ]
+    },
+    {
+      "name": "Nashyim of the Glimmering Brook",
+      "proposed": "Нашим с Мерцающего ручья",
+      "current": [
+        "Нашим с Мерцающего ручья"
+      ]
+    },
+    {
+      "name": "the Glimmering Brook",
+      "proposed": "Мерцающий ручей",
+      "current": [
+        "Мерцающий ручей"
+      ]
+    },
+    {
+      "name": "warm-blooded creatures",
+      "proposed": "теплокровные существа",
+      "current": [
+        "теплокровные существа"
+      ]
+    },
+    {
+      "name": "warm-bloods",
+      "proposed": "теплокровные",
+      "current": [
+        "теплокровные"
+      ]
+    },
+    {
+      "name": "goddess of disease",
+      "proposed": "богиня болезней",
+      "current": [
+        "богиня болезней"
+      ]
+    },
+    {
+      "name": "blightspawn",
+      "proposed": "порождение мора",
+      "current": [
+        "порождение мора"
+      ]
+    },
+    {
+      "name": "blightspawned animals",
+      "proposed": "звери, обращённые в порождения мора",
+      "current": [
+        "звери, обращённые в порождения мора"
+      ]
+    },
+    {
+      "name": "Talontar Blightlord",
+      "proposed": "владыка мора Талоны",
+      "current": [
+        "владыка мора Талоны"
+      ]
+    },
+    {
+      "name": "Talontar",
+      "proposed": "Талоны",
+      "current": [
+        "Талоны"
+      ]
+    },
+    {
+      "name": "plant",
+      "proposed": "растение",
+      "current": [
+        "растение"
+      ]
+    },
+    {
+      "name": "7d8",
+      "proposed": "7к8",
+      "current": [
+        "7к8"
+      ]
+    },
+    {
+      "name": "6d8",
+      "proposed": "6к8",
+      "current": [
+        "6к8"
+      ]
+    },
+    {
+      "name": "1d10+4",
+      "proposed": "1к10+4",
+      "current": [
+        "1к10+4"
+      ]
+    },
+    {
+      "name": "2d10",
+      "proposed": "2к10",
+      "current": [
+        "2к10"
+      ]
+    },
+    {
+      "name": "+1 glaive",
+      "proposed": "глефа +1",
+      "current": [
+        "глефа +1"
+      ]
+    },
+    {
+      "name": "Black Glaive",
+      "proposed": "чёрная глефа",
+      "current": [
+        "чёрная глефа"
+      ]
+    },
+    {
+      "name": "Blight Touch",
+      "proposed": "касание мора",
+      "current": [
+        "касание мора"
+      ]
+    },
+    {
+      "name": "Blightblood",
+      "proposed": "кровь мора",
+      "current": [
+        "кровь мора"
+      ]
+    },
+    {
+      "name": "Blightmind",
+      "proposed": "разум мора",
+      "current": [
+        "разум мора"
+      ]
+    },
+    {
+      "name": "half damage from piercing",
+      "proposed": "половина урона от колющих атак",
+      "current": [
+        "половина урона от колющих атак"
+      ]
+    },
+    {
+      "name": "Illmaster",
+      "proposed": "повелитель хвори",
+      "current": [
+        "повелитель хвори"
+      ]
+    },
+    {
+      "name": "Plant Traits",
+      "proposed": "особенности растений",
+      "current": [
+        "особенности растений"
+      ]
+    },
+    {
+      "name": "Sustenance",
+      "proposed": "питание",
+      "current": [
+        "питание"
+      ]
+    },
+    {
+      "name": "Martial Weapon Proficiency (glaive)",
+      "proposed": "Владение воинским оружием (глефа)",
+      "current": [
+        "Владение воинским оружием (глефа)"
+      ]
+    },
+    {
+      "name": "Reach Spell",
+      "proposed": "Дальнобойное заклинание",
+      "current": [
+        "Дальнобойное заклинание"
+      ]
+    },
+    {
+      "name": "Weapon Focus (glaive)",
+      "proposed": "Фокус на оружии (глефа)",
+      "current": [
+        "Фокус на оружии (глефа)"
+      ]
+    },
+    {
+      "name": "supernatural disease",
+      "proposed": "сверхъестественная болезнь",
+      "current": [
+        "сверхъестественная болезнь"
+      ]
+    },
+    {
+      "name": "incubation",
+      "proposed": "инкубационный период",
+      "current": [
+        "инкубационный период"
+      ]
+    },
+    {
+      "name": "mental link",
+      "proposed": "мысленная связь",
+      "current": [
+        "мысленная связь"
+      ]
+    },
+    {
+      "name": "blightspawn template",
+      "proposed": "шаблон порождения мора",
+      "current": [
+        "шаблон порождения мора"
+      ]
+    },
+    {
+      "name": "sleep effects",
+      "proposed": "эффекты сна",
+      "current": [
+        "эффекты сна"
+      ]
+    },
+    {
+      "name": "charms",
+      "proposed": "чары",
+      "current": [
+        "чары",
+        "очарования"
+      ]
+    },
+    {
+      "name": "hide from undead",
+      "proposed": "сокрытие от нежити",
+      "current": [
+        "сокрытие от нежити"
+      ]
+    },
+    {
+      "name": "bladebane",
+      "proposed": "губительный клинок",
+      "current": [
+        "губительный клинок"
+      ]
+    },
+    {
+      "name": "UE",
+      "proposed": "UE",
+      "current": [
+        "UE"
+      ]
+    },
+    {
+      "name": "reach inflict light wounds",
+      "proposed": "дальнобойное нанесение лёгких ран",
+      "current": [
+        "дальнобойное нанесение лёгких ран"
+      ]
+    },
+    {
+      "name": "reach inflict moderate wounds",
+      "proposed": "дальнобойное нанесение средних ран",
+      "current": [
+        "дальнобойное нанесение средних ран"
+      ]
+    },
+    {
+      "name": "greater command",
+      "proposed": "высший приказ",
+      "current": [
+        "высший приказ"
+      ]
+    },
+    {
+      "name": "reach inflict serious wounds",
+      "proposed": "дальнобойное нанесение тяжёлых ран",
+      "current": [
+        "дальнобойное нанесение тяжёлых ран"
+      ]
+    },
+    {
+      "name": "inflict serious wounds",
+      "proposed": "нанесение тяжёлых ран",
+      "current": [
+        "нанесение тяжёлых ран"
+      ]
+    },
+    {
+      "name": "soul scour",
+      "proposed": "бич души",
+      "current": [
+        "бич души"
+      ]
+    },
+    {
+      "name": "prestige domain",
+      "proposed": "престижный домен",
+      "current": [
+        "престижный домен"
+      ]
+    },
+    {
+      "name": "Blightbringer",
+      "proposed": "Несущий мор",
+      "current": [
+        "Несущий мор"
+      ]
+    },
+    {
+      "name": "+3 bluewood chainmail",
+      "proposed": "кольчуга из синедрева +3",
+      "current": [
+        "кольчуга из синедрева +3"
+      ]
+    },
+    {
+      "name": "bluewood",
+      "proposed": "синедрево",
+      "current": [
+        "синедрево"
+      ]
+    },
+    {
+      "name": "amulet of health +4",
+      "proposed": "амулет здоровья +4",
+      "current": [
+        "амулет здоровья +4"
+      ]
+    },
+    {
+      "name": "wand of cure moderate wounds",
+      "proposed": "волшебная палочка лечения средних ран",
+      "current": [
+        "волшебная палочка лечения средних ран"
+      ]
+    },
+    {
+      "name": "level",
+      "proposed": "уровень",
+      "current": [
+        "уровень",
+        "ярус"
+      ]
+    }
+  ]
+}

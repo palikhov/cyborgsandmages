@@ -1,0 +1,42 @@
+{
+  "id": "WN-018",
+  "slug": "wyrms-of-the-north-mornauguth",
+  "hashes": {
+    "draft": "30a1bebe8e23d95a187fb2fd5ce0dc816e434a31dbda092a1c0618857af3258c",
+    "snapshot": "036ce80b4add55204f9dc3ec0b53fef9e4002caf300c898265b69a3f4cd7e03f",
+    "glossary": "92e16471533c1226b74dd8e6e0ba52d6435c4c2bcc5f71c8ece62fd4472986f8"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Sharran",
+      "proposed": "служитель Шар",
+      "current": [
+        "шаарец"
+      ]
+    },
+    {
+      "name": "the House",
+      "proposed": "Дом",
+      "current": [
+        "«Дом»"
+      ]
+    },
+    {
+      "name": "novices",
+      "proposed": "послушники",
+      "current": [
+        "новички"
+      ]
+    },
+    {
+      "name": "the Vale",
+      "proposed": "Долина",
+      "current": [
+        "Долина"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3248 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+  "title": "Realms Personalities - Khemed",
+  "terms": [
+    {
+      "original": "AC",
+      "translation": "КЗ",
+      "context": "сокращение для Класса Защиты",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 123,
+          "match": "AC",
+          "excerpt": "…-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain…"
+        }
+      ]
+    },
+    {
+      "original": "Cleric",
+      "translation": "Клерик",
+      "context": "игровой класс",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 456,
+          "match": "clerics",
+          "excerpt": "…hipper of Bhaelros (the name for Talos in Calimshan) and has contacts with clerics of Talos in most major cities across western and southern Faerûn (and can…"
+        }
+      ]
+    },
+    {
+      "original": "focus",
+      "translation": "фокус",
+      "context": "D&D, предмет или существо, через которое направляют магию",
+      "notes": "Литературный вариант — «средоточие». «Фокусировка» обозначает процесс.",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 292,
+          "match": "Focus",
+          "excerpt": "…proved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        }
+      ]
+    },
+    {
+      "original": "CR",
+      "translation": "ПО",
+      "context": "показатель опасности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 36,
+          "match": "CR",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Sp…"
+        }
+      ]
+    },
+    {
+      "original": "dungeon",
+      "translation": "подземелье",
+      "context": "Забытые Королевства, место приключения",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-005, PG-013, PG-017, PG-019, PG-024, PG-025, BK-007, BK-009, RL-037, RL-081, WN-005, WN-009, WN-018, RP-001",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 251,
+          "match": "dungeons",
+          "excerpt": "…employed, his team might be acting as bandits on roads or outside of known dungeons.</p></article>"
+        }
+      ]
+    },
+    {
+      "original": "Faerûn, Faerun",
+      "translation": "Фаэрун",
+      "context": "Забытые Королевства, материк",
+      "notes": "Forging the Realms · RU-001, RU-006, RU-014, RU-015, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-029, PG-030, RT-001, RT-002, RT-003, RT-004, RT-008, RT-011, RT-012, RT-013, RT-014, RT-015, RT-018, RT-020, BK-001, BK-002, BK-003, BK-006, BK-007, BK-008, BK-009, BK-010, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-024, BK-026, BK-027, BK-031, RL-003, RL-011, RL-015, RL-016, RL-017, RL-025, RL-026, RL-030, RL-032, RL-033, RL-036, RL-040, RL-052, RL-054, RL-064, RL-068, RL-070, RL-072, RL-073, RL-074, RL-075, RL-076, RL-078, RL-079, RL-080, RL-081, RL-082, RL-090, MC-005, MC-006, MC-008, MC-009, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-025, WN-028, WN-029, WN-030, RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 522,
+          "match": "Faerûn",
+          "excerpt": "…cts with clerics of Talos in most major cities across western and southern Faerûn (and can sometimes call in favors of potions or even a clerical ally). Whe…"
+        }
+      ]
+    },
+    {
+      "original": "Ftr",
+      "translation": "воин",
+      "context": "класс",
+      "notes": "Сокращение от fighter, м. · RU-001, PG-002, PG-005, PG-006, PG-007, PG-009, PG-011, PG-013, PG-014, PG-018, PG-019, PG-021, PG-022, PG-025, PG-030, RT-003, RT-005, RT-007, RT-020, RT-021, BK-003, BK-004, BK-005, BK-006, BK-007, BK-010, BK-013, BK-017, BK-019, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-031, BK-032, RL-068, RL-089, RL-091, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 30,
+          "match": "Ftr",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +…"
+        },
+        {
+          "line": 8,
+          "column": 298,
+          "match": "Ftr",
+          "excerpt": "…has gathered a group of younger mercenaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful…"
+        }
+      ]
+    },
+    {
+      "original": "gp",
+      "translation": "зм",
+      "context": "золотая монета",
+      "notes": "Гринвуд, без точки · RU-001, RU-002, RU-005, RU-008, RU-009, RU-010, RU-011, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-028, PG-003, PG-005, PG-009, PG-012, PG-013, PG-014, PG-015, PG-022, PG-023, PG-025, PG-026, PG-027, PG-028, PG-029, RT-014, RT-017, RT-021, BK-016, BK-021, BK-023, RL-006, RL-010, RL-012, RL-013, RL-014, RL-019, RL-024, RL-034, RL-036, RL-041, RL-045, RL-046, RL-047, RL-049, RL-054, RL-055, RL-058, RL-062, RL-063, RL-067, RL-068, RL-077, RL-078, RL-089, MC-007, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-013, WN-016, WN-018, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 308,
+          "match": "gp",
+          "excerpt": "…of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029, WN-010, WN-014, WN-015, WN-016, WN-017, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-027, WN-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 679,
+          "match": "small",
+          "excerpt": "…he expects to stay in a city for a while, he rents an unfurnished home or small warehouse for himself and his team, but otherwise lives on the road in ten…"
+        }
+      ]
+    },
+    {
+      "original": "Climb",
+      "translation": "Лазание",
+      "context": "навык D&D 3.5",
+      "notes": "По проверке на потолке, ср. · RU-001, RU-010, RU-012, RU-014, RU-018, RU-021, RU-022, RU-023, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-011, PG-014, PG-015, PG-017, PG-019, PG-020, PG-025, PG-026, PG-029, PG-030, RT-021, RL-006, WN-003, WN-005, WN-006, WN-009, WN-013, WN-015, WN-023, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 29,
+          "match": "Climb",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Rid…"
+        }
+      ]
+    },
+    {
+      "original": "Listen",
+      "translation": "Слух",
+      "context": "навык D&D 3.5",
+      "notes": "По восприятию звуков, м. · RU-001, RU-002, RU-003, RU-007, RU-012, RU-014, RU-016, RU-019, RU-022, RU-023, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030, RT-021, RL-020, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 95,
+          "match": "Listen",
+          "excerpt": "…ats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exo…"
+        }
+      ]
+    },
+    {
+      "original": "Spot",
+      "translation": "Наблюдательность",
+      "context": "навык D&D 3.5",
+      "notes": "По зрительному восприятию, ж. · RU-001, RU-004, RU-005, RU-007, RU-009, RU-011, RU-012, RU-014, RU-015, RU-018, RU-022, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-014, RT-021, RL-006, RL-020, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 123,
+          "match": "Spot",
+          "excerpt": "…+4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (sp…"
+        }
+      ]
+    },
+    {
+      "original": "Strength",
+      "translation": "Сила",
+      "context": "характеристика",
+      "notes": "D&D, ж. · RU-003, RU-007, RU-008, RU-009, RU-012, RU-013, RU-024, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-013, BK-019, RL-017, MC-010, WN-003, WN-006, WN-008, WN-013, WN-016, WN-019, WN-022",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 243,
+          "match": "strength",
+          "excerpt": "…at's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "light",
+      "translation": "свет",
+      "context": "заклинание",
+      "notes": "По терминологии D&D, м. · RU-003, RU-008, RU-017, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-027, PG-029, RT-017, RT-018, BK-021, RL-020, WN-003, WN-004, WN-005, WN-006, WN-012, WN-014, WN-015, WN-018, WN-019, WN-022, WN-024, WN-027",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 230,
+          "match": "light",
+          "excerpt": "…; Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18…"
+        },
+        {
+          "line": 7,
+          "column": 136,
+          "match": "light",
+          "excerpt": "…t of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wound…"
+        },
+        {
+          "line": 7,
+          "column": 268,
+          "match": "light",
+          "excerpt": "…of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029, WN-016",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 79,
+          "match": "s",
+          "excerpt": "…<img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary lead…"
+        },
+        {
+          "line": 7,
+          "column": 171,
+          "match": "s",
+          "excerpt": "…spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's stre…"
+        },
+        {
+          "line": 7,
+          "column": 241,
+          "match": "s",
+          "excerpt": "…cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "touch",
+      "translation": "касание",
+      "context": "дистанция заклинания",
+      "notes": "Гринвуд, ср. · RU-003, PG-009, PG-010, PG-011, PG-012, PG-015, PG-016, PG-017, PG-019, PG-021, PG-029, RT-018, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 130,
+          "match": "touch",
+          "excerpt": "…umanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12…"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026, WN-003, WN-005, WN-009, WN-011, WN-012, WN-013, WN-017, WN-018, WN-019, WN-022, WN-026, WN-027, WN-028",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 57,
+          "match": "large",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys usin…"
+        }
+      ]
+    },
+    {
+      "original": "Medium",
+      "translation": "Средний",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-005, RU-007, RU-009, RU-011, RU-013, RU-019, RU-028, PG-002, PG-003, PG-005, PG-007, PG-008, PG-009, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-026, RL-006, RL-020, WN-019, WN-020, WN-022, WN-023, WN-027",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 42,
+          "match": "Medium",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.;…"
+        }
+      ]
+    },
+    {
+      "original": "fighter",
+      "translation": "воин",
+      "context": "D&D 3.5, класс",
+      "notes": "Гринвуд, м., сокращённо Ftr · RU-007, RU-013, RU-015, RU-019, RU-028, PG-002, PG-005, PG-006, PG-007, PG-009, PG-013, PG-014, PG-018, PG-019, PG-021, PG-022, PG-025, PG-027, PG-029, PG-030, BK-010, BK-012, BK-013, BK-017, BK-019, BK-025, RL-025, RL-080, MC-006, WN-019, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 105,
+          "match": "fighter",
+          "excerpt": "…\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary leader devoted to Bhaelros, Khemed a…"
+        },
+        {
+          "line": 4,
+          "column": 215,
+          "match": "fighters",
+          "excerpt": "…mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished by never showing him you…"
+        }
+      ]
+    },
+    {
+      "original": "masterwork",
+      "translation": "мастерской работы",
+      "context": "D&D 3.5, качество снаряжения",
+      "notes": "Проект, неизменное определение · RU-007, RU-014, RU-026, RU-028, PG-018, PG-019, PG-023, PG-024, PG-026, PG-027, PG-029, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 250,
+          "match": "masterwork",
+          "excerpt": "…2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13,…"
+        },
+        {
+          "line": 7,
+          "column": 257,
+          "match": "masterwork",
+          "excerpt": "…, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        },
+        {
+          "line": 7,
+          "column": 287,
+          "match": "masterwork",
+          "excerpt": "…ounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "light crossbow",
+      "translation": "лёгкий арбалет",
+      "context": "оружие",
+      "notes": "По описанию, м. · RU-007, PG-007, PG-009, PG-016, PG-017, PG-019, PG-023, PG-025, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 230,
+          "match": "light crossbow",
+          "excerpt": "…; Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16,…"
+        },
+        {
+          "line": 7,
+          "column": 268,
+          "match": "light crossbow",
+          "excerpt": "…of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024, RL-025, RL-027, RL-029, RL-030, RL-031, RL-032, RL-035, RL-037, RL-038, RL-039, RL-041, RL-042, RL-043, RL-050, RL-051, RL-052, RL-054, RL-057, RL-060, RL-061, RL-068, RL-069, RL-072, RL-073, RL-074, RL-078, RL-080, RL-081, RL-084, RL-085, RL-089, RL-090, RL-091, MC-001, MC-003, MC-004, MC-005, MC-006, MC-007, MC-008, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, WN-030, RP-001",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 99,
+          "match": "human",
+          "excerpt": "…order=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary leader devoted to Bhaelros,…"
+        },
+        {
+          "line": 5,
+          "column": 24,
+          "match": "human",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; In…"
+        },
+        {
+          "line": 8,
+          "column": 291,
+          "match": "humans",
+          "excerpt": "…ugh. He has gathered a group of younger mercenaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a fait…"
+        }
+      ]
+    },
+    {
+      "original": "spiked chain",
+      "translation": "шипастая цепь",
+      "context": "оружие",
+      "notes": "По описанию звеньев, ж. · RU-008, PG-002, PG-009, RL-068, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 188,
+          "match": "spiked chain",
+          "excerpt": "…d 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE;…"
+        },
+        {
+          "line": 6,
+          "column": 200,
+          "match": "spiked chain",
+          "excerpt": "…ot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, We…"
+        },
+        {
+          "line": 6,
+          "column": 299,
+          "match": "spiked chain",
+          "excerpt": "…Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        },
+        {
+          "line": 6,
+          "column": 337,
+          "match": "spiked chain",
+          "excerpt": "…ack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        },
+        {
+          "line": 7,
+          "column": 97,
+          "match": "spiked chain",
+          "excerpt": "…><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>,…"
+        },
+        {
+          "line": 9,
+          "column": 143,
+          "match": "spiked chain",
+          "excerpt": "…os of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they tr…"
+        }
+      ]
+    },
+    {
+      "original": "Use Rope",
+      "translation": "Использование верёвки",
+      "context": "навык D&D 3.5",
+      "notes": "Проект, ср. · RU-008, PG-003, PG-009, PG-019, PG-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 143,
+          "match": "Use Rope",
+          "excerpt": "…7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Di…"
+        }
+      ]
+    },
+    {
+      "original": "humanoid",
+      "translation": "гуманоид",
+      "context": "тип существа",
+      "notes": "По проекту, м. · RU-008, RU-010, RU-015, RU-016, RU-017, RU-020, RU-026, RU-028, PG-002, PG-003, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-013, RT-018, RT-019, RT-021, RL-006, RL-020, WN-003, WN-004, WN-006, WN-008, WN-009, WN-019, WN-020, WN-022, WN-027, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 54,
+          "match": "Humanoid",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 1…"
+        }
+      ]
+    },
+    {
+      "original": "Reflex",
+      "translation": "Реакция",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж., спасбросок Реакции · RU-008, RU-009, RU-010, RU-012, RU-013, RU-018, RU-021, RU-022, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, RL-054, RL-083, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-017, WN-018, WN-020, WN-021, WN-022, WN-023, WN-025, WN-026, WN-027, WN-028, WN-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 163,
+          "match": "Reflexes",
+          "excerpt": "…mp +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initi…"
+        }
+      ]
+    },
+    {
+      "original": "Jump",
+      "translation": "Прыжки",
+      "context": "навык D&D 3.5",
+      "notes": "По применению, мн. · RU-009, RU-022, RU-028, PG-002, PG-005, PG-007, PG-009, PG-011, PG-014, PG-017, PG-019, PG-023, PG-025, PG-026, PG-029, PG-030, RT-021, RL-020, WN-003, WN-005, WN-006, WN-007, WN-009, WN-013, WN-014, WN-016, WN-022, WN-026, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 86,
+          "match": "Jump",
+          "excerpt": "…ls and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Re…"
+        }
+      ]
+    },
+    {
+      "original": "Dex",
+      "translation": "Ловкость",
+      "context": "сокращение характеристики Dexterity",
+      "notes": "По проекту, ж. · RU-009, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-019, BK-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 312,
+          "match": "Dex",
+          "excerpt": "…rossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "melee",
+      "translation": "ближний бой",
+      "context": "вид боя",
+      "notes": "По проекту, м. · RU-007, RU-008, RU-009, RU-010, RU-013, RU-016, RU-021, RU-022, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 168,
+          "match": "melee",
+          "excerpt": "…; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow wit…"
+        }
+      ]
+    },
+    {
+      "original": "HD",
+      "translation": "кости хитов",
+      "context": "показатель развития монстра D&D 3.5",
+      "notes": "Проект, мн., Hit Dice · RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, MC-002, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 83,
+          "match": "HD",
+          "excerpt": "…hemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk…"
+        }
+      ]
+    },
+    {
+      "original": "Intimidate",
+      "translation": "Запугивание",
+      "context": "навык D&D 3.5",
+      "notes": "По проекту, ср. · RU-012, RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-025, PG-029, PG-030, RT-021, RL-006, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 71,
+          "match": "Intimidate",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5;…"
+        }
+      ]
+    },
+    {
+      "original": "Tumble",
+      "translation": "Акробатика",
+      "context": "навык D&D 3.5",
+      "notes": "По статьям Александриана, ж. · RU-012, RU-021, RU-028, PG-005, PG-015, PG-017, PG-019, PG-023, PG-026, PG-029, RT-021, RL-020, WN-014, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 132,
+          "match": "Tumble",
+          "excerpt": "…le Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain)…"
+        }
+      ]
+    },
+    {
+      "original": "Con",
+      "translation": "Телосложение",
+      "context": "характеристика D&D 3.5",
+      "notes": "По проекту, ср., Constitution · RU-013, RU-024, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-013, BK-019, BK-032, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 320,
+          "match": "Con",
+          "excerpt": "…with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "potions of cure light wounds",
+      "translation": "зелье лечения лёгких ран",
+      "context": "расходуемый предмет",
+      "notes": "По заклинанию, ср. · RU-015, PG-019, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 120,
+          "match": "potions of cure light wounds",
+          "excerpt": "…/i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>,…"
+        }
+      ]
+    },
+    {
+      "original": "cure light wounds",
+      "translation": "лечение лёгких ран",
+      "context": "заклинание в названии зелья",
+      "notes": "По проекту, ср. · RU-015, RU-024, PG-002, PG-009, PG-011, PG-017, PG-019, PG-020, PG-022, PG-025, PG-029, RT-008, RT-021, WN-004, WN-007, WN-013, WN-016, WN-018, WN-022, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 131,
+          "match": "cure light wounds",
+          "excerpt": "…amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>,…"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 295,
+          "match": "Will",
+          "excerpt": "…d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "flat-footed",
+      "translation": "застигнутый врасплох",
+      "context": "состояние в бою D&D 3.5",
+      "notes": "По eldreth-veluuthra, согласуется с персонажем · RU-022, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 140,
+          "match": "flat-footed",
+          "excerpt": "…ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-…"
+        }
+      ]
+    },
+    {
+      "original": "Calimshan",
+      "translation": "Калимшан",
+      "context": "страна торговцев пряностями",
+      "notes": "Обе подборки, м., Калимшана · RU-024, PG-002, PG-003, PG-011, PG-012, PG-020, PG-025, BK-001, BK-002, BK-006, BK-008, BK-011, BK-012, BK-015, BK-021, BK-028, BK-029, RL-070, RL-080, RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 12,
+          "match": "Calimshan",
+          "excerpt": "<p>Born in Calimshan of a fairly wealthy family, Khemed offended his father and was cast out of…"
+        },
+        {
+          "line": 8,
+          "column": 423,
+          "match": "Calimshan",
+          "excerpt": "…elros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calimshan) and has contacts with clerics of Talos in most major cities across wester…"
+        }
+      ]
+    },
+    {
+      "original": "initiative",
+      "translation": "инициатива",
+      "context": "A, встреча, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-005, RU-007, RU-010, RU-024, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, MC-010, WN-005",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 241,
+          "match": "Initiative",
+          "excerpt": "…lexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Speci…"
+        }
+      ]
+    },
+    {
+      "original": "Power Attack",
+      "translation": "Мощная атака",
+      "context": "черта D&D 3.5",
+      "notes": "По функции черты, A, параметры Блиценакс · RU-028, PG-002, PG-005, PG-007, PG-009, PG-011, PG-014, PG-019, PG-022, PG-025, PG-030, RT-021, WN-001, WN-002, WN-003, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-013, WN-014, WN-015, WN-016, WN-017, WN-019, WN-020, WN-021, WN-022, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 253,
+          "match": "Power Attack",
+          "excerpt": "…c Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spi…"
+        }
+      ]
+    },
+    {
+      "original": "Weapon Focus",
+      "translation": "Фокус на оружии",
+      "context": "черта D&D 3.5",
+      "notes": "По функции черты, A, параметры Блиценакс · RU-028, PG-002, PG-005, PG-007, PG-009, PG-011, PG-019, PG-023, PG-030, RT-021, WN-004, WN-013, WN-016, WN-018, WN-019, WN-021, WN-022, WN-027, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 285,
+          "match": "Weapon Focus",
+          "excerpt": "…in), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Diplomacy",
+      "translation": "Дипломатия",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-024, PG-025, PG-027, PG-029, PG-030, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 39,
+          "match": "Diplomacy",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6,…"
+        }
+      ]
+    },
+    {
+      "original": "NE",
+      "translation": "нейтрально-злой",
+      "context": "C, параметры плутов, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-005, PG-009, PG-011, PG-015, PG-016, PG-017, PG-018, PG-019, PG-022, PG-030, RT-011, RT-021, BK-002, BK-008, BK-010, BK-015, BK-019, BK-022, BK-031, RL-027, RL-069, WN-004, WN-018, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 271,
+          "match": "NE",
+          "excerpt": "…hain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha…"
+        }
+      ]
+    },
+    {
+      "original": "Improved Initiative",
+      "translation": "Улучшенная инициатива",
+      "context": "черта D&D 3.5",
+      "notes": "По функции черты, C, параметры плутов · RU-028, PG-002, PG-005, PG-007, PG-010, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-025, PG-030, RT-018, RT-021, MC-010, WN-001, WN-002, WN-003, WN-005, WN-006, WN-007, WN-008, WN-010, WN-011, WN-013, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-026, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 232,
+          "match": "Improved Initiative",
+          "excerpt": "…ombat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Speci…"
+        }
+      ]
+    },
+    {
+      "original": "potion of cure moderate wounds",
+      "translation": "зелье лечения средних ран",
+      "context": "магический предмет D&D 3.5",
+      "notes": "По свойству предмета, E, параметры воинов и варвары · RU-028, PG-009, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 187,
+          "match": "potion of cure moderate wounds",
+          "excerpt": "…>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 maste…"
+        }
+      ]
+    },
+    {
+      "original": "Exotic Weapon Proficiency",
+      "translation": "Владение экзотическим оружием",
+      "context": "черта D&D 3.5",
+      "notes": "По функции черты, E, параметры воинов и варвары · RU-028, PG-002, PG-003, PG-009, PG-015, RT-021, WN-018, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 173,
+          "match": "Exotic Weapon Proficiency",
+          "excerpt": "…ten +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick…"
+        }
+      ]
+    },
+    {
+      "original": "Weapon Specialization",
+      "translation": "Специализация на оружии",
+      "context": "черта D&D 3.5",
+      "notes": "По функции черты, E, параметры воинов и варвары · RU-028, PG-002, PG-005, PG-007, PG-009, PG-019, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 314,
+          "match": "Weapon Specialization",
+          "excerpt": "…d Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        }
+      ]
+    },
+    {
+      "original": "cat’s grace",
+      "translation": "кошачья грация",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, подготовленные заклинания · RU-028, PG-010, PG-015, PG-017, PG-019, PG-023, PG-024, PG-029, RT-018, RL-020, MC-010, WN-003, WN-005, WN-006, WN-010, WN-011, WN-015, WN-016, WN-019, WN-020, WN-023, WN-025, WN-027, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 167,
+          "match": "cat's grace",
+          "excerpt": "…i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</…"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023, RL-041, RL-062, MC-002, MC-010, WN-001, WN-002, WN-003, WN-005, WN-007, WN-009, WN-010, WN-013, WN-016, WN-022, WN-025, WN-026, WN-027",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 74,
+          "match": "fire",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked cha…"
+        }
+      ]
+    },
+    {
+      "original": "average",
+      "translation": "средняя",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-011, PG-014",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 17,
+          "match": "average",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and symbols of Talos…"
+        }
+      ]
+    },
+    {
+      "original": "Combat Reflexes",
+      "translation": "Боевые рефлексы",
+      "context": "черта D&D 3.5",
+      "notes": "По функции черты, I, сводка и пирогидра · RU-028, PG-005, PG-007, PG-009, PG-011, PG-014, PG-015, PG-019, PG-023, PG-025, PG-029, RT-021, WN-006, WN-023, WN-024, WN-027, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 156,
+          "match": "Combat Reflexes",
+          "excerpt": "…+8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initi…"
+        }
+      ]
+    },
+    {
+      "original": "Set",
+      "translation": "Сет",
+      "context": "бог в Мулхоранде",
+      "notes": "По Гринвуду, м., Сета · PG-002, PG-020",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 326,
+          "match": "set",
+          "excerpt": "…apons. Against a superior foe, he fights defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cure moderate wounds",
+      "translation": "лечение средних ран",
+      "context": "заклинание",
+      "notes": "По шкале лечения, ср. · PG-002, PG-009, PG-020, PG-022, RT-021, WN-018, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 197,
+          "match": "cure moderate wounds",
+          "excerpt": "…tions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 maste…"
+        }
+      ]
+    },
+    {
+      "original": "ranged",
+      "translation": "дальний бой",
+      "context": "тип атаки",
+      "notes": "По паре с melee, м. · PG-002, PG-003, PG-005, PG-007, PG-009, PG-014, PG-015, PG-016, PG-017, PG-019, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, RT-021, RL-006, WN-005, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 211,
+          "match": "ranged",
+          "excerpt": "…13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +…"
+        }
+      ]
+    },
+    {
+      "original": "Combat",
+      "translation": "Бой",
+      "context": "подраздел о приёмах в бою, в PG-020 в тексте «в разгар боя»",
+      "notes": "По заголовку, м., боя · PG-002, PG-011, PG-012, PG-014, PG-015, PG-019, PG-020, WN-005",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 156,
+          "match": "Combat",
+          "excerpt": "…+8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Impro…"
+        }
+      ]
+    },
+    {
+      "original": "Skills",
+      "translation": "навыки",
+      "context": "раздел параметров",
+      "notes": "По правилам D&D, мн. · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 7,
+          "match": "Skills",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Ju…"
+        }
+      ]
+    },
+    {
+      "original": "Feats",
+      "translation": "черты",
+      "context": "раздел параметров",
+      "notes": "По правилам D&D, мн. · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 18,
+          "match": "Feats",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Lis…"
+        }
+      ]
+    },
+    {
+      "original": "Attacks",
+      "translation": "атаки",
+      "context": "поле параметров существ",
+      "notes": "По названию графы, мн. · RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 182,
+          "match": "attacks",
+          "excerpt": "…arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they try to reclaim their weapons. Agains…"
+        },
+        {
+          "line": 9,
+          "column": 367,
+          "match": "attacks",
+          "excerpt": "…defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "enjoy",
+      "translation": "наслаждайтесь",
+      "context": "настоящий ключ врат",
+      "notes": "Пожелание гостю на гномьем языке · PG-003",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 126,
+          "match": "enjoys",
+          "excerpt": "…rting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity ag…"
+        }
+      ]
+    },
+    {
+      "original": "Quick Draw",
+      "translation": "Быстрое выхватывание оружия",
+      "context": "черта",
+      "notes": "По эффекту, ср. · PG-003, PG-005, PG-009, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 267,
+          "match": "Quick Draw",
+          "excerpt": "…ciency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).<…"
+        }
+      ]
+    },
+    {
+      "original": "Possessions",
+      "translation": "Имущество",
+      "context": "заголовок списка вещей",
+      "notes": "По назначению, ср. · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-013, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 7,
+          "match": "Possessions",
+          "excerpt": "<p><i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i…"
+        }
+      ]
+    },
+    {
+      "original": "good",
+      "translation": "добрый",
+      "context": "составляющая мировоззрения бога",
+      "notes": "По проекту, в сочетаниях законно-добрый · PG-003, PG-016, PG-017, PG-020, PG-022, PG-025, RT-019, MC-004, WN-022, WN-027",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-080, RL-082, RL-083, RL-090, MC-002, MC-003, MC-005, MC-006, MC-007, WN-004, WN-006, WN-012, WN-016, WN-017, WN-019, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realms",
+          "excerpt": "Realms Personalities - Khemed"
+        },
+        {
+          "line": 3,
+          "column": 13,
+          "match": "Realms",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reyn…"
+        }
+      ]
+    },
+    {
+      "original": "potion of bull's strength",
+      "translation": "зелье бычьей силы",
+      "context": "зелье Малика",
+      "notes": "По действию, ср., зелья · PG-005, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 226,
+          "match": "potion of bull's strength",
+          "excerpt": "…>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Sean K Reynolds",
+      "translation": "Шон К. Рейнольдс",
+      "context": "автор первого шаблона",
+      "notes": "По принятой передаче, м., Шона К. Рейнольдса · PG-005, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, WN-030, RP-001",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 83,
+          "match": "Sean K Reynolds",
+          "excerpt": "…e><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Ride (horse)",
+      "translation": "Верховая езда (лошадь)",
+      "context": "навык",
+      "notes": "По проекту и специализации, ж., езды · PG-005, PG-007, PG-009, PG-011, PG-022, PG-023, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 106,
+          "match": "Ride (horse)",
+          "excerpt": "…imb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Profic…"
+        }
+      ]
+    },
+    {
+      "original": "Handle Animal",
+      "translation": "Обращение с животными",
+      "context": "навык",
+      "notes": "По назначению, ср., обращения · PG-005, PG-007, PG-009, PG-011, PG-022, PG-023, PG-029, RT-021, WN-022, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 53,
+          "match": "Handle Animal",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4…"
+        }
+      ]
+    },
+    {
+      "original": "Art",
+      "translation": "Искусство",
+      "context": "тайная магия",
+      "notes": "По Гринвуду, ср., Искусства · PG-005, BK-016, RL-051, RL-052, MC-001, MC-003, MC-005, MC-006, MC-009, WN-012",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 139,
+          "match": "arts",
+          "excerpt": "…d his father and was cast out of his home. He continued to practice in the arts of war and worked as a mercenary, turning to banditry when times were roug…"
+        }
+      ]
+    },
+    {
+      "original": "jump",
+      "translation": "прыжок",
+      "context": "заклинание из книги Кетота",
+      "notes": "По названию и функции в D&D, м. · PG-005, PG-024, WN-006, WN-010",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 86,
+          "match": "Jump",
+          "excerpt": "…ls and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Re…"
+        }
+      ]
+    },
+    {
+      "original": "symbol",
+      "translation": "символ",
+      "context": "заклинание D&D 3.0",
+      "notes": "По группе символов, м., символа · PG-005, PG-010, PG-015, PG-022, RT-018",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 83,
+          "match": "symbols",
+          "excerpt": "…ed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm…"
+        }
+      ]
+    },
+    {
+      "original": "potions",
+      "translation": "зелье",
+      "context": "магические напитки заговорщиков",
+      "notes": "По проекту, ср., зелья · PG-008, PG-015, PG-018, PG-019, PG-025, RT-021, BK-008, BK-010, BK-013, BK-016, BK-026, RL-012, RL-027, RL-061, WN-003, WN-005, WN-010, WN-015, WN-021, WN-028, WN-030",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 120,
+          "match": "potions",
+          "excerpt": "…/i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure…"
+        },
+        {
+          "line": 8,
+          "column": 566,
+          "match": "potions",
+          "excerpt": "…es across western and southern Faerûn (and can sometimes call in favors of potions or even a clerical ally). When he expects to stay in a city for a while, h…"
+        }
+      ]
+    },
+    {
+      "original": "bolts",
+      "translation": "арбалетный болт",
+      "context": "боеприпасы для арбалета",
+      "notes": "По PG-007, м., болта · RU-020, PG-007, PG-009, PG-016, PG-017, PG-019, PG-023, PG-025, RT-021, BK-004, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 298,
+          "match": "bolts",
+          "excerpt": "…<i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "animal",
+      "translation": "животное",
+      "context": "жертва жестокости, источник крови для ключа или зверь",
+      "notes": "По типу D&D, ср., животного · PG-006, PG-010, PG-011, PG-016, PG-019, PG-020, PG-024, PG-026, PG-027, PG-029, RT-020, BK-028, RL-067, RL-071, MC-005, MC-007, WN-004, WN-020, WN-022, WN-027",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 60,
+          "match": "Animal",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4…"
+        }
+      ]
+    },
+    {
+      "original": "potion",
+      "translation": "зелье",
+      "context": "жидкий магический предмет",
+      "notes": "По проекту, ср., зелья · PG-003, PG-009, PG-010, PG-019, PG-022, PG-030, RT-021, RL-075, WN-011, WN-019, WN-027, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 120,
+          "match": "potions",
+          "excerpt": "…/i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure…"
+        },
+        {
+          "line": 7,
+          "column": 157,
+          "match": "potion",
+          "excerpt": "…mor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bu…"
+        },
+        {
+          "line": 7,
+          "column": 187,
+          "match": "potion",
+          "excerpt": "…>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork…"
+        },
+        {
+          "line": 7,
+          "column": 226,
+          "match": "potion",
+          "excerpt": "…>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70…"
+        },
+        {
+          "line": 8,
+          "column": 566,
+          "match": "potions",
+          "excerpt": "…es across western and southern Faerûn (and can sometimes call in favors of potions or even a clerical ally). When he expects to stay in a city for a while, h…"
+        }
+      ]
+    },
+    {
+      "original": "bull's strength",
+      "translation": "бычья сила",
+      "context": "заклинание волшебника",
+      "notes": "По модели кошачьей грации, ж., силы · PG-010, PG-012, PG-015, PG-016, PG-017, PG-022, PG-029, PG-030, RT-018, RL-020, MC-010, WN-003, WN-005, WN-006, WN-013, WN-018, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 236,
+          "match": "bull's strength",
+          "excerpt": "…on of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "armor",
+      "translation": "доспех",
+      "context": "защита от атак",
+      "notes": "По контексту с бронёй и щитом, м., доспеха · RU-020, PG-009, PG-011, PG-012, PG-014, PG-015, PG-016, PG-029, RT-014, RT-015, RT-017, RT-021, BK-002, BK-006, BK-011, BK-013, BK-014, BK-017, BK-027, BK-028, BK-032, RL-001, RL-012, RL-030, RL-031, RL-032, RL-036, RL-057, RL-065, RL-079, RL-080, MC-005, WN-002, WN-005, WN-007, WN-016, WN-026, WN-027, WN-028",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 80,
+          "match": "armor",
+          "excerpt": "…i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>pot…"
+        }
+      ]
+    },
+    {
+      "original": "Animal",
+      "translation": "Животные",
+      "context": "домен Бафомета",
+      "notes": "По области власти, мн., Животных · PG-014",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 60,
+          "match": "Animal",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4…"
+        }
+      ]
+    },
+    {
+      "original": "studded leather",
+      "translation": "проклёпанный кожаный доспех",
+      "context": "доспех Дургату",
+      "notes": "По устройству доспеха, м., доспеха · PG-014, PG-017, PG-018, PG-019, RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 29,
+          "match": "studded leather",
+          "excerpt": "<p><i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i…"
+        }
+      ]
+    },
+    {
+      "original": "Height",
+      "translation": "рост",
+      "context": "параметры персонажей",
+      "notes": "По паре рост и вес, м., роста · PG-017, PG-021, PG-022, PG-023, PG-029, RT-021",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 25,
+          "match": "height",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his…"
+        }
+      ]
+    },
+    {
+      "original": "Good",
+      "translation": "Добро",
+      "context": "домен",
+      "notes": "По парному домену Зло, ср., Добра · PG-017, WN-027",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "dungeon",
+      "translation": "темница",
+      "context": "тюрьма при крепости",
+      "notes": "По назначению места заключения, ж., темницы, отдельно от подземелья · PG-018, PG-025, BK-010, BK-013, BK-021, RL-018, RL-024, RL-067",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 251,
+          "match": "dungeons",
+          "excerpt": "…employed, his team might be acting as bandits on roads or outside of known dungeons.</p></article>"
+        }
+      ]
+    },
+    {
+      "original": "rope",
+      "translation": "верёвка",
+      "context": "снаряжение",
+      "notes": "По контексту, ж., верёвки · PG-020, RT-021, BK-010, BK-013, BK-014, BK-020, RL-034, RL-061, RL-076, RL-085, MC-007, WN-005, WN-008",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 147,
+          "match": "Rope",
+          "excerpt": "…ntimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Di…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029, MC-003, MC-010, WN-006, WN-011, WN-013, WN-027",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 79,
+          "match": "s",
+          "excerpt": "…<img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary lead…"
+        },
+        {
+          "line": 7,
+          "column": 171,
+          "match": "s",
+          "excerpt": "…spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's stre…"
+        },
+        {
+          "line": 7,
+          "column": 241,
+          "match": "s",
+          "excerpt": "…cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "amulet",
+      "translation": "амулет",
+      "context": "опознавательный знак конструкта",
+      "notes": "По названию предмета, м., амулета · PG-021, PG-030, RL-089, MC-010, WN-026",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 56,
+          "match": "amulet",
+          "excerpt": "<p><i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure l…"
+        }
+      ]
+    },
+    {
+      "original": "Khemed",
+      "translation": "Хемед",
+      "context": "образец для параметров Седри, RP-001",
+      "notes": "Транскрипция Khemed, м., Хемеда · PG-021, RP-001",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Khemed",
+          "excerpt": "Realms Personalities - Khemed"
+        },
+        {
+          "line": 4,
+          "column": 41,
+          "match": "Khemed",
+          "excerpt": "<p><img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends t…"
+        },
+        {
+          "line": 4,
+          "column": 179,
+          "match": "Khemed",
+          "excerpt": "…fighter intends to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best…"
+        },
+        {
+          "line": 5,
+          "column": 7,
+          "match": "Khemed",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d…"
+        },
+        {
+          "line": 8,
+          "column": 50,
+          "match": "Khemed",
+          "excerpt": "<p>Born in Calimshan of a fairly wealthy family, Khemed offended his father and was cast out of his home. He continued to practice…"
+        },
+        {
+          "line": 8,
+          "column": 356,
+          "match": "Khemed",
+          "excerpt": "…(10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calimshan) and…"
+        },
+        {
+          "line": 9,
+          "column": 4,
+          "match": "Khemed",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and sy…"
+        },
+        {
+          "line": 10,
+          "column": 4,
+          "match": "Khemed",
+          "excerpt": "<p>Khemed is likely to be encountered working as a mercenary, protecting people of i…"
+        }
+      ]
+    },
+    {
+      "original": "combat",
+      "translation": "бой",
+      "context": "в тексте об участниках битвы",
+      "notes": "Со строчной в тексте, м., боя. См. также Combat у PG-020 · PG-021, PG-028, WN-007",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 156,
+          "match": "Combat",
+          "excerpt": "…+8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Impro…"
+        }
+      ]
+    },
+    {
+      "original": "Realms Personalities",
+      "translation": "Личности Королевств",
+      "context": "название рубрики",
+      "notes": "По серии с описаниями персонажей, мн., Личностей · PG-021, RP-001",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realms Personalities",
+          "excerpt": "Realms Personalities - Khemed"
+        },
+        {
+          "line": 3,
+          "column": 13,
+          "match": "Realms Personalities",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Talos",
+      "translation": "Талос",
+      "context": "бог, захвативший портал",
+      "notes": "По Гринвуду, м., Талоса · PG-022, BK-004, BK-007, WN-027, RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 414,
+          "match": "Talos",
+          "excerpt": "…es of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calimshan) and has contacts with clerics of Talos in most major cities…"
+        },
+        {
+          "line": 8,
+          "column": 467,
+          "match": "Talos",
+          "excerpt": "…haelros (the name for Talos in Calimshan) and has contacts with clerics of Talos in most major cities across western and southern Faerûn (and can sometimes…"
+        },
+        {
+          "line": 9,
+          "column": 94,
+          "match": "Talos",
+          "excerpt": "…erage height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and…"
+        }
+      ]
+    },
+    {
+      "original": "cure",
+      "translation": "лечение",
+      "context": "семейство заклинаний",
+      "notes": "По примеру cure light wounds, ср., лечения · PG-023, WN-005, WN-013",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 131,
+          "match": "cure",
+          "excerpt": "…amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate…"
+        },
+        {
+          "line": 7,
+          "column": 197,
+          "match": "cure",
+          "excerpt": "…tions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light cr…"
+        }
+      ]
+    },
+    {
+      "original": "Ride",
+      "translation": "Верховая езда",
+      "context": "навык в параметрах",
+      "notes": "По назначению, школе либо специализации, склоняется по главному слову · PG-025, PG-029, RT-021, MC-010, WN-007, WN-022, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 106,
+          "match": "Ride",
+          "excerpt": "…imb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapo…"
+        }
+      ]
+    },
+    {
+      "original": "Improved Disarm",
+      "translation": "Улучшенное обезоруживание",
+      "context": "черта в параметрах",
+      "notes": "По назначению, школе либо специализации, склоняется по главному слову · PG-025, RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 215,
+          "match": "Improved Disarm",
+          "excerpt": "…4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 330,
+          "match": "up",
+          "excerpt": "…s. Against a superior foe, he fights defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Clerics",
+      "translation": "клерики",
+      "context": "храм, зона 7",
+      "notes": "По классу, мн., клериков · PG-025, PG-030, RL-038, RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 456,
+          "match": "clerics",
+          "excerpt": "…hipper of Bhaelros (the name for Talos in Calimshan) and has contacts with clerics of Talos in most major cities across western and southern Faerûn (and can…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 79,
+          "match": "s",
+          "excerpt": "…<img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary lead…"
+        },
+        {
+          "line": 7,
+          "column": 171,
+          "match": "s",
+          "excerpt": "…spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's stre…"
+        },
+        {
+          "line": 7,
+          "column": 241,
+          "match": "s",
+          "excerpt": "…cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "You",
+      "translation": "вы",
+      "context": "цель заклинания",
+      "notes": "По обращению к заклинателю, местоимение · PG-029, WN-017, WN-023",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 224,
+          "match": "you",
+          "excerpt": "…y leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished by never showing him your ba…"
+        }
+      ]
+    },
+    {
+      "original": "Touch",
+      "translation": "касание",
+      "context": "способность фамильяра",
+      "notes": "По передаче заклинания, ср., касания, отдельно от дистанции · PG-029, MC-010",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 130,
+          "match": "touch",
+          "excerpt": "…umanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12…"
+        }
+      ]
+    },
+    {
+      "original": "good",
+      "translation": "хорошая",
+      "context": "манёвренность в полёте",
+      "notes": "По категории, прил., отдельно от мировоззрения · PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "Medium",
+      "translation": "средняя",
+      "context": "дистанция заклинания",
+      "notes": "По ряду Close, Medium, Long, прил., не размер · PG-029, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-009, WN-010, WN-011, WN-012, WN-015, WN-016, WN-017, WN-019, WN-020, WN-022, WN-023",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 42,
+          "match": "Medium",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.;…"
+        }
+      ]
+    },
+    {
+      "original": "mercenaries",
+      "translation": "наёмник",
+      "context": "часть культа",
+      "notes": "По роду занятий, м., наёмника · RT-003, RT-005, RT-007, RT-020, BK-001, BK-002, BK-011, BK-012, BK-015, BK-017, BK-021, RL-027, RL-079, RL-092, MC-001, MC-004, WN-010, RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 256,
+          "match": "mercenaries",
+          "excerpt": "…ning to banditry when times were rough. He has gathered a group of younger mercenaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades…"
+        }
+      ]
+    },
+    {
+      "original": "Keep",
+      "translation": "твердыня",
+      "context": "сокращение Зентильской твердыни",
+      "notes": "По полному названию, ж., твердыни · RT-003",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 235,
+          "match": "keep",
+          "excerpt": "…voted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished by never showing him your back.</p>"
+        }
+      ]
+    },
+    {
+      "original": "chain",
+      "translation": "кольчуга",
+      "context": "сокращённое название доспеха ополченцев",
+      "notes": "По chainmail, ж., кольчуги · RU-017, RT-013",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 195,
+          "match": "chain",
+          "excerpt": "….; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE;…"
+        },
+        {
+          "line": 6,
+          "column": 207,
+          "match": "chain",
+          "excerpt": "…Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, We…"
+        },
+        {
+          "line": 6,
+          "column": 306,
+          "match": "chain",
+          "excerpt": "…Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        },
+        {
+          "line": 6,
+          "column": 344,
+          "match": "chain",
+          "excerpt": "…ick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        },
+        {
+          "line": 7,
+          "column": 104,
+          "match": "chain",
+          "excerpt": "…studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>,…"
+        },
+        {
+          "line": 9,
+          "column": 150,
+          "match": "chain",
+          "excerpt": "…ire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they tr…"
+        }
+      ]
+    },
+    {
+      "original": "AL",
+      "translation": "мировоззрение",
+      "context": "параметр поселения",
+      "notes": "Сокращение alignment, ср., мировоззрения · RT-014",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 268,
+          "match": "AL",
+          "excerpt": "…d chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, C…"
+        }
+      ]
+    },
+    {
+      "original": "Symbol",
+      "translation": "Символ",
+      "context": "эмблема Твердыни",
+      "notes": "По рубрике, м., символа, отдельно от заклинания · RT-014",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 83,
+          "match": "symbols",
+          "excerpt": "…ed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm…"
+        }
+      ]
+    },
+    {
+      "original": "AL",
+      "translation": "мировоззрение",
+      "context": "параметр персонажа",
+      "notes": "По alignment, ср., мировоззрения, отдельно от города · PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 268,
+          "match": "AL",
+          "excerpt": "…d chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, C…"
+        }
+      ]
+    },
+    {
+      "original": "Atk",
+      "translation": "атака",
+      "context": "строка атаки в параметрах Миреска и Иола",
+      "notes": "Сокращение attack, ж., атаки · RU-007, RU-008, RU-009, RU-013, RU-021, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 157,
+          "match": "Atk",
+          "excerpt": "…HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light…"
+        }
+      ]
+    },
+    {
+      "original": "War",
+      "translation": "ратник",
+      "context": "сокращение класса молодых стражей",
+      "notes": "По warrior, м., ратника · RT-019, BK-009, BK-017, BK-023, RL-016, RL-017",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 147,
+          "match": "war",
+          "excerpt": "…ther and was cast out of his home. He continued to practice in the arts of war and worked as a mercenary, turning to banditry when times were rough. He h…"
+        }
+      ]
+    },
+    {
+      "original": "in.",
+      "translation": "дюйм",
+      "context": "мера роста",
+      "notes": "По соотношению с футом, м., дюйма · RT-021, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 72,
+          "match": "in.",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-foote…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "цитадель",
+      "context": "укреплённое жилище магов",
+      "notes": "По keeps в BK-001, ж., цитадели · PG-013, PG-014, PG-024, RT-005, BK-002, BK-006, BK-007, BK-009, BK-012, BK-017, BK-019, RL-079, RL-080, WN-011, WN-018",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 235,
+          "match": "keep",
+          "excerpt": "…voted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished by never showing him your back.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Good/Moderate",
+      "translation": "хорошее качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По шкале BK-007 и BK-013 · BK-009, BK-010, BK-011, BK-013, BK-015, BK-021, BK-027, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        },
+        {
+          "line": 7,
+          "column": 202,
+          "match": "moderate",
+          "excerpt": "…of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 1…"
+        }
+      ]
+    },
+    {
+      "original": "Good",
+      "translation": "хорошее качество",
+      "context": "оценка заведения",
+      "notes": "По шкале качества, ср., качества, отдельно от домена · BK-009, BK-010, BK-011, BK-012, BK-013, BK-015, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "Moderate",
+      "translation": "умеренные цены",
+      "context": "оценка стоимости",
+      "notes": "По шкале цен, мн., цен · BK-009, BK-010, BK-011, BK-012, BK-013, BK-015, BK-021, BK-027, BK-029, BK-032",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 202,
+          "match": "moderate",
+          "excerpt": "…of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 1…"
+        }
+      ]
+    },
+    {
+      "original": "Fair/Moderate",
+      "translation": "сносное качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам отдельно · BK-010, BK-011, BK-012, BK-013, BK-015, BK-029",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 202,
+          "match": "moderate",
+          "excerpt": "…of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 1…"
+        }
+      ]
+    },
+    {
+      "original": "Good/Expensive",
+      "translation": "хорошее качество, высокие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам BK-009–010 · BK-011, BK-012, BK-013, BK-022, BK-025, BK-029",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "Str",
+      "translation": "Сила",
+      "context": "сокращение характеристики",
+      "notes": "По Strength, ж., Силы · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-013, BK-019, BK-021, BK-032, RL-006, RL-017, RL-020, RL-080, RL-091, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 304,
+          "match": "Str",
+          "excerpt": "…light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Excellent/Moderate",
+      "translation": "превосходное качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По шкале BK-009–010 · BK-013, BK-015, BK-027, BK-029",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 202,
+          "match": "moderate",
+          "excerpt": "…of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 1…"
+        }
+      ]
+    },
+    {
+      "original": "chain",
+      "translation": "цепь",
+      "context": "товар ремесленников",
+      "notes": "По назначению и № 19, ж., цепи, отдельно от кольчуги · RU-008, RU-009, RU-020, RU-028, PG-006, RT-003, RT-005, RT-016, BK-015, BK-025, RL-027, RL-036, RL-040, RL-061, RL-068, RL-071",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 195,
+          "match": "chain",
+          "excerpt": "….; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE;…"
+        },
+        {
+          "line": 6,
+          "column": 207,
+          "match": "chain",
+          "excerpt": "…Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, We…"
+        },
+        {
+          "line": 6,
+          "column": 306,
+          "match": "chain",
+          "excerpt": "…Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        },
+        {
+          "line": 6,
+          "column": 344,
+          "match": "chain",
+          "excerpt": "…ick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        },
+        {
+          "line": 7,
+          "column": 104,
+          "match": "chain",
+          "excerpt": "…studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>,…"
+        },
+        {
+          "line": 9,
+          "column": 150,
+          "match": "chain",
+          "excerpt": "…ire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they tr…"
+        }
+      ]
+    },
+    {
+      "original": "Poor/Moderate",
+      "translation": "плохое качество, умеренные цены",
+      "context": "оценка таверны",
+      "notes": "По сочетанию шкал качества и цен BK-009–010 · BK-015",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 202,
+          "match": "moderate",
+          "excerpt": "…of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 1…"
+        }
+      ]
+    },
+    {
+      "original": "Int",
+      "translation": "Интеллект",
+      "context": "сокращение характеристики",
+      "notes": "По Intelligence, м., Интеллекта · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-019, BK-021, RL-006, RL-020, RL-080, RL-091, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 328,
+          "match": "Int",
+          "excerpt": "…terwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Wis",
+      "translation": "Мудрость",
+      "context": "сокращение характеристики",
+      "notes": "По Wisdom, ж., Мудрости · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-019, BK-021, RL-006, RL-020, RL-091, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 336,
+          "match": "Wis",
+          "excerpt": "…bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Good/Cheap",
+      "translation": "хорошее качество, низкие цены",
+      "context": "оценка заведения",
+      "notes": "По шкалам качества и цен BK-007 и BK-010 · BK-020, BK-023, BK-025, BK-029",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "symbol",
+      "translation": "знак",
+      "context": "эмблема Лесничих",
+      "notes": "По изображению, м., знака, отдельно от заклинания · RU-008, PG-006, PG-008, PG-024, PG-027, PG-029, BK-019, BK-021, RL-035, RL-078",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 83,
+          "match": "symbols",
+          "excerpt": "…ed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm…"
+        }
+      ]
+    },
+    {
+      "original": "Cha",
+      "translation": "Харизма",
+      "context": "сокращение характеристики",
+      "notes": "По Charisma, ж., Харизмы · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-021, RL-006, RL-020, RL-080, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 344,
+          "match": "Cha",
+          "excerpt": "…L NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "arms",
+      "translation": "герб",
+      "context": "геральдический знак города",
+      "notes": "По полю щита и устройству, м., герба, отдельно от названия отдела · BK-022, RL-005",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 107,
+          "match": "arms",
+          "excerpt": "…but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ atta…"
+        }
+      ]
+    },
+    {
+      "original": "attack",
+      "translation": "атака",
+      "context": "нападение и игровой удар",
+      "notes": "По действию, ж., атаки · RU-022, PG-001, PG-008, PG-018, PG-027, PG-028, RT-001, RT-005, RT-007, RT-010, RT-011, RT-012, RT-015, BK-006, BK-007, BK-008, BK-017, BK-019, BK-023, BK-026, BK-027, BK-031, BK-032, RL-023, RL-025, RL-027, RL-029, RL-032, RL-034, RL-053, RL-079, RL-084, RL-085, MC-001, MC-002, MC-003, MC-004, MC-005, MC-008, MC-010, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-010, WN-011, WN-012, WN-014, WN-016, WN-018, WN-019, WN-020, WN-021, WN-022, WN-024, WN-026, WN-027, WN-028, WN-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 259,
+          "match": "Attack",
+          "excerpt": "…on Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spi…"
+        },
+        {
+          "line": 9,
+          "column": 182,
+          "match": "attacks",
+          "excerpt": "…arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they try to reclaim their weapons. Agains…"
+        },
+        {
+          "line": 9,
+          "column": 367,
+          "match": "attacks",
+          "excerpt": "…defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "rents",
+      "translation": "арендная плата",
+      "context": "доход с недвижимости",
+      "notes": "По виду дохода, ж., платы · BK-031, RL-047, RL-048, RL-073, RL-074",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 650,
+          "match": "rents",
+          "excerpt": "…r even a clerical ally). When he expects to stay in a city for a while, he rents an unfurnished home or small warehouse for himself and his team, but other…"
+        }
+      ]
+    },
+    {
+      "original": "19-20",
+      "translation": "19–20",
+      "context": "диапазон угрозы критического удара кинжалом",
+      "notes": "По сокращению параметров оружия, не склоняется · RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 223,
+          "match": "19-20",
+          "excerpt": "…ted 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2;…"
+        }
+      ]
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 85,
+          "match": "cast",
+          "excerpt": "…n Calimshan of a fairly wealthy family, Khemed offended his father and was cast out of his home. He continued to practice in the arts of war and worked as…"
+        }
+      ]
+    },
+    {
+      "original": "hp",
+      "translation": "хиты",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, мн., хитов · RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 95,
+          "match": "hp",
+          "excerpt": "…ale human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 mele…"
+        }
+      ]
+    },
+    {
+      "original": "Init",
+      "translation": "инициатива",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, ж., инициативы · RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 102,
+          "match": "Init",
+          "excerpt": "…an Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9,…"
+        }
+      ]
+    },
+    {
+      "original": "Spd",
+      "translation": "скорость",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, ж., скорости · RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 111,
+          "match": "Spd",
+          "excerpt": "…CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 s…"
+        }
+      ]
+    },
+    {
+      "original": "SV",
+      "translation": "спасброски",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, мн., спасбросков · RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 275,
+          "match": "SV",
+          "excerpt": "…</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.<…"
+        }
+      ]
+    },
+    {
+      "original": "Fort",
+      "translation": "Стойкость",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, ж., Стойкости · RL-020, RL-041, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 278,
+          "match": "Fort",
+          "excerpt": "…>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ref",
+      "translation": "Реакция",
+      "context": "параметр Ларлейка, D&D 3.5",
+      "notes": "По аналогичному блоку «Дварфийских порталов», PG-026, ж., Реакции · RL-020, WN-001, WN-002, WN-003, WN-004, WN-005, WN-006, WN-007, WN-008, WN-009, WN-010, WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022, WN-023, WN-024, WN-025, WN-026, WN-027, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 287,
+          "match": "Ref",
+          "excerpt": "…anged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis 10, Cha 14.</p>"
+        }
+      ]
+    },
+    {
+      "original": "blades",
+      "translation": "клинок",
+      "context": "оружие орков",
+      "notes": "По Гринвуду, м., клинка · RL-022, RL-024, RL-030, RL-055",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 194,
+          "match": "Blades",
+          "excerpt": "…s to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished b…"
+        },
+        {
+          "line": 8,
+          "column": 335,
+          "match": "Blades",
+          "excerpt": "…enaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Ta…"
+        }
+      ]
+    },
+    {
+      "original": "ride",
+      "translation": "декада",
+      "context": "десять дней календаря Харптоса",
+      "notes": "По workweek-in-the-forgotten-realms и tenday, ж., декады, также «проход», отдельно от навыка Ride · RL-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 106,
+          "match": "Ride",
+          "excerpt": "…imb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapo…"
+        }
+      ]
+    },
+    {
+      "original": "weapons",
+      "translation": "оружие",
+      "context": "снаряжение Рыцарей",
+      "notes": "По перечню предметов и видам оружия ниже, ср., оружия · RL-036, RL-045, RL-056, RL-058, RL-062, RL-079, RL-080, RL-085, MC-005, WN-002, WN-003, WN-007, WN-010, WN-016",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 249,
+          "match": "weapons",
+          "excerpt": "…employ attacks of opportunity against them when they try to reclaim their weapons. Against a superior foe, he fights defensively and has his employees set u…"
+        }
+      ]
+    },
+    {
+      "original": "fortification, moderate",
+      "translation": "умеренная фортификация",
+      "context": "свойство магического доспеха",
+      "notes": "По light fortification в dark-elf-portals и степени защиты, ж., фортификации · RL-036",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 202,
+          "match": "moderate",
+          "excerpt": "…of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 1…"
+        }
+      ]
+    },
+    {
+      "original": "tattoos",
+      "translation": "татуировки",
+      "context": "маскировка боевых предметов",
+      "notes": "По форме рисунков на теле, мн., татуировок · RL-037, RL-040, RL-061",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 63,
+          "match": "tattoos",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his sp…"
+        }
+      ]
+    },
+    {
+      "original": "2d4",
+      "translation": "2к4",
+      "context": "урон на третьем и четвёртом раундах",
+      "notes": "По записи бросков в проекте, две четырёхгранные кости · RL-041, WN-001, WN-016, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 175,
+          "match": "2d4",
+          "excerpt": "…; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with mas…"
+        }
+      ]
+    },
+    {
+      "original": "symbols",
+      "translation": "знаки",
+      "context": "условные рисунки Ордена",
+      "notes": "По значению и третьей части, мн., знаков, отдельно от заклинания · RL-041, RL-042, RL-078",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 83,
+          "match": "symbols",
+          "excerpt": "…ed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm…"
+        }
+      ]
+    },
+    {
+      "original": "goods",
+      "translation": "товары",
+      "context": "предметы купли и продажи",
+      "notes": "По торговому контексту, мн., товаров · RL-049, RL-050, RL-055, RL-056, RL-057, RL-062, RL-065, RL-079",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 162,
+          "match": "goods",
+          "excerpt": "…erest or valuable shipments, regardless of the nature of their employer or goods. If not employed, his team might be acting as bandits on roads or outside…"
+        }
+      ]
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052, RL-073, RL-074",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realms",
+          "excerpt": "Realms Personalities - Khemed"
+        },
+        {
+          "line": 3,
+          "column": 13,
+          "match": "Realms",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reyn…"
+        }
+      ]
+    },
+    {
+      "original": "Contact",
+      "translation": "контактный",
+      "context": "тип аумрары в таблице ядов",
+      "notes": "По contact poison в № 13, прил., контактного · RL-054",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 442,
+          "match": "contacts",
+          "excerpt": "…faithful worshipper of Bhaelros (the name for Talos in Calimshan) and has contacts with clerics of Talos in most major cities across western and southern Fae…"
+        }
+      ]
+    },
+    {
+      "original": "rope",
+      "translation": "канаты",
+      "context": "снасти, поставляемые флоту",
+      "notes": "По судовому употреблению, мн., канатов, отдельно от верёвки в снаряжении · RL-056, RL-064, RL-069, RL-075, RL-076",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 147,
+          "match": "Rope",
+          "excerpt": "…ntimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Di…"
+        }
+      ]
+    },
+    {
+      "original": "blade",
+      "translation": "клинок",
+      "context": "низшее звание Стражи",
+      "notes": "По образу оружия и отличию от меча, м., клинка · RL-057",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 63,
+          "match": "Blade",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        },
+        {
+          "line": 4,
+          "column": 194,
+          "match": "Blades",
+          "excerpt": "…s to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished b…"
+        },
+        {
+          "line": 8,
+          "column": 335,
+          "match": "Blades",
+          "excerpt": "…enaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Ta…"
+        }
+      ]
+    },
+    {
+      "original": "dungeons",
+      "translation": "«подземелья»",
+      "context": "название подземной части замка Вотердип с тюрьмой",
+      "notes": "По авторским кавычкам и расположению, мн., подземелий · RL-057",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 251,
+          "match": "dungeons",
+          "excerpt": "…employed, his team might be acting as bandits on roads or outside of known dungeons.</p></article>"
+        }
+      ]
+    },
+    {
+      "original": "diplomacy",
+      "translation": "дипломатия",
+      "context": "ведение внешних дел Утмира",
+      "notes": "По политическому контексту, ж., дипломатии, отдельно от навыка · RL-068, RL-087, RL-091",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 39,
+          "match": "Diplomacy",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6,…"
+        }
+      ]
+    },
+    {
+      "original": "Eyes",
+      "translation": "Очи",
+      "context": "кратко о носителях звания Бдительное Око",
+      "notes": "По составу патруля, мн., Очей, ед. Око · RL-069",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 245,
+          "match": "eyes",
+          "excerpt": "…haelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished by never showing him your back.</p>"
+        }
+      ]
+    },
+    {
+      "original": "roads",
+      "translation": "дороги",
+      "context": "пути вдоль домов в поселении и за его пределами",
+      "notes": "По описанию в № 12–13, мн., дорог · RL-073",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 225,
+          "match": "roads",
+          "excerpt": "…employer or goods. If not employed, his team might be acting as bandits on roads or outside of known dungeons.</p></article>"
+        }
+      ]
+    },
+    {
+      "original": "cities",
+      "translation": "города",
+      "context": "крупные городские поселения",
+      "notes": "По сопоставлению с towns, мн., городов · RL-073, RL-076, RL-077, MC-006",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 487,
+          "match": "cities",
+          "excerpt": "…r Talos in Calimshan) and has contacts with clerics of Talos in most major cities across western and southern Faerûn (and can sometimes call in favors of po…"
+        }
+      ]
+    },
+    {
+      "original": "1d8",
+      "translation": "1к8",
+      "context": "число дней действия смены облика",
+      "notes": "По обозначению костей в проекте, восьмигранная кость · RL-075, RL-083, MC-002, MC-005, MC-010, WN-002, WN-003, WN-005, WN-007, WN-015, WN-018, WN-019, WN-021, WN-024, WN-025, WN-026, WN-028, WN-029, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 219,
+          "match": "1d8",
+          "excerpt": "…-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Wi…"
+        }
+      ]
+    },
+    {
+      "original": "Cities",
+      "translation": "Cities",
+      "context": "книга набора The North",
+      "notes": "Оригинал для поиска, отдельно от слова города · MC-001, MC-003, MC-004, MC-005, MC-006, MC-007, MC-008, MC-009",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 487,
+          "match": "cities",
+          "excerpt": "…r Talos in Calimshan) and has contacts with clerics of Talos in most major cities across western and southern Faerûn (and can sometimes call in favors of po…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "твердыня",
+      "context": "каменное укрепление в балладе",
+      "notes": "По контексту крепких стен и ритму стиха, ж., твердыни · MC-005",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 235,
+          "match": "keep",
+          "excerpt": "…voted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished by never showing him your back.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Animal",
+      "translation": "животный",
+      "context": "градация интеллекта",
+      "notes": "По числу 1 в AD&D, м., животного, отдельно от типа существа · MC-005",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 60,
+          "match": "Animal",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4…"
+        }
+      ]
+    },
+    {
+      "original": "armor",
+      "translation": "доспех",
+      "context": "заклинание школы чистой силы",
+      "notes": "По названию предмета, м., доспеха, отдельно от снаряжения · MC-005",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 80,
+          "match": "armor",
+          "excerpt": "…i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>pot…"
+        }
+      ]
+    },
+    {
+      "original": "feat",
+      "translation": "черта",
+      "context": "правила третьей редакции",
+      "notes": "По Feats и названию Сокрушительной атаки верхом, ж., черты · MC-010, WN-003, WN-007, WN-011, WN-027",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 18,
+          "match": "Feats",
+          "excerpt": "<p><i>Skills and Feats:</i> Climb +8, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Lis…"
+        }
+      ]
+    },
+    {
+      "original": "size",
+      "translation": "размер",
+      "context": "параметр существа",
+      "notes": "По размеру нападающего и категориям размеров, м., размера · MC-010, WN-003, WN-004, WN-005, WN-008, WN-016, WN-025",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 49,
+          "match": "Size",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19…"
+        }
+      ]
+    },
+    {
+      "original": "exotic weapon",
+      "translation": "экзотическое оружие",
+      "context": "категория оружия при стрельбе из посоха",
+      "notes": "По классификации D&D 3.0, ср., экзотического оружия · MC-010",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 173,
+          "match": "Exotic Weapon",
+          "excerpt": "…ten +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power At…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, F",
+      "translation": "В, С, Ф",
+      "context": "компоненты оков крыльев",
+      "notes": "По форме V, S с добавлением фокуса, без склонения · WN-001, WN-003, WN-009",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 79,
+          "match": "s",
+          "excerpt": "…<img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary lead…"
+        },
+        {
+          "line": 7,
+          "column": 171,
+          "match": "s",
+          "excerpt": "…spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's stre…"
+        },
+        {
+          "line": 7,
+          "column": 241,
+          "match": "s",
+          "excerpt": "…cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "natural",
+      "translation": "естественная броня",
+      "context": "часть КЗ кисти",
+      "notes": "По составляющей КЗ в скобках, ж., естественной брони · WN-003, WN-005",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 66,
+          "match": "natural",
+          "excerpt": "<p><i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds…"
+        }
+      ]
+    },
+    {
+      "original": "Medium-Size",
+      "translation": "Среднего размера",
+      "context": "размер костяного жала",
+      "notes": "По категории Medium в таблице, родительный падеж · WN-005, WN-006, WN-010, WN-011, WN-013, WN-016, WN-017, RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 42,
+          "match": "Medium-Size",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19…"
+        }
+      ]
+    },
+    {
+      "original": "19-20",
+      "translation": "19–20",
+      "context": "диапазон угрозы критического удара шипом-клинком",
+      "notes": "По характеристике естественного оружия костяного жала, отдельно от кинжала, не склоняется · WN-005",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 223,
+          "match": "19-20",
+          "excerpt": "…ted 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2;…"
+        }
+      ]
+    },
+    {
+      "original": "S, M",
+      "translation": "С, М",
+      "context": "компоненты волшебной памяти",
+      "notes": "По общей форме V, S, M и заданным компонентам, сокращение · WN-006",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 79,
+          "match": "s",
+          "excerpt": "…<img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary lead…"
+        },
+        {
+          "line": 7,
+          "column": 171,
+          "match": "s",
+          "excerpt": "…spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's stre…"
+        },
+        {
+          "line": 7,
+          "column": 241,
+          "match": "s",
+          "excerpt": "…cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "horse",
+      "translation": "лошадь",
+      "context": "пример верхового животного",
+      "notes": "По виду без указания пола, ж., лошади · WN-007, WN-009",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 112,
+          "match": "horse",
+          "excerpt": "…, Diplomacy +4, Handle Animal +7, Intimidate +8, Jump +8, Listen +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Profi…"
+        }
+      ]
+    },
+    {
+      "original": "power",
+      "translation": "сила",
+      "context": "псионическая сила",
+      "notes": "По существующей форме psionic powers, ж., силы · WN-008, WN-017, WN-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 253,
+          "match": "Power",
+          "excerpt": "…c Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specializati…"
+        }
+      ]
+    },
+    {
+      "original": "Sean",
+      "translation": "Шон",
+      "context": "имя автора дополнений",
+      "notes": "По Sean K Reynolds, м., Шона · WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 83,
+          "match": "Sean",
+          "excerpt": "…e><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Reynolds",
+      "translation": "Рейнольдс",
+      "context": "фамилия автора дополнений",
+      "notes": "По Sean K Reynolds, м., Рейнольдса · WN-011, WN-012, WN-013, WN-014, WN-015, WN-016, WN-017, WN-018, WN-019, WN-020, WN-021, WN-022",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 90,
+          "match": "Reynolds",
+          "excerpt": "…alms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        }
+      ]
+    },
+    {
+      "original": "arms",
+      "translation": "«рукава»",
+      "context": "глухие цепочки пещер",
+      "notes": "По смежной подборке и образу ответвления, отдельно от геральдики, мн., «рукавов» · WN-015",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 107,
+          "match": "arms",
+          "excerpt": "…but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ atta…"
+        }
+      ]
+    },
+    {
+      "original": "possession",
+      "translation": "одержимость",
+      "context": "то, от чего защищает сапфировый щит",
+      "notes": "По аналогии с protection from evil, ж., одержимости · WN-015",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 7,
+          "match": "Possessions",
+          "excerpt": "<p><i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "С",
+      "context": "соматический компонент заклинания",
+      "notes": "По V, S, отдельно от потайной двери, сокращение · WN-016, WN-022, WN-026",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 79,
+          "match": "s",
+          "excerpt": "…<img align=\"right\" border=\"0\" src=\" >Khemed may be cut off from his family's fortune, but this human fighter intends to amass his own. A mercenary lead…"
+        },
+        {
+          "line": 7,
+          "column": 171,
+          "match": "s",
+          "excerpt": "…spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's stre…"
+        },
+        {
+          "line": 7,
+          "column": 241,
+          "match": "s",
+          "excerpt": "…cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "blade",
+      "translation": "клинок",
+      "context": "металлическое оружие как вместилище разума",
+      "notes": "По смежной подборке, отдельно от звания Стражи, м., клинка · WN-017, WN-030",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 63,
+          "match": "Blade",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        },
+        {
+          "line": 4,
+          "column": 194,
+          "match": "Blades",
+          "excerpt": "…s to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished b…"
+        },
+        {
+          "line": 8,
+          "column": 335,
+          "match": "Blades",
+          "excerpt": "…enaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Ta…"
+        }
+      ]
+    },
+    {
+      "original": "Faithful",
+      "translation": "Верные",
+      "context": "краткое название спутников Нурвурим",
+      "notes": "По Faithful Few, мн., Верных · WN-019",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 368,
+          "match": "faithful",
+          "excerpt": "…mans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calimshan) and has contacts…"
+        }
+      ]
+    },
+    {
+      "original": "Attack/Defense Modes",
+      "translation": "способы атаки и защиты",
+      "context": "способы псионического боя",
+      "notes": "По psionic combat modes и делению способов на две группы, мн., способов · WN-023, WN-024",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 259,
+          "match": "Attack",
+          "excerpt": "…on Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spi…"
+        },
+        {
+          "line": 9,
+          "column": 182,
+          "match": "attacks",
+          "excerpt": "…arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they try to reclaim their weapons. Agains…"
+        },
+        {
+          "line": 9,
+          "column": 367,
+          "match": "attacks",
+          "excerpt": "…defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Fire",
+      "translation": "Огонь",
+      "context": "дескриптор самоцветного огня",
+      "notes": "По полю после школы, отдельно от вида урона, м., Огня · WN-025",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 74,
+          "match": "fire",
+          "excerpt": "<p>Khemed is of average height but very broad, sporting large tattoos of fire and symbols of Talos on his arms and chest. He enjoys using his spiked cha…"
+        }
+      ]
+    },
+    {
+      "original": "flanking",
+      "translation": "взятие в клещи",
+      "context": "тактическое преимущество при атаке с союзником",
+      "notes": "По глаголу flank, ср., взятия · WN-025, RP-001",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 333,
+          "match": "flanking",
+          "excerpt": "…Against a superior foe, he fights defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "light",
+      "translation": "свет",
+      "context": "вид эффекта, против которого есть расовый бонус",
+      "notes": "По паре light и pattern, отдельно от названия заклинания, м., света · WN-026",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 230,
+          "match": "light",
+          "excerpt": "…; Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18…"
+        },
+        {
+          "line": 7,
+          "column": 136,
+          "match": "light",
+          "excerpt": "…t of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wound…"
+        },
+        {
+          "line": 7,
+          "column": 268,
+          "match": "light",
+          "excerpt": "…of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Realms Personalities - Khemed",
+      "translation": "Личности Королевств. Хемед",
+      "context": "заголовок HTML",
+      "notes": "По Khemed и Realms Personalities из PG-021, мн., Личностей Королевств · RP-001",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realms Personalities - Khemed",
+          "excerpt": "Realms Personalities - Khemed"
+        }
+      ]
+    },
+    {
+      "original": "Bhaelros' Blade",
+      "translation": "Клинок Бхаэлроса",
+      "context": "подзаголовок портрета Хемеда",
+      "notes": "По шапке, второй ссылке в ES-reference и названию отряда во мн. ч., м., Клинка Бхаэлроса · RP-001",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 53,
+          "match": "Bhaelros' Blade",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Bhaelros",
+      "translation": "Бхаэлрос",
+      "context": "калимшанское имя Талоса",
+      "notes": "По разделу «Бхаэлрос» в nine-gods-of-elder-kalimshan, отличается от Baelros в BK-007 написанием с h, м., Бхаэлроса · RP-001",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 53,
+          "match": "Bhaelros",
+          "excerpt": "<article><p>Realms Personalities 07/08/2001 <br/><b>Bhaelros' Blade</b><br/><i>By Sean K Reynolds </i></p>"
+        },
+        {
+          "line": 4,
+          "column": 169,
+          "match": "Bhaelros",
+          "excerpt": "…this human fighter intends to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on…"
+        },
+        {
+          "line": 8,
+          "column": 345,
+          "match": "Bhaelros",
+          "excerpt": "…out himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calim…"
+        },
+        {
+          "line": 8,
+          "column": 391,
+          "match": "Bhaelros",
+          "excerpt": "…s team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calimshan) and has contacts with clerics of Talos i…"
+        }
+      ]
+    },
+    {
+      "original": "mercenary leader",
+      "translation": "предводитель наёмников",
+      "context": "роль Хемеда",
+      "notes": "По указанию на собственный отряд в № 6, м., предводителя наёмников · RP-001",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 141,
+          "match": "mercenary leader",
+          "excerpt": "…m his family's fortune, but this human fighter intends to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you shou…"
+        }
+      ]
+    },
+    {
+      "original": "Blades",
+      "translation": "Клинки",
+      "context": "краткое название отряда Хемеда",
+      "notes": "По полному названию в № 6, мн., Клинков · RP-001",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 194,
+          "match": "Blades",
+          "excerpt": "…s to amass his own. A mercenary leader devoted to Bhaelros, Khemed and his Blades are efficient fighters you should keep your eyes on -- best accomplished b…"
+        },
+        {
+          "line": 8,
+          "column": 335,
+          "match": "Blades",
+          "excerpt": "…enaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Ta…"
+        }
+      ]
+    },
+    {
+      "original": "ft.",
+      "translation": "фут",
+      "context": "сокращение меры длины и роста",
+      "notes": "По feet и парному in. из RT-021, м., фута · RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 66,
+          "match": "ft.",
+          "excerpt": "<p><b>Khemed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat…"
+        },
+        {
+          "line": 5,
+          "column": 118,
+          "match": "ft.",
+          "excerpt": "…edium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked c…"
+        }
+      ]
+    },
+    {
+      "original": "8d10+24",
+      "translation": "8к10+24",
+      "context": "кости хитов Хемеда",
+      "notes": "По обозначению кубиков в проекте, восемь десятигранных костей плюс 24 · RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 86,
+          "match": "8d10+24",
+          "excerpt": "…ed:</b> Male human Ftr8; CR 8; Medium-Size Humanoid (5 ft. 6 in. tall); HD 8d10+24; hp 68; Init +9; Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9…"
+        }
+      ]
+    },
+    {
+      "original": "+1 spiked chain",
+      "translation": "шипастая цепь +1",
+      "context": "магическое оружие Хемеда",
+      "notes": "По spiked chain и one-way-portals-in-amn, ж., шипастой цепи +1 · RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 185,
+          "match": "+1 spiked chain",
+          "excerpt": "…Spd 30 ft.; AC 19 (touch 13, flat-footed 16); Atk +14/+9 melee (2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE;…"
+        },
+        {
+          "line": 7,
+          "column": 94,
+          "match": "+1 spiked chain",
+          "excerpt": "…</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>,…"
+        }
+      ]
+    },
+    {
+      "original": "masterwork bolt",
+      "translation": "болт мастерской работы",
+      "context": "боеприпас в строке атаки из арбалета",
+      "notes": "По bolts и masterwork, м., болта мастерской работы · RP-001",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 250,
+          "match": "masterwork bolt",
+          "excerpt": "…2d4+9, <i>+1 spiked chain</i>), +12 ranged (1d8/19-20, light crossbow with masterwork bolt); AL NE; SV Fort +9, Ref +5, Will +2; Str 18, Dex 16, Con 16, Int 13, Wis…"
+        },
+        {
+          "line": 7,
+          "column": 287,
+          "match": "masterwork bolts",
+          "excerpt": "…ounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Exotic Weapon Proficiency (spiked chain)",
+      "translation": "Владение экзотическим оружием (шипастая цепь)",
+      "context": "черта Хемеда",
+      "notes": "По общей черте и названию оружия в one-way-portals-in-amn, ср., Владения · RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 173,
+          "match": "Exotic Weapon Proficiency (spiked chain)",
+          "excerpt": "…ten +2, Ride (horse) +6, Spot +4, Tumble +4, Use Rope +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Wea…"
+        }
+      ]
+    },
+    {
+      "original": "Thug",
+      "translation": "Головорез",
+      "context": "черта Хемеда",
+      "notes": "По thugs, в списке черт с прописной буквы, м., Головореза · RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 279,
+          "match": "Thug",
+          "excerpt": "…ed chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Weapon Focus (spiked chain)",
+      "translation": "Фокус на оружии (шипастая цепь)",
+      "context": "черта Хемеда",
+      "notes": "По Weapon Focus и spiked chain, м., Фокуса · RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 285,
+          "match": "Weapon Focus (spiked chain)",
+          "excerpt": "…in), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        }
+      ]
+    },
+    {
+      "original": "Weapon Specialization (spiked chain)",
+      "translation": "Специализация на оружии (шипастая цепь)",
+      "context": "черта Хемеда",
+      "notes": "По Weapon Specialization и spiked chain, ж., Специализации · RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 314,
+          "match": "Weapon Specialization (spiked chain)",
+          "excerpt": "…d Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked chain), Weapon Specialization (spiked chain).</p>"
+        }
+      ]
+    },
+    {
+      "original": "+2 studded leather",
+      "translation": "проклёпанный кожаный доспех +2",
+      "context": "магический доспех Хемеда",
+      "notes": "По studded leather с бонусом после названия, м., проклёпанного кожаного доспеха +2 · RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 26,
+          "match": "+2 studded leather",
+          "excerpt": "<p><i>Possessions:</i><i>+2 studded leather</i>, <i>+1 amulet of natural</i><i>armor</i>, <i>+1 spiked chain</i>, 3 <i…"
+        }
+      ]
+    },
+    {
+      "original": "potion of cat's grace",
+      "translation": "зелье кошачьей грации",
+      "context": "один из предметов Хемеда",
+      "notes": "По cat’s grace и potion of bull's strength, ср., зелья кошачьей грации · RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 157,
+          "match": "potion of cat's grace",
+          "excerpt": "…mor</i>, <i>+1 spiked chain</i>, 3 <i>potions of cure light wounds</i>, <i>potion of cat's grace</i>, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</…"
+        }
+      ]
+    },
+    {
+      "original": "masterwork light crossbow",
+      "translation": "лёгкий арбалет мастерской работы",
+      "context": "имущество Хемеда",
+      "notes": "По light crossbow и masterwork, м., лёгкого арбалета мастерской работы · RP-001",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 257,
+          "match": "masterwork light crossbow",
+          "excerpt": "…, <i>potion of cure moderate wounds</i>, <i>potion of bull's strength</i>, masterwork light crossbow, 10 masterwork bolts, 70 gp.</p>"
+        }
+      ]
+    },
+    {
+      "original": "banditry",
+      "translation": "разбой",
+      "context": "занятие Хемеда в трудные времена",
+      "notes": "По последнему абзацу о налётах на дорогах, м., разбоя · RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 189,
+          "match": "banditry",
+          "excerpt": "…inued to practice in the arts of war and worked as a mercenary, turning to banditry when times were rough. He has gathered a group of younger mercenaries abou…"
+        }
+      ]
+    },
+    {
+      "original": "the Blades of Bhaelros",
+      "translation": "«Клинки Бхаэлроса»",
+      "context": "наёмный отряд Хемеда",
+      "notes": "По названию отряда во множественном числе и имени бога, мн., «Клинков Бхаэлроса» · RP-001",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 331,
+          "match": "the Blades of Bhaelros",
+          "excerpt": "…mercenaries about himself (10 male humans Ftr1) and hires his team out as \"the Blades of Bhaelros.\" Khemed is a faithful worshipper of Bhaelros (the name for Talos in Calim…"
+        }
+      ]
+    },
+    {
+      "original": "attacks of opportunity",
+      "translation": "провоцированные атаки",
+      "context": "атаки Хемеда при попытке поднять оружие",
+      "notes": "По attack of opportunity и второму названию opportunity attacks в № 7, мн., атак · RP-001",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 182,
+          "match": "attacks of opportunity",
+          "excerpt": "…arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they try to reclaim their weapons. Against a superior fo…"
+        }
+      ]
+    },
+    {
+      "original": "disarm",
+      "translation": "обезоруживание",
+      "context": "боевой приём Хемеда",
+      "notes": "По Improved Disarm и выбиванию оружия из рук, ср., обезоруживания · RP-001",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 224,
+          "match": "Disarm",
+          "excerpt": "…pe +5; Combat Reflexes, Exotic Weapon Proficiency (spiked chain), Improved Disarm, Improved Initiative, Power Attack, Quick Draw, Thug, Weapon Focus (spiked…"
+        },
+        {
+          "line": 9,
+          "column": 159,
+          "match": "disarm",
+          "excerpt": "…ymbols of Talos on his arms and chest. He enjoys using his spiked chain to disarm foes and employ attacks of opportunity against them when they try to recla…"
+        }
+      ]
+    },
+    {
+      "original": "opportunity attacks",
+      "translation": "провоцированные атаки",
+      "context": "другая форма attacks of opportunity в том же абзаце",
+      "notes": "По attack of opportunity в D&D 3.0, мн., провоцированных атак · RP-001",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 355,
+          "match": "opportunity attacks",
+          "excerpt": "…, he fights defensively and has his employees set up flanking and give him opportunity attacks.</p>"
+        }
+      ]
+    },
+    {
+      "original": "fights defensively",
+      "translation": "ведёт бой от обороны",
+      "context": "тактика Хемеда против более сильного противника",
+      "notes": "По действию fighting defensively и аналогии с оборонительным боем, глаг., вести бой от обороны · RP-001",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 285,
+          "match": "fights defensively",
+          "excerpt": "…st them when they try to reclaim their weapons. Against a superior foe, he fights defensively and has his employees set up flanking and give him opportunity attacks.</p…"
+        }
+      ]
+    },
+    {
+      "original": "bandits",
+      "translation": "разбойники",
+      "context": "отряд без найма",
+      "notes": "По banditry и нападениям на дорогах, мн., разбойников · RP-001",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 214,
+          "match": "bandits",
+          "excerpt": "…e of their employer or goods. If not employed, his team might be acting as bandits on roads or outside of known dungeons.</p></article>"
+        }
+      ]
+    }
+  ]
+}

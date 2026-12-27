@@ -1,0 +1,362 @@
+{
+  "id": "RL-090",
+  "slug": "realmslore-daily-dwarf-common",
+  "hashes": {
+    "draft": "bbb8563071aca8c8b87b7ecc5b5db08812b8e476032fd61a54980a8b96699b34",
+    "snapshot": "70c638e50f1b018b0485ee166aba0f8e54ca7e4c75413dad0234c9a5e7def410",
+    "glossary": "70dc02b27edce1a7e923dde248c82e6618c90bb2c1537bada231ac2fb1c4c2f6"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Daily Dwarf Common",
+      "proposed": "Предания Королевств. Как дварфы говорят на Общем",
+      "current": [
+        "Предания Королевств. Как дварфы говорят на Общем"
+      ]
+    },
+    {
+      "name": "Daily Dwarf Common",
+      "proposed": "Как дварфы говорят на Общем",
+      "current": [
+        "Как дварфы говорят на Общем"
+      ]
+    },
+    {
+      "name": "Dwarf Common",
+      "proposed": "«дварфийский Общий»",
+      "current": [
+        "«дварфийский Общий»"
+      ]
+    },
+    {
+      "name": "A fair fallhammer, that!",
+      "proposed": "«Вот это славно молот лёг!»",
+      "current": [
+        "«Вот уж славно молот лёг!»"
+      ]
+    },
+    {
+      "name": "the Stout Folk",
+      "proposed": "Крепкий Народ",
+      "current": [
+        "Крепкий Народ"
+      ]
+    },
+    {
+      "name": "A little down!",
+      "proposed": "«Ещё чуток осыпалось!»",
+      "current": [
+        "«Ещё чуток осыпалось!»"
+      ]
+    },
+    {
+      "name": "So it goes!",
+      "proposed": "«Такие вот дела!»",
+      "current": [
+        "«Такие вот дела!»"
+      ]
+    },
+    {
+      "name": "That's the way the cookie crumbles!",
+      "proposed": "«Вот так и крошится печенье!»",
+      "current": [
+        "«Вот так и крошится печенье!»"
+      ]
+    },
+    {
+      "name": "A fair fallhammer!",
+      "proposed": "«Славно молот лёг!»",
+      "current": [
+        "«Славно молот лёг!»"
+      ]
+    },
+    {
+      "name": "Curlbeard",
+      "proposed": "бородокрут",
+      "current": [
+        "бородокрут"
+      ]
+    },
+    {
+      "name": "Darrown",
+      "proposed": "дарраун",
+      "current": [
+        "дарраун"
+      ]
+    },
+    {
+      "name": "noble",
+      "proposed": "благородный",
+      "current": [
+        "знатный",
+        "благородный"
+      ]
+    },
+    {
+      "name": "non-dwarf",
+      "proposed": "тот, кто не дварф",
+      "current": [
+        "тот, кто не дварф"
+      ]
+    },
+    {
+      "name": "Galakkur",
+      "proposed": "Галаккур",
+      "current": [
+        "Галаккур",
+        "галаккур"
+      ]
+    },
+    {
+      "name": "galakkur",
+      "proposed": "галаккур",
+      "current": [
+        "Галаккур",
+        "галаккур"
+      ]
+    },
+    {
+      "name": "Goldnose",
+      "proposed": "златоносый",
+      "current": [
+        "златоносый"
+      ]
+    },
+    {
+      "name": "highnose",
+      "proposed": "высоконосый",
+      "current": [
+        "высоконосый"
+      ]
+    },
+    {
+      "name": "upper classes",
+      "proposed": "высший свет",
+      "current": [
+        "высший свет"
+      ]
+    },
+    {
+      "name": "Ho! That one had teeth in it!",
+      "proposed": "«Ух! Вот это с зубами!»",
+      "current": [
+        "«Ух! Вот это с зубами!»"
+      ]
+    },
+    {
+      "name": "Mardarl",
+      "proposed": "мардарл",
+      "current": [
+        "мардарл"
+      ]
+    },
+    {
+      "name": "false name",
+      "proposed": "вымышленное имя",
+      "current": [
+        "вымышленное имя"
+      ]
+    },
+    {
+      "name": "female dwarf",
+      "proposed": "дварфийка",
+      "current": [
+        "дварфийка"
+      ]
+    },
+    {
+      "name": "Brokh",
+      "proposed": "Брок",
+      "current": [
+        "Брок"
+      ]
+    },
+    {
+      "name": "Garlfang",
+      "proposed": "Гарлфанг",
+      "current": [
+        "Гарлфанг"
+      ]
+    },
+    {
+      "name": "Ogurkh",
+      "proposed": "огурк",
+      "current": [
+        "огурк"
+      ]
+    },
+    {
+      "name": "Blazing proper ogurkh",
+      "proposed": "«Форменный огурк, гори он огнём!»",
+      "current": [
+        "«Форменный огурк, гори он огнём!»"
+      ]
+    },
+    {
+      "name": "Burns me ogurkh",
+      "proposed": "«Так и жжёт мне огурк»",
+      "current": [
+        "«Так и жжёт мне огурк»"
+      ]
+    },
+    {
+      "name": "sticks in my craw",
+      "proposed": "«у меня это поперёк горла стоит»",
+      "current": [
+        "«у меня это поперёк горла стоит»"
+      ]
+    },
+    {
+      "name": "Paerth",
+      "proposed": "пэрт",
+      "current": [
+        "пэрт"
+      ]
+    },
+    {
+      "name": "balderdash",
+      "proposed": "«чепуха»",
+      "current": [
+        "«чепуха»"
+      ]
+    },
+    {
+      "name": "piffle",
+      "proposed": "«вздор»",
+      "current": [
+        "«вздор»"
+      ]
+    },
+    {
+      "name": "not bloody likely",
+      "proposed": "«да чёрта с два»",
+      "current": [
+        "«да чёрта с два»"
+      ]
+    },
+    {
+      "name": "fat chance!",
+      "proposed": "«как же, жди!»",
+      "current": [
+        "«как же, жди!»"
+      ]
+    },
+    {
+      "name": "Shards!",
+      "proposed": "«Осколки!»",
+      "current": [
+        "«Осколки!»"
+      ]
+    },
+    {
+      "name": "gemstone",
+      "proposed": "драгоценный камень",
+      "current": [
+        "драгоценный камень"
+      ]
+    },
+    {
+      "name": "building-stone",
+      "proposed": "камень для кладки",
+      "current": [
+        "камень для кладки"
+      ]
+    },
+    {
+      "name": "darn it all!",
+      "proposed": "«Да чтоб его!»",
+      "current": [
+        "«Да чтоб его!»"
+      ]
+    },
+    {
+      "name": "Sprendle",
+      "proposed": "спрендл",
+      "current": [
+        "спрендл"
+      ]
+    },
+    {
+      "name": "deliberate misdirection",
+      "proposed": "намеренная попытка сбить с толку",
+      "current": [
+        "намеренная попытка сбить с толку"
+      ]
+    },
+    {
+      "name": "Tarunter",
+      "proposed": "тарунтер",
+      "current": [
+        "тарунтер"
+      ]
+    },
+    {
+      "name": "a proper tarunter",
+      "proposed": "«форменный тарунтер»",
+      "current": [
+        "«форменный тарунтер»"
+      ]
+    },
+    {
+      "name": "goldnose etiquette",
+      "proposed": "этикет «златоносых»",
+      "current": [
+        "этикет «златоносых»"
+      ]
+    },
+    {
+      "name": "Unbearded",
+      "proposed": "безбородый",
+      "current": [
+        "безбородый"
+      ]
+    },
+    {
+      "name": "unbearded one",
+      "proposed": "«безбородый»",
+      "current": [
+        "«безбородый»"
+      ]
+    },
+    {
+      "name": "full-unbearded",
+      "proposed": "«напрочь безбородый»",
+      "current": [
+        "«напрочь безбородый»"
+      ]
+    },
+    {
+      "name": "fair unbearded",
+      "proposed": "«изрядно безбородое»",
+      "current": [
+        "«изрядно безбородое»"
+      ]
+    },
+    {
+      "name": "Vellamorn",
+      "proposed": "Велламорн",
+      "current": [
+        "Велламорн",
+        "велламорн"
+      ]
+    },
+    {
+      "name": "vellamorn",
+      "proposed": "велламорн",
+      "current": [
+        "Велламорн",
+        "велламорн"
+      ]
+    },
+    {
+      "name": "code-word",
+      "proposed": "условное обозначение",
+      "current": [
+        "условное обозначение"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "draft": "88211a4cbcb005de339ac5d558b098f905353203bb99f9207a05aa8bdb5ee3ef",
+  "snap": "3818a14a4351bedec63a4c8671b2d2a613b386f6cdd27225ab4bfe1696a416f5",
+  "sites": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready",
+      "site": "/images/wn-banner.jpg"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101204301id_/http://archive.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "sha256": "91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943",
+      "width": 256,
+      "height": 360,
+      "format": "jpeg",
+      "status": "ready",
+      "site": "/images/wn-territories-med.jpg"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "file": "originals/wizards-forgotten-realms/WN/By Dragons Ruled & Divided.jpg",
+      "sourceUrl": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "sha256": "62b4e2a7191c9a888c8f30afceb5d7a853d1d03b04e71a0386ea3e6a5a18ca15",
+      "width": 1724,
+      "height": 2803,
+      "format": "jpeg",
+      "status": "ready",
+      "site": "/images/wn-territories.jpg"
+    }
+  ],
+  "labels": {
+    "Arauthator": "Араутатор",
+    "Saryndalaghlothtor": "Сариндалаглоттор",
+    "Tostyn Alaerthmaugh": "Тостин Алаэртмауг",
+    "Deszeldaryndun Silverwing": "Деззелдариндун Сереброкрыл",
+    "Valamaradace": "Валамарадейс",
+    "Olothontor": "Олоторнтор",
+    "Klauth": "Клаут",
+    "Iymrith": "Имрит",
+    "Claugiyliamatar": "Клаугилияматар",
+    "Thalagyrt": "Талагирт",
+    "Voaraghamanthar": "Воарагамантар",
+    "Nurvureem": "Нурвурим",
+    "Malaeragoth": "Малаэрагот",
+    "Palarandusk": "Паларандаск",
+    "Daurgothoth": "Даурготот",
+    "Raulothim": "Раулотим",
+    "Gaulauntyr": "Гаулантир",
+    "Mornauguth": "Морногут",
+    "Nymmurh": "Ниммурх",
+    "Hoondarrh": "Хундарр",
+    "Arveiaturace": "Арвейатурас",
+    "Lhammaruntosz": "Лхаммарунтос",
+    "Balagos": "Балагос"
+  },
+  "legend": [
+    [
+      "Eldenser: Roams all of Faerûn and is not constrained to a particular domain.",
+      "*Элденсер странствует по всему Фаэруну и не привязан к определённым владениям.*\\"
+    ],
+    [
+      "Felgolos: Roams Faerûn more or less freely, ignoring the territories claimed by other dragons.",
+      "*Фелголос более или менее вольно странствует по Фаэруну, не считаясь с притязаниями других драконов на те или иные земли.*\\"
+    ],
+    [
+      "Galadaeros: Roams the coast and mountains of the far north, as well as the lands north of Mirabar, avoiding Klauth and Aurauthator when it suits him.",
+      "*Галадэрос облетает побережье и горы далёкого севера, а также земли к северу от Мирабара. Когда ему удобно, он избегает Клаута и Араутатора.*\\"
+    ],
+    [
+      "Jalanvaloss: Lives primarily in Waterdeep, not contesting brief visits by non-hostile dragons.",
+      "*Джаланвалосс живёт главным образом в Вотердипе и ничего не имеет против кратких визитов мирно настроенных драконов.*\\"
+    ],
+    [
+      "Miirym: Bound to a certain part of the tunnels underneath Candlekeep.",
+      "*Миирим привязана к определённому участку туннелей под Кэндлкипом.*\\"
+    ],
+    [
+      "Zundaerazylym: Lives in Neverwinter primarily in human form.",
+      "*Зундаэразилим живёт в Невервинтере преимущественно в человеческом облике.*"
+    ]
+  ],
+  "after": 6,
+  "adjacent": {
+    "WN-008": [],
+    "WN-027": [
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">Wyrms of the North: By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/rp/20041201a\">Realms Personality: Dauphal, the Dangerous Bull</a>"
+    ],
+    "WN-028": [
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">Wyrms of the North: By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/rp/20041201a\">Realms Personality: Dauphal, the Dangerous Bull</a>"
+    ],
+    "WN-029": [
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">Wyrms of the North: By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/rp/20041201a\">Realms Personality: Dauphal, the Dangerous Bull</a>"
+    ],
+    "WN-030": [
+      "<a href=\"/leaving.asp?url=http://www.seankreynolds.com&amp;origin=dnd_wn_20041201a\" target=\"_blank\">Sean's website</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/wn/20041201a\">Wyrms of the North: By Dragons Ruled and Divided</a>",
+      "<a class=\"serieslink\" href=\"/default.asp?x=dnd/rp/20041201a\">Realms Personality: Dauphal, the Dangerous Bull</a>",
+      "<a class=\"pflink\" href=\"http://www.wizards.com/default.asp?x=dnd/wn/20041201a&amp;pf=true\" target=\"_blank\">\nPrinter Friendly</a>",
+      "<a class=\"pflink\" href=\"/dnd/files/articles/dnd_wn_20041201a.zip\">Download This Article</a>"
+    ]
+  },
+  "registered": {
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn": "/posts/forgotten-realms/wyrms-of-the-north-arauthator",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn": "/posts/forgotten-realms/wyrms-of-the-north-arveiaturace",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn": "/posts/forgotten-realms/wyrms-of-the-north-balagos",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn": "/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn": "/posts/forgotten-realms/wyrms-of-the-north-daurgothoth",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn": "/posts/forgotten-realms/wyrms-of-the-north-deszeldaryndun-silverwing",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030618a": "/posts/forgotten-realms/wyrms-of-the-north-eldenser",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030129wn": "/posts/forgotten-realms/wyrms-of-the-north-felgolos",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn": "/posts/forgotten-realms/wyrms-of-the-north-galadaeros",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020925wn": "/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021023wn": "/posts/forgotten-realms/wyrms-of-the-north-hoondarrh",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021120wn": "/posts/forgotten-realms/wyrms-of-the-north-iymrith",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021218wn": "/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030226wn": "/posts/forgotten-realms/wyrms-of-the-north-klauth",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030326a": "/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030423a": "/posts/forgotten-realms/wyrms-of-the-north-malaeragoth",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030521a": "/posts/forgotten-realms/wyrms-of-the-north-miirym",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030716a": "/posts/forgotten-realms/wyrms-of-the-north-mornauguth",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030730a": "/posts/forgotten-realms/wyrms-of-the-north-nurvureem",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030827a": "/posts/forgotten-realms/wyrms-of-the-north-nymmurh",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030910a": "/posts/forgotten-realms/wyrms-of-the-north-olothontor",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031022a": "/posts/forgotten-realms/wyrms-of-the-north-palarandusk",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031119a": "/posts/forgotten-realms/wyrms-of-the-north-raulothim",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031217a": "/posts/forgotten-realms/wyrms-of-the-north-saryndalaghlothtor",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031231a": "/posts/forgotten-realms/wyrms-of-the-north-thalagyrt",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040128a": "/posts/forgotten-realms/wyrms-of-the-north-tostyn-alaerthmaugh",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040225a": "/posts/forgotten-realms/wyrms-of-the-north-valamaradace",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040310a": "/posts/forgotten-realms/wyrms-of-the-north-voaraghamanthar",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040421a": "/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym"
+  }
+}

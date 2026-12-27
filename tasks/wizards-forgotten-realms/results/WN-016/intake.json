@@ -1,0 +1,35 @@
+{
+  "id": "WN-016",
+  "slug": "wyrms-of-the-north-miirym",
+  "hashes": {
+    "draft": "f63f521945849411c1fb7f300f2c9d5041630fc2ef0b3acf24e56768839db715",
+    "snapshot": "619a402018abaf6851ffe27306f093c2422f3e0307ba4a3c8f3f98b2ec4b6725",
+    "glossary": "890ca45fbc699822c15dd9c6b4c7597871915af3193a36bc55683cbb2d2fa983"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "sneak attack",
+      "proposed": "напасть исподтишка",
+      "current": [
+        "скрытая атака"
+      ]
+    },
+    {
+      "name": "type",
+      "proposed": "тип",
+      "current": [
+        "тип"
+      ]
+    },
+    {
+      "name": "S",
+      "proposed": "С",
+      "current": [
+        "потайная дверь"
+      ]
+    }
+  ]
+}

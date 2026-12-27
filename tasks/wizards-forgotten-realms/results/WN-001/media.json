@@ -1,0 +1,61 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_230_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205556id_/http://archive.wizards.com/dnd/images/dragon_230_med.jpg",
+      "sha256": "b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "width": 88,
+      "height": 76
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_230_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc.jpg",
+      "width": 186,
+      "height": 236
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "path": "public/images/wyrms-of-the-north-arauthator-1.jpg",
+      "url": "/images/wyrms-of-the-north-arauthator-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 88,
+      "height": 76
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/dragon_230_med.jpg",
+      "path": "public/images/wyrms-of-the-north-arauthator-2.jpg",
+      "url": "/images/wyrms-of-the-north-arauthator-2.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 186,
+      "height": 236
+    }
+  ]
+}

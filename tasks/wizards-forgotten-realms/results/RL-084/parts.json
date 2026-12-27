@@ -1,0 +1,74 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Semberholme 1.html",
+      "title": "Realmslore: Semberholme (Part 1)",
+      "printId": "dnd/rl/20060727a",
+      "sha256": "6ba513eeaadb4ecf046d2a029b56e5b7283a6d1d513358786a3034551697a843",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Semberholme (Part 1) Legend and Mystery By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060727a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060727a&pf=true",
+      "date": "2006-07-27",
+      "by": "Ed Greenwood",
+      "first": "Together the King and Queen of Cormyr stepped forward, soft and yielding moss under their boots",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a\">Semberholme (Part 1)</a> (2006-07-27)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a\">Semberholme (Part 1)</a> (2006-07-27)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-084",
+      "characterNames": {},
+      "title": "Realmslore: Semberholme (Part 1)",
+      "x": "dnd/rl/20060727a",
+      "date": "2006-07-27",
+      "heading": "Semberholme (Part 1) Legend and Mystery By Ed Greenwood",
+      "start": "Together the King and Queen of Cormyr stepped forward, soft and y",
+      "beforeBio": "e history of, and present-day conditions in, Semberholme -- an exploration that may even be as pointed as Azoun and Filfaeril Obarskyr are finding theirs to be."
+    },
+    {
+      "id": "RL-085",
+      "characterNames": {},
+      "title": "Realmslore: Semberholme (Part 2)",
+      "x": "dnd/rl/20060809a",
+      "date": "2006-08-09",
+      "heading": "Semberholme (Part 2) Legend and Mystery By Ed Greenwood",
+      "start": "\"Could we amend that to 'awed and privileged and elsewhere', perh",
+      "beforeBio": "In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20060727a",
+    "realmslore-semberholme-part-1",
+    "Realmslore: Semberholme (Part 1)",
+    "Semberholme (Part 1)",
+    "Realmslore Semberholme (Part 1) Legend and Mystery By Ed Greenwood",
+    "Together the King and Queen of Cormyr stepped forward, soft and yieldi",
+    "ven be as pointed as Azoun and Filfaeril Obarskyr are finding theirs to be.",
+    "Предания Королевств. Семберхолм, часть 1"
+  ],
+  "hits": [
+    "external-links.md",
+    "src/content/posts\\translations\\flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx"
+  ],
+  "snapshot": "12154a984f53d549da41736eb867c63a5e1a8c43a46d41bf899f913201ba697e",
+  "draft": "03c49791a5d4fb9b8bd95a8de164fca2b075d185e540e4b25c3528ece057b765",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "b": 4,
+    "p": 24,
+    "i": 4,
+    "img": 2
+  },
+  "articleBlocks": 24
+}

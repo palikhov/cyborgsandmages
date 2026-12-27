@@ -1,0 +1,21 @@
+{
+  "id": "RP-006",
+  "slug": "realms-personalities-malark",
+  "hashes": {
+    "draft": "7157b34dd96f3126bdd3a44e603143f4843cf592198edefc02f27842f453c9b4",
+    "snapshot": "fa5de3b73a6d183b69c58f4253043894f5ebed7561e5a06a6d9139be3b1b7863",
+    "glossary": "b33a5e0e5f124ea1de4c59e9d2f237d9b39cd2bcc1bd659a08961f1c80771aad"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "divine power",
+      "proposed": "божественная сила",
+      "current": [
+        "божественная сила"
+      ]
+    }
+  ]
+}

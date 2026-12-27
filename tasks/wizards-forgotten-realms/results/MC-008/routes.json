@@ -1,0 +1,49 @@
+{
+  "id": "MC-008",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 8.html",
+      "title": "Mintiper's Chapbook - Part 8: Grandfather Tree",
+      "printId": "dnd/mc/mc20010829h",
+      "sha256": "72d9b259f7c2554f1009a4acbaffd0c55fe59be28b181cfd660275a45041617d",
+      "encoding": "utf-8",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/grandfather_tree_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/0b000f43f8f8d62ecda4ce772ad30c8d3ab5b46a801eb6cccf5b7ef5ce357d8f.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205910id_/http://archive.wizards.com/dnd/images/grandfather_tree_sm.jpg",
+      "sha256": "0b000f43f8f8d62ecda4ce772ad30c8d3ab5b46a801eb6cccf5b7ef5ce357d8f",
+      "width": 143,
+      "height": 267,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [
+    {
+      "url": "http://www.wizards.com/dnd/images/grandfather_tree.jpg",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 8.jpg",
+      "sourceUrl": "http://www.wizards.com/dnd/images/grandfather_tree.jpg",
+      "sha256": "39eab3f6aa34b919277d842e61cf1c762ba2447a547fc146e8cea8187fc7b5b4",
+      "width": 456,
+      "height": 848,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "issues": []
+}

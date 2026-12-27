@@ -1,0 +1,38 @@
+{
+  "id": "MC-003",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829c",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 3.html",
+      "title": "Mintiper's Chapbook - Part 3: Leaves of Gold",
+      "printId": "dnd/mc/mc20010829c",
+      "sha256": "f6c68f2abd4df394a36d595890827267c151678fd5f1a3012594f4548e5c0270",
+      "encoding": "utf-8",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Mint3_2.jpg",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 3.jpg",
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/Mint3_2.jpg",
+      "sha256": "330119fad587a76d773349fc378c59430e3313138bb9851a4e28b10962122ba0",
+      "width": 511,
+      "height": 278,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

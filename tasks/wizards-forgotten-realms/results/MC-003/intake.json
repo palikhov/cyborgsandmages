@@ -1,0 +1,71 @@
+{
+  "id": "MC-003",
+  "slug": "mintipers-chapbook-part-3-leaves-of-gold",
+  "hashes": {
+    "draft": "c98ee6fb4721e87dd04c2103dcca0474c63077c0fa2d8d193457ae5ca314392a",
+    "snapshot": "3577ce33df064a558a6ab81148e2d2a0c0fe50d79221369d633f4c3ab231d3e3",
+    "glossary": "e53ef21462efec43704e38b41ca40ceff8af9cc65bfa45b890f9bed5ccdb67e1"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "High Mage",
+      "proposed": "высший маг",
+      "current": [
+        "верховный маг"
+      ]
+    },
+    {
+      "name": "queen",
+      "proposed": "королева",
+      "current": [
+        "королева"
+      ]
+    },
+    {
+      "name": "Special",
+      "proposed": "особая",
+      "current": [
+        "особенности"
+      ]
+    },
+    {
+      "name": "None",
+      "proposed": "нет",
+      "current": [
+        "нет"
+      ]
+    },
+    {
+      "name": "charge",
+      "proposed": "заряд",
+      "current": [
+        "атака с разбега"
+      ]
+    },
+    {
+      "name": "enchantment",
+      "proposed": "чары",
+      "current": [
+        "очарование",
+        "наложение чар"
+      ]
+    },
+    {
+      "name": "Netheril",
+      "proposed": "Netheril",
+      "current": [
+        "Незерил"
+      ]
+    },
+    {
+      "name": "tanar’ri",
+      "proposed": "танар’ри",
+      "current": [
+        "танар’ри"
+      ]
+    }
+  ]
+}

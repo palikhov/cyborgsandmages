@@ -1,0 +1,39 @@
+{
+  "id": "WN-009",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021023wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Hoondarrh Red Rage.html",
+      "title": "Wyrms of the North: Hoondarrh, \"Red Rage\"",
+      "printId": "dnd/wn/20021023a",
+      "listedId": "fr/fx20021023wn",
+      "encoding": "utf-8",
+      "sha256": "40c6e8691c46bb1956b10270f4bfed45f7b960b7ef2c419d051c631bbffac9c0",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_241_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dbb9cad6f9c034b551011474369adb4fe11abab2aa35ca4ac6c1ab5678a71775.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101200326id_/http://archive.wizards.com/dnd/images/dragon_241_med.jpg",
+      "sha256": "dbb9cad6f9c034b551011474369adb4fe11abab2aa35ca4ac6c1ab5678a71775",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

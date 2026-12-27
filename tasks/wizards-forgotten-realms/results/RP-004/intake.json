@@ -1,0 +1,21 @@
+{
+  "id": "RP-004",
+  "slug": "realms-personalities-cala-graycastle",
+  "hashes": {
+    "draft": "c5cd4cb7520a2af9e648c3ab3bcc3e6fcb42b63f438f20b5dc59f2f84c91ab15",
+    "snapshot": "fca91afeafcf9ba8baef836dc732dddf59e8f4fddc5b48141280c824289b0809",
+    "glossary": "b6a3a60eedabb7511c832c69281215e82e1363221ebfdcec3bfc43ffd2af2994"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Cala",
+      "proposed": "Кала",
+      "current": [
+        "Кала"
+      ]
+    }
+  ]
+}

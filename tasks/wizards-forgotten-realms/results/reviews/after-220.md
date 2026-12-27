@@ -1,0 +1,24 @@
+# Сверка публикаций 211–220
+
+[Ведомость проверок](after-220.json) · [Общий глоссарий](../../../../translation-glossary.md)
+
+| ID | Дата оригинала | Статья | Пар | Рисунков |
+|---|---|---|---:|---:|
+| [MC-008](../MC-008/report.md) | [2001-08-29](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h) | [Записки Минтипера. Часть 8. Древо-Прародитель](../../../../src/content/posts/forgotten-realms/mintipers-chapbook-part-8-grandfather-tree.mdx) | 356 | 3 |
+| [MC-009](../MC-009/report.md) | [2001-10-31](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20011031a) | [Записки Минтипера. Часть 9. Зал Туманов](../../../../src/content/posts/forgotten-realms/mintipers-chapbook-part-9-hall-of-mists.mdx) | 248 | 3 |
+| [MC-010](../MC-010/report.md) | [2002-01-30](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20020130a) | [Записки Минтипера. Часть 10. Справочник летописца](../../../../src/content/posts/forgotten-realms/mintipers-chapbook-part-10-chroniclers-compendium.mdx) | 433 | 1 |
+| [WN-001](../WN-001/report.md) | [2001-11-21](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn) | [Змии Севера. Араутатор, Старая Белая Смерть](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-arauthator.mdx) | 391 | 2 |
+| [WN-002](../WN-002/report.md) | [2001-12-05](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn) | [Змии Севера. Арвейатурас, Белый Змий](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-arveiaturace.mdx) | 351 | 2 |
+| [WN-003](../WN-003/report.md) | [2002-01-30](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn) | [Змии Севера. Балагос, Летучее Пламя](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-balagos.mdx) | 451 | 2 |
+| [WN-004](../WN-004/report.md) | [2002-02-27](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn) | [Змии Севера. Клаугилияматар, Старая Костегрызка](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar.mdx) | 426 | 2 |
+| [WN-005](../WN-005/report.md) | [2002-03-27](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn) | [Змии Севера. Даурготот, Ползучая Гибель](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-daurgothoth.mdx) | 641 | 2 |
+| [WN-006](../WN-006/report.md) | [2002-05-22](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn) | [Змии Севера. Деззелдариндун Сереброкрыл](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-deszeldaryndun-silverwing.mdx) | 438 | 2 |
+| [WN-007](../WN-007/report.md) | [2002-08-28](https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn) | [Змии Севера. Галадэрос, Закатное Пламя](../../../../src/content/posts/forgotten-realms/wyrms-of-the-north-galadaeros.mdx) | 423 | 2 |
+
+Сопоставлены 4158 пар в отчётах и общем словаре с обратными ссылками по ID. Проверены отдельные снимки, хеши, авторство, заголовки, даты, URL, печатные ключи, заполнение реестров, входящие ссылки и результаты четырёх этапов публикации. Повторная проверка MDX и терминологии по снимкам прошла без замечаний. Изображения заново декодированы, уникальных файлов — 13.
+
+В десяти отчётах 1 099 новых записей. Сверены хеши исходников, снимков, черновиков и итоговых статей. Для каждого ID независимая сверка относится к принятому черновику. Повторная проверка правок отражена в журнале и отчёте. В сравнении с черновиками затронуто 265 строк, включая подписи и пути к иллюстрациям, без строки даты.
+
+В тексте 19 иллюстраций и 2 ссылки на полные карты. В столбце рисунков учтены и эти карты. Заставка «Змиев Севера» общая, обложки различаются. Проверены 23 перехода по якорям, 3 ссылки на переводы и 4 внешних адреса. Из Зала Туманов ведут ссылки на Древо Плачущих Душ и Древо-Прародитель, из рассказа о Балагосе — на материал об Арвейатурас. Два упоминания wtc11832 ведут на один адрес. В WN-005 разные части названия одной книги объединены. Сетевую доступность не проверяли повторно.
+
+Сопоставлены имена и заголовки, написания Долгой дороги, Клаугилияматар, Деззелдариндуна и Велсаэрта. Отдельно проверены обличья, дыхательное оружие, Скрытность с отрицательными значениями, дыхание под водой как заклинание и как способности Ex и Su. Сохранены различия оригиналов в уровне разжижения костей, описании выходов и паралича в Тихокрыле, отсутствие случая ровно 5 костей в WN-007. Для WN-002 и WN-004 ключи печати не признаны алиасами без второго полного текста, прежние адреса в других статьях не менялись. Новых исправлений по итогам сверки не требуется.

@@ -1,0 +1,640 @@
+{
+  "id": "WN-015",
+  "slug": "wyrms-of-the-north-malaeragoth",
+  "hashes": {
+    "draft": "72d3c92e04b2493964478c2778c327fe453992a7221cd17f90487fd672fdf5cf",
+    "snapshot": "5777aab45dd7b49f3859beb6e181e7a3231afcbe393f049949f74a3723878bf5",
+    "glossary": "890ca45fbc699822c15dd9c6b4c7597871915af3193a36bc55683cbb2d2fa983"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Malaeragoth, \"The Dragon Unseen\"",
+      "proposed": "Змии Севера. Малаэрагот, Незримый Дракон",
+      "current": [
+        "Змии Севера. Малаэрагот, Незримый Дракон"
+      ]
+    },
+    {
+      "name": "Malaeragoth, “The Dragon Unseen”",
+      "proposed": "Малаэрагот, Незримый Дракон",
+      "current": [
+        "Малаэрагот, Незримый Дракон"
+      ]
+    },
+    {
+      "name": "The Dragon Unseen",
+      "proposed": "Незримый Дракон",
+      "current": [
+        "Незримый Дракон"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #246",
+      "proposed": "журнал Dragon № 246",
+      "current": [
+        "журнал Dragon № 246"
+      ]
+    },
+    {
+      "name": "Malaeragoth the Unseen",
+      "proposed": "Малаэрагот Незримый",
+      "current": [
+        "Малаэрагот Незримый"
+      ]
+    },
+    {
+      "name": "the Unseen",
+      "proposed": "Незримый",
+      "current": [
+        "Незримый"
+      ]
+    },
+    {
+      "name": "sapphire dragon",
+      "proposed": "сапфировый дракон",
+      "current": [
+        "сапфировый дракон"
+      ]
+    },
+    {
+      "name": "Uvalkhur the Undaunted",
+      "proposed": "Увалхур Бесстрашный",
+      "current": [
+        "Увалхур Бесстрашный"
+      ]
+    },
+    {
+      "name": "Uvalkhur",
+      "proposed": "Увалхур",
+      "current": [
+        "Увалхур"
+      ]
+    },
+    {
+      "name": "the Undaunted",
+      "proposed": "Бесстрашный",
+      "current": [
+        "Бесстрашный"
+      ]
+    },
+    {
+      "name": "Followers of the Scaly Way",
+      "proposed": "Последователи Чешуйчатого Пути",
+      "current": [
+        "Последователи Чешуйчатого Пути"
+      ]
+    },
+    {
+      "name": "wizardling",
+      "proposed": "начинающий волшебник",
+      "current": [
+        "начинающий волшебник"
+      ]
+    },
+    {
+      "name": "Cultists",
+      "proposed": "культист",
+      "current": [
+        "культист"
+      ]
+    },
+    {
+      "name": "manor house",
+      "proposed": "усадебный дом",
+      "current": [
+        "усадебный дом"
+      ]
+    },
+    {
+      "name": "spell-chambers",
+      "proposed": "покои для занятий волшебством",
+      "current": [
+        "покои для занятий волшебством"
+      ]
+    },
+    {
+      "name": "phantom wizards",
+      "proposed": "призрачные волшебники",
+      "current": [
+        "призрачные волшебники"
+      ]
+    },
+    {
+      "name": "House Undaunted",
+      "proposed": "дом Бесстрашного",
+      "current": [
+        "дом Бесстрашного"
+      ]
+    },
+    {
+      "name": "sapphire wyrm",
+      "proposed": "сапфировый дракон",
+      "current": [
+        "сапфировый дракон"
+      ]
+    },
+    {
+      "name": "oil",
+      "proposed": "масло",
+      "current": [
+        "масло"
+      ]
+    },
+    {
+      "name": "scrying mirror",
+      "proposed": "зеркало магического наблюдения",
+      "current": [
+        "зеркало магического наблюдения"
+      ]
+    },
+    {
+      "name": "the Unseen Dragon",
+      "proposed": "Незримый Дракон",
+      "current": [
+        "Незримый Дракон"
+      ]
+    },
+    {
+      "name": "mind-controlling spells",
+      "proposed": "заклинания для подчинения разума",
+      "current": [
+        "заклинания для подчинения разума"
+      ]
+    },
+    {
+      "name": "Uluvin",
+      "proposed": "Улувин",
+      "current": [
+        "Улувин"
+      ]
+    },
+    {
+      "name": "Realm of Rolling Coins",
+      "proposed": "Царство Катящихся Монет",
+      "current": [
+        "Царство Катящихся Монет"
+      ]
+    },
+    {
+      "name": "Malaeragoth's Lair",
+      "proposed": "Логово Малаэрагота",
+      "current": [
+        "Логово Малаэрагота"
+      ]
+    },
+    {
+      "name": "Realm of Stone and Shadow",
+      "proposed": "Царство Камня и Тени",
+      "current": [
+        "Царство Камня и Тени"
+      ]
+    },
+    {
+      "name": "arms",
+      "proposed": "«рукава»",
+      "current": [
+        "герб",
+        "«рукава»"
+      ]
+    },
+    {
+      "name": "Malaeragoth's Domain",
+      "proposed": "Владения Малаэрагота",
+      "current": [
+        "Владения Малаэрагота"
+      ]
+    },
+    {
+      "name": "The Deeds of Malaeragoth",
+      "proposed": "Деяния Малаэрагота",
+      "current": [
+        "Деяния Малаэрагота"
+      ]
+    },
+    {
+      "name": "factions",
+      "proposed": "группировки",
+      "current": [
+        "группировки"
+      ]
+    },
+    {
+      "name": "very old sapphire dragon",
+      "proposed": "очень старый сапфировый дракон",
+      "current": [
+        "очень старый сапфировый дракон"
+      ]
+    },
+    {
+      "name": "cone of sonic energy",
+      "proposed": "конус звуковой энергии",
+      "current": [
+        "конус звуковой энергии"
+      ]
+    },
+    {
+      "name": "intellect fortress",
+      "proposed": "крепость интеллекта",
+      "current": [
+        "крепость интеллекта"
+      ]
+    },
+    {
+      "name": "planar travel",
+      "proposed": "путешествие по планам",
+      "current": [
+        "путешествие по планам"
+      ]
+    },
+    {
+      "name": "power resistance",
+      "proposed": "сопротивление псионическим силам",
+      "current": [
+        "сопротивление псионическим силам"
+      ]
+    },
+    {
+      "name": "psionic power points",
+      "proposed": "очки псионических сил",
+      "current": [
+        "очки псионических сил"
+      ]
+    },
+    {
+      "name": "Knowledge (geography -- the North)",
+      "proposed": "Знание (география — Север)",
+      "current": [
+        "Знание (география — Север)"
+      ]
+    },
+    {
+      "name": "Knowledge (local -- Sembia)",
+      "proposed": "Знание (местность — Сембия)",
+      "current": [
+        "Знание (местность — Сембия)"
+      ]
+    },
+    {
+      "name": "Combat Manifestation",
+      "proposed": "Проявление сил в бою",
+      "current": [
+        "Проявление сил в бою"
+      ]
+    },
+    {
+      "name": "Inertial Armor",
+      "proposed": "Инерционная броня",
+      "current": [
+        "Инерционная броня"
+      ]
+    },
+    {
+      "name": "Mind Trap",
+      "proposed": "Ловушка разума",
+      "current": [
+        "Ловушка разума"
+      ]
+    },
+    {
+      "name": "Psionic Metabolism",
+      "proposed": "Псионический метаболизм",
+      "current": [
+        "Псионический метаболизм"
+      ]
+    },
+    {
+      "name": "Psychic Bastion",
+      "proposed": "Психический бастион",
+      "current": [
+        "Психический бастион"
+      ]
+    },
+    {
+      "name": "Rapid Metabolism",
+      "proposed": "Ускоренный метаболизм",
+      "current": [
+        "Ускоренный метаболизм"
+      ]
+    },
+    {
+      "name": "sonic damage",
+      "proposed": "урон звуком",
+      "current": [
+        "урон звуком"
+      ]
+    },
+    {
+      "name": "always active",
+      "proposed": "действует постоянно",
+      "current": [
+        "действует постоянно"
+      ]
+    },
+    {
+      "name": "sense psychoportation",
+      "proposed": "чувство психопортации",
+      "current": [
+        "чувство психопортации"
+      ]
+    },
+    {
+      "name": "skate",
+      "proposed": "скольжение",
+      "current": [
+        "скольжение"
+      ]
+    },
+    {
+      "name": "stone shape",
+      "proposed": "придание формы камню",
+      "current": [
+        "придание формы камню"
+      ]
+    },
+    {
+      "name": "teleport",
+      "proposed": "телепортация",
+      "current": [
+        "телепортация"
+      ]
+    },
+    {
+      "name": "nomad",
+      "proposed": "кочевник",
+      "current": [
+        "кочевник"
+      ]
+    },
+    {
+      "name": "burst",
+      "proposed": "рывок",
+      "current": [
+        "вспышка",
+        "рывок"
+      ]
+    },
+    {
+      "name": "control shadow",
+      "proposed": "управление тенью",
+      "current": [
+        "управление тенью"
+      ]
+    },
+    {
+      "name": "telempathic projection",
+      "proposed": "телемпатическая проекция",
+      "current": [
+        "телемпатическая проекция"
+      ]
+    },
+    {
+      "name": "charm person",
+      "proposed": "очарование личности",
+      "current": [
+        "очарование личности"
+      ]
+    },
+    {
+      "name": "combat precognition",
+      "proposed": "боевое предвидение",
+      "current": [
+        "боевое предвидение"
+      ]
+    },
+    {
+      "name": "lesser body adjustment",
+      "proposed": "малая коррекция тела",
+      "current": [
+        "малая коррекция тела"
+      ]
+    },
+    {
+      "name": "clairaudience/clairvoyance",
+      "proposed": "яснослышание и ясновидение",
+      "current": [
+        "яснослышание и ясновидение"
+      ]
+    },
+    {
+      "name": "detect thoughts",
+      "proposed": "обнаружение мыслей",
+      "current": [
+        "обнаружение мыслей"
+      ]
+    },
+    {
+      "name": "invisibility",
+      "proposed": "невидимость",
+      "current": [
+        "невидимость"
+      ]
+    },
+    {
+      "name": "psionic lock",
+      "proposed": "псионический замок",
+      "current": [
+        "псионический замок"
+      ]
+    },
+    {
+      "name": "dimension slide",
+      "proposed": "пространственное скольжение",
+      "current": [
+        "пространственное скольжение"
+      ]
+    },
+    {
+      "name": "lesser domination",
+      "proposed": "малое подчинение",
+      "current": [
+        "малое подчинение"
+      ]
+    },
+    {
+      "name": "time hop",
+      "proposed": "скачок во времени",
+      "current": [
+        "скачок во времени"
+      ]
+    },
+    {
+      "name": "detect remote viewing",
+      "proposed": "обнаружение наблюдения на расстоянии",
+      "current": [
+        "обнаружение наблюдения на расстоянии"
+      ]
+    },
+    {
+      "name": "dimensional anchor",
+      "proposed": "пространственный якорь",
+      "current": [
+        "пространственный якорь"
+      ]
+    },
+    {
+      "name": "polymorph self",
+      "proposed": "превращение себя",
+      "current": [
+        "превращение себя"
+      ]
+    },
+    {
+      "name": "mind probe",
+      "proposed": "зондирование разума",
+      "current": [
+        "зондирование разума"
+      ]
+    },
+    {
+      "name": "sending",
+      "proposed": "послание",
+      "current": [
+        "послание",
+        "«отправить»"
+      ]
+    },
+    {
+      "name": "null psionics field",
+      "proposed": "поле подавления псионики",
+      "current": [
+        "поле подавления псионики"
+      ]
+    },
+    {
+      "name": "trace teleport",
+      "proposed": "отслеживание телепортации",
+      "current": [
+        "отслеживание телепортации"
+      ]
+    },
+    {
+      "name": "Inner Planes",
+      "proposed": "Внутренние планы",
+      "current": [
+        "Внутренние планы"
+      ]
+    },
+    {
+      "name": "ball of fangs",
+      "proposed": "шар клыков",
+      "current": [
+        "шар клыков"
+      ]
+    },
+    {
+      "name": "breath barb",
+      "proposed": "шип дыхания",
+      "current": [
+        "шип дыхания"
+      ]
+    },
+    {
+      "name": "sapphire psionic shield",
+      "proposed": "сапфировый псионический щит",
+      "current": [
+        "сапфировый псионический щит"
+      ]
+    },
+    {
+      "name": "Malaeragoth's Fate",
+      "proposed": "Судьба Малаэрагота",
+      "current": [
+        "Судьба Малаэрагота"
+      ]
+    },
+    {
+      "name": "Malaeragoth's Magic",
+      "proposed": "Магия Малаэрагота",
+      "current": [
+        "Магия Малаэрагота"
+      ]
+    },
+    {
+      "name": "acid-hurling death wands",
+      "proposed": "«палочки смерти, мечущие кислоту»",
+      "current": [
+        "«палочки смерти, мечущие кислоту»"
+      ]
+    },
+    {
+      "name": "wands of energy substitution (acid) fireball",
+      "proposed": "волшебные палочки огненного шара с Заменой энергии (кислота)",
+      "current": [
+        "волшебные палочки огненного шара с Заменой энергии (кислота)"
+      ]
+    },
+    {
+      "name": "Energy Substitution (acid)",
+      "proposed": "Замена энергии (кислота)",
+      "current": [
+        "Замена энергии (кислота)"
+      ]
+    },
+    {
+      "name": "Breathbarb",
+      "proposed": "шип дыхания",
+      "current": [
+        "шип дыхания"
+      ]
+    },
+    {
+      "name": "Short",
+      "proposed": "ближняя",
+      "current": [
+        "ближняя"
+      ]
+    },
+    {
+      "name": "crystal lozenge",
+      "proposed": "ромбовидный кристалл",
+      "current": [
+        "ромбовидный кристалл"
+      ]
+    },
+    {
+      "name": "spell penetration check",
+      "proposed": "проверка на проникновение заклинания",
+      "current": [
+        "проверка на проникновение заклинания"
+      ]
+    },
+    {
+      "name": "magic traps",
+      "proposed": "магические ловушки",
+      "current": [
+        "магические ловушки"
+      ]
+    },
+    {
+      "name": "aura",
+      "proposed": "аура",
+      "current": [
+        "аура"
+      ]
+    },
+    {
+      "name": "possession",
+      "proposed": "одержимость",
+      "current": [
+        "одержимость"
+      ]
+    },
+    {
+      "name": "mental control",
+      "proposed": "подчинение разума",
+      "current": [
+        "подчинение разума"
+      ]
+    },
+    {
+      "name": "psionic attacks",
+      "proposed": "псионические атаки",
+      "current": [
+        "псионические атаки"
+      ]
+    }
+  ]
+}

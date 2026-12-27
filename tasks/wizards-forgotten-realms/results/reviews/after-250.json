@@ -1,0 +1,723 @@
+{
+  "items": [
+    {
+      "id": "WN-028",
+      "state": "done",
+      "title": "Змии Севера. Воарагамантар, Чёрная Смерть",
+      "originalTitle": "Voaraghamanthar, “the Black Death”",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-03-10",
+      "date": "2026-12-27T08:03:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040310a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20040310a",
+          "dnd/wn/20040310a",
+          "Wyrms of the North: Voaraghamanthar, \"the Black Death\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "1ed48267015c58fee3e7a131fb26a354a4408035a34721c504a5c6df6b9e456c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 343,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "болото-мёртвых-людей",
+        "история-болота",
+        "чёрные-братья",
+        "встреча-со-змием-с-болота",
+        "чёрные-когти-вблизи",
+        "об-авторах"
+      ],
+      "references": 335,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 03/10/2004 Voaraghamanthar, \"the Black Death\" (Dragon Magazine #258) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20040310a",
+      "printId": "dnd/wn/20040310a",
+      "mdxSha256": "5362324d704d397eab086ad948b6f0e58d10bebb0e83f193c54712018b2ea2c9",
+      "draftSha256": "9f78afd6d0f9a2acf1b087392dbbf74ee73aa2e941231df9b3e0a84bae4507e2",
+      "snapshotSha256": "c9f7a78378b4452f05800d19ff3f1cf61a290d2331687105c9f8bc4ec6a90f9b",
+      "new": 98,
+      "changedLines": 32
+    },
+    {
+      "id": "WN-029",
+      "state": "done",
+      "title": "Змии Севера. Зундаэразилим, Смеющаяся Драконица",
+      "originalTitle": "Zundaerazylym, the “Laughing Wyrm”",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-04-21",
+      "date": "2026-12-27T08:10:43+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040421a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20040421a",
+          "dnd/wn/20040421a",
+          "Wyrms of the North: Zundaerazylym, the \"Laughing Wyrm\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "df29f67a03d9d4636cc388243c030d45aadeb74a5478f7ec25ddc091d5bbe270",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=dnd/mm/20040328a",
+        "http://archive.wizards.com/catalog/product.asp?TSR11550",
+        "http://archive.wizards.com/catalog/product.asp?TSR11551",
+        "http://archive.wizards.com/catalog/product.asp?TSR11552",
+        "http://archive.wizards.com/catalog/product.asp?wtc11836"
+      ],
+      "count": 5,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 405,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "долгосыт",
+        "мягкая-чешуя",
+        "на-защите-цивилизации",
+        "мягкие-когти",
+        "неверские-жетоны",
+        "судьба-зундаэразилим",
+        "об-авторах"
+      ],
+      "references": 397,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 04/21/2004 Zundaerazylym, the \"Laughing Wyrm\" (Dragon Magazine #259) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20040421a",
+      "printId": "dnd/wn/20040421a",
+      "mdxSha256": "2d7521c2910d94a142410f2d1753befaf903936e0317f2a583c433028c2ecf35",
+      "draftSha256": "608c5400664a6ea15b83136e8b5f75cf966261fb734bf05dc2d35f4f45dea3ad",
+      "snapshotSha256": "e8020b64b3ce42d98a30b32c16d8fb4c9a89f82bef266923ece936dc010e9ca3",
+      "new": 89,
+      "changedLines": 32
+    },
+    {
+      "id": "WN-030",
+      "state": "done",
+      "title": "Змии Севера. Как драконы делят земли и правят ими",
+      "originalTitle": "By Dragons Ruled and Divided",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-12-01",
+      "date": "2026-12-27T08:21:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20041201a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20041201a",
+          "dnd/wn/20041201a",
+          "Wyrms of the North: By Dragons Ruled and Divided"
+        ]
+      ],
+      "local": 1,
+      "checksum": "65dd3d7b81a62b99cf296d17f0714b87168f34e636f138acf21733c82550ad86",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/wyrms-of-the-north-arauthator",
+        "/posts/forgotten-realms/wyrms-of-the-north-arveiaturace",
+        "/posts/forgotten-realms/wyrms-of-the-north-balagos",
+        "/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar",
+        "/posts/forgotten-realms/wyrms-of-the-north-daurgothoth",
+        "/posts/forgotten-realms/wyrms-of-the-north-deszeldaryndun-silverwing",
+        "/posts/forgotten-realms/wyrms-of-the-north-eldenser",
+        "/posts/forgotten-realms/wyrms-of-the-north-felgolos",
+        "/posts/forgotten-realms/wyrms-of-the-north-galadaeros",
+        "/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr",
+        "/posts/forgotten-realms/wyrms-of-the-north-hoondarrh",
+        "/posts/forgotten-realms/wyrms-of-the-north-iymrith",
+        "/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss",
+        "/posts/forgotten-realms/wyrms-of-the-north-klauth",
+        "/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz",
+        "/posts/forgotten-realms/wyrms-of-the-north-malaeragoth",
+        "/posts/forgotten-realms/wyrms-of-the-north-miirym",
+        "/posts/forgotten-realms/wyrms-of-the-north-mornauguth",
+        "/posts/forgotten-realms/wyrms-of-the-north-nurvureem",
+        "/posts/forgotten-realms/wyrms-of-the-north-nymmurh",
+        "/posts/forgotten-realms/wyrms-of-the-north-olothontor",
+        "/posts/forgotten-realms/wyrms-of-the-north-palarandusk",
+        "/posts/forgotten-realms/wyrms-of-the-north-raulothim",
+        "/posts/forgotten-realms/wyrms-of-the-north-saryndalaghlothtor",
+        "/posts/forgotten-realms/wyrms-of-the-north-thalagyrt",
+        "/posts/forgotten-realms/wyrms-of-the-north-tostyn-alaerthmaugh",
+        "/posts/forgotten-realms/wyrms-of-the-north-valamaradace",
+        "/posts/forgotten-realms/wyrms-of-the-north-voaraghamanthar",
+        "/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym"
+      ],
+      "outside": [
+        "http://www.seankreynolds.com"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-by-dragons-ruled-and-divided-1.jpg": {
+          "sha": "91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943",
+          "width": 256,
+          "height": 360,
+          "alt": "Карта владений драконов северного Побережья Мечей"
+        },
+        "public/images/wyrms-of-the-north-by-dragons-ruled-and-divided-2.jpg": {
+          "sha": "62b4e2a7191c9a888c8f30afceb5d7a853d1d03b04e71a0386ea3e6a5a18ca15",
+          "width": 1724,
+          "height": 2803,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 436,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "араутатор",
+        "арвейатурас",
+        "балагос",
+        "клаугилияматар",
+        "даурготот",
+        "деззелдариндун-сереброкрыл",
+        "элденсер",
+        "фелголос",
+        "галадэрос",
+        "гаулантир",
+        "хундарр",
+        "имрит",
+        "джаланвалосс",
+        "клаут",
+        "лхаммарунтос",
+        "малаэрагот",
+        "миирим",
+        "морногут",
+        "нурвурим",
+        "ниммурх",
+        "олоторнтор",
+        "паларандаск",
+        "раулотим",
+        "сариндалаглоттор",
+        "талагирт",
+        "тостин-алаэртмауг",
+        "валамарадейс",
+        "воарагамантар",
+        "зундаэразилим",
+        "об-авторах"
+      ],
+      "references": 428,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 12/01/2004 By Dragons Ruled and Divided The Draconic Domains of the Sword Coast North By Ed Greenwood, updated by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20041201a",
+      "printId": "dnd/wn/20041201a",
+      "mdxSha256": "eb402872279768b9ff1dfda4212b293d7a63f9abcefa5c2691ea68d76df71389",
+      "draftSha256": "88211a4cbcb005de339ac5d558b098f905353203bb99f9207a05aa8bdb5ee3ef",
+      "snapshotSha256": "3818a14a4351bedec63a4c8671b2d2a613b386f6cdd27225ab4bfe1696a416f5",
+      "new": 38,
+      "changedLines": 52
+    },
+    {
+      "id": "RP-001",
+      "state": "done",
+      "title": "Личности Королевств. Хемед",
+      "originalTitle": "Khemed",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-07-08",
+      "date": "2026-12-27T08:28:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+          "dnd/rp/20010708b",
+          "Realms Personalities - Khemed"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1923b53bd87b50452866291767d1fbee51156fe6886787b5f21c1021e9457832",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-khemed-1.jpg": {
+          "sha": "af47be4d37e23213e14f8cd2c7a52513e5828557a9833aac5ba31aa759c57f70",
+          "width": 197,
+          "height": 202,
+          "alt": "Хемед со шрамом на лице, в доспехе с шипами"
+        }
+      },
+      "terms": 104,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 101,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realms-personalities-rornar-gordrinn.mdx",
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 07/08/2001 Bhaelros' Blade By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20010708b",
+      "printId": "dnd/rp/20010708b",
+      "mdxSha256": "5da6fe90ca1e66910dc197bbd6827e4b898e509b57a7e1abd1f1a90d939da727",
+      "draftSha256": "de9dca8e232f408ddfa64517b5a917b9ceae93919b4f7fa1802190aa35bf1d9c",
+      "snapshotSha256": "67efaee229632f92b89d3c4b7281d398c07bc5027abd96bbbbc6437695b2847e",
+      "new": 24,
+      "changedLines": 5
+    },
+    {
+      "id": "RP-002",
+      "state": "done",
+      "title": "Личности Королевств. Рорнар Гордринн",
+      "originalTitle": "Rornar Gordrinn",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-07-18",
+      "date": "2026-12-27T08:31:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010718c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010718c",
+          "dnd/rp/20010718c",
+          "Realms Personalities - Rornar Gordrinn"
+        ]
+      ],
+      "local": 1,
+      "checksum": "de9fd1f33dac09e96044e48147d056c20a05a7604c1c7cdb743dd365d3fdd4e2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-khemed"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-rornar-gordrinn-1.jpg": {
+          "sha": "7f7fdbc185008cb386fedc893a4096bb64954beff53e336b91677a7add306849",
+          "width": 188,
+          "height": 213,
+          "alt": "Бородатый дварф Рорнар Гордринн с боевым молотом"
+        }
+      },
+      "terms": 145,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 140,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/08/2001 Orcs Beware! By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20010718c",
+      "printId": "dnd/rp/20010718c",
+      "mdxSha256": "455becfc39b046a7780bf4f1d0bfa807169d8af9f207f1c485f2e5c2e8e7e595",
+      "draftSha256": "f0d7cdabc666f2c8c729f7ac296a108a395ef4be64eb83c6264317e8fb753a47",
+      "snapshotSha256": "d782676bc1a7879d66e622836faede6001a53a1d0a884a7ad40245034574832c",
+      "new": 26,
+      "changedLines": 5
+    },
+    {
+      "id": "RP-003",
+      "state": "done",
+      "title": "Личности Королевств. Ириливар Селевессин",
+      "originalTitle": "Irilivar Celevessin",
+      "author": "Roger E. Moore",
+      "listedDate": "2001-07-25",
+      "date": "2026-12-27T08:34:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010725a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010725a",
+          "dnd/rp/20010725a",
+          "Realms Personalities - Irilivar Celevessin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cb804074401dd09f53143de96d345433506ee92e5c2be8f07e74606ac6f2b4a0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-irilivar-celevessin-1.jpg": {
+          "sha": "844d25aa40073f22cdcf1b7d8ede60807c0eaa914ce2017b70415dbb86285168",
+          "width": 239,
+          "height": 190,
+          "alt": "Ириливар в плаще и шапке с длинным пером скрестил руки на груди"
+        }
+      },
+      "terms": 143,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "внешность",
+        "предыстория",
+        "встреча-с-ириливаром"
+      ],
+      "references": 140,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/25/2001 Irilivar Celevessin by Roger E. Moore",
+      "subtitle": null,
+      "x": "fr/fx20010725a",
+      "printId": "dnd/rp/20010725a",
+      "mdxSha256": "4c593553efeb6fd295cca03bcbb5393ed5bdb8e197912254dc96b9aac2ce04fc",
+      "draftSha256": "77f3c4821325756d6f294fc3b8f375230172b745ea2f69e7a8daaebe097575cc",
+      "snapshotSha256": "707c022019ff3026931b55acf16c50d6f8f691aaf43798eb00160482edf11aa6",
+      "new": 25,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-004",
+      "state": "done",
+      "title": "Личности Королевств. Кала Грейкасл",
+      "originalTitle": "Cala Graycastle",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-08-22",
+      "date": "2026-12-27T08:37:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822a",
+          "dnd/rp/20010822a",
+          "Realms Personalities - Cala Graycastle"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7412a3a994ad3a24d22e7de652583742dceea6ee76d3c788d8d9817b82100f05",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-cala-graycastle-1.jpg": {
+          "sha": "94e4ec19108e112bb5ac781e72996d3f2338c34a8c46002a1afdd597c30a0783",
+          "width": 183,
+          "height": 223,
+          "alt": "Кала Грейкасл с тёмными полосами под глазами и луком в руке"
+        }
+      },
+      "terms": 113,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 110,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 08/22/2001 Cala Graycastle By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20010822a",
+      "printId": "dnd/rp/20010822a",
+      "mdxSha256": "45f7ff16d5acc83e6b72da00a8fe7df888745f8ff555e5d2854a5f08d51ece78",
+      "draftSha256": "c5cd4cb7520a2af9e648c3ab3bcc3e6fcb42b63f438f20b5dc59f2f84c91ab15",
+      "snapshotSha256": "fca91afeafcf9ba8baef836dc732dddf59e8f4fddc5b48141280c824289b0809",
+      "new": 23,
+      "changedLines": 4
+    },
+    {
+      "id": "RP-005",
+      "state": "done",
+      "title": "Личности Королевств. Рамас Фезим-Рет",
+      "originalTitle": "Ramas Fezim-Ret",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-10-24",
+      "date": "2026-12-27T08:39:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011024a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011024a",
+          "dnd/rp/20011024a",
+          "Realms Personalities - Ramas Fezim-Ret"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2738b3fbde7e20fb48ac7c6626dc2046efaffdda20330a75c444e8656d1780f4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-ramas-fezim-ret-1.jpg": {
+          "sha": "c241ef2640d8b72721cc07cbea0d9a7dec09fe71aabdb0369d79864dbcb67e6f",
+          "width": 183,
+          "height": 223,
+          "alt": "Рамас Фезим-Рет в головной повязке, с короткой бородой и косичками по обе стороны лица"
+        }
+      },
+      "terms": 103,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 101,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 10/24/2001 Ramas Fezim-Ret By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20011024a",
+      "printId": "dnd/rp/20011024a",
+      "mdxSha256": "3421c0da0a7c2a6758e396b6b96c638603fabddade3a491a918f5c6adc166646",
+      "draftSha256": "42942398679a035c086d51dadeeb7d99beb095975129c970870e6cb9e3e4666e",
+      "snapshotSha256": "2b5ccfab867ab3d8a6bf86a00ccf9c18c0417c94f4e2d476dea541abb3c6d3ef",
+      "new": 17,
+      "changedLines": 4
+    },
+    {
+      "id": "RP-006",
+      "state": "done",
+      "title": "Личности Королевств. Маларк",
+      "originalTitle": "Malark",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-11-04",
+      "date": "2026-12-27T08:41:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104c",
+          "dnd/we/20011104c",
+          "Realms Personality: Malark - A Web Enhancement for Lords of Darkness"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8e862de095300678afd8bd9ca58cac476aa5b3a6c9177b6aff76efb519ad9c9e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-ashemmi"
+      ],
+      "outside": [
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-malark-1.jpg": {
+          "sha": "fad196dc49b3e79f01e93da65dca1794a121c44f08f99425cc55ff2a4f13b6db",
+          "width": 87,
+          "height": 84,
+          "alt": "Эмблема «Веб-дополнение» с восьмилучевой звездой на синем фоне"
+        }
+      },
+      "terms": 220,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 215,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realms-personalities-ashemmi.mdx"
+      ],
+      "sourceHeading": "Web Enhancements 11/04/2001 Realms Personality: Malark A Web Enhancement for Lords of Darkness By Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/we/we20011104c",
+      "printId": "dnd/we/20011104c",
+      "prior": "d3cba64689efb42781f4428be060db35316ced87f2879d597e3a335c4fbd1ea6",
+      "mdxSha256": "5b93a34d368b9fe9043488349531deed773dfc6f2dddd5319c1bd309341a8788",
+      "draftSha256": "7157b34dd96f3126bdd3a44e603143f4843cf592198edefc02f27842f453c9b4",
+      "snapshotSha256": "fa5de3b73a6d183b69c58f4253043894f5ebed7561e5a06a6d9139be3b1b7863",
+      "new": 37,
+      "changedLines": 7
+    },
+    {
+      "id": "RP-007",
+      "state": "done",
+      "title": "Личности Королевств. Ашемми",
+      "originalTitle": "Ashemmi",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-11-04",
+      "date": "2026-12-27T08:46:53+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+          "dnd/we/20011104b",
+          "Realms Personality: Ashemmi - A Web Enhancement for Lords of Darkness"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fc3720acc776885e3d45819213f90542fd667d9fc90b77ff82bfffe77955a0f0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-malark"
+      ],
+      "outside": [
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-malark-1.jpg": {
+          "sha": "fad196dc49b3e79f01e93da65dca1794a121c44f08f99425cc55ff2a4f13b6db",
+          "width": 87,
+          "height": 84,
+          "alt": "Эмблема «Веб-дополнение» с восьмилучевой звездой на синем фоне"
+        }
+      },
+      "terms": 159,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 155,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realms-personalities-malark.mdx",
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx"
+      ],
+      "sourceHeading": "Web Enhancements 11/04/2001 Realms Personality: Ashemmi A Web Enhancement for Lords of Darkness By Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/we/we20011104b",
+      "printId": "dnd/we/20011104b",
+      "mdxSha256": "8e325af9226f44e87fce71611bf596e5ffc158e1efff4aa2b3be59c5a6bf283b",
+      "draftSha256": "d7e8a576b42742178aba01dcd3fdfc8fdd91030d8c0c6aa6e10547a0ba1beb4c",
+      "snapshotSha256": "82b68428fc060c169545e5d04199defd13e162fd51e54fa131b8a135f5126899",
+      "new": 17,
+      "changedLines": 7
+    }
+  ],
+  "pairs": 2171,
+  "uniqueImages": 9,
+  "new": 394,
+  "changedLines": 157
+}

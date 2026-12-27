@@ -1,0 +1,514 @@
+{
+  "id": "WN-013",
+  "slug": "wyrms-of-the-north-klauth",
+  "hashes": {
+    "draft": "8c3a58acc9612bdd2b12527acf81df8958d5ed7d43c498c2f8d4dda31cbfa2e2",
+    "snapshot": "d6202072ea150b73aaa63b14f8cf0d6ee83bb8d029106d78d6f76a4e13812cf8",
+    "glossary": "a0adcb037d7575e4807911fcd5ed06f280d069517134db3440239272b2b89623"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Klauth, \"Old Snarl\"",
+      "proposed": "Змии Севера. Клаут, Старый Ворчун",
+      "current": [
+        "Змии Севера. Клаут, Старый Ворчун"
+      ]
+    },
+    {
+      "name": "Klauth, “Old Snarl”",
+      "proposed": "Клаут, Старый Ворчун",
+      "current": [
+        "Клаут, Старый Ворчун"
+      ]
+    },
+    {
+      "name": "Klauth",
+      "proposed": "Клаут",
+      "current": [
+        "Клаут"
+      ]
+    },
+    {
+      "name": "Old Snarl",
+      "proposed": "Старый Ворчун",
+      "current": [
+        "Старый Ворчун"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #244",
+      "proposed": "журнал Dragon № 244",
+      "current": [
+        "журнал Dragon № 244"
+      ]
+    },
+    {
+      "name": "old red wyrm",
+      "proposed": "старый красный дракон",
+      "current": [
+        "старый красный дракон"
+      ]
+    },
+    {
+      "name": "red great wyrm",
+      "proposed": "великий красный Змий",
+      "current": [
+        "великий красный Змий"
+      ]
+    },
+    {
+      "name": "Great Hunt",
+      "proposed": "Великая Охота",
+      "current": [
+        "Великая Охота"
+      ]
+    },
+    {
+      "name": "Anglatha of Tulmon",
+      "proposed": "Англата из Тулмона",
+      "current": [
+        "Англата из Тулмона"
+      ]
+    },
+    {
+      "name": "Anglatha",
+      "proposed": "Англата",
+      "current": [
+        "Англата"
+      ]
+    },
+    {
+      "name": "Tower of Twilight",
+      "proposed": "Башня Сумерек",
+      "current": [
+        "Башня Сумерек"
+      ]
+    },
+    {
+      "name": "Jhanandra",
+      "proposed": "Джанандра",
+      "current": [
+        "Джанандра"
+      ]
+    },
+    {
+      "name": "red dragon egg",
+      "proposed": "яйцо красного дракона",
+      "current": [
+        "яйцо красного дракона"
+      ]
+    },
+    {
+      "name": "mist dragon",
+      "proposed": "туманный дракон",
+      "current": [
+        "туманный дракон"
+      ]
+    },
+    {
+      "name": "Narnardinath",
+      "proposed": "Нарнардинат",
+      "current": [
+        "Нарнардинат"
+      ]
+    },
+    {
+      "name": "The Bright Broadaxe",
+      "proposed": "«Сверкающая секира»",
+      "current": [
+        "«Сверкающая секира»"
+      ]
+    },
+    {
+      "name": "Thellar's argauneau",
+      "proposed": "аргано Теллара",
+      "current": [
+        "аргано Теллара"
+      ]
+    },
+    {
+      "name": "Thellar",
+      "proposed": "Теллар",
+      "current": [
+        "Теллар"
+      ]
+    },
+    {
+      "name": "argauneau",
+      "proposed": "аргано",
+      "current": [
+        "аргано"
+      ]
+    },
+    {
+      "name": "archsorcerer",
+      "proposed": "архичародей",
+      "current": [
+        "архичародей"
+      ]
+    },
+    {
+      "name": "two-headed dragons",
+      "proposed": "двуглавые драконы",
+      "current": [
+        "двуглавые драконы"
+      ]
+    },
+    {
+      "name": "Klauth's Lair",
+      "proposed": "Логово Клаута",
+      "current": [
+        "Логово Клаута"
+      ]
+    },
+    {
+      "name": "lceflow",
+      "proposed": "Ледяной Поток",
+      "current": [
+        "Ледяной Поток"
+      ]
+    },
+    {
+      "name": "Irdrithkryn",
+      "proposed": "Ирдриткрин",
+      "current": [
+        "Ирдриткрин"
+      ]
+    },
+    {
+      "name": "apprentice mage",
+      "proposed": "ученик мага",
+      "current": [
+        "ученик мага"
+      ]
+    },
+    {
+      "name": "rothe",
+      "proposed": "ротэ",
+      "current": [
+        "ротэ"
+      ]
+    },
+    {
+      "name": "desert dragon",
+      "proposed": "пустынная драконица",
+      "current": [
+        "пустынная драконица"
+      ]
+    },
+    {
+      "name": "Orothryn's Well",
+      "proposed": "Колодец Оротрина",
+      "current": [
+        "Колодец Оротрина"
+      ]
+    },
+    {
+      "name": "Orothryn",
+      "proposed": "Оротрин",
+      "current": [
+        "Оротрин"
+      ]
+    },
+    {
+      "name": "Klauthen Vale",
+      "proposed": "долина Клаута",
+      "current": [
+        "долина Клаута"
+      ]
+    },
+    {
+      "name": "Aerihykloarara",
+      "proposed": "Аэрихиклоарара",
+      "current": [
+        "Аэрихиклоарара"
+      ]
+    },
+    {
+      "name": "Ruuthundrarar",
+      "proposed": "Рутундрарар",
+      "current": [
+        "Рутундрарар"
+      ]
+    },
+    {
+      "name": "Klauth's Domain",
+      "proposed": "Владения Клаута",
+      "current": [
+        "Владения Клаута"
+      ]
+    },
+    {
+      "name": "The Deeds of Klauth",
+      "proposed": "Деяния Клаута",
+      "current": [
+        "Деяния Клаута"
+      ]
+    },
+    {
+      "name": "surface world",
+      "proposed": "поверхность земли",
+      "current": [
+        "поверхность земли"
+      ]
+    },
+    {
+      "name": "Alustriel of the Seven",
+      "proposed": "Алустриэль, одна из Семи Сестёр",
+      "current": [
+        "Алустриэль, одна из Семи Сестёр"
+      ]
+    },
+    {
+      "name": "the Seven",
+      "proposed": "Семь Сестёр",
+      "current": [
+        "Семеро",
+        "Семь Сестёр"
+      ]
+    },
+    {
+      "name": "great wyrm red dragon",
+      "proposed": "великий Змий, красный дракон",
+      "current": [
+        "великий Змий, красный дракон"
+      ]
+    },
+    {
+      "name": "Knowledge (Sword Coast North geography)",
+      "proposed": "Знание (география северного Побережья Мечей)",
+      "current": [
+        "Знание (география северного Побережья Мечей)"
+      ]
+    },
+    {
+      "name": "Knowledge (Sword Coast North history)",
+      "proposed": "Знание (история северного Побережья Мечей)",
+      "current": [
+        "Знание (история северного Побережья Мечей)"
+      ]
+    },
+    {
+      "name": "Delay Spell",
+      "proposed": "Отсрочка заклинания",
+      "current": [
+        "Отсрочка заклинания"
+      ]
+    },
+    {
+      "name": "wand of lightning bolt",
+      "proposed": "волшебная палочка молнии",
+      "current": [
+        "волшебная палочка молнии"
+      ]
+    },
+    {
+      "name": "wand of ice storm",
+      "proposed": "волшебная палочка ледяной бури",
+      "current": [
+        "волшебная палочка ледяной бури"
+      ]
+    },
+    {
+      "name": "wand of fireballs",
+      "proposed": "волшебная палочка огненных шаров",
+      "current": [
+        "волшебная палочка огненных шаров"
+      ]
+    },
+    {
+      "name": "wand of polymorph other",
+      "proposed": "волшебная палочка превращения другого существа",
+      "current": [
+        "волшебная палочка превращения другого существа"
+      ]
+    },
+    {
+      "name": "wand of dispel magic",
+      "proposed": "волшебная палочка рассеивания магии",
+      "current": [
+        "волшебная палочка рассеивания магии"
+      ]
+    },
+    {
+      "name": "ring of minor cold resistance",
+      "proposed": "кольцо малого сопротивления холоду",
+      "current": [
+        "кольцо малого сопротивления холоду"
+      ]
+    },
+    {
+      "name": "ring of wizardry II",
+      "proposed": "кольцо волшебства II",
+      "current": [
+        "кольцо волшебства II"
+      ]
+    },
+    {
+      "name": "Klauth's Fate",
+      "proposed": "Судьба Клаута",
+      "current": [
+        "Судьба Клаута"
+      ]
+    },
+    {
+      "name": "triptych",
+      "proposed": "триптих",
+      "current": [
+        "триптих"
+      ]
+    },
+    {
+      "name": "Klauth's Magic",
+      "proposed": "Магия Клаута",
+      "current": [
+        "Магия Клаута"
+      ]
+    },
+    {
+      "name": "wing-wands",
+      "proposed": "крыльевые палочки",
+      "current": [
+        "крыльевые палочки"
+      ]
+    },
+    {
+      "name": "Alaunghaer's triptych",
+      "proposed": "триптих Алаунгаэра",
+      "current": [
+        "триптих Алаунгаэра"
+      ]
+    },
+    {
+      "name": "Alaunghaer",
+      "proposed": "Алаунгаэр",
+      "current": [
+        "Алаунгаэр"
+      ]
+    },
+    {
+      "name": "Special",
+      "proposed": "особый",
+      "current": [
+        "особенности",
+        "особая",
+        "особый"
+      ]
+    },
+    {
+      "name": "No (object)",
+      "proposed": "нет (предмет)",
+      "current": [
+        "нет (предмет)"
+      ]
+    },
+    {
+      "name": "object",
+      "proposed": "предмет",
+      "current": [
+        "предмет"
+      ]
+    },
+    {
+      "name": "quickened spell",
+      "proposed": "ускоренное заклинание",
+      "current": [
+        "ускоренное заклинание"
+      ]
+    },
+    {
+      "name": "magic item slots",
+      "proposed": "ячейки магических предметов",
+      "current": [
+        "ячейки магических предметов"
+      ]
+    },
+    {
+      "name": "touch effect",
+      "proposed": "эффект касания",
+      "current": [
+        "эффект касания"
+      ]
+    },
+    {
+      "name": "holding the charge",
+      "proposed": "удержание заряда",
+      "current": [
+        "удержание заряда"
+      ]
+    },
+    {
+      "name": "touch spell",
+      "proposed": "заклинание касания",
+      "current": [
+        "заклинание касания"
+      ]
+    },
+    {
+      "name": "Theller's Argauneau",
+      "proposed": "аргано Теллера",
+      "current": [
+        "аргано Теллера"
+      ]
+    },
+    {
+      "name": "Theller",
+      "proposed": "Теллер",
+      "current": [
+        "Теллер"
+      ]
+    },
+    {
+      "name": "see text",
+      "proposed": "см. текст",
+      "current": [
+        "см. текст"
+      ]
+    },
+    {
+      "name": "Ability Boost",
+      "proposed": "повышение характеристик",
+      "current": [
+        "повышение характеристик"
+      ]
+    },
+    {
+      "name": "Refresh Spell",
+      "proposed": "восстановление заклинания",
+      "current": [
+        "восстановление заклинания"
+      ]
+    },
+    {
+      "name": "Castle Grimstead",
+      "proposed": "замок Гримстед",
+      "current": [
+        "замок Гримстед"
+      ]
+    },
+    {
+      "name": "Grimstead",
+      "proposed": "Гримстед",
+      "current": [
+        "Гримстед"
+      ]
+    },
+    {
+      "name": "Utter Trash",
+      "proposed": "«Полная дрянь»",
+      "current": [
+        "«Полная дрянь»"
+      ]
+    },
+    {
+      "name": "Garbage, but I Liked Them",
+      "proposed": "«Мусор, но мне понравилось»",
+      "current": [
+        "«Мусор, но мне понравились»"
+      ]
+    }
+  ]
+}

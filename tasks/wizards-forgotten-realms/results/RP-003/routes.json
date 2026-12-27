@@ -1,0 +1,29 @@
+{
+  "id": "RP-003",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010725a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/RP/Irilivar Celevessin.html",
+      "title": "Realms Personalities - Irilivar Celevessin",
+      "printId": "dnd/rp/20010725a",
+      "listedId": "fr/fx20010725a",
+      "encoding": "windows-1252",
+      "sha256": "c1cf60489469fe535ec95e8d8b0146b152af88b0b6cc07a8f3c27372bb6f459b",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/irilivar_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/844d25aa40073f22cdcf1b7d8ede60807c0eaa914ce2017b70415dbb86285168.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205837id_/http://archive.wizards.com/dnd/images/irilivar_med.jpg",
+      "sha256": "844d25aa40073f22cdcf1b7d8ede60807c0eaa914ce2017b70415dbb86285168",
+      "width": 239,
+      "height": 190,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

@@ -1,0 +1,35 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/RP_dec03.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/f116d6825bd3add055929c53809e15ae4183d47b281a7b0804255e30da88ad86.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101195812id_/http://archive.wizards.com/dnd/images/RP_dec03.jpg",
+      "sha256": "f116d6825bd3add055929c53809e15ae4183d47b281a7b0804255e30da88ad86",
+      "width": 205,
+      "height": 247,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/RP_dec03.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\f116d6825bd3add055929c53809e15ae4183d47b281a7b0804255e30da88ad86.jpg",
+      "width": 205,
+      "height": 247
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/RP_dec03.jpg",
+      "path": "public/images/realms-personalities-vishara-1.jpg",
+      "url": "/images/realms-personalities-vishara-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 205,
+      "height": 247
+    }
+  ]
+}

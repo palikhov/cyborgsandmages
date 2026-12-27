@@ -1,0 +1,35 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/teliene_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/cf328f57a477c3ad29d5e13c8fb744c7adcc54dd8cfc0470c53899de2d903aaf.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101201218id_/http://archive.wizards.com/dnd/images/teliene_med.jpg",
+      "sha256": "cf328f57a477c3ad29d5e13c8fb744c7adcc54dd8cfc0470c53899de2d903aaf",
+      "width": 166,
+      "height": 196,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/teliene_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\cf328f57a477c3ad29d5e13c8fb744c7adcc54dd8cfc0470c53899de2d903aaf.jpg",
+      "width": 166,
+      "height": 196
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/teliene_med.jpg",
+      "path": "public/images/realms-personalities-teliene-coloara-1.jpg",
+      "url": "/images/realms-personalities-teliene-coloara-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 166,
+      "height": 196
+    }
+  ]
+}

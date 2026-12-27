@@ -1,0 +1,463 @@
+{
+  "id": "RL-089",
+  "slug": "realmslore-the-winking-eye-part-2",
+  "hashes": {
+    "draft": "6b652b3d36eb94281c42134a3815ea12b9cddecf36425a6ab6dcf64ec233f92b",
+    "snapshot": "a28b3c3a5d8d6aaaa639ce07f9c140dec32aaccc99d8251475e6d3e7be5b82b4",
+    "glossary": "4312a3a36f603ce0b8e722b99d68a89448396cd78bb0dc334b49f9e026284dc1"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: The Winking Eye (Part 2)",
+      "proposed": "Предания Королевств. «Подмигивающий глаз», часть 2",
+      "current": [
+        "Предания Королевств. «Подмигивающий глаз», часть 2"
+      ]
+    },
+    {
+      "name": "The Winking Eye (Part 2)",
+      "proposed": "«Подмигивающий глаз», часть 2",
+      "current": [
+        "«Подмигивающий глаз», часть 2"
+      ]
+    },
+    {
+      "name": "Eaeridran Toraene",
+      "proposed": "Эйридран Тораэн",
+      "current": [
+        "Эйридран Тораэн"
+      ]
+    },
+    {
+      "name": "Eaeridran",
+      "proposed": "Эйридран",
+      "current": [
+        "Эйридран"
+      ]
+    },
+    {
+      "name": "Toraene",
+      "proposed": "Тораэн",
+      "current": [
+        "Тораэн"
+      ]
+    },
+    {
+      "name": "Undermaster of Revels",
+      "proposed": "помощник распорядителя увеселений",
+      "current": [
+        "помощник распорядителя увеселений"
+      ]
+    },
+    {
+      "name": "Lady Ohrmatha Huntcrown",
+      "proposed": "леди Ормата Ханткроун",
+      "current": [
+        "леди Ормата Ханткроун"
+      ]
+    },
+    {
+      "name": "Ohrmatha Huntcrown",
+      "proposed": "Ормата Ханткроун",
+      "current": [
+        "Ормата Ханткроун"
+      ]
+    },
+    {
+      "name": "Ohrmatha",
+      "proposed": "Ормата",
+      "current": [
+        "Ормата"
+      ]
+    },
+    {
+      "name": "Huntcrown",
+      "proposed": "Ханткроун",
+      "current": [
+        "Ханткроун"
+      ]
+    },
+    {
+      "name": "Well met",
+      "proposed": "«Доброй встречи»",
+      "current": [
+        "«Доброй встречи»"
+      ]
+    },
+    {
+      "name": "Undermaster Eaeridran",
+      "proposed": "помощник распорядителя Эйридран",
+      "current": [
+        "помощник распорядителя Эйридран"
+      ]
+    },
+    {
+      "name": "Undermaster",
+      "proposed": "помощник распорядителя",
+      "current": [
+        "помощник распорядителя"
+      ]
+    },
+    {
+      "name": "Your Majesty",
+      "proposed": "Ваше Величество",
+      "current": [
+        "Ваше Величество"
+      ]
+    },
+    {
+      "name": "Lady Huntcrown",
+      "proposed": "леди Ханткроун",
+      "current": [
+        "леди Ханткроун"
+      ]
+    },
+    {
+      "name": "yeomen",
+      "proposed": "йомены",
+      "current": [
+        "йомены"
+      ]
+    },
+    {
+      "name": "Ohrma",
+      "proposed": "Орма",
+      "current": [
+        "Орма"
+      ]
+    },
+    {
+      "name": "Lady Naeryme",
+      "proposed": "леди Наэрим",
+      "current": [
+        "леди Наэрим"
+      ]
+    },
+    {
+      "name": "Naeryme",
+      "proposed": "Наэрим",
+      "current": [
+        "Наэрим"
+      ]
+    },
+    {
+      "name": "bar",
+      "proposed": "стойка",
+      "current": [
+        "стойка"
+      ]
+    },
+    {
+      "name": "offices",
+      "proposed": "контора",
+      "current": [
+        "канцелярии",
+        "контора"
+      ]
+    },
+    {
+      "name": "Malagar of Many Marvels",
+      "proposed": "Малагар Многих Чудес",
+      "current": [
+        "Малагар Многих Чудес"
+      ]
+    },
+    {
+      "name": "Malagar",
+      "proposed": "Малагар",
+      "current": [
+        "Малагар"
+      ]
+    },
+    {
+      "name": "Many Marvels",
+      "proposed": "«Многие Чудеса»",
+      "current": [
+        "«Многие Чудеса»"
+      ]
+    },
+    {
+      "name": "perfume shop",
+      "proposed": "парфюмерная лавка",
+      "current": [
+        "парфюмерная лавка"
+      ]
+    },
+    {
+      "name": "Antatha's Scents",
+      "proposed": "«Духи Антаты»",
+      "current": [
+        "«Духи Антаты»"
+      ]
+    },
+    {
+      "name": "Antatha",
+      "proposed": "Антата",
+      "current": [
+        "Антата"
+      ]
+    },
+    {
+      "name": "tapsters",
+      "proposed": "кабатчики",
+      "current": [
+        "кабатчики"
+      ]
+    },
+    {
+      "name": "Maraeda \"the Minx\" Halfeather",
+      "proposed": "Мараэда «Шалунья» Халфезер",
+      "current": [
+        "Мараэда «Шалунья» Халфезер"
+      ]
+    },
+    {
+      "name": "Maraeda",
+      "proposed": "Мараэда",
+      "current": [
+        "Мараэда"
+      ]
+    },
+    {
+      "name": "the Minx",
+      "proposed": "«Шалунья»",
+      "current": [
+        "«Шалунья»"
+      ]
+    },
+    {
+      "name": "Halfeather",
+      "proposed": "Халфезер",
+      "current": [
+        "Халфезер"
+      ]
+    },
+    {
+      "name": "Orvarr Malagar",
+      "proposed": "Орварр Малагар",
+      "current": [
+        "Орварр Малагар"
+      ]
+    },
+    {
+      "name": "Orvarr",
+      "proposed": "Орварр",
+      "current": [
+        "Орварр"
+      ]
+    },
+    {
+      "name": "gold earring",
+      "proposed": "золотая серьга",
+      "current": [
+        "золотая серьга"
+      ]
+    },
+    {
+      "name": "gold ring",
+      "proposed": "золотое кольцо",
+      "current": [
+        "золотое кольцо"
+      ]
+    },
+    {
+      "name": "cargo space",
+      "proposed": "место под груз",
+      "current": [
+        "место под груз"
+      ]
+    },
+    {
+      "name": "ship owners",
+      "proposed": "судовладельцы",
+      "current": [
+        "судовладельцы"
+      ]
+    },
+    {
+      "name": "house wizards",
+      "proposed": "«домашние волшебники»",
+      "current": [
+        "«домашние волшебники»"
+      ]
+    },
+    {
+      "name": "legitimate cargoes",
+      "proposed": "законные грузы",
+      "current": [
+        "законные грузы"
+      ]
+    },
+    {
+      "name": "Boldblades",
+      "proposed": "лихие клинки",
+      "current": [
+        "лихие клинки"
+      ]
+    },
+    {
+      "name": "Non-magical disguises",
+      "proposed": "немагические средства для изменения внешности",
+      "current": [
+        "немагические средства для изменения внешности"
+      ]
+    },
+    {
+      "name": "carry-chests",
+      "proposed": "переносные сундуки",
+      "current": [
+        "переносные сундуки"
+      ]
+    },
+    {
+      "name": "actresses",
+      "proposed": "актрисы",
+      "current": [
+        "актрисы"
+      ]
+    },
+    {
+      "name": "noblewoman",
+      "proposed": "дворянка",
+      "current": [
+        "дворянка"
+      ]
+    },
+    {
+      "name": "would-be client",
+      "proposed": "возможная клиентка",
+      "current": [
+        "возможная клиентка"
+      ]
+    },
+    {
+      "name": "creditor",
+      "proposed": "кредиторша",
+      "current": [
+        "кредиторша"
+      ]
+    },
+    {
+      "name": "passion palace",
+      "proposed": "чертог страсти",
+      "current": [
+        "чертог страсти"
+      ]
+    },
+    {
+      "name": "true crowns of the realm",
+      "proposed": "подлинные короны королевства",
+      "current": [
+        "подлинные короны королевства"
+      ]
+    },
+    {
+      "name": "Alth",
+      "proposed": "Алт",
+      "current": [
+        "Алт"
+      ]
+    },
+    {
+      "name": "Bluskur",
+      "proposed": "Бласкур",
+      "current": [
+        "Бласкур"
+      ]
+    },
+    {
+      "name": "Cheth",
+      "proposed": "Чет",
+      "current": [
+        "Чет"
+      ]
+    },
+    {
+      "name": "Darve",
+      "proposed": "Дарв",
+      "current": [
+        "Дарв"
+      ]
+    },
+    {
+      "name": "Kaggur",
+      "proposed": "Каггур",
+      "current": [
+        "Каггур"
+      ]
+    },
+    {
+      "name": "Roryn",
+      "proposed": "Рорин",
+      "current": [
+        "Рорин"
+      ]
+    },
+    {
+      "name": "Antatha's",
+      "proposed": "у Антаты",
+      "current": [
+        "у Антаты"
+      ]
+    },
+    {
+      "name": "scents",
+      "proposed": "духи",
+      "current": [
+        "духи"
+      ]
+    },
+    {
+      "name": "spiced and fortified fruit juices",
+      "proposed": "фруктовые соки с пряностями и спиртным",
+      "current": [
+        "фруктовые соки с пряностями и спиртным"
+      ]
+    },
+    {
+      "name": "gold dwarf",
+      "proposed": "золотой дварф",
+      "current": [
+        "золотой дварф"
+      ]
+    },
+    {
+      "name": "belt of blinking",
+      "proposed": "пояс мерцания",
+      "current": [
+        "пояс мерцания"
+      ]
+    },
+    {
+      "name": "amulet of mighty fists",
+      "proposed": "амулет могучих кулаков",
+      "current": [
+        "амулет могучих кулаков"
+      ]
+    },
+    {
+      "name": "boots of spider climbing",
+      "proposed": "сапоги паука",
+      "current": [
+        "сапоги паука"
+      ]
+    },
+    {
+      "name": "slippers of spider climbing",
+      "proposed": "туфли паука",
+      "current": [
+        "туфли паука"
+      ]
+    },
+    {
+      "name": "masks",
+      "proposed": "маски",
+      "current": [
+        "маски"
+      ]
+    }
+  ]
+}

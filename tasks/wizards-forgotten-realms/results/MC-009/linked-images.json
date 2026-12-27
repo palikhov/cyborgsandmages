@@ -1,0 +1,35 @@
+{
+  "source": [
+    "http://www.wizards.com/dnd/images/hall_of_mists.jpg",
+    "http://www.wizards.com/dnd/images/hall_of_mists.jpg",
+    "http://www.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829b",
+    "http://www.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829b",
+    "http://www.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+    "http://www.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h"
+  ],
+  "thumbnail": "http://www.wizards.com/dnd/images/hall_of_mists_med.jpg",
+  "file": {
+    "url": "http://www.wizards.com/dnd/images/hall_of_mists.jpg",
+    "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 9.jpg",
+    "sourceUrl": "http://www.wizards.com/dnd/images/hall_of_mists.jpg",
+    "sha256": "651249d9ea35b99374569d582ee723b5fb910322cb60e8a24b3e0fa7b147c0f6",
+    "width": 600,
+    "height": 482,
+    "format": "jpeg",
+    "status": "ready"
+  },
+  "internal": [
+    {
+      "id": "MC-002",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829b",
+      "source": "http://www.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829b",
+      "target": "src/content/posts/forgotten-realms/mintipers-chapbook-part-2-tree-of-wailing-souls.mdx"
+    },
+    {
+      "id": "MC-008",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+      "source": "http://www.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+      "target": "src/content/posts/forgotten-realms/mintipers-chapbook-part-8-grandfather-tree.mdx"
+    }
+  ]
+}

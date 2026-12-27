@@ -1,0 +1,266 @@
+{
+  "id": "RP-018",
+  "slug": "realms-personalities-perinsa-falmarya-the-wanderer",
+  "hashes": {
+    "draft": "55ebf95b789b951344d58aecfe5a130228e6a07886dfd9e0517a3469b114251a",
+    "snapshot": "8d28d1bc1077e45a5f3ead3b62ca5f9153ff965266ca1df994a69bccf036754e",
+    "glossary": "9a15d5a62bed7d76a015dd7b62651f6b31e24887f12f0e6e680234a5206e2aa5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms Personalities: Perinsa Falmarya the Wanderer",
+      "proposed": "Личности Королевств. Перинса Фалмарья по прозвищу Странница",
+      "current": [
+        "Личности Королевств. Перинса Фалмарья по прозвищу Странница"
+      ]
+    },
+    {
+      "name": "Perinsa Falmarya the Wanderer",
+      "proposed": "Перинса Фалмарья по прозвищу Странница",
+      "current": [
+        "Перинса Фалмарья по прозвищу Странница"
+      ]
+    },
+    {
+      "name": "Perinsa Falmarya",
+      "proposed": "Перинса Фалмарья",
+      "current": [
+        "Перинса Фалмарья"
+      ]
+    },
+    {
+      "name": "Perinsa",
+      "proposed": "Перинса",
+      "current": [
+        "Перинса"
+      ]
+    },
+    {
+      "name": "Falmarya",
+      "proposed": "Фалмарья",
+      "current": [
+        "Фалмарья"
+      ]
+    },
+    {
+      "name": "the Wanderer",
+      "proposed": "Странница",
+      "current": [
+        "Странница"
+      ]
+    },
+    {
+      "name": "tribe",
+      "proposed": "племя",
+      "current": [
+        "племя"
+      ]
+    },
+    {
+      "name": "gnoll raiders",
+      "proposed": "гноллы, отправившиеся в набег",
+      "current": [
+        "гноллы, отправившиеся в набег"
+      ]
+    },
+    {
+      "name": "two-bladed sword",
+      "proposed": "двойной меч",
+      "current": [
+        "двойной меч"
+      ]
+    },
+    {
+      "name": "2d12+4",
+      "proposed": "2к12+4",
+      "current": [
+        "2к12+4"
+      ]
+    },
+    {
+      "name": "4d8+8",
+      "proposed": "4к8+8",
+      "current": [
+        "4к8+8"
+      ]
+    },
+    {
+      "name": "2d8+4",
+      "proposed": "2к8+4",
+      "current": [
+        "2к8+4"
+      ]
+    },
+    {
+      "name": "masterwork two-bladed sword",
+      "proposed": "двойной меч мастерской работы",
+      "current": [
+        "двойной меч мастерской работы"
+      ]
+    },
+    {
+      "name": "masterwork composite longbow",
+      "proposed": "составной длинный лук мастерской работы",
+      "current": [
+        "составной длинный лук мастерской работы"
+      ]
+    },
+    {
+      "name": "Merrywalker",
+      "proposed": "Веселоножка",
+      "current": [
+        "Веселоножка"
+      ]
+    },
+    {
+      "name": "combat style",
+      "proposed": "стиль боя",
+      "current": [
+        "стиль боя"
+      ]
+    },
+    {
+      "name": "speak without sound",
+      "proposed": "беззвучная речь",
+      "current": [
+        "беззвучная речь"
+      ]
+    },
+    {
+      "name": "terrain mastery",
+      "proposed": "знание местности",
+      "current": [
+        "знание местности"
+      ]
+    },
+    {
+      "name": "forest",
+      "proposed": "лес",
+      "current": [
+        "лес"
+      ]
+    },
+    {
+      "name": "plains",
+      "proposed": "равнины",
+      "current": [
+        "равнины"
+      ]
+    },
+    {
+      "name": "Exotic Weapon Proficiency (two-bladed sword)",
+      "proposed": "Владение экзотическим оружием (двойной меч)",
+      "current": [
+        "Владение экзотическим оружием (двойной меч)"
+      ]
+    },
+    {
+      "name": "Weapon Focus (two-bladed sword)",
+      "proposed": "Фокус на оружии (двойной меч)",
+      "current": [
+        "Фокус на оружии (двойной меч)"
+      ]
+    },
+    {
+      "name": "two-weapon combat",
+      "proposed": "бой двумя оружиями",
+      "current": [
+        "бой двумя оружиями"
+      ]
+    },
+    {
+      "name": "insight bonus",
+      "proposed": "бонус прозрения",
+      "current": [
+        "бонус прозрения"
+      ]
+    },
+    {
+      "name": "wild empathy check",
+      "proposed": "проверка дикой эмпатии",
+      "current": [
+        "проверка дикой эмпатии"
+      ]
+    },
+    {
+      "name": "Diplomacy check",
+      "proposed": "проверка Дипломатии",
+      "current": [
+        "проверка Дипломатии"
+      ]
+    },
+    {
+      "name": "attitude",
+      "proposed": "отношение",
+      "current": [
+        "отношение"
+      ]
+    },
+    {
+      "name": "winter blanket",
+      "proposed": "зимнее одеяло",
+      "current": [
+        "зимнее одеяло"
+      ]
+    },
+    {
+      "name": "flint and steel",
+      "proposed": "кремень и огниво",
+      "current": [
+        "кремень и огниво"
+      ]
+    },
+    {
+      "name": "whetstone",
+      "proposed": "точильный камень",
+      "current": [
+        "точильный камень"
+      ]
+    },
+    {
+      "name": "rations",
+      "proposed": "пайки",
+      "current": [
+        "пайки"
+      ]
+    },
+    {
+      "name": "riding saddle",
+      "proposed": "верховое седло",
+      "current": [
+        "верховое седло"
+      ]
+    },
+    {
+      "name": "bit and bridle",
+      "proposed": "удила и уздечка",
+      "current": [
+        "удила и уздечка"
+      ]
+    },
+    {
+      "name": "feed for pony",
+      "proposed": "корм для пони",
+      "current": [
+        "корм для пони"
+      ]
+    },
+    {
+      "name": "2d8+2",
+      "proposed": "2к8+2",
+      "current": [
+        "2к8+2"
+      ]
+    },
+    {
+      "name": "handle",
+      "proposed": "отдавать команды",
+      "current": [
+        "отдавать команды"
+      ]
+    }
+  ]
+}

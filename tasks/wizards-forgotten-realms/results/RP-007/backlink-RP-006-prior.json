@@ -1,0 +1,48 @@
+{
+  "original": {
+    "diag": [],
+    "sha": "d3cba64689efb42781f4428be060db35316ced87f2879d597e3a335c4fbd1ea6",
+    "links": [
+      "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104c",
+      "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+      "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+      "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a"
+    ],
+    "check": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "images": 1
+    },
+    "assets": {
+      "public/images/realms-personalities-malark-1.jpg": [
+        87,
+        84,
+        "fad196dc49b3e79f01e93da65dca1794a121c44f08f99425cc55ff2a4f13b6db"
+      ]
+    }
+  },
+  "replaced": {
+    "diag": [],
+    "sha": "5b93a34d368b9fe9043488349531deed773dfc6f2dddd5319c1bd309341a8788",
+    "links": [
+      "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104c",
+      "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+      "/posts/forgotten-realms/realms-personalities-ashemmi",
+      "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a"
+    ],
+    "check": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "images": 1
+    },
+    "assets": {
+      "public/images/realms-personalities-malark-1.jpg": [
+        87,
+        84,
+        "fad196dc49b3e79f01e93da65dca1794a121c44f08f99425cc55ff2a4f13b6db"
+      ]
+    }
+  }
+}

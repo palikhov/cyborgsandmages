@@ -1,0 +1,2418 @@
+{
+  "items": [
+    {
+      "id": "WN-001",
+      "state": "done",
+      "title": "Змии Севера. Араутатор, Старая Белая Смерть",
+      "originalTitle": "Arauthator, “Old White Death”",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-11-21",
+      "date": "2026-12-27T04:41:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn",
+          "dnd/wn/20011121a",
+          "Wyrms of the North: Arauthator, \"Old White Death\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "1f71e1e928b88f6bd40bfb0505a2d2861f8732a7d0f50063d9988af03c162217",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-arauthator-2.jpg": {
+          "sha": "b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 230"
+        }
+      },
+      "terms": 391,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-араутатора",
+        "владения-араутатора",
+        "деяния-араутатора",
+        "судьба-араутатора",
+        "магия-араутатора",
+        "морозный-вихрь",
+        "таяние-льда",
+        "оковы-крыльев",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "references": 379,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 11/21/2001 Arauthator, \"Old White Death\" Dragon Magazine #230 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20011121wn",
+      "printId": "dnd/wn/20011121a",
+      "mdxSha256": "4a48ec0f1c897f2176fb289150d48c828f80fd6ce3faf244cc6a093834b78d84",
+      "draftSha256": "5d2206417c20049909c89bd8a558d24b6483717726a9a5aff220cacb6bf98a7f",
+      "snapshotSha256": "63a1a147f5c53d3967d79d452fc42373889855b479cba0c374c7cf23bbd279ed",
+      "new": 113,
+      "changedLines": 17,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Эрик Л. Бойд. 21 ноября 2001 года.*",
+      "issue": 230
+    },
+    {
+      "id": "WN-002",
+      "state": "done",
+      "title": "Змии Севера. Арвейатурас, Белый Змий",
+      "originalTitle": "Arveiaturace, “The White Wyrm”",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-12-05",
+      "date": "2026-12-27T04:53:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011205wn",
+          "dnd/wn/20011205a",
+          "Wyrms of the North: Arveiaturace, \"The White Wyrm\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "63a76b28b3301e5dbcce7b24a9f719d0dd9417ec0f03490410e0617109168dd4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-arveiaturace-1.jpg": {
+          "sha": "9d760647a48383b210823649871c41c443c81c7d7f7dee58d74401599679f6c7",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 231"
+        }
+      },
+      "terms": 351,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-арвейатурас",
+        "владения-арвейатурас",
+        "деяния-арвейатурас",
+        "судьба-арвейатурас",
+        "магия-арвейатурас",
+        "пробуждение-издали",
+        "новые-магические-предметы"
+      ],
+      "references": 339,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx",
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-balagos.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 12/05/2001 Arveiaturace, \"The White Wyrm\" Dragon Magazine #231 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20011205wn",
+      "printId": "dnd/wn/20011205a",
+      "mdxSha256": "00a73c84e97ff3b2caa2c72abbd181a71fe40dee91e56d1b89e5fe0143a01c40",
+      "draftSha256": "9d3733fbb060ef7a583c4a852b4fa646ed6e6107d2e37bf9782efe54808f3364",
+      "snapshotSha256": "76a7f74e055ea6ae670e4ffe8942f57f3f3f545eb90c9f9c97968e6399572ee9",
+      "new": 76,
+      "changedLines": 17,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Эрик Л. Бойд. 5 декабря 2001 года.*",
+      "issue": 231
+    },
+    {
+      "id": "WN-003",
+      "state": "done",
+      "title": "Змии Севера. Балагос, Летучее Пламя",
+      "originalTitle": "Balagos, “The Flying Flame”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-01-30",
+      "date": "2026-12-27T04:59:50+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn",
+          "dnd/wn/20020130a",
+          "Wyrms of the North: Balagos, \"The Flying Flame\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "fbec4ddb42b7b3e92bd889cb6edb72142eca996aefca5a1c14951af9e9266dac",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/wyrms-of-the-north-arveiaturace"
+      ],
+      "outside": [
+        "http://www.wizards.com/catalog/product.asp?wtc11832"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-balagos-1.jpg": {
+          "sha": "93667517944722fb5e9b58a200c44c4c46e151fe22ce161a64a541c4c1fd4e51",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 232"
+        }
+      },
+      "terms": 451,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-летучего-пламени",
+        "владения-балагоса",
+        "деяния-балагоса",
+        "судьба-балагоса",
+        "магия-балагоса",
+        "удушающий-коготь",
+        "новые-черты",
+        "долгое-дыхание-общая-general",
+        "бодрствование-общая",
+        "об-авторе"
+      ],
+      "references": 439,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 01/30/2002 Balagos, \"The Flying Flame\" Dragon Magazine #232 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020130wn",
+      "printId": "dnd/wn/20020130a",
+      "mdxSha256": "905986c89b11aa27a034efa73fea94b7022a42e4c1470dbce92803cf60a296a5",
+      "draftSha256": "41dc72c78eba69e4172a50d3fcb3fb61491f0446389d7c894e4b4cbc78a74ccc",
+      "snapshotSha256": "2397f6d3420b55d07d25bb7cb283d9cb669b62059821b1c947869e8799b70828",
+      "new": 120,
+      "changedLines": 41,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Эрик Л. Бойд. 30 января 2002 года.*",
+      "issue": 232
+    },
+    {
+      "id": "WN-004",
+      "state": "done",
+      "title": "Змии Севера. Клаугилияматар, Старая Костегрызка",
+      "originalTitle": "Claugiyliamatar, “Old Gnawbone”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-02-27",
+      "date": "2026-12-27T05:08:47+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020227wn",
+          "dnd/wn/20020227a",
+          "Wyrms of the North: Claugiyliamatar, \"Old Gnawbone\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "5c39a2aeae32e8a508daa117d8993bb1c8a7897f5bd879900d7aff5ff6d37ac0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-claugiyliamatar-1.jpg": {
+          "sha": "8eb6122d7afea1e34bb3615b2419113eab71ab8c10e92c44efb1b3ba0ca7f152",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 233"
+        }
+      },
+      "terms": 426,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-клаугилияматар",
+        "владения-клаугилияматар",
+        "деяния-клаугилияматар",
+        "судьба-клаугилияматар",
+        "магия-клаугилияматар",
+        "силовые-когти",
+        "малый-огненный-шар",
+        "примечание",
+        "1",
+        "об-авторе"
+      ],
+      "references": 415,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-olothontor.mdx",
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 02/27/2002 Claugiyliamatar, \"Old Gnawbone\" Dragon Magazine #233 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020227wn",
+      "printId": "dnd/wn/20020227a",
+      "mdxSha256": "65f373108c376d4cea09562b23a1e642821c7b45e770f9094af320b3c9a48ddf",
+      "draftSha256": "64bfc0b7d4818c065f0327e49a4e2ff69fcce9da2fa7c0a1eaf880b8e8d61be2",
+      "snapshotSha256": "276f68e8a6c22ffe7142c29c1f901d52065a17aabb321b0ca8c2965bb4ed5b43",
+      "new": 85,
+      "changedLines": 44,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Эрик Л. Бойд. 27 февраля 2002 года.*",
+      "issue": 233
+    },
+    {
+      "id": "WN-005",
+      "state": "done",
+      "title": "Змии Севера. Даурготот, Ползучая Гибель",
+      "originalTitle": "Daurgothoth, “The Creeping Doom”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-03-27",
+      "date": "2026-12-27T05:17:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn",
+          "dnd/wn/20020327a",
+          "Wyrms of the North: Daurgothoth, \"The Creeping Doom\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "117e89d14b63025ee5748f51dfbd08fb71d3f70e20d4fb931225e301110ed56c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.wizards.com/dnd/article.asp?x=dnd/we/we20010330a",
+        "http://www.wizards.com/catalog/product.asp?88169"
+      ],
+      "count": 3,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-daurgothoth-1.jpg": {
+          "sha": "a3e21a4b550f686583448bbfcca9716c4c21b8c0883d547548cc2ec0142a98bc",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 234"
+        }
+      },
+      "terms": 641,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-даурготота",
+        "владения-даурготота",
+        "деяния-даурготота",
+        "судьба-даурготота",
+        "магия-даурготота",
+        "разжижение-костей",
+        "проекция-иного-образа",
+        "костяные-чудовища",
+        "костяной-скрытень",
+        "бой",
+        "костяное-жало",
+        "бой-1",
+        "об-авторе"
+      ],
+      "references": 627,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 03/27/2002 Daurgothoth, \"The Creeping Doom\" Dragon Magazine #234 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020327wn",
+      "printId": "dnd/wn/20020327a",
+      "mdxSha256": "b10c3b952c13f93aa415a45ec97940fe12383e2db7d3b6ecf4721f94d04e71a9",
+      "draftSha256": "bd1ce22203b77094520e2c100bba5d8e9d568ad5245051e7193460ee6078af49",
+      "snapshotSha256": "c3ff39402e3772a4984932fe9e5b3f2e7b0b74f3ef382c6727f1386d9440c855",
+      "new": 106,
+      "changedLines": 33,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Эрик Л. Бойд. 27 марта 2002 года.*",
+      "issue": 234
+    },
+    {
+      "id": "WN-006",
+      "state": "done",
+      "title": "Змии Севера. Деззелдариндун Сереброкрыл",
+      "originalTitle": "Deszeldaryndun Silverwing",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-05-22",
+      "date": "2026-12-27T05:22:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020522wn",
+          "dnd/wn/20020522a",
+          "Wyrms of the North: Deszeldaryndun"
+        ]
+      ],
+      "local": 1,
+      "checksum": "23238c6139f30e5bd88fcac99b8768e7b62f42ec65c7a678c0f1102067dd8c6a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-deszeldaryndun-silverwing-1.jpg": {
+          "sha": "06817198d6974add363b770025044ea6eb98478cc552f0a49ec9ca7090b7219d",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 236"
+        }
+      },
+      "terms": 438,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-деззелдариндуна",
+        "владения-деззелдариндуна",
+        "деяния-деззелдариндуна",
+        "судьба-деззелдариндуна",
+        "магия-деззелдариндуна",
+        "мягкое-дыхание",
+        "сторожевая-труба",
+        "ледяная-лапа",
+        "волшебная-память",
+        "проекция-нескольких-образов",
+        "об-авторе"
+      ],
+      "references": 427,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 05/22/2002 Deszeldaryndun Dragon Magazine #236 By Ed Greenwood with supplementary material provided by Eric L. Boyd",
+      "subtitle": null,
+      "x": "fr/fx20020522wn",
+      "printId": "dnd/wn/20020522a",
+      "mdxSha256": "873d989c5e124c2e2cf9aae627c82c817689b5ae8d2b4b65c972bf050a1fc107",
+      "draftSha256": "56551712196f6e2ed33a1d7ab8b3cde1659a75798cc7f1e0e5e6f57e0f45d5c2",
+      "snapshotSha256": "41595a18c19e6859c35109f93e374be52ff44e5283b4638981c14b17b441fe24",
+      "new": 82,
+      "changedLines": 29,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Эрик Л. Бойд. 22 мая 2002 года.*",
+      "issue": 236
+    },
+    {
+      "id": "WN-007",
+      "state": "done",
+      "title": "Змии Севера. Галадэрос, Закатное Пламя",
+      "originalTitle": "Galadaeros, “Sunset Flame”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-08-28",
+      "date": "2026-12-27T05:31:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn",
+          "dnd/wn/20020828a",
+          "Wyrms of the North: Galadaeros, \"Sunset Flame\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "45d0d910d2839893cf2e1ff5c0bfbf57c774ae80bafe3036d535c2398d011eb8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-galadaeros-1.jpg": {
+          "sha": "c00b4fda309d400c916001f2b4e21347dbe53bf9b46a429158d5406a25674fdd",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 239"
+        }
+      },
+      "terms": 423,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-галадэроса",
+        "владения-галадэроса",
+        "деяния-галадэроса",
+        "судьба-галадэроса",
+        "магия-галадэроса",
+        "чешуйные-шпоры",
+        "подхват-когтями",
+        "об-авторе"
+      ],
+      "references": 413,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 08/28/2002 Galadaeros, \"Sunset Flame\" Dragon Magazine #239 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20020828wn",
+      "printId": "dnd/wn/20020828a",
+      "mdxSha256": "8b96b32894e8f853a5056002bfdd73384909d361c3562b14b15e01133fb2b101",
+      "draftSha256": "3e0867f183cffbe301f1905d840bc7204480d48533fe312baaf9d314407b7fc6",
+      "snapshotSha256": "cd06c2fd591ee7734d17c160a80970557c92e465e3f1ef054bb5e36f22dc02f9",
+      "new": 161,
+      "changedLines": 33,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 28 августа 2002 года.*",
+      "issue": 239
+    },
+    {
+      "id": "WN-008",
+      "state": "done",
+      "title": "Змии Севера. Гаулантир, Дивный Язык",
+      "originalTitle": "Gaulauntyr, “Glorytongue”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-09-25",
+      "date": "2026-12-27T05:37:26+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020925wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020925wn",
+          "fr/fx20020925wn",
+          "Forgotten Realms - Wyrms of the North: Gaulauntyr"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1f5c7d7405750f89f2386bdec3dd79a9ae8779e9747b69ab9a2993a40262b951",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.wizards.com/catalog/product.asp?88268"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-gaulauntyr-1.jpg": {
+          "sha": "df972cdef293dea14e6d34911c9303982ce0d24bafbf619256109c20e25faaa9",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 240"
+        }
+      },
+      "terms": 341,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-гаулантир",
+        "владения-гаулантир",
+        "деяния-гаулантир",
+        "судьба-гаулантир",
+        "магия-гаулантир",
+        "коготь-джараккана",
+        "дивный-язык",
+        "об-авторе"
+      ],
+      "references": 331,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North Gaulauntyr, \"Glorytongue\" Dragon Magazine #240 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20020925wn",
+      "printId": "fr/fx20020925wn",
+      "mdxSha256": "66c20bb7403e6cc4a513546e0677a314311860d68952ea7cbf1b8461f0e98b46",
+      "draftSha256": "eb2414026e8c48164f8efa2498139ec7fd5e300f2d5dd532099413fadb53dd2c",
+      "snapshotSha256": "b70adc1d076fe83a1e2321dcefd74bc9e9b4482273dd86b588633f30aacd8047",
+      "new": 99,
+      "changedLines": 24,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс.*",
+      "issue": 240
+    },
+    {
+      "id": "WN-009",
+      "state": "done",
+      "title": "Змии Севера. Хундарр, Красная Ярость",
+      "originalTitle": "Hoondarrh, “Red Rage”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-10-23",
+      "date": "2026-12-27T05:47:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021023wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021023wn",
+          "dnd/wn/20021023a",
+          "Wyrms of the North: Hoondarrh, \"Red Rage\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "ed07ffecb2fa0644249526f2245e11c1a14d0301a4c3aa064efaf3bd424326af",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?WTC11964"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-hoondarrh-1.jpg": {
+          "sha": "dbb9cad6f9c034b551011474369adb4fe11abab2aa35ca4ac6c1ab5678a71775",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 241"
+        }
+      },
+      "terms": 391,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-хундарра",
+        "владения-хундарра",
+        "деяния-хундарра",
+        "судьба-хундарра",
+        "магия-хундарра",
+        "оковы-крыльев",
+        "об-авторе"
+      ],
+      "references": 381,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 10/23/2002 Hoondarrh, \"Red Rage\" Dragon Magazine #241 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20021023wn",
+      "printId": "dnd/wn/20021023a",
+      "mdxSha256": "f791e86e64e468f14a8c4b651f929fcfcee209154c6e29fb3b47b8fd88517b6f",
+      "draftSha256": "5e585784cc5ec776ae4dbde06dd37a90d071bd7ac6352854cfacaf6bdaa034f8",
+      "snapshotSha256": "5d9715f59886de35961a01ce94b03ce0ad5940f264b2e90e74e2311d9e8282d9",
+      "new": 93,
+      "changedLines": 40,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 23 октября 2002 года.*",
+      "issue": 241
+    },
+    {
+      "id": "WN-010",
+      "state": "done",
+      "title": "Змии Севера. Имрит, Драконица Статуй",
+      "originalTitle": "Iymrith, “The Dragon of the Statues”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-11-20",
+      "date": "2026-12-27T05:54:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021120wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021120wn",
+          "dnd/wn/20021120a",
+          "Wyrms of the North: Iymrith, \"The Dragon of the Statues\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "65c2761878aad9e5870a45afb70b261666823f777a1eb7a6de41fe214e546d46",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-iymrith-1.jpg": {
+          "sha": "37002bec8340a460a3510a81edcc9541e0b50b8006b1d39687c77bdce3dff237",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 242"
+        }
+      },
+      "terms": 381,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-имрит",
+        "владения-имрит",
+        "деяния-имрит",
+        "магия-имрит",
+        "пламенные-пески",
+        "силовой-ожог",
+        "судьба-имрит",
+        "об-авторе"
+      ],
+      "references": 368,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 11/20/2002 Iymrith, \"The Dragon of the Statues\" Dragon Magazine #242 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20021120wn",
+      "printId": "dnd/wn/20021120a",
+      "mdxSha256": "e42db8be70c5b2115abbe0b339c9757290470ac6da88ace0f59d7dd6e575ee83",
+      "draftSha256": "247abafa1c325db6540871fbe9b6cbae144717747ce7bc02c85db5d76b7f8107",
+      "snapshotSha256": "ce16c7f14c602106ce616cc9784515ed97ecfa5141d2a541132e239948228d22",
+      "new": 73,
+      "changedLines": 34,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 20 ноября 2002 года.*",
+      "issue": 242
+    },
+    {
+      "id": "WN-011",
+      "state": "done",
+      "title": "Змии Севера. Джаланвалосс, Змий Многих Заклинаний",
+      "originalTitle": "Jalanvaloss, “The Wyrm of Many Spells”",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-12-18",
+      "date": "2026-12-27T06:00:34+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021218wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021218wn",
+          "dnd/wn/20021218a",
+          "Wyrms of the North: Jalanvaloss, \"The Wyrm of Many Spells\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "b70a8c002d95db7af6fa801ec334553202c3e728d508c7549b09b22ea3a899a9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://www.seankreynolds.com/"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-jalanvaloss-1.jpg": {
+          "sha": "11743809765c7eff3cbc9212b71db7931c031b7180db0dafe2f74611257353bd",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 243"
+        }
+      },
+      "terms": 366,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-джаланвалосс",
+        "владения-джаланвалосс",
+        "деяния-джаланвалосс",
+        "судьба-джаланвалосс",
+        "магия-джаланвалосс",
+        "россыпь-сумерек",
+        "стальное-жало",
+        "магия-для-борьбы-с-драконами",
+        "связующая-цепь-судьбы",
+        "об-авторах"
+      ],
+      "references": 356,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 12/18/2002 Jalanvaloss, \"The Wyrm of Many Spells\" Dragon Magazine #243 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20021218wn",
+      "printId": "dnd/wn/20021218a",
+      "mdxSha256": "bf2d2775a3f7eeac61214eaccd428a721f06d279fbe52d73765e91a58b707abc",
+      "draftSha256": "190c069abf9f79436004f52f9db9626529f20a90e8e801398310177cece849b6",
+      "snapshotSha256": "639b324257961f1191e6f3fceae0a8e619cb80d84cdf29dd0e5d65b03bfdaacd",
+      "new": 91,
+      "changedLines": 24,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 18 декабря 2002 года.*",
+      "issue": 243
+    },
+    {
+      "id": "WN-012",
+      "state": "done",
+      "title": "Змии Севера. Фелголос, Летучее Несчастье",
+      "originalTitle": "Felgolos, “The Flying Misfortune”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-01-29",
+      "date": "2026-12-27T06:08:00+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030129wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20030129wn",
+          "dnd/wn/20030129a",
+          "Wyrms of the North: Felgolos, \"The Flying Misfortune\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "24fd7ea80aef22303e0e52464968760703e5aaaa092ac2bde9aace84316fd75c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?WTC11964",
+        "http://www.seankreynolds.com"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-felgolos-1.jpg": {
+          "sha": "90569a1cd0d51bc677899e6c8fb7a29f7bf1973fcecd51bc327e3d241b0bb738",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 238"
+        }
+      },
+      "terms": 327,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-фелголоса",
+        "владения-фелголоса",
+        "деяния-фелголоса",
+        "судьба-фелголоса",
+        "магия-фелголоса",
+        "телехват",
+        "телепортация-через-раму",
+        "об-авторах"
+      ],
+      "references": 318,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 01/29/2003 Felgolos, \"The Flying Misfortune\" Dragon Magazine #238 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20030129wn",
+      "printId": "dnd/wn/20030129a",
+      "mdxSha256": "b9af351aad04cc84ecc0dfbb9fda0f2746d6f9a53ceb0a52306399964c2e8cf3",
+      "draftSha256": "f18e1d9c90e7e717cabec7140fe0173b1887f895d1971b8700a7c772ff004632",
+      "snapshotSha256": "8675efe79ff1f7f8cc5081439cacd82440fcd9cefe7d624ef1268f40f3382de4",
+      "new": 62,
+      "changedLines": 31,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 29 января 2003 года.*",
+      "issue": 238
+    },
+    {
+      "id": "WN-013",
+      "state": "done",
+      "title": "Змии Севера. Клаут, Старый Ворчун",
+      "originalTitle": "Klauth, “Old Snarl”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-02-26",
+      "date": "2026-12-27T06:14:01+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030226wn",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20030226wn",
+          "dnd/wn/20030226a",
+          "Wyrms of the North: Klauth, \"Old Snarl\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "c6e7fad6ba330b0a1221e4ae856a009e12b06e761720a55af1d4ae72bed0c277",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-klauth-1.jpg": {
+          "sha": "4796674ad2b39fd64173f15ef18a7050837cc538c78d0f6fe3160ecf927055bc",
+          "width": 186,
+          "height": 233,
+          "alt": "Обложка журнала Dragon № 244"
+        }
+      },
+      "terms": 389,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-клаута",
+        "владения-клаута",
+        "деяния-клаута",
+        "судьба-клаута",
+        "магия-клаута",
+        "триптих-алаунгаэра",
+        "аргано-теллера-thellers-argauneau",
+        "об-авторах"
+      ],
+      "references": 377,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 02/26/2003 Klauth, \"Old Snarl\" Dragon Magazine #244 By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20030226wn",
+      "printId": "dnd/wn/20030226a",
+      "mdxSha256": "d071e4f99b3630cb8b2f6d588fadc09ca5f81ca4e4c9e9137f003265ee133fd5",
+      "draftSha256": "8c3a58acc9612bdd2b12527acf81df8958d5ed7d43c498c2f8d4dda31cbfa2e2",
+      "snapshotSha256": "d6202072ea150b73aaa63b14f8cf0d6ee83bb8d029106d78d6f76a4e13812cf8",
+      "new": 74,
+      "changedLines": 30,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 26 февраля 2003 года.*",
+      "issue": 244
+    },
+    {
+      "id": "WN-014",
+      "state": "done",
+      "title": "Змии Севера. Лхаммарунтос, Когти Побережья",
+      "originalTitle": "Lhammaruntosz, “Claws of the Coast”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-03-26",
+      "date": "2026-12-27T06:22:13+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030326a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030326a",
+          "dnd/wn/20030326a",
+          "Wyrms of the North: Lhammaruntosz, \"Claws of the Coast\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "39d424d4e146bd5597d26048aba34341bb7c559e6eba5b4b29e89e4df5514af8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?TSR11550",
+        "http://archive.wizards.com/catalog/product.asp?TSR11551",
+        "http://archive.wizards.com/catalog/product.asp?TSR11552",
+        "http://archive.wizards.com/catalog/product.asp?wtc11836"
+      ],
+      "count": 4,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-lhammaruntosz-1.jpg": {
+          "sha": "c08c9412868c38eb87d93529a5be394ff3827ab35f3044ad044235a47dc3064c",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 245"
+        }
+      },
+      "terms": 403,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "драконьи-имена",
+        "когти-побережья",
+        "чешуйчатое-око",
+        "как-возвысилась-лхаммарунтос",
+        "логово-лхаммарунтос",
+        "владения-лхаммарунтос",
+        "деяния-лхаммарунтос",
+        "судьба-лхаммарунтос",
+        "магия-лхаммарунтос",
+        "об-авторах"
+      ],
+      "references": 393,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 03/26/2003 Lhammaruntosz, \"Claws of the Coast\" (Dragon Magazine #245) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030326a",
+      "printId": "dnd/wn/20030326a",
+      "mdxSha256": "3fb2d5f8bfb3796ae792f51dcc3883f5b7184ced8ae67ade98f0df17798a89f6",
+      "draftSha256": "cd0f02952a24e9d8588507795c212259510ccb12e3ca979b6b966789c3f4d71c",
+      "snapshotSha256": "eaed0d64a27acc234fba6e4f93d3cf17e7fef7ad8839773692e2c72518a831ad",
+      "new": 99,
+      "changedLines": 30,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 26 марта 2003 года.*",
+      "issue": 245
+    },
+    {
+      "id": "WN-015",
+      "state": "done",
+      "title": "Змии Севера. Малаэрагот, Незримый Дракон",
+      "originalTitle": "Malaeragoth, “The Dragon Unseen”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-04-23",
+      "date": "2026-12-27T06:28:23+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030423a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030423a",
+          "dnd/wn/20030423a",
+          "Wyrms of the North: Malaeragoth, \"The Dragon Unseen\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "7fa1959e87e734f9e74435f9630bfb0bf8eaec99e7ab4b1f0ed1f7ae9e4546ec",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-malaeragoth-1.jpg": {
+          "sha": "f02464e731e9a06443a9716532313adc0c34d1e7003f5e527c503504249826bd",
+          "width": 186,
+          "height": 235,
+          "alt": "Обложка журнала Dragon № 246"
+        }
+      },
+      "terms": 411,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-малаэрагота",
+        "владения-малаэрагота",
+        "деяния-малаэрагота",
+        "судьба-малаэрагота",
+        "магия-малаэрагота",
+        "шар-клыков",
+        "шип-дыхания-breathbarb",
+        "сапфировый-псионический-щит",
+        "об-авторах"
+      ],
+      "references": 401,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North Malaeragoth, \"The Dragon Unseen\" (Dragon Magazine #246) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030423a",
+      "printId": "dnd/wn/20030423a",
+      "mdxSha256": "d4d7d517b9698a1a10ea8a939e5f83ce501529f3ee8ef3df954154f08da8a1d0",
+      "draftSha256": "72d3c92e04b2493964478c2778c327fe453992a7221cd17f90487fd672fdf5cf",
+      "snapshotSha256": "5777aab45dd7b49f3859beb6e181e7a3231afcbe393f049949f74a3723878bf5",
+      "new": 92,
+      "changedLines": 38,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 23 апреля 2003 года.*",
+      "issue": 246
+    },
+    {
+      "id": "WN-016",
+      "state": "done",
+      "title": "Змии Севера. Миирим, Дракон-Страж",
+      "originalTitle": "Miirym, “The Sentinel Wyrm”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-05-21",
+      "date": "2026-12-27T06:37:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030521a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030521a",
+          "dnd/wn/20030521a",
+          "Wyrms of the North: Miirym, \"The Sentinel Wyrm\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "2c2a4918bc1d50e9dc2a7068e3766d058069c4acd6dc1c51f45ee7a4511cef25",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.seankreynolds.com"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-miirym-1.jpg": {
+          "sha": "c916efef493ae6b10d87c294b61184654bf19f42459184a5920082298d665091",
+          "width": 186,
+          "height": 235,
+          "alt": "Обложка журнала Dragon № 247"
+        }
+      },
+      "terms": 462,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-миирим",
+        "владения-миирим",
+        "деяния-миирим",
+        "шаблон-бестелесный-страж",
+        "создание-бестелесного-стража",
+        "судьба-миирим",
+        "магия-миирим",
+        "укус-клинка",
+        "шар-дыхания",
+        "гибельное-дыхание",
+        "об-авторах"
+      ],
+      "references": 451,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 05/21/2003 Miirym, \"The Sentinel Wyrm\" (Dragon Magazine #247) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030521a",
+      "printId": "dnd/wn/20030521a",
+      "mdxSha256": "64847eb5ce7f5e71d47e4a80f77e4bab8bb4157f4837a61db9402d78129d383b",
+      "draftSha256": "f63f521945849411c1fb7f300f2c9d5041630fc2ef0b3acf24e56768839db715",
+      "snapshotSha256": "619a402018abaf6851ffe27306f093c2422f3e0307ba4a3c8f3f98b2ec4b6725",
+      "new": 87,
+      "changedLines": 35,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 21 мая 2003 года.*",
+      "issue": 247
+    },
+    {
+      "id": "WN-017",
+      "state": "done",
+      "title": "Змии Севера. Элденсер, Змий, что таится в клинках",
+      "originalTitle": "Eldenser, “The Worm Who Hides in Blades”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-06-18",
+      "date": "2026-12-27T06:43:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030618a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030618a",
+          "dnd/wn/20030618a",
+          "Wyrms of the North: Eldenser, \"The Worm Who Hides in Blades\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "c775928721e6ee0d9e3f400de039391eced56760f926c637c87e97f49dc212fa",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.seankreynolds.com"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-eldenser-1.jpg": {
+          "sha": "ff1833e0ca10249cbd275c429f64eddb86e3ffff5fd771570323a7b64449bea0",
+          "width": 186,
+          "height": 236,
+          "alt": "Обложка журнала Dragon № 237"
+        }
+      },
+      "terms": 389,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-элденсера",
+        "владения-элденсера",
+        "деяния-элденсера",
+        "судьба-элденсера",
+        "магия-элденсера",
+        "сияющее-и-смертоносное-кольцо",
+        "вселение-в-клинок",
+        "об-авторах"
+      ],
+      "references": 379,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North Eldenser, \"The Worm Who Hides in Blades\" (Dragon Magazine #237) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030618a",
+      "printId": "dnd/wn/20030618a",
+      "mdxSha256": "5c7e9f5bc09a3ad82ec325f845e25faf6b3afb75af4651ee4e43bb7c48d15eee",
+      "draftSha256": "e5dbfefe4754fffbc784149093dfb477cd0516fad4487895a0e120af29774154",
+      "snapshotSha256": "920427fef5b0e1b38b04353a4b65636033660966ae2f61af15efa0589d81be3c",
+      "new": 96,
+      "changedLines": 34,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 18 июня 2003 года.*",
+      "issue": 237
+    },
+    {
+      "id": "WN-018",
+      "state": "done",
+      "title": "Змии Севера. Морногут, Драконица Пустоши",
+      "originalTitle": "Mornauguth, “The Moor Dragon”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-07-16",
+      "date": "2026-12-27T06:53:04+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030716a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030716a",
+          "dnd/wn/20030716a",
+          "Wyrms of the North: Mornauguth, \"The Moor Dragon\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "fdab7c7014951300ebe1079a8cfb8cd1079cf39786123ea3b861567c382da77b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.seankreynolds.com"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-mornauguth-1.jpg": {
+          "sha": "105518aaaf0e969b80c6eb944a9aa44490a196fc3a4f3ac46012036123e191ff",
+          "width": 186,
+          "height": 235,
+          "alt": "Обложка журнала Dragon № 248"
+        }
+      },
+      "terms": 320,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-морногут",
+        "владения-морногут",
+        "деяния-морногут",
+        "судьба-морногут",
+        "магия-морногут",
+        "об-авторах"
+      ],
+      "references": 312,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 07/16/2003 Mornauguth, \"The Moor Dragon\" (Dragon Magazine #248) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030716a",
+      "printId": "dnd/wn/20030716a",
+      "mdxSha256": "41d69ab016da7deb36d2654ac6f12ec1920cafff5bcc32d6c688fa8c13a6841c",
+      "draftSha256": "30a1bebe8e23d95a187fb2fd5ce0dc816e434a31dbda092a1c0618857af3258c",
+      "snapshotSha256": "036ce80b4add55204f9dc3ec0b53fef9e4002caf300c898265b69a3f4cd7e03f",
+      "new": 80,
+      "changedLines": 27,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 16 июля 2003 года.*",
+      "issue": 248
+    },
+    {
+      "id": "WN-019",
+      "state": "done",
+      "title": "Змии Севера. Нурвурим, Тёмная Госпожа",
+      "originalTitle": "Nurvureem, “The Dark Lady”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-07-30",
+      "date": "2026-12-27T06:59:29+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030730a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030730a",
+          "dnd/wn/20030730a",
+          "Wyrms of the North: Nurvureem, \"The Dark Lady\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "c1d0c5b347590eab615eef860986d8549e72612d1dcab1d7c2d388599c7ce12f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?WTC11964",
+        "http://www.seankreynolds.com"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-nurvureem-1.jpg": {
+          "sha": "1d598c7a86c19382db53234188e988d6ad0fae7daa99332221e7739903816be1",
+          "width": 186,
+          "height": 235,
+          "alt": "Обложка журнала Dragon № 249"
+        }
+      },
+      "terms": 376,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-нурвурим",
+        "владения-нурвурим",
+        "деяния-нурвурим",
+        "судьба-нурвурим",
+        "магия-нурвурим",
+        "теневой-сумрак",
+        "тройная-сталь",
+        "об-авторах"
+      ],
+      "references": 367,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 07/30/2003 Nurvureem, \"The Dark Lady\" (Dragon Magazine #249) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030730a",
+      "printId": "dnd/wn/20030730a",
+      "mdxSha256": "4a8626e8c24e90b7feb7fe47c7ae58d454f86e12cc9b9f5c8f206dc472c13948",
+      "draftSha256": "0381b847c3dda07a1d57f4cacc892fbb74bbf0d9ab2b760505c1ba501cb3e1d3",
+      "snapshotSha256": "1d8b392499d039f4df94980b07d75d097a6ca3732288748367280052366486de",
+      "new": 77,
+      "changedLines": 29,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 30 июля 2003 года.*",
+      "issue": 249
+    },
+    {
+      "id": "WN-020",
+      "state": "done",
+      "title": "Змии Севера. Ниммурх, Змий, что наблюдает",
+      "originalTitle": "Nymmurh, “The Wyrm Who Watches”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-08-27",
+      "date": "2026-12-27T07:03:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030827a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030827a",
+          "dnd/wn/20030827a",
+          "Wyrms of the North: Nymmurh, \"The Wyrm Who Watches\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "ba045e487ca2b0f42c10d6a4bea758e4590241f80a9166592376e55245a7136a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.seankreynolds.com"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-nymmurh-1.jpg": {
+          "sha": "c6f304c725a0fd1e117f497ae8e4cf2489ae0fe078243f781c933eb5da6fc879",
+          "width": 186,
+          "height": 235,
+          "alt": "Обложка журнала Dragon № 250"
+        }
+      },
+      "terms": 366,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-ниммурха",
+        "владения-ниммурха",
+        "деяния-ниммурха",
+        "магия-ниммурха",
+        "скачущий-столп-пламени",
+        "судьба-ниммурха",
+        "об-авторах"
+      ],
+      "references": 358,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 08/27/2003 Nymmurh, \"The Wyrm Who Watches\" (Dragon Magazine #250) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030827a",
+      "printId": "dnd/wn/20030827a",
+      "mdxSha256": "9912642e2f96e460764e3c77ed6487dc2afaad2144ecac2bdbae35c459f0daf3",
+      "draftSha256": "0725cad59e06555c6c104b3cd043c43d629a0750a139c3e7a81d461b2dbb9b83",
+      "snapshotSha256": "8b38690c7a7fd6e33c7b8d213ab2d6485f689a2a2330d19b87d93a6ff92fe3f3",
+      "new": 73,
+      "changedLines": 21,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 27 августа 2003 года.*",
+      "issue": 250
+    },
+    {
+      "id": "WN-021",
+      "state": "done",
+      "title": "Змии Севера. Олоторнтор, Змий-Менестрель",
+      "originalTitle": "Olothontor, “The Minstrel Wyrm”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-09-10",
+      "date": "2026-12-27T07:10:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20030910a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20030910a",
+          "dnd/wn/20030910a",
+          "Wyrms of the North: Olothontor, \"The Minstrel Wyrm\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "40a73ed805cfb2eda5a4cd3b2cb5e5b9c419f3b38e0c26dd1f3c0aa47756ce22",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 324,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-олоторнтора",
+        "владения-олоторнтора",
+        "деяния-олоторнтора",
+        "магия-олоторнтора",
+        "галечный-вихрь",
+        "судьба-олоторнтора",
+        "об-авторах"
+      ],
+      "references": 313,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 09/10/2003 Olothontor, \"The Minstrel Wyrm\" (Dragon Magazine #251) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20030910a",
+      "printId": "dnd/wn/20030910a",
+      "mdxSha256": "ae384f14203c89b97b193b8591dad71f36478b32e4b04b2daa5d6a66fd1efecc",
+      "draftSha256": "bff790ed9777ce2cc4dacb490e1334d4ca03907daa14a7b224a3278ade90680c",
+      "snapshotSha256": "c52e0cae0771c2967507c8f4189836b28ea308e3182c785b9381554f590e09c0",
+      "new": 64,
+      "changedLines": 27,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 10 сентября 2003 года.*",
+      "issue": 251
+    },
+    {
+      "id": "WN-022",
+      "state": "done",
+      "title": "Змии Севера. Паларандаск, Незримый Защитник",
+      "originalTitle": "Palarandusk, “The Unseen Protector”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-10-22",
+      "date": "2026-12-27T07:15:33+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031022a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20031022a",
+          "dnd/wn/20031022a",
+          "Wyrms of the North: Palarandusk, \"The Unseen Protector\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "dc45d5fd0dc764ee413979cb98a67ee275cd851ca7d23efb51f4ccb893369c86",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 376,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "солнечный-дракон",
+        "логово-паларандаска",
+        "владения-паларандаска",
+        "деяния-паларандаска",
+        "магия-паларандаска",
+        "удар-хлыста",
+        "судьба-паларандаска",
+        "об-авторах"
+      ],
+      "references": 362,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 10/22/2003 Palarandusk, \"The Unseen Protector\" (Dragon Magazine #252) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20031022a",
+      "printId": "dnd/wn/20031022a",
+      "mdxSha256": "7d788bedf34d2b6b17e8e7b28eeb6ceee309e30bc7d55dbde28ce2f0d8021f49",
+      "draftSha256": "b357146fc513e46ea9fdd42ad428f1585ef6924a1723764eec917c0c96b582ed",
+      "snapshotSha256": "ae8aca1abb2c2dd765e1368a849bd77d9b56eba290afc7f70bcc2ad9222b224e",
+      "new": 74,
+      "changedLines": 29,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 22 октября 2003 года.*",
+      "issue": 252
+    },
+    {
+      "id": "WN-023",
+      "state": "done",
+      "title": "Змии Севера. Раулотим, Безмолвная Тень",
+      "originalTitle": "Raulothim, “The Silent Shadow”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-11-19",
+      "date": "2026-12-27T07:26:41+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031119a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20031119a",
+          "dnd/wn/20031119a",
+          "Wyrms of the North: Raulothim, \"The Silent Shadow\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "79b51f8a58e0518b76bd8c7e36c0be1bead0fdc80613062cadc5739806772edf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 484,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-раулотима",
+        "владения-раулотима",
+        "магия-раулотима",
+        "багор-чистой-силы-forcebarb",
+        "мерцающая-мантия-shimmermantle",
+        "судьба-раулотима",
+        "об-авторах"
+      ],
+      "references": 473,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North Raulothim, \"The Silent Shadow\" (Dragon Magazine #253) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20031119a",
+      "printId": "dnd/wn/20031119a",
+      "mdxSha256": "8f6bb24ed8776ee407d5f0036092089419a55cd5780542005479f2fd45a7acf5",
+      "draftSha256": "eba949cc2593a1a090f169e20812cadb7521e4dccc704c90c32ab92f91ed9537",
+      "snapshotSha256": "a5ed61e6825bed7546f518a89d8b736ac710517cc2495de8b8d95aac890155bb",
+      "new": 121,
+      "changedLines": 34,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 19 ноября 2003 года.*",
+      "issue": 253
+    },
+    {
+      "id": "WN-024",
+      "state": "done",
+      "title": "Змии Севера. Сариндалаглоттор, леди Самоцветный Плащ",
+      "originalTitle": "Saryndalaghlothtor, “Lady Gemcloak”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-12-17",
+      "date": "2026-12-27T07:31:16+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031217a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20031217a",
+          "dnd/wn/20031217a",
+          "Wyrms of the North: Saryndalaghlothtor, \"Lady Gemcloak\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "c133f5087bebbbddaf53205a9e685fe9d6ca2cfa144fe182a4c92deb9afbe19a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 400,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-сариндалаглоттор",
+        "владения-сариндалаглоттор",
+        "занятия-сариндалаглоттор",
+        "магия-сариндалаглоттор",
+        "судьба-сариндалаглоттор",
+        "об-авторах"
+      ],
+      "references": 392,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 12/17/2003 Saryndalaghlothtor, \"Lady Gemcloak\" (Dragon Magazine #254) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20031217a",
+      "printId": "dnd/wn/20031217a",
+      "mdxSha256": "b4c5bb0e17a1a79a8f915202d47c3009516d0ef594591b728e9e6c02bf1adde1",
+      "draftSha256": "75f3e9c6e735885c4dbc53ff96ea4a4f3ae711cbea9f0acd32dcd7016628f287",
+      "snapshotSha256": "360b0ebca80a57d227c35d605466b475381e46aa8f2b406812935f603dc32ba9",
+      "new": 97,
+      "changedLines": 39,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 17 декабря 2003 года.*",
+      "issue": 254
+    },
+    {
+      "id": "WN-025",
+      "state": "done",
+      "title": "Змии Севера. Талагирт, Старый Владыка Памяти",
+      "originalTitle": "Thalagyrt, “Old Lord Memory”",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-12-31",
+      "date": "2026-12-27T07:41:46+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20031231a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20031231a",
+          "dnd/wn/20031231a",
+          "Wyrms of the North: Thalagyrt, \"Old Lord Memory\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "72aacfec5951b2fca6c58904cbf247322ae278015277739c0c936e69ce1c1b8f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 403,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-талагирта",
+        "владения-талагирта",
+        "деяния-талагирта",
+        "магия-талагирта",
+        "самоцветный-огонь",
+        "туманный-коготь",
+        "хаотическое-рассеивание-мурито",
+        "судьба-талагирта",
+        "об-авторах"
+      ],
+      "references": 392,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 12/31/2003 Thalagyrt, \"Old Lord Memory\" (Dragon Magazine #255) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20031231a",
+      "printId": "dnd/wn/20031231a",
+      "mdxSha256": "a55374079b3eb2de03cc81bae9f751d24a7c4fbfb08508199e4c6cd002a33d93",
+      "draftSha256": "ad28151b7e05a22f644d550a0afb284dfe56ea47e87482bc74781821bc09cf82",
+      "snapshotSha256": "87ea0cbeaf83d45ba07cdbb6f80c36608ba93a189b88bf3942460dbee1fba7f8",
+      "new": 79,
+      "changedLines": 38,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 31 декабря 2003 года.*",
+      "issue": 255
+    },
+    {
+      "id": "WN-026",
+      "state": "done",
+      "title": "Змии Севера. Тостин Алаэртмауг, Серебряное Пламя",
+      "originalTitle": "Tostyn Alaerthmaugh, “the Silver Flame”",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-01-28",
+      "date": "2026-12-27T07:47:07+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040128a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20040128a",
+          "dnd/wn/20040128a",
+          "Wyrms of the North: Tostyn Alaerthmaugh, \"the Silver Flame\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "2bb89ac853bb5614150938a4b4d1b8b7f98a616cae495b0af611d530a9be5874",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 356,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-тостина-алаэртмауга",
+        "владения-тостина-алаэртмауга",
+        "деяния-тостина-алаэртмауга",
+        "магия-тостина-алаэртмауга",
+        "заслон-от-взгляда",
+        "судьба-тостина-алаэртмауга",
+        "об-авторах"
+      ],
+      "references": 345,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 01/28/2004 Tostyn Alaerthmaugh, \"the Silver Flame\" (Dragon Magazine #256) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20040128a",
+      "printId": "dnd/wn/20040128a",
+      "mdxSha256": "4e651e0e34df82d7ef298f9053a74d7a2995d247bbda2cf62acb25178c197960",
+      "draftSha256": "8ed05adff1fe01ef8b807207a5a018c445e6793351b968da34c7502e8bad53a1",
+      "snapshotSha256": "a70f23b1f4951d8db338fb02f8de98b11c47b645be76311f10965b39f5413b4c",
+      "new": 66,
+      "changedLines": 22,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 28 января 2004 года.*",
+      "issue": 256
+    },
+    {
+      "id": "WN-027",
+      "state": "done",
+      "title": "Змии Севера. Валамарадейс, Королева Драконов",
+      "originalTitle": "Valamaradace, “the Dragon Queen”",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-02-25",
+      "date": "2026-12-27T07:57:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040225a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20040225a",
+          "dnd/wn/20040225a",
+          "Wyrms of the North: Valamaradace, \"the Dragon Queen\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "1d7a250bfc321b1150ae5bcbeb52d60f5f056505523170c0af100884a7d33278",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 422,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "логово-валамарадейс",
+        "владения-валамарадейс",
+        "деяния-валамарадейс",
+        "магия-валамарадейс",
+        "история",
+        "предлагаемые-способы-уничтожения",
+        "фокусирующий-камень",
+        "высшая-левитация",
+        "судьба-валамарадейс",
+        "об-авторах"
+      ],
+      "references": 411,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 02/25/2004 Valamaradace, \"the Dragon Queen\" (Dragon Magazine #257) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20040225a",
+      "printId": "dnd/wn/20040225a",
+      "mdxSha256": "2ce4263524ef60769ba42527c10290e93f665182322d48ca385a1d96dff99708",
+      "draftSha256": "9de75cf860bc6568d9aea5edc4c1f331b9f26cc5685162d04c62de0129da8290",
+      "snapshotSha256": "e9ac63e66233dc6070c1866ea65cd5578db4e978b9b474a74f4454d25d445bce",
+      "new": 54,
+      "changedLines": 29,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 25 февраля 2004 года.*",
+      "issue": 257
+    },
+    {
+      "id": "WN-028",
+      "state": "done",
+      "title": "Змии Севера. Воарагамантар, Чёрная Смерть",
+      "originalTitle": "Voaraghamanthar, “the Black Death”",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-03-10",
+      "date": "2026-12-27T08:03:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040310a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20040310a",
+          "dnd/wn/20040310a",
+          "Wyrms of the North: Voaraghamanthar, \"the Black Death\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "1ed48267015c58fee3e7a131fb26a354a4408035a34721c504a5c6df6b9e456c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 343,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "болото-мёртвых-людей",
+        "история-болота",
+        "чёрные-братья",
+        "встреча-со-змием-с-болота",
+        "чёрные-когти-вблизи",
+        "об-авторах"
+      ],
+      "references": 335,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 03/10/2004 Voaraghamanthar, \"the Black Death\" (Dragon Magazine #258) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20040310a",
+      "printId": "dnd/wn/20040310a",
+      "mdxSha256": "5362324d704d397eab086ad948b6f0e58d10bebb0e83f193c54712018b2ea2c9",
+      "draftSha256": "9f78afd6d0f9a2acf1b087392dbbf74ee73aa2e941231df9b3e0a84bae4507e2",
+      "snapshotSha256": "c9f7a78378b4452f05800d19ff3f1cf61a290d2331687105c9f8bc4ec6a90f9b",
+      "new": 98,
+      "changedLines": 32,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 10 марта 2004 года.*",
+      "issue": 258
+    },
+    {
+      "id": "WN-029",
+      "state": "done",
+      "title": "Змии Севера. Зундаэразилим, Смеющаяся Драконица",
+      "originalTitle": "Zundaerazylym, the “Laughing Wyrm”",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-04-21",
+      "date": "2026-12-27T08:10:43+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20040421a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20040421a",
+          "dnd/wn/20040421a",
+          "Wyrms of the North: Zundaerazylym, the \"Laughing Wyrm\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "df29f67a03d9d4636cc388243c030d45aadeb74a5478f7ec25ddc091d5bbe270",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=dnd/mm/20040328a",
+        "http://archive.wizards.com/catalog/product.asp?TSR11550",
+        "http://archive.wizards.com/catalog/product.asp?TSR11551",
+        "http://archive.wizards.com/catalog/product.asp?TSR11552",
+        "http://archive.wizards.com/catalog/product.asp?wtc11836"
+      ],
+      "count": 5,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        }
+      },
+      "terms": 405,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "долгосыт",
+        "мягкая-чешуя",
+        "на-защите-цивилизации",
+        "мягкие-когти",
+        "неверские-жетоны",
+        "судьба-зундаэразилим",
+        "об-авторах"
+      ],
+      "references": 397,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\wyrms-of-the-north-by-dragons-ruled-and-divided.mdx"
+      ],
+      "sourceHeading": "Wyrms of the North 04/21/2004 Zundaerazylym, the \"Laughing Wyrm\" (Dragon Magazine #259) By Ed Greenwood with supplementary material provided by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20040421a",
+      "printId": "dnd/wn/20040421a",
+      "mdxSha256": "2d7521c2910d94a142410f2d1753befaf903936e0317f2a583c433028c2ecf35",
+      "draftSha256": "608c5400664a6ea15b83136e8b5f75cf966261fb734bf05dc2d35f4f45dea3ad",
+      "snapshotSha256": "e8020b64b3ce42d98a30b32c16d8fb4c9a89f82bef266923ece936dc010e9ca3",
+      "new": 89,
+      "changedLines": 32,
+      "credits": "*Автор — Эд Гринвуд. Дополнительные материалы — Шон К. Рейнольдс. 21 апреля 2004 года.*",
+      "issue": 259
+    },
+    {
+      "id": "WN-030",
+      "state": "done",
+      "title": "Змии Севера. Как драконы делят земли и правят ими",
+      "originalTitle": "By Dragons Ruled and Divided",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-12-01",
+      "date": "2026-12-27T08:21:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20041201a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/wn/20041201a",
+          "dnd/wn/20041201a",
+          "Wyrms of the North: By Dragons Ruled and Divided"
+        ]
+      ],
+      "local": 1,
+      "checksum": "65dd3d7b81a62b99cf296d17f0714b87168f34e636f138acf21733c82550ad86",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/wyrms-of-the-north-arauthator",
+        "/posts/forgotten-realms/wyrms-of-the-north-arveiaturace",
+        "/posts/forgotten-realms/wyrms-of-the-north-balagos",
+        "/posts/forgotten-realms/wyrms-of-the-north-claugiyliamatar",
+        "/posts/forgotten-realms/wyrms-of-the-north-daurgothoth",
+        "/posts/forgotten-realms/wyrms-of-the-north-deszeldaryndun-silverwing",
+        "/posts/forgotten-realms/wyrms-of-the-north-eldenser",
+        "/posts/forgotten-realms/wyrms-of-the-north-felgolos",
+        "/posts/forgotten-realms/wyrms-of-the-north-galadaeros",
+        "/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr",
+        "/posts/forgotten-realms/wyrms-of-the-north-hoondarrh",
+        "/posts/forgotten-realms/wyrms-of-the-north-iymrith",
+        "/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss",
+        "/posts/forgotten-realms/wyrms-of-the-north-klauth",
+        "/posts/forgotten-realms/wyrms-of-the-north-lhammaruntosz",
+        "/posts/forgotten-realms/wyrms-of-the-north-malaeragoth",
+        "/posts/forgotten-realms/wyrms-of-the-north-miirym",
+        "/posts/forgotten-realms/wyrms-of-the-north-mornauguth",
+        "/posts/forgotten-realms/wyrms-of-the-north-nurvureem",
+        "/posts/forgotten-realms/wyrms-of-the-north-nymmurh",
+        "/posts/forgotten-realms/wyrms-of-the-north-olothontor",
+        "/posts/forgotten-realms/wyrms-of-the-north-palarandusk",
+        "/posts/forgotten-realms/wyrms-of-the-north-raulothim",
+        "/posts/forgotten-realms/wyrms-of-the-north-saryndalaghlothtor",
+        "/posts/forgotten-realms/wyrms-of-the-north-thalagyrt",
+        "/posts/forgotten-realms/wyrms-of-the-north-tostyn-alaerthmaugh",
+        "/posts/forgotten-realms/wyrms-of-the-north-valamaradace",
+        "/posts/forgotten-realms/wyrms-of-the-north-voaraghamanthar",
+        "/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym"
+      ],
+      "outside": [
+        "http://www.seankreynolds.com"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/wyrms-of-the-north-arauthator-1.jpg": {
+          "sha": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+          "width": 88,
+          "height": 76,
+          "alt": "Голова дракона на заставке «Змии Севера»"
+        },
+        "public/images/wyrms-of-the-north-by-dragons-ruled-and-divided-1.jpg": {
+          "sha": "91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943",
+          "width": 256,
+          "height": 360,
+          "alt": "Карта владений драконов северного Побережья Мечей"
+        },
+        "public/images/wyrms-of-the-north-by-dragons-ruled-and-divided-2.jpg": {
+          "sha": "62b4e2a7191c9a888c8f30afceb5d7a853d1d03b04e71a0386ea3e6a5a18ca15",
+          "width": 1724,
+          "height": 2803,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 436,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "араутатор",
+        "арвейатурас",
+        "балагос",
+        "клаугилияматар",
+        "даурготот",
+        "деззелдариндун-сереброкрыл",
+        "элденсер",
+        "фелголос",
+        "галадэрос",
+        "гаулантир",
+        "хундарр",
+        "имрит",
+        "джаланвалосс",
+        "клаут",
+        "лхаммарунтос",
+        "малаэрагот",
+        "миирим",
+        "морногут",
+        "нурвурим",
+        "ниммурх",
+        "олоторнтор",
+        "паларандаск",
+        "раулотим",
+        "сариндалаглоттор",
+        "талагирт",
+        "тостин-алаэртмауг",
+        "валамарадейс",
+        "воарагамантар",
+        "зундаэразилим",
+        "об-авторах"
+      ],
+      "references": 428,
+      "incoming": [],
+      "sourceHeading": "Wyrms of the North 12/01/2004 By Dragons Ruled and Divided The Draconic Domains of the Sword Coast North By Ed Greenwood, updated by Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/wn/20041201a",
+      "printId": "dnd/wn/20041201a",
+      "mdxSha256": "eb402872279768b9ff1dfda4212b293d7a63f9abcefa5c2691ea68d76df71389",
+      "draftSha256": "88211a4cbcb005de339ac5d558b098f905353203bb99f9207a05aa8bdb5ee3ef",
+      "snapshotSha256": "3818a14a4351bedec63a4c8671b2d2a613b386f6cdd27225ab4bfe1696a416f5",
+      "new": 38,
+      "changedLines": 52,
+      "credits": "*Автор — Эд Гринвуд. Материал обновил Шон К. Рейнольдс. 1 декабря 2004 года.*"
+    }
+  ],
+  "pairs": 11992,
+  "uniqueImages": 23,
+  "new": 2619,
+  "changedLines": 945
+}

@@ -1,0 +1,39 @@
+{
+  "id": "WN-011",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021218wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Jalanvaloss Wyrm Many Spells.html",
+      "title": "Wyrms of the North: Jalanvaloss, \"The Wyrm of Many Spells\"",
+      "printId": "dnd/wn/20021218a",
+      "listedId": "fr/fx20021218wn",
+      "encoding": "utf-8",
+      "sha256": "102ab69a1568c3dde43287e09b6bf83b296d38155621a8ae94a385dabd7c148f",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_243_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/11743809765c7eff3cbc9212b71db7931c031b7180db0dafe2f74611257353bd.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101201226id_/http://archive.wizards.com/dnd/images/dragon_243_med.jpg",
+      "sha256": "11743809765c7eff3cbc9212b71db7931c031b7180db0dafe2f74611257353bd",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

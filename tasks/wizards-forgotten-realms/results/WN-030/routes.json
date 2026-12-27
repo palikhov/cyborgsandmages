@@ -1,0 +1,50 @@
+{
+  "id": "WN-030",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/wn/20041201a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/By Dragons Ruled & Divided.html",
+      "title": "Wyrms of the North: By Dragons Ruled and Divided",
+      "printId": "dnd/wn/20041201a",
+      "listedId": "dnd/wn/20041201a",
+      "encoding": "utf-8",
+      "sha256": "3743406bf1f21f498146e9d7a3723059e03d28dba0cd5e2fe65b1f30e6f45e73",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101204301id_/http://archive.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "sha256": "91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943",
+      "width": 256,
+      "height": 360,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "file": "originals/wizards-forgotten-realms/WN/By Dragons Ruled & Divided.jpg",
+      "sourceUrl": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "sha256": "62b4e2a7191c9a888c8f30afceb5d7a853d1d03b04e71a0386ea3e6a5a18ca15",
+      "width": 1724,
+      "height": 2803,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,90 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101204301id_/http://archive.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "sha256": "91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943",
+      "width": 256,
+      "height": 360,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "file": "originals/wizards-forgotten-realms/WN/By Dragons Ruled & Divided.jpg",
+      "sourceUrl": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "sha256": "62b4e2a7191c9a888c8f30afceb5d7a853d1d03b04e71a0386ea3e6a5a18ca15",
+      "width": 1724,
+      "height": 2803,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "width": 88,
+      "height": 76,
+      "match": "public/images/wyrms-of-the-north-arauthator-1.jpg"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\91bf87748c5f0b3d930129f6bc5bec96ee7a4dfd4376f0e2a3e7eb070e96c943.jpg",
+      "width": 256,
+      "height": 360
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\originals\\wizards-forgotten-realms\\WN\\By Dragons Ruled & Divided.jpg",
+      "width": 1724,
+      "height": 2803
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "path": "public/images/wyrms-of-the-north-arauthator-1.jpg",
+      "url": "/images/wyrms-of-the-north-arauthator-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 88,
+      "height": 76
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/Wyrms_North_territories_med.jpg",
+      "path": "public/images/wyrms-of-the-north-by-dragons-ruled-and-divided-1.jpg",
+      "url": "/images/wyrms-of-the-north-by-dragons-ruled-and-divided-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 256,
+      "height": 360
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/Wyrms_North_territories.jpg",
+      "path": "public/images/wyrms-of-the-north-by-dragons-ruled-and-divided-2.jpg",
+      "url": "/images/wyrms-of-the-north-by-dragons-ruled-and-divided-2.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 1724,
+      "height": 2803
+    }
+  ]
+}

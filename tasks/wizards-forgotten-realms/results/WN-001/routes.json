@@ -1,0 +1,39 @@
+{
+  "id": "WN-001",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011121wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Arauthator Old White Death.html",
+      "title": "Wyrms of the North: Arauthator, \"Old White Death\"",
+      "printId": "dnd/wn/20011121a",
+      "listedId": "fr/fx20011121wn",
+      "encoding": "utf-8",
+      "sha256": "34c0ee5fabe1a6463893522a6877ffb048058b23c00956ab55efcd3dbca974e4",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_230_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205556id_/http://archive.wizards.com/dnd/images/dragon_230_med.jpg",
+      "sha256": "b5e47fcb8d554826e0efa0302b72ffc908bbae557e707b6cb5af1fac59df58cc",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

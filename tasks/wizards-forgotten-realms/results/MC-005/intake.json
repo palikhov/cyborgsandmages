@@ -1,0 +1,1595 @@
+{
+  "id": "MC-005",
+  "slug": "mintipers-chapbook-part-5-myth-glaurach",
+  "hashes": {
+    "draft": "840b622524dc387ca696d47fb480bccba9f96922de97bf0681a21275e3477916",
+    "snapshot": "5f7c6d2353c35d11764f8196b0bf0ea66620fb6f4ebee4bc8aa011dfeabeae87",
+    "glossary": "7b2c998f89ccdafb405b189ee1caffb31e73912ba54d335ec5631ba40bae84fe"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Mintiper's Chapbook - Part 5: Myth Glaurach",
+      "proposed": "Записки Минтипера. Часть 5. Миф Глаурах",
+      "current": [
+        "Записки Минтипера. Часть 5. Миф Глаурах"
+      ]
+    },
+    {
+      "name": "Part 5: Myth Glaurach",
+      "proposed": "Часть 5. Миф Глаурах",
+      "current": [
+        "Часть 5. Миф Глаурах"
+      ]
+    },
+    {
+      "name": "Myth Glaurach",
+      "proposed": "Миф Глаурах",
+      "current": [
+        "Миф Глаурах"
+      ]
+    },
+    {
+      "name": "CHORUS",
+      "proposed": "ПРИПЕВ",
+      "current": [
+        "ПРИПЕВ"
+      ]
+    },
+    {
+      "name": "The Horde’s Wake",
+      "proposed": "«След орды»",
+      "current": [
+        "«След орды»"
+      ]
+    },
+    {
+      "name": "Year of the Arch",
+      "proposed": "Год Арки",
+      "current": [
+        "Год Арки"
+      ]
+    },
+    {
+      "name": "Eaerlanni spellsinger",
+      "proposed": "певец заклинаний из Иэрланна",
+      "current": [
+        "певец заклинаний из Иэрланна"
+      ]
+    },
+    {
+      "name": "spellsinger",
+      "proposed": "певец заклинаний",
+      "current": [
+        "певец заклинаний"
+      ]
+    },
+    {
+      "name": "Year of the Broken Branch",
+      "proposed": "Год Сломанной Ветви",
+      "current": [
+        "Год Сломанной Ветви"
+      ]
+    },
+    {
+      "name": "wizardly mythal",
+      "proposed": "мифал волшебников",
+      "current": [
+        "мифал волшебников"
+      ]
+    },
+    {
+      "name": "Year of the Turning Leaf",
+      "proposed": "Год Пёстрого Листа",
+      "current": [
+        "Год Пёстрого Листа"
+      ]
+    },
+    {
+      "name": "Glaurachyndaar",
+      "proposed": "Глаурахиндаар",
+      "current": [
+        "Глаурахиндаар"
+      ]
+    },
+    {
+      "name": "the City of Scrolls",
+      "proposed": "Город Свитков",
+      "current": [
+        "Город Свитков"
+      ]
+    },
+    {
+      "name": "Mythanthar’s create mythal",
+      "proposed": "создание мифала Мифантара",
+      "current": [
+        "создание мифала Мифантара"
+      ]
+    },
+    {
+      "name": "Mythanthar",
+      "proposed": "Мифантар",
+      "current": [
+        "Мифантар"
+      ]
+    },
+    {
+      "name": "Tisharu Craulnober",
+      "proposed": "Тишару Кролнобер",
+      "current": [
+        "Тишару Кролнобер"
+      ]
+    },
+    {
+      "name": "Tisharu",
+      "proposed": "Тишару",
+      "current": [
+        "Тишару"
+      ]
+    },
+    {
+      "name": "Craulnober",
+      "proposed": "Кролнобер",
+      "current": [
+        "Кролнобер"
+      ]
+    },
+    {
+      "name": "Tellshyll the Aged",
+      "proposed": "Телшилл Старый",
+      "current": [
+        "Телшилл Старый"
+      ]
+    },
+    {
+      "name": "Tellshyll",
+      "proposed": "Телшилл",
+      "current": [
+        "Телшилл"
+      ]
+    },
+    {
+      "name": "the Aged",
+      "proposed": "Старый",
+      "current": [
+        "Старый"
+      ]
+    },
+    {
+      "name": "Nethertusk Horde",
+      "proposed": "орда Нетерского Клыка",
+      "current": [
+        "орда Нетерского Клыка"
+      ]
+    },
+    {
+      "name": "Nethertusk",
+      "proposed": "Нетерский Клык",
+      "current": [
+        "Нетерский Клык"
+      ]
+    },
+    {
+      "name": "Bloodfang Horde",
+      "proposed": "орда Кровавого Клыка",
+      "current": [
+        "орда Кровавого Клыка"
+      ]
+    },
+    {
+      "name": "Bloodfang",
+      "proposed": "Кровавый Клык",
+      "current": [
+        "Кровавый Клык"
+      ]
+    },
+    {
+      "name": "King Malraug of the Nether Peaks",
+      "proposed": "король Нетерских пиков Малрауг",
+      "current": [
+        "король Нетерских пиков Малрауг"
+      ]
+    },
+    {
+      "name": "Malraug",
+      "proposed": "Малрауг",
+      "current": [
+        "Малрауг"
+      ]
+    },
+    {
+      "name": "Nether Peaks",
+      "proposed": "Нетерские пики",
+      "current": [
+        "Нетерские пики"
+      ]
+    },
+    {
+      "name": "Life with Tusks",
+      "proposed": "«Жизнь с клыками»",
+      "current": [
+        "«Жизнь с клыками»"
+      ]
+    },
+    {
+      "name": "the Herald’s Holdfast",
+      "proposed": "Твердыня Герольдов",
+      "current": [
+        "Твердыня Герольдов"
+      ]
+    },
+    {
+      "name": "rite of passage",
+      "proposed": "обряд посвящения",
+      "current": [
+        "Обряд посвящения",
+        "обряд посвящения"
+      ]
+    },
+    {
+      "name": "one-eyed god of the orcs",
+      "proposed": "одноглазый бог орков",
+      "current": [
+        "одноглазый бог орков"
+      ]
+    },
+    {
+      "name": "sanctuary",
+      "proposed": "убежище",
+      "current": [
+        "убежище",
+        "святилище"
+      ]
+    },
+    {
+      "name": "Journal of Ilygaard Stormhawk",
+      "proposed": "«Дневник Ильгаарда Штормового Ястреба»",
+      "current": [
+        "«Дневник Ильгаарда Штормового Ястреба»"
+      ]
+    },
+    {
+      "name": "Mintiper’s Chapbook #4: Crypt of the Black Hand",
+      "proposed": "«Записки Минтипера», часть 4, «Склеп Чёрной Длани»",
+      "current": [
+        "«Записки Минтипера. Часть 4. Склеп Чёрной Длани»"
+      ]
+    },
+    {
+      "name": "Imperial Mount of Shoonach",
+      "proposed": "Императорская гора Шуунаха",
+      "current": [
+        "Императорская гора Шуунаха"
+      ]
+    },
+    {
+      "name": "Imperial Mount",
+      "proposed": "Императорская гора",
+      "current": [
+        "Императорская гора"
+      ]
+    },
+    {
+      "name": "Year of the Black Flame",
+      "proposed": "Год Чёрного Пламени",
+      "current": [
+        "Год Чёрного Пламени"
+      ]
+    },
+    {
+      "name": "Year of Soaring Stars",
+      "proposed": "Год Парящих Звёзд",
+      "current": [
+        "Год Парящих Звёзд"
+      ]
+    },
+    {
+      "name": "Delimbiyra’s Shining Bow",
+      "proposed": "Сияющий лук Делимбийры",
+      "current": [
+        "Сияющий лук Делимбийры"
+      ]
+    },
+    {
+      "name": "Delimbiyra",
+      "proposed": "Делимбийра",
+      "current": [
+        "Делимбийра"
+      ]
+    },
+    {
+      "name": "Dragontear Crown of Sharrven",
+      "proposed": "корона Драконьей Слезы из Шаррвена",
+      "current": [
+        "корона Драконьей Слезы из Шаррвена"
+      ]
+    },
+    {
+      "name": "Dragontear",
+      "proposed": "Драконья Слеза",
+      "current": [
+        "Драконья Слеза"
+      ]
+    },
+    {
+      "name": "Shattered Staff of Starsongs",
+      "proposed": "Разбитый посох Звёздных песен",
+      "current": [
+        "Разбитый посох Звёздных песен"
+      ]
+    },
+    {
+      "name": "Starsongs",
+      "proposed": "Звёздные песни",
+      "current": [
+        "Звёздные песни"
+      ]
+    },
+    {
+      "name": "River Aulantrar",
+      "proposed": "река Аулантрар",
+      "current": [
+        "река Аулантрар"
+      ]
+    },
+    {
+      "name": "River Starsilver",
+      "proposed": "река Звёздное Серебро",
+      "current": [
+        "река Звёздное Серебро"
+      ]
+    },
+    {
+      "name": "Starsilver",
+      "proposed": "Звёздное Серебро",
+      "current": [
+        "Звёздное Серебро"
+      ]
+    },
+    {
+      "name": "ruling council of Ascalhorn",
+      "proposed": "правящий совет Аскалхорна",
+      "current": [
+        "правящий совет Аскалхорна"
+      ]
+    },
+    {
+      "name": "arcanists",
+      "proposed": "арканисты",
+      "current": [
+        "арканисты"
+      ]
+    },
+    {
+      "name": "create mythal",
+      "proposed": "создание мифала",
+      "current": [
+        "создание мифала"
+      ]
+    },
+    {
+      "name": "Mythanthar’s Folio",
+      "proposed": "Листы Мифантара",
+      "current": [
+        "Листы Мифантара"
+      ]
+    },
+    {
+      "name": "the Srinshee",
+      "proposed": "Сринши",
+      "current": [
+        "Сринши"
+      ]
+    },
+    {
+      "name": "The Srinshee’s Specular",
+      "proposed": "Зерцало Сринши",
+      "current": [
+        "Зерцало Сринши"
+      ]
+    },
+    {
+      "name": "Year of Stern Judgment",
+      "proposed": "Год Сурового Суда",
+      "current": [
+        "Год Сурового Суда"
+      ]
+    },
+    {
+      "name": "Elminster Aumar",
+      "proposed": "Эльминстер Аумар",
+      "current": [
+        "Эльминстер Аумар"
+      ]
+    },
+    {
+      "name": "Aumar",
+      "proposed": "Аумар",
+      "current": [
+        "Аумар"
+      ]
+    },
+    {
+      "name": "Sage of Shadowdale",
+      "proposed": "Мудрец Тенистой Долины",
+      "current": [
+        "Мудрец Тенистой Долины"
+      ]
+    },
+    {
+      "name": "the Nameless Chosen",
+      "proposed": "Безымянный Избранный",
+      "current": [
+        "Безымянный Избранный"
+      ]
+    },
+    {
+      "name": "Khelben \"Blackstaff\" Arunsun the Elder",
+      "proposed": "Келбен «Чёрный Посох» Арунсун Старший",
+      "current": [
+        "Келбен «Чёрный Посох» Арунсун Старший"
+      ]
+    },
+    {
+      "name": "the Elder",
+      "proposed": "Старший",
+      "current": [
+        "Старший"
+      ]
+    },
+    {
+      "name": "moon elf",
+      "proposed": "лунный эльф",
+      "current": [
+        "лунный эльф"
+      ]
+    },
+    {
+      "name": "House Craulnober",
+      "proposed": "дом Кролнобер",
+      "current": [
+        "дом Кролнобер"
+      ]
+    },
+    {
+      "name": "Elanjar Craulnober",
+      "proposed": "Эланжар Кролнобер",
+      "current": [
+        "Эланжар Кролнобер"
+      ]
+    },
+    {
+      "name": "Elanjar",
+      "proposed": "Эланжар",
+      "current": [
+        "Эланжар"
+      ]
+    },
+    {
+      "name": "Elaith Craulnober",
+      "proposed": "Элайт Кролнобер",
+      "current": [
+        "Элайт Кролнобер"
+      ]
+    },
+    {
+      "name": "Craulibram",
+      "proposed": "Кролибрам",
+      "current": [
+        "Кролибрам"
+      ]
+    },
+    {
+      "name": "Lady Tisharu",
+      "proposed": "леди Тишару",
+      "current": [
+        "леди Тишару"
+      ]
+    },
+    {
+      "name": "Qysar Shoon IV",
+      "proposed": "кайсар Шун IV",
+      "current": [
+        "кайсар Шун IV"
+      ]
+    },
+    {
+      "name": "Qysar",
+      "proposed": "кайсар",
+      "current": [
+        "кайсар"
+      ]
+    },
+    {
+      "name": "Shoon IV",
+      "proposed": "Шун IV",
+      "current": [
+        "Шун IV"
+      ]
+    },
+    {
+      "name": "Year of Black Flame",
+      "proposed": "Год Чёрного Пламени",
+      "current": [
+        "Год Чёрного Пламени"
+      ]
+    },
+    {
+      "name": "Necroqysarus",
+      "proposed": "Некрокайсарус",
+      "current": [
+        "Некрокайсарус"
+      ]
+    },
+    {
+      "name": "primary caster",
+      "proposed": "главный заклинатель",
+      "current": [
+        "главный заклинатель"
+      ]
+    },
+    {
+      "name": "secondary casters",
+      "proposed": "заклинатели второй группы",
+      "current": [
+        "заклинатели второй группы"
+      ]
+    },
+    {
+      "name": "tertiary casters",
+      "proposed": "заклинатели третьей группы",
+      "current": [
+        "заклинатели третьей группы"
+      ]
+    },
+    {
+      "name": "Necroqysar",
+      "proposed": "Некрокайсар",
+      "current": [
+        "Некрокайсар"
+      ]
+    },
+    {
+      "name": "major powers",
+      "proposed": "главные свойства",
+      "current": [
+        "главные свойства"
+      ]
+    },
+    {
+      "name": "minor powers",
+      "proposed": "малые свойства",
+      "current": [
+        "малые свойства"
+      ]
+    },
+    {
+      "name": "central caster",
+      "proposed": "центральная заклинательница",
+      "current": [
+        "центральная заклинательница"
+      ]
+    },
+    {
+      "name": "Aelynthi of the Eagles",
+      "proposed": "Аэлинти Орлиная",
+      "current": [
+        "Аэлинти Орлиная"
+      ]
+    },
+    {
+      "name": "Aelynthi",
+      "proposed": "Аэлинти",
+      "current": [
+        "Аэлинти"
+      ]
+    },
+    {
+      "name": "of the Eagles",
+      "proposed": "Орлиная",
+      "current": [
+        "Орлиная"
+      ]
+    },
+    {
+      "name": "House Alenuath",
+      "proposed": "дом Аленуат",
+      "current": [
+        "дом Аленуат"
+      ]
+    },
+    {
+      "name": "Alenuath",
+      "proposed": "Аленуат",
+      "current": [
+        "Аленуат"
+      ]
+    },
+    {
+      "name": "Isinghar \"Feyrune\" Ironstar",
+      "proposed": "Исингар «Руна Фей» Железная Звезда",
+      "current": [
+        "Исингар «Руна Фей» Железная Звезда"
+      ]
+    },
+    {
+      "name": "Isinghar",
+      "proposed": "Исингар",
+      "current": [
+        "Исингар"
+      ]
+    },
+    {
+      "name": "Feyrune",
+      "proposed": "Руна Фей",
+      "current": [
+        "Руна Фей"
+      ]
+    },
+    {
+      "name": "Ironstar",
+      "proposed": "Железная Звезда",
+      "current": [
+        "Железная Звезда"
+      ]
+    },
+    {
+      "name": "dwelf",
+      "proposed": "двэльф",
+      "current": [
+        "двэльф"
+      ]
+    },
+    {
+      "name": "runecarver",
+      "proposed": "резчик рун",
+      "current": [
+        "резчик рун"
+      ]
+    },
+    {
+      "name": "Tsaer \"the Horned\" Nyamtharsar",
+      "proposed": "Цаэр «Рогатый» Ниамтарсар",
+      "current": [
+        "Цаэр «Рогатый» Ниамтарсар"
+      ]
+    },
+    {
+      "name": "Tsaer",
+      "proposed": "Цаэр",
+      "current": [
+        "Цаэр"
+      ]
+    },
+    {
+      "name": "the Horned",
+      "proposed": "Рогатый",
+      "current": [
+        "Рогатый"
+      ]
+    },
+    {
+      "name": "Nyamtharsar",
+      "proposed": "Ниамтарсар",
+      "current": [
+        "Ниамтарсар"
+      ]
+    },
+    {
+      "name": "House Nyamtharsar",
+      "proposed": "дом Ниамтарсар",
+      "current": [
+        "дом Ниамтарсар"
+      ]
+    },
+    {
+      "name": "Caerthynna of the Swirling Stones",
+      "proposed": "Каэртинна Вихрящихся Камней",
+      "current": [
+        "Каэртинна Вихрящихся Камней"
+      ]
+    },
+    {
+      "name": "Caerthynna",
+      "proposed": "Каэртинна",
+      "current": [
+        "Каэртинна"
+      ]
+    },
+    {
+      "name": "of the Swirling Stones",
+      "proposed": "Вихрящихся Камней",
+      "current": [
+        "Вихрящихся Камней"
+      ]
+    },
+    {
+      "name": "Durngrym",
+      "proposed": "Дурнгрим",
+      "current": [
+        "Дурнгрим"
+      ]
+    },
+    {
+      "name": "incantatar",
+      "proposed": "инкантатар",
+      "current": [
+        "инкантатар"
+      ]
+    },
+    {
+      "name": "Jaluster of Ascalhorn",
+      "proposed": "Джаластер из Аскалхорна",
+      "current": [
+        "Джаластер из Аскалхорна"
+      ]
+    },
+    {
+      "name": "Nyaalsir the Stareye",
+      "proposed": "Ниаалсир Звёздное Око",
+      "current": [
+        "Ниаалсир Звёздное Око"
+      ]
+    },
+    {
+      "name": "Nyaalsir",
+      "proposed": "Ниаалсир",
+      "current": [
+        "Ниаалсир"
+      ]
+    },
+    {
+      "name": "the Stareye",
+      "proposed": "Звёздное Око",
+      "current": [
+        "Звёздное Око"
+      ]
+    },
+    {
+      "name": "Symrustar Auglamyr",
+      "proposed": "Симрустар Огламир",
+      "current": [
+        "Симрустар Огламир"
+      ]
+    },
+    {
+      "name": "Symrustar",
+      "proposed": "Симрустар",
+      "current": [
+        "Симрустар"
+      ]
+    },
+    {
+      "name": "Auglamyr",
+      "proposed": "Огламир",
+      "current": [
+        "Огламир"
+      ]
+    },
+    {
+      "name": "Cormanthan",
+      "proposed": "из Кормантира",
+      "current": [
+        "из Кормантира"
+      ]
+    },
+    {
+      "name": "gold elf",
+      "proposed": "золотой эльф",
+      "current": [
+        "золотой эльф"
+      ]
+    },
+    {
+      "name": "Myth Ascal",
+      "proposed": "Миф Аскал",
+      "current": [
+        "Миф Аскал"
+      ]
+    },
+    {
+      "name": "Year of the Fell Firebreak",
+      "proposed": "Год Грозного Огневого Разрыва",
+      "current": [
+        "Год Грозного Огневого Разрыва"
+      ]
+    },
+    {
+      "name": "near-mythal",
+      "proposed": "подобие мифала",
+      "current": [
+        "подобие мифала"
+      ]
+    },
+    {
+      "name": "greater demons",
+      "proposed": "старшие демоны",
+      "current": [
+        "старшие демоны"
+      ]
+    },
+    {
+      "name": "true demons",
+      "proposed": "истинные демоны",
+      "current": [
+        "истинные демоны"
+      ]
+    },
+    {
+      "name": "Myth Lurue",
+      "proposed": "Миф Луруэ",
+      "current": [
+        "Миф Луруэ"
+      ]
+    },
+    {
+      "name": "Lurue",
+      "proposed": "Луруэ",
+      "current": [
+        "Луруэ"
+      ]
+    },
+    {
+      "name": "alu-demon",
+      "proposed": "алу-демон",
+      "current": [
+        "алу-демон"
+      ]
+    },
+    {
+      "name": "magical barrier",
+      "proposed": "магическая преграда",
+      "current": [
+        "магическая преграда"
+      ]
+    },
+    {
+      "name": "Animal",
+      "proposed": "животный",
+      "current": [
+        "животное",
+        "Животные",
+        "животный"
+      ]
+    },
+    {
+      "name": "Semi",
+      "proposed": "зачаточный",
+      "current": [
+        "зачаточный"
+      ]
+    },
+    {
+      "name": "mantle",
+      "proposed": "мантия",
+      "current": [
+        "мантия"
+      ]
+    },
+    {
+      "name": "innate spell-like abilities",
+      "proposed": "врождённые способности, подобные заклинаниям",
+      "current": [
+        "врождённые способности, подобные заклинаниям"
+      ]
+    },
+    {
+      "name": "the reverie",
+      "proposed": "грёзы",
+      "current": [
+        "грёзы"
+      ]
+    },
+    {
+      "name": "Complete Book of Elves",
+      "proposed": "Complete Book of Elves",
+      "current": [
+        "Complete Book of Elves"
+      ]
+    },
+    {
+      "name": "Teu’Tel’Quessir",
+      "proposed": "теу’тель’квессир",
+      "current": [
+        "теу’тель’квессир"
+      ]
+    },
+    {
+      "name": "ravenar",
+      "proposed": "равенар",
+      "current": [
+        "равенар"
+      ]
+    },
+    {
+      "name": "tourmaline",
+      "proposed": "турмалин",
+      "current": [
+        "турмалин"
+      ]
+    },
+    {
+      "name": "6d6",
+      "proposed": "6к6",
+      "current": [
+        "6к6"
+      ]
+    },
+    {
+      "name": "gem of insight",
+      "proposed": "самоцвет прозрения",
+      "current": [
+        "самоцвет прозрения"
+      ]
+    },
+    {
+      "name": "jewel of flawlessness",
+      "proposed": "самоцвет безупречности",
+      "current": [
+        "самоцвет безупречности"
+      ]
+    },
+    {
+      "name": "helm of brilliance",
+      "proposed": "шлем сияния",
+      "current": [
+        "шлем сияния"
+      ]
+    },
+    {
+      "name": "metamagical boost",
+      "proposed": "метамагическое усиление",
+      "current": [
+        "метамагическое усиление"
+      ]
+    },
+    {
+      "name": "innate ability",
+      "proposed": "врождённая способность",
+      "current": [
+        "врождённая способность"
+      ]
+    },
+    {
+      "name": "spell-like effect",
+      "proposed": "эффект, подобный заклинанию",
+      "current": [
+        "эффект, подобный заклинанию"
+      ]
+    },
+    {
+      "name": "augmentation II",
+      "proposed": "усиление II",
+      "current": [
+        "усиление II"
+      ]
+    },
+    {
+      "name": "dilation II",
+      "proposed": "расширение II",
+      "current": [
+        "расширение II"
+      ]
+    },
+    {
+      "name": "extension III",
+      "proposed": "продление III",
+      "current": [
+        "продление III"
+      ]
+    },
+    {
+      "name": "far reaching III",
+      "proposed": "увеличение дальности III",
+      "current": [
+        "увеличение дальности III"
+      ]
+    },
+    {
+      "name": "wand of fire",
+      "proposed": "огненная палочка",
+      "current": [
+        "огненная палочка"
+      ]
+    },
+    {
+      "name": "metamagic spells",
+      "proposed": "заклинания метамагии",
+      "current": [
+        "заклинания метамагии"
+      ]
+    },
+    {
+      "name": "elven cats",
+      "proposed": "эльфийские кошки",
+      "current": [
+        "эльфийские кошки"
+      ]
+    },
+    {
+      "name": "crypt cat",
+      "proposed": "склепная кошка",
+      "current": [
+        "склепная кошка"
+      ]
+    },
+    {
+      "name": "Monstrous Compendium Annual: Volume 2",
+      "proposed": "Monstrous Compendium Annual: Volume 2",
+      "current": [
+        "Monstrous Compendium Annual: Volume 2"
+      ]
+    },
+    {
+      "name": "confuse languages",
+      "proposed": "смешение языков",
+      "current": [
+        "смешение языков"
+      ]
+    },
+    {
+      "name": "Daern’s instant fortress",
+      "proposed": "мгновенная крепость Даэрна",
+      "current": [
+        "мгновенная крепость Даэрна"
+      ]
+    },
+    {
+      "name": "Daern",
+      "proposed": "Даэрн",
+      "current": [
+        "Даэрн"
+      ]
+    },
+    {
+      "name": "3d10",
+      "proposed": "3к10",
+      "current": [
+        "3к10"
+      ]
+    },
+    {
+      "name": "spellsongs",
+      "proposed": "песни-заклинания",
+      "current": [
+        "песни-заклинания"
+      ]
+    },
+    {
+      "name": "cloak of protection",
+      "proposed": "плащ защиты",
+      "current": [
+        "плащ защиты"
+      ]
+    },
+    {
+      "name": "bracers of defense",
+      "proposed": "наручи защиты",
+      "current": [
+        "наручи защиты"
+      ]
+    },
+    {
+      "name": "force",
+      "proposed": "чистая сила",
+      "current": [
+        "чистая сила"
+      ]
+    },
+    {
+      "name": "Mordenkainen’s sword",
+      "proposed": "меч Морденкайнена",
+      "current": [
+        "меч Морденкайнена"
+      ]
+    },
+    {
+      "name": "school of force",
+      "proposed": "школа чистой силы",
+      "current": [
+        "школа чистой силы"
+      ]
+    },
+    {
+      "name": "level",
+      "proposed": "уровень",
+      "current": [
+        "уровень",
+        "ярус"
+      ]
+    },
+    {
+      "name": "Player’s Option: Spells & Magic",
+      "proposed": "Player’s Option: Spells & Magic",
+      "current": [
+        "Player’s Option: Spells & Magic"
+      ]
+    },
+    {
+      "name": "Player’s Option",
+      "proposed": "Player’s Option",
+      "current": [
+        "Player’s Option"
+      ]
+    },
+    {
+      "name": "Spells & Magic",
+      "proposed": "Spells & Magic",
+      "current": [
+        "Spells & Magic"
+      ]
+    },
+    {
+      "name": "armor",
+      "proposed": "доспех",
+      "current": [
+        "доспех"
+      ]
+    },
+    {
+      "name": "gauntlet",
+      "proposed": "латная рукавица",
+      "current": [
+        "латная рукавица",
+        "Рукавица"
+      ]
+    },
+    {
+      "name": "battering ram",
+      "proposed": "таран",
+      "current": [
+        "таран"
+      ]
+    },
+    {
+      "name": "Belsham’s mace",
+      "proposed": "булава Белшама",
+      "current": [
+        "булава Белшама"
+      ]
+    },
+    {
+      "name": "Belsham",
+      "proposed": "Белшам",
+      "current": [
+        "Белшам"
+      ]
+    },
+    {
+      "name": "decastave",
+      "proposed": "декапосох",
+      "current": [
+        "декапосох"
+      ]
+    },
+    {
+      "name": "flying fist",
+      "proposed": "летающий кулак",
+      "current": [
+        "летающий кулак"
+      ]
+    },
+    {
+      "name": "forcewave",
+      "proposed": "волна чистой силы",
+      "current": [
+        "волна чистой силы"
+      ]
+    },
+    {
+      "name": "lance of disruption",
+      "proposed": "копьё разрушения",
+      "current": [
+        "копьё разрушения"
+      ]
+    },
+    {
+      "name": "Quimby’s enchanting gourmet",
+      "proposed": "чарующий гурман Квимби",
+      "current": [
+        "чарующий гурман Квимби"
+      ]
+    },
+    {
+      "name": "Quimby",
+      "proposed": "Квимби",
+      "current": [
+        "Квимби"
+      ]
+    },
+    {
+      "name": "skyhook",
+      "proposed": "небесный крюк",
+      "current": [
+        "небесный крюк"
+      ]
+    },
+    {
+      "name": "whirling blade",
+      "proposed": "вращающийся клинок",
+      "current": [
+        "вращающийся клинок"
+      ]
+    },
+    {
+      "name": "invisible mail",
+      "proposed": "невидимая кольчуга",
+      "current": [
+        "невидимая кольчуга"
+      ]
+    },
+    {
+      "name": "manyjaws",
+      "proposed": "множество челюстей",
+      "current": [
+        "множество челюстей"
+      ]
+    },
+    {
+      "name": "Caligarde’s claw",
+      "proposed": "коготь Калигарда",
+      "current": [
+        "коготь Калигарда"
+      ]
+    },
+    {
+      "name": "Caligarde",
+      "proposed": "Калигард",
+      "current": [
+        "Калигард"
+      ]
+    },
+    {
+      "name": "elude blow",
+      "proposed": "уклонение от удара",
+      "current": [
+        "уклонение от удара"
+      ]
+    },
+    {
+      "name": "Geirdorn’s grappling grasp",
+      "proposed": "цепкая хватка Гейрдорна",
+      "current": [
+        "цепкая хватка Гейрдорна"
+      ]
+    },
+    {
+      "name": "Geirdorn",
+      "proposed": "Гейрдорн",
+      "current": [
+        "Гейрдорн"
+      ]
+    },
+    {
+      "name": "Othnal’s spectral dagger",
+      "proposed": "призрачный кинжал Отнала",
+      "current": [
+        "призрачный кинжал Отнала"
+      ]
+    },
+    {
+      "name": "Othnal",
+      "proposed": "Отнал",
+      "current": [
+        "Отнал"
+      ]
+    },
+    {
+      "name": "whisper blade",
+      "proposed": "шепчущий клинок",
+      "current": [
+        "шепчущий клинок"
+      ]
+    },
+    {
+      "name": "sighing chain",
+      "proposed": "вздыхающая цепь",
+      "current": [
+        "вздыхающая цепь"
+      ]
+    },
+    {
+      "name": "suspension",
+      "proposed": "подвешивание",
+      "current": [
+        "подвешивание"
+      ]
+    },
+    {
+      "name": "Thultaun’s thrust",
+      "proposed": "толчок Тултона",
+      "current": [
+        "толчок Тултона"
+      ]
+    },
+    {
+      "name": "Thultaun",
+      "proposed": "Тултон",
+      "current": [
+        "Тултон"
+      ]
+    },
+    {
+      "name": "gauntlet of teeth",
+      "proposed": "рукавица зубов",
+      "current": [
+        "рукавица зубов"
+      ]
+    },
+    {
+      "name": "Otiluke’s telekinetic sphere",
+      "proposed": "телекинетическая сфера Отилюка",
+      "current": [
+        "телекинетическая сфера Отилюка"
+      ]
+    },
+    {
+      "name": "spell engine",
+      "proposed": "двигатель заклинаний",
+      "current": [
+        "двигатель заклинаний"
+      ]
+    },
+    {
+      "name": "Wizard’s Spell Compendium: Volume Four",
+      "proposed": "Wizard’s Spell Compendium: Volume Four",
+      "current": [
+        "Wizard’s Spell Compendium: Volume Four"
+      ]
+    },
+    {
+      "name": "Wizard’s Spell Compendium",
+      "proposed": "Wizard’s Spell Compendium",
+      "current": [
+        "Wizard’s Spell Compendium"
+      ]
+    },
+    {
+      "name": "Volume Four",
+      "proposed": "Volume Four",
+      "current": [
+        "Volume Four"
+      ]
+    },
+    {
+      "name": "Ruins of Myth Drannor: Campaign Guide",
+      "proposed": "Ruins of Myth Drannor: Campaign Guide",
+      "current": [
+        "Ruins of Myth Drannor: Campaign Guide"
+      ]
+    },
+    {
+      "name": "Sword Coast Northlands",
+      "proposed": "северные земли Побережья Мечей",
+      "current": [
+        "северные земли Побережья Мечей"
+      ]
+    },
+    {
+      "name": "Complete Bard’s Handbook",
+      "proposed": "Complete Bard’s Handbook",
+      "current": [
+        "Complete Bard’s Handbook"
+      ]
+    },
+    {
+      "name": "Elfsong",
+      "proposed": "Elfsong",
+      "current": [
+        "Elfsong"
+      ]
+    },
+    {
+      "name": "Volo’s Guide to the North",
+      "proposed": "Volo’s Guide to the North",
+      "current": [
+        "Volo’s Guide to the North"
+      ]
+    },
+    {
+      "name": "the Talons",
+      "proposed": "Когти",
+      "current": [
+        "Когти"
+      ]
+    },
+    {
+      "name": "Empires of the Shining Sea",
+      "proposed": "Empires of the Shining Sea",
+      "current": [
+        "Empires of the Shining Sea"
+      ]
+    },
+    {
+      "name": "River Delimbiyr",
+      "proposed": "река Делимбийр",
+      "current": [
+        "река Делимбийр"
+      ]
+    },
+    {
+      "name": "River Shining",
+      "proposed": "Сияющая река",
+      "current": [
+        "Сияющая река"
+      ]
+    },
+    {
+      "name": "Dragon #228",
+      "proposed": "Dragon № 228",
+      "current": [
+        "Dragon № 228"
+      ]
+    },
+    {
+      "name": "Elminster: Making of a Mage",
+      "proposed": "Elminster: Making of a Mage",
+      "current": [
+        "Elminster: Making of a Mage"
+      ]
+    },
+    {
+      "name": "dragonshape",
+      "proposed": "облик дракона",
+      "current": [
+        "облик дракона"
+      ]
+    },
+    {
+      "name": "Magelords of Athalantar",
+      "proposed": "маги-владыки Аталантара",
+      "current": [
+        "маги-владыки Аталантара"
+      ]
+    },
+    {
+      "name": "In Sylvan Shadows",
+      "proposed": "In Sylvan Shadows",
+      "current": [
+        "In Sylvan Shadows"
+      ]
+    },
+    {
+      "name": "Evermeet: Island of Elves",
+      "proposed": "Evermeet: Island of Elves",
+      "current": [
+        "Evermeet: Island of Elves"
+      ]
+    },
+    {
+      "name": "Zoar Moonflower",
+      "proposed": "Зоар Лунный Цветок",
+      "current": [
+        "Зоар Лунный Цветок"
+      ]
+    },
+    {
+      "name": "Zoar",
+      "proposed": "Зоар",
+      "current": [
+        "Зоар"
+      ]
+    },
+    {
+      "name": "Moonflower",
+      "proposed": "Лунный Цветок",
+      "current": [
+        "Лунный Цветок"
+      ]
+    },
+    {
+      "name": "Craulnober Keep",
+      "proposed": "замок Кролноберов",
+      "current": [
+        "замок Кролноберов"
+      ]
+    },
+    {
+      "name": "Telshyll the Aged",
+      "proposed": "Телшилл Старый",
+      "current": [
+        "Телшилл Старый"
+      ]
+    },
+    {
+      "name": "Telshyll",
+      "proposed": "Телшилл",
+      "current": [
+        "Телшилл"
+      ]
+    },
+    {
+      "name": "Elves of Evermeet",
+      "proposed": "Elves of Evermeet",
+      "current": [
+        "Elves of Evermeet"
+      ]
+    },
+    {
+      "name": "Clan Ironstar",
+      "proposed": "клан Железной Звезды",
+      "current": [
+        "клан Железной Звезды"
+      ]
+    },
+    {
+      "name": "Ironstar dwarves",
+      "proposed": "дварфы Железной Звезды",
+      "current": [
+        "дварфы Железной Звезды"
+      ]
+    },
+    {
+      "name": "dwelves",
+      "proposed": "двэльфы",
+      "current": [
+        "двэльфы"
+      ]
+    },
+    {
+      "name": "Dragon #90",
+      "proposed": "Dragon № 90",
+      "current": [
+        "Dragon № 90"
+      ]
+    },
+    {
+      "name": "Savage North",
+      "proposed": "Дикий Север",
+      "current": [
+        "Дикий Север"
+      ]
+    },
+    {
+      "name": "Year of Dragons Dawning",
+      "proposed": "Год Рассвета Драконов",
+      "current": [
+        "Год Рассвета Драконов"
+      ]
+    },
+    {
+      "name": "Page from the Mages",
+      "proposed": "Page from the Mages",
+      "current": [
+        "Page from the Mages"
+      ]
+    },
+    {
+      "name": "Elminster in Myth Drannor",
+      "proposed": "Elminster in Myth Drannor",
+      "current": [
+        "Elminster in Myth Drannor"
+      ]
+    },
+    {
+      "name": "Weeping War",
+      "proposed": "Война Плача",
+      "current": [
+        "Война Плача"
+      ]
+    },
+    {
+      "name": "R. Starsilver",
+      "proposed": "река Звёздное Серебро",
+      "current": [
+        "река Звёздное Серебро"
+      ]
+    },
+    {
+      "name": "Keepsfall Rock",
+      "proposed": "скала Павшей Крепости",
+      "current": [
+        "скала Павшей Крепости"
+      ]
+    },
+    {
+      "name": "Hellgate Dell",
+      "proposed": "лощина Адских Врат",
+      "current": [
+        "лощина Адских Врат"
+      ]
+    }
+  ]
+}

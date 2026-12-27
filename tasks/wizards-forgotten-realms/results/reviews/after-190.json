@@ -1,0 +1,547 @@
+{
+  "items": [
+    {
+      "id": "RL-070",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 1",
+      "originalTitle": "Rural Realms Architecture (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-01-11",
+      "date": "2026-12-27T01:57:34+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060111a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060111a",
+          "dnd/rl/20060111a",
+          "Rural Realms Architecture (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d8607704819b2c52100524cd3bfd0ef055781ed5a9a50c723007c510120d0dc3",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 121,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 119,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060111a",
+      "mdxSha256": "1a53d3af5b7370c77a60c7401f9933d18d98e9c818577a6bf8bbf786e24c001a",
+      "draftSha256": "52bd2bab4062e72ab1b570046333447aa6a753c0c43ffd38f533c79f8a537ddd",
+      "snapshotSha256": "433f886f687764db6dda67abbdef2162b004320b4bca65c425283e60858492d6",
+      "new": 70,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-071",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 2",
+      "originalTitle": "Rural Realms Architecture (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-01-25",
+      "date": "2026-12-27T02:00:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060125a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060125a",
+          "dnd/rl/20060125a",
+          "Rural Realms Architecture (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "5ca7cb96c4ee16a0a71c909a9c897b7346c5cfa02c8dcdd3f22d214a54c8c617",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 114,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 113,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060125a",
+      "mdxSha256": "e5089d693151053480f4d0c922c420934ec60c78af0ef93a1582f2125845b362",
+      "draftSha256": "74cab6171823a70b1bb5b09f7dfde6397117e6f3dfeb00f1d72ea59daf2d7409",
+      "snapshotSha256": "71f15880c44d06a1ee9ef1f9bc3d33d9d3a7118054a4087c2ed4fab091c49dcd",
+      "new": 57,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-072",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 3",
+      "originalTitle": "Rural Realms Architecture (Part Three)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-02-08",
+      "date": "2026-12-27T02:02:57+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+          "dnd/rl/20060208a",
+          "Rural Realms Architecture (Part Three)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e70ad72088b0835b43777c9e23ce533d9c8da1f38362b28ae5aa686066a1a445",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 129,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 127,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part Three) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060208a",
+      "mdxSha256": "16d54b7e81243e85406576cef7345c2c48cc6dbe847d13d50343cb8e8b4d90ca",
+      "draftSha256": "83c9bc580a40c8fed0215c9adc9ae6445acbf366e6407bc0855118074b039e6c",
+      "snapshotSha256": "3d0642c6541a6c05dc932b9629275f1701b2378d218989b31497608d468ef8f8",
+      "new": 59,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-073",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 4",
+      "originalTitle": "Rural Realms Architecture (Part Four)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-02-22",
+      "date": "2026-12-27T02:05:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060222a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060222a",
+          "dnd/rl/20060222a",
+          "Rural Realms Architecture (Part Four)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "998847e8bd91c38fb49d3a6e20d2ef260515f454244399a2919067d0e2395b49",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 169,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 169,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part Four) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060222a",
+      "mdxSha256": "6af2910557281faf607d11c777d43e5a0fbcdb0742d576db666d2b020019479d",
+      "draftSha256": "998852d6467d86190bf810270d3d0d71b5ade457de46e3d64b42a3badcdac3c8",
+      "snapshotSha256": "03399f578420dda6e42b2868b4aefccc0e9582973b87d873fae98f328f2da07c",
+      "new": 82,
+      "changedLines": 4
+    },
+    {
+      "id": "RL-074",
+      "state": "done",
+      "title": "Предания Королевств. Границы и земельное право",
+      "originalTitle": "Borders and Land-Law",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-03-08",
+      "date": "2026-12-27T02:10:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060308a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060308a",
+          "dnd/rl/20060308a",
+          "Realmslore: Borders and Land-Law"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2a873429bd3c9ef322f17378f9cee89554698f72f802b9d6182c992a8e430e7b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 122,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 121,
+      "incoming": [],
+      "sourceHeading": "Realmslore Borders and Land-Law By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060308a",
+      "mdxSha256": "3aeb2bdadee54f30306483bba28cf9afee262a4894e9b6873f52694e89339c97",
+      "draftSha256": "6fe993d38e4a172e9720831359255f9d56ae0bbf7290d320cee888d31628b0b5",
+      "snapshotSha256": "06c19e3e31a04c123d25c875a18aaf4b77f4ac8575dd8d842d21bebfcc7156d7",
+      "new": 46,
+      "changedLines": 5
+    },
+    {
+      "id": "RL-075",
+      "state": "done",
+      "title": "Предания Королевств. «Затерянный корабль», часть 1",
+      "originalTitle": "The Lost Ship (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-03-22",
+      "date": "2026-12-27T02:14:23+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+          "dnd/rl/20060322a",
+          "Realmslore: The Lost Ship (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4674aad42a2a3d83860af4290f518081fff5257e4f5d746081d608f6b14c6629",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=dnd/er/20040125a"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 122,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 121,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Lost Ship (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060322a",
+      "mdxSha256": "7eaf67caac92ccfa2d8c1a296c89e6e9055d8b59fa7e1d20485295dafe76fbd5",
+      "draftSha256": "e25f9d81288e957e2e8feb899729d40682fa59778239918fcf32de1ce3102a58",
+      "snapshotSha256": "19e345c883c36af4a538f3982db535a26589755174a2b1fdfb2085b9ff8d91bb",
+      "new": 53,
+      "changedLines": 2
+    },
+    {
+      "id": "RL-076",
+      "state": "done",
+      "title": "Предания Королевств. «Затерянный корабль», часть 2",
+      "originalTitle": "The Lost Ship (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-05",
+      "date": "2026-12-27T02:17:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+          "dnd/rl/20060405a",
+          "Realmslore: The Lost Ship (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8a622479a9091b073053c7c52161fc684f7e1807c96c1418607a300fc59f7a44",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 99,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 99,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Lost Ship (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060405a",
+      "mdxSha256": "e2f35d666ad0386005b6bb8322466667aa9bfb0eed311e57fc06939f2c85b3fd",
+      "draftSha256": "d9978c81344692c79315260bed2e2b9836301bdb3a6d2afcfd67102c97ede52b",
+      "snapshotSha256": "e4148d956882fc1be9b986d7f64b9de2c5853fce78a96780602ecccd004ebc99",
+      "new": 29,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-077",
+      "state": "done",
+      "title": "Предания Королевств. Письмо в повседневной жизни Королевств, часть 1",
+      "originalTitle": "Everyday Writing in the Realms (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-19",
+      "date": "2026-12-27T02:20:58+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+          "dnd/rl/20060419a",
+          "Realmslore: Everyday Writing in the Realms (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "afbb0ccab4cc24f9ce9fd6013e1e74f33edf4114b176a491a1073343af0dc2d1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 121,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "дома-для-глаз",
+        "бумага",
+        "пергамент",
+        "об-авторе"
+      ],
+      "references": 119,
+      "incoming": [],
+      "sourceHeading": "Realmslore Everyday Writing in the Realms (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060419a",
+      "mdxSha256": "ae22923b6620735d5b15c4d75a0add231bc53458aac9d9c39493a1fb45fc05ae",
+      "draftSha256": "4ac36b69154c2d5bf33ad21557150db39d1e14b6566a4495de58426473f21413",
+      "snapshotSha256": "e6d362688d024fc097bd2ff8317fea0d9dabca23c9a743398440d0fcd26d17f4",
+      "new": 56,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-078",
+      "state": "done",
+      "title": "Предания Королевств. Письмо в повседневной жизни Королевств, часть 2",
+      "originalTitle": "Everyday Writing in the Realms (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-03",
+      "date": "2026-12-27T02:23:41+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060503a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060503a",
+          "dnd/rl/20060503a",
+          "Realmslore: Everyday Writing in the Realms (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "804686443f41635a1a79b7fd9701445745aa1ca9e7335c0159a92c9f69eb31a7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 122,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "чернила",
+        "архивные-записи",
+        "счётные-бирки-и-временные-записи",
+        "знаки-на-память-и-бирки-для-сказаний",
+        "об-авторе"
+      ],
+      "references": 121,
+      "incoming": [],
+      "sourceHeading": "Realmslore Everyday Writing in the Realms (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060503a",
+      "mdxSha256": "8c5a64ee3a5825d9802a04d601c62d48a9a27e45716e4d481f0aaba07d35223a",
+      "draftSha256": "21565f2c9b3ba5f72fc4182142b3ab1680cb3ff2ebfc096cea50929a31114cf8",
+      "snapshotSha256": "2ed10739c5e6f0a553d64aeb36c09d633ae328972e60f24ff4b784f7dda7efd9",
+      "new": 59,
+      "changedLines": 3
+    },
+    {
+      "id": "RL-079",
+      "state": "done",
+      "title": "Предания Королевств. Бдительный барон, часть 1",
+      "originalTitle": "The Vigilant Baron (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-17",
+      "date": "2026-12-27T02:29:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060517a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060517a",
+          "dnd/rl/20060517a",
+          "Realmslore: The Vigilant Baron (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "517451a13f64f9ecf383f10a8a31617d1af099236ab313f59337fd54e466512a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 120,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 118,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Vigilant Baron (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060517a",
+      "mdxSha256": "3ab0418cdc38036a986ce9bc4d17b5180bdb0bf3a4f02ef2dfbb815976745c59",
+      "draftSha256": "93a67c27db35d6d0504e28f151dc7020c7b17201943fc4717d0e196d1f6ea6ff",
+      "snapshotSha256": "0e572104954e326c7e91e2598e74cb131f062f3f40417e1e0e9b0b35ad2ad40c",
+      "new": 38,
+      "changedLines": 5
+    }
+  ],
+  "pairs": 1239,
+  "uniqueImages": 0,
+  "new": 549,
+  "changedLines": 35
+}

@@ -1,0 +1,37 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101201459id_/http://archive.wizards.com/dnd/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/mint_book.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "width": 87,
+      "height": 74,
+      "match": "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/mint_book.jpg",
+      "path": "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg",
+      "url": "/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 74
+    }
+  ]
+}

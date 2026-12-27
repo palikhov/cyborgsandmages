@@ -1,0 +1,73 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Winking Eye 1.html",
+      "title": "Realmslore: The Winking Eye (Part 1)",
+      "printId": "dnd/rl/20060920a",
+      "sha256": "531b5f8126cc4646ea8c8ee03fb3e438f99b12cffef14208bdb5062ea8574e61",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore The Winking Eye (Part 1) By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060920a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060920a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060920a&pf=true",
+      "date": "2006-09-20",
+      "by": "Ed Greenwood",
+      "first": "\"And don't throw it away,\" Filfaeril said crisply. \"Give it here if you don't want to carry it,",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060920a\">The Winking Eye (Part 1)</a> (2006-09-20)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060920a\">The Winking Eye (Part 1)</a> (2006-09-20)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-088",
+      "characterNames": {},
+      "title": "Realmslore: The Winking Eye (Part 1)",
+      "x": "dnd/rl/20060920a",
+      "date": "2006-09-20",
+      "heading": "The Winking Eye (Part 1) By Ed Greenwood",
+      "start": "\"And don't throw it away,\" Filfaeril said crisply. \"Give it here ",
+      "beforeBio": "We've turned only the first page of the lorebook of the Winking Eye. Learn more in our next installment!"
+    },
+    {
+      "id": "RL-089",
+      "characterNames": {},
+      "title": "Realmslore: The Winking Eye (Part 2)",
+      "x": "dnd/rl/200601004a",
+      "date": "2006-10-04",
+      "heading": "The Winking Eye (Part 2) By Ed Greenwood",
+      "start": "\"This was where I hid something I really should have retrieved ye",
+      "beforeBio": "how elaborate or dangerous-in-the-eyes-of-authority the disguise is. Uniforms of Purple Dragon officers or King Azoun-style garments and masks command top coin."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20060920a",
+    "realmslore-the-winking-eye-part-1",
+    "Realmslore: The Winking Eye (Part 1)",
+    "The Winking Eye (Part 1)",
+    "Realmslore The Winking Eye (Part 1) By Ed Greenwood",
+    "\"And don't throw it away,\" Filfaeril said crisply. \"Give it here if yo",
+    "age of the lorebook of the Winking Eye. Learn more in our next installment!",
+    "Предания Королевств. «Подмигивающий глаз», часть 1"
+  ],
+  "hits": [],
+  "snapshot": "3d9968cf9158ea80dd8acde9a01bea8ec788e06b1380b3caf760ea31e76ee73e",
+  "draft": "77efb1fd6117e0a3b8899317c8735b339c8449d94691054caeb8d2db547611c3",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "b": 4,
+    "p": 19,
+    "ul": 1,
+    "li": 6,
+    "i": 2,
+    "img": 2
+  },
+  "articleBlocks": 25
+}

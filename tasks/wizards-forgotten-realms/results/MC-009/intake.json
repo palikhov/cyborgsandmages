@@ -1,0 +1,28 @@
+{
+  "id": "MC-009",
+  "slug": "mintipers-chapbook-part-9-hall-of-mists",
+  "hashes": {
+    "draft": "a5ed1508cc6b8569be0795f82380d7a955d349924f312dc37dbab147492a5fcb",
+    "snapshot": "a5450b1d22fb0c04abe84116d5b35631d0166e0e9c1690f97805f06c726b767f",
+    "glossary": "49482ba26eb66313008dab9e9a726c4db19d739b80b4eeb1f368f3cd5f87e276"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Monsters of Faerûn",
+      "proposed": "Monsters of Faerûn",
+      "current": [
+        "Монстры Фаэруна"
+      ]
+    },
+    {
+      "name": "Monster Manual II",
+      "proposed": "Monster Manual II",
+      "current": [
+        "Бестиарий II"
+      ]
+    }
+  ]
+}

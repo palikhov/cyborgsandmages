@@ -1,0 +1,71 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Vigilant Baron 1.html",
+      "title": "Realmslore: The Vigilant Baron (Part One)",
+      "printId": "dnd/rl/20060517a",
+      "sha256": "86b223b25a8fb5ce62d613037987e925a2e705f655a486ae3d8ced59624cd44b",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore The Vigilant Baron (Part One) By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060517a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060517a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060517a&pf=true",
+      "date": "2006-05-17",
+      "by": "Ed Greenwood",
+      "first": "Filfaeril didn't have to hurry far.",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060517a\">The Vigilant Baron (Part One)</a> (2006-05-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060517a\">The Vigilant Baron (Part One)</a> (2006-05-17)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-079",
+      "characterNames": {},
+      "title": "Realmslore: The Vigilant Baron (Part One)",
+      "x": "dnd/rl/20060517a",
+      "date": "2006-05-17",
+      "heading": "The Vigilant Baron (Part One) By Ed Greenwood",
+      "start": "Filfaeril didn't have to hurry far. The Purple Dragon of Cormyr h",
+      "beforeBio": "More about the villainous Vigilant Baron in our next column. Faerûn never seems to lack blackhearted villains -- but then, the demand for them seldom slackens."
+    },
+    {
+      "id": "RL-080",
+      "characterNames": {},
+      "title": "Realmslore: The Vigilant Baron (Part Two)",
+      "x": "dnd/rl/20060531a",
+      "date": "2006-05-31",
+      "heading": "The Vigilant Baron (Part Two) By Ed Greenwood",
+      "start": "\"At once, my love,\" the King of Cormyr agreed, using his thumb to",
+      "beforeBio": "on behind and turn to a long-neglected and surprisingly common intriguing feature of the Realms. By plunging Azoun and Filfaeril right into a sample, of course."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20060517a",
+    "realmslore-the-vigilant-baron-part-1",
+    "Realmslore: The Vigilant Baron (Part One)",
+    "The Vigilant Baron (Part One)",
+    "Realmslore The Vigilant Baron (Part One) By Ed Greenwood",
+    "Filfaeril didn't have to hurry far.",
+    "ack blackhearted villains -- but then, the demand for them seldom slackens.",
+    "Предания Королевств. Бдительный барон, часть 1"
+  ],
+  "hits": [],
+  "snapshot": "0e572104954e326c7e91e2598e74cb131f062f3f40417e1e0e9b0b35ad2ad40c",
+  "draft": "93a67c27db35d6d0504e28f151dc7020c7b17201943fc4717d0e196d1f6ea6ff",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "p": 21,
+    "b": 12,
+    "i": 2,
+    "img": 2
+  },
+  "articleBlocks": 21
+}

@@ -1,0 +1,38 @@
+{
+  "id": "MC-005",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829e",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 5.html",
+      "title": "Mintiper's Chapbook - Part 5: Myth Glaurach",
+      "printId": "dnd/mc/mc20010829e",
+      "sha256": "9256dc5f30ef55b26bb0ab1f885a0248f50687160badf9d0aa50d383947dd598",
+      "encoding": "utf-8",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint5.JPG",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 5.JPG",
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/mint5.JPG",
+      "sha256": "6062d0cefbb212b762b2a23d1d229dcd900db8a1303aa1ab98c69515981cc90a",
+      "width": 480,
+      "height": 363,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

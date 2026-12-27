@@ -1,0 +1,23 @@
+{
+  "id": "WN-017",
+  "digest": "970bd47c31457c94913b2afb614ca3d8764b73d01842d57d34e240dabb404343",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/wyrms-of-the-north-eldenser.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/wyrms-of-the-north-eldenser",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

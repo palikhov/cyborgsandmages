@@ -1,0 +1,92 @@
+{
+  "original": {
+    "diag": [],
+    "sha": "f5bf79f93efe3aced3f6440ba2fe2404f1c4c1deb5b78293ac3363773afbf161",
+    "links": [
+      "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030402x",
+      "#об-авторе",
+      "#портал-сквозь-время-часть-1",
+      "#портал-сквозь-время-часть-2",
+      "#портал-сквозь-время-часть-3",
+      "#кулак-амберли",
+      "#портал-от-которого-одни-неприятности",
+      "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+      "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+      "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+      "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+      "/posts/forgotten-realms/realms-personalities-khemed",
+      "https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c",
+      "/posts/forgotten-realms/realms-personalities-thordek-stonebreaker",
+      "/posts/forgotten-realms/realms-personalities-ashemmi",
+      "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp"
+    ],
+    "check": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "images": 4
+    },
+    "assets": {
+      "public/images/portals-in-time-2.jpg": [
+        192,
+        184,
+        "9eb56d49b6612ea02a03c1f04cd804ca6bca1333690b01ee079c87033ffbde7e"
+      ],
+      "public/images/portals-in-time-1.jpg": [
+        425,
+        286,
+        "610d874d8db42d156c900f3e94c1ec72289bb4760f568e26b72c05ab68b03c24"
+      ],
+      "public/images/portals-in-time-3.jpg": [
+        500,
+        335,
+        "f5af14c226815aaaa312f93da58b19df14be04b254b46f31da46382d3e5dea2c"
+      ]
+    }
+  },
+  "replaced": {
+    "diag": [],
+    "sha": "96316e12138e274bf1cb0c28f22d01d8b198ffa63ef2e7d1eef915512c5436f9",
+    "links": [
+      "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/pg/20030402x",
+      "#об-авторе",
+      "#портал-сквозь-время-часть-1",
+      "#портал-сквозь-время-часть-2",
+      "#портал-сквозь-время-часть-3",
+      "#кулак-амберли",
+      "#портал-от-которого-одни-неприятности",
+      "https://web.archive.org/web/20021002000118/http://www.wizards.com:80/catalog/product.asp?TSR11550",
+      "https://web.archive.org/web/20020606224607/http://www.wizards.com:80/catalog/product.asp?TSR11551",
+      "https://web.archive.org/web/20021015123059/http://www.wizards.com:80/catalog/product.asp?TSR11552",
+      "https://web.archive.org/web/20020806171705/http://www.wizards.com:80/catalog/product.asp?wtc11836",
+      "/posts/forgotten-realms/realms-personalities-khemed",
+      "https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c",
+      "/posts/forgotten-realms/realms-personalities-thordek-stonebreaker",
+      "/posts/forgotten-realms/realms-personalities-ashemmi",
+      "/posts/forgotten-realms/realms-personalities-selinah-varhast"
+    ],
+    "check": {
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "images": 4
+    },
+    "assets": {
+      "public/images/portals-in-time-2.jpg": [
+        192,
+        184,
+        "9eb56d49b6612ea02a03c1f04cd804ca6bca1333690b01ee079c87033ffbde7e"
+      ],
+      "public/images/portals-in-time-1.jpg": [
+        425,
+        286,
+        "610d874d8db42d156c900f3e94c1ec72289bb4760f568e26b72c05ab68b03c24"
+      ],
+      "public/images/portals-in-time-3.jpg": [
+        500,
+        335,
+        "f5af14c226815aaaa312f93da58b19df14be04b254b46f31da46382d3e5dea2c"
+      ]
+    }
+  }
+}

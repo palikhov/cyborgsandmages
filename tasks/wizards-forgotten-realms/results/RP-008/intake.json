@@ -1,0 +1,29 @@
+{
+  "id": "RP-008",
+  "slug": "realms-personalities-teliene-coloara",
+  "hashes": {
+    "draft": "89eea93ee0c064f0b70bd4dc045ec8a36b8a87f7132db494ac9fef88a131b16e",
+    "snapshot": "d313054ec823854100a397bc83e4853e1f442e4da6048458d1f05155876da091",
+    "glossary": "f0d519fc9f5169ed6ca3c70f25374993c5da5228f99fb4518f9ecbcea311f7c2"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "slayers",
+      "proposed": "истребители иллитидов",
+      "current": [
+        "убийцы"
+      ]
+    },
+    {
+      "name": "water",
+      "proposed": "вода",
+      "current": [
+        "вода",
+        "Вода"
+      ]
+    }
+  ]
+}

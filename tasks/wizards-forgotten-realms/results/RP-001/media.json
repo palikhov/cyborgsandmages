@@ -1,0 +1,35 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/khemed.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/af47be4d37e23213e14f8cd2c7a52513e5828557a9833aac5ba31aa759c57f70.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205802id_/http://archive.wizards.com/dnd/images/khemed.jpg",
+      "sha256": "af47be4d37e23213e14f8cd2c7a52513e5828557a9833aac5ba31aa759c57f70",
+      "width": 197,
+      "height": 202,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/khemed.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\af47be4d37e23213e14f8cd2c7a52513e5828557a9833aac5ba31aa759c57f70.jpg",
+      "width": 197,
+      "height": 202
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/khemed.jpg",
+      "path": "public/images/realms-personalities-khemed-1.jpg",
+      "url": "/images/realms-personalities-khemed-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 197,
+      "height": 202
+    }
+  ]
+}

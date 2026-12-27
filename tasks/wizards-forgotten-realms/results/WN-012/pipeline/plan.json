@@ -1,0 +1,23 @@
+{
+  "id": "WN-012",
+  "digest": "a40aa7102bb139c6aebb982822b810bcf23f05bde60b329a653cd138b239503e",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/wyrms-of-the-north-felgolos.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 1,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/wyrms-of-the-north-felgolos",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

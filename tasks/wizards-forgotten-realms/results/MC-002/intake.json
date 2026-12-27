@@ -1,0 +1,687 @@
+{
+  "id": "MC-002",
+  "slug": "mintipers-chapbook-part-2-tree-of-wailing-souls",
+  "hashes": {
+    "draft": "3a5fd5b1f70b7807bfec4d7c6b1af8b39e2844dca781976b9da3e3f56fe60278",
+    "snapshot": "ee7db6c5fef67973f026981accac0f097ebdf6745ad1104aacbe18410b19899e",
+    "glossary": "e53ef21462efec43704e38b41ca40ceff8af9cc65bfa45b890f9bed5ccdb67e1"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Mintiper's Chapbook - Part 2: Tree of Wailing Souls",
+      "proposed": "Записки Минтипера. Часть 2. Древо стенающих душ",
+      "current": [
+        "Записки Минтипера. Часть 2. Древо стенающих душ"
+      ]
+    },
+    {
+      "name": "Part 2: Tree of Wailing Souls",
+      "proposed": "Часть 2. Древо стенающих душ",
+      "current": [
+        "Часть 2. Древо стенающих душ"
+      ]
+    },
+    {
+      "name": "Tree of Wailing Souls",
+      "proposed": "Древо стенающих душ",
+      "current": [
+        "Древо стенающих душ"
+      ]
+    },
+    {
+      "name": "Lunargent",
+      "proposed": "Лунное Серебро",
+      "current": [
+        "Лунное Серебро"
+      ]
+    },
+    {
+      "name": "tor",
+      "proposed": "скалистый холм",
+      "current": [
+        "скалистый холм"
+      ]
+    },
+    {
+      "name": "guard duty",
+      "proposed": "караул",
+      "current": [
+        "караул"
+      ]
+    },
+    {
+      "name": "curses",
+      "proposed": "проклятия",
+      "current": [
+        "ругательства",
+        "проклятия"
+      ]
+    },
+    {
+      "name": "spellflame",
+      "proposed": "волшебное пламя",
+      "current": [
+        "волшебное пламя"
+      ]
+    },
+    {
+      "name": "ghost stories",
+      "proposed": "«истории о привидениях»",
+      "current": [
+        "«истории о привидениях»"
+      ]
+    },
+    {
+      "name": "Sharrven",
+      "proposed": "Шаррвен",
+      "current": [
+        "Шаррвен"
+      ]
+    },
+    {
+      "name": "Siluvanede",
+      "proposed": "Силуванед",
+      "current": [
+        "Силуванед"
+      ]
+    },
+    {
+      "name": "Aryvandor",
+      "proposed": "Аривандаар",
+      "current": [
+        "Аривандаар"
+      ]
+    },
+    {
+      "name": "trapped sentiences",
+      "proposed": "пленённые разумы",
+      "current": [
+        "пленённые разумы"
+      ]
+    },
+    {
+      "name": "spirits",
+      "proposed": "духи",
+      "current": [
+        "крепкие напитки",
+        "духи"
+      ]
+    },
+    {
+      "name": "the Woods of Turlang",
+      "proposed": "Леса Турланга",
+      "current": [
+        "Леса Турланга"
+      ]
+    },
+    {
+      "name": "taproot",
+      "proposed": "стержневой корень",
+      "current": [
+        "стержневой корень"
+      ]
+    },
+    {
+      "name": "Turlang the Thoughtful",
+      "proposed": "Турланг Задумчивый",
+      "current": [
+        "Турланг Задумчивый"
+      ]
+    },
+    {
+      "name": "the Thoughtful",
+      "proposed": "Задумчивый",
+      "current": [
+        "Задумчивый"
+      ]
+    },
+    {
+      "name": "the Wood Rulers",
+      "proposed": "Владыки Леса",
+      "current": [
+        "Владыки Леса"
+      ]
+    },
+    {
+      "name": "Uthgardt ancestor mound",
+      "proposed": "утгардтский курган предков",
+      "current": [
+        "утгардтский курган предков"
+      ]
+    },
+    {
+      "name": "the Blue Bear tribe",
+      "proposed": "племя Синего Медведя",
+      "current": [
+        "племя Синего Медведя"
+      ]
+    },
+    {
+      "name": "Blue Bear",
+      "proposed": "Синий Медведь",
+      "current": [
+        "Синий Медведь"
+      ]
+    },
+    {
+      "name": "guardian spirits",
+      "proposed": "духи-хранители",
+      "current": [
+        "духи-хранители"
+      ]
+    },
+    {
+      "name": "Year of the Banner",
+      "proposed": "Год Знамени",
+      "current": [
+        "Год Знамени"
+      ]
+    },
+    {
+      "name": "The Tree Ghosts",
+      "proposed": "Древесные Призраки",
+      "current": [
+        "Древесные Призраки"
+      ]
+    },
+    {
+      "name": "Tanta Hagara",
+      "proposed": "Танта Хагара",
+      "current": [
+        "Танта Хагара"
+      ]
+    },
+    {
+      "name": "items of magic",
+      "proposed": "магические предметы",
+      "current": [
+        "магические предметы"
+      ]
+    },
+    {
+      "name": "Meerschaum Eye of the Covey",
+      "proposed": "Око ковена из морской пенки",
+      "current": [
+        "Око ковена из морской пенки"
+      ]
+    },
+    {
+      "name": "Meerschaum",
+      "proposed": "морская пенка",
+      "current": [
+        "морская пенка"
+      ]
+    },
+    {
+      "name": "covey",
+      "proposed": "ковен",
+      "current": [
+        "ковен"
+      ]
+    },
+    {
+      "name": "Sacred Bundle of Ursas Blueclaw",
+      "proposed": "Священный свёрток Урсаса Синего Когтя",
+      "current": [
+        "Священный свёрток Урсаса Синего Когтя"
+      ]
+    },
+    {
+      "name": "Ursas Blueclaw",
+      "proposed": "Урсас Синий Коготь",
+      "current": [
+        "Урсас Синий Коготь"
+      ]
+    },
+    {
+      "name": "Ursas",
+      "proposed": "Урсас",
+      "current": [
+        "Урсас"
+      ]
+    },
+    {
+      "name": "Blueclaw",
+      "proposed": "Синий Коготь",
+      "current": [
+        "Синий Коготь"
+      ]
+    },
+    {
+      "name": "Stoneblade of Athalantar",
+      "proposed": "Каменный Клинок Аталантара",
+      "current": [
+        "Каменный Клинок Аталантара"
+      ]
+    },
+    {
+      "name": "Stoneblade",
+      "proposed": "Каменный Клинок",
+      "current": [
+        "Каменный Клинок"
+      ]
+    },
+    {
+      "name": "Athalantar",
+      "proposed": "Аталантар",
+      "current": [
+        "Аталантар"
+      ]
+    },
+    {
+      "name": "red oak",
+      "proposed": "красный дуб",
+      "current": [
+        "красный дуб"
+      ]
+    },
+    {
+      "name": "death’s head tree",
+      "proposed": "дерево мёртвых голов",
+      "current": [
+        "дерево мёртвых голов"
+      ]
+    },
+    {
+      "name": "Ravenloft Monstrous Compendium: Appendix III: Creatures of Darkness",
+      "proposed": "Ravenloft Monstrous Compendium: Appendix III: Creatures of Darkness",
+      "current": [
+        "Ravenloft Monstrous Compendium: Appendix III: Creatures of Darkness"
+      ]
+    },
+    {
+      "name": "Ravenloft",
+      "proposed": "Равенлофт",
+      "current": [
+        "Равенлофт"
+      ]
+    },
+    {
+      "name": "Hit Dice",
+      "proposed": "кости хитов",
+      "current": [
+        "кости хитов"
+      ]
+    },
+    {
+      "name": "THAC0",
+      "proposed": "THAC0",
+      "current": [
+        "THAC0"
+      ]
+    },
+    {
+      "name": "Magic Resistance",
+      "proposed": "сопротивление магии",
+      "current": [
+        "сопротивление магии"
+      ]
+    },
+    {
+      "name": "bludgeoning attacks",
+      "proposed": "дробящие атаки",
+      "current": [
+        "дробящие атаки"
+      ]
+    },
+    {
+      "name": "1d12",
+      "proposed": "1к12",
+      "current": [
+        "1к12"
+      ]
+    },
+    {
+      "name": "saving throw vs. breath weapon",
+      "proposed": "спасбросок от дыхательного оружия",
+      "current": [
+        "спасбросок от дыхательного оружия"
+      ]
+    },
+    {
+      "name": "3d4",
+      "proposed": "3к4",
+      "current": [
+        "3к4"
+      ]
+    },
+    {
+      "name": "psionic powers",
+      "proposed": "псионические силы",
+      "current": [
+        "псионические силы"
+      ]
+    },
+    {
+      "name": "manifest",
+      "proposed": "являть",
+      "current": [
+        "проявиться",
+        "грузовая ведомость",
+        "являть"
+      ]
+    },
+    {
+      "name": "level",
+      "proposed": "уровень",
+      "current": [
+        "уровень",
+        "ярус"
+      ]
+    },
+    {
+      "name": "trap the soul",
+      "proposed": "ловушка для души",
+      "current": [
+        "ловушка для души"
+      ]
+    },
+    {
+      "name": "necromantic variants",
+      "proposed": "некромантские варианты",
+      "current": [
+        "некромантские варианты"
+      ]
+    },
+    {
+      "name": "King Connar V",
+      "proposed": "король Коннар V",
+      "current": [
+        "король Коннар V"
+      ]
+    },
+    {
+      "name": "Connar V",
+      "proposed": "Коннар V",
+      "current": [
+        "Коннар V"
+      ]
+    },
+    {
+      "name": "Connar",
+      "proposed": "Коннар",
+      "current": [
+        "Коннар"
+      ]
+    },
+    {
+      "name": "Neldarnoth the Thrice-Cursed",
+      "proposed": "Нелдарнот Трижды Проклятый",
+      "current": [
+        "Нелдарнот Трижды Проклятый"
+      ]
+    },
+    {
+      "name": "Neldarnoth",
+      "proposed": "Нелдарнот",
+      "current": [
+        "Нелдарнот"
+      ]
+    },
+    {
+      "name": "the Thrice-Cursed",
+      "proposed": "Трижды Проклятый",
+      "current": [
+        "Трижды Проклятый"
+      ]
+    },
+    {
+      "name": "Netherese refugee",
+      "proposed": "беженец из Незерила",
+      "current": [
+        "беженец из Незерила"
+      ]
+    },
+    {
+      "name": "Ascalhi",
+      "proposed": "Аскалхорна",
+      "current": [
+        "Аскалхорна"
+      ]
+    },
+    {
+      "name": "Ascalhorn",
+      "proposed": "Аскалхорн",
+      "current": [
+        "Аскалхорн"
+      ]
+    },
+    {
+      "name": "Taanyth Vyshaan",
+      "proposed": "Таанит Вишаан",
+      "current": [
+        "Таанит Вишаан"
+      ]
+    },
+    {
+      "name": "Taanyth",
+      "proposed": "Таанит",
+      "current": [
+        "Таанит"
+      ]
+    },
+    {
+      "name": "Vyshaan",
+      "proposed": "Вишаан",
+      "current": [
+        "Вишаан"
+      ]
+    },
+    {
+      "name": "Aryvandaar",
+      "proposed": "Аривандаар",
+      "current": [
+        "Аривандаар"
+      ]
+    },
+    {
+      "name": "Usunaar Neirdre",
+      "proposed": "Усунаар Нейрдре",
+      "current": [
+        "Усунаар Нейрдре"
+      ]
+    },
+    {
+      "name": "Usunaar",
+      "proposed": "Усунаар",
+      "current": [
+        "Усунаар"
+      ]
+    },
+    {
+      "name": "Neirdre",
+      "proposed": "Нейрдре",
+      "current": [
+        "Нейрдре"
+      ]
+    },
+    {
+      "name": "Siluvanedenn",
+      "proposed": "из Силуванеда",
+      "current": [
+        "из Силуванеда"
+      ]
+    },
+    {
+      "name": "dragon-rider",
+      "proposed": "всадник на драконе",
+      "current": [
+        "всадник на драконе"
+      ]
+    },
+    {
+      "name": "the Seven Citadels’ War",
+      "proposed": "Война Семи Цитаделей",
+      "current": [
+        "Война Семи Цитаделей"
+      ]
+    },
+    {
+      "name": "Valdyr Battlehammer",
+      "proposed": "Валдир Боевой Молот",
+      "current": [
+        "Валдир Боевой Молот"
+      ]
+    },
+    {
+      "name": "Valdyr",
+      "proposed": "Валдир",
+      "current": [
+        "Валдир"
+      ]
+    },
+    {
+      "name": "clanmaster",
+      "proposed": "глава клана",
+      "current": [
+        "глава клана"
+      ]
+    },
+    {
+      "name": "runecrafter",
+      "proposed": "резчик рун",
+      "current": [
+        "резчик рун"
+      ]
+    },
+    {
+      "name": "the Northkingdom",
+      "proposed": "Северное королевство",
+      "current": [
+        "Северное королевство"
+      ]
+    },
+    {
+      "name": "Dragon #236",
+      "proposed": "Dragon № 236",
+      "current": [
+        "Dragon № 236"
+      ]
+    },
+    {
+      "name": "The North: The Wilderness",
+      "proposed": "The North: The Wilderness",
+      "current": [
+        "The North: The Wilderness"
+      ]
+    },
+    {
+      "name": "Ravenloft Monstrous Compendium Appendix III: Creatures of Darkness",
+      "proposed": "Ravenloft Monstrous Compendium Appendix III: Creatures of Darkness",
+      "current": [
+        "Ravenloft Monstrous Compendium Appendix III: Creatures of Darkness"
+      ]
+    },
+    {
+      "name": "the Tree Ghost tribe",
+      "proposed": "племя Древесного Призрака",
+      "current": [
+        "племя Древесного Призрака"
+      ]
+    },
+    {
+      "name": "hardstone",
+      "proposed": "твёрдый камень",
+      "current": [
+        "твёрдый камень"
+      ]
+    },
+    {
+      "name": "hag eye",
+      "proposed": "глаз карги",
+      "current": [
+        "глаз карги"
+      ]
+    },
+    {
+      "name": "Monstrous Manual",
+      "proposed": "Monstrous Manual",
+      "current": [
+        "Monstrous Manual"
+      ]
+    },
+    {
+      "name": "sacred bundles",
+      "proposed": "священные свёртки",
+      "current": [
+        "священные свёртки"
+      ]
+    },
+    {
+      "name": "Dragon #218",
+      "proposed": "Dragon № 218",
+      "current": [
+        "Dragon № 218"
+      ]
+    },
+    {
+      "name": "Helm Stoneblade",
+      "proposed": "Хельм Каменный Клинок",
+      "current": [
+        "Хельм Каменный Клинок"
+      ]
+    },
+    {
+      "name": "Helm",
+      "proposed": "Хельм",
+      "current": [
+        "Хельм",
+        "Шлем",
+        "шлем",
+        "руль"
+      ]
+    },
+    {
+      "name": "the Magelords",
+      "proposed": "маги-владыки",
+      "current": [
+        "маги-владыки"
+      ]
+    },
+    {
+      "name": "Cormanthyr: Empire of the Elves",
+      "proposed": "Cormanthyr: Empire of the Elves",
+      "current": [
+        "Cormanthyr: Empire of the Elves"
+      ]
+    },
+    {
+      "name": "King Connar IV",
+      "proposed": "король Коннар IV",
+      "current": [
+        "король Коннар IV"
+      ]
+    },
+    {
+      "name": "Connar IV",
+      "proposed": "Коннар IV",
+      "current": [
+        "Коннар IV"
+      ]
+    },
+    {
+      "name": "House Neirdre",
+      "proposed": "дом Нейрдре",
+      "current": [
+        "дом Нейрдре"
+      ]
+    },
+    {
+      "name": "the Vyshaan clan",
+      "proposed": "клан Вишаан",
+      "current": [
+        "клан Вишаан"
+      ]
+    },
+    {
+      "name": "Cormanthyr: Empire of Elves",
+      "proposed": "Cormanthyr: Empire of Elves",
+      "current": [
+        "Cormanthyr: Empire of Elves"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "RP-001",
+  "slug": "realms-personalities-khemed",
+  "hashes": {
+    "draft": "de9dca8e232f408ddfa64517b5a917b9ceae93919b4f7fa1802190aa35bf1d9c",
+    "snapshot": "67efaee229632f92b89d3c4b7281d398c07bc5027abd96bbbbc6437695b2847e",
+    "glossary": "14675b43d8b5d6218abdb3c15974cdf2aab02ef84d942c5ed9330e5933f8a328"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Blades",
+      "proposed": "Клинки",
+      "current": [
+        "клинок"
+      ]
+    }
+  ]
+}

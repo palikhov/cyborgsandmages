@@ -1,0 +1,416 @@
+{
+  "id": "WN-012",
+  "slug": "wyrms-of-the-north-felgolos",
+  "hashes": {
+    "draft": "f18e1d9c90e7e717cabec7140fe0173b1887f895d1971b8700a7c772ff004632",
+    "snapshot": "8675efe79ff1f7f8cc5081439cacd82440fcd9cefe7d624ef1268f40f3382de4",
+    "glossary": "49225ac7078d9a649e4dffac83048081a546328e0d28aa0283c3bbc11839cf4d"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Felgolos, \"The Flying Misfortune\"",
+      "proposed": "Змии Севера. Фелголос, Летучее Несчастье",
+      "current": [
+        "Змии Севера. Фелголос, Летучее Несчастье"
+      ]
+    },
+    {
+      "name": "Felgolos, “The Flying Misfortune”",
+      "proposed": "Фелголос, Летучее Несчастье",
+      "current": [
+        "Фелголос, Летучее Несчастье"
+      ]
+    },
+    {
+      "name": "Felgolos",
+      "proposed": "Фелголос",
+      "current": [
+        "Фелголос"
+      ]
+    },
+    {
+      "name": "The Flying Misfortune",
+      "proposed": "Летучее Несчастье",
+      "current": [
+        "Летучее Несчастье"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #238",
+      "proposed": "журнал Dragon № 238",
+      "current": [
+        "журнал Dragon № 238"
+      ]
+    },
+    {
+      "name": "bronze dragon",
+      "proposed": "бронзовый дракон",
+      "current": [
+        "бронзовый дракон"
+      ]
+    },
+    {
+      "name": "juvenile male bronze dragon",
+      "proposed": "юный самец бронзового дракона",
+      "current": [
+        "юный самец бронзового дракона"
+      ]
+    },
+    {
+      "name": "feywings",
+      "proposed": "фейкрылья",
+      "current": [
+        "фейкрылья"
+      ]
+    },
+    {
+      "name": "spell attack",
+      "proposed": "атака заклинанием",
+      "current": [
+        "атака заклинанием"
+      ]
+    },
+    {
+      "name": "pluck-and-grab",
+      "proposed": "«выдерни и схвати»",
+      "current": [
+        "«выдерни и схвати»"
+      ]
+    },
+    {
+      "name": "spying spells",
+      "proposed": "заклинания для слежки",
+      "current": [
+        "заклинания для слежки"
+      ]
+    },
+    {
+      "name": "Toross",
+      "proposed": "Торосс",
+      "current": [
+        "Торосс"
+      ]
+    },
+    {
+      "name": "Akadi",
+      "proposed": "Акади",
+      "current": [
+        "Акади"
+      ]
+    },
+    {
+      "name": "a child of Akadi",
+      "proposed": "«дитя Акади»",
+      "current": [
+        "«дитя Акади»"
+      ]
+    },
+    {
+      "name": "Thongameir \"Stormspells\" Halargoth",
+      "proposed": "Тонгамейр «Чары Бури» Халаргот",
+      "current": [
+        "Тонгамейр «Чары Бури» Халаргот"
+      ]
+    },
+    {
+      "name": "Thongameir",
+      "proposed": "Тонгамейр",
+      "current": [
+        "Тонгамейр"
+      ]
+    },
+    {
+      "name": "Stormspells",
+      "proposed": "Чары Бури",
+      "current": [
+        "Чары Бури"
+      ]
+    },
+    {
+      "name": "Halargoth",
+      "proposed": "Халаргот",
+      "current": [
+        "Халаргот"
+      ]
+    },
+    {
+      "name": "Narthtowers",
+      "proposed": "Нарттауэрс",
+      "current": [
+        "Нарттауэрс"
+      ]
+    },
+    {
+      "name": "Felgolos' Lair",
+      "proposed": "Логово Фелголоса",
+      "current": [
+        "Логово Фелголоса"
+      ]
+    },
+    {
+      "name": "drawbridge",
+      "proposed": "подъёмный мост",
+      "current": [
+        "подъёмный мост"
+      ]
+    },
+    {
+      "name": "moat",
+      "proposed": "ров",
+      "current": [
+        "ров"
+      ]
+    },
+    {
+      "name": "ghost caravan",
+      "proposed": "«караван-призрак»",
+      "current": [
+        "«караван-призрак»"
+      ]
+    },
+    {
+      "name": "Jhessail",
+      "proposed": "Джессейл",
+      "current": [
+        "Джессейл"
+      ]
+    },
+    {
+      "name": "Felgolos' Domain",
+      "proposed": "Владения Фелголоса",
+      "current": [
+        "Владения Фелголоса"
+      ]
+    },
+    {
+      "name": "The Deeds of Felgolos",
+      "proposed": "Деяния Фелголоса",
+      "current": [
+        "Деяния Фелголоса"
+      ]
+    },
+    {
+      "name": "frame teleport",
+      "proposed": "телепортация через раму",
+      "current": [
+        "телепортация через раму"
+      ]
+    },
+    {
+      "name": "stuffed dragon head",
+      "proposed": "«чучело драконьей головы»",
+      "current": [
+        "«чучело драконьей головы»"
+      ]
+    },
+    {
+      "name": "line of lightning",
+      "proposed": "линия молнии",
+      "current": [
+        "линия молнии"
+      ]
+    },
+    {
+      "name": "repulsion gas",
+      "proposed": "отталкивающий газ",
+      "current": [
+        "отталкивающий газ"
+      ]
+    },
+    {
+      "name": "cone of repulsion gas",
+      "proposed": "конус отталкивающего газа",
+      "current": [
+        "конус отталкивающего газа"
+      ]
+    },
+    {
+      "name": "Thongameir's master spell",
+      "proposed": "главное заклинание Тонгамейра",
+      "current": [
+        "главное заклинание Тонгамейра"
+      ]
+    },
+    {
+      "name": "Knowledge (history -- the North)",
+      "proposed": "Знание (история — Север)",
+      "current": [
+        "Знание (история — Север)"
+      ]
+    },
+    {
+      "name": "Knowledge (nobility and royalty -- the North)",
+      "proposed": "Знание (знать и королевские дома — Север)",
+      "current": [
+        "Знание (знать и королевские дома — Север)"
+      ]
+    },
+    {
+      "name": "Extra Slot",
+      "proposed": "Дополнительная ячейка",
+      "current": [
+        "Дополнительная ячейка"
+      ]
+    },
+    {
+      "name": "Spellcasting Prodigy (sorcerer)",
+      "proposed": "Магический талант (чародей)",
+      "current": [
+        "Магический талант (чародейка)",
+        "Магический талант (чародей)"
+      ]
+    },
+    {
+      "name": "lightning breath",
+      "proposed": "электрическое дыхание",
+      "current": [
+        "электрическое дыхание"
+      ]
+    },
+    {
+      "name": "mind-influencing",
+      "proposed": "воздействующий на разум",
+      "current": [
+        "воздействующий на разум"
+      ]
+    },
+    {
+      "name": "limited fast healing",
+      "proposed": "ограниченное быстрое исцеление",
+      "current": [
+        "ограниченное быстрое исцеление"
+      ]
+    },
+    {
+      "name": "launch item",
+      "proposed": "запуск предмета",
+      "current": [
+        "запуск предмета"
+      ]
+    },
+    {
+      "name": "Igedrazaar's miasma",
+      "proposed": "миазмы Игедразаара",
+      "current": [
+        "миазмы Игедразаара"
+      ]
+    },
+    {
+      "name": "Igedrazaar",
+      "proposed": "Игедразаар",
+      "current": [
+        "Игедразаар"
+      ]
+    },
+    {
+      "name": "spell enhancer",
+      "proposed": "усилитель заклинаний",
+      "current": [
+        "усилитель заклинаний"
+      ]
+    },
+    {
+      "name": "Bigby's interposing hand",
+      "proposed": "преграждающая рука Бигби",
+      "current": [
+        "преграждающая рука Бигби"
+      ]
+    },
+    {
+      "name": "snatchport",
+      "proposed": "телехват",
+      "current": [
+        "телехват"
+      ]
+    },
+    {
+      "name": "teleport object",
+      "proposed": "телепортация предмета",
+      "current": [
+        "телепортация предмета"
+      ]
+    },
+    {
+      "name": "Felgolos' Fate",
+      "proposed": "Судьба Фелголоса",
+      "current": [
+        "Судьба Фелголоса"
+      ]
+    },
+    {
+      "name": "Felgolos' Magic",
+      "proposed": "Магия Фелголоса",
+      "current": [
+        "Магия Фелголоса"
+      ]
+    },
+    {
+      "name": "teleport check",
+      "proposed": "проверка телепортации",
+      "current": [
+        "проверка телепортации"
+      ]
+    },
+    {
+      "name": "V, F",
+      "proposed": "В, Ф",
+      "current": [
+        "В, Ф"
+      ]
+    },
+    {
+      "name": "F",
+      "proposed": "Ф",
+      "current": [
+        "люк в полу",
+        "воин",
+        "Ф"
+      ]
+    },
+    {
+      "name": "frame",
+      "proposed": "рама",
+      "current": [
+        "рама"
+      ]
+    },
+    {
+      "name": "1d10",
+      "proposed": "1к10",
+      "current": [
+        "1к10"
+      ]
+    },
+    {
+      "name": "off target",
+      "proposed": "«мимо цели»",
+      "current": [
+        "«мимо цели»"
+      ]
+    },
+    {
+      "name": "origin frame",
+      "proposed": "исходная рама",
+      "current": [
+        "исходная рама"
+      ]
+    },
+    {
+      "name": "library clerk",
+      "proposed": "служащий библиотеки",
+      "current": [
+        "служащий библиотеки"
+      ]
+    },
+    {
+      "name": "gamers",
+      "proposed": "игроки",
+      "current": [
+        "игроки"
+      ]
+    }
+  ]
+}

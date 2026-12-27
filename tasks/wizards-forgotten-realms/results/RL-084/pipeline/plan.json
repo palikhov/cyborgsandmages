@@ -1,0 +1,26 @@
+{
+  "id": "RL-084",
+  "digest": "ccd25d8e5768c980f2a3efccdb5fcca28e2ea4f213d3f814ff6122ac5bcf9f3b",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/realmslore-semberholme-part-1.mdx",
+    "changedFiles": [
+      "src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [
+      "src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx"
+    ],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realmslore-semberholme-part-1",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

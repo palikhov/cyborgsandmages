@@ -1,0 +1,484 @@
+{
+  "id": "RP-016",
+  "slug": "realms-personalities-jesanta-beril",
+  "hashes": {
+    "draft": "9d8edc79cb4aade602509322914310a020bc35bad301769e91bb4d6c6f73e0ff",
+    "snapshot": "9ea90481f7dec97d4ab6a5c51b25d4a3241ec8852b7c3fe0890afedd110df006",
+    "glossary": "2c0fb4927b1038760cd487c1823937d808fddc4462403728540a2427c7a13d3b"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms Personalities: Jesanta Beril, Nar Demonbinder",
+      "proposed": "Личности Королевств. Джесанта Берил, нарская укротительница демонов",
+      "current": [
+        "Личности Королевств. Джесанта Берил, нарская укротительница демонов"
+      ]
+    },
+    {
+      "name": "Jesanta Beril, Nar Demonbinder",
+      "proposed": "Джесанта Берил, нарская укротительница демонов",
+      "current": [
+        "Джесанта Берил, нарская укротительница демонов"
+      ]
+    },
+    {
+      "name": "Jesanta Beril",
+      "proposed": "Джесанта Берил",
+      "current": [
+        "Джесанта Берил"
+      ]
+    },
+    {
+      "name": "Jesanta",
+      "proposed": "Джесанта",
+      "current": [
+        "Джесанта"
+      ]
+    },
+    {
+      "name": "Beril",
+      "proposed": "Берил",
+      "current": [
+        "Берил"
+      ]
+    },
+    {
+      "name": "Nar Demonbinder",
+      "proposed": "нарская укротительница демонов",
+      "current": [
+        "нарская укротительница демонов"
+      ]
+    },
+    {
+      "name": "Nar",
+      "proposed": "нарский",
+      "current": [
+        "нарский"
+      ]
+    },
+    {
+      "name": "Demonbinder",
+      "proposed": "укротительница демонов",
+      "current": [
+        "укротительница демонов"
+      ]
+    },
+    {
+      "name": "Morrie Mullins",
+      "proposed": "Морри Маллинз",
+      "current": [
+        "Морри Маллинз"
+      ]
+    },
+    {
+      "name": "empire of Narfell",
+      "proposed": "империя Нарфелл",
+      "current": [
+        "империя Нарфелл"
+      ]
+    },
+    {
+      "name": "Dun-Tharos",
+      "proposed": "Дун-Тарос",
+      "current": [
+        "Дун-Тарос"
+      ]
+    },
+    {
+      "name": "the Lady of Poison",
+      "proposed": "Владычица Яда",
+      "current": [
+        "Владычица Яда"
+      ]
+    },
+    {
+      "name": "Gaurin",
+      "proposed": "Гаурин",
+      "current": [
+        "Гаурин"
+      ]
+    },
+    {
+      "name": "the Rotting Man",
+      "proposed": "Гниющий Человек",
+      "current": [
+        "Гниющий Человек"
+      ]
+    },
+    {
+      "name": "Talonite",
+      "proposed": "служитель Талоны",
+      "current": [
+        "служитель Талоны"
+      ]
+    },
+    {
+      "name": "the Mother of All Plagues",
+      "proposed": "Мать Всех Чум",
+      "current": [
+        "Мать Всех Чум"
+      ]
+    },
+    {
+      "name": "Blightlady",
+      "proposed": "владычица мора",
+      "current": [
+        "владычица мора"
+      ]
+    },
+    {
+      "name": "Benedict",
+      "proposed": "Бенедикт",
+      "current": [
+        "Бенедикт"
+      ]
+    },
+    {
+      "name": "Fareeansis",
+      "proposed": "Фариансис",
+      "current": [
+        "Фариансис"
+      ]
+    },
+    {
+      "name": "binding demons",
+      "proposed": "связывание демонов",
+      "current": [
+        "связывание демонов"
+      ]
+    },
+    {
+      "name": "11d8+11",
+      "proposed": "11к8+11",
+      "current": [
+        "11к8+11"
+      ]
+    },
+    {
+      "name": "3d6+3",
+      "proposed": "3к6+3",
+      "current": [
+        "3к6+3"
+      ]
+    },
+    {
+      "name": "1d8+1",
+      "proposed": "1к8+1",
+      "current": [
+        "1к8+1"
+      ]
+    },
+    {
+      "name": "+1 light crossbow",
+      "proposed": "лёгкий арбалет +1",
+      "current": [
+        "лёгкий арбалет +1"
+      ]
+    },
+    {
+      "name": "fiendish familiar",
+      "proposed": "фамильяр-изверг",
+      "current": [
+        "фамильяр-изверг"
+      ]
+    },
+    {
+      "name": "Garuin",
+      "proposed": "Гаурин",
+      "current": [
+        "Гаурин"
+      ]
+    },
+    {
+      "name": "imp",
+      "proposed": "бес",
+      "current": [
+        "бес"
+      ]
+    },
+    {
+      "name": "inimical casting",
+      "proposed": "враждебное колдовство",
+      "current": [
+        "враждебное колдовство"
+      ]
+    },
+    {
+      "name": "iron sign",
+      "proposed": "железный знак",
+      "current": [
+        "железный знак"
+      ]
+    },
+    {
+      "name": "master summoner",
+      "proposed": "мастер призыва",
+      "current": [
+        "мастер призыва"
+      ]
+    },
+    {
+      "name": "Greater Spell Focus (Conjuration)",
+      "proposed": "Высший фокус на заклинаниях (вызов)",
+      "current": [
+        "Высший фокус на заклинаниях (вызов)"
+      ]
+    },
+    {
+      "name": "Transdimensional Spell",
+      "proposed": "Межпространственное заклинание",
+      "current": [
+        "Межпространственное заклинание"
+      ]
+    },
+    {
+      "name": "magic circle against law",
+      "proposed": "магический круг против закона",
+      "current": [
+        "магический круг против закона"
+      ]
+    },
+    {
+      "name": "dispel law",
+      "proposed": "рассеивание закона",
+      "current": [
+        "рассеивание закона"
+      ]
+    },
+    {
+      "name": "calling diagram",
+      "proposed": "диаграмма зова",
+      "current": [
+        "диаграмма зова"
+      ]
+    },
+    {
+      "name": "opposed Charisma checks",
+      "proposed": "встречные проверки Харизмы",
+      "current": [
+        "встречные проверки Харизмы"
+      ]
+    },
+    {
+      "name": "undetectable alignment",
+      "proposed": "неопределимое мировоззрение",
+      "current": [
+        "неопределимое мировоззрение"
+      ]
+    },
+    {
+      "name": "extended bull's strength",
+      "proposed": "продлённая бычья сила",
+      "current": [
+        "продлённая бычья сила"
+      ]
+    },
+    {
+      "name": "Suffering",
+      "proposed": "Страдание",
+      "current": [
+        "Страдание"
+      ]
+    },
+    {
+      "name": "pain touch",
+      "proposed": "касание боли",
+      "current": [
+        "касание боли"
+      ]
+    },
+    {
+      "name": "living creature",
+      "proposed": "живое существо",
+      "current": [
+        "живое существо"
+      ]
+    },
+    {
+      "name": "Nar Demonbinder Spells Known",
+      "proposed": "известные заклинания нарской укротительницы демонов",
+      "current": [
+        "известные заклинания нарской укротительницы демонов"
+      ]
+    },
+    {
+      "name": "Beltyn's burning blood",
+      "proposed": "пылающая кровь Белтина",
+      "current": [
+        "пылающая кровь Белтина"
+      ]
+    },
+    {
+      "name": "Beltyn",
+      "proposed": "Белтин",
+      "current": [
+        "Белтин"
+      ]
+    },
+    {
+      "name": "fiendform",
+      "proposed": "облик изверга",
+      "current": [
+        "облик изверга"
+      ]
+    },
+    {
+      "name": "potion of inflict light wounds",
+      "proposed": "зелье нанесения лёгких ран",
+      "current": [
+        "зелье нанесения лёгких ран"
+      ]
+    },
+    {
+      "name": "CLW",
+      "proposed": "CLW",
+      "current": [
+        "CLW"
+      ]
+    },
+    {
+      "name": "potion of poison",
+      "proposed": "зелье яда",
+      "current": [
+        "зелье яда"
+      ]
+    },
+    {
+      "name": "Heward's handy haversack",
+      "proposed": "удобный рюкзак Хеварда",
+      "current": [
+        "удобный рюкзак Хеварда"
+      ]
+    },
+    {
+      "name": "Heward",
+      "proposed": "Хевард",
+      "current": [
+        "Хевард"
+      ]
+    },
+    {
+      "name": "iron filings",
+      "proposed": "железные опилки",
+      "current": [
+        "железные опилки"
+      ]
+    },
+    {
+      "name": "effective 14d8",
+      "proposed": "эффективные 14к8",
+      "current": [
+        "эффективные 14к8"
+      ]
+    },
+    {
+      "name": "Regeneration",
+      "proposed": "Регенерация",
+      "current": [
+        "регенерация",
+        "Регенерация"
+      ]
+    },
+    {
+      "name": "see in darkness",
+      "proposed": "зрение во тьме",
+      "current": [
+        "зрение во тьме"
+      ]
+    },
+    {
+      "name": "Weapon Finesse (sting)",
+      "proposed": "Искусное владение оружием (жало)",
+      "current": [
+        "Искусное владение оружием (жало)"
+      ]
+    },
+    {
+      "name": "temporary Dexterity damage",
+      "proposed": "временный урон Ловкости",
+      "current": [
+        "временный урон Ловкости"
+      ]
+    },
+    {
+      "name": "self only",
+      "proposed": "только на себя",
+      "current": [
+        "только на себя"
+      ]
+    },
+    {
+      "name": "raven",
+      "proposed": "ворон",
+      "current": [
+        "ворон"
+      ]
+    },
+    {
+      "name": "Transdimensional Spell [Metamagic]",
+      "proposed": "Межпространственное заклинание [Метамагия]",
+      "current": [
+        "Межпространственное заклинание [Метамагия]"
+      ]
+    },
+    {
+      "name": "Metamagic",
+      "proposed": "Метамагия",
+      "current": [
+        "Метамагия"
+      ]
+    },
+    {
+      "name": "coexistent planes",
+      "proposed": "сосуществующие планы",
+      "current": [
+        "сосуществующие планы"
+      ]
+    },
+    {
+      "name": "blinking",
+      "proposed": "мерцать",
+      "current": [
+        "мерцать"
+      ]
+    },
+    {
+      "name": "shadow walking",
+      "proposed": "хождение по теням",
+      "current": [
+        "хождение по теням"
+      ]
+    },
+    {
+      "name": "manifested ghosts",
+      "proposed": "проявившиеся призраки",
+      "current": [
+        "проявившиеся призраки"
+      ]
+    },
+    {
+      "name": "force spells",
+      "proposed": "заклинания чистой силы",
+      "current": [
+        "заклинания чистой силы"
+      ]
+    },
+    {
+      "name": "Plot Director",
+      "proposed": "ответственный за развитие сюжета",
+      "current": [
+        "ответственный за развитие сюжета"
+      ]
+    },
+    {
+      "name": "Living Force Campaign Guide",
+      "proposed": "Living Force Campaign Guide",
+      "current": [
+        "Living Force Campaign Guide"
+      ]
+    }
+  ]
+}

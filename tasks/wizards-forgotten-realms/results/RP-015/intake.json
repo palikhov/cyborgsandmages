@@ -1,0 +1,43 @@
+{
+  "id": "RP-015",
+  "slug": "realms-personalities-alak-abaeir",
+  "hashes": {
+    "draft": "beeeebe99ccefff2d75a9707df645df1f382288ac349f7f372a0b2968b8a0da3",
+    "snapshot": "2876ebb0dc66f77c1f18b087c38ddf1ab4c007d9b69fd5609cf1bffb5d1e1277",
+    "glossary": "5c27271fc30ba35318272d7c40fd258db6ba580715bb2b703ac67917fd6ca74d"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "assassin",
+      "proposed": "убийца",
+      "current": [
+        "убийца"
+      ]
+    },
+    {
+      "name": "consort",
+      "proposed": "любовник",
+      "current": [
+        "супруга",
+        "возлюбленный"
+      ]
+    },
+    {
+      "name": "Death Attack",
+      "proposed": "смертельная атака",
+      "current": [
+        "Смертельная атака"
+      ]
+    },
+    {
+      "name": "Dex bonus to AC",
+      "proposed": "бонус Ловкости к КЗ",
+      "current": [
+        "бонус Ловкости к КЗ"
+      ]
+    }
+  ]
+}

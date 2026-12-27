@@ -1,0 +1,665 @@
+{
+  "id": "WN-028",
+  "slug": "wyrms-of-the-north-voaraghamanthar",
+  "hashes": {
+    "draft": "9f78afd6d0f9a2acf1b087392dbbf74ee73aa2e941231df9b3e0a84bae4507e2",
+    "snapshot": "c9f7a78378b4452f05800d19ff3f1cf61a290d2331687105c9f8bc4ec6a90f9b",
+    "glossary": "f01d4b0445547522335b5e56b3ffa315f3622f031945c3f7b923252ae20fc8c1"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Voaraghamanthar, \"the Black Death\"",
+      "proposed": "Змии Севера. Воарагамантар, Чёрная Смерть",
+      "current": [
+        "Змии Севера. Воарагамантар, Чёрная Смерть"
+      ]
+    },
+    {
+      "name": "Voaraghamanthar, “the Black Death”",
+      "proposed": "Воарагамантар, Чёрная Смерть",
+      "current": [
+        "Воарагамантар, Чёрная Смерть"
+      ]
+    },
+    {
+      "name": "Voaraghamanthar",
+      "proposed": "Воарагамантар",
+      "current": [
+        "Воарагамантар"
+      ]
+    },
+    {
+      "name": "the Black Death",
+      "proposed": "Чёрная Смерть",
+      "current": [
+        "Чёрная Смерть"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #258",
+      "proposed": "журнал Dragon № 258",
+      "current": [
+        "журнал Dragon № 258"
+      ]
+    },
+    {
+      "name": "adult black dragon",
+      "proposed": "взрослый чёрный дракон",
+      "current": [
+        "взрослый чёрный дракон"
+      ]
+    },
+    {
+      "name": "cell",
+      "proposed": "ячейка",
+      "current": [
+        "ячейка"
+      ]
+    },
+    {
+      "name": "Waervaerendor",
+      "proposed": "Ваэрвендор",
+      "current": [
+        "Ваэрвендор"
+      ]
+    },
+    {
+      "name": "the Rapacious Raider",
+      "proposed": "Алчный Налётчик",
+      "current": [
+        "Алчный Налётчик"
+      ]
+    },
+    {
+      "name": "Weszlum",
+      "proposed": "Везлум",
+      "current": [
+        "Везлум"
+      ]
+    },
+    {
+      "name": "Wulzour",
+      "proposed": "Вулзур",
+      "current": [
+        "Вулзур"
+      ]
+    },
+    {
+      "name": "Wyrm of the Mere",
+      "proposed": "Змий с Болота",
+      "current": [
+        "Змий с Болота"
+      ]
+    },
+    {
+      "name": "The Mere of Dead Men",
+      "proposed": "Болото Мёртвых Людей",
+      "current": [
+        "Болото Мёртвых Людей"
+      ]
+    },
+    {
+      "name": "the Mere",
+      "proposed": "Болото",
+      "current": [
+        "Болото"
+      ]
+    },
+    {
+      "name": "skiff",
+      "proposed": "челнок",
+      "current": [
+        "челнок"
+      ]
+    },
+    {
+      "name": "quicksand",
+      "proposed": "зыбучие пески",
+      "current": [
+        "зыбучие пески"
+      ]
+    },
+    {
+      "name": "penanggalan",
+      "proposed": "пенанггалан",
+      "current": [
+        "пенанггалан"
+      ]
+    },
+    {
+      "name": "sea zombies",
+      "proposed": "морские зомби",
+      "current": [
+        "морские зомби"
+      ]
+    },
+    {
+      "name": "darktentacles",
+      "proposed": "тёмный щупальник",
+      "current": [
+        "тёмный щупальник"
+      ]
+    },
+    {
+      "name": "giant leech",
+      "proposed": "гигантская пиявка",
+      "current": [
+        "гигантская пиявка"
+      ]
+    },
+    {
+      "name": "aballin",
+      "proposed": "абаллин",
+      "current": [
+        "абаллин"
+      ]
+    },
+    {
+      "name": "flying fangs",
+      "proposed": "летучие клыки",
+      "current": [
+        "летучие клыки"
+      ]
+    },
+    {
+      "name": "giant frogs",
+      "proposed": "гигантские лягушки",
+      "current": [
+        "гигантские лягушки"
+      ]
+    },
+    {
+      "name": "giant toads",
+      "proposed": "гигантские жабы",
+      "current": [
+        "гигантские жабы"
+      ]
+    },
+    {
+      "name": "meazel",
+      "proposed": "мизель",
+      "current": [
+        "мизель"
+      ]
+    },
+    {
+      "name": "monitor lizard",
+      "proposed": "варан",
+      "current": [
+        "варан"
+      ]
+    },
+    {
+      "name": "Mere History",
+      "proposed": "История Болота",
+      "current": [
+        "История Болота"
+      ]
+    },
+    {
+      "name": "Year of the Shattered Scepter",
+      "proposed": "Год Расколотого Скипетра",
+      "current": [
+        "Год Расколотого Скипетра"
+      ]
+    },
+    {
+      "name": "Phloem",
+      "proposed": "Фалорм",
+      "current": [
+        "Фалорм"
+      ]
+    },
+    {
+      "name": "Iniarv's Tower",
+      "proposed": "башня Иниарва",
+      "current": [
+        "башня Иниарва"
+      ]
+    },
+    {
+      "name": "Iniarv",
+      "proposed": "Иниарв",
+      "current": [
+        "Иниарв"
+      ]
+    },
+    {
+      "name": "Uthtower",
+      "proposed": "Уттауэр",
+      "current": [
+        "Уттауэр"
+      ]
+    },
+    {
+      "name": "King Uth VII",
+      "proposed": "король Ут VII",
+      "current": [
+        "король Ут VII"
+      ]
+    },
+    {
+      "name": "Uth VII",
+      "proposed": "Ут VII",
+      "current": [
+        "Ут VII"
+      ]
+    },
+    {
+      "name": "Curse of Iniarv",
+      "proposed": "Проклятие Иниарва",
+      "current": [
+        "Проклятие Иниарва"
+      ]
+    },
+    {
+      "name": "Uruth Ukrypt",
+      "proposed": "Урут Укрипт",
+      "current": [
+        "Урут Укрипт"
+      ]
+    },
+    {
+      "name": "Year of the Ensorceled Kings",
+      "proposed": "Год Заколдованных Королей",
+      "current": [
+        "Год Заколдованных Королей"
+      ]
+    },
+    {
+      "name": "Delimbiyran",
+      "proposed": "Делимбийран",
+      "current": [
+        "Делимбийран"
+      ]
+    },
+    {
+      "name": "Kingdom of Man",
+      "proposed": "Королевство Людей",
+      "current": [
+        "Королевство Людей"
+      ]
+    },
+    {
+      "name": "Castle Naerytar",
+      "proposed": "замок Наэритар",
+      "current": [
+        "замок Наэритар"
+      ]
+    },
+    {
+      "name": "Holk House",
+      "proposed": "Дом Холка",
+      "current": [
+        "Дом Холка"
+      ]
+    },
+    {
+      "name": "Mornhaven Towers",
+      "proposed": "башни Морнхейвена",
+      "current": [
+        "башни Морнхейвена"
+      ]
+    },
+    {
+      "name": "Wolfhill House",
+      "proposed": "Дом Вулфхилла",
+      "current": [
+        "Дом Вулфхилла"
+      ]
+    },
+    {
+      "name": "Chardansearavitriol",
+      "proposed": "Чардансеаравитриол",
+      "current": [
+        "Чардансеаравитриол"
+      ]
+    },
+    {
+      "name": "Ebondeath",
+      "proposed": "Эбеновая Смерть",
+      "current": [
+        "Эбеновая Смерть"
+      ]
+    },
+    {
+      "name": "the Uthtower",
+      "proposed": "башня Уттауэр",
+      "current": [
+        "башня Уттауэр"
+      ]
+    },
+    {
+      "name": "Year of the Lone Lark",
+      "proposed": "Год Одинокого Жаворонка",
+      "current": [
+        "Год Одинокого Жаворонка"
+      ]
+    },
+    {
+      "name": "Year of the Spouting Fish",
+      "proposed": "Год Рыбы-Фонтана",
+      "current": [
+        "Год Рыбы, Пускающей Фонтан"
+      ]
+    },
+    {
+      "name": "Strongor Bonebag",
+      "proposed": "Стронгор Мешок Костей",
+      "current": [
+        "Стронгор Мешок Костей"
+      ]
+    },
+    {
+      "name": "Strongor",
+      "proposed": "Стронгор",
+      "current": [
+        "Стронгор"
+      ]
+    },
+    {
+      "name": "Bonebag",
+      "proposed": "Мешок Костей",
+      "current": [
+        "Мешок Костей"
+      ]
+    },
+    {
+      "name": "Priest of Myrkul",
+      "proposed": "жрец Миркула",
+      "current": [
+        "жрец Миркула"
+      ]
+    },
+    {
+      "name": "Sacred Ones",
+      "proposed": "Священные",
+      "current": [
+        "Священные"
+      ]
+    },
+    {
+      "name": "Lord of Bones",
+      "proposed": "Владыка Костей",
+      "current": [
+        "Владыка Костей"
+      ]
+    },
+    {
+      "name": "apotheosis",
+      "proposed": "обожествление",
+      "current": [
+        "обожествление"
+      ]
+    },
+    {
+      "name": "pantheon",
+      "proposed": "пантеон",
+      "current": [
+        "пантеон"
+      ]
+    },
+    {
+      "name": "Mausoleum of the Ebondeath",
+      "proposed": "Мавзолей Эбеновой Смерти",
+      "current": [
+        "Мавзолей Эбеновой Смерти"
+      ]
+    },
+    {
+      "name": "Ebondeath Sect",
+      "proposed": "секта Эбеновой Смерти",
+      "current": [
+        "секта Эбеновой Смерти"
+      ]
+    },
+    {
+      "name": "Uruth",
+      "proposed": "Урут",
+      "current": [
+        "Урут"
+      ]
+    },
+    {
+      "name": "Year of Crimson Magics",
+      "proposed": "Год Багряных Чар",
+      "current": [
+        "Год Багряных Чар"
+      ]
+    },
+    {
+      "name": "Year of the Dragon Altar",
+      "proposed": "Год Драконьего Алтаря",
+      "current": [
+        "Год Драконьего Алтаря"
+      ]
+    },
+    {
+      "name": "Eye of Myrkul",
+      "proposed": "Око Миркула",
+      "current": [
+        "Око Миркула"
+      ]
+    },
+    {
+      "name": "rings of Myrkul",
+      "proposed": "кольца Миркула",
+      "current": [
+        "кольца Миркула"
+      ]
+    },
+    {
+      "name": "the Reaper",
+      "proposed": "Жнец",
+      "current": [
+        "Жнец"
+      ]
+    },
+    {
+      "name": "Myrkulites",
+      "proposed": "почитатели Миркула",
+      "current": [
+        "почитатели Миркула"
+      ]
+    },
+    {
+      "name": "the Mausoleum",
+      "proposed": "Мавзолей",
+      "current": [
+        "Мавзолей"
+      ]
+    },
+    {
+      "name": "Crown of Horns",
+      "proposed": "Корона Рогов",
+      "current": [
+        "Корона Рогов"
+      ]
+    },
+    {
+      "name": "risen dead",
+      "proposed": "«восставшие мертвецы»",
+      "current": [
+        "«восставшие мертвецы»"
+      ]
+    },
+    {
+      "name": "Twinned Crown of Yarlith",
+      "proposed": "Парная корона Ярлита",
+      "current": [
+        "Парная корона Ярлита"
+      ]
+    },
+    {
+      "name": "Yarlith",
+      "proposed": "Ярлит",
+      "current": [
+        "Ярлит"
+      ]
+    },
+    {
+      "name": "The Black Brothers",
+      "proposed": "Чёрные Братья",
+      "current": [
+        "Чёрные Братья"
+      ]
+    },
+    {
+      "name": "hatchling",
+      "proposed": "только что вылупившийся драконёнок",
+      "current": [
+        "только что вылупившийся драконёнок"
+      ]
+    },
+    {
+      "name": "Twin Crowns of Myrmoran",
+      "proposed": "Короны-Близнецы Мирморана",
+      "current": [
+        "Короны-Близнецы Мирморана"
+      ]
+    },
+    {
+      "name": "Myrmoran",
+      "proposed": "Мирморан",
+      "current": [
+        "Мирморан"
+      ]
+    },
+    {
+      "name": "Twinned Crown of Uthtower",
+      "proposed": "Парная корона Уттауэра",
+      "current": [
+        "Парная корона Уттауэра"
+      ]
+    },
+    {
+      "name": "Encountering the Wyrm of the Mere",
+      "proposed": "Встреча со Змием с Болота",
+      "current": [
+        "Встреча со Змием с Болота"
+      ]
+    },
+    {
+      "name": "dust of disappearance",
+      "proposed": "пыль исчезновения",
+      "current": [
+        "пыль исчезновения"
+      ]
+    },
+    {
+      "name": "Iniarv's unseen voice",
+      "proposed": "незримый голос Иниарва",
+      "current": [
+        "незримый голос Иниарва"
+      ]
+    },
+    {
+      "name": "Task",
+      "proposed": "Таск",
+      "current": [
+        "Таск"
+      ]
+    },
+    {
+      "name": "air spores",
+      "proposed": "воздушные споры",
+      "current": [
+        "воздушные споры"
+      ]
+    },
+    {
+      "name": "Black Claws Up Close",
+      "proposed": "Чёрные когти вблизи",
+      "current": [
+        "Чёрные когти вблизи"
+      ]
+    },
+    {
+      "name": "ring of fire resistance (major)",
+      "proposed": "большое кольцо сопротивления огню",
+      "current": [
+        "большое кольцо сопротивления огню"
+      ]
+    },
+    {
+      "name": "cone of acid",
+      "proposed": "конус кислоты",
+      "current": [
+        "конус кислоты"
+      ]
+    },
+    {
+      "name": "cubic feet",
+      "proposed": "кубические футы",
+      "current": [
+        "кубические футы"
+      ]
+    },
+    {
+      "name": "ice dagger",
+      "proposed": "ледяной кинжал",
+      "current": [
+        "ледяной кинжал"
+      ]
+    },
+    {
+      "name": "summon undead I",
+      "proposed": "призыв нежити I",
+      "current": [
+        "призыв нежити I"
+      ]
+    },
+    {
+      "name": "daze monster",
+      "proposed": "ошеломление чудовища",
+      "current": [
+        "ошеломление чудовища"
+      ]
+    },
+    {
+      "name": "death armor",
+      "proposed": "доспех смерти",
+      "current": [
+        "доспех смерти"
+      ]
+    },
+    {
+      "name": "summon undead III",
+      "proposed": "призыв нежити III",
+      "current": [
+        "призыв нежити III"
+      ]
+    },
+    {
+      "name": "shadow hand",
+      "proposed": "теневая рука",
+      "current": [
+        "теневая рука"
+      ]
+    },
+    {
+      "name": "summon undead V",
+      "proposed": "призыв нежити V",
+      "current": [
+        "призыв нежити V"
+      ]
+    },
+    {
+      "name": "fire spiders",
+      "proposed": "огненные пауки",
+      "current": [
+        "огненные пауки"
+      ]
+    },
+    {
+      "name": "Nick Tompkins",
+      "proposed": "Ник Томпкинс",
+      "current": [
+        "Ник Томпкинс"
+      ]
+    }
+  ]
+}

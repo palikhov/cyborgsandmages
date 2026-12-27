@@ -1,0 +1,540 @@
+{
+  "id": "WN-022",
+  "slug": "wyrms-of-the-north-palarandusk",
+  "hashes": {
+    "draft": "b357146fc513e46ea9fdd42ad428f1585ef6924a1723764eec917c0c96b582ed",
+    "snapshot": "ae8aca1abb2c2dd765e1368a849bd77d9b56eba290afc7f70bcc2ad9222b224e",
+    "glossary": "cc5972060a15e0943f312b05fc4d37ecf5fbc3de487f7edc6dde64cea0f479dc"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Palarandusk, \"The Unseen Protector\"",
+      "proposed": "Змии Севера. Паларандаск, Незримый Защитник",
+      "current": [
+        "Змии Севера. Паларандаск, Незримый Защитник"
+      ]
+    },
+    {
+      "name": "Palarandusk, “The Unseen Protector”",
+      "proposed": "Паларандаск, Незримый Защитник",
+      "current": [
+        "Паларандаск, Незримый Защитник"
+      ]
+    },
+    {
+      "name": "Palarandusk",
+      "proposed": "Паларандаск",
+      "current": [
+        "Паларандаск"
+      ]
+    },
+    {
+      "name": "The Unseen Protector",
+      "proposed": "Незримый Защитник",
+      "current": [
+        "Незримый Защитник"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #252",
+      "proposed": "журнал Dragon № 252",
+      "current": [
+        "журнал Dragon № 252"
+      ]
+    },
+    {
+      "name": "Ieirithymbul",
+      "proposed": "Иейритимбул",
+      "current": [
+        "Иейритимбул"
+      ]
+    },
+    {
+      "name": "Mount Stemhelm",
+      "proposed": "гора Стемхельм",
+      "current": [
+        "гора Стемхельм"
+      ]
+    },
+    {
+      "name": "Mount Ardabad",
+      "proposed": "гора Ардабад",
+      "current": [
+        "гора Ардабад"
+      ]
+    },
+    {
+      "name": "Mount Pheldaer",
+      "proposed": "гора Фелдаэр",
+      "current": [
+        "гора Фелдаэр"
+      ]
+    },
+    {
+      "name": "Braeder's Pit",
+      "proposed": "Яма Браэдера",
+      "current": [
+        "Яма Браэдера"
+      ]
+    },
+    {
+      "name": "Felrenden",
+      "proposed": "Фелренден",
+      "current": [
+        "Фелренден"
+      ]
+    },
+    {
+      "name": "gnome trading band",
+      "proposed": "ватага гномов-торговцев",
+      "current": [
+        "ватага гномов-торговцев"
+      ]
+    },
+    {
+      "name": "Ardabad",
+      "proposed": "Ардабад",
+      "current": [
+        "Ардабад"
+      ]
+    },
+    {
+      "name": "Braeder",
+      "proposed": "Браэдер",
+      "current": [
+        "Браэдер"
+      ]
+    },
+    {
+      "name": "Pheldaer",
+      "proposed": "Фелдаэр",
+      "current": [
+        "Фелдаэр"
+      ]
+    },
+    {
+      "name": "Ieirithyn gnomes",
+      "proposed": "гномы-иейритины",
+      "current": [
+        "гномы-иейритины"
+      ]
+    },
+    {
+      "name": "Ieirithyn",
+      "proposed": "иейритины",
+      "current": [
+        "иейритины"
+      ]
+    },
+    {
+      "name": "the Pit",
+      "proposed": "Яма",
+      "current": [
+        "Яма"
+      ]
+    },
+    {
+      "name": "Forgebar dwarves",
+      "proposed": "дварфы клана Форджбар",
+      "current": [
+        "дварфы клана Форджбар"
+      ]
+    },
+    {
+      "name": "Forgebar",
+      "proposed": "Форджбар",
+      "current": [
+        "Форджбар"
+      ]
+    },
+    {
+      "name": "hill dwarf",
+      "proposed": "холмовой дварф",
+      "current": [
+        "холмовой дварф"
+      ]
+    },
+    {
+      "name": "Mount Galardrym",
+      "proposed": "гора Галардрим",
+      "current": [
+        "гора Галардрим"
+      ]
+    },
+    {
+      "name": "guardian spirit",
+      "proposed": "дух-хранитель",
+      "current": [
+        "дух-хранитель"
+      ]
+    },
+    {
+      "name": "the Protector",
+      "proposed": "Защитник",
+      "current": [
+        "Защитник"
+      ]
+    },
+    {
+      "name": "send-forth",
+      "proposed": "«посланец»",
+      "current": [
+        "«проекция»"
+      ]
+    },
+    {
+      "name": "semisolid form",
+      "proposed": "полутелесный облик",
+      "current": [
+        "полутелесный облик"
+      ]
+    },
+    {
+      "name": "physical attack",
+      "proposed": "физическая атака",
+      "current": [
+        "физическая атака"
+      ]
+    },
+    {
+      "name": "movement rate",
+      "proposed": "скорость передвижения",
+      "current": [
+        "скорость передвижения"
+      ]
+    },
+    {
+      "name": "solid form",
+      "proposed": "телесный облик",
+      "current": [
+        "телесный облик"
+      ]
+    },
+    {
+      "name": "gold great wyrm",
+      "proposed": "великий золотой Змий",
+      "current": [
+        "великий золотой Змий"
+      ]
+    },
+    {
+      "name": "Coast Road",
+      "proposed": "Прибрежная дорога",
+      "current": [
+        "Прибрежная дорога"
+      ]
+    },
+    {
+      "name": "trading parties",
+      "proposed": "торговые отряды",
+      "current": [
+        "торговые отряды"
+      ]
+    },
+    {
+      "name": "trademoots",
+      "proposed": "торговые собрания",
+      "current": [
+        "торговые собрания"
+      ]
+    },
+    {
+      "name": "nausea",
+      "proposed": "тошнота",
+      "current": [
+        "тошнота"
+      ]
+    },
+    {
+      "name": "The Sun Dragon",
+      "proposed": "Солнечный Дракон",
+      "current": [
+        "Солнечный Дракон"
+      ]
+    },
+    {
+      "name": "Mileirigath",
+      "proposed": "Милейригат",
+      "current": [
+        "Милейригат"
+      ]
+    },
+    {
+      "name": "Rauragh",
+      "proposed": "Раураг",
+      "current": [
+        "Раураг"
+      ]
+    },
+    {
+      "name": "Radiglar \"the Worm-tamer\"",
+      "proposed": "Радиглар по прозвищу «Укротитель Змиев»",
+      "current": [
+        "Радиглар по прозвищу «Укротитель Змиев»"
+      ]
+    },
+    {
+      "name": "Radiglar",
+      "proposed": "Радиглар",
+      "current": [
+        "Радиглар"
+      ]
+    },
+    {
+      "name": "the Worm-tamer",
+      "proposed": "Укротитель Змиев",
+      "current": [
+        "Укротитель Змиев"
+      ]
+    },
+    {
+      "name": "Koroaver's Raiders",
+      "proposed": "«Налётчики Короавера»",
+      "current": [
+        "«Налётчики Короавера»"
+      ]
+    },
+    {
+      "name": "Koroaver",
+      "proposed": "Короавер",
+      "current": [
+        "Короавер"
+      ]
+    },
+    {
+      "name": "Dark Network",
+      "proposed": "Чёрная Сеть",
+      "current": [
+        "Чёрная Сеть"
+      ]
+    },
+    {
+      "name": "Palarandusk's Lair",
+      "proposed": "Логово Паларандаска",
+      "current": [
+        "Логово Паларандаска"
+      ]
+    },
+    {
+      "name": "Palarandusk's Domain",
+      "proposed": "Владения Паларандаска",
+      "current": [
+        "Владения Паларандаска"
+      ]
+    },
+    {
+      "name": "good alignment",
+      "proposed": "доброе мировоззрение",
+      "current": [
+        "доброе мировоззрение"
+      ]
+    },
+    {
+      "name": "The Deeds of Palarandusk",
+      "proposed": "Деяния Паларандаска",
+      "current": [
+        "Деяния Паларандаска"
+      ]
+    },
+    {
+      "name": "41d12+287",
+      "proposed": "41к12+287",
+      "current": [
+        "41к12+287"
+      ]
+    },
+    {
+      "name": "9d4+63",
+      "proposed": "9к4+63",
+      "current": [
+        "9к4+63"
+      ]
+    },
+    {
+      "name": "epic bonus",
+      "proposed": "эпический бонус",
+      "current": [
+        "эпический бонус"
+      ]
+    },
+    {
+      "name": "4d8",
+      "proposed": "4к8",
+      "current": [
+        "4к8"
+      ]
+    },
+    {
+      "name": "cone of weakening gas",
+      "proposed": "конус ослабляющего газа",
+      "current": [
+        "конус ослабляющего газа"
+      ]
+    },
+    {
+      "name": "spectral touch",
+      "proposed": "касание призрака",
+      "current": [
+        "касание призрака"
+      ]
+    },
+    {
+      "name": "detect gems",
+      "proposed": "обнаружение самоцветов",
+      "current": [
+        "обнаружение самоцветов"
+      ]
+    },
+    {
+      "name": "semi-incorporeal form",
+      "proposed": "полубестелесный облик",
+      "current": [
+        "полубестелесный облик"
+      ]
+    },
+    {
+      "name": "vulnerability to cold",
+      "proposed": "уязвимость к холоду",
+      "current": [
+        "уязвимость к холоду"
+      ]
+    },
+    {
+      "name": "Greater Spell Penetration",
+      "proposed": "Высшее проникновение заклинаний",
+      "current": [
+        "Высшее проникновение заклинаний"
+      ]
+    },
+    {
+      "name": "Improved Spell Capacity",
+      "proposed": "Увеличение запаса заклинаний",
+      "current": [
+        "Увеличение запаса заклинаний"
+      ]
+    },
+    {
+      "name": "Spell Knowledge",
+      "proposed": "Знаток заклинаний",
+      "current": [
+        "Знаток заклинаний"
+      ]
+    },
+    {
+      "name": "maximum hit points",
+      "proposed": "максимум хитов",
+      "current": [
+        "максимум хитов"
+      ]
+    },
+    {
+      "name": "stone of good luck",
+      "proposed": "камень удачи",
+      "current": [
+        "камень удачи"
+      ]
+    },
+    {
+      "name": "Gedlee's electric loop",
+      "proposed": "электрическая петля Гедли",
+      "current": [
+        "электрическая петля Гедли"
+      ]
+    },
+    {
+      "name": "Gedlee",
+      "proposed": "Гедли",
+      "current": [
+        "Гедли"
+      ]
+    },
+    {
+      "name": "hand of divinity",
+      "proposed": "длань божества",
+      "current": [
+        "длань божества"
+      ]
+    },
+    {
+      "name": "gaseous form",
+      "proposed": "газообразная форма",
+      "current": [
+        "газообразная форма"
+      ]
+    },
+    {
+      "name": "whipstrike",
+      "proposed": "удар хлыста",
+      "current": [
+        "удар хлыста"
+      ]
+    },
+    {
+      "name": "monstrous regeneration",
+      "proposed": "чудовищная регенерация",
+      "current": [
+        "чудовищная регенерация"
+      ]
+    },
+    {
+      "name": "fortunate fate",
+      "proposed": "счастливая судьба",
+      "current": [
+        "счастливая судьба"
+      ]
+    },
+    {
+      "name": "moment of prescience",
+      "proposed": "миг предвидения",
+      "current": [
+        "миг предвидения"
+      ]
+    },
+    {
+      "name": "undeath's eternal foe",
+      "proposed": "вечный враг нежити",
+      "current": [
+        "вечный враг нежити"
+      ]
+    },
+    {
+      "name": "Palarandusk's Magic",
+      "proposed": "Магия Паларандаска",
+      "current": [
+        "Магия Паларандаска"
+      ]
+    },
+    {
+      "name": "Air",
+      "proposed": "воздух",
+      "current": [
+        "воздух",
+        "Воздух"
+      ]
+    },
+    {
+      "name": "Palarandusk's Fate",
+      "proposed": "Судьба Паларандаска",
+      "current": [
+        "Судьба Паларандаска"
+      ]
+    },
+    {
+      "name": "Steven Domkowski",
+      "proposed": "Стивен Домковски",
+      "current": [
+        "Стивен Домковски"
+      ]
+    },
+    {
+      "name": "Domkowski",
+      "proposed": "Домковски",
+      "current": [
+        "Домковски"
+      ]
+    }
+  ]
+}

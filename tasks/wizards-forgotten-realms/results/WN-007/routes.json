@@ -1,0 +1,39 @@
+{
+  "id": "WN-007",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020828wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Galadaeros Sunset Flame.html",
+      "title": "Wyrms of the North: Galadaeros, \"Sunset Flame\"",
+      "printId": "dnd/wn/20020828a",
+      "listedId": "fr/fx20020828wn",
+      "encoding": "utf-8",
+      "sha256": "350b7792a300f3fd71660efde2e34f9d1806688ea0a4556466122aaf577bc67c",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_239_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/c00b4fda309d400c916001f2b4e21347dbe53bf9b46a429158d5406a25674fdd.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101200955id_/http://archive.wizards.com/dnd/images/dragon_239_med.jpg",
+      "sha256": "c00b4fda309d400c916001f2b4e21347dbe53bf9b46a429158d5406a25674fdd",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

@@ -1,0 +1,392 @@
+{
+  "id": "RP-013",
+  "slug": "realms-personalities-sindonish",
+  "hashes": {
+    "draft": "47aa053f657016eefb8c8ba068b587b46abc7d9c5dd4aff669aaa4f626b9ee45",
+    "snapshot": "bbfef6be969e573f747187717b040f6fdb1f613d602be7abc32a23a3c773d811",
+    "glossary": "900adfc4ab898dc6c02eb2c85c207773036414c506936fde47254809f90e67b9"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms Personalities - Sindonish, Monk of the Yellow Rose",
+      "proposed": "Личности Королевств. Синдониш, монах Жёлтой Розы",
+      "current": [
+        "Личности Королевств. Синдониш, монах Жёлтой Розы"
+      ]
+    },
+    {
+      "name": "Sindonish, Monk of the Yellow Rose",
+      "proposed": "Синдониш, монах Жёлтой Розы",
+      "current": [
+        "Синдониш, монах Жёлтой Розы"
+      ]
+    },
+    {
+      "name": "Sindonish",
+      "proposed": "Синдониш",
+      "current": [
+        "Синдониш"
+      ]
+    },
+    {
+      "name": "Monk of the Yellow Rose",
+      "proposed": "монах Жёлтой Розы",
+      "current": [
+        "монах Жёлтой Розы"
+      ]
+    },
+    {
+      "name": "Yellow Rose",
+      "proposed": "Жёлтая Роза",
+      "current": [
+        "Жёлтая Роза"
+      ]
+    },
+    {
+      "name": "Monks of the Dark Moon",
+      "proposed": "Монахи Тёмной Луны",
+      "current": [
+        "Монахи Тёмной Луны"
+      ]
+    },
+    {
+      "name": "Dark Moon",
+      "proposed": "Тёмная Луна",
+      "current": [
+        "Тёмная Луна"
+      ]
+    },
+    {
+      "name": "Golden Cup",
+      "proposed": "Золотая Чаша",
+      "current": [
+        "Золотая Чаша"
+      ]
+    },
+    {
+      "name": "unarmed attacks",
+      "proposed": "безоружные атаки",
+      "current": [
+        "безоружные атаки"
+      ]
+    },
+    {
+      "name": "nunchaku",
+      "proposed": "нунчаки",
+      "current": [
+        "нунчаки"
+      ]
+    },
+    {
+      "name": "shuriken",
+      "proposed": "сюрикен",
+      "current": [
+        "сюрикен"
+      ]
+    },
+    {
+      "name": "kama",
+      "proposed": "серп кама",
+      "current": [
+        "серп кама"
+      ]
+    },
+    {
+      "name": "siangham",
+      "proposed": "сиангам",
+      "current": [
+        "сиангам"
+      ]
+    },
+    {
+      "name": "Order of the Golden Cup",
+      "proposed": "орден Золотой Чаши",
+      "current": [
+        "орден Золотой Чаши"
+      ]
+    },
+    {
+      "name": "Ninja of the Crescent Moon",
+      "proposed": "ниндзя Полумесяца",
+      "current": [
+        "ниндзя Полумесяца"
+      ]
+    },
+    {
+      "name": "8d8+24",
+      "proposed": "8к8+24",
+      "current": [
+        "8к8+24"
+      ]
+    },
+    {
+      "name": "5d8+15",
+      "proposed": "5к8+15",
+      "current": [
+        "5к8+15"
+      ]
+    },
+    {
+      "name": "1d10+2",
+      "proposed": "1к10+2",
+      "current": [
+        "1к10+2"
+      ]
+    },
+    {
+      "name": "1d6+2",
+      "proposed": "1к6+2",
+      "current": [
+        "1к6+2"
+      ]
+    },
+    {
+      "name": "Flurry of Blows",
+      "proposed": "шквал ударов",
+      "current": [
+        "шквал ударов"
+      ]
+    },
+    {
+      "name": "Kuji-Kiri",
+      "proposed": "кудзи-кири",
+      "current": [
+        "кудзи-кири"
+      ]
+    },
+    {
+      "name": "Silencing Attack",
+      "proposed": "лишающая голоса атака",
+      "current": [
+        "лишающая голоса атака"
+      ]
+    },
+    {
+      "name": "+3d6",
+      "proposed": "+3к6",
+      "current": [
+        "+3к6"
+      ]
+    },
+    {
+      "name": "Fast Climb",
+      "proposed": "быстрое лазание",
+      "current": [
+        "быстрое лазание"
+      ]
+    },
+    {
+      "name": "Fast Sneak",
+      "proposed": "быстрое подкрадывание",
+      "current": [
+        "быстрое подкрадывание"
+      ]
+    },
+    {
+      "name": "Leap of the Clouds",
+      "proposed": "облачный прыжок",
+      "current": [
+        "облачный прыжок"
+      ]
+    },
+    {
+      "name": "Purity of Body",
+      "proposed": "чистота тела",
+      "current": [
+        "чистота тела"
+      ]
+    },
+    {
+      "name": "Slow Fall",
+      "proposed": "замедленное падение",
+      "current": [
+        "замедленное падение"
+      ]
+    },
+    {
+      "name": "Still Mind",
+      "proposed": "спокойствие духа",
+      "current": [
+        "спокойствие духа"
+      ]
+    },
+    {
+      "name": "Wholeness of Body",
+      "proposed": "целостность тела",
+      "current": [
+        "целостность тела"
+      ]
+    },
+    {
+      "name": "Circle Kick",
+      "proposed": "Круговой удар ногой",
+      "current": [
+        "Круговой удар ногой"
+      ]
+    },
+    {
+      "name": "Deflect Arrows",
+      "proposed": "Отклонение стрел",
+      "current": [
+        "Отклонение стрел"
+      ]
+    },
+    {
+      "name": "Improved Unarmed Strike",
+      "proposed": "Улучшенный безоружный удар",
+      "current": [
+        "Улучшенный безоружный удар"
+      ]
+    },
+    {
+      "name": "Lightning Fists",
+      "proposed": "Молниеносные кулаки",
+      "current": [
+        "Молниеносные кулаки"
+      ]
+    },
+    {
+      "name": "Snatch Arrows",
+      "proposed": "Ловля стрел",
+      "current": [
+        "Ловля стрел"
+      ]
+    },
+    {
+      "name": "special monk weapon",
+      "proposed": "особое монашеское оружие",
+      "current": [
+        "особое монашеское оружие"
+      ]
+    },
+    {
+      "name": "2d4+5",
+      "proposed": "2к4+5",
+      "current": [
+        "2к4+5"
+      ]
+    },
+    {
+      "name": "Climb check",
+      "proposed": "проверка Лазания",
+      "current": [
+        "проверка Лазания"
+      ]
+    },
+    {
+      "name": "monk's belt",
+      "proposed": "пояс монаха",
+      "current": [
+        "пояс монаха"
+      ]
+    },
+    {
+      "name": "cloak of resistance +3",
+      "proposed": "плащ сопротивления +3",
+      "current": [
+        "плащ сопротивления +3"
+      ]
+    },
+    {
+      "name": "Non-standard Rules",
+      "proposed": "Нестандартные правила",
+      "current": [
+        "Нестандартные правила"
+      ]
+    },
+    {
+      "name": "Sword and Fist",
+      "proposed": "Меч и кулак",
+      "current": [
+        "Меч и кулак"
+      ]
+    },
+    {
+      "name": "unarmed attack roll",
+      "proposed": "бросок безоружной атаки",
+      "current": [
+        "бросок безоружной атаки"
+      ]
+    },
+    {
+      "name": "area that you threaten",
+      "proposed": "зона угрозы",
+      "current": [
+        "зона угрозы"
+      ]
+    },
+    {
+      "name": "thrown weapons",
+      "proposed": "метательное оружие",
+      "current": [
+        "метательное оружие"
+      ]
+    },
+    {
+      "name": "projectile weapons",
+      "proposed": "снаряды",
+      "current": [
+        "снаряды"
+      ]
+    },
+    {
+      "name": "bow",
+      "proposed": "лук",
+      "current": [
+        "лук"
+      ]
+    },
+    {
+      "name": "crossbow",
+      "proposed": "арбалет",
+      "current": [
+        "арбалет"
+      ]
+    },
+    {
+      "name": "Judge's Guild",
+      "proposed": "Judges Guild",
+      "current": [
+        "Judges Guild"
+      ]
+    },
+    {
+      "name": "Rolemaster",
+      "proposed": "Rolemaster",
+      "current": [
+        "Rolemaster"
+      ]
+    },
+    {
+      "name": "Shadowrun",
+      "proposed": "Shadowrun",
+      "current": [
+        "Shadowrun"
+      ]
+    },
+    {
+      "name": "Pale",
+      "proposed": "Пейл",
+      "current": [
+        "Пейл"
+      ]
+    },
+    {
+      "name": "Pale triad",
+      "proposed": "триада Пейла",
+      "current": [
+        "триада Пейла"
+      ]
+    },
+    {
+      "name": "Pholtus",
+      "proposed": "Фолтус",
+      "current": [
+        "Фолтус"
+      ]
+    }
+  ]
+}

@@ -2,12 +2,12 @@
   "ok": true,
   "article": "src/content/posts/forgotten-realms/portal-master-portals.mdx",
   "changedFiles": [
-    "external-links.md",
-    "translated-articles.md"
+    "src/content/posts/forgotten-realms/portal-master-portals.mdx",
+    "external-links.md"
   ],
-  "internalLinksReplaced": 0,
+  "internalLinksReplaced": 1,
   "updatedBacklinks": [],
-  "addedExternalUrls": 1,
+  "addedExternalUrls": 0,
   "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/portal-master-portals",
   "warnings": [],
   "errors": [],
@@ -17,4 +17,3 @@
   },
   "mode": "preview"
 }
-$ node scripts/publish-translation.mjs "preview" "C:\\Users\\Anton\\AppData\\Local\\Temp\\article-work-X6Qc4S\\publication.json"

@@ -1,0 +1,39 @@
+{
+  "id": "RP-021",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20031105a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/RP/Nashyim of the Desolated Wood.html",
+      "title": "Realms Personalities: Nashyim of the Desolated Wood",
+      "printId": "dnd/rp/20031105a",
+      "listedId": "dnd/rp/20031105a",
+      "encoding": "windows-1252",
+      "sha256": "a7f096b7d563a820f7f2bb4c7c44a838a0dcbe46a63d6529df2537c9f2aa3df3",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/RP1Nov03.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/207f7c2cb3e8a3732f2bb6f129b04c7dc39302a94ee11dad59ad75af737450eb.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101193759id_/http://archive.wizards.com/dnd/images/RP1Nov03.jpg",
+      "sha256": "207f7c2cb3e8a3732f2bb6f129b04c7dc39302a94ee11dad59ad75af737450eb",
+      "width": 200,
+      "height": 218,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/RP2Nov03.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/2b06c47912ff9bb48633d97dc26d7c4586395a7ff15c29c8d6f6df90163cdf1a.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101193759id_/http://archive.wizards.com/dnd/images/RP2Nov03.jpg",
+      "sha256": "2b06c47912ff9bb48633d97dc26d7c4586395a7ff15c29c8d6f6df90163cdf1a",
+      "width": 200,
+      "height": 300,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

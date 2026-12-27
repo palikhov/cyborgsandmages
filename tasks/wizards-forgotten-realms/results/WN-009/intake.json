@@ -1,0 +1,21 @@
+{
+  "id": "WN-009",
+  "slug": "wyrms-of-the-north-hoondarrh",
+  "hashes": {
+    "draft": "5e585784cc5ec776ae4dbde06dd37a90d071bd7ac6352854cfacaf6bdaa034f8",
+    "snapshot": "5d9715f59886de35961a01ce94b03ce0ad5940f264b2e90e74e2311d9e8282d9",
+    "glossary": "ba91e18bf487feecadb6d41213f38cbc55b7e3abdad4406ba0904caa2c793e7f"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "bodyguard",
+      "proposed": "телохранитель",
+      "current": [
+        "телохранительница"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "id": "RL-086",
+  "slug": "realmslore-state-visits-to-cormyr-part-1",
+  "hashes": {
+    "draft": "402d958e45edadcdd2935a12e1843160ae52d920eccce5d6d83bc010cff17f03",
+    "snapshot": "42c0c8f2a708e939ad983ffb5d272eb0659b3eedc805265d98049a7e82db0778",
+    "glossary": "931f1cc4a18d3fbb3bde1437c50f37b487fad6c2fb79115c66ef064585fa329e"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: State Visits to Cormyr (Part 1)",
+      "proposed": "Предания Королевств. Государственные визиты в Кормир, часть 1",
+      "current": [
+        "Предания Королевств. Государственные визиты в Кормир, часть 1"
+      ]
+    },
+    {
+      "name": "State Visits to Cormyr (Part 1)",
+      "proposed": "Государственные визиты в Кормир, часть 1",
+      "current": [
+        "Государственные визиты в Кормир, часть 1"
+      ]
+    },
+    {
+      "name": "State Visits to Cormyr",
+      "proposed": "Государственные визиты в Кормир",
+      "current": [
+        "Государственные визиты в Кормир"
+      ]
+    },
+    {
+      "name": "state visit",
+      "proposed": "государственный визит",
+      "current": [
+        "государственный визит"
+      ]
+    },
+    {
+      "name": "stone",
+      "proposed": "камень",
+      "current": [
+        "камень"
+      ]
+    },
+    {
+      "name": "spell-glows",
+      "proposed": "сияние заклинаний",
+      "current": [
+        "сияние заклинаний"
+      ]
+    },
+    {
+      "name": "love",
+      "proposed": "«любовь моя»",
+      "current": [
+        "«любимый»",
+        "«любовь моя»"
+      ]
+    },
+    {
+      "name": "training treatise",
+      "proposed": "наставление",
+      "current": [
+        "наставление"
+      ]
+    },
+    {
+      "name": "pages",
+      "proposed": "пажи",
+      "current": [
+        "пажи"
+      ]
+    },
+    {
+      "name": "Zara Emmerask",
+      "proposed": "Зара Эммераск",
+      "current": [
+        "Зара Эммераск"
+      ]
+    },
+    {
+      "name": "Zara",
+      "proposed": "Зара",
+      "current": [
+        "Зара"
+      ]
+    },
+    {
+      "name": "Emmerask",
+      "proposed": "Эммераск",
+      "current": [
+        "Эммераск"
+      ]
+    },
+    {
+      "name": "Harantra Longflail",
+      "proposed": "Харантра Лонгфлейл",
+      "current": [
+        "Харантра Лонгфлейл"
+      ]
+    },
+    {
+      "name": "Harantra",
+      "proposed": "Харантра",
+      "current": [
+        "Харантра"
+      ]
+    },
+    {
+      "name": "Longflail",
+      "proposed": "Лонгфлейл",
+      "current": [
+        "Лонгфлейл"
+      ]
+    },
+    {
+      "name": "Jasmra Hornhold",
+      "proposed": "Джасмра Хорнхолд",
+      "current": [
+        "Джасмра Хорнхолд"
+      ]
+    },
+    {
+      "name": "Jasmra",
+      "proposed": "Джасмра",
+      "current": [
+        "Джасмра"
+      ]
+    },
+    {
+      "name": "Hornhold",
+      "proposed": "Хорнхолд",
+      "current": [
+        "Хорнхолд"
+      ]
+    },
+    {
+      "name": "Perrele Jalance",
+      "proposed": "Перрель Джаланс",
+      "current": [
+        "Перрель Джаланс"
+      ]
+    },
+    {
+      "name": "Perrele",
+      "proposed": "Перрель",
+      "current": [
+        "Перрель"
+      ]
+    },
+    {
+      "name": "Jalance",
+      "proposed": "Джаланс",
+      "current": [
+        "Джаланс"
+      ]
+    },
+    {
+      "name": "gods-bedevil us",
+      "proposed": "«покарай нас боги»",
+      "current": [
+        "«да покарают нас боги»"
+      ]
+    },
+    {
+      "name": "Aumarra Hiloar",
+      "proposed": "Аумарра Хилоар",
+      "current": [
+        "Аумарра Хилоар"
+      ]
+    },
+    {
+      "name": "Aumarra",
+      "proposed": "Аумарра",
+      "current": [
+        "Аумарра"
+      ]
+    },
+    {
+      "name": "Hiloar",
+      "proposed": "Хилоар",
+      "current": [
+        "Хилоар"
+      ]
+    },
+    {
+      "name": "Belara",
+      "proposed": "Белара",
+      "current": [
+        "Белара"
+      ]
+    },
+    {
+      "name": "herald's roll",
+      "proposed": "свиток герольда",
+      "current": [
+        "свиток герольда"
+      ]
+    },
+    {
+      "name": "my bright flower",
+      "proposed": "«мой ясный цветочек»",
+      "current": [
+        "«мой ясный цветочек»"
+      ]
+    },
+    {
+      "name": "outland",
+      "proposed": "иностранный",
+      "current": [
+        "иностранный"
+      ]
+    },
+    {
+      "name": "head of state",
+      "proposed": "глава государства",
+      "current": [
+        "глава государства"
+      ]
+    },
+    {
+      "name": "Regent",
+      "proposed": "регент",
+      "current": [
+        "регент"
+      ]
+    },
+    {
+      "name": "special envoy",
+      "proposed": "особый посланник",
+      "current": [
+        "особый посланник"
+      ]
+    },
+    {
+      "name": "ambassador",
+      "proposed": "посол",
+      "current": [
+        "посол"
+      ]
+    },
+    {
+      "name": "church representative",
+      "proposed": "представитель церкви",
+      "current": [
+        "представитель церкви"
+      ]
+    },
+    {
+      "name": "negotiator",
+      "proposed": "переговорщик",
+      "current": [
+        "переговорщик"
+      ]
+    },
+    {
+      "name": "alliance of countries",
+      "proposed": "союз государств",
+      "current": [
+        "союз государств"
+      ]
+    },
+    {
+      "name": "1. Preparations Beforehand",
+      "proposed": "1. Предварительные приготовления",
+      "current": [
+        "1. Предварительные приготовления"
+      ]
+    },
+    {
+      "name": "The Royal Kitchens",
+      "proposed": "Королевские кухни",
+      "current": [
+        "Королевские кухни"
+      ]
+    },
+    {
+      "name": "outland envoys",
+      "proposed": "иностранные посланники",
+      "current": [
+        "иностранные посланники"
+      ]
+    },
+    {
+      "name": "Cellarer",
+      "proposed": "погребничий",
+      "current": [
+        "погребничий"
+      ]
+    },
+    {
+      "name": "Chatelaine",
+      "proposed": "кастелянша",
+      "current": [
+        "кастелянша"
+      ]
+    },
+    {
+      "name": "Seneschal",
+      "proposed": "сенешаль",
+      "current": [
+        "сенешаль"
+      ]
+    },
+    {
+      "name": "Royal Sage",
+      "proposed": "Королевский мудрец",
+      "current": [
+        "Королевский мудрец"
+      ]
+    },
+    {
+      "name": "privy purse",
+      "proposed": "личная казна",
+      "current": [
+        "личная казна"
+      ]
+    },
+    {
+      "name": "privy purse disbursements",
+      "proposed": "выплаты из личной казны",
+      "current": [
+        "выплаты из личной казны"
+      ]
+    },
+    {
+      "name": "Lord High Marshal or Acting Lord Protector of the Realm",
+      "proposed": "Лорд верховный маршал или исполняющий обязанности лорда-протектора королевства",
+      "current": [
+        "Лорд верховный маршал или исполняющий обязанности лорда-протектора королевства"
+      ]
+    },
+    {
+      "name": "Lord High Marshal",
+      "proposed": "лорд верховный маршал",
+      "current": [
+        "лорд верховный маршал"
+      ]
+    },
+    {
+      "name": "Acting Lord Protector of the Realm",
+      "proposed": "исполняющий обязанности лорда-протектора королевства",
+      "current": [
+        "исполняющий обязанности лорда-протектора королевства"
+      ]
+    },
+    {
+      "name": "Lord Protector of the Realm",
+      "proposed": "лорд-протектор королевства",
+      "current": [
+        "лорд-протектор королевства"
+      ]
+    },
+    {
+      "name": "itinerary",
+      "proposed": "маршрут визита",
+      "current": [
+        "маршрут визита"
+      ]
+    },
+    {
+      "name": "Blue Dragons",
+      "proposed": "Синие Драконы",
+      "current": [
+        "Синие Драконы"
+      ]
+    },
+    {
+      "name": "War Wizards",
+      "proposed": "Боевые маги",
+      "current": [
+        "Боевые маги"
+      ]
+    },
+    {
+      "name": "Vangerdehast",
+      "proposed": "Вангердагаст",
+      "current": [
+        "Вангердагаст"
+      ]
+    },
+    {
+      "name": "Clerk of the Shield",
+      "proposed": "секретарь Щита",
+      "current": [
+        "секретарь Щита"
+      ]
+    },
+    {
+      "name": "Court Wizard",
+      "proposed": "придворный волшебник",
+      "current": [
+        "придворный волшебник"
+      ]
+    },
+    {
+      "name": "Clerk of Protocol",
+      "proposed": "секретарь протокола",
+      "current": [
+        "секретарь протокола"
+      ]
+    },
+    {
+      "name": "relevant outland envoys",
+      "proposed": "соответствующие иностранные посланники",
+      "current": [
+        "соответствующие иностранные посланники"
+      ]
+    },
+    {
+      "name": "Court Heralds",
+      "proposed": "придворные герольды",
+      "current": [
+        "придворные герольды"
+      ]
+    },
+    {
+      "name": "King's Lords",
+      "proposed": "королевские лорды",
+      "current": [
+        "королевские лорды"
+      ]
+    },
+    {
+      "name": "under protocol of discretion",
+      "proposed": "«с соблюдением правил осмотрительности»",
+      "current": [
+        "«с соблюдением правил осмотрительности»"
+      ]
+    },
+    {
+      "name": "Master of Revels",
+      "proposed": "распорядитель увеселений",
+      "current": [
+        "распорядитель увеселений"
+      ]
+    },
+    {
+      "name": "feasts",
+      "proposed": "пиры",
+      "current": [
+        "пиры"
+      ]
+    },
+    {
+      "name": "entertainments",
+      "proposed": "увеселения",
+      "current": [
+        "увеселения"
+      ]
+    },
+    {
+      "name": "bunting",
+      "proposed": "гирлянды флажков",
+      "current": [
+        "гирлянды флажков"
+      ]
+    },
+    {
+      "name": "floral displays",
+      "proposed": "цветочные композиции",
+      "current": [
+        "цветочные композиции"
+      ]
+    },
+    {
+      "name": "heraldry",
+      "proposed": "геральдика",
+      "current": [
+        "геральдика"
+      ]
+    },
+    {
+      "name": "Underclerks of Protocol",
+      "proposed": "младшие секретари протокола",
+      "current": [
+        "младшие секретари протокола"
+      ]
+    },
+    {
+      "name": "experts",
+      "proposed": "знатоки",
+      "current": [
+        "знатоки"
+      ]
+    },
+    {
+      "name": "visitor",
+      "proposed": "гость",
+      "current": [
+        "гость"
+      ]
+    },
+    {
+      "name": "Chatelaine and Clerks of the Stairs",
+      "proposed": "Кастелянша и секретари Лестниц",
+      "current": [
+        "Кастелянша и секретари Лестниц"
+      ]
+    },
+    {
+      "name": "Clerks of the Stairs",
+      "proposed": "секретари Лестниц",
+      "current": [
+        "секретари Лестниц"
+      ]
+    },
+    {
+      "name": "creature comforts",
+      "proposed": "удобства",
+      "current": [
+        "удобства"
+      ]
+    },
+    {
+      "name": "wardrobe",
+      "proposed": "гардероб",
+      "current": [
+        "платяной шкаф",
+        "гардероб"
+      ]
+    },
+    {
+      "name": "escorts",
+      "proposed": "сопровождение",
+      "current": [
+        "охрана",
+        "сопровождение"
+      ]
+    },
+    {
+      "name": "pets",
+      "proposed": "домашние любимцы",
+      "current": [
+        "домашние любимцы"
+      ]
+    },
+    {
+      "name": "companions",
+      "proposed": "спутники",
+      "current": [
+        "спутники"
+      ]
+    },
+    {
+      "name": "dear",
+      "proposed": "«дорогой»",
+      "current": [
+        "«дорогой»"
+      ]
+    },
+    {
+      "name": "local lords",
+      "proposed": "«местные лорды»",
+      "current": [
+        "«местные лорды»"
+      ]
+    },
+    {
+      "name": "palace spies",
+      "proposed": "дворцовые шпионы",
+      "current": [
+        "дворцовые шпионы"
+      ]
+    },
+    {
+      "name": "Head Chambermaids",
+      "proposed": "старшие горничные",
+      "current": [
+        "старшие горничные"
+      ]
+    },
+    {
+      "name": "Pages of the Presence",
+      "proposed": "комнатные пажи",
+      "current": [
+        "комнатные пажи"
+      ]
+    },
+    {
+      "name": "errand-runners",
+      "proposed": "посыльные",
+      "current": [
+        "посыльные"
+      ]
+    },
+    {
+      "name": "orderlies",
+      "proposed": "служители",
+      "current": [
+        "служители"
+      ]
+    }
+  ]
+}

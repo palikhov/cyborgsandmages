@@ -1,0 +1,21 @@
+{
+  "id": "WN-003",
+  "slug": "wyrms-of-the-north-balagos",
+  "hashes": {
+    "draft": "41dc72c78eba69e4172a50d3fcb3fb61491f0446389d7c894e4b4cbc78a74ccc",
+    "snapshot": "2397f6d3420b55d07d25bb7cb283d9cb669b62059821b1c947869e8799b70828",
+    "glossary": "2b3c23e1b671257a73705a748cf0d8d022a1112962a6cd0ed5b13cb74327c0ae"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "cattle",
+      "proposed": "скот",
+      "current": [
+        "крупный рогатый скот"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "position": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "headings": [
+    "<b>About the Author</b>",
+    "<i><b>About the Author</b></i>"
+  ],
+  "payload_sha256": [
+    "7da4608865f5ef55cd26bacc07cffbfdcb9f58bcd1351e86cfc44900b0ee635f",
+    "7da4608865f5ef55cd26bacc07cffbfdcb9f58bcd1351e86cfc44900b0ee635f"
+  ],
+  "raw": [
+    "<p align=\"LEFT\"><b>About the Author</b></p>",
+    "<p align=\"LEFT\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance stories (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>",
+    "<p align=\"left\"><i><b>About the Author</b></i></p>",
+    "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance stories (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+  ],
+  "equal_text": true,
+  "equal_bio_inner_html": true,
+  "source_count": 2,
+  "draft_count": 1,
+  "note": "Содержимое биографии идентично. До разделителя заголовок b, после разделителя i и b. В полном снимке сохранены оба экземпляра."
+}

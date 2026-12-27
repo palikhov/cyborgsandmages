@@ -1,0 +1,588 @@
+{
+  "id": "WN-006",
+  "slug": "wyrms-of-the-north-deszeldaryndun-silverwing",
+  "hashes": {
+    "draft": "56551712196f6e2ed33a1d7ab8b3cde1659a75798cc7f1e0e5e6f57e0f45d5c2",
+    "snapshot": "41595a18c19e6859c35109f93e374be52ff44e5283b4638981c14b17b441fe24",
+    "glossary": "6a04e4c7ff015ff18901fbc75fd0974bd04157e54990802afe06e91b46299efd"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Deszeldaryndun",
+      "proposed": "Змии Севера. Деззелдариндун",
+      "current": [
+        "Змии Севера. Деззелдариндун"
+      ]
+    },
+    {
+      "name": "Deszeldaryndun",
+      "proposed": "Деззелдариндун",
+      "current": [
+        "Деззелдариндун"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #236",
+      "proposed": "журнал Dragon № 236",
+      "current": [
+        "журнал Dragon № 236"
+      ]
+    },
+    {
+      "name": "Wyrms of the North: Deszeldaryndun Silverwing",
+      "proposed": "Змии Севера. Деззелдариндун Сереброкрыл",
+      "current": [
+        "Змии Севера. Деззелдариндун Сереброкрыл"
+      ]
+    },
+    {
+      "name": "Deszeldaryndun Silverwing",
+      "proposed": "Деззелдариндун Сереброкрыл",
+      "current": [
+        "Деззелдариндун Сереброкрыл"
+      ]
+    },
+    {
+      "name": "Silverwing",
+      "proposed": "Сереброкрыл",
+      "current": [
+        "Сереброкрыл"
+      ]
+    },
+    {
+      "name": "the Guardian Wyrm of Everlund",
+      "proposed": "Змий-Хранитель Эверлунда",
+      "current": [
+        "Змий-Хранитель Эверлунда"
+      ]
+    },
+    {
+      "name": "the Guardian Wyrm",
+      "proposed": "Змий-Хранитель",
+      "current": [
+        "Змий-Хранитель"
+      ]
+    },
+    {
+      "name": "Valamaradace",
+      "proposed": "Валамарадейс",
+      "current": [
+        "Валамарадейс"
+      ]
+    },
+    {
+      "name": "the Dragon Queen of Silverymoon",
+      "proposed": "Королева Драконов Сильверимуна",
+      "current": [
+        "Королева Драконов Сильверимуна"
+      ]
+    },
+    {
+      "name": "the Dragon Queen",
+      "proposed": "Королева Драконов",
+      "current": [
+        "Королева Драконов"
+      ]
+    },
+    {
+      "name": "the Kindly Dragon",
+      "proposed": "Добрый Дракон",
+      "current": [
+        "Добрый Дракон"
+      ]
+    },
+    {
+      "name": "silver wyrm",
+      "proposed": "серебряный Змий",
+      "current": [
+        "серебряный Змий"
+      ]
+    },
+    {
+      "name": "human shape",
+      "proposed": "человеческий облик",
+      "current": [
+        "человеческий облик"
+      ]
+    },
+    {
+      "name": "woodcutter",
+      "proposed": "дровосек",
+      "current": [
+        "дровосек"
+      ]
+    },
+    {
+      "name": "Ergoth Falaer",
+      "proposed": "Эргот Фалаэр",
+      "current": [
+        "Эргот Фалаэр"
+      ]
+    },
+    {
+      "name": "Ergoth",
+      "proposed": "Эргот",
+      "current": [
+        "Эргот"
+      ]
+    },
+    {
+      "name": "Falaer",
+      "proposed": "Фалаэр",
+      "current": [
+        "Фалаэр"
+      ]
+    },
+    {
+      "name": "Drouth Sammart",
+      "proposed": "Драут Саммарт",
+      "current": [
+        "Драут Саммарт"
+      ]
+    },
+    {
+      "name": "Drouth",
+      "proposed": "Драут",
+      "current": [
+        "Драут"
+      ]
+    },
+    {
+      "name": "Sammart",
+      "proposed": "Саммарт",
+      "current": [
+        "Саммарт"
+      ]
+    },
+    {
+      "name": "ring of sustenance",
+      "proposed": "кольцо пропитания",
+      "current": [
+        "кольцо пропитания"
+      ]
+    },
+    {
+      "name": "fungus caverns",
+      "proposed": "пещеры, где разводят грибы",
+      "current": [
+        "пещеры, где разводят грибы"
+      ]
+    },
+    {
+      "name": "High Lady of Silverymoon",
+      "proposed": "верховная леди Сильверимуна",
+      "current": [
+        "верховная леди Сильверимуна"
+      ]
+    },
+    {
+      "name": "Alustriel's court",
+      "proposed": "двор Алустриэль",
+      "current": [
+        "двор Алустриэль"
+      ]
+    },
+    {
+      "name": "The Lady of Silverymoon",
+      "proposed": "леди Сильверимуна",
+      "current": [
+        "леди Сильверимуна"
+      ]
+    },
+    {
+      "name": "Orbrind Hauthleather",
+      "proposed": "Орбринд Хотледер",
+      "current": [
+        "Орбринд Хотледер"
+      ]
+    },
+    {
+      "name": "Orbrind",
+      "proposed": "Орбринд",
+      "current": [
+        "Орбринд"
+      ]
+    },
+    {
+      "name": "Hauthleather",
+      "proposed": "Хотледер",
+      "current": [
+        "Хотледер"
+      ]
+    },
+    {
+      "name": "Talyn",
+      "proposed": "Талин",
+      "current": [
+        "Талин"
+      ]
+    },
+    {
+      "name": "Targarda",
+      "proposed": "Таргарда",
+      "current": [
+        "Таргарда"
+      ]
+    },
+    {
+      "name": "adult wyrm",
+      "proposed": "взрослый дракон",
+      "current": [
+        "взрослый дракон"
+      ]
+    },
+    {
+      "name": "whispered conversations",
+      "proposed": "«беседы шёпотом»",
+      "current": [
+        "«беседы шёпотом»"
+      ]
+    },
+    {
+      "name": "Deszeldaryndun's Lair",
+      "proposed": "Логово Деззелдариндуна",
+      "current": [
+        "Логово Деззелдариндуна"
+      ]
+    },
+    {
+      "name": "the Floating Mountain",
+      "proposed": "Парящая гора",
+      "current": [
+        "Парящая гора"
+      ]
+    },
+    {
+      "name": "Starspires",
+      "proposed": "Звёздные Шпили",
+      "current": [
+        "Звёздные Шпили"
+      ]
+    },
+    {
+      "name": "Sisters",
+      "proposed": "Сёстры",
+      "current": [
+        "Сёстры"
+      ]
+    },
+    {
+      "name": "Softwing",
+      "proposed": "Тихокрыл",
+      "current": [
+        "Тихокрыл"
+      ]
+    },
+    {
+      "name": "the open doors",
+      "proposed": "«открытые двери»",
+      "current": [
+        "«открытые двери»"
+      ]
+    },
+    {
+      "name": "gentle breath",
+      "proposed": "мягкое дыхание",
+      "current": [
+        "мягкое дыхание"
+      ]
+    },
+    {
+      "name": "guardian trumpet",
+      "proposed": "сторожевая труба",
+      "current": [
+        "сторожевая труба"
+      ]
+    },
+    {
+      "name": "icy claw",
+      "proposed": "ледяная лапа",
+      "current": [
+        "ледяная лапа"
+      ]
+    },
+    {
+      "name": "phantom images",
+      "proposed": "призрачные образы",
+      "current": [
+        "призрачные образы"
+      ]
+    },
+    {
+      "name": "project multiple images",
+      "proposed": "проекция нескольких образов",
+      "current": [
+        "проекция нескольких образов"
+      ]
+    },
+    {
+      "name": "missile weaponry",
+      "proposed": "метательное оружие",
+      "current": [
+        "метательное оружие"
+      ]
+    },
+    {
+      "name": "waiting, watching presence",
+      "proposed": "чьё-то присутствие, словно кто-то ждёт и наблюдает",
+      "current": [
+        "чьё-то присутствие, словно кто-то ждёт и наблюдает"
+      ]
+    },
+    {
+      "name": "Deszeldaryndun's Domain",
+      "proposed": "Владения Деззелдариндуна",
+      "current": [
+        "Владения Деззелдариндуна"
+      ]
+    },
+    {
+      "name": "Flint Rock",
+      "proposed": "Кремнёвая скала",
+      "current": [
+        "Кремнёвая скала"
+      ]
+    },
+    {
+      "name": "vanishing",
+      "proposed": "«исчезновение»",
+      "current": [
+        "«исчезновение»"
+      ]
+    },
+    {
+      "name": "The Deeds of Deszeldaryndun",
+      "proposed": "Деяния Деззелдариндуна",
+      "current": [
+        "Деяния Деззелдариндуна"
+      ]
+    },
+    {
+      "name": "hippogriff",
+      "proposed": "гиппогриф",
+      "current": [
+        "гиппогриф"
+      ]
+    },
+    {
+      "name": "cherry brandy",
+      "proposed": "вишнёвый бренди",
+      "current": [
+        "вишнёвый бренди"
+      ]
+    },
+    {
+      "name": "magic memory",
+      "proposed": "волшебная память",
+      "current": [
+        "волшебная память"
+      ]
+    },
+    {
+      "name": "Dragon Cult",
+      "proposed": "Культ Дракона",
+      "current": [
+        "Культ Дракона"
+      ]
+    },
+    {
+      "name": "Deszeldaryndun's Fate",
+      "proposed": "Судьба Деззелдариндуна",
+      "current": [
+        "Судьба Деззелдариндуна"
+      ]
+    },
+    {
+      "name": "cloudwalking",
+      "proposed": "хождение по облакам",
+      "current": [
+        "хождение по облакам"
+      ]
+    },
+    {
+      "name": "Knowledge (local—the North)",
+      "proposed": "Знание (местность — Север)",
+      "current": [
+        "Знание (местность — Север)"
+      ]
+    },
+    {
+      "name": "control winds",
+      "proposed": "управление ветрами",
+      "current": [
+        "управление ветрами"
+      ]
+    },
+    {
+      "name": "Orcish",
+      "proposed": "оркский",
+      "current": [
+        "оркский"
+      ]
+    },
+    {
+      "name": "harp of charming",
+      "proposed": "арфа очарования",
+      "current": [
+        "арфа очарования"
+      ]
+    },
+    {
+      "name": "figurine of wondrous power",
+      "proposed": "статуэтка чудесной силы",
+      "current": [
+        "статуэтка чудесной силы"
+      ]
+    },
+    {
+      "name": "serpentine owl",
+      "proposed": "сова из змеевика",
+      "current": [
+        "сова из змеевика"
+      ]
+    },
+    {
+      "name": "necklace of adaptation",
+      "proposed": "ожерелье адаптации",
+      "current": [
+        "ожерелье адаптации"
+      ]
+    },
+    {
+      "name": "ring of friend shield",
+      "proposed": "кольцо защиты друга",
+      "current": [
+        "кольцо защиты друга"
+      ]
+    },
+    {
+      "name": "great gold wyrm",
+      "proposed": "великий золотой Змий",
+      "current": [
+        "великий золотой Змий"
+      ]
+    },
+    {
+      "name": "encounter level",
+      "proposed": "уровень столкновения",
+      "current": [
+        "уровень столкновения"
+      ]
+    },
+    {
+      "name": "Deszeldaryndun's Magic",
+      "proposed": "Магия Деззелдариндуна",
+      "current": [
+        "Магия Деззелдариндуна"
+      ]
+    },
+    {
+      "name": "dead magic bomb",
+      "proposed": "«бомба мёртвой магии»",
+      "current": [
+        "«бомба мёртвой магии»"
+      ]
+    },
+    {
+      "name": "free-falling",
+      "proposed": "в свободном падении",
+      "current": [
+        "в свободном падении"
+      ]
+    },
+    {
+      "name": "rate of falling",
+      "proposed": "скорость падения",
+      "current": [
+        "скорость падения"
+      ]
+    },
+    {
+      "name": "slowed",
+      "proposed": "замедленный",
+      "current": [
+        "замедленный"
+      ]
+    },
+    {
+      "name": "partial action",
+      "proposed": "частичное действие",
+      "current": [
+        "частичное действие"
+      ]
+    },
+    {
+      "name": "mental alarm",
+      "proposed": "мысленный сигнал тревоги",
+      "current": [
+        "мысленный сигнал тревоги"
+      ]
+    },
+    {
+      "name": "audible alarm",
+      "proposed": "звуковой сигнал тревоги",
+      "current": [
+        "звуковой сигнал тревоги"
+      ]
+    },
+    {
+      "name": "secret word",
+      "proposed": "тайное слово",
+      "current": [
+        "тайное слово"
+      ]
+    },
+    {
+      "name": "full round",
+      "proposed": "полный раунд",
+      "current": [
+        "полный раунд"
+      ]
+    },
+    {
+      "name": "ice toad",
+      "proposed": "ледяная жаба",
+      "current": [
+        "ледяная жаба"
+      ]
+    },
+    {
+      "name": "S, M",
+      "proposed": "С, М",
+      "current": [
+        "С, М"
+      ]
+    },
+    {
+      "name": "shadows",
+      "proposed": "тень",
+      "current": [
+        "тень"
+      ]
+    },
+    {
+      "name": "line of effect",
+      "proposed": "линия эффекта",
+      "current": [
+        "линия эффекта"
+      ]
+    },
+    {
+      "name": "North York",
+      "proposed": "Норт-Йорк",
+      "current": [
+        "Норт-Йорк"
+      ]
+    },
+    {
+      "name": "Ontario",
+      "proposed": "Онтарио",
+      "current": [
+        "Онтарио"
+      ]
+    }
+  ]
+}

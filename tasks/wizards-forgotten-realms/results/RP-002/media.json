@@ -1,0 +1,35 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/romar_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/7f7fdbc185008cb386fedc893a4096bb64954beff53e336b91677a7add306849.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101205803id_/http://archive.wizards.com/dnd/images/romar_med.jpg",
+      "sha256": "7f7fdbc185008cb386fedc893a4096bb64954beff53e336b91677a7add306849",
+      "width": 188,
+      "height": 213,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/romar_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\7f7fdbc185008cb386fedc893a4096bb64954beff53e336b91677a7add306849.jpg",
+      "width": 188,
+      "height": 213
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/romar_med.jpg",
+      "path": "public/images/realms-personalities-rornar-gordrinn-1.jpg",
+      "url": "/images/realms-personalities-rornar-gordrinn-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 188,
+      "height": 213
+    }
+  ]
+}

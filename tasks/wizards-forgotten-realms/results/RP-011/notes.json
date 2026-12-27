@@ -1,0 +1,23 @@
+{
+  "original": [
+    "/catalog/product.asp?88686",
+    "/catalog/product.asp?88686",
+    "/catalog/product.asp?WTC11964",
+    "/leaving.asp?url=/leaving.asp?url=http://www.absinthe-literary-review.com&origin=dnd_rp_20020911a",
+    "/leaving.asp?url=http://www.strangehorizons.com"
+  ],
+  "decoded": [
+    "/catalog/product.asp?88686",
+    "/catalog/product.asp?88686",
+    "/catalog/product.asp?WTC11964",
+    "http://www.absinthe-literary-review.com",
+    "http://www.strangehorizons.com"
+  ],
+  "targets": [],
+  "snapshot": [
+    "http://archive.wizards.com/catalog/product.asp?88686",
+    "http://archive.wizards.com/catalog/product.asp?WTC11964",
+    "http://www.absinthe-literary-review.com",
+    "http://www.strangehorizons.com"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RP-011",
+  "digest": "b3bff2246cd8ae49efe6122413908c2018b41a6c4892bc2348168036cb2addc4",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/realms-personalities-thordek-stonebreaker.mdx",
+    "changedFiles": [
+      "src/content/posts/forgotten-realms/portals-in-time.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [
+      "src/content/posts/forgotten-realms/portals-in-time.mdx"
+    ],
+    "addedExternalUrls": 1,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realms-personalities-thordek-stonebreaker",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "RP-006",
+  "digest": "17f134cb00179d4345f7b6f16c564672ec608adee48488f1f63f32b0325c632b",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/realms-personalities-malark.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 1,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realms-personalities-malark",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

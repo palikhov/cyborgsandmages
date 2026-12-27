@@ -1,0 +1,38 @@
+{
+  "id": "MC-001",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook - Part 1.html",
+      "title": "Mintiper's Chapbook - Part 1: Moonlight's Triumph",
+      "printId": "dnd/mc/mc20010829a",
+      "sha256": "54ff658a7e73d1451a7f89b8b793acea317b010ecc7b56d70d3c3fe7074a436d",
+      "encoding": "utf-8",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Turnst_1.jpg",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 1.jpg",
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/Turnst_1.jpg",
+      "sha256": "1b4803c4b86437159aace4b595ed1881311a44210152e3c606d42d1ff8486353",
+      "width": 487,
+      "height": 326,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

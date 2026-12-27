@@ -1,0 +1,39 @@
+{
+  "id": "WN-010",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021120wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Iymrith Dragon of Statues.html",
+      "title": "Wyrms of the North: Iymrith, \"The Dragon of the Statues\"",
+      "printId": "dnd/wn/20021120a",
+      "listedId": "fr/fx20021120wn",
+      "encoding": "utf-8",
+      "sha256": "e78ef63a57e624e218ccbc45bce27e2524cc16aca347cab6bbc989012b67cd4a",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_242_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/37002bec8340a460a3510a81edcc9541e0b50b8006b1d39687c77bdce3dff237.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101201601id_/http://archive.wizards.com/dnd/images/dragon_242_med.jpg",
+      "sha256": "37002bec8340a460a3510a81edcc9541e0b50b8006b1d39687c77bdce3dff237",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

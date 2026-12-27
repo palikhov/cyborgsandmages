@@ -1,0 +1,3245 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060712a",
+  "title": "Realmslore: Safeholds (Part Three)",
+  "terms": [
+    {
+      "original": "DC",
+      "translation": "КС",
+      "context": "сокращение для Класса Сложности",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 332,
+          "match": "DC",
+          "excerpt": "The creatures lose their footing and tumble (DC 15 Reflex save to avoid losing grip on held items), and they (and all worn or…",
+          "dcValue": 15
+        }
+      ]
+    },
+    {
+      "original": "Trait",
+      "translation": "Особенность",
+      "context": "особенность у существа",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 303,
+          "match": "traits",
+          "excerpt": "…atter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Weave). These magics w…"
+        }
+      ]
+    },
+    {
+      "original": "trap",
+      "translation": "ловушка",
+      "context": "Забытые Королевства, препятствие в подземелье",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-003, PG-008, PG-014, PG-015, PG-017, PG-024, PG-026, RT-013, RT-015, RT-021, BK-007, BK-009, BK-012, BK-015, BK-019, BK-021, BK-022, BK-027, BK-028, RL-024, RL-029, RL-037, RL-043, RL-054, RL-055, RL-075, RL-080, RL-083",
+      "occurrences": [
+        {
+          "line": 26,
+          "column": 179,
+          "match": "trap",
+          "excerpt": "…tirely new next column. Azoun and Filfaeril are probably hoping it isn't a trap, or terrasque dung, or (gasp) a plot device.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "dungeon",
+      "translation": "подземелье",
+      "context": "Забытые Королевства, место приключения",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-005, PG-013, PG-017, PG-019, PG-024, PG-025, BK-007, BK-009, RL-037, RL-081",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 329,
+          "match": "Dungeon",
+          "excerpt": "…hat often results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process by applying…"
+        }
+      ]
+    },
+    {
+      "original": "portal",
+      "translation": "портал",
+      "context": "Забытые Королевства, магический переход",
+      "notes": "Forging the Realms · RU-001, RU-004, RU-014, RU-016, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-010, RT-014, RT-015, RT-018, BK-003, BK-009, BK-014, BK-016, BK-026, BK-028, RL-012, RL-025, RL-028, RL-029, RL-030, RL-037, RL-054, RL-055, RL-060, RL-070, RL-076, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 162,
+          "match": "portal",
+          "excerpt": "…red (to a specific spot in the Realms, usually where its entry and exit <i>portal</i> will later be created). Then the space must be shaped (given permanent…"
+        },
+        {
+          "line": 19,
+          "column": 70,
+          "match": "portal",
+          "excerpt": "<p align=\"LEFT\">At least one of these items is then replaced by a <i>portal</i> (allowing access to the interior of the safehold), and the item therea…"
+        },
+        {
+          "line": 19,
+          "column": 227,
+          "match": "portal",
+          "excerpt": "…ter is either destroyed or converted -- by still other spells -- into a <i>portal key</i>. (Other items can be left \"in the walls\" for future use.)</p>"
+        },
+        {
+          "line": 22,
+          "column": 184,
+          "match": "portals",
+          "excerpt": "…f the few safeholds of more modern creation instead have tiny invisible <i>portals</i> linked to their immediate surroundings. As one might expect, these hol…"
+        },
+        {
+          "line": 25,
+          "column": 134,
+          "match": "portals",
+          "excerpt": "…s inside the safehold are hurled out of its confines through one of its <i>portals</i> (the <i>portals</i> \"suck\" at the interior as they collapse, because t…"
+        },
+        {
+          "line": 25,
+          "column": 154,
+          "match": "portals",
+          "excerpt": "…d are hurled out of its confines through one of its <i>portals</i> (the <i>portals</i> \"suck\" at the interior as they collapse, because they collapse out fro…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 28,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "plane",
+      "translation": "план",
+      "context": "космология",
+      "notes": "Гринвуд, м. · RU-001, RU-008, RU-015, RU-028, PG-001, PG-003, PG-006, PG-013, PG-015, PG-016, PG-020, PG-021, PG-022, PG-023, PG-024, PG-026, BK-016, BK-023, BK-027, BK-030, RL-076, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 190,
+          "match": "Plane",
+          "excerpt": "…specific temperature and humidity characteristics, to link it to Material Plane sources of fresh air, and to give it some measure of permanence and stabil…"
+        }
+      ]
+    },
+    {
+      "original": "Spot",
+      "translation": "Наблюдательность",
+      "context": "навык D&D 3.5",
+      "notes": "По зрительному восприятию, ж. · RU-001, RU-004, RU-005, RU-007, RU-009, RU-011, RU-012, RU-014, RU-015, RU-018, RU-022, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-014, RT-021, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 106,
+          "match": "spot",
+          "excerpt": "…sional space must first be created and immediately anchored (to a specific spot in the Realms, usually where its entry and exit <i>portal</i> will later b…"
+        },
+        {
+          "line": 18,
+          "column": 424,
+          "match": "spots",
+          "excerpt": "…least one) must be linked into its \"walls\" (continuous outer surface), at spots where future expansions or access points are planned.</p>"
+        }
+      ]
+    },
+    {
+      "original": "light",
+      "translation": "свет",
+      "context": "заклинание",
+      "notes": "По терминологии D&D, м. · RU-003, RU-008, RU-017, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-027, PG-029, RT-017, RT-018, BK-021, RL-020",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 295,
+          "match": "light",
+          "excerpt": "…e surroundings. As one might expect, these holes allow betraying sound and light to pass out into the surroundings, and individuals outside can cast some s…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 22,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\">What's missing from the spell arsenals of most arcane spellcasters today are the…"
+        },
+        {
+          "line": 21,
+          "column": 456,
+          "match": "s",
+          "excerpt": "…s were closely guarded elf family secrets even in the days of Myth Drannor's glory, and they are largely forgotten today.</p>"
+        },
+        {
+          "line": 26,
+          "column": 29,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\"><i>Whew! It's probably a wise idea to leave safeholds behind and step into something ent…"
+        }
+      ]
+    },
+    {
+      "original": "instantaneous",
+      "translation": "мгновенно",
+      "context": "длительность",
+      "notes": "Гринвуд, наречие · RU-003, PG-021, PG-023, PG-029",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 607,
+          "match": "instantaneous",
+          "excerpt": "…lt.asp?x=products/dndacc/885987200\">Spell Compendium</a></i>, page 81): an instantaneous blast of electricity that deals 1d8+20 points of damage (Reflex save for h…"
+        }
+      ]
+    },
+    {
+      "original": "Spell Resistance",
+      "translation": "сопротивление заклинаниям",
+      "context": "D&D 3.5",
+      "notes": "Гринвуд, ср. · RU-003, RU-025, RU-026, RU-028, PG-002, PG-003, PG-005, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-021, PG-022, PG-023, PG-027, PG-028, PG-029, RT-021, RL-036, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 700,
+          "match": "spell resistance",
+          "excerpt": "…t of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electr…"
+        }
+      ]
+    },
+    {
+      "original": "creature",
+      "translation": "существо",
+      "context": "обитатель подземелья, D&D 3.5",
+      "notes": "По употреблению в проекте, ср. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-007, RT-010, RT-011, RT-013, RT-014, RT-017, BK-003, BK-006, BK-007, BK-014, BK-018, BK-024, BK-025, BK-026, RL-023, RL-024, RL-029, RL-041, RL-054, RL-061, RL-076, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 642,
+          "match": "creatures",
+          "excerpt": "…uests to gain the blood or organs of specific planar-traveling or ethereal creatures, and similar elements may be involved).</p>"
+        },
+        {
+          "line": 25,
+          "column": 41,
+          "match": "creatures",
+          "excerpt": "<p align=\"LEFT\">In a safehold collapse, creatures and items inside the safehold are hurled out of its confines through one o…"
+        },
+        {
+          "line": 25,
+          "column": 291,
+          "match": "creatures",
+          "excerpt": "…hey collapse out from the safehold to their \"other end\" destinations). The creatures lose their footing and tumble (DC 15 Reflex save to avoid losing grip on h…"
+        },
+        {
+          "line": 25,
+          "column": 763,
+          "match": "creatures",
+          "excerpt": "…e for half; spell resistance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "character",
+      "translation": "персонаж",
+      "context": "D&D, действующее лицо игры",
+      "notes": "По употреблению в проекте, м. · RU-001, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-013, RU-014, RU-015, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-026, PG-029, RT-014, RT-016, RT-018, RT-021, BK-007, BK-021, BK-024, RL-070, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 160,
+          "match": "character",
+          "excerpt": "…(either a written record or a fully cooperative creator of safeholds), the character must devise the process -- a difficult endeavor of speculation and trial-a…"
+        }
+      ]
+    },
+    {
+      "original": "level",
+      "translation": "уровень",
+      "context": "уровень персонажа, D&D 3.5",
+      "notes": "По серии, м. · RU-002, RU-003, RU-007, RU-008, RU-010, RU-012, RU-013, RU-014, RU-015, RU-018, RU-019, RU-021, RU-022, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-017, RT-018, RT-019, BK-001, BK-002, BK-003, BK-007, BK-019, BK-021, BK-022, BK-023, BK-025, RL-024, RL-027, RL-029, RL-036, RL-037, RL-080, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 500,
+          "match": "level",
+          "excerpt": "…s) are harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compen…"
+        }
+      ]
+    },
+    {
+      "original": "Tiny",
+      "translation": "Крошечный",
+      "context": "размер существа",
+      "notes": "По употреблению в проекте, с прописной · RU-007, RU-009, RU-018, PG-002, PG-003, PG-011, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 166,
+          "match": "tiny",
+          "excerpt": "…hich is why most of the few safeholds of more modern creation instead have tiny invisible <i>portals</i> linked to their immediate surroundings. As one mi…"
+        }
+      ]
+    },
+    {
+      "original": "damage",
+      "translation": "урон",
+      "context": "D&D 3.5, параметр атаки",
+      "notes": "Гринвуд, м. · RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-016, RU-018, RU-021, RU-022, RU-023, RU-024, RU-028, PG-002, PG-003, PG-005, PG-008, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-025, PG-026, PG-028, PG-029, PG-030, RT-018, RT-021, BK-018, BK-021, BK-024, BK-026, BK-030, RL-036, RL-041, RL-054, RL-062, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 670,
+          "match": "damage",
+          "excerpt": "…age 81): an instantaneous blast of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and…"
+        }
+      ]
+    },
+    {
+      "original": "magical",
+      "translation": "магическая",
+      "context": "тип ловушки",
+      "notes": "По механизму, ж. · RU-008, RU-010, RU-015, RU-018, RU-024, BK-009",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 455,
+          "match": "magical",
+          "excerpt": "…in the right direction, suggesting necessary steps and possible spells (or magical effects to be achieved if precise spells remain unknown).</p>"
+        },
+        {
+          "line": 24,
+          "column": 234,
+          "match": "magical",
+          "excerpt": "…spells cast on its wall). Safeholds can and have collapsed, usually under magical onslaughts wherein a <i>disintegrate</i> spell is cast, or conjunctions of…"
+        },
+        {
+          "line": 24,
+          "column": 329,
+          "match": "magical",
+          "excerpt": "…herein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Reflex",
+      "translation": "Реакция",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж., спасбросок Реакции · RU-008, RU-009, RU-010, RU-012, RU-013, RU-018, RU-021, RU-022, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, RL-006, RL-020, RL-054, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 338,
+          "match": "Reflex",
+          "excerpt": "…her end\" destinations). The creatures lose their footing and tumble (DC 15 Reflex save to avoid losing grip on held items), and they (and all worn or carrie…"
+        },
+        {
+          "line": 25,
+          "column": 678,
+          "match": "Reflex",
+          "excerpt": "…an instantaneous blast of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and resistan…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 38,
+          "match": "space",
+          "excerpt": "<p align=\"LEFT\">The extradimensional space must first be created and immediately anchored (to a specific spot in the…"
+        },
+        {
+          "line": 18,
+          "column": 206,
+          "match": "space",
+          "excerpt": "…ly where its entry and exit <i>portal</i> will later be created). Then the space must be shaped (given permanent size and dimensions). Once the space is st…"
+        },
+        {
+          "line": 18,
+          "column": 275,
+          "match": "space",
+          "excerpt": "…n the space must be shaped (given permanent size and dimensions). Once the space is stable, a specially prepared item (or items, but there must be at least…"
+        },
+        {
+          "line": 20,
+          "column": 98,
+          "match": "space",
+          "excerpt": "…are then cast on the wall (the \"skin\" or \"sphere\" of the extradimensional space) to give it specific temperature and humidity characteristics, to link it…"
+        },
+        {
+          "line": 28,
+          "column": 378,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 105,
+          "match": "queen",
+          "excerpt": "…d the dusty tangle of string rather dubiously, and then held it out to his queen.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Opposed",
+      "translation": "встречная проверка",
+      "context": "проверка против результата другого существа",
+      "notes": "По механике третьей редакции, ж. · RU-007, RU-012, RU-025, RU-028, PG-005",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 194,
+          "match": "opposed",
+          "excerpt": "…bilize a safehold, making it something that persists from year to year (as opposed to being swept away in a matter of days, or twisted into a cavity filled w…"
+        }
+      ]
+    },
+    {
+      "original": "Tumble",
+      "translation": "Акробатика",
+      "context": "навык D&D 3.5",
+      "notes": "По статьям Александриана, ж. · RU-012, RU-021, RU-028, PG-005, PG-015, PG-017, PG-019, PG-023, PG-026, PG-029, RT-021, RL-020",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 324,
+          "match": "tumble",
+          "excerpt": "…d to their \"other end\" destinations). The creatures lose their footing and tumble (DC 15 Reflex save to avoid losing grip on held items), and they (and all…"
+        }
+      ]
+    },
+    {
+      "original": "extradimensional space",
+      "translation": "внепространственный карман",
+      "context": "пространство внутри ловушки",
+      "notes": "Прилагательное по проекту, карман по аналогии с переносной дырой, м. · RU-013, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 21,
+          "match": "extradimensional space",
+          "excerpt": "<p align=\"LEFT\">The extradimensional space must first be created and immediately anchored (to a specific spot in the…"
+        },
+        {
+          "line": 20,
+          "column": 81,
+          "match": "extradimensional space",
+          "excerpt": "…ign=\"LEFT\">Spells are then cast on the wall (the \"skin\" or \"sphere\" of the extradimensional space) to give it specific temperature and humidity characteristics, to link it…"
+        }
+      ]
+    },
+    {
+      "original": "spellcaster",
+      "translation": "заклинатель",
+      "context": "персонаж, способный творить заклинания",
+      "notes": "По Гринвуду, м. · RU-005, RU-014, RU-016, RU-020, RU-025, RU-028, PG-001, PG-005, PG-006, PG-008, PG-009, PG-010, PG-013, PG-015, PG-020, PG-021, PG-022, PG-023, PG-026, RT-009, RT-012, RT-018, BK-018, BK-023, BK-024, RL-075, RL-076, RL-083",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 54,
+          "match": "spellcasters",
+          "excerpt": "<p align=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spells in the correct (complex) process.</p…"
+        },
+        {
+          "line": 21,
+          "column": 71,
+          "match": "spellcasters",
+          "excerpt": "<p align=\"LEFT\">What's missing from the spell arsenals of most arcane spellcasters today are the vital spells that stabilize a safehold, making it something…"
+        }
+      ]
+    },
+    {
+      "original": "arcane spellcaster",
+      "translation": "заклинатель тайной магии",
+      "context": "персонаж, владеющий тайной магией",
+      "notes": "По arcane spellcasting, м. · RU-014, RU-028, PG-020, PG-024, BK-018, RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 64,
+          "match": "arcane spellcasters",
+          "excerpt": "<p align=\"LEFT\">What's missing from the spell arsenals of most arcane spellcasters today are the vital spells that stabilize a safehold, making it something…"
+        }
+      ]
+    },
+    {
+      "original": "wild magic",
+      "translation": "дикая магия",
+      "context": "аномальная магия Королевств",
+      "notes": "Гринвуд, ж. · RU-015, PG-020, RT-005, RT-015, BK-001, BK-018, BK-021, BK-024, BK-026, RL-037, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 280,
+          "match": "wild magic",
+          "excerpt": "…being swept away in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Wea…"
+        },
+        {
+          "line": 24,
+          "column": 351,
+          "match": "wild magic",
+          "excerpt": "…te</i> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 173,
+          "match": "will",
+          "excerpt": "…pecific spot in the Realms, usually where its entry and exit <i>portal</i> will later be created). Then the space must be shaped (given permanent size and…"
+        }
+      ]
+    },
+    {
+      "original": "invisible",
+      "translation": "невидимый",
+      "context": "состояние огра-мага",
+      "notes": "По Гринвуду, согласуется с существом · RU-016, PG-001, PG-018, PG-020, PG-026, PG-029, BK-006, BK-009, BK-018, RL-030, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 171,
+          "match": "invisible",
+          "excerpt": "…is why most of the few safeholds of more modern creation instead have tiny invisible <i>portals</i> linked to their immediate surroundings. As one might expect…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 129,
+          "match": "room",
+          "excerpt": "…nigh his elbow silently melted away to let dappled sunlight spill into the room, heralded by a faint rustling of leaves and birdsong.</b></p>"
+        },
+        {
+          "line": 28,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Spell Compendium",
+      "translation": "Сборник заклинаний",
+      "context": "книга D&D 3.5",
+      "notes": "По названию, м. · RU-024, BK-021, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 568,
+          "match": "Spell Compendium",
+          "excerpt": "…a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compendium</a></i>, page 81): an instantaneous blast of electricity that deals 1d8+20…"
+        }
+      ]
+    },
+    {
+      "original": "resistances",
+      "translation": "сопротивления",
+      "context": "защита от видов энергии",
+      "notes": "По эффектам шаблона, мн. ч., отдельно от сопротивления заклинаниям · RU-026, PG-011, PG-019, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 751,
+          "match": "resistances",
+          "excerpt": "…(Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "spell",
+      "translation": "заклинание",
+      "context": "магия D&D",
+      "notes": "Гринвуд, ср. · RU-001, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-023, RU-024, RU-025, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, RT-021, BK-001, BK-002, BK-004, BK-008, BK-009, BK-010, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-031, BK-032, RL-001, RL-007, RL-011, RL-014, RL-018, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-029, RL-030, RL-034, RL-035, RL-037, RL-042, RL-046, RL-051, RL-052, RL-053, RL-054, RL-059, RL-060, RL-068, RL-071, RL-072, RL-075, RL-076, RL-078, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 98,
+          "match": "spells",
+          "excerpt": "…lds can be constructed by epic spellcasters who possess and cast the right spells in the correct (complex) process.</p>"
+        },
+        {
+          "line": 16,
+          "column": 444,
+          "match": "spells",
+          "excerpt": "…d creation in the right direction, suggesting necessary steps and possible spells (or magical effects to be achieved if precise spells remain unknown).</p>"
+        },
+        {
+          "line": 16,
+          "column": 497,
+          "match": "spells",
+          "excerpt": "…ry steps and possible spells (or magical effects to be achieved if precise spells remain unknown).</p>"
+        },
+        {
+          "line": 17,
+          "column": 80,
+          "match": "spells",
+          "excerpt": "…lign=\"LEFT\">Safehold creation always involves numerous precise castings of spells and often multiple applications of the same spell. The necessary steps in…"
+        },
+        {
+          "line": 17,
+          "column": 131,
+          "match": "spell",
+          "excerpt": "…ous precise castings of spells and often multiple applications of the same spell. The necessary steps in all successful safehold construction processes can…"
+        },
+        {
+          "line": 19,
+          "column": 207,
+          "match": "spells",
+          "excerpt": "…and the item thereafter is either destroyed or converted -- by still other spells -- into a <i>portal key</i>. (Other items can be left \"in the walls\" for f…"
+        },
+        {
+          "line": 20,
+          "column": 17,
+          "match": "Spells",
+          "excerpt": "<p align=\"LEFT\">Spells are then cast on the wall (the \"skin\" or \"sphere\" of the extradimensional…"
+        },
+        {
+          "line": 21,
+          "column": 41,
+          "match": "spell",
+          "excerpt": "<p align=\"LEFT\">What's missing from the spell arsenals of most arcane spellcasters today are the vital spells that stabi…"
+        },
+        {
+          "line": 21,
+          "column": 104,
+          "match": "spells",
+          "excerpt": "…ng from the spell arsenals of most arcane spellcasters today are the vital spells that stabilize a safehold, making it something that persists from year to…"
+        },
+        {
+          "line": 22,
+          "column": 47,
+          "match": "spells",
+          "excerpt": "<p align=\"LEFT\">Scarcely better-known are the spells linking walls to fresh air sources, which is why most of the few safeholds…"
+        },
+        {
+          "line": 22,
+          "column": 374,
+          "match": "spells",
+          "excerpt": "…t to pass out into the surroundings, and individuals outside can cast some spells and missiles into a safehold. In fact, those outside can attempt to \"smoke…"
+        },
+        {
+          "line": 24,
+          "column": 37,
+          "match": "spell",
+          "excerpt": "<p align=\"LEFT\">What happens when a spell takes effect inside a safehold depends entirely on what characteristics it…"
+        },
+        {
+          "line": 24,
+          "column": 160,
+          "match": "spells",
+          "excerpt": "…irely on what characteristics its creator gave to the safehold (usually by spells cast on its wall). Safeholds can and have collapsed, usually under magical…"
+        },
+        {
+          "line": 24,
+          "column": 283,
+          "match": "spell",
+          "excerpt": "…collapsed, usually under magical onslaughts wherein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wild magic e…"
+        },
+        {
+          "line": 25,
+          "column": 479,
+          "match": "spell",
+          "excerpt": "…worn or carried items) are harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/88…"
+        },
+        {
+          "line": 25,
+          "column": 568,
+          "match": "Spell",
+          "excerpt": "…a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compendium</a></i>, page 81): an instantaneous blast of electricity that d…"
+        },
+        {
+          "line": 25,
+          "column": 700,
+          "match": "spell",
+          "excerpt": "…t of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may hav…"
+        }
+      ]
+    },
+    {
+      "original": "electricity",
+      "translation": "электричество",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-010, RU-027, RU-028, PG-002, PG-005, PG-014, PG-015, PG-017, PG-019, PG-022, PG-025, RL-080, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 630,
+          "match": "electricity",
+          "excerpt": "…c/885987200\">Spell Compendium</a></i>, page 81): an instantaneous blast of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance…"
+        },
+        {
+          "line": 25,
+          "column": 785,
+          "match": "electricity",
+          "excerpt": "…stance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "resistance",
+      "translation": "сопротивление",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, A, параметры Блиценакс · RU-028, PG-002, PG-005, PG-007, PG-010, PG-011, PG-015, PG-016, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, PG-029, PG-030, RT-018, RL-020, RL-080",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 706,
+          "match": "resistance",
+          "excerpt": "…lectricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electr…"
+        },
+        {
+          "line": 25,
+          "column": 751,
+          "match": "resistances",
+          "excerpt": "…(Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "disintegrate",
+      "translation": "распад",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, подготовленные заклинания · RU-028, PG-015, PG-020, PG-022, PG-025, PG-027, RT-018, RL-020, RL-083",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 266,
+          "match": "disintegrate",
+          "excerpt": "…olds can and have collapsed, usually under magical onslaughts wherein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wi…"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023, RL-041, RL-062",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 492,
+          "match": "fires",
+          "excerpt": "…t, those outside can attempt to \"smoke out\" beings inside the safehold via fires, which can render dead or unconscious those who choose to remain within th…"
+        }
+      ]
+    },
+    {
+      "original": "Myth Drannor",
+      "translation": "Миф Драннор",
+      "context": "город эльфов",
+      "notes": "По Гринвуду, м., Миф Драннора · PG-001, PG-004, PG-005, PG-016, PG-023, RT-003, RT-004, RL-029, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 443,
+          "match": "Myth Drannor",
+          "excerpt": "…. These magics were closely guarded elf family secrets even in the days of Myth Drannor's glory, and they are largely forgotten today.</p>"
+        }
+      ]
+    },
+    {
+      "original": "mage",
+      "translation": "маг",
+      "context": "владеющий магией, не обязательно волшебник",
+      "notes": "По Гринвуду, м., мага · PG-001, PG-007, PG-009, PG-020, PG-025, PG-027, PG-030, RT-007, RT-009, RT-016, BK-001, BK-002, BK-009, BK-010, BK-011, BK-012, BK-015, BK-016, BK-018, BK-019, BK-021, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-016, RL-022, RL-025, RL-028, RL-030, RL-037, RL-051, RL-052, RL-075, RL-080, RL-083",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 107,
+          "match": "mages",
+          "excerpt": "…ts on safehold creation (almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safehold experts willing to…"
+        }
+      ]
+    },
+    {
+      "original": "Candlekeep",
+      "translation": "Кэндлкип",
+      "context": "крепость с библиотекой",
+      "notes": "По Гринвуду, м., Кэндлкипа · PG-001, PG-024, RT-013, BK-028, RL-030, RL-052, RL-083",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 253,
+          "match": "Candlekeep",
+          "excerpt": "…lling to discuss such matters even rarer. The very best libraries, such as Candlekeep, may hold enough fragmentary hints and references to steer someone trying…"
+        }
+      ]
+    },
+    {
+      "original": "key",
+      "translation": "ключ",
+      "context": "условие активации портала",
+      "notes": "По механике сети, м., ключа · PG-002, PG-003, PG-006, PG-007, PG-008, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-018, PG-019, PG-023, PG-024, PG-026, PG-027, PG-029, RL-055, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 234,
+          "match": "key",
+          "excerpt": "…either destroyed or converted -- by still other spells -- into a <i>portal key</i>. (Other items can be left \"in the walls\" for future use.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "In the Realms",
+      "translation": "В Королевствах",
+      "context": "подраздел об истории офидианов",
+      "notes": "По названию сеттинга, предложный падеж · PG-002, PG-005, RL-071, RL-073",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 111,
+          "match": "in the Realms",
+          "excerpt": "…l space must first be created and immediately anchored (to a specific spot in the Realms, usually where its entry and exit <i>portal</i> will later be created). Th…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 27,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Material Plane",
+      "translation": "Материальный план",
+      "context": "план существования",
+      "notes": "Парное название к Эфирному, м., плана · PG-003, PG-006, PG-011, PG-012, PG-013, PG-018, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 181,
+          "match": "Material Plane",
+          "excerpt": "…o give it specific temperature and humidity characteristics, to link it to Material Plane sources of fresh air, and to give it some measure of permanence and stabil…"
+        }
+      ]
+    },
+    {
+      "original": "expert",
+      "translation": "эксперт",
+      "context": "класс НИП, Exp",
+      "notes": "По D&D 3.0, м., эксперта · PG-004, PG-007, PG-009, PG-017, PG-018, PG-019, PG-021, BK-010, BK-011, BK-013, BK-015, RL-006, RL-025, RL-027",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 27,
+          "match": "experts",
+          "excerpt": "<p align=\"LEFT\">Available experts on safehold creation (almost all of whom are baelnorn or long-lived elf ma…"
+        },
+        {
+          "line": 16,
+          "column": 168,
+          "match": "experts",
+          "excerpt": "…ong-lived elf mages who can wield high magic) are very few -- and safehold experts willing to discuss such matters even rarer. The very best libraries, such…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-080, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 118,
+          "match": "Realms",
+          "excerpt": "…must first be created and immediately anchored (to a specific spot in the Realms, usually where its entry and exit <i>portal</i> will later be created). Th…"
+        },
+        {
+          "line": 28,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "unconscious",
+      "translation": "без сознания",
+      "context": "состояние",
+      "notes": "По Гринвуду, неизменяемое сочетание · PG-005, PG-018, RL-076, RL-083",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 524,
+          "match": "unconscious",
+          "excerpt": "…\"smoke out\" beings inside the safehold via fires, which can render dead or unconscious those who choose to remain within the safehold.</p>"
+        }
+      ]
+    },
+    {
+      "original": "ethereal",
+      "translation": "эфирный",
+      "context": "состояние существа",
+      "notes": "По проекту, прил. · PG-005, PG-010, PG-011, PG-012, PG-014, PG-015, RL-076, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 633,
+          "match": "ethereal",
+          "excerpt": "…tation, quests to gain the blood or organs of specific planar-traveling or ethereal creatures, and similar elements may be involved).</p>"
+        },
+        {
+          "line": 21,
+          "column": 294,
+          "match": "ethereal",
+          "excerpt": "…ay in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Weave). These m…"
+        }
+      ]
+    },
+    {
+      "original": "Immunities",
+      "translation": "иммунитеты",
+      "context": "защита поборника",
+      "notes": "По назначению, мн., иммунитетов · RU-028, PG-005, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-030, BK-021, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 736,
+          "match": "immunities",
+          "excerpt": "…oints of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "geas/quest",
+      "translation": "обет или задание",
+      "context": "заклинание",
+      "notes": "По geas с обеими формами D&D 3.0, м., обета · PG-011",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 566,
+          "match": "quests",
+          "excerpt": "…oducts/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditation, quests to gain the blood or organs of specific planar-traveling or ethereal creat…"
+        }
+      ]
+    },
+    {
+      "original": "Construction",
+      "translation": "Создание",
+      "context": "раздел о големе",
+      "notes": "По назначению ритуала, ср., создания · PG-012, PG-021, RL-083",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 29,
+          "match": "Construction",
+          "excerpt": "<p align=\"LEFT\"><i>Safehold Construction</i></p>"
+        },
+        {
+          "line": 17,
+          "column": 185,
+          "match": "construction",
+          "excerpt": "…ications of the same spell. The necessary steps in all successful safehold construction processes can be outlined as follows:</p>"
+        }
+      ]
+    },
+    {
+      "original": "Dungeon Master",
+      "translation": "Мастер",
+      "context": "ведущий игры",
+      "notes": "По DM и Гринвуду, м., Мастера · PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-002, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 329,
+          "match": "Dungeon Master",
+          "excerpt": "…hat often results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process by applying modifie…"
+        }
+      ]
+    },
+    {
+      "original": "Faerûnians",
+      "translation": "фаэрунец",
+      "context": "житель Фаэруна",
+      "notes": "По Гринвуду, м., фаэрунца · PG-017, PG-027, RL-050, RL-083",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 217,
+          "match": "Faerûnians",
+          "excerpt": "…afehold creation definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hitch.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "Wizard Spells/Day",
+      "translation": "заклинания волшебника в день",
+      "context": "число заклинаний за сутки",
+      "notes": "По названию параметра, мн., заклинаний · PG-017",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 237,
+          "match": "days",
+          "excerpt": "…persists from year to year (as opposed to being swept away in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by pl…"
+        },
+        {
+          "line": 21,
+          "column": 435,
+          "match": "days",
+          "excerpt": "…l Weave). These magics were closely guarded elf family secrets even in the days of Myth Drannor's glory, and they are largely forgotten today.</p>"
+        }
+      ]
+    },
+    {
+      "original": "dungeon",
+      "translation": "темница",
+      "context": "тюрьма при крепости",
+      "notes": "По назначению места заключения, ж., темницы, отдельно от подземелья · PG-018, PG-025, BK-010, BK-013, BK-021, RL-018, RL-024, RL-067",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 329,
+          "match": "Dungeon",
+          "excerpt": "…hat often results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process by applying…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 22,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\">What's missing from the spell arsenals of most arcane spellcasters today are the…"
+        },
+        {
+          "line": 21,
+          "column": 456,
+          "match": "s",
+          "excerpt": "…s were closely guarded elf family secrets even in the days of Myth Drannor's glory, and they are largely forgotten today.</p>"
+        },
+        {
+          "line": 26,
+          "column": 29,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\"><i>Whew! It's probably a wise idea to leave safeholds behind and step into something ent…"
+        }
+      ]
+    },
+    {
+      "original": "Epic",
+      "translation": "эпическая",
+      "context": "тип черты",
+      "notes": "По названию эпических уровней, ж., эпической · PG-021",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 49,
+          "match": "epic",
+          "excerpt": "<p align=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spells in the correct (complex…"
+        }
+      ]
+    },
+    {
+      "original": "vortex",
+      "translation": "водоворот",
+      "context": "атака марида",
+      "notes": "По форме и действию, м., водоворота · PG-022",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 468,
+          "match": "vortex",
+          "excerpt": "…ey (and all worn or carried items) are harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products…"
+        }
+      ]
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "покойный король Кормира",
+      "notes": "По Гринвуду, м., Азуна · PG-022, BK-013, RL-002, RL-027, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 31,
+          "match": "Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Nothing,\" Azoun Obarskyr said at last. \"Nothing but this.\"</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 28,
+          "match": "Azoun",
+          "excerpt": "<p align=\"LEFT\"><b>\"What?\" Azoun frowned at her, and then at the string. There <i>was</i> a knot, a simple…"
+        },
+        {
+          "line": 10,
+          "column": 20,
+          "match": "Azoun",
+          "excerpt": "<p align=\"LEFT\"><b>Azoun stared at the oval opening that hadn't been there a moment earlier, smelle…"
+        },
+        {
+          "line": 26,
+          "column": 128,
+          "match": "Azoun",
+          "excerpt": "…o leave safeholds behind and step into something entirely new next column. Azoun and Filfaeril are probably hoping it isn't a trap, or terrasque dung, or (…"
+        }
+      ]
+    },
+    {
+      "original": "Weave",
+      "translation": "Плетение",
+      "context": "источник магии",
+      "notes": "По Гринвуду, ср., Плетения · PG-023, BK-023, RL-026, RL-028, RL-052, RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 362,
+          "match": "Weave",
+          "excerpt": "…gic or ethereal traits, by planar stresses and energy ripples in the local Weave). These magics were closely guarded elf family secrets even in the days of…"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 92,
+          "match": "long",
+          "excerpt": "…Available experts on safehold creation (almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safehold exp…"
+        }
+      ]
+    },
+    {
+      "original": "spell resistance",
+      "translation": "сопротивление заклинаниям",
+      "context": "заклинание клерика",
+      "notes": "По одноимённой защите, ср., сопротивления, отдельно от характеристики · PG-024",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 700,
+          "match": "spell resistance",
+          "excerpt": "…t of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electr…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 28,
+          "column": 397,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 22,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\">What's missing from the spell arsenals of most arcane spellcasters today are the…"
+        },
+        {
+          "line": 21,
+          "column": 456,
+          "match": "s",
+          "excerpt": "…s were closely guarded elf family secrets even in the days of Myth Drannor's glory, and they are largely forgotten today.</p>"
+        },
+        {
+          "line": 26,
+          "column": 29,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\"><i>Whew! It's probably a wise idea to leave safeholds behind and step into something ent…"
+        }
+      ]
+    },
+    {
+      "original": "Ethereal",
+      "translation": "Эфир",
+      "context": "краткое название Эфирного плана",
+      "notes": "По полной форме, м., Эфира · PG-028",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 633,
+          "match": "ethereal",
+          "excerpt": "…tation, quests to gain the blood or organs of specific planar-traveling or ethereal creatures, and similar elements may be involved).</p>"
+        },
+        {
+          "line": 21,
+          "column": 294,
+          "match": "ethereal",
+          "excerpt": "…ay in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Weave). These m…"
+        }
+      ]
+    },
+    {
+      "original": "Link",
+      "translation": "связь",
+      "context": "способность спутника",
+      "notes": "По связи с хозяйкой, ж., связи · PG-029",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 170,
+          "match": "link",
+          "excerpt": "…al space) to give it specific temperature and humidity characteristics, to link it to Material Plane sources of fresh air, and to give it some measure of…"
+        }
+      ]
+    },
+    {
+      "original": "Permanent",
+      "translation": "постоянная",
+      "context": "длительность",
+      "notes": "По длительности действия, прил. · PG-029, BK-018, BK-031",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 234,
+          "match": "permanent",
+          "excerpt": "…<i>portal</i> will later be created). Then the space must be shaped (given permanent size and dimensions). Once the space is stable, a specially prepared item…"
+        }
+      ]
+    },
+    {
+      "original": "Faerûnian",
+      "translation": "фаэрунский",
+      "context": "легенды Фаэруна",
+      "notes": "Гринвуд, прил. · PG-030, RT-014, RL-030, RL-074, RL-077",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 217,
+          "match": "Faerûnians",
+          "excerpt": "…afehold creation definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hitch.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "преодоление снижения урона",
+      "notes": "По типу СУ, ж., магии, отдельно от домена · PG-030",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 132,
+          "match": "magic",
+          "excerpt": "…almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safehold experts willing to discuss such matters even…"
+        },
+        {
+          "line": 21,
+          "column": 285,
+          "match": "magic",
+          "excerpt": "…swept away in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Wea…"
+        },
+        {
+          "line": 21,
+          "column": 376,
+          "match": "magics",
+          "excerpt": "…l traits, by planar stresses and energy ripples in the local Weave). These magics were closely guarded elf family secrets even in the days of Myth Drannor's…"
+        },
+        {
+          "line": 24,
+          "column": 356,
+          "match": "magic",
+          "excerpt": "…> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Magic",
+      "translation": "Магия",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Магии · PG-030",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 132,
+          "match": "magic",
+          "excerpt": "…almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safehold experts willing to discuss such matters even…"
+        },
+        {
+          "line": 21,
+          "column": 285,
+          "match": "magic",
+          "excerpt": "…swept away in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Wea…"
+        },
+        {
+          "line": 21,
+          "column": 376,
+          "match": "magics",
+          "excerpt": "…l traits, by planar stresses and energy ripples in the local Weave). These magics were closely guarded elf family secrets even in the days of Myth Drannor's…"
+        },
+        {
+          "line": 24,
+          "column": 356,
+          "match": "magic",
+          "excerpt": "…> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "magical effect",
+      "translation": "магический эффект",
+      "context": "действие магии в Анхвуде",
+      "notes": "По Гринвуду, м., эффекта · RT-005, RT-015, RL-076, RL-083",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 455,
+          "match": "magical effects",
+          "excerpt": "…in the right direction, suggesting necessary steps and possible spells (or magical effects to be achieved if precise spells remain unknown).</p>"
+        },
+        {
+          "line": 24,
+          "column": 329,
+          "match": "magical effects",
+          "excerpt": "…herein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "колдовство чужеземцев",
+      "notes": "По контексту, ж., магии, не тип снижения урона · PG-008, RT-001, RT-005, RT-009, RT-010, RT-011, RT-012, RT-013, RT-015, RT-018, BK-001, BK-002, BK-006, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-023, BK-024, BK-026, BK-029, BK-030, BK-031, BK-032, RL-011, RL-016, RL-019, RL-020, RL-022, RL-023, RL-026, RL-028, RL-029, RL-030, RL-032, RL-035, RL-036, RL-037, RL-042, RL-045, RL-046, RL-051, RL-052, RL-053, RL-054, RL-056, RL-059, RL-064, RL-068, RL-076, RL-080, RL-081, RL-082",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 132,
+          "match": "magic",
+          "excerpt": "…almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safehold experts willing to discuss such matters even…"
+        },
+        {
+          "line": 21,
+          "column": 285,
+          "match": "magic",
+          "excerpt": "…swept away in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Wea…"
+        },
+        {
+          "line": 21,
+          "column": 376,
+          "match": "magics",
+          "excerpt": "…l traits, by planar stresses and energy ripples in the local Weave). These magics were closely guarded elf family secrets even in the days of Myth Drannor's…"
+        },
+        {
+          "line": 24,
+          "column": 356,
+          "match": "magic",
+          "excerpt": "…> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 58,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 28,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Magical",
+      "translation": "магический",
+      "context": "тип центра власти в поселении",
+      "notes": "По положению перед AL в блоке 3.0, прил., отдельно от ловушек · RT-014",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 455,
+          "match": "magical",
+          "excerpt": "…in the right direction, suggesting necessary steps and possible spells (or magical effects to be achieved if precise spells remain unknown).</p>"
+        },
+        {
+          "line": 24,
+          "column": 234,
+          "match": "magical",
+          "excerpt": "…spells cast on its wall). Safeholds can and have collapsed, usually under magical onslaughts wherein a <i>disintegrate</i> spell is cast, or conjunctions of…"
+        },
+        {
+          "line": 24,
+          "column": 329,
+          "match": "magical",
+          "excerpt": "…herein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects that destroy or \"twist\" the wall.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Knuckle",
+      "translation": "Костяшка",
+      "context": "второй пёс Хелвера",
+      "notes": "По значению, м., Костяшки · RT-017",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 108,
+          "match": "knuckle",
+          "excerpt": "…frowned at her, and then at the string. There <i>was</i> a knot, a simple knuckle-knot, at one end of it.</b></p>"
+        },
+        {
+          "line": 12,
+          "column": 233,
+          "match": "knuckle",
+          "excerpt": "…definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hitch.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "Key",
+      "translation": "Условные обозначения",
+      "context": "легенда монастыря",
+      "notes": "По назначению, мн., обозначений · RT-020",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 234,
+          "match": "key",
+          "excerpt": "…either destroyed or converted -- by still other spells -- into a <i>portal key</i>. (Other items can be left \"in the walls\" for future use.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 58,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 28,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 61,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 28,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 28,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 28,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 28,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "dun",
+      "translation": "бурый",
+      "context": "цвет поля герба и знамён",
+      "notes": "По Гринвуду, прил. · BK-003, BK-011, BK-022, RL-081, RL-083",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 40,
+          "match": "dun",
+          "excerpt": "<p align=\"LEFT\"><b>And the featureless dun-hued wall nigh his elbow silently melted away to let dappled sunlight spil…"
+        }
+      ]
+    },
+    {
+      "original": "Epic",
+      "translation": "эпический уровень",
+      "context": "часть записи Wiz20/Acm1/Epic2",
+      "notes": "По «Книге эпических уровней», м., уровня, без назначения класса, отдельно от черты · BK-008, RL-083",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 49,
+          "match": "epic",
+          "excerpt": "<p align=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spells in the correct (complex…"
+        }
+      ]
+    },
+    {
+      "original": "quest",
+      "translation": "задание",
+      "context": "тайное дело владельца меча",
+      "notes": "По контексту, ср., задания, не заклинание · PG-009, BK-011, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 566,
+          "match": "quests",
+          "excerpt": "…oducts/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditation, quests to gain the blood or organs of specific planar-traveling or ethereal creat…"
+        }
+      ]
+    },
+    {
+      "original": "Asp",
+      "translation": "улица Аспида",
+      "context": "угол двух улиц",
+      "notes": "По названию змеи и общему Streets, ж., улицы · BK-011",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 483,
+          "match": "asp",
+          "excerpt": "…ng modified rules governing Founding Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditat…"
+        },
+        {
+          "line": 25,
+          "column": 535,
+          "match": "asp",
+          "excerpt": "…>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compendium</a></i>, page 81): an instan…"
+        }
+      ]
+    },
+    {
+      "original": "sourcebook",
+      "translation": "справочник",
+      "context": "книга о чудовищах",
+      "notes": "По Гринвуду, м., справочника · RU-003, PG-016, BK-014, RL-040, RL-054, RL-069, RL-076, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 542,
+          "match": "sourcebook",
+          "excerpt": "…href=\"/default.asp?x=products/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditation, quests to gain the blood or organs of specific planar-traveli…"
+        }
+      ]
+    },
+    {
+      "original": "caster",
+      "translation": "заклинатель",
+      "context": "создатель уз",
+      "notes": "По Гринвуду, м., заклинателя · RU-001, RU-009, RU-025, PG-023, PG-026, BK-018, BK-024, BK-026, RL-030, RL-036, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 506,
+          "match": "caster",
+          "excerpt": "…harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compendium</a…"
+        }
+      ]
+    },
+    {
+      "original": "bears",
+      "translation": "медведь",
+      "context": "зверь, с которым борется маг",
+      "notes": "По Гринвуду, м., медведя · BK-021, RL-033, RL-043",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 170,
+          "match": "bears",
+          "excerpt": "…t\" that the creator of a safehold can devise. Safehold creation definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by…"
+        }
+      ]
+    },
+    {
+      "original": "ritual",
+      "translation": "ритуал",
+      "context": "способ зарядить палочку",
+      "notes": "По Гринвуду, м., ритуала · RU-012, RU-024, PG-008, PG-012, PG-016, PG-018, PG-021, PG-024, PG-026, PG-028, RT-007, BK-024, RL-040, RL-052, RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 445,
+          "match": "Rituals",
+          "excerpt": "…uccess in devising a process by applying modified rules governing Founding Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of…"
+        }
+      ]
+    },
+    {
+      "original": "Master",
+      "translation": "«хозяин»",
+      "context": "обращение к владельцу двора",
+      "notes": "По Гринвуду, м., «хозяина», сохранены кавычки · BK-025",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 337,
+          "match": "Master",
+          "excerpt": "…n results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process by applying modifie…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051, RL-075, RL-076, RL-077, RL-078, RL-081, RL-083",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 105,
+          "match": "queen",
+          "excerpt": "…d the dusty tangle of string rather dubiously, and then held it out to his queen.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "device",
+      "translation": "гербовая фигура",
+      "context": "знак на каменных дверях",
+      "notes": "По Гринвуду, ж., фигуры · BK-026, RL-049",
+      "occurrences": [
+        {
+          "line": 26,
+          "column": 221,
+          "match": "device",
+          "excerpt": "…l are probably hoping it isn't a trap, or terrasque dung, or (gasp) a plot device.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "disintegrate",
+      "translation": "обращать в прах",
+      "context": "действие лучей",
+      "notes": "По исходу воздействия, глагол, отдельно от заклинания · BK-031",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 266,
+          "match": "disintegrate",
+          "excerpt": "…olds can and have collapsed, usually under magical onslaughts wherein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wi…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 28,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 28,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 28,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Filfaeril",
+      "translation": "Филфаэрил",
+      "context": "имя королевы",
+      "notes": "По Гринвуду, ж., не склоняется · RL-002, RL-029, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 39,
+          "match": "Filfaeril",
+          "excerpt": "<p align=\"LEFT\"><b>Without hesitation Filfaeril ordered, \"Undo the knot.\"</b></p>"
+        },
+        {
+          "line": 11,
+          "column": 42,
+          "match": "Filfaeril",
+          "excerpt": "<p align=\"LEFT\"><b>Smiling very faintly, Filfaeril took it, and together they stepped out into green and waiting fastnesses.<…"
+        },
+        {
+          "line": 26,
+          "column": 138,
+          "match": "Filfaeril",
+          "excerpt": "…feholds behind and step into something entirely new next column. Azoun and Filfaeril are probably hoping it isn't a trap, or terrasque dung, or (gasp) a plot d…"
+        }
+      ]
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 83,
+          "match": "cast",
+          "excerpt": "…n=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spells in the correct (complex) process.</p>"
+        },
+        {
+          "line": 20,
+          "column": 33,
+          "match": "cast",
+          "excerpt": "<p align=\"LEFT\">Spells are then cast on the wall (the \"skin\" or \"sphere\" of the extradimensional space) to give…"
+        },
+        {
+          "line": 22,
+          "column": 364,
+          "match": "cast",
+          "excerpt": "…d and light to pass out into the surroundings, and individuals outside can cast some spells and missiles into a safehold. In fact, those outside can attem…"
+        },
+        {
+          "line": 24,
+          "column": 167,
+          "match": "cast",
+          "excerpt": "…n what characteristics its creator gave to the safehold (usually by spells cast on its wall). Safeholds can and have collapsed, usually under magical onsl…"
+        },
+        {
+          "line": 24,
+          "column": 292,
+          "match": "cast",
+          "excerpt": "…d, usually under magical onslaughts wherein a <i>disintegrate</i> spell is cast, or conjunctions of conflicting magical effects cause wild magic effects t…"
+        },
+        {
+          "line": 25,
+          "column": 485,
+          "match": "cast",
+          "excerpt": "…or carried items) are harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/8859872…"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part Three",
+      "translation": "Малые печатни Вотердипа, часть 3",
+      "context": "третий выпуск",
+      "notes": "По RL-011, мн., печатен · RL-013",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part Three",
+      "translation": "Рассветное Древо, часть 3",
+      "context": "третий выпуск о друзьях Тасара",
+      "notes": "По RL-015, ср., Рассветного Древа · RL-017",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "fastness",
+      "translation": "твердыня",
+      "context": "малое укреплённое поселение",
+      "notes": "По роли укрепления в замысле, ж., твердыни · RL-018",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 114,
+          "match": "fastnesses",
+          "excerpt": "…y, Filfaeril took it, and together they stepped out into green and waiting fastnesses.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part Three",
+      "translation": "Новый возлюбленный Алустриэль, часть 3",
+      "context": "третий выпуск о Ларлейке",
+      "notes": "По заголовку цикла и номеру в HTML, м., нового возлюбленного · RL-021",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Master",
+      "translation": "Мастер",
+      "context": "прозвание Албрута",
+      "notes": "По форме обращения с кавычками, м., Мастера, отдельно от хозяина двора · RL-027",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 337,
+          "match": "Master",
+          "excerpt": "…n results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process by applying modifie…"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part Three",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 3",
+      "context": "название третьей части цикла",
+      "notes": "По title HTML и двум первым частям, мн., Тихих дней · RL-028",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "baelnorn",
+      "translation": "баэлнорн",
+      "context": "тот, для кого играла Шторм",
+      "notes": "По Гринвуду, м., баэлнорна · RL-029, RL-083",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 80,
+          "match": "baelnorn",
+          "excerpt": "…lign=\"LEFT\">Available experts on safehold creation (almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safe…"
+        }
+      ]
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "здесь младенец Азун V",
+      "notes": "По полному имени, м., Азуна, отдельно от покойного короля Азуна IV · RL-029",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 31,
+          "match": "Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Nothing,\" Azoun Obarskyr said at last. \"Nothing but this.\"</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 28,
+          "match": "Azoun",
+          "excerpt": "<p align=\"LEFT\"><b>\"What?\" Azoun frowned at her, and then at the string. There <i>was</i> a knot, a simple…"
+        },
+        {
+          "line": 10,
+          "column": 20,
+          "match": "Azoun",
+          "excerpt": "<p align=\"LEFT\"><b>Azoun stared at the oval opening that hadn't been there a moment earlier, smelle…"
+        },
+        {
+          "line": 26,
+          "column": 128,
+          "match": "Azoun",
+          "excerpt": "…o leave safeholds behind and step into something entirely new next column. Azoun and Filfaeril are probably hoping it isn't a trap, or terrasque dung, or (…"
+        }
+      ]
+    },
+    {
+      "original": "Forest",
+      "translation": "лес",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По противопоставлению Wood и Forest, м., леса · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 112,
+          "match": "forest",
+          "excerpt": "…he oval opening that hadn't been there a moment earlier, smelled the fresh forest breeze wafting through it, shrugged again, and offered his wife his arm.</…"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part Three",
+      "translation": "Островное государство Нимбрал, часть 3",
+      "context": "заглавие третьей части цикла",
+      "notes": "По заглавию HTML и двум первым частям, ср., Островного государства Нимбрал · RL-032",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "short, lurid romantic tales",
+      "translation": "короткие любовные истории, полные бурных страстей",
+      "context": "обычное содержание нимбральских книжек",
+      "notes": "По характеру сюжетов, мн., историй, ср. романтические истории из второй части · RL-032",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 304,
+          "match": "short",
+          "excerpt": "…ion and trial-and-error that often results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devi…"
+        }
+      ]
+    },
+    {
+      "original": "Faint",
+      "translation": "слабая",
+      "context": "сила ауры магического предмета",
+      "notes": "По шкале силы ауры, прил., в тексте мн. слабые · RL-034",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 149,
+          "match": "faint",
+          "excerpt": "…tly melted away to let dappled sunlight spill into the room, heralded by a faint rustling of leaves and birdsong.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "weapons",
+      "translation": "оружие",
+      "context": "снаряжение Рыцарей",
+      "notes": "По перечню предметов и видам оружия ниже, ср., оружия · RL-036, RL-045, RL-056, RL-058, RL-062, RL-079, RL-080",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 516,
+          "match": "Weapons",
+          "excerpt": "…ing Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditation, quests to gain the blood or orga…"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 28,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "immunity",
+      "translation": "иммунитет",
+      "context": "невосприимчивость семьи к яду",
+      "notes": "По Гринвуду, м., иммунитета · RL-039",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 736,
+          "match": "immunities",
+          "excerpt": "…oints of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part Three",
+      "translation": "Чёрные тайны, часть 3",
+      "context": "заглавие третьей части цикла",
+      "notes": "По шапке HTML и предыдущим частям, мн., Чёрных тайн · RL-042",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Melvos Hammerstars, Part Three",
+      "translation": "Мелвос Хаммерстарс, часть 3",
+      "context": "заглавие третьей части цикла о сембийском купце",
+      "notes": "По шапке и очереди, м., Мелвоса Хаммерстарса, ж., части · RL-045",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Flourishing Career of Melvos Hammerstars, Part Three",
+      "translation": "Блестящая карьера Мелвоса Хаммерстарса, часть 3",
+      "context": "вариант заглавия третьей части в HTML title",
+      "notes": "По полному заглавию всех восьми выпусков, ж., карьеры · RL-045",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 24,
+          "match": "Part Three",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 36,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "casting",
+      "translation": "наложение заклинания",
+      "context": "услуга местного храма",
+      "notes": "По глоссариям Гринвуда, ср., наложения, в тексте глагол · RL-046, RL-079, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 68,
+          "match": "castings",
+          "excerpt": "<p align=\"LEFT\">Safehold creation always involves numerous precise castings of spells and often multiple applications of the same spell. The necessary…"
+        }
+      ]
+    },
+    {
+      "original": "Secrets, Shady and Otherwise",
+      "translation": "Тайны, тёмные и не очень",
+      "context": "раздел о тайнах торговли купца",
+      "notes": "По игре со словом shady и переходу от тайных источников к уловкам, мн., тайн · RL-050",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 415,
+          "match": "secrets",
+          "excerpt": "…ripples in the local Weave). These magics were closely guarded elf family secrets even in the days of Myth Drannor's glory, and they are largely forgotten t…"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "удел",
+      "context": "людское владение на северном Побережье Мечей",
+      "notes": "По неопределённому статусу в кавычках, владение людей в отличие от крепости и трюма, м., удела · RL-052",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 269,
+          "match": "hold",
+          "excerpt": "…such matters even rarer. The very best libraries, such as Candlekeep, may hold enough fragmentary hints and references to steer someone trying to devise…"
+        }
+      ]
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052, RL-073, RL-074",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 118,
+          "match": "Realms",
+          "excerpt": "…must first be created and immediately anchored (to a specific spot in the Realms, usually where its entry and exit <i>portal</i> will later be created). Th…"
+        },
+        {
+          "line": 28,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Reflex save",
+      "translation": "спасбросок Реакции",
+      "context": "проверка, чтобы удержаться на скользком полу",
+      "notes": "По Reflex и модели Fort save в D&D 3.5, м., спасброска Реакции · RL-054, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 338,
+          "match": "Reflex save",
+          "excerpt": "…her end\" destinations). The creatures lose their footing and tumble (DC 15 Reflex save to avoid losing grip on held items), and they (and all worn or carried ite…"
+        },
+        {
+          "line": 25,
+          "column": 678,
+          "match": "Reflex save",
+          "excerpt": "…an instantaneous blast of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances c…"
+        }
+      ]
+    },
+    {
+      "original": "library",
+      "translation": "библиотека",
+      "context": "сравнение с размерами Вотердипа",
+      "notes": "По Гринвуду, ж., библиотеки · RL-055, RL-077, RL-083",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 234,
+          "match": "libraries",
+          "excerpt": "…safehold experts willing to discuss such matters even rarer. The very best libraries, such as Candlekeep, may hold enough fragmentary hints and references to s…"
+        },
+        {
+          "line": 28,
+          "column": 128,
+          "match": "libraries",
+          "excerpt": "…nleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance storie…"
+        }
+      ]
+    },
+    {
+      "original": "X",
+      "translation": "X",
+      "context": "условное обозначение в названиях храма и должности жреца",
+      "notes": "Сохранена латинская буква для подстановки, не склоняется · RL-055",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 487,
+          "match": "x",
+          "excerpt": "…odified rules governing Founding Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditatio…"
+        },
+        {
+          "line": 25,
+          "column": 539,
+          "match": "x",
+          "excerpt": "…rgy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compendium</a></i>, page 81): an instanta…"
+        }
+      ]
+    },
+    {
+      "original": "immunity",
+      "translation": "иммунитет",
+      "context": "освобождение от действия законов при исполнении",
+      "notes": "По правовому значению, м., иммунитета, не невосприимчивость к яду · RL-057",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 736,
+          "match": "immunities",
+          "excerpt": "…oints of damage (Reflex save for half; spell resistance applies, as do any immunities and resistances creatures may have to electricity).</p>"
+        }
+      ]
+    },
+    {
+      "original": "read",
+      "translation": "«прочесть»",
+      "context": "магическое выявление того, кто держал монеты",
+      "notes": "По авторским кавычкам и многократной смене владельцев, глагол · RL-059",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 202,
+          "match": "read",
+          "excerpt": "…d can devise. Safehold creation definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hi…"
+        }
+      ]
+    },
+    {
+      "original": "trial",
+      "translation": "суд",
+      "context": "разбирательство перед наложением взыскания",
+      "notes": "По отсутствию такого разбирательства в случае штрафов Дубинок, м., суда · RL-062, RL-064",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 237,
+          "match": "trial",
+          "excerpt": "…aracter must devise the process -- a difficult endeavor of speculation and trial-and-error that often results in either failure or a spartan, short-lived s…"
+        }
+      ]
+    },
+    {
+      "original": "rituals",
+      "translation": "обряды",
+      "context": "храмовые действия жрецов",
+      "notes": "По подборке Гринвуда и движению жрецов при богослужении, мн., обрядов · RL-064",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 445,
+          "match": "Rituals",
+          "excerpt": "…uccess in devising a process by applying modified rules governing Founding Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of…"
+        }
+      ]
+    },
+    {
+      "original": "Master",
+      "translation": "мастер",
+      "context": "титул главы отделения Повелителей Теней",
+      "notes": "По должности Тинтела Фарпаддена в RL-069, м., мастера, отдельно от прозвища · RL-068, RL-069",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 337,
+          "match": "Master",
+          "excerpt": "…n results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process by applying modifie…"
+        }
+      ]
+    },
+    {
+      "original": "stable",
+      "translation": "конюшня",
+      "context": "здесь путникам сдают места для лошадей",
+      "notes": "По stable lofts в RL-071 и назначению помещения, ж., конюшни · RL-074",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 284,
+          "match": "stable",
+          "excerpt": "…ce must be shaped (given permanent size and dimensions). Once the space is stable, a specially prepared item (or items, but there must be at least one) must…"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "«держание»",
+      "context": "право жить на земле правителя пожизненно или на определённых условиях",
+      "notes": "По значению в земельном праве, ср., держания, отдельно от удела · RL-074",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 269,
+          "match": "hold",
+          "excerpt": "…such matters even rarer. The very best libraries, such as Candlekeep, may hold enough fragmentary hints and references to steer someone trying to devise…"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "трюм",
+      "context": "нижнее помещение корабля",
+      "notes": "По подборке Гринвуда и holds в RL-054, м., трюма, отдельно от удела и держания · RL-075, RL-076",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 269,
+          "match": "hold",
+          "excerpt": "…such matters even rarer. The very best libraries, such as Candlekeep, may hold enough fragmentary hints and references to steer someone trying to devise…"
+        }
+      ]
+    },
+    {
+      "original": "1d8",
+      "translation": "1к8",
+      "context": "число дней действия смены облика",
+      "notes": "По обозначению костей в проекте, восьмигранная кость · RL-075, RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 653,
+          "match": "1d8",
+          "excerpt": "…endium</a></i>, page 81): an instantaneous blast of electricity that deals 1d8+20 points of damage (Reflex save for half; spell resistance applies, as do…"
+        }
+      ]
+    },
+    {
+      "original": "level",
+      "translation": "ярус",
+      "context": "один из уровней корабля",
+      "notes": "По трём этапам падения и подборке Гринвуда, м., яруса, отдельно от уровня персонажа · RL-076",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 500,
+          "match": "level",
+          "excerpt": "…s) are harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products/dndacc/885987200\">Spell Compen…"
+        }
+      ]
+    },
+    {
+      "original": "Paper",
+      "translation": "Бумага",
+      "context": "заголовок раздела о бумаге",
+      "notes": "По материалу для письма, ж., бумаги · RL-077",
+      "occurrences": [
+        {
+          "line": 28,
+          "column": 400,
+          "match": "papers",
+          "excerpt": "…slore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "read",
+      "translation": "«прочесть»",
+      "context": "восстановить по знакам на бирке канву сказания",
+      "notes": "По кавычкам и описанию подсказок, глагол, отдельно от магического чтения · RL-078",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 202,
+          "match": "read",
+          "excerpt": "…d can devise. Safehold creation definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hi…"
+        }
+      ]
+    },
+    {
+      "original": "Safeholds",
+      "translation": "Тайные убежища",
+      "context": "цикл о волшебных помещениях эльфов",
+      "notes": "По отсутствию видимых входов и выходов и описанию в RL-082, мн., Тайных убежищ · RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Safeholds",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Safeholds",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 17,
+          "match": "Safeholds",
+          "excerpt": "<p align=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spe…"
+        },
+        {
+          "line": 15,
+          "column": 144,
+          "match": "safeholds",
+          "excerpt": "…pecific process (either a written record or a fully cooperative creator of safeholds), the character must devise the process -- a difficult endeavor of specula…"
+        },
+        {
+          "line": 22,
+          "column": 119,
+          "match": "safeholds",
+          "excerpt": "…he spells linking walls to fresh air sources, which is why most of the few safeholds of more modern creation instead have tiny invisible <i>portals</i> linked…"
+        },
+        {
+          "line": 24,
+          "column": 186,
+          "match": "Safeholds",
+          "excerpt": "…ics its creator gave to the safehold (usually by spells cast on its wall). Safeholds can and have collapsed, usually under magical onslaughts wherein a <i>disi…"
+        },
+        {
+          "line": 26,
+          "column": 61,
+          "match": "safeholds",
+          "excerpt": "<p align=\"LEFT\"><i>Whew! It's probably a wise idea to leave safeholds behind and step into something entirely new next column. Azoun and Filfaer…"
+        }
+      ]
+    },
+    {
+      "original": "safehold",
+      "translation": "тайное убежище",
+      "context": "постоянное внепространственное укрытие эльфов",
+      "notes": "По назначению и описанию в RL-082, ср., тайного убежища, отдельно от Серебряной Твердыни в moonstars · RL-081, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Safeholds",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Safeholds",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 12,
+          "column": 120,
+          "match": "safehold",
+          "excerpt": "…tumbled upon one of the simpler \"emergency ways out\" that the creator of a safehold can devise. Safehold creation definitely bears examination -- wherefore, r…"
+        },
+        {
+          "line": 12,
+          "column": 141,
+          "match": "Safehold",
+          "excerpt": "…he simpler \"emergency ways out\" that the creator of a safehold can devise. Safehold creation definitely bears examination -- wherefore, read on. Where Faerûni…"
+        },
+        {
+          "line": 13,
+          "column": 20,
+          "match": "Safehold",
+          "excerpt": "<p align=\"LEFT\"><i>Safehold Construction</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 17,
+          "match": "Safeholds",
+          "excerpt": "<p align=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spe…"
+        },
+        {
+          "line": 15,
+          "column": 35,
+          "match": "safehold",
+          "excerpt": "<p align=\"LEFT\">Unless a would-be safehold creator has access to a specific process (either a written record or a ful…"
+        },
+        {
+          "line": 15,
+          "column": 144,
+          "match": "safeholds",
+          "excerpt": "…pecific process (either a written record or a fully cooperative creator of safeholds), the character must devise the process -- a difficult endeavor of specula…"
+        },
+        {
+          "line": 15,
+          "column": 316,
+          "match": "safehold",
+          "excerpt": "…l-and-error that often results in either failure or a spartan, short-lived safehold. (A Dungeon Master may choose to adjudicate success in devising a process…"
+        },
+        {
+          "line": 16,
+          "column": 38,
+          "match": "safehold",
+          "excerpt": "<p align=\"LEFT\">Available experts on safehold creation (almost all of whom are baelnorn or long-lived elf mages who can…"
+        },
+        {
+          "line": 16,
+          "column": 159,
+          "match": "safehold",
+          "excerpt": "…norn or long-lived elf mages who can wield high magic) are very few -- and safehold experts willing to discuss such matters even rarer. The very best librarie…"
+        },
+        {
+          "line": 16,
+          "column": 362,
+          "match": "safehold",
+          "excerpt": "…ntary hints and references to steer someone trying to devise a process for safehold creation in the right direction, suggesting necessary steps and possible s…"
+        },
+        {
+          "line": 17,
+          "column": 17,
+          "match": "Safehold",
+          "excerpt": "<p align=\"LEFT\">Safehold creation always involves numerous precise castings of spells and often mul…"
+        },
+        {
+          "line": 17,
+          "column": 176,
+          "match": "safehold",
+          "excerpt": "…iple applications of the same spell. The necessary steps in all successful safehold construction processes can be outlined as follows:</p>"
+        },
+        {
+          "line": 19,
+          "column": 121,
+          "match": "safehold",
+          "excerpt": "…s then replaced by a <i>portal</i> (allowing access to the interior of the safehold), and the item thereafter is either destroyed or converted -- by still oth…"
+        },
+        {
+          "line": 21,
+          "column": 128,
+          "match": "safehold",
+          "excerpt": "…ls of most arcane spellcasters today are the vital spells that stabilize a safehold, making it something that persists from year to year (as opposed to being…"
+        },
+        {
+          "line": 22,
+          "column": 119,
+          "match": "safeholds",
+          "excerpt": "…he spells linking walls to fresh air sources, which is why most of the few safeholds of more modern creation instead have tiny invisible <i>portals</i> linked…"
+        },
+        {
+          "line": 22,
+          "column": 401,
+          "match": "safehold",
+          "excerpt": "…oundings, and individuals outside can cast some spells and missiles into a safehold. In fact, those outside can attempt to \"smoke out\" beings inside the safeh…"
+        },
+        {
+          "line": 22,
+          "column": 479,
+          "match": "safehold",
+          "excerpt": "…ehold. In fact, those outside can attempt to \"smoke out\" beings inside the safehold via fires, which can render dead or unconscious those who choose to remain…"
+        },
+        {
+          "line": 22,
+          "column": 574,
+          "match": "safehold",
+          "excerpt": "…which can render dead or unconscious those who choose to remain within the safehold.</p>"
+        },
+        {
+          "line": 23,
+          "column": 20,
+          "match": "Safehold",
+          "excerpt": "<p align=\"LEFT\"><i>Safehold Collapses</i></p>"
+        },
+        {
+          "line": 24,
+          "column": 65,
+          "match": "safehold",
+          "excerpt": "<p align=\"LEFT\">What happens when a spell takes effect inside a safehold depends entirely on what characteristics its creator gave to the safehold…"
+        },
+        {
+          "line": 24,
+          "column": 139,
+          "match": "safehold",
+          "excerpt": "…safehold depends entirely on what characteristics its creator gave to the safehold (usually by spells cast on its wall). Safeholds can and have collapsed, us…"
+        },
+        {
+          "line": 24,
+          "column": 186,
+          "match": "Safeholds",
+          "excerpt": "…ics its creator gave to the safehold (usually by spells cast on its wall). Safeholds can and have collapsed, usually under magical onslaughts wherein a <i>disi…"
+        },
+        {
+          "line": 25,
+          "column": 22,
+          "match": "safehold",
+          "excerpt": "<p align=\"LEFT\">In a safehold collapse, creatures and items inside the safehold are hurled out of its co…"
+        },
+        {
+          "line": 25,
+          "column": 72,
+          "match": "safehold",
+          "excerpt": "<p align=\"LEFT\">In a safehold collapse, creatures and items inside the safehold are hurled out of its confines through one of its <i>portals</i> (the <i>p…"
+        },
+        {
+          "line": 25,
+          "column": 242,
+          "match": "safehold",
+          "excerpt": "…suck\" at the interior as they collapse, because they collapse out from the safehold to their \"other end\" destinations). The creatures lose their footing and t…"
+        },
+        {
+          "line": 26,
+          "column": 61,
+          "match": "safeholds",
+          "excerpt": "<p align=\"LEFT\"><i>Whew! It's probably a wise idea to leave safeholds behind and step into something entirely new next column. Azoun and Filfaer…"
+        }
+      ]
+    },
+    {
+      "original": "the Safehold",
+      "translation": "Тайное Убежище",
+      "context": "конкретное убежище, в которое ведёт прыжок со Стоячего Камня",
+      "notes": "По прописной букве и выделенному артиклю, ср., Тайного Убежища · RL-081",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 117,
+          "match": "the safehold",
+          "excerpt": "…ms is then replaced by a <i>portal</i> (allowing access to the interior of the safehold), and the item thereafter is either destroyed or converted -- by still oth…"
+        },
+        {
+          "line": 22,
+          "column": 475,
+          "match": "the safehold",
+          "excerpt": "…safehold. In fact, those outside can attempt to \"smoke out\" beings inside the safehold via fires, which can render dead or unconscious those who choose to remain…"
+        },
+        {
+          "line": 22,
+          "column": 570,
+          "match": "the safehold",
+          "excerpt": "…es, which can render dead or unconscious those who choose to remain within the safehold.</p>"
+        },
+        {
+          "line": 24,
+          "column": 135,
+          "match": "the safehold",
+          "excerpt": "…de a safehold depends entirely on what characteristics its creator gave to the safehold (usually by spells cast on its wall). Safeholds can and have collapsed, us…"
+        },
+        {
+          "line": 25,
+          "column": 68,
+          "match": "the safehold",
+          "excerpt": "<p align=\"LEFT\">In a safehold collapse, creatures and items inside the safehold are hurled out of its confines through one of its <i>portals</i> (the <i>p…"
+        },
+        {
+          "line": 25,
+          "column": 238,
+          "match": "the safehold",
+          "excerpt": "…i> \"suck\" at the interior as they collapse, because they collapse out from the safehold to their \"other end\" destinations). The creatures lose their footing and t…"
+        }
+      ]
+    },
+    {
+      "original": "missiles",
+      "translation": "снаряды",
+      "context": "метательные снаряды, которым не пройти за пределы убежища",
+      "notes": "По заграждению для звуков, снарядов и заклинаний, мн., снарядов · RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 385,
+          "match": "missiles",
+          "excerpt": "…ut into the surroundings, and individuals outside can cast some spells and missiles into a safehold. In fact, those outside can attempt to \"smoke out\" beings…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore: Safeholds (Part Three)",
+      "translation": "Предания Королевств. Тайные убежища, часть 3",
+      "context": "полное заглавие HTML с рубрикой",
+      "notes": "По двум предыдущим частям и нумерации автора, мн., Преданий Королевств · RL-083",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore: Safeholds (Part Three)",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        }
+      ]
+    },
+    {
+      "original": "Safeholds (Part Three)",
+      "translation": "Тайные убежища, часть 3",
+      "context": "видимое заглавие заключительной части",
+      "notes": "По заглавию RL-081 и шапке статьи, ж., части · RL-083",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Safeholds (Part Three)",
+          "excerpt": "Realmslore: Safeholds (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Safeholds (Part Three)",
+          "excerpt": "<p><b>Realmslore</b> <b>Safeholds (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Azoun Obarskyr",
+      "translation": "Азун Обарскир",
+      "context": "имя короля Кормира",
+      "notes": "По Azoun в RL-081 и Obarskyr в подборке Гринвуда, м., Азуна Обарскира · RL-083",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 31,
+          "match": "Azoun Obarskyr",
+          "excerpt": "<p align=\"left\"><b>\"Nothing,\" Azoun Obarskyr said at last. \"Nothing but this.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Obarskyr",
+      "translation": "Обарскир",
+      "context": "фамилия Азуна",
+      "notes": "По FTR-012 и Obarskyrs в RL-002, м., Обарскира · RL-083",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 37,
+          "match": "Obarskyr",
+          "excerpt": "<p align=\"left\"><b>\"Nothing,\" Azoun Obarskyr said at last. \"Nothing but this.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "string",
+      "translation": "бечёвка",
+      "context": "находка Азуна в тайном убежище",
+      "notes": "По узлу на конце, ж., бечёвки · RL-083",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 52,
+          "match": "string",
+          "excerpt": "<p align=\"LEFT\"><b>He regarded the dusty tangle of string rather dubiously, and then held it out to his queen.</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 66,
+          "match": "string",
+          "excerpt": "<p align=\"LEFT\"><b>\"What?\" Azoun frowned at her, and then at the string. There <i>was</i> a knot, a simple knuckle-knot, at one end of it.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "knot",
+      "translation": "узел",
+      "context": "то, что велит развязать Филфаэрил",
+      "notes": "По способу открыть выход, м., узла · RL-083",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 68,
+          "match": "knot",
+          "excerpt": "<p align=\"LEFT\"><b>Without hesitation Filfaeril ordered, \"Undo the knot.\"</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 93,
+          "match": "knot",
+          "excerpt": "…b>\"What?\" Azoun frowned at her, and then at the string. There <i>was</i> a knot, a simple knuckle-knot, at one end of it.</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 116,
+          "match": "knot",
+          "excerpt": "…at her, and then at the string. There <i>was</i> a knot, a simple knuckle-knot, at one end of it.</b></p>"
+        },
+        {
+          "line": 8,
+          "column": 47,
+          "match": "knot",
+          "excerpt": "<p align=\"LEFT\"><b>He shrugged and teased the knot apart.</b></p>"
+        },
+        {
+          "line": 12,
+          "column": 241,
+          "match": "knot",
+          "excerpt": "…ely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hitch.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "knuckle-knot",
+      "translation": "узелок-костяшка",
+      "context": "фаэрунское название полуштыка",
+      "notes": "По knuckle и пояснению Гринвуда в № 10, м., узелка-костяшки · RL-083",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 108,
+          "match": "knuckle-knot",
+          "excerpt": "…frowned at her, and then at the string. There <i>was</i> a knot, a simple knuckle-knot, at one end of it.</b></p>"
+        },
+        {
+          "line": 12,
+          "column": 233,
+          "match": "knuckle-knot",
+          "excerpt": "…definitely bears examination -- wherefore, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hitch.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "fastnesses",
+      "translation": "дебри",
+      "context": "непроходимая чаща за выходом из убежища",
+      "notes": "По лесу на границе RL-083 и RL-084, мн., дебрей, отдельно от укрепления fastness в RL-018 · RL-083",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 114,
+          "match": "fastnesses",
+          "excerpt": "…y, Filfaeril took it, and together they stepped out into green and waiting fastnesses.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "royal couple",
+      "translation": "королевская чета",
+      "context": "Азун и Филфаэрил в авторском пояснении",
+      "notes": "По Cormyrean royals в RL-081 и титулу в RL-084, ж., четы · RL-083",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 21,
+          "match": "royal couple",
+          "excerpt": "<p align=\"LEFT\">Our royal couple have just stumbled upon one of the simpler \"emergency ways out\" that the c…"
+        }
+      ]
+    },
+    {
+      "original": "emergency ways out",
+      "translation": "«запасные выходы»",
+      "context": "способы покинуть тайное убежище в непредвиденных обстоятельствах",
+      "notes": "По альтернативному способу выбраться и кавычкам автора, мн., выходов · RL-083",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 78,
+          "match": "emergency ways out",
+          "excerpt": "…align=\"LEFT\">Our royal couple have just stumbled upon one of the simpler \"emergency ways out\" that the creator of a safehold can devise. Safehold creation definitely b…"
+        }
+      ]
+    },
+    {
+      "original": "safehold creation",
+      "translation": "создание тайного убежища",
+      "context": "магическая процедура, описанная в выпуске",
+      "notes": "По подзаголовку и описанию действий, ср., создания · RL-083",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 141,
+          "match": "Safehold creation",
+          "excerpt": "…he simpler \"emergency ways out\" that the creator of a safehold can devise. Safehold creation definitely bears examination -- wherefore, read on. Where Faerûnians say \"…"
+        },
+        {
+          "line": 16,
+          "column": 38,
+          "match": "safehold creation",
+          "excerpt": "<p align=\"LEFT\">Available experts on safehold creation (almost all of whom are baelnorn or long-lived elf mages who can wield hig…"
+        },
+        {
+          "line": 16,
+          "column": 362,
+          "match": "safehold creation",
+          "excerpt": "…ntary hints and references to steer someone trying to devise a process for safehold creation in the right direction, suggesting necessary steps and possible spells (or…"
+        },
+        {
+          "line": 17,
+          "column": 17,
+          "match": "Safehold creation",
+          "excerpt": "<p align=\"LEFT\">Safehold creation always involves numerous precise castings of spells and often multiple app…"
+        }
+      ]
+    },
+    {
+      "original": "half-hitch",
+      "translation": "полуштык",
+      "context": "название узла в нашем мире",
+      "notes": "По термину двойной полуштык в ed-greenwood-magical-tattoos, м., полуштыка · RL-083",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 274,
+          "match": "half-hitch",
+          "excerpt": "…e, read on. Where Faerûnians say \"knuckle-knot,\" by the way, we would say \"half-hitch.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "Safehold Construction",
+      "translation": "Создание тайного убежища",
+      "context": "заголовок раздела о постройке убежища",
+      "notes": "По Construction в PG-012 и описанию магического процесса, ср., создания · RL-083",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 20,
+          "match": "Safehold Construction",
+          "excerpt": "<p align=\"LEFT\"><i>Safehold Construction</i></p>"
+        },
+        {
+          "line": 17,
+          "column": 176,
+          "match": "safehold construction",
+          "excerpt": "…iple applications of the same spell. The necessary steps in all successful safehold construction processes can be outlined as follows:</p>"
+        }
+      ]
+    },
+    {
+      "original": "epic spellcasters",
+      "translation": "заклинатели эпического уровня",
+      "context": "создатели тайных убежищ",
+      "notes": "По Epic в BK-008 и spellcaster, мн., заклинателей · RL-083",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 49,
+          "match": "epic spellcasters",
+          "excerpt": "<p align=\"LEFT\">Safeholds can be constructed by epic spellcasters who possess and cast the right spells in the correct (complex) process.</p…"
+        }
+      ]
+    },
+    {
+      "original": "Founding Rituals",
+      "translation": "ритуалы основания",
+      "context": "правила, которые может приспособить Мастер",
+      "notes": "По названию игровой процедуры в Weapons of Legacy, мн., ритуалов · RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 436,
+          "match": "Founding Rituals",
+          "excerpt": "…udicate success in devising a process by applying modified rules governing Founding Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of…"
+        }
+      ]
+    },
+    {
+      "original": "Weapons of Legacy",
+      "translation": "«Оружие наследия»",
+      "context": "справочник D&D 3.5 о наследии предметов",
+      "notes": "По словам weapons и legacy в подборках, ср., «Оружия наследия» · RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 516,
+          "match": "Weapons of Legacy",
+          "excerpt": "…ing Rituals from the <i><a href=\"/default.asp?x=products/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditation, quests to gain the blood or organs of spec…"
+        }
+      ]
+    },
+    {
+      "original": "meditation",
+      "translation": "медитация",
+      "context": "возможная часть поиска способа создать убежище",
+      "notes": "По перечню автора, ж., медитации · RL-083",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 554,
+          "match": "meditation",
+          "excerpt": "…ult.asp?x=products/dndacc/178620000\">Weapons of Legacy</a></i> sourcebook; meditation, quests to gain the blood or organs of specific planar-traveling or ethere…"
+        }
+      ]
+    },
+    {
+      "original": "high magic",
+      "translation": "Высшая магия",
+      "context": "магическая традиция эльфов",
+      "notes": "По elven high magic в PG-001, faerzress-and-drow-alignment и High Magic в подборке, ж., Высшей магии · RL-083",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 127,
+          "match": "high magic",
+          "excerpt": "…ion (almost all of whom are baelnorn or long-lived elf mages who can wield high magic) are very few -- and safehold experts willing to discuss such matters even…"
+        }
+      ]
+    },
+    {
+      "original": "access points",
+      "translation": "точки доступа",
+      "context": "предусмотренные при создании места будущего доступа в убежище",
+      "notes": "По назначению специально подготовленных предметов, мн., точек доступа · RL-083",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 457,
+          "match": "access points",
+          "excerpt": "…ts \"walls\" (continuous outer surface), at spots where future expansions or access points are planned.</p>"
+        }
+      ]
+    },
+    {
+      "original": "portal key",
+      "translation": "ключ портала",
+      "context": "предмет, полученный дальнейшим наложением заклинаний",
+      "notes": "По portal keys в RL-082, м., ключа портала, в подборке Гринвуда также «ключ к порталу» · RL-083",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 227,
+          "match": "portal key",
+          "excerpt": "…ter is either destroyed or converted -- by still other spells -- into a <i>portal key</i>. (Other items can be left \"in the walls\" for future use.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "skin",
+      "translation": "«оболочка»",
+      "context": "так Гринвуд называет стену внепространственного кармана",
+      "notes": "По описанию сплошной наружной поверхности и авторским кавычкам, ж., оболочки · RL-083",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 56,
+          "match": "skin",
+          "excerpt": "<p align=\"LEFT\">Spells are then cast on the wall (the \"skin\" or \"sphere\" of the extradimensional space) to give it specific temperatur…"
+        }
+      ]
+    },
+    {
+      "original": "sphere",
+      "translation": "«сфера»",
+      "context": "второе название стены внепространственного кармана",
+      "notes": "По авторскому образу и кавычкам, ж., сферы · RL-083",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 66,
+          "match": "sphere",
+          "excerpt": "<p align=\"LEFT\">Spells are then cast on the wall (the \"skin\" or \"sphere\" of the extradimensional space) to give it specific temperature and humidi…"
+        }
+      ]
+    },
+    {
+      "original": "ethereal traits",
+      "translation": "свойства Эфирного плана",
+      "context": "возможные свойства полости, возникающей на месте убежища",
+      "notes": "По planar traits из RL-082 и Ethereal Plane, мн., свойств · RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 294,
+          "match": "ethereal traits",
+          "excerpt": "…ay in a matter of days, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Weave). These magics w…"
+        }
+      ]
+    },
+    {
+      "original": "planar stresses",
+      "translation": "напряжения между планами",
+      "context": "причина искажения убежища",
+      "notes": "По взаимопроникновению планов из RL-082, мн., напряжений · RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 314,
+          "match": "planar stresses",
+          "excerpt": "…ys, or twisted into a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Weave). These magics were closely guarded…"
+        }
+      ]
+    },
+    {
+      "original": "energy ripples",
+      "translation": "колебания энергии",
+      "context": "явление в местном Плетении",
+      "notes": "По описанию разрушения, мн., колебаний · RL-083",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 334,
+          "match": "energy ripples",
+          "excerpt": "…a cavity filled with wild magic or ethereal traits, by planar stresses and energy ripples in the local Weave). These magics were closely guarded elf family secrets…"
+        }
+      ]
+    },
+    {
+      "original": "smoke out",
+      "translation": "«выкурить»",
+      "context": "дым от костров снаружи убежища",
+      "notes": "По способу нападения и кавычкам автора, глагол · RL-083",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 450,
+          "match": "smoke out",
+          "excerpt": "…pells and missiles into a safehold. In fact, those outside can attempt to \"smoke out\" beings inside the safehold via fires, which can render dead or unconsciou…"
+        }
+      ]
+    },
+    {
+      "original": "Safehold Collapses",
+      "translation": "Разрушение тайных убежищ",
+      "context": "заголовок о последствиях обрушения убежища",
+      "notes": "По разрушению стен и порталов и глаголу в RL-082, ср., разрушения · RL-083",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 20,
+          "match": "Safehold Collapses",
+          "excerpt": "<p align=\"LEFT\"><i>Safehold Collapses</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "safehold collapse",
+      "translation": "разрушение тайного убежища",
+      "context": "правило для содержимого убежища",
+      "notes": "По названию раздела, ср., разрушения · RL-083",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 20,
+          "match": "Safehold Collapses",
+          "excerpt": "<p align=\"LEFT\"><i>Safehold Collapses</i></p>"
+        },
+        {
+          "line": 25,
+          "column": 22,
+          "match": "safehold collapse",
+          "excerpt": "<p align=\"LEFT\">In a safehold collapse, creatures and items inside the safehold are hurled out of its confines th…"
+        }
+      ]
+    },
+    {
+      "original": "energy vortex",
+      "translation": "вихрь энергии",
+      "context": "заклинание из Сборника заклинаний, с. 81",
+      "notes": "По названию вихря и типу урона в примере, м., вихря энергии · RL-083",
+      "occurrences": [
+        {
+          "line": 25,
+          "column": 461,
+          "match": "energy vortex",
+          "excerpt": "…and they (and all worn or carried items) are harmed as if struck by an <i>energy vortex</i> spell cast by a 20th-level caster (<i><a href=\"/default.asp?x=products…"
+        }
+      ]
+    },
+    {
+      "original": "terrasque",
+      "translation": "тарраск",
+      "context": "написание названия чудовища в шутке Гринвуда",
+      "notes": "По tarrasque в BK-022, м., тарраска, оригинал с e · RL-083",
+      "occurrences": [
+        {
+          "line": 26,
+          "column": 188,
+          "match": "terrasque",
+          "excerpt": "…w next column. Azoun and Filfaeril are probably hoping it isn't a trap, or terrasque dung, or (gasp) a plot device.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "plot device",
+      "translation": "сюжетный ход",
+      "context": "метаигровая шутка автора в анонсе",
+      "notes": "По авторской оговорке и сюжету, м., хода · RL-083",
+      "occurrences": [
+        {
+          "line": 26,
+          "column": 216,
+          "match": "plot device",
+          "excerpt": "…faeril are probably hoping it isn't a trap, or terrasque dung, or (gasp) a plot device.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "dead",
+      "translation": "мёртв",
+      "context": "состояние существа, погибшего от дыма",
+      "notes": "По паре состояний dead or unconscious, краткое прилагательное, в связном тексте «погибнуть» · RL-083",
+      "occurrences": [
+        {
+          "line": 22,
+          "column": 516,
+          "match": "dead",
+          "excerpt": "…empt to \"smoke out\" beings inside the safehold via fires, which can render dead or unconscious those who choose to remain within the safehold.</p>"
+        }
+      ]
+    }
+  ]
+}

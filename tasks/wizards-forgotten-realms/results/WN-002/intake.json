@@ -1,0 +1,539 @@
+{
+  "id": "WN-002",
+  "slug": "wyrms-of-the-north-arveiaturace",
+  "hashes": {
+    "draft": "9d3733fbb060ef7a583c4a852b4fa646ed6e6107d2e37bf9782efe54808f3364",
+    "snapshot": "76a7f74e055ea6ae670e4ffe8942f57f3f3f545eb90c9f9c97968e6399572ee9",
+    "glossary": "2b3c23e1b671257a73705a748cf0d8d022a1112962a6cd0ed5b13cb74327c0ae"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Arveiaturace, \"The White Wyrm\"",
+      "proposed": "Змии Севера. Арвейатурас, Белый Змий",
+      "current": [
+        "Змии Севера. Арвейатурас, Белый Змий"
+      ]
+    },
+    {
+      "name": "Arveiaturace, “The White Wyrm”",
+      "proposed": "Арвейатурас, Белый Змий",
+      "current": [
+        "Арвейатурас, Белый Змий"
+      ]
+    },
+    {
+      "name": "The White Wyrm",
+      "proposed": "Белый Змий",
+      "current": [
+        "Белый Змий"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #231",
+      "proposed": "журнал Dragon № 231",
+      "current": [
+        "журнал Dragon № 231"
+      ]
+    },
+    {
+      "name": "Iceclaws",
+      "proposed": "Ледяные Когти",
+      "current": [
+        "Ледяные Когти"
+      ]
+    },
+    {
+      "name": "ancient",
+      "proposed": "древний",
+      "current": [
+        "древний"
+      ]
+    },
+    {
+      "name": "Flying Hunt of Nimbral",
+      "proposed": "Летучая Охота Нимбрала",
+      "current": [
+        "Летучая Охота Нимбрала"
+      ]
+    },
+    {
+      "name": "Meltharond Thone",
+      "proposed": "Мелтаронд Тон",
+      "current": [
+        "Мелтаронд Тон"
+      ]
+    },
+    {
+      "name": "Meltharond",
+      "proposed": "Мелтаронд",
+      "current": [
+        "Мелтаронд"
+      ]
+    },
+    {
+      "name": "Thone",
+      "proposed": "Тон",
+      "current": [
+        "Тон"
+      ]
+    },
+    {
+      "name": "longevity magic",
+      "proposed": "магия, продлевающая жизнь",
+      "current": [
+        "магия, продлевающая жизнь"
+      ]
+    },
+    {
+      "name": "Icepeak",
+      "proposed": "Ледяной Пик",
+      "current": [
+        "Ледяной Пик"
+      ]
+    },
+    {
+      "name": "ring of spell triggering",
+      "proposed": "кольцо активации заклинаний",
+      "current": [
+        "кольцо активации заклинаний"
+      ]
+    },
+    {
+      "name": "castings",
+      "proposed": "действия заклинателя",
+      "current": [
+        "действия заклинателя"
+      ]
+    },
+    {
+      "name": "Uttersea",
+      "proposed": "Уттерси",
+      "current": [
+        "Уттерси"
+      ]
+    },
+    {
+      "name": "Wave Rocks",
+      "proposed": "Скалы Прибоя",
+      "current": [
+        "Скалы Прибоя"
+      ]
+    },
+    {
+      "name": "Old Aldon of Mintarn",
+      "proposed": "Старый Алдон с Минтарна",
+      "current": [
+        "Старый Алдон с Минтарна"
+      ]
+    },
+    {
+      "name": "Old Aldon",
+      "proposed": "Старый Алдон",
+      "current": [
+        "Старый Алдон"
+      ]
+    },
+    {
+      "name": "Aldon",
+      "proposed": "Алдон",
+      "current": [
+        "Алдон"
+      ]
+    },
+    {
+      "name": "The High History of the Mighty Mage Meltharond",
+      "proposed": "Высокая история могучего мага Мелтаронда",
+      "current": [
+        "Высокая история могучего мага Мелтаронда"
+      ]
+    },
+    {
+      "name": "Arveiaturace's Lair",
+      "proposed": "Логово Арвейатурас",
+      "current": [
+        "Логово Арвейатурас"
+      ]
+    },
+    {
+      "name": "Fireshear",
+      "proposed": "Файршир",
+      "current": [
+        "Файршир"
+      ]
+    },
+    {
+      "name": "Arveiaturace's Domain",
+      "proposed": "Владения Арвейатурас",
+      "current": [
+        "Владения Арвейатурас"
+      ]
+    },
+    {
+      "name": "Tuern",
+      "proposed": "Туэрн",
+      "current": [
+        "Туэрн"
+      ]
+    },
+    {
+      "name": "Mount Sar",
+      "proposed": "гора Сар",
+      "current": [
+        "гора Сар"
+      ]
+    },
+    {
+      "name": "Sar",
+      "proposed": "Сар",
+      "current": [
+        "Сар"
+      ]
+    },
+    {
+      "name": "topaz dragon",
+      "proposed": "топазный дракон",
+      "current": [
+        "топазный дракон"
+      ]
+    },
+    {
+      "name": "Iltharagh",
+      "proposed": "Илтараг",
+      "current": [
+        "Илтараг"
+      ]
+    },
+    {
+      "name": "Iceflow",
+      "proposed": "Ледяной Поток",
+      "current": [
+        "Ледяной Поток"
+      ]
+    },
+    {
+      "name": "The Deeds of Arveiaturace",
+      "proposed": "Деяния Арвейатурас",
+      "current": [
+        "Деяния Арвейатурас"
+      ]
+    },
+    {
+      "name": "ballistae",
+      "proposed": "баллисты",
+      "current": [
+        "баллисты"
+      ]
+    },
+    {
+      "name": "Gundarlun",
+      "proposed": "Гундарлун",
+      "current": [
+        "Гундарлун"
+      ]
+    },
+    {
+      "name": "Alaron",
+      "proposed": "Аларон",
+      "current": [
+        "Аларон"
+      ]
+    },
+    {
+      "name": "Korinn Archipelago",
+      "proposed": "архипелаг Коринн",
+      "current": [
+        "архипелаг Коринн"
+      ]
+    },
+    {
+      "name": "Barth",
+      "proposed": "Барт",
+      "current": [
+        "Барт"
+      ]
+    },
+    {
+      "name": "the Teeth",
+      "proposed": "Зубы",
+      "current": [
+        "Зубы"
+      ]
+    },
+    {
+      "name": "Tonter",
+      "proposed": "Тонтер",
+      "current": [
+        "Тонтер"
+      ]
+    },
+    {
+      "name": "The Singing Rocks",
+      "proposed": "Поющие Скалы",
+      "current": [
+        "Поющие Скалы"
+      ]
+    },
+    {
+      "name": "Ulduth",
+      "proposed": "Улдут",
+      "current": [
+        "Улдут"
+      ]
+    },
+    {
+      "name": "Weed Rocks",
+      "proposed": "Скалы Водорослей",
+      "current": [
+        "Скалы Водорослей"
+      ]
+    },
+    {
+      "name": "Carcathen",
+      "proposed": "Каркатен",
+      "current": [
+        "Каркатен"
+      ]
+    },
+    {
+      "name": "Sea Tower of Nemesser",
+      "proposed": "Морская башня Немессера",
+      "current": [
+        "Морская башня Немессера"
+      ]
+    },
+    {
+      "name": "Nemesser",
+      "proposed": "Немессер",
+      "current": [
+        "Немессер"
+      ]
+    },
+    {
+      "name": "Sunset",
+      "proposed": "Закат",
+      "current": [
+        "Закат"
+      ]
+    },
+    {
+      "name": "Moonshae Isles",
+      "proposed": "острова Муншае",
+      "current": [
+        "острова Муншае"
+      ]
+    },
+    {
+      "name": "Dragonhome",
+      "proposed": "Драконий Дом",
+      "current": [
+        "Драконий Дом"
+      ]
+    },
+    {
+      "name": "scrying device",
+      "proposed": "приспособление для магического наблюдения",
+      "current": [
+        "приспособление для магического наблюдения"
+      ]
+    },
+    {
+      "name": "Khelben Arunsun of Waterdeep",
+      "proposed": "Келбен Арунсун из Вотердипа",
+      "current": [
+        "Келбен Арунсун из Вотердипа"
+      ]
+    },
+    {
+      "name": "Lords' Alliance",
+      "proposed": "Альянс Лордов",
+      "current": [
+        "Альянс Лордов"
+      ]
+    },
+    {
+      "name": "the Alliance",
+      "proposed": "Альянс",
+      "current": [
+        "Альянс"
+      ]
+    },
+    {
+      "name": "Lady of the Waves",
+      "proposed": "Владычица волн",
+      "current": [
+        "Владычица волн"
+      ]
+    },
+    {
+      "name": "caravel",
+      "proposed": "каравелла",
+      "current": [
+        "каравелла"
+      ]
+    },
+    {
+      "name": "Scaly Way",
+      "proposed": "Чешуйчатый Путь",
+      "current": [
+        "Чешуйчатый Путь"
+      ]
+    },
+    {
+      "name": "Arveiaturace's Fate",
+      "proposed": "Судьба Арвейатурас",
+      "current": [
+        "Судьба Арвейатурас"
+      ]
+    },
+    {
+      "name": "unlife",
+      "proposed": "существование в облике нежити",
+      "current": [
+        "существование в облике нежити"
+      ]
+    },
+    {
+      "name": "The White Wyrm came calling",
+      "proposed": "Белый Змий заглянул в гости",
+      "current": [
+        "Белый Змий заглянул в гости"
+      ]
+    },
+    {
+      "name": "Kaupaer's skittish nerves",
+      "proposed": "чуткие нервы Каупаэра",
+      "current": [
+        "чуткие нервы Каупаэра"
+      ]
+    },
+    {
+      "name": "Kaupaer",
+      "proposed": "Каупаэр",
+      "current": [
+        "Каупаэр"
+      ]
+    },
+    {
+      "name": "Tirumael's energy spheres",
+      "proposed": "энергетические сферы Тирумаэла",
+      "current": [
+        "энергетические сферы Тирумаэла"
+      ]
+    },
+    {
+      "name": "Tirumael",
+      "proposed": "Тирумаэл",
+      "current": [
+        "Тирумаэл"
+      ]
+    },
+    {
+      "name": "wand of unseen servant",
+      "proposed": "волшебная палочка невидимого слуги",
+      "current": [
+        "волшебная палочка невидимого слуги"
+      ]
+    },
+    {
+      "name": "Arveiaturace's Magic",
+      "proposed": "Магия Арвейатурас",
+      "current": [
+        "Магия Арвейатурас"
+      ]
+    },
+    {
+      "name": "Awaken from Afar",
+      "proposed": "пробуждение издали",
+      "current": [
+        "пробуждение издали"
+      ]
+    },
+    {
+      "name": "spell trigger activation item",
+      "proposed": "предмет, активируемый запуском заклинания",
+      "current": [
+        "предмет, активируемый запуском заклинания"
+      ]
+    },
+    {
+      "name": "spell trigger",
+      "proposed": "запуск заклинания",
+      "current": [
+        "запуск заклинания"
+      ]
+    },
+    {
+      "name": "No",
+      "proposed": "нет",
+      "current": [
+        "нет"
+      ]
+    },
+    {
+      "name": "spell trigger item",
+      "proposed": "предмет, активируемый запуском заклинания",
+      "current": [
+        "предмет, активируемый запуском заклинания"
+      ]
+    },
+    {
+      "name": "spell list",
+      "proposed": "список заклинаний",
+      "current": [
+        "список заклинаний"
+      ]
+    },
+    {
+      "name": "New Magic Items",
+      "proposed": "Новые магические предметы",
+      "current": [
+        "Новые магические предметы"
+      ]
+    },
+    {
+      "name": "Elminster the Sage",
+      "proposed": "Эльминстер Мудрец",
+      "current": [
+        "Эльминстер Мудрец"
+      ]
+    },
+    {
+      "name": "2nd edition",
+      "proposed": "2-я редакция",
+      "current": [
+        "2-я редакция"
+      ]
+    },
+    {
+      "name": "AD&D",
+      "proposed": "AD&D",
+      "current": [
+        "AD&D"
+      ]
+    },
+    {
+      "name": "game statistics",
+      "proposed": "игровые характеристики",
+      "current": [
+        "игровые характеристики"
+      ]
+    },
+    {
+      "name": "Dragon Magazine 230",
+      "proposed": "журнал Dragon № 230",
+      "current": [
+        "журнал Dragon № 230"
+      ]
+    },
+    {
+      "name": "Dragon Magazine 259",
+      "proposed": "журнал Dragon № 259",
+      "current": [
+        "журнал Dragon № 259"
+      ]
+    }
+  ]
+}

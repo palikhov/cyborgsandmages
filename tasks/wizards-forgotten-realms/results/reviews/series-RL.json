@@ -1,0 +1,5602 @@
+{
+  "items": [
+    {
+      "id": "RL-001",
+      "state": "done",
+      "title": "Предания Королевств. Как в Сюзейле ввели и отменили налог на окна, часть 1",
+      "originalTitle": "The Rise and Fall of the Window Tax",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-06-11",
+      "date": "2026-12-26T13:54:32+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030611a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030611a",
+          "dnd/rl/20030611a",
+          "Realmslore: The Rise and Fall of the Window Tax, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "254a3ca11cc12d542d792b04e567261a4135e7103a048a7ce94d2f26d87e3f57",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realmslore-the-rise-and-fall-of-the-window-tax-part-2"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg": {
+          "sha": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d",
+          "width": 187,
+          "height": 165,
+          "alt": "Окно с распахнутыми деревянными ставнями"
+        }
+      },
+      "terms": 60,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-введение-налога-и-доходы-казны"
+      ],
+      "references": 60,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\waterdeep-taxes-and-fees.mdx"
+      ],
+      "sourceHeading": "The Rise and Fall of the Window Tax",
+      "subtitle": "I: Imposition and Revenue",
+      "x": "dnd/rl/20030611a",
+      "mdx": "4e3dd0c1f7d24ecb00ed387c2a66237fc5300ab0fffab49b7311a6f56ed4527d",
+      "manifest": "6cd1af9e98ca4f49c2a4872380729e636a810f8ab862e9a2b5c803eb0868ed33",
+      "snapshotSha": "06899344790693c075379b1e89648cac0adeda7f368e636b1bf33c0e09fe918e",
+      "report": "79762c6168586fb7ba183f826a66791a92b6e8eb91db249bc3ff85b0ce56b26f"
+    },
+    {
+      "id": "RL-002",
+      "state": "done",
+      "title": "Предания Королевств. Как в Сюзейле ввели и отменили налог на окна, часть 2",
+      "originalTitle": "The Rise and Fall of the Window Tax",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-06-25",
+      "date": "2026-12-26T14:02:08+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030625a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030625a",
+          "dnd/rl/20030625a",
+          "Realmslore: The Rise and Fall of the Window Tax, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e3bb8ab753e0a4449a20bea81a60f2726390cff1f8e03580d5099f7178c0f03b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg": {
+          "sha": "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d",
+          "width": 187,
+          "height": 165,
+          "alt": "Окно с распахнутыми деревянными ставнями"
+        }
+      },
+      "terms": 60,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-споры-и-отмена-налога"
+      ],
+      "references": 60,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realmslore-the-rise-and-fall-of-the-window-tax-part-1.mdx"
+      ],
+      "sourceHeading": "The Rise and Fall of the Window Tax",
+      "subtitle": "II: Controversy and Repeal",
+      "x": "dnd/rl/20030625a",
+      "mdx": "7ef0a2a95bfbc14c53353c66bf508f2c9686b462db490c0d4b283668e53c4ab9",
+      "manifest": "e723c450670535160e1de6c9b99b04a11b39fc2832740893f2aebf2684b237f4",
+      "snapshotSha": "1e3cf8959f888fb881c90f0ff382f18196a40850441dd54eb989112b2eacfd17",
+      "report": "8926e6eb47a98c81bd03185952fb39ef21b719848859548490556ba5281b3584"
+    },
+    {
+      "id": "RL-003",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 1",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-07-09",
+      "date": "2026-12-26T15:45:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030709a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030709a",
+          "dnd/rl/20030709a",
+          "Realmslore: The Matchmaker of Sembia, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7b219e96aea9dd6853709c422c6808a8072655a8f8ed1478ea54f3b8c7e59f59",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realmslore-the-matchmaker-of-sembia-part-2"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 38,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-сватовство-за-деньги"
+      ],
+      "references": 37,
+      "incoming": [],
+      "sourceHeading": "The Matchmaker of Sembia",
+      "subtitle": "I: Making Matches for Coin",
+      "x": "dnd/rl/20030709a",
+      "mdx": "168dbb2d24570bbdff821be1d3e696dd097b155e0f881673b497d530f8c0f047",
+      "manifest": "89c207f50db9a586755404ff4168f0695f0e9d9a8b518f04175b8c2a765cfe89",
+      "snapshotSha": "6ea41985b7c6317b901c774a547f1a7bcadd07c278b39e6bdb46c42a993f7d83",
+      "report": "563d561f2f4c1986965c58d09a266d2c1bda3b9b58ede166770cb1e3f542064d"
+    },
+    {
+      "id": "RL-004",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 2",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-07-23",
+      "date": "2026-12-26T15:46:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030723a",
+          "dnd/rl/20030723a",
+          "Realmslore: The Matchmaker of Sembia, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b5d417b310a97c494a96b83c5fa70dae75dec8f847a96caae6eca250b6288ee9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 49,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-кто-такая-темпестра-на-самом-деле-часть-2"
+      ],
+      "references": 49,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realmslore-the-matchmaker-of-sembia-part-1.mdx"
+      ],
+      "sourceHeading": "The Matchmaker of Sembia",
+      "subtitle": "II: The Real Tempestra, Part Two",
+      "x": "dnd/rl/20030723a",
+      "mdx": "618d12fbe23129e9fab32887fa4668f587ec4b6081cd0022a042b7223c8a511e",
+      "manifest": "cc39b80c43d4824fa82ae011ab5b3014fa4261ae364c042aac29fa0a8d72ec95",
+      "snapshotSha": "377cd8d18f2440c4627af2ec432da0ae4b6157416c630ce42f76faa57ddbf6ef",
+      "report": "89ac143bd9847e402836243d0bb4f2e2c4a2380e418e45d8692a016397675484"
+    },
+    {
+      "id": "RL-005",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 3",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-08-06",
+      "date": "2026-12-26T15:46:46+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030806a",
+          "dnd/rl/20030806a",
+          "Realmslore: The Matchmaker of Sembia, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c0df89e44c048347fd24bec966ccd4d92621f46135b9c497756a2aebf6fa545f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 74,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-кто-такая-темпестра-на-самом-деле-часть-2"
+      ],
+      "references": 74,
+      "incoming": [],
+      "sourceHeading": "The Matchmaker of Sembia",
+      "subtitle": "III: The Real Tempestra, Part Two",
+      "x": "dnd/rl/20030806a",
+      "mdx": "3a4ce9f74a4f4621c35abdf563d3536759bcfd6f90de91e1e7151f3e5b864b51",
+      "manifest": "4ecf9e32487b3500fce81cfd3a80e53e3da5f32ce2fb6ff0ed923277584b619e",
+      "snapshotSha": "7cbc4b9c930e0d5b9fb39ba78da50436395c377d0077715a3e613ddd1ed3a839",
+      "report": "b90481c036a3699c2388ed6235a46d4c7694c5957c0358e775147f3aa783d93e"
+    },
+    {
+      "id": "RL-006",
+      "state": "done",
+      "title": "Предания Королевств. Сваха из Сембии, часть 4",
+      "originalTitle": "The Matchmaker of Sembia",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-08-20",
+      "date": "2026-12-26T15:47:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030820a",
+          "dnd/rl/20030820a",
+          "Realmslore: The Matchmaker of Sembia, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1a261f062399dcc0094ae5236859b4ba50f4a5050889b50626e00f87f79e93a9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg": {
+          "sha": "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0",
+          "width": 191,
+          "height": 176,
+          "alt": "Два золотых кольца, перевязанные розовой лентой"
+        }
+      },
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-темпестра-во-всём-блеске"
+      ],
+      "references": 90,
+      "incoming": [],
+      "sourceHeading": "The Matchmaker of Sembia",
+      "subtitle": "IV: Tempestra in Her Glory",
+      "x": "dnd/rl/20030820a",
+      "mdx": "9942e8d58f4c221339660003c0f66dce05cad552ee50709bcd39f82d3166ba7a",
+      "manifest": "007c1b3930e5af989475c156c702ce89f55caf4929c77adf2acee622f1548256",
+      "snapshotSha": "dfa47a8faaa4d6505aecdbf7c761d3c6918191a986a168f4a26aecc272c8423c",
+      "report": "971d67f9556bae3ca16df0b11f0ed42f4ee2b8efdee740bec6c2bd8141606a95"
+    },
+    {
+      "id": "RL-007",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 1",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-09-03",
+      "date": "2026-12-26T15:47:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030903a",
+          "dnd/rl/20030903a",
+          "Realmslore: Broadcryers of Waterdeep, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "946bd0d1dd6a8a6e0916ea50d9738fca2082c4ef4206547be29872f08b6b6d09",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 51,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-новости-на-продажу"
+      ],
+      "references": 50,
+      "incoming": [],
+      "sourceHeading": "Broadcryers of Waterdeep",
+      "subtitle": "I: News for Sale",
+      "x": "dnd/rl/20030903a",
+      "mdx": "d0647e20029088767b14a6ead6c094bd67e20367c7fb4d111011f075ebe89bea",
+      "manifest": "4bec48fdb9859d4959ce60744be10a9ecbc9978dd8cfddbb8f3d30aa462bcb27",
+      "snapshotSha": "2c11119cdf5b0a0cd935cebe354b67f5d2b5876c30a655c87e9941a7e75d0fd2",
+      "report": "9579deacc0d9855e296202e82abe8d1626811065ee7430f2a60e4817bce6d7bf"
+    },
+    {
+      "id": "RL-008",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 2",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-09-17",
+      "date": "2026-12-26T15:48:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20030917a",
+          "dnd/rl/20030917a",
+          "Realmslore: Broadcryers of Waterdeep, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "053cb61e92d07d84fde5282cebc9e4ce53b77850279986d4c1c6acac4e73338a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 57,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-опасности-и-печатные-станки"
+      ],
+      "references": 55,
+      "incoming": [],
+      "sourceHeading": "Broadcryers of Waterdeep",
+      "subtitle": "II: Perils and Presses",
+      "x": "dnd/rl/20030917a",
+      "mdx": "caf562bf07b67e27533cefec966164f04b6b1db592800d5bc55f52b283f1db32",
+      "manifest": "4eeba8ff15a2261537b1e5b05eca897a56bca05287e1504f0424c8f83f9a1903",
+      "snapshotSha": "a13df845586aeaeb3beedfc092798cc888e88eb19f17a27fa95aca5490bd7140",
+      "report": "a31def964597b913dc1c52dfe39caa060fde8c31f334e4679c9abe43499fa5ad"
+    },
+    {
+      "id": "RL-009",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 3",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-10-01",
+      "date": "2026-12-26T15:48:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031001a",
+          "dnd/rl/20031001a",
+          "Realmslore: Broadcryers of Waterdeep, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "74594b2b2b18290f31e313b901c14a75072b6accdffb5674d3ce66c01bb64a93",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 56,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-знай-свои-источники-часть-1"
+      ],
+      "references": 55,
+      "incoming": [],
+      "sourceHeading": "Broadcryers of Waterdeep",
+      "subtitle": "III: Know Thy Sources, Part One",
+      "x": "dnd/rl/20031001a",
+      "mdx": "06f73b34572b3f7680364ea30db666258eee66c308e2936380fc1f4f2b663a2e",
+      "manifest": "0efb902e083fd1592a6c07bd5a218015875fe5b5d839f971a02285360721e58b",
+      "snapshotSha": "a248aff65d88d02cf1f3c904f654418e9eee27905987db8062efec87af1b915f",
+      "report": "3ffc8df9f123db53a0c12c4991cf6b35f49cb699a6f712de0b9a8725935e9b1e"
+    },
+    {
+      "id": "RL-010",
+      "state": "done",
+      "title": "Предания Королевств. Глашатаи Вотердипа, часть 4",
+      "originalTitle": "Broadcryers of Waterdeep",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-10-15",
+      "date": "2026-12-26T15:49:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031015a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031015a",
+          "dnd/rl/20031015a",
+          "Realmslore: Broadcryers of Waterdeep, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e6e218c488a8d8573d7bbe50f5ae23813478eef9aeaea6b3d8bf12f510033ea6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg": {
+          "sha": "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a",
+          "width": 146,
+          "height": 213,
+          "alt": "Глашатай с пачкой листков поднимает над головой свежий выпуск"
+        }
+      },
+      "terms": 102,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-знай-свои-источники-часть-2"
+      ],
+      "references": 101,
+      "incoming": [],
+      "sourceHeading": "Broadcryers of Waterdeep",
+      "subtitle": "IV: Know Thy Sources, Part Two",
+      "x": "dnd/rl/20031015a",
+      "mdx": "4e5fca0fe466d930f41dd25d6a65c7af2e93650a0f048ed6cf2d991426891ee3",
+      "manifest": "db2dcf01261ef65b2611a799244b6cd85449c07d63d80d92909c20d1445da77f",
+      "snapshotSha": "2bf0ad925450db4707303c831d5ef63943937204750003dc939ab1e007cb2811",
+      "report": "b7d72e76f87042f40d285194a016402f325fdcad58a1d75e06dbc7deb1d6584e"
+    },
+    {
+      "id": "RL-011",
+      "state": "done",
+      "title": "Предания Королевств. Малые печатни Вотердипа, часть 1",
+      "originalTitle": "Small Presses of Waterdeep, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-10-29",
+      "date": "2026-12-26T15:47:50+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031029a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031029a",
+          "dnd/rl/20031029a",
+          "Realmslore: Small Presses of Waterdeep, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0b9831a37dca355131c818f5f67498c80df9566528cd849491164a80d3ede26d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg": {
+          "sha": "3d9afba61dbfdff7f1dbe7288448a66fce0dcaccb16d0a61780e34b16686084a",
+          "width": 175,
+          "height": 132,
+          "alt": "Раскрытая книга с текстом в две колонки"
+        }
+      },
+      "terms": 102,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-книжкам-нет-конца",
+        "об-авторе"
+      ],
+      "references": 101,
+      "incoming": [],
+      "sourceHeading": "Small Presses of Waterdeep, Part One",
+      "subtitle": "I: Endless Chapbooks",
+      "x": "dnd/rl/20031029a",
+      "mdx": "078e45b532d81fb09880c733640b9d3a6b989ca9a1460db9c5a7dabfb32535de",
+      "manifest": "da73091328e313a8f9bf6c66428d6c67626d4452e23550af4a6f51ea78beed52",
+      "snapshotSha": "2c8658ce280e3151d6a9d64d32b17b2ac6be01b960ae97d531f83a82a898a2d0",
+      "report": "65f7b00ca2fdcac32c15fc19879a5d006376f8672bf8c40d7d2c5af15df0f348"
+    },
+    {
+      "id": "RL-012",
+      "state": "done",
+      "title": "Предания Королевств. Малые печатни Вотердипа, часть 2",
+      "originalTitle": "Small Presses of Waterdeep, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-11-12",
+      "date": "2026-12-26T15:48:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031112a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031112a",
+          "dnd/rl/20031112a",
+          "Realmslore: Small Presses of Waterdeep, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c797d58063765b1a7c3f390da80e945dac8607b7ceb14a87de63b4ef1a4305b8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg": {
+          "sha": "3d9afba61dbfdff7f1dbe7288448a66fce0dcaccb16d0a61780e34b16686084a",
+          "width": 175,
+          "height": 132,
+          "alt": "Раскрытая книга с текстом в две колонки"
+        }
+      },
+      "terms": 65,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-примечательные-книжки-часть-1",
+        "средства-энгельвера-от-ядов-и-болезней",
+        "травы-севера-и-как-их-распознать",
+        "торговые-дороги-и-тавернные-заметки-путеводитель-странника-по-постоялым-дворам-колодцам-тавернам-и-опасностям-севера",
+        "об-авторе"
+      ],
+      "references": 63,
+      "incoming": [],
+      "sourceHeading": "Small Presses of Waterdeep, Part Two",
+      "subtitle": "II: Titles of Note, Part One",
+      "x": "dnd/rl/20031112a",
+      "mdx": "2cd925f1e94d822ac5516f47304cdf62eba9dd1aab210ec1e90ae38760d55ee9",
+      "manifest": "0d4bd442641e4b425a22840be315a84ca4e24006c6f69ef336965c56c9b90461",
+      "snapshotSha": "9df55cb5b728d9c17c36d9d57cc55738b65b92034a59cd5df2b353c06878829d",
+      "report": "338277706ef8df8150070730ac9a1a550c032e293a6b9c28e1e4e60852c56fd9"
+    },
+    {
+      "id": "RL-013",
+      "state": "done",
+      "title": "Предания Королевств. Малые печатни Вотердипа, часть 3",
+      "originalTitle": "Small Presses of Waterdeep, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-11-26",
+      "date": "2026-12-26T15:48:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031126a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031126a",
+          "dnd/rl/20031126a",
+          "Realmslore: Small Presses of Waterdeep, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "18e7d69471cfd1c07fb7e31b2c0af063d7c447fa665eb8a16258ce54efa541ee",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg": {
+          "sha": "3d9afba61dbfdff7f1dbe7288448a66fce0dcaccb16d0a61780e34b16686084a",
+          "width": 175,
+          "height": 132,
+          "alt": "Раскрытая книга с текстом в две колонки"
+        }
+      },
+      "terms": 68,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-примечательные-книжки-часть-2",
+        "тот-старый-бочонок-байки-выпивохи",
+        "подвиги-рорала-быстромеча-рыцаря-искателя-приключений",
+        "сага-о-рамате",
+        "об-авторе"
+      ],
+      "references": 67,
+      "incoming": [],
+      "sourceHeading": "Small Presses of Waterdeep, Part Three",
+      "subtitle": "III: Titles of Note, Part Two",
+      "x": "dnd/rl/20031126a",
+      "mdx": "434188e4781e0f42f1bd92ef36477e6179ff0444d7f54b2583986df380542b39",
+      "manifest": "74d8ee0e767c4b0e6d54364a5c115709259658aa0d70f8a5507f2713d9d60747",
+      "snapshotSha": "283316340121b99aa126b92b4673fee04990e8072eed86c11d1caae212bc9991",
+      "report": "4d2593576b77b477a30ed760a5ad8e3f5040465d20c3de9a87259193e53e2b59"
+    },
+    {
+      "id": "RL-014",
+      "state": "done",
+      "title": "Предания Королевств. Малые печатни Вотердипа, часть 4",
+      "originalTitle": "Small Presses of Waterdeep, Part Four",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-12-10",
+      "date": "2026-12-26T15:49:03+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031210a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031210a",
+          "dnd/rl/20031210a",
+          "Realmslore: Small Presses of Waterdeep, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d00b3546c13ac2ad832f3aa2a82aa99b41ac0b4f9f91a148d16374df8c99325e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg": {
+          "sha": "3d9afba61dbfdff7f1dbe7288448a66fce0dcaccb16d0a61780e34b16686084a",
+          "width": 175,
+          "height": 132,
+          "alt": "Раскрытая книга с текстом в две колонки"
+        }
+      },
+      "terms": 89,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-печатники-города-великолепия",
+        "тёмный-дракон",
+        "блуждающее-око-наргета-и-чудеса-которые-оно-повидало",
+        "роза-невервинтера-любовь-побеждает-тьму",
+        "тайна-чёрной-шпоры",
+        "как-издают-книжки",
+        "об-авторе"
+      ],
+      "references": 87,
+      "incoming": [],
+      "sourceHeading": "Small Presses of Waterdeep, Part Four",
+      "subtitle": "IV: Printers of Splendors",
+      "x": "dnd/rl/20031210a",
+      "mdx": "7fd0e6d893b1a8bceb73c245ee5aea92c51b128e2cad85dd8b41c1ecaf26f990",
+      "manifest": "bbeba7ad9813881df5562b9a5b7a50f63fa35b38990cc7dd16e0a2c45eedacdb",
+      "snapshotSha": "2cf84d43a21a249f1b6ab5a26da8b92b482af000a30db10141de0667101a9cbe",
+      "report": "9dae5166047393bd085156466a178c92c484c96a08909142ced58901a42e8d16"
+    },
+    {
+      "id": "RL-015",
+      "state": "done",
+      "title": "Предания Королевств. Рассветное Древо, часть 1",
+      "originalTitle": "Dawntree, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-12-24",
+      "date": "2026-12-26T15:49:33+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20031224a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20031224a",
+          "dnd/rl/20031224a",
+          "Realmslore: Dawntree, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "5dd38f122f543800dcab238a27f2b7bc931fb151810971f62cc6b1c85e65bf61",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-dawntree-part-1-1.jpg": {
+          "sha": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e",
+          "width": 204,
+          "height": 224,
+          "alt": "Лесная поляна с белыми цветами в лучах солнца"
+        }
+      },
+      "terms": 59,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-смелые-мечты",
+        "об-авторе"
+      ],
+      "references": 57,
+      "incoming": [],
+      "sourceHeading": "Dawntree, Part One",
+      "subtitle": "I: Bold Dreams",
+      "x": "dnd/rl/20031224a",
+      "mdx": "a7f5636b8d4b11c27d58d4cf9be8b308164eb09899967f671e1c3a87366023bc",
+      "manifest": "b141177c9a9397c45d6e671b3f503a58b42225b96f9512aad5195795e7604ee1",
+      "snapshotSha": "7cdb03bd83d328416220f8f854b93d3ebe6f4ac8f155513dbd7dd1b9080a2861",
+      "report": "d9cc64da184133d6a7ff3477c533b4b25709dfd5a4365e24ed6f1c94ec6660bb"
+    },
+    {
+      "id": "RL-016",
+      "state": "done",
+      "title": "Предания Королевств. Рассветное Древо, часть 2",
+      "originalTitle": "Dawntree, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-01-07",
+      "date": "2026-12-26T15:50:07+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040107a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040107a",
+          "dnd/rl/20040107a",
+          "Realmslore: Dawntree, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d838ea26455b019a29171111ca5e36f223d6499f546816684bb0c371013410d0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-dawntree-part-1-1.jpg": {
+          "sha": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e",
+          "width": 204,
+          "height": 224,
+          "alt": "Лесная поляна с белыми цветами в лучах солнца"
+        }
+      },
+      "terms": 76,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-первые-цветы",
+        "об-авторе"
+      ],
+      "references": 74,
+      "incoming": [],
+      "sourceHeading": "Dawntree, Part Two",
+      "subtitle": "II: First Flowerings",
+      "x": "dnd/rl/20040107a",
+      "mdx": "3a921b59f5cc448216bbf7b2419f8c1107d0669265906ae2573907c914b93a5b",
+      "manifest": "a338c5c8ccb86041b35486997cc2a0615a212bc208f24ff31713731450a923bd",
+      "snapshotSha": "646371e82c9d9c12b776de87af731338ab38792e46f220ec0ae7a7d1bf8586e3",
+      "report": "c1a07526b0aeb253abfd207c864d6a2b4b742d56d317096d4575027e3357f9a5"
+    },
+    {
+      "id": "RL-017",
+      "state": "done",
+      "title": "Предания Королевств. Рассветное Древо, часть 3",
+      "originalTitle": "Dawntree, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-01-14",
+      "date": "2026-12-26T15:56:57+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040114a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040114a",
+          "dnd/rl/20040114a",
+          "Realmslore: Dawntree, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "30ab19d4afdd8e9145d12792fc6c31981065d6d23561fffa060d58b8fd6ea8f2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-dawntree-part-1-1.jpg": {
+          "sha": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e",
+          "width": 204,
+          "height": 224,
+          "alt": "Лесная поляна с белыми цветами в лучах солнца"
+        }
+      },
+      "terms": 90,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-как-складывались-судьбы-как-складывались-мечты",
+        "об-авторе"
+      ],
+      "references": 88,
+      "incoming": [],
+      "sourceHeading": "Dawntree, Part Three",
+      "subtitle": "III: Unfolding Lives, Unfolding Dreams",
+      "x": "dnd/rl/20040114a",
+      "mdx": "72e165a87ba18e26d0a34ac8ef8891b6e2467c9ed49d0e06b163c0e521eeddb6",
+      "manifest": "4bfa1c20555fdd9006fbb51072ad8f41edecb600ec35bae99031cb435d5ec723",
+      "snapshotSha": "dae6af1c63db0a8c35f44ccf155e4e1e78dbb6b375183e59cd72f1cea2273767",
+      "report": "fbb5fe63d065f5a888a391075ed9cc8c6cf7d0c173fbd1f977dddcafbfd60f82"
+    },
+    {
+      "id": "RL-018",
+      "state": "done",
+      "title": "Предания Королевств. Рассветное Древо, часть 4",
+      "originalTitle": "Dawntree, Part Four",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-02-04",
+      "date": "2026-12-26T16:03:32+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040204a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040204a",
+          "dnd/rl/20040204a",
+          "Realmslore: Dawntree, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8a5c1ca559fd8ca380b22326093785e49ac189ae90b7c2777b809ac4e4960729",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-dawntree-part-1-1.jpg": {
+          "sha": "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e",
+          "width": 204,
+          "height": 224,
+          "alt": "Лесная поляна с белыми цветами в лучах солнца"
+        }
+      },
+      "terms": 74,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-четверо-находят-приключение",
+        "об-авторе"
+      ],
+      "references": 72,
+      "incoming": [],
+      "sourceHeading": "Dawntree, Part Four",
+      "subtitle": "IV: Four Find Adventure",
+      "x": "dnd/rl/20040204a",
+      "mdx": "2a98cf032fcfc6f1e1ebd76a5ed14be7e1a77a8310509f247046ba1664fb428a",
+      "manifest": "156a400851a14cc4ef47a39592feeb83fb33a8ac386794d7ce6887ac12fcd85b",
+      "snapshotSha": "b0de0e11714948b940bf5c503248eae552521db4ab135c77537b126d288da832",
+      "report": "b8e2ff3f78b804e7b2c7186ef06a129c62cc4dcac91fdc5cbc12f0945a42aec6"
+    },
+    {
+      "id": "RL-019",
+      "state": "done",
+      "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 1",
+      "originalTitle": "Alustriel’s Latest Consort",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-02-18",
+      "date": "2026-12-26T16:12:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040218a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040218a",
+          "dnd/rl/20040218a",
+          "Realmslore: Alustriel's Latest Consort, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "f21789366ffe6077c77f84da3a6cada1397bb87e00b39dbe0cc56cbaf39f5707",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg": {
+          "sha": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+          "width": 234,
+          "height": 359,
+          "alt": "Алустриэль в светлом платье и сером плаще, с посохом, увенчанным золотым единорогом"
+        }
+      },
+      "terms": 53,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-тайна-верховной-леди",
+        "об-авторе"
+      ],
+      "references": 51,
+      "incoming": [],
+      "sourceHeading": "Realmslore Alustriel's Latest Consort I: The High Lady's Mystery By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040218a",
+      "mdx": "a8b7e33b2ce5daa0d868d6a1ae1f0957bb3cb01a25271f0d66b471751b6bb7a1",
+      "manifest": "ec5ac3456cf71875afd850b9739cff3c8b96c05341d28109142a86e6c4dd0bd1",
+      "snapshotSha": "a34764c0741732da9b0d02185604c2181ae8e5963964dc3b22d1fbcc4c334d0b",
+      "report": "dfe041b13f1c18754bc9e357fcefa038c41d9a4588d69cb1ffb785a13eccad4d"
+    },
+    {
+      "id": "RL-020",
+      "state": "done",
+      "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 2",
+      "originalTitle": "Alustriel’s Latest Consort",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-03-03",
+      "date": "2026-12-26T16:19:52+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040303a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040303a",
+          "dnd/rl/20040303a",
+          "Realmslore: Alustriel's Latest Consort, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bcc4eda430e3f87a7affb58d5659bd5d949b03ae274c8ec104ba53c4a6907b68",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg": {
+          "sha": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+          "width": 234,
+          "height": 359,
+          "alt": "Алустриэль в светлом платье и сером плаще, с посохом, увенчанным золотым единорогом"
+        }
+      },
+      "terms": 226,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-мягкий-меч",
+        "об-авторе"
+      ],
+      "references": 223,
+      "incoming": [],
+      "sourceHeading": "Realmslore Alustriel's Latest Consort II: The Soft Sword By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040303a",
+      "mdx": "a8da3ff85b56ea31eed4f08d25b11490221ffb5a7a98d8f23588cee27a9c8dc8",
+      "manifest": "2fa446d0ca8e1c9cecba774f338e678b32112dd451cb0efc865819139a604425",
+      "snapshotSha": "5f11c60cc2c58407eafd9b73f4ed95a3be16e94e0c41f010983b4b7dedb55dd4",
+      "report": "b046ad73fde6f94b52425e3dae7ad4fe6e5193fb0b05cef74354c65ddfa984e0"
+    },
+    {
+      "id": "RL-021",
+      "state": "done",
+      "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 3",
+      "originalTitle": "Alustriel’s Latest Consort",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-03-24",
+      "date": "2026-12-26T16:28:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040324a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040324a",
+          "dnd/rl/20040324a",
+          "Realmslore: Alustriel's Latest Consort, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0186cb6a80a792c7143401a06f4c8efc7e8b1aa1abb38a2f3c432fcc784e06b5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg": {
+          "sha": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+          "width": 234,
+          "height": 359,
+          "alt": "Алустриэль в светлом платье и сером плаще, с посохом, увенчанным золотым единорогом"
+        }
+      },
+      "terms": 71,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-мягкий-меч-не-сидит-сложа-руки",
+        "об-авторе"
+      ],
+      "references": 68,
+      "incoming": [],
+      "sourceHeading": "Realmslore Alustriel's Latest Consort III: Soft Sword, Busy Hands By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040324a",
+      "mdx": "b627ca7578f96c91f60ed217c3a0845a48b52d457d841d2de8f8792e577078e7",
+      "manifest": "f0e258311d7d32c5cb1b3056b6dc937c073403f3a7b2a54e09d79e9b26d1a6ca",
+      "snapshotSha": "990bb506580caeeb00230c36ddc6dc75ea76b0ecb0faea7f4da448532647536b",
+      "report": "b0aef5244b7b78f44665729d3cab11506854885a39ff26d616d4eb21aaee57f4",
+      "lines": 2
+    },
+    {
+      "id": "RL-022",
+      "state": "done",
+      "title": "Предания Королевств. Новый возлюбленный Алустриэль, часть 4",
+      "originalTitle": "Alustriel’s Latest Consort",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-03-31",
+      "date": "2026-12-26T16:31:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040331a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040331a",
+          "dnd/rl/20040331a",
+          "Realmslore: Alustriel's Latest Consort, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "3a01b5c417f82e5e6bb684e7e01e60e3ff83317aaad6479e434abe810e9deaa8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg": {
+          "sha": "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac",
+          "width": 234,
+          "height": 359,
+          "alt": "Алустриэль в светлом платье и сером плаще, с посохом, увенчанным золотым единорогом"
+        }
+      },
+      "terms": 68,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-что-таят-синие-глаза",
+        "об-авторе"
+      ],
+      "references": 66,
+      "incoming": [],
+      "sourceHeading": "Realmslore Alustriel's Latest Consort IV: Behind Blue Eyes By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040331a",
+      "mdx": "d32832094ee05a7b04feb0df525a56222d3fba0c0fe67495a9c7545544646ab1",
+      "manifest": "b02065cb7d05c6c67f5cb69bb12df1dd70facec75aae47a081b93e343727614a",
+      "snapshotSha": "4076242699c1e42099bd9be2ab43088825cac32bee6cb123f64de7c2a363cac1",
+      "report": "56a4b981c0bf75abb26b21220ed37bdc28346a77adffa5209a21160c81598270",
+      "lines": 8
+    },
+    {
+      "id": "RL-023",
+      "state": "done",
+      "title": "Предания Королевств. Лунные двери Сильверимуна, часть 1",
+      "originalTitle": "Moon Doors of Silverymoon",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-04-07",
+      "date": "2026-12-26T16:34:56+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040407a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040407a",
+          "dnd/rl/20040407a",
+          "Realmslore: Moon Doors of Silverymoon, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "db30c4145373117701cf88813c1e5916ccf051278bc0ee43bd9150f0ae3bebba",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg": {
+          "sha": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+          "width": 288,
+          "height": 163,
+          "alt": "Улица Сильверимуна с арками, черепичными крышами и окнами в стволе огромного дерева"
+        }
+      },
+      "terms": 55,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-двери-в-дверях",
+        "об-авторе"
+      ],
+      "references": 54,
+      "incoming": [],
+      "sourceHeading": "Realmslore Moon Doors of Silverymoon I: Doors Within Doors By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040407a",
+      "mdx": "43bae9c88d905037fbb60f8fd05245668e7163e54b89343254a1cbd334891ab6",
+      "manifest": "f10f0278fd66fe030c27c67dd760e1a15883881d001f78d09c1d1c8e847221c1",
+      "snapshotSha": "ee70a6913879c8d157b27703491e8f53642e55cd9b53a113415da982c60fc589",
+      "report": "d0f72710bc6a7bcd8286579c5f96bd87f38b5fc8a20d5265c630351fa7ee4091",
+      "lines": 3
+    },
+    {
+      "id": "RL-024",
+      "state": "done",
+      "title": "Предания Королевств. Лунные двери Сильверимуна, часть 2",
+      "originalTitle": "Moon Doors of Silverymoon",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-04-14",
+      "date": "2026-12-26T16:39:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040414a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040414a",
+          "dnd/rl/20040414a",
+          "Realmslore: Moon Doors of Silverymoon, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7c646bae8a391ac84140f54e0d10a631858f420d41d07d6f93ed19d51eb6b618",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg": {
+          "sha": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+          "width": 288,
+          "height": 163,
+          "alt": "Улица Сильверимуна с арками, черепичными крышами и окнами в стволе огромного дерева"
+        }
+      },
+      "terms": 119,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-что-за-той-дверцей",
+        "об-авторе"
+      ],
+      "references": 115,
+      "incoming": [],
+      "sourceHeading": "Realmslore Moon Doors of Silverymoon II: Beyond Yon Little Door By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040414a",
+      "mdx": "50e09a5cfd4b9c4b410f085c51bec52b5744142da25090dd53c629467db55f54",
+      "manifest": "8309eaf6c209dfb92e178a5bbe7399541e94f5c3fff9d8b12cc0f02446069c81",
+      "snapshotSha": "84783d2668f19f5eda206ef13579dc3100ec99aaeb0a244dbcdced6f370ab7eb",
+      "report": "4493e992501cc21b0088c67b6755e4be946948836ce67c22f9d0a4694bd2d5e5",
+      "lines": 4
+    },
+    {
+      "id": "RL-025",
+      "state": "done",
+      "title": "Предания Королевств. Лунные двери Сильверимуна, часть 4",
+      "originalTitle": "Moon Doors of Silverymoon",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-05-12",
+      "date": "2026-12-26T16:43:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040512a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040512a",
+          "dnd/rl/20040512a",
+          "Realmslore: Moon Doors of Silverymoon, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "df64f667abe6b7ac24373a1667824229a51fa8bd15960a90a4f2bef3f3e78f2b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg": {
+          "sha": "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690",
+          "width": 288,
+          "height": 163,
+          "alt": "Улица Сильверимуна с арками, черепичными крышами и окнами в стволе огромного дерева"
+        }
+      },
+      "terms": 94,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-лючки-с-привидениями",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Realmslore Moon Doors of Silverymoon IV: Haunted Hatches By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040512a",
+      "mdx": "5783e351c7c9697bebb2bfb905ada8b4ae59cc70c4c5a24ae04f7fc184e449f4",
+      "manifest": "f66568f74ad1297d1fa6d43e49050140d3824d5e90d48174aee7b56a29410701",
+      "snapshotSha": "519f6cab9a89198fe4174893f765454174ba20283b226485baafd3f6b49a2f1a",
+      "report": "1dde6f4f9c9fcf7a43e82d1e7c2802a990e22bb8a0c27f8fefcf3d38884020bb",
+      "lines": 2
+    },
+    {
+      "id": "RL-026",
+      "state": "done",
+      "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 1",
+      "originalTitle": "Storm Silverhand’s Quieter Days",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-06-09",
+      "date": "2026-12-26T16:46:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040609a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040609a",
+          "dnd/rl/20040609a",
+          "Realmslore: Storm Silverhand's Quieter Days, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "22bf67b59917810f2811a1a6130a6ed9508dd4fd5e681bf333e3f1f3cf189d92",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realmslore-storm-silverhands-quieter-days-part-1-1.jpg": {
+          "sha": "b397b4d58b5ce0a4ce793414ff6f6dcc5acfaca6db677380daf4f209377c8a3c",
+          "width": 212,
+          "height": 210,
+          "alt": "Шторм Сильверхэнд в доспехах, с длинными светлыми волосами и обручем на лбу"
+        }
+      },
+      "terms": 66,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "i-тихая-шторм",
+        "об-авторе"
+      ],
+      "references": 65,
+      "incoming": [],
+      "sourceHeading": "Storm Silverhand's Quieter Days I: A Quiet Storm By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040609a",
+      "mdx": "0be0ad054b202726bfc567e8889360ba355526d1a19ef8fb4041564ba60697ad",
+      "manifest": "b37f00e91e85aadcb21dfc8f63f23764057c151cca95473b492034f881ce3f83",
+      "snapshotSha": "faafaefa84e531c995284485ff869b5088c1c0eb187f9cc8da773a7d26dfebf3",
+      "report": "5969ebd3a27a4829777f5be9ab8ad9f6c9f5e36dcdc61dec3f5aac463077dfcc",
+      "lines": 4
+    },
+    {
+      "id": "RL-027",
+      "state": "done",
+      "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 2",
+      "originalTitle": "Storm Silverhand’s Quieter Days",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-06-23",
+      "date": "2026-12-26T16:49:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040623a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040623a",
+          "dnd/rl/20040623a",
+          "Realmslore: Storm Silverhand's Quieter Days, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "de4a69644417f6c8fe4add36584007709ddeab601c815eabb2d8fc0d3cc1add8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 140,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "ii-союзники-и-связи",
+        "об-авторе"
+      ],
+      "references": 137,
+      "incoming": [],
+      "sourceHeading": "Realmslore Storm Silverhand's Quieter Days II: Allies and Contacts By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040623a",
+      "mdx": "75fc2a045531ad0cb6114ffaa1e1f629c406a121dc886a968dd370124eeb27d4",
+      "manifest": "ec4d3d25d5fc7bcb0069a37178d51b20e78f59abf85449125e151b25b45c596d",
+      "snapshotSha": "32351687ebb92c0ea2481434bc2444740f50ab3f16bbc34df42f730f3ef03dd3",
+      "report": "9e975b0545f5dedee47d5828f58eeee9c73199d605c4e2e0bd865043d15afef4",
+      "lines": 4
+    },
+    {
+      "id": "RL-028",
+      "state": "done",
+      "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 3",
+      "originalTitle": "Storm Silverhand’s Quieter Days",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-07-07",
+      "date": "2026-12-26T16:51:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040707a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040707a",
+          "dnd/rl/20040707a",
+          "Realmslore: Storm Silverhand's Quieter Days, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "02487b41d9aecd2b6a85dff09db65c247c0aa47bc5f7569b2c4b80a65c8c1080",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 89,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iii-дела-кипят-часть-1",
+        "об-авторе"
+      ],
+      "references": 87,
+      "incoming": [],
+      "sourceHeading": "Storm Silverhand's Quieter Days III: On the Boil, Part 1 By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040707a",
+      "mdx": "04de62d9d8bd52873a2a11f97f9fe686f32f6186c31c982b4eba7e64ee314c5a",
+      "manifest": "bcaf7911c211152e505320c74e36f3b74fca5f3df5189cbfd79d58955c964751",
+      "snapshotSha": "266ae9481f548ef4edd64f90e83a0d4a17d35606648c35ce4ba2e63e59b5f725",
+      "report": "8690b935335673526b307415fd2aa45d218ec88b921a501a48c2362648baee78",
+      "lines": 4
+    },
+    {
+      "id": "RL-029",
+      "state": "done",
+      "title": "Предания Королевств. Тихие дни Шторм Сильверхэнд, часть 4",
+      "originalTitle": "Storm Silverhand’s Quieter Days",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-07-28",
+      "date": "2026-12-26T16:55:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040728a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040728a",
+          "dnd/rl/20040728a",
+          "Realmslore: Storm Silverhand's Quieter Days, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "feef821f957fd6e828ed2f4a0cacb284be94c1d20b8ef33f269e3f7b14c90e31",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 172,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "iv-дела-кипят-часть-2",
+        "об-авторе"
+      ],
+      "references": 169,
+      "incoming": [],
+      "sourceHeading": "Realmslore Storm Silverhand's Quieter Days IV: On the Boil, Part 2 By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040728a",
+      "mdx": "b7cfbffccf19683e6c6b5fce8e90644ad395178467889f9e581b03fd0f9e6bf6",
+      "manifest": "b572e2bdab2588c40e636139439f9673120653e30df8e51d1084cd54d28f60ed",
+      "snapshotSha": "00d203da6a01e9652ebd49343af59d98cadf3a463b19a421a53d58bf167c860d",
+      "report": "ea289c1b453aa5fad73bb2f8605a598b235bdd00365d3e44c43b1fc519c3f232",
+      "lines": 4
+    },
+    {
+      "id": "RL-030",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 1",
+      "originalTitle": "The Realm of Nimbral, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-08-11",
+      "date": "2026-12-26T16:59:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040811a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040811a",
+          "dnd/rl/20040811a",
+          "Realmslore: The Realm of Nimbral, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7612b145421401c4b1bbf6142001173d62e3f2f546f9c4a32b711028293b9ccd",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 97,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенды-тайны-и-история",
+        "об-авторе"
+      ],
+      "references": 96,
+      "incoming": [],
+      "sourceHeading": "The Realm of Nimbral, Part One Legends, Mysteries, and History By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040811a",
+      "mdx": "0c9df5cc560263ad77e5763760df23d63051db4ae39728dd72dc3da2c145aff3",
+      "manifest": "13561eb7ab00e40d4364c4df3fccae4a99d6adbce9598aa5367de929743da3bc",
+      "snapshotSha": "75e6f89628e3d472de4eaab49a50bc31ee454cbf92c8cc6a77080d17ac676b4f",
+      "report": "fc31c55e87e7d991c56b27ca5aacfe3ade82d2f0644b17e3157c26fc43a78267",
+      "lines": 1
+    },
+    {
+      "id": "RL-031",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 2",
+      "originalTitle": "The Realm of Nimbral, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-08-25",
+      "date": "2026-12-26T17:05:24+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040825a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040825a",
+          "dnd/rl/20040825a",
+          "Realmslore: The Realm of Nimbral, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2b4174b288db01c810842d44bdbfb57a81431cf46f8cc53d4d09adbc72b4df1b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 79,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-первым-бросается-в-глаза",
+        "об-авторе"
+      ],
+      "references": 79,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Realm of Nimbral, Part Two What the Eye First Sees By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040825a",
+      "mdx": "aa3df5bafba476f09e6748d5c79a2bae364c0982a472a755ccdfe2e755e4ea02",
+      "manifest": "09155386d7d69c6ae5a9abd7b060c7ee8b9053fecce5593d93ca7185129a09d8",
+      "snapshotSha": "afd6f07be174387349297956a39a9733d68f9aa819699bf68aea33b321ddc22d",
+      "report": "f59340126fcecedd01f74fd726a6e9b12ef7dcb0fee58969db1a32345e1d9789",
+      "lines": 2
+    },
+    {
+      "id": "RL-032",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 3",
+      "originalTitle": "The Realm of Nimbral, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-09-08",
+      "date": "2026-12-26T17:08:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040908a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040908a",
+          "dnd/rl/20040908a",
+          "Realmslore: The Realm of Nimbral, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0ae90e01778587cf32f997f9d55c4fbeb344c0d000152a356bece5980cb2f2a9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 94,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-ещё-бросается-в-глаза",
+        "об-авторе"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "The Realm of Nimbral, Part Three What the Eye Next Sees By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040908a",
+      "mdx": "c2756c90c6e8f238e9144136265705b0b60a4bfde69b6043d4000662bae10511",
+      "manifest": "0c61c354302a98f51fa4ab7bba5a45564f27f2d2e567ea70f93d3cc195106f3b",
+      "snapshotSha": "acfd6f3bfcb8756f35e7f990fc6ef14eb33f9219705030b4f92be30dc8487f22",
+      "report": "63310d3518c538fe7ca6d2491275eb9f8b0b01994a7b221b28c1731275218719",
+      "lines": 4
+    },
+    {
+      "id": "RL-033",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 4",
+      "originalTitle": "The Realm of Nimbral, Part Four",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-09-22",
+      "date": "2026-12-26T17:11:16+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20040922a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20040922a",
+          "dnd/rl/20040922a",
+          "Realmslore: The Realm of Nimbral, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "dde1ebbe09a7e50ab0ac4e76ae5eff3e4ffd810eaf6f1964ee117ed67323854a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "нимбрийский-уклад-жизни-монеты-и-заработки",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Realm of Nimbral, Part Four Nimbrian Life, Coin, and Livings By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20040922a",
+      "mdx": "b3d4d72de41ec76f95d74d83c4cf25872f8e3baacb166a8807f5cc30235a9e97",
+      "manifest": "90f04ba5fb124d9693f2b81b3852bc29f5be92219bb4694f7a98097a416656ab",
+      "snapshotSha": "b33de0b0829eac8870320ca56a9eb583be76af037d23f23eba4c6c085eccf60d",
+      "report": "d4ca4433c99615ab5b52a5170e81bd130fd56004a3de0890ebc83aab9d9a4ffb",
+      "lines": 4
+    },
+    {
+      "id": "RL-034",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 5",
+      "originalTitle": "The Realm of Nimbral, Part Five",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-10-13",
+      "date": "2026-12-26T17:13:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041013a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20041013a",
+          "dnd/rl/20041013a",
+          "Realmslore: The Realm of Nimbral, Part Five"
+        ]
+      ],
+      "local": 1,
+      "checksum": "50bef3cbbc913543e3ee8ac4006d2df74d04ef6d8098baeccb671701e9d014e0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 91,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "законы-и-герольды",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "The Realm of Nimbral, Part Five Laws and Heralds By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20041013a",
+      "mdx": "06b43a528451f403e9ee1c995807fb2e696d6f1f627b7c88e0b7f9c19784343d",
+      "manifest": "956bf245bd17d12a1dd4aeb8b024df9f73d2036ac344ba6ae1430ca646400ded",
+      "snapshotSha": "40fa5600ee17ff0ba08e3a9f51426c2610d27e99bdf47e3020b9d38cae282da7",
+      "report": "152c36b5c0e9f1f6f1092f7ea31a95cdda7297aefe516fd5dcc8fe56d433250f",
+      "lines": 1
+    },
+    {
+      "id": "RL-035",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 6",
+      "originalTitle": "The Realm of Nimbral, Part Six",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-10-27",
+      "date": "2026-12-26T17:17:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041027a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20041027a",
+          "dnd/rl/20041027a",
+          "Realmslore: The Realm of Nimbral, Part Six"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4efe5c9e5adaff595343580c809c61896909682eae9aa2dbb2d1bec4bc57c71e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 106,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "о-герольдах-и-о-характере-нимбральцев",
+        "что-значит-быть-нимбральцем-и-как-всё-так-сложилось",
+        "об-авторе"
+      ],
+      "references": 106,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Realm of Nimbral, Part Six Of Heralds and of the Nimbrese Character By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20041027a",
+      "mdx": "f7f0946fb98f12b1ed79b503c9926335e6e7d1433237916eb66e818bc205e959",
+      "manifest": "244a2ba458f888f6a247e367dbd671fb32cc79f3537ff8c99b80f2077a0b51c4",
+      "snapshotSha": "e7574dba4df989959a22b59d5bfdecfeb3210f8257de8cd495874d31b42358aa",
+      "report": "38a395f2367fe1ba2176ad84d9e7ae39b160ac40289acd46e5f640e4e6a8f4da",
+      "lines": 2
+    },
+    {
+      "id": "RL-036",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 7",
+      "originalTitle": "The Realm of Nimbral, Part Seven",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-11-10",
+      "date": "2026-12-26T17:20:12+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041110a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20041110a",
+          "dnd/rl/20041110a",
+          "Realmslore: The Realm of Nimbral, Part Seven"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fe29ac057aa532d6106a10e8b3ef44bcc9a4103d43e9ffcaea3c092cacaec180",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 107,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "о-характере-рыцарей",
+        "об-авторе"
+      ],
+      "references": 107,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Realm of Nimbral, Part Seven The Knightse Character By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20041110a",
+      "mdx": "c9acfbb93aa52cfa0447e551d18ada0b417fd0343e7f4465b546291369fb6281",
+      "manifest": "703a88a14519644b2834290df5b70bb4c1d655ff8a4217d5cd463dd4def018af",
+      "snapshotSha": "ebc9a7b91dbb4fac6b04d4e30cd23317c87967026b3d3ea7f49ad2f140a1f0c0",
+      "report": "92111d37c0f14d0425d873893b68ec8b2ea1ddc9301ff564e8b6b419b989940c",
+      "lines": 4
+    },
+    {
+      "id": "RL-037",
+      "state": "done",
+      "title": "Предания Королевств. Островное государство Нимбрал, часть 8",
+      "originalTitle": "The Realm of Nimbral, Part Eight",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-11-24",
+      "date": "2026-12-26T17:25:28+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041124a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20041124a",
+          "dnd/rl/20041124a",
+          "Realmslore: The Realm of Nimbral, Part Eight"
+        ]
+      ],
+      "local": 1,
+      "checksum": "191037d3ad99396a8aa58357970f7d982c7ab4904388a2adfee36f95d6bf1cba",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 97,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "лорды-нимбрала",
+        "об-авторе"
+      ],
+      "references": 97,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Realm of Nimbral, Part Eight The Nimbral Lords By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20041124a",
+      "mdx": "904816716eb63232109818eb19409ad88ec7f0abd63476615f8d4b6b569770e1",
+      "manifest": "1d6f826b2f6b3b46091703c8867595308618c63a60d079db5c9e6d12ad5a4c23",
+      "snapshotSha": "cf233c0a1f8e7b1e812d446817ef47e20cab0cd0f120860c072efd1b16233b5f",
+      "report": "d8c996eb7661ae2064dfab31d52a63c9cc08b33a20e9f3cdc1af1e24085fb44a",
+      "lines": 0
+    },
+    {
+      "id": "RL-038",
+      "state": "done",
+      "title": "Предания Королевств. Чаша Змей, часть 1",
+      "originalTitle": "The Chalice of Serpents, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2004-12-08",
+      "date": "2026-12-26T17:28:28+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20041208a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20041208a",
+          "dnd/rl/20041208a",
+          "Realmslore: The Chalice of Serpents, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8af8de6c48e7f6a594ed822ba3978f85078e61acfa4daf23ca3d963bf05dc6c6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 84,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 82,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Chalice of Serpents, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20041208a",
+      "mdx": "04577f4d7a89b1fcad79367e5d101e1c755365c41bca2d0d65a7efd09f290e8a",
+      "manifest": "338d1a7ecaa55b680487dd529018a0167f75cab597ea54c831d101adfe96363d",
+      "snapshotSha": "e486f9b9339a89fe9c400c13513c0fd3e6da29752ec4475421c219d85c94a43c",
+      "report": "4479fc3976d9b04c9adb2d4181a0785973151ff0a155b14b58f652d6497afd39",
+      "lines": 2
+    },
+    {
+      "id": "RL-039",
+      "state": "done",
+      "title": "Предания Королевств. Чаша Змей, часть 2",
+      "originalTitle": "The Chalice of Serpents, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-01-19",
+      "date": "2026-12-26T17:31:56+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050119a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050119a",
+          "dnd/rl/20050119a",
+          "Realmslore: The Chalice of Serpents, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bf43c427ca6fada3603798f070376b56f20dbe66523b38442e06ce1d442705e2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 73,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 73,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Chalice of Serpents, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050119a",
+      "mdx": "f24d91842ac734a8beae30d0120980ba568c4fed2d9a1acb72cd87567b17cacd",
+      "manifest": "332b1f8c50e601525bab0c9f67114ee71153dfc16c755a2c51094a44423ec2f2",
+      "snapshotSha": "94c395f24985cd0c3ef988c3bc58fe17c9e972aff4a41074ed5c73ca7f4b6cd5",
+      "report": "f3dbd4aaa6bc1059b9af07379398aa64e816d907e30184c149152813d858ec9e",
+      "lines": 3
+    },
+    {
+      "id": "RL-040",
+      "state": "done",
+      "title": "Предания Королевств. Чёрные тайны, часть 1",
+      "originalTitle": "The Black Mysteries, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-01-26",
+      "date": "2026-12-26T17:35:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050126a",
+          "dnd/rl/20050126a",
+          "Realmslore: The Black Mysteries, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fbd8440b0ed58a780e8ec89370bb68adee35145d8c32259cedfa9c5482769e18",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 70,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 70,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Black Mysteries, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050126a",
+      "mdx": "d30fb4a225a712e8e860fa5448074f524292d8b3a8f7bce0ba1aa349409a7b89",
+      "manifest": "525a00b76967aa47b39c5372e428df06ffcdf181dd9aac99b19d1742e5d90447",
+      "snapshotSha": "f62639c389d79fad91dfae1ccb836cd9f81bb1720b89194677d901c026f9e38f",
+      "report": "6cea47dee7ddc17dc030b973fc69ea29164987bec828c23099774790db7efcdb",
+      "lines": 2
+    },
+    {
+      "id": "RL-041",
+      "state": "done",
+      "title": "Предания Королевств. Чёрные тайны, часть 2",
+      "originalTitle": "The Black Mysteries, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-02-02",
+      "date": "2026-12-26T17:41:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050202a",
+          "dnd/rl/20050202a",
+          "Realmslore: The Black Mysteries, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bfa7fead5ea4f1abd7caf2074804d4e0cc8f55f2e9921ba465566b3eb57ffd83",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 123,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "знаки-чёрного-пламени",
+        "об-авторе"
+      ],
+      "references": 122,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Black Mysteries, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050202a",
+      "mdx": "7bbf03a9fd6dcc7e5957476470852c28e8310fef218a1f2a017e032180da0b16",
+      "manifest": "f6d1c78195e4a1863379903c53b9f855c5b4373b3287f2ff1638ba882d305c84",
+      "snapshotSha": "0bc2336715a355e96728393fafe031b5435ddabfe123d431e86a95948fd5dc5c",
+      "report": "f61c9d89f9d07109809ab35725134caf1785a29a438b03dc04ac2317479e44e0",
+      "lines": 3
+    },
+    {
+      "id": "RL-042",
+      "state": "done",
+      "title": "Предания Королевств. Чёрные тайны, часть 3",
+      "originalTitle": "The Black Mysteries, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-02-09",
+      "date": "2026-12-26T17:46:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050209a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050209a",
+          "dnd/rl/20050209a",
+          "Realmslore: The Black Mysteries, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "16c9385a5c39cf1dabb9131139ec329545c505dd6bd6614a1b5016ed49aaba43",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 96,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "чёрные-имена",
+        "пароли",
+        "клятвы-и-ругательства-ордена",
+        "об-авторе"
+      ],
+      "references": 96,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Black Mysteries, Part Three By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050209a",
+      "mdx": "e4492d0f7a8ac1e51b0bc9183c0f1800302cbf62d7c9d7e5bf645519dc3787b1",
+      "manifest": "8afb269a05c9900340bd5aeb3a511974d1b266d66bf293c9955abdcffa582605",
+      "snapshotSha": "75596643b6123239aa7517598d82b710c6a23eeb7d659ae9ab8847d637759a87",
+      "report": "9aaf4c6d396fcd69b035e1f441ebcde954ec610bc1acb799747e733eb4a88b71",
+      "lines": 1
+    },
+    {
+      "id": "RL-043",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 1",
+      "originalTitle": "Melvos Hammerstars, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-02-16",
+      "date": "2026-12-26T17:50:56+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050216a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050216a",
+          "dnd/rl/20050216a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c4c9dfc8977abdcd13478981568d3e1f23dc9e08a0ba8cb5b28f2b811ceb89f4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 113,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "сембийская-глубинка",
+        "об-авторе"
+      ],
+      "references": 113,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part One A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050216a",
+      "mdx": "edb92e4ce406400e2106b3c5df952a56380117d55c6e454ad7f78e8fc8d5837b",
+      "manifest": "22e99d1644bbc07f16ed12183ce496aefb54825f3dd229c41aa6284fd565128f",
+      "snapshotSha": "6b8a11a5f7c2d4f2eea9b5057ad8d75d217b4e9fc45f65343ba05f18a324f93a",
+      "report": "c619df8b2083f31d424a69cde58c212524b1003b95d0f9db222daf186e52cb2d",
+      "lines": 5
+    },
+    {
+      "id": "RL-044",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 2",
+      "originalTitle": "Melvos Hammerstars, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-03-02",
+      "date": "2026-12-26T17:54:33+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050302a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050302a",
+          "dnd/rl/20050302a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9df4a3209e2c27f5ea07f55cbf053f3e597fde0ff024b9809dd7a13a95de5393",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 80,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "усадьба-и-дом",
+        "об-авторе"
+      ],
+      "references": 80,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Two A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050302a",
+      "mdx": "133535cd75c4f23c08a9a758401fd97c8e0779e8cc37c45fb739cb9d5ae99ba5",
+      "manifest": "2ba06bddd7c4fc772f9ffb85229a425aabdc68711d7fc8042975c7e3cca251c8",
+      "snapshotSha": "0f8734cff8504c9d633481fef67f565e037bb81f69e41471b38edcdd2908628e",
+      "report": "3ff42b2bb2c4ea96c03b449d9ca04554cca7a10164b7fb8f332541b6ca1f5367",
+      "lines": 2
+    },
+    {
+      "id": "RL-045",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 3",
+      "originalTitle": "Melvos Hammerstars, Part Three",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-03-16",
+      "date": "2026-12-26T17:59:23+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050316a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050316a",
+          "dnd/rl/20050316a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Three"
+        ]
+      ],
+      "local": 1,
+      "checksum": "307d438e08f57de94ba9e60048329c6620552a25b5ca70f556abdc52e929007b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 100,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "налоги-и-сборы-как-от-них-уклониться",
+        "об-авторе"
+      ],
+      "references": 100,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Three A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050316a",
+      "mdx": "7828d115924fad11558030dd936ef364577644ef091b032459cc6fae3e8fa624",
+      "manifest": "bf95137aaffc5660029dd98c3ec21257d1e94a5ec0abdc9f541e505ef2accd42",
+      "snapshotSha": "c8a6863289c0e5f50233fa92be7463015e869d1d975d7c00f08888a05cbf85ae",
+      "report": "4ee813c0f3d5509046a62341ab384d633b15886629c8cb0008f6fd516d9e7ddd",
+      "lines": 4
+    },
+    {
+      "id": "RL-046",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 4",
+      "originalTitle": "Melvos Hammerstars, Part Four",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-03-30",
+      "date": "2026-12-26T18:01:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050330a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050330a",
+          "dnd/rl/20050330a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Four"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8aec4b411cdc718eee3a00e86e144dd1287a13fee5073b7a2b8252ba6f835daf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 83,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "нет-для-сембийца-ничего-полезнее-тайны",
+        "об-авторе"
+      ],
+      "references": 83,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Four A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050330a",
+      "mdx": "5a8d4a511496c52a0c6079ca5c4224689a462a5ade60a063c9ac58a910f90b4d",
+      "manifest": "a87b5715f4de3b3f7b6da8f8a33bed841322c3eec2a0c6b877960a8d919781b9",
+      "snapshotSha": "db1c83368d97fd064fcb82867f4b191db53c6103eac87f1820a3f83ee3ccf056",
+      "report": "7889233ed446aceda68308594bad2d1df196d4a47d640cb4719d8493abf194bf",
+      "lines": 2
+    },
+    {
+      "id": "RL-047",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 5",
+      "originalTitle": "Melvos Hammerstars, Part Five",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-04-13",
+      "date": "2026-12-26T18:04:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050413a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050413a",
+          "dnd/rl/20050413a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Five"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d22d0852e22863a31a5c58773079ad3c45859c65c6c0be7c577a39b3a013730b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 111,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "тайный-домовладелец",
+        "об-авторе"
+      ],
+      "references": 111,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Five A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050413a",
+      "mdx": "0d18b5df67cea58f9e3d44d39453b59348be1e3cd774dc7e2e7326b11d6c636d",
+      "manifest": "613913651c229f6aed989b207a4139bf04783722c2a9d2199a94155b7850459e",
+      "snapshotSha": "ef79f40cd083e1d721fe6cdefeb1a4ad0c2c3ce342ac1a3101363a5200a70bf4",
+      "report": "695239305010e1bb3f6da2feb5f784c1f16fe2552511df3dab8fb4e80a61b62c",
+      "lines": 2
+    },
+    {
+      "id": "RL-048",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 6",
+      "originalTitle": "Melvos Hammerstars, Part Six",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-04-27",
+      "date": "2026-12-26T18:07:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050427a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050427a",
+          "dnd/rl/20050427a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Six"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e4c82107fd945f1340c397e1f2bbbbf27ab3e7ab5f97341b8d6d313f3bd37f42",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 77,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "славный-заимодавец",
+        "об-авторе"
+      ],
+      "references": 77,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Six A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050427a",
+      "mdx": "0b49b3a5d8555a9ffe4198ffe1bd5dfe3b5146cea184790dc636230f0ca6a645",
+      "manifest": "0fbd7cb787e198861358fec115b4fecd5baa188ce658520becd0af9efc0b781d",
+      "snapshotSha": "34b15a8d3f87e600e92da46f8d966c58af3e22d486007c5210618054b5028a8c",
+      "report": "48b25bd7738c7f72bc51dd6c68575daac7a3cffa7ff6565f69d27bcead1cb772",
+      "lines": 1
+    },
+    {
+      "id": "RL-049",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 7",
+      "originalTitle": "Melvos Hammerstars, Part Seven",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-05-11",
+      "date": "2026-12-26T18:11:52+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050511a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050511a",
+          "dnd/rl/20050511a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Seven"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c66f9c1e4fc41769e78264f971b28a88f29c0f3717d82edbf103e1d35d2872a4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 114,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "неутомимый-торговец",
+        "об-авторе"
+      ],
+      "references": 114,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Seven A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050511a",
+      "mdx": "4b7f1d168bef94d713b6d9da3e6305dc738b40695ea955b21b95e792ab32568f",
+      "manifest": "7543591bffa53559397f9cf2dbd8010bd858ae0f07599c67f37219fa805f6563",
+      "snapshotSha": "b2e478f02fe13531d86bf817e0b305d192e05e6bee00f9be880a91138b30e926",
+      "report": "de75e050c358d1f935b97fab1968868e97a802fbc7e886275f82a79d0b990ecf",
+      "lines": 3
+    },
+    {
+      "id": "RL-050",
+      "state": "done",
+      "title": "Предания Королевств. Мелвос Хаммерстарс, часть 8",
+      "originalTitle": "Melvos Hammerstars, Part Eight",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-05-25",
+      "date": "2026-12-26T18:15:44+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050525a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050525a",
+          "dnd/rl/20050525a",
+          "Realmslore: The Flourishing Career of Melvos Hammerstars, Part Eight"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ffaf5aa3fc4b2bce769ce5f6deeaed24e23b1deccfac0cee69cc498550130f3a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 114,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "блестящая-карьера",
+        "тайны-тёмные-и-не-очень",
+        "об-авторе"
+      ],
+      "references": 114,
+      "incoming": [],
+      "sourceHeading": "Realmslore Melvos Hammerstars, Part Eight A Flourishing Career By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050525a",
+      "mdx": "3245c3e82152b9c48018c3be0cc4eb341474db080c8007fbe75b3f858e79d5c4",
+      "manifest": "40de9711aab91f8ebe12633bc7ac17217fdfc971dca9d5e53abb93acd7e6cee8",
+      "snapshotSha": "27f2a31e6d57935c7f62b3c90a3c8c03ee79102133ecef0911d1ed65df576f58",
+      "report": "849fd59c3eb4270626fb9e913afb3ae04ff53405a4c5a68a8494e88c8d4e8bcb",
+      "lines": 3
+    },
+    {
+      "id": "RL-051",
+      "state": "done",
+      "title": "Предания Королевств. Можно ли верить преданиям? Часть 1",
+      "originalTitle": "Trusting in Lore, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-08",
+      "date": "2026-12-26T18:21:29+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050608a",
+          "dnd/rl/20050608a",
+          "Realmslore: Trusting in Lore, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "67627dd6357bf7808f495a127a1e358b48aedd060db85028062191dbb560c781",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 81,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда-о-тарнвуде",
+        "об-авторе"
+      ],
+      "references": 78,
+      "incoming": [],
+      "sourceHeading": "Realmslore Trusting in Lore, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050608a",
+      "mdx": "0488275b93c2cb214d499254f665c537432340edb9609597f7877d2fdd386432",
+      "manifest": "395e623957919c445e5a80effe987eaf14febf296af391dc97a5d49f03d08e18",
+      "snapshotSha": "f13cee637f7e537b1b6c611db7516fa6b3a3f2a66ff04ff6810a2bb04d67724c",
+      "report": "31f730f22f494c105016c211232e9b171ba277277268316e6acc72b2420c787e",
+      "lines": 4
+    },
+    {
+      "id": "RL-052",
+      "state": "done",
+      "title": "Предания Королевств. Можно ли верить преданиям? Часть 2",
+      "originalTitle": "Trusting in Lore, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-15",
+      "date": "2026-12-27T00:50:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050615a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050615a",
+          "dnd/rl/20050615a",
+          "Realmslore: Trusting in Lore, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "56ff08eaedc67b0e48709cfd2fa513f4a5edbc2f87ac9296a0f24c4b7b90afe6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 107,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-открылась-правда",
+        "об-авторе"
+      ],
+      "references": 104,
+      "incoming": [],
+      "sourceHeading": "Realmslore Trusting in Lore, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050615a",
+      "mdx": "32338284d4cbd0f417f68ca06bc75f3930293e5ca581dbf1e8c2a1f32829bcc7",
+      "manifest": "810a7f7f316bc795a8e3f91bdc4bb1d5f9e196f19cf1b4c6a952817d085d213f",
+      "snapshotSha": "62aceaee091d1adfb109750e63c66590dbaf30d1b7304196166227725f2881e6",
+      "report": "729bcc4ae93c32909885f5dcf1feea73d35e760711f8d0c191829039dc9efb01",
+      "lines": 1
+    },
+    {
+      "id": "RL-053",
+      "state": "done",
+      "title": "Предания Королевств. «Хохотушка», часть 1",
+      "originalTitle": "Laughing Lass, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-22",
+      "date": "2026-12-27T00:55:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050622a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050622a",
+          "dnd/rl/20050622a",
+          "Realmslore: Laughing Lass, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "816a6786a64279101763e96f706cb10cacc10eee3567d2f006aa515d3a3ebb06",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-из-слухов-рождается-блистательная-легенда",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Realmslore Laughing Lass, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050622a",
+      "mdx": "67b2e3ec3d70d1bd2e0ee63a3644d7d3fdafadeefde7d4fe8a8ba9cf80b693ff",
+      "manifest": "41ab41802aa2d3a68e25bc6bf12f9ea3fcfb4a1ebc09e4305d2fc11d4a8c437a",
+      "snapshotSha": "fab00dd982def4bacc87d1dfbe9d553cbb48e79efa43cd6fa24fd73f244575e0",
+      "report": "7b7af1bb84fc6c10f45b0414a43fba7a6f5523b1fdcffff6795e3362377d12c6",
+      "lines": 10
+    },
+    {
+      "id": "RL-054",
+      "state": "done",
+      "title": "Предания Королевств. «Хохотушка», часть 2",
+      "originalTitle": "Laughing Lass, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-06-29",
+      "date": "2026-12-27T00:58:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050629a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050629a",
+          "dnd/rl/20050629a",
+          "Realmslore: Laughing Lass, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9d514c696f8c271be36400c82c38c85d4f139952f813c8e37f6c31eaa91d7525",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 124,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "правда",
+        "об-авторе"
+      ],
+      "references": 122,
+      "incoming": [],
+      "sourceHeading": "Realmslore Laughing Lass, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050629a",
+      "mdx": "c28545e34e6e6a13d4500f0287bc56daf46fa3bf85948a79a05dc21e4307701f",
+      "manifest": "6b9e7a650d65b9e2a2278f7165c708b5278b07d3d33031fc17a5509aeb742157",
+      "snapshotSha": "bbbb0854041fc85e516e31f269da2e47041851fd0f91f833800492ccec3b9ac2",
+      "report": "9674b21824d33dfb8aab8096c958a23af5e5ed031c3aa041e87c3a1db26d0a70",
+      "lines": 5
+    },
+    {
+      "id": "RL-055",
+      "state": "done",
+      "title": "Предания Королевств. Злодейские приманки, часть 1",
+      "originalTitle": "Villainous Lures, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-06",
+      "date": "2026-12-27T01:01:16+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050706a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050706a",
+          "dnd/rl/20050706a",
+          "Realmslore: Villainous Lures, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0441dc947e61bcb3ec7c6a1813115fb490486da4eb496aee7419f23e2113c378",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "мелкая-рыбёшка",
+        "об-авторе"
+      ],
+      "references": 90,
+      "incoming": [],
+      "sourceHeading": "Realmslore Villainous Lures, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050706a",
+      "mdx": "6dedc6c3176e8fd4c4f4ff9ba6a0c14e4ecb9b10de9a0669a07f1db1925f7e5e",
+      "manifest": "fe8cff3a105d1271227ad40c3a900110282372c9171242cfe39a1bffebfda241",
+      "snapshotSha": "fcf4b70d9bb5af946634f113f20cad4917a9c195d7208124228c5668638eb39e",
+      "report": "b06c5fe1fbc67e60f86352e5766202dd150bfafafad5aeecca767f64aeca48bb",
+      "lines": 3
+    },
+    {
+      "id": "RL-056",
+      "state": "done",
+      "title": "Предания Королевств. Злодейские приманки, часть 2",
+      "originalTitle": "Villainous Lures, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-13",
+      "date": "2026-12-27T01:04:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050713a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050713a",
+          "dnd/rl/20050713a",
+          "Villainous Lures, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "613c36ac95cac3f780045099949660a5dd49b42485bda8800cb79c08ec87d78f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/178720000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 99,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "крупная-рыба",
+        "об-авторе"
+      ],
+      "references": 97,
+      "incoming": [],
+      "sourceHeading": "Realmslore Villainous Lures, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050713a",
+      "mdx": "82fc59dcbbe7cfcbfe4868a81003c3eb70490ecb39c554eb86a4ead1dd4f85c6",
+      "manifest": "64215efb596e8a1272d0c25559163bca4db30f071f6cb71da51906d746ead232",
+      "snapshotSha": "5c621df6a3b5aab088827ee65b422264e30283030d69054a57f82ecccce0e7de",
+      "report": "91b5dc494cea2dd4261918d3a57fde85870b9ded44838cd24d911b3c6fa9d4db",
+      "lines": 5
+    },
+    {
+      "id": "RL-057",
+      "state": "done",
+      "title": "Предания Королевств. Городская стража Вотердипа, часть 1",
+      "originalTitle": "The City Watch of Waterdeep, Part One",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-20",
+      "date": "2026-12-27T01:08:13+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050720a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050720a",
+          "dnd/rl/20050720a",
+          "The City Watch of Waterdeep, Part One"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cc940b231c4ed4f9513691b06a179b93a1f0e9c87e9ce39b1663b5da8959424f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 143,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "знай-свою-стражу",
+        "об-авторе"
+      ],
+      "references": 141,
+      "incoming": [],
+      "sourceHeading": "Realmslore The City Watch of Waterdeep, Part One By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050720a",
+      "mdx": "8085001cc82ef99e885c417dbaadf71ae5d346d2d67c23fc57b1bcf00ffea3fb",
+      "manifest": "55a5eee33953f3b042c682a57c8e9ec23354908b8f12143e27753fd988b59e48",
+      "snapshotSha": "cf369ba920985e6c4b3d480a43df4e942e8bde014cadcb7bf730ef0c6f73bde5",
+      "report": "a228355464c2e83714200a8e7a8f5683c231dd77bede1af6d3dba5c6f02b2458",
+      "lines": 5
+    },
+    {
+      "id": "RL-058",
+      "state": "done",
+      "title": "Предания Королевств. Городская стража Вотердипа, часть 2",
+      "originalTitle": "The City Watch of Waterdeep, Part Two",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-07-27",
+      "date": "2026-12-27T01:11:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050727a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050727a",
+          "dnd/rl/20050727a",
+          "The City Watch of Waterdeep, Part Two"
+        ]
+      ],
+      "local": 1,
+      "checksum": "271f05f6735a3025eab3237a57672ff7cbfd896fe0e03005ce2f857d40c9a8d1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/881620000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 119,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "всякая-всячина-о-страже",
+        "формы-обращения",
+        "отдание-чести",
+        "жалованье",
+        "об-авторе"
+      ],
+      "references": 118,
+      "incoming": [],
+      "sourceHeading": "Realmslore The City Watch of Waterdeep, Part Two By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050727a",
+      "mdx": "8c1b06954cb1eb555d12c6215f313124c4b55cc29232713abf840229b914484a",
+      "manifest": "59fd8792d38ea0031efd821a0f310e127597dbfd48a34809867ec1e51d989460",
+      "snapshotSha": "3d3c5202f21495dfc6e33e0ee171640abbd9c4b9e2ba79383e63c487d4e153c1",
+      "report": "545e40f568ac4e8af6d2382bf5b5e20a2a16fe5b6073b52b88397947b3072f3a",
+      "lines": 7
+    },
+    {
+      "id": "RL-059",
+      "state": "done",
+      "title": "Предания Королевств. Добромонета, часть 1",
+      "originalTitle": "The Coinkind (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-08-03",
+      "date": "2026-12-27T01:15:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050803a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050803a",
+          "dnd/rl/20050803a",
+          "The Coinkind (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "99405a1277427cce1d320e2d97c05793febb7a290b8bb068bb6a06b469f2ed64",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда",
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Coinkind (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050803a",
+      "mdx": "c6e27c6d9ab83243fe329bc4c06ba592405c1f004420a42ccbd923da5355cf70",
+      "manifest": "a5a7be2633f54d44cf2f72ecd68ad6a3bb63bd491a5fb742cbe9031139a6f7d8",
+      "snapshotSha": "69c4f88a1c737e769db16ca75999db46d0bdb78dbf8eb202682e05d56dedc106",
+      "report": "64e7d1691dfffe85dfd007311b568ac9aad8a2797546b4a4272cd820a85ed42a",
+      "lines": 3
+    },
+    {
+      "id": "RL-060",
+      "state": "done",
+      "title": "Предания Королевств. Добромонета, часть 2",
+      "originalTitle": "The Coinkind (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-08-17",
+      "date": "2026-12-27T01:20:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050817a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050817a",
+          "dnd/rl/20050817a",
+          "The Coinkind (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4076147cdb2b3d0dd04b0ab4e0e9a9b3535f9e326bfe7e853e49821bff55b31d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/dndacc/881590000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 116,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-всё-было-на-самом-деле",
+        "об-авторе"
+      ],
+      "references": 115,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Coinkind (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050817a",
+      "mdx": "dd73f1eb35293f354b7082f2b3f8850f997186585ab547594c4a8873aed6ad85",
+      "manifest": "b9d33c7dffee6ed0d35dd3ba174eb768b000a14678267507c526be4b384c775e",
+      "snapshotSha": "f3b3324b3466ef9529249c301484a2821683df293cabe74d82514dd3d5e1fd67",
+      "report": "1177315b2b053d5a0c7fe1a6416a80c4d30f35e1b20ea110e407e3735a40f68f",
+      "lines": 4
+    },
+    {
+      "id": "RL-061",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 1",
+      "originalTitle": "Uthmere (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-08-31",
+      "date": "2026-12-27T01:24:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050831a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050831a",
+          "dnd/rl/20050831a",
+          "Uthmere (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fe8ca47b268a5ef7645b31b7006628a17757a77e625ce8362a8d0d6ae5c6181b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 173,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "всё-что-душе-угодно",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "об-авторе"
+      ],
+      "references": 172,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050831a",
+      "mdx": "bea5b868573e7882fff7093b15c2ec88f41e9970c4e3252dc50278ff4a4db21f",
+      "manifest": "24586d2177cbe711396a069e03b94b26d2cc41c3692e9328592c91f87aef8abd",
+      "snapshotSha": "6f2f301dc7d94ba8e089fec8523aa9d7a4752406e1486d16d4e7ff4f6c8fcee6",
+      "report": "309a4977bd2c7f44c9bfed8f67858aae1a0ab1dddabcfb12c71cb27dd96a9b36",
+      "lines": 4
+    },
+    {
+      "id": "RL-062",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 2",
+      "originalTitle": "Uthmere (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-09-14",
+      "date": "2026-12-27T01:27:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050914a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050914a",
+          "dnd/rl/20050914a",
+          "Uthmere (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "80de6bcb6c649f29034c0a78dc1b30863e361b1c361994a8281150f6e3ba9ea5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 174,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-бросается-в-глаза-в-утмире",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "об-авторе"
+      ],
+      "references": 174,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050914a",
+      "mdx": "60f5ee19fbc9a75a7f4455b48fa3f71008a5d2276f416bc8ecd51259b2606d12",
+      "manifest": "4ca4e407d750ddd707c7d631dd66f160bc7a207641bb607ccef4760b8d0e1405",
+      "snapshotSha": "4a321fe76d52f4a4375b2cdfbae1b2e3a595f5332de2f2f56a41b0d96d6a4d4c",
+      "report": "08a86c93f2017fc8c558f96b8c234ce992a2119d31ccdf42e1b7ba65efa3f955",
+      "lines": 5
+    },
+    {
+      "id": "RL-063",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 3",
+      "originalTitle": "Uthmere (Part Three)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-09-28",
+      "date": "2026-12-27T01:32:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20050928a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20050928a",
+          "dnd/rl/20050928a",
+          "Uthmere (Part Three)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e3fedb7626cb2309d75bff1779c40a02f34461e0b40cd9f6db1bdcf586106f10",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 200,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "утмир-днём-и-ночью",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "об-авторе"
+      ],
+      "references": 200,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Three) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20050928a",
+      "mdx": "e1aeea5f1f819465f9dc85bb187f5f3acc1a3670f13046f1f0219d55577accee",
+      "manifest": "55cdcdbf471c6f221016ce81caaf75a6c65d70f509623f71504d0b937b2557de",
+      "snapshotSha": "963587bbb300ab19da458493757f9289af12a3b13bf20a80470c3331ef45dbb9",
+      "report": "f6a34cc5277a245e6c2589369be4f650509618518b85fd0f90a16811424cb911",
+      "lines": 5
+    },
+    {
+      "id": "RL-064",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 4",
+      "originalTitle": "Uthmere (Part Four)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-10-12",
+      "date": "2026-12-27T01:35:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051012a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051012a",
+          "dnd/rl/20051012a",
+          "Uthmere (Part Four)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bbe18e7e1c0e2bb2a37195f055cb4767054955e08a07a6e4fbe83c43a7b92d99",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 176,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-посмотреть-в-первую-очередь",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 176,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Four) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051012a",
+      "mdx": "dff4588aafdfd4118ed8bc394ff00f09de832bac3ef93401fa7d5a04777fe73b",
+      "manifest": "f6bbfbbc03cfd7c85ca951463b3a7ec7042daa94672e8a3687feed154d5527d1",
+      "snapshotSha": "7cc9b1c52ca8f3c537cfbd2a41665f6226a33e0809c2bb9a71bda2df9047ca2b",
+      "report": "6da95923e4f2cd27a9d5dbd6cb116de6e082034d46b5e5dc94cfd7ef46aa18af",
+      "lines": 5
+    },
+    {
+      "id": "RL-065",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 5",
+      "originalTitle": "Uthmere (Part Five)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-10-26",
+      "date": "2026-12-27T01:37:51+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051026a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051026a",
+          "dnd/rl/20051026a",
+          "Uthmere (Part Five)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ada2c5e0100891bea8c6747c6fbb28a4501c8fe39411cfb5116949d25f0a68a4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 115,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "что-посмотреть-во-вторую-очередь",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 115,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Five) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051026a",
+      "mdx": "11488b8f239956d6ffd075cb3dbb80ccba279b0b2798c5a09c47e848d64d2d80",
+      "manifest": "9d05416e9a69649f83a2b96fc8b46ed4be1b5a1b3f7129c45abdaab3ae7150e9",
+      "snapshotSha": "545f40b4e2003e0fc4750353a7d18f06b6d238150d3761780e188b5544e16601",
+      "report": "92c7b044b868a5996a09a98f4fe5456350da9163834fdae6e0d4d648782a66bb",
+      "lines": 4
+    },
+    {
+      "id": "RL-066",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 6",
+      "originalTitle": "Uthmere (Part Six)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-11-09",
+      "date": "2026-12-27T01:41:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051109a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051109a",
+          "dnd/rl/20051109a",
+          "Uthmere (Part Six)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "22f4f606198443bf75fd5df044d024763530d9bc1dc83f23f8ddeeaaae09bfc5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 137,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "где-остановиться",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 137,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Six) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051109a",
+      "mdx": "c77dc7eebcf84dd135563ec2c75361f71102aab56c8adf96c0ffbdf56a26c7ca",
+      "manifest": "a91a6dafe2974dfd548f6d9045d90b39dd215e8617a9c1ebf908a3ef01576e1e",
+      "snapshotSha": "2ee32323c2046a7492e68f47bf3909d689163b4369ddbef7ddda9a49b980bd73",
+      "report": "3e177edcb2fd91a5f16587ece91dcea73afda0d746904cce630df5dad1539fa0",
+      "lines": 2
+    },
+    {
+      "id": "RL-067",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 7",
+      "originalTitle": "Uthmere (Part Seven)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-11-23",
+      "date": "2026-12-27T01:44:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051123a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051123a",
+          "dnd/rl/20051123a",
+          "Uthmere (Part Seven)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b0106c79097ea8a0e0ca2b46e67559c2c2be02359769cfeac0053416a197b32a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 146,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "где-ещё-остановиться",
+        "дворец-лорда-утлейна",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "об-авторе"
+      ],
+      "references": 146,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Seven) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051123a",
+      "mdx": "017c798c17dac4261de7862ae300ee69723575b807cd9ac4c521348248ba6e94",
+      "manifest": "9c4c3eee10c606ca789351d528571dbb465b541183df6972350dd92210cd4caf",
+      "snapshotSha": "d80e86302e62cf9da09f135a7b7235a5a804249686ec750de7f10841e602a1d0",
+      "report": "b8718a66770bf475c829fe46d94287a77f602c166896b630e9eb1e21c4617a14",
+      "lines": 3
+    },
+    {
+      "id": "RL-068",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 8",
+      "originalTitle": "Uthmere (Part Eight)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-12-07",
+      "date": "2026-12-27T01:49:44+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051207a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051207a",
+          "dnd/rl/20051207a",
+          "Uthmere (Part Eight)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1c5ef556ea49505422a766fdac901f3a7124202358f76c3b8ada61c2afbb69f7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9",
+        "#10"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 203,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "высокий-престол",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "об-авторе"
+      ],
+      "references": 202,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Eight) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051207a",
+      "mdx": "76931168cb37de94a3e93cd785e8d75610c7a2acef083a7d79d7e69be9bae9bc",
+      "manifest": "f16eae398d0f21cd3547a3ae44b33abab29a8b1160047f05bc84741b163c27c5",
+      "snapshotSha": "12705f5b5b115df846641dcefddd6b2dac205daea88c330874be9f3e2bc6b70d",
+      "report": "3587cd28dee07c00c192f2ec4e9a6c315cb35559d6971bfc9415d40adc32f08a",
+      "lines": 6
+    },
+    {
+      "id": "RL-069",
+      "state": "done",
+      "title": "Предания Королевств. Утмир, часть 9",
+      "originalTitle": "Uthmere (Part Nine)",
+      "author": "Ed Greenwood",
+      "listedDate": "2005-12-21",
+      "date": "2026-12-27T01:53:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20051221a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20051221a",
+          "dnd/rl/20051221a",
+          "Uthmere (Part Nine)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "724732f1ad1d9d9cd44f59e2f07b071b485ad6f7121d14ec85ce873c2e984179",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 142,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "тень-растёт",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "об-авторе"
+      ],
+      "references": 142,
+      "incoming": [],
+      "sourceHeading": "Realmslore Uthmere (Part Nine) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20051221a",
+      "mdx": "6948301e7e2a56fc5e38b9e09d7ea11fecd69f9ef913d7feeaa57bb2816e4071",
+      "manifest": "7482f200fb473db621ac6735461d3cfaf2707f68934caae24e4a029648e3a68b",
+      "snapshotSha": "717b1ff8bec3708532f355b57bda6985c13f3d7e30ec5d0239dc155d6d40a543",
+      "report": "5ff925e758f39861aece60393ae6eadf9e53c2ebda03c7997e426139c2201f07",
+      "lines": 4
+    },
+    {
+      "id": "RL-070",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 1",
+      "originalTitle": "Rural Realms Architecture (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-01-11",
+      "date": "2026-12-27T01:57:34+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060111a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060111a",
+          "dnd/rl/20060111a",
+          "Rural Realms Architecture (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d8607704819b2c52100524cd3bfd0ef055781ed5a9a50c723007c510120d0dc3",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 121,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 119,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060111a",
+      "mdx": "1a53d3af5b7370c77a60c7401f9933d18d98e9c818577a6bf8bbf786e24c001a",
+      "manifest": "3e99c2d9a230990f23f20424ca62b8b957d2be2a37ea0d10e94af7cefb3fc605",
+      "snapshotSha": "433f886f687764db6dda67abbdef2162b004320b4bca65c425283e60858492d6",
+      "report": "4c37db293909af65e3d3417d64802c4eeac812e839bf10a668b2985252268068",
+      "lines": 3
+    },
+    {
+      "id": "RL-071",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 2",
+      "originalTitle": "Rural Realms Architecture (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-01-25",
+      "date": "2026-12-27T02:00:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060125a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060125a",
+          "dnd/rl/20060125a",
+          "Rural Realms Architecture (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "5ca7cb96c4ee16a0a71c909a9c897b7346c5cfa02c8dcdd3f22d214a54c8c617",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 114,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 113,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060125a",
+      "mdx": "e5089d693151053480f4d0c922c420934ec60c78af0ef93a1582f2125845b362",
+      "manifest": "90e53185794558abae54c198addbcc95997a5f83fe0a11a65839c5c8f3f3b0bf",
+      "snapshotSha": "71f15880c44d06a1ee9ef1f9bc3d33d9d3a7118054a4087c2ed4fab091c49dcd",
+      "report": "239e6e48a6e509cbe4515cc505c342a8d2f243668f4bfa7e14c52b9e9fd359ba",
+      "lines": 3
+    },
+    {
+      "id": "RL-072",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 3",
+      "originalTitle": "Rural Realms Architecture (Part Three)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-02-08",
+      "date": "2026-12-27T02:02:57+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+          "dnd/rl/20060208a",
+          "Rural Realms Architecture (Part Three)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e70ad72088b0835b43777c9e23ce533d9c8da1f38362b28ae5aa686066a1a445",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 129,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 127,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part Three) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060208a",
+      "mdx": "16d54b7e81243e85406576cef7345c2c48cc6dbe847d13d50343cb8e8b4d90ca",
+      "manifest": "20e2734f35ce4b9550db8f3370ea801c9a4c280f3d6af05aa73becd156eef639",
+      "snapshotSha": "3d0642c6541a6c05dc932b9629275f1701b2378d218989b31497608d468ef8f8",
+      "report": "b187bf60291e714b050ddd2aaa8f4a02c64c770d37ad9b2daf3a9122ca3e2584",
+      "lines": 4
+    },
+    {
+      "id": "RL-073",
+      "state": "done",
+      "title": "Предания Королевств. Сельская архитектура Королевств, часть 4",
+      "originalTitle": "Rural Realms Architecture (Part Four)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-02-22",
+      "date": "2026-12-27T02:05:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060222a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060222a",
+          "dnd/rl/20060222a",
+          "Rural Realms Architecture (Part Four)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "998847e8bd91c38fb49d3a6e20d2ef260515f454244399a2919067d0e2395b49",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 169,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 169,
+      "incoming": [],
+      "sourceHeading": "Realmslore Rural Realms Architecture (Part Four) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060222a",
+      "mdx": "6af2910557281faf607d11c777d43e5a0fbcdb0742d576db666d2b020019479d",
+      "manifest": "1cb79e88d911c30b3b654ca03f9a56b6e03fdff769840f4b29aed06def3a557c",
+      "snapshotSha": "03399f578420dda6e42b2868b4aefccc0e9582973b87d873fae98f328f2da07c",
+      "report": "329af125ecceb15de5084f3169c7ba536ad20a3386bddbfee29d0cee21f99500",
+      "lines": 4
+    },
+    {
+      "id": "RL-074",
+      "state": "done",
+      "title": "Предания Королевств. Границы и земельное право",
+      "originalTitle": "Borders and Land-Law",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-03-08",
+      "date": "2026-12-27T02:10:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060308a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060308a",
+          "dnd/rl/20060308a",
+          "Realmslore: Borders and Land-Law"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2a873429bd3c9ef322f17378f9cee89554698f72f802b9d6182c992a8e430e7b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 122,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 121,
+      "incoming": [],
+      "sourceHeading": "Realmslore Borders and Land-Law By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060308a",
+      "mdx": "3aeb2bdadee54f30306483bba28cf9afee262a4894e9b6873f52694e89339c97",
+      "manifest": "c62d2ceb19922bf818142ef86cf262e6b02867e2e598861c1e5079338a877e4e",
+      "snapshotSha": "06c19e3e31a04c123d25c875a18aaf4b77f4ac8575dd8d842d21bebfcc7156d7",
+      "report": "20aaa060c0ec67d60126f29e696199b8e8069b49112d9ddba83963e442d372b4",
+      "lines": 5
+    },
+    {
+      "id": "RL-075",
+      "state": "done",
+      "title": "Предания Королевств. «Затерянный корабль», часть 1",
+      "originalTitle": "The Lost Ship (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-03-22",
+      "date": "2026-12-27T02:14:23+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+          "dnd/rl/20060322a",
+          "Realmslore: The Lost Ship (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4674aad42a2a3d83860af4290f518081fff5257e4f5d746081d608f6b14c6629",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=dnd/er/20040125a"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 122,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 121,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Lost Ship (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060322a",
+      "mdx": "7eaf67caac92ccfa2d8c1a296c89e6e9055d8b59fa7e1d20485295dafe76fbd5",
+      "manifest": "a5c1e503201e52967842f8f1079298e8102ce91eae61086f7111acb1b3f44ae5",
+      "snapshotSha": "19e345c883c36af4a538f3982db535a26589755174a2b1fdfb2085b9ff8d91bb",
+      "report": "55eeadee3d5b276cd8160a8dece3c6fce1bc045e42a85d5d907d9ef8fa89e010",
+      "lines": 2
+    },
+    {
+      "id": "RL-076",
+      "state": "done",
+      "title": "Предания Королевств. «Затерянный корабль», часть 2",
+      "originalTitle": "The Lost Ship (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-05",
+      "date": "2026-12-27T02:17:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+          "dnd/rl/20060405a",
+          "Realmslore: The Lost Ship (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8a622479a9091b073053c7c52161fc684f7e1807c96c1418607a300fc59f7a44",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 99,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 99,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Lost Ship (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060405a",
+      "mdx": "e2f35d666ad0386005b6bb8322466667aa9bfb0eed311e57fc06939f2c85b3fd",
+      "manifest": "f21a6049201e51d3ccf543d4a7993e4271b40521f3e3d566c4ed8c22f715f3c5",
+      "snapshotSha": "e4148d956882fc1be9b986d7f64b9de2c5853fce78a96780602ecccd004ebc99",
+      "report": "9406aa09c0c6d41ce03be790393d0f35481e36ed46114afccee361efa4deb234",
+      "lines": 3
+    },
+    {
+      "id": "RL-077",
+      "state": "done",
+      "title": "Предания Королевств. Письмо в повседневной жизни Королевств, часть 1",
+      "originalTitle": "Everyday Writing in the Realms (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-04-19",
+      "date": "2026-12-27T02:20:58+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+          "dnd/rl/20060419a",
+          "Realmslore: Everyday Writing in the Realms (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "afbb0ccab4cc24f9ce9fd6013e1e74f33edf4114b176a491a1073343af0dc2d1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 121,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "дома-для-глаз",
+        "бумага",
+        "пергамент",
+        "об-авторе"
+      ],
+      "references": 119,
+      "incoming": [],
+      "sourceHeading": "Realmslore Everyday Writing in the Realms (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060419a",
+      "mdx": "ae22923b6620735d5b15c4d75a0add231bc53458aac9d9c39493a1fb45fc05ae",
+      "manifest": "04887104fa0d297067461ed84329e84d573713be0254f0d4d85821bfcd01bb13",
+      "snapshotSha": "e6d362688d024fc097bd2ff8317fea0d9dabca23c9a743398440d0fcd26d17f4",
+      "report": "0fac315832dd94b34739af653c4d9dd277d19dffb022de5ab1ebae9fa0103744",
+      "lines": 3
+    },
+    {
+      "id": "RL-078",
+      "state": "done",
+      "title": "Предания Королевств. Письмо в повседневной жизни Королевств, часть 2",
+      "originalTitle": "Everyday Writing in the Realms (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-03",
+      "date": "2026-12-27T02:23:41+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060503a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060503a",
+          "dnd/rl/20060503a",
+          "Realmslore: Everyday Writing in the Realms (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "804686443f41635a1a79b7fd9701445745aa1ca9e7335c0159a92c9f69eb31a7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 122,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "чернила",
+        "архивные-записи",
+        "счётные-бирки-и-временные-записи",
+        "знаки-на-память-и-бирки-для-сказаний",
+        "об-авторе"
+      ],
+      "references": 121,
+      "incoming": [],
+      "sourceHeading": "Realmslore Everyday Writing in the Realms (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060503a",
+      "mdx": "8c5a64ee3a5825d9802a04d601c62d48a9a27e45716e4d481f0aaba07d35223a",
+      "manifest": "0abd79d9858aa02f50a7b5e98f85fd8579a1ca99899ed8003c97622f1da10942",
+      "snapshotSha": "2ed10739c5e6f0a553d64aeb36c09d633ae328972e60f24ff4b784f7dda7efd9",
+      "report": "3801701713a66c31f82653fa4ad6b2dfd3d17fe71c53e1ba01f6d64f8e82e54e",
+      "lines": 3
+    },
+    {
+      "id": "RL-079",
+      "state": "done",
+      "title": "Предания Королевств. Бдительный барон, часть 1",
+      "originalTitle": "The Vigilant Baron (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-17",
+      "date": "2026-12-27T02:29:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060517a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060517a",
+          "dnd/rl/20060517a",
+          "Realmslore: The Vigilant Baron (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "517451a13f64f9ecf383f10a8a31617d1af099236ab313f59337fd54e466512a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 120,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 118,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Vigilant Baron (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060517a",
+      "mdx": "3ab0418cdc38036a986ce9bc4d17b5180bdb0bf3a4f02ef2dfbb815976745c59",
+      "manifest": "166cf6a984c5f5801da207f838ebdfe91d63bae003990dc4df9039a04370843d",
+      "snapshotSha": "0e572104954e326c7e91e2598e74cb131f062f3f40417e1e0e9b0b35ad2ad40c",
+      "report": "0e601ccbf9163bd0f88364b61556e6c76d79ecf1a2017d2460314b08eeb64915",
+      "lines": 5
+    },
+    {
+      "id": "RL-080",
+      "state": "done",
+      "title": "Предания Королевств. Бдительный барон, часть 2",
+      "originalTitle": "The Vigilant Baron (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-05-31",
+      "date": "2026-12-27T02:32:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060531a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060531a",
+          "dnd/rl/20060531a",
+          "Realmslore: The Vigilant Baron (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d7f971b57bd40c9d54febb1557c7026f5b066e90548be868fc4401c6e7d44803",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 136,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 134,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Vigilant Baron (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060531a",
+      "mdx": "861035f85cd1d8ef1abac9b4fe3cf98f56252bef2054a0561aaa956bce27c117",
+      "manifest": "bafa72636cd9564c68694d4f4ce89de3460b989eb98bfe3c97c0f7eccd97452f",
+      "snapshotSha": "c7a812d8c4801a67b9d6ccd790a6f7e4fc3e5eafe070a09a13e7a76bc72a3a86",
+      "report": "e9a3082d6d2a47aafc40535699135fe8fc52734eb6a39773187973cefa3b7c56",
+      "lines": 4
+    },
+    {
+      "id": "RL-081",
+      "state": "done",
+      "title": "Предания Королевств. Тайные убежища, часть 1",
+      "originalTitle": "Safeholds (Part One)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-14",
+      "date": "2026-12-27T02:35:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060614a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060614a",
+          "dnd/rl/20060614a",
+          "Realmslore: Safeholds (Part One)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1b32dbaec9d912a519f2a291c22b21a16a2c5481c636f75c76aefbb1462116ae",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 94,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "Realmslore Safeholds (Part One) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060614a",
+      "mdx": "678489cfe92f721f04b270dd38c20d21420b62de127cb03bb1d00f280ee8ef08",
+      "manifest": "673e95acc37caa957924a9fe503d09e490f8f276c7060e38aba7713a48c86294",
+      "snapshotSha": "422b5f1b76d7ad004ad3f1ea47a170aa3bdfc24b444650d4dad643206e82fb80",
+      "report": "0ca0935f728c22d94373a49b2a626e4222e8eff886d55a562ad713dcaead7b53",
+      "lines": 4
+    },
+    {
+      "id": "RL-082",
+      "state": "done",
+      "title": "Предания Королевств. Тайные убежища, часть 2",
+      "originalTitle": "Safeholds (Part Two)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-06-28",
+      "date": "2026-12-27T02:37:32+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060628a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060628a",
+          "dnd/rl/20060628a",
+          "Realmslore: Safeholds (Part Two)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "854be439aa2f58896fe69f5d8d61d5a0a3af83f85ec0828437cb7e2940521ca1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 94,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "Realmslore Safeholds (Part Two) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060628a",
+      "mdx": "18dc0e225d8f1f3c28a54875deb0dd6391143a9177e0a8e8a748db7b2fda28c2",
+      "manifest": "2d3d83f7361599dd735f617e462b878aae3a2235cc8801da6de3dd0b3a50b3a3",
+      "snapshotSha": "a80bc0f72f347c93e99c33ee72b0d86652e4980106f2afa2038dfb7db4307633",
+      "report": "39885750fcc0919fac81cc7c799216b730b6939ba6fccca0f3e191587ab3a162",
+      "lines": 3
+    },
+    {
+      "id": "RL-083",
+      "state": "done",
+      "title": "Предания Королевств. Тайные убежища, часть 3",
+      "originalTitle": "Safeholds (Part Three)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-12",
+      "date": "2026-12-27T02:40:59+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060712a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060712a",
+          "dnd/rl/20060712a",
+          "Realmslore: Safeholds (Part Three)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ea6476847dd6ce6926995444b00348e8bcfa9107170f1f69e1b4faf726259fb5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/dndacc/178620000",
+        "http://archive.wizards.com/default.asp?x=products/dndacc/885987200"
+      ],
+      "count": 2,
+      "files": {},
+      "terms": 93,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "создание-тайного-убежища",
+        "разрушение-тайных-убежищ",
+        "об-авторе"
+      ],
+      "references": 92,
+      "incoming": [],
+      "sourceHeading": "Realmslore Safeholds (Part Three) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060712a",
+      "mdx": "20368887551331b6d4661223e04f1ef146f82bb00b270843ef3c0c6d769448be",
+      "manifest": "eb3ae67561fe9cb30b690166a04b976bd5f89e3202cbe6678f97f9e5e510da7b",
+      "snapshotSha": "fd9d8141f18d931629010c17d534835a1f9dca8ee9153e21ff0e9f6408416939",
+      "report": "b9dba278aebfe359afcc2578946d6ebcd68ecd362bf23c2c51cb0e43bace4dcd",
+      "lines": 4
+    },
+    {
+      "id": "RL-084",
+      "state": "done",
+      "title": "Предания Королевств. Семберхолм, часть 1",
+      "originalTitle": "Semberholme (Part 1)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-07-27",
+      "date": "2026-12-27T02:45:51+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+          "dnd/rl/20060727a",
+          "Realmslore: Semberholme (Part 1)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0e626f99228d6e64e844529471ac9f003e2dd037bafd21d45b6abf0c6f3d0880",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда-и-тайна",
+        "об-авторе"
+      ],
+      "references": 92,
+      "incoming": [
+        "src/content/posts\\translations\\flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx"
+      ],
+      "sourceHeading": "Realmslore Semberholme (Part 1) Legend and Mystery By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060727a",
+      "mdx": "ee71463d3e00317a68958f662324575b4809e08b10ca6799a7a2f84cbc41d2a9",
+      "manifest": "3180ccd0bd5ec38c6bcf85d6329be558751d31eaaa28bf06307b059caedd9cff",
+      "snapshotSha": "12154a984f53d549da41736eb867c63a5e1a8c43a46d41bf899f913201ba697e",
+      "report": "e74a328d27ca904decd51b643248ff0046f585923b484cbcb6901f142c0e97cd",
+      "lines": 2
+    },
+    {
+      "id": "RL-085",
+      "state": "done",
+      "title": "Предания Королевств. Семберхолм, часть 2",
+      "originalTitle": "Semberholme (Part 2)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-09",
+      "date": "2026-12-27T02:49:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060809a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060809a",
+          "dnd/rl/20060809a",
+          "Realmslore: Semberholme (Part 2)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8a9e699ff44e9166214138ff3e4f3dce5b990f9531c20460a5f624d9c274c027",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 126,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "легенда-и-тайна",
+        "об-авторе"
+      ],
+      "references": 126,
+      "incoming": [],
+      "sourceHeading": "Realmslore Semberholme (Part 2) Legend and Mystery By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060809a",
+      "mdx": "d29de418d8e9f33db48b459500b66182ae87d26cf47bc82b4ffc1808d7ba4dde",
+      "manifest": "e343d160cd7f60be81d116b945ff79ab864e2e3556b929ba523128dd21ce1edb",
+      "snapshotSha": "983fa824ae19a0e64478a09da16a91f1ecfb9f8a2f2950e51ef9ad9ca31a9a36",
+      "report": "2a7932a95529d9d954d1d8950be04ebfbd9b8eec74f21088ec4a8aeeb47c14ab",
+      "lines": 3
+    },
+    {
+      "id": "RL-086",
+      "state": "done",
+      "title": "Предания Королевств. Государственные визиты в Кормир, часть 1",
+      "originalTitle": "State Visits to Cormyr (Part 1)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-08-23",
+      "date": "2026-12-27T02:54:46+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060823a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060823a",
+          "dnd/rl/20060823a",
+          "Realmslore: State Visits to Cormyr (Part 1)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d79e35ccb90a51121562e5ffe56d879cdd882a6a819bf8c30d73ed70575057e6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 139,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "1-предварительные-приготовления",
+        "королевские-кухни",
+        "лорд-верховный-маршал-или-исполняющий-обязанности-лорда-протектора-королевства",
+        "придворный-волшебник",
+        "придворные-герольды",
+        "распорядитель-увеселений",
+        "младшие-секретари-протокола",
+        "кастелянша-и-секретари-лестниц",
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "об-авторе"
+      ],
+      "references": 139,
+      "incoming": [],
+      "sourceHeading": "Realmslore State Visits to Cormyr (Part 1) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060823a",
+      "mdx": "2785c1075ec64d46ed38264a68a6d2ec248371b08a665a3109473028e4e35acd",
+      "manifest": "86925b6d812a9ca0239c21e5f195184dd7c36f767192614332a66b530c86879d",
+      "snapshotSha": "42c0c8f2a708e939ad983ffb5d272eb0659b3eedc805265d98049a7e82db0778",
+      "report": "5997eab8a578a8e0c4dfc7d5517c6e43708b996904e90e0ec43182a72964fc7d",
+      "lines": 7
+    },
+    {
+      "id": "RL-087",
+      "state": "done",
+      "title": "Предания Королевств. Государственные визиты в Кормир, часть 2",
+      "originalTitle": "State Visits to Cormyr (Part 2)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-09-06",
+      "date": "2026-12-27T02:56:58+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060906a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060906a",
+          "dnd/rl/20060906a",
+          "Realmslore: State Visits to Cormyr (Part 2)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fb0d613d9e5f37da4fbab51d1765ce5aa609382e33c5c845c8511eb8171a44c2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 133,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "2-объявление-о-визите",
+        "3-прибытие",
+        "4-представление-ко-двору",
+        "5-государственный-пир",
+        "6-протокольное-совещание",
+        "7-королевская-аудиенция",
+        "8-приём",
+        "примечания",
+        "1",
+        "2",
+        "об-авторе"
+      ],
+      "references": 133,
+      "incoming": [],
+      "sourceHeading": "Realmslore State Visits to Cormyr (Part 2) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060906a",
+      "mdx": "9bc5aad69da7bddb6b2002a2e60bbd3055a3c88052e53899a5b7d06deb1b1b4a",
+      "manifest": "f8a68bd5ef4c45de81af4c6f0b137285d01f414d58e78c39a0c805cdafdd995e",
+      "snapshotSha": "fe257e6b9a230f5e7430d62e5dfab613ede34aca9520165d1b035a24228f120d",
+      "report": "231cb9ceb5bee6f20c4848017494d70014fd6876dc784e536c40853eec723c94",
+      "lines": 7
+    },
+    {
+      "id": "RL-088",
+      "state": "done",
+      "title": "Предания Королевств. «Подмигивающий глаз», часть 1",
+      "originalTitle": "The Winking Eye (Part 1)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-09-20",
+      "date": "2026-12-27T03:00:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060920a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20060920a",
+          "dnd/rl/20060920a",
+          "Realmslore: The Winking Eye (Part 1)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d04669d3c8c00e0b3a63d1564552a3e9926abc6a021fb802891eafd1d1bd7ebf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 108,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 107,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Winking Eye (Part 1) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20060920a",
+      "mdx": "76864f944bc0719547510d3168b24080b6b441457d368cc015e3ae76e4c970a4",
+      "manifest": "088464d30d6510e64c3933dcec94f95a44a251ac3fb9075dc5f4a22447ef62ff",
+      "snapshotSha": "3d9968cf9158ea80dd8acde9a01bea8ec788e06b1380b3caf760ea31e76ee73e",
+      "report": "790d678234a0a878b87c2708e3792372e48fd861b0c3d668f40bc08ad48066cf",
+      "lines": 8
+    },
+    {
+      "id": "RL-089",
+      "state": "done",
+      "title": "Предания Королевств. «Подмигивающий глаз», часть 2",
+      "originalTitle": "The Winking Eye (Part 2)",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-10-04",
+      "date": "2026-12-27T03:03:57+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/200601004a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/200601004a",
+          "dnd/rl/200601004a",
+          "Realmslore: The Winking Eye (Part 2)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fc39a20a6eee44a909cd48c8dba70395103cb749c77468d1674a73d1d54e3d6f",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 160,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "примечания",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "об-авторе"
+      ],
+      "references": 159,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Winking Eye (Part 2) By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/200601004a",
+      "mdx": "6574427e0e5e00b4a2ead8347d056e13de272cd36b2878315954112349ededdf",
+      "manifest": "51fa588f43444bafd1b752520569e390916e24601a9caf600e3ff77e016f7aed",
+      "snapshotSha": "a28b3c3a5d8d6aaaa639ce07f9c140dec32aaccc99d8251475e6d3e7be5b82b4",
+      "report": "718c16c2b9429bb33145646cee0388846e1144e9b9ad36cf0e1475e52b55173e",
+      "lines": 6
+    },
+    {
+      "id": "RL-090",
+      "state": "done",
+      "title": "Предания Королевств. Как дварфы говорят на Общем",
+      "originalTitle": "Daily Dwarf Common",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-10-18",
+      "date": "2026-12-27T03:09:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061018a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20061018a",
+          "dnd/rl/20061018a",
+          "Realmslore: Daily Dwarf Common"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4fbe942fc0da4383c77822d239e07fa4e084608995ec8c147466f01166c446dc",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 81,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 80,
+      "incoming": [],
+      "sourceHeading": "Realmslore Daily Dwarf Common By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20061018a",
+      "mdx": "840107df48931ab835dab1380330965a26cf987729dbadfce7bfb88d5e036301",
+      "manifest": "d06eb7da98b8599908d99d975cb3a039e555d73a25712325ad5b0abca74477ef",
+      "snapshotSha": "70c638e50f1b018b0485ee166aba0f8e54ca7e4c75413dad0234c9a5e7def410",
+      "report": "832f87936af5f2a0527bd23b2aaa4dc18b47a2318ea5c6781e4f3d98cc513718",
+      "lines": 4
+    },
+    {
+      "id": "RL-091",
+      "state": "done",
+      "title": "Предания Королевств. Дети Азуна",
+      "originalTitle": "Azoun’s Offspring",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-01",
+      "date": "2026-12-27T03:13:12+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061101a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20061101a",
+          "dnd/rl/20061101a",
+          "Realmslore: Azoun's Offspring"
+        ]
+      ],
+      "local": 1,
+      "checksum": "5acac8ae98bbae3f92374993852666063252d6a51050fa72aabf7b42d1d5259e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 150,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 149,
+      "incoming": [],
+      "sourceHeading": "Realmslore Azoun's Offspring By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20061101a",
+      "mdx": "d6c676e513fca5454f256cb4ae7323d5fb04770b009ce37c7aaf249c837f4ed0",
+      "manifest": "ad2b0a9f16b489af26182347c58942cd4c7467d04da2c8ae792ff0a4eaeea377",
+      "snapshotSha": "949d3d1b451040fd3b71946876f022232810ffde61b67ca112345aa5564927f9",
+      "report": "d447ce3d6680a2b329413f32cf5df2fc72ca6537944847ddbe9c5dcac0ba54d9",
+      "lines": 7
+    },
+    {
+      "id": "RL-092",
+      "state": "done",
+      "title": "Предания Королевств. Алые Лицедеи",
+      "originalTitle": "The Scarlet Mummers",
+      "author": "Ed Greenwood",
+      "listedDate": "2006-11-15",
+      "date": "2026-12-27T03:16:54+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061115a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rl/20061115a",
+          "dnd/rl/20061115a",
+          "Realmslore: The Scarlet Mummers"
+        ]
+      ],
+      "local": 1,
+      "checksum": "831a9052386ee76cd5c7ee3e47d48a4acda310206527ddc46b52f3aca16831c5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 90,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 89,
+      "incoming": [],
+      "sourceHeading": "Realmslore The Scarlet Mummers By Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rl/20061115a",
+      "mdx": "95e4094d761b93b38cc3912a43bed2eea26dc6adcf5a7d99313400bc479a32b3",
+      "manifest": "ea96ea05eb9b0a81120831a87753a584dc3973ef5c399c808d0472a075bc0d61",
+      "snapshotSha": "ed1b3e2beadfdcc572a5874bef73d59daf86e583841f8ff9acdf6ed74621862b",
+      "report": "715ad98eccd53405edaf69db91cdfa907722a01ca489be2ad1ca31cc7d65ae78",
+      "lines": 5
+    }
+  ],
+  "pairs": 9682,
+  "uniqueImages": 8,
+  "cycles": [
+    [
+      "RL-001",
+      "RL-002"
+    ],
+    [
+      "RL-003",
+      "RL-004",
+      "RL-005",
+      "RL-006"
+    ],
+    [
+      "RL-007",
+      "RL-008",
+      "RL-009",
+      "RL-010"
+    ],
+    [
+      "RL-011",
+      "RL-012",
+      "RL-013",
+      "RL-014"
+    ],
+    [
+      "RL-015",
+      "RL-016",
+      "RL-017",
+      "RL-018"
+    ],
+    [
+      "RL-019",
+      "RL-020",
+      "RL-021",
+      "RL-022"
+    ],
+    [
+      "RL-023",
+      "RL-024",
+      "RL-025"
+    ],
+    [
+      "RL-026",
+      "RL-027",
+      "RL-028",
+      "RL-029"
+    ],
+    [
+      "RL-030",
+      "RL-031",
+      "RL-032",
+      "RL-033",
+      "RL-034",
+      "RL-035",
+      "RL-036",
+      "RL-037"
+    ],
+    [
+      "RL-038",
+      "RL-039"
+    ],
+    [
+      "RL-040",
+      "RL-041",
+      "RL-042"
+    ],
+    [
+      "RL-043",
+      "RL-044",
+      "RL-045",
+      "RL-046",
+      "RL-047",
+      "RL-048",
+      "RL-049",
+      "RL-050"
+    ],
+    [
+      "RL-051",
+      "RL-052"
+    ],
+    [
+      "RL-053",
+      "RL-054"
+    ],
+    [
+      "RL-055",
+      "RL-056"
+    ],
+    [
+      "RL-057",
+      "RL-058"
+    ],
+    [
+      "RL-059",
+      "RL-060"
+    ],
+    [
+      "RL-061",
+      "RL-062",
+      "RL-063",
+      "RL-064",
+      "RL-065",
+      "RL-066",
+      "RL-067",
+      "RL-068",
+      "RL-069"
+    ],
+    [
+      "RL-070",
+      "RL-071",
+      "RL-072",
+      "RL-073"
+    ],
+    [
+      "RL-075",
+      "RL-076"
+    ],
+    [
+      "RL-077",
+      "RL-078"
+    ],
+    [
+      "RL-079",
+      "RL-080"
+    ],
+    [
+      "RL-081",
+      "RL-082",
+      "RL-083"
+    ],
+    [
+      "RL-084",
+      "RL-085"
+    ],
+    [
+      "RL-086",
+      "RL-087"
+    ],
+    [
+      "RL-088",
+      "RL-089"
+    ]
+  ],
+  "images": {
+    "b539b21d7e81e2e8b8077fbc2afb5d346c9d6ee3ec6644d441e6671d9f16487d": [
+      [
+        "RL-001",
+        "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg"
+      ],
+      [
+        "RL-002",
+        "public/images/realmslore-the-rise-and-fall-of-the-window-tax-part-1-1.jpg"
+      ]
+    ],
+    "6d6c1e4229c99925951e18fba56d27c001d68b68a395bfdb1537a9f764552aa0": [
+      [
+        "RL-003",
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg"
+      ],
+      [
+        "RL-004",
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg"
+      ],
+      [
+        "RL-005",
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg"
+      ],
+      [
+        "RL-006",
+        "public/images/realmslore-the-matchmaker-of-sembia-part-1-1.jpg"
+      ]
+    ],
+    "43023f09793f31d79e56fad31c5641d3a80305eb94deeb2b44d067d14c1c987a": [
+      [
+        "RL-007",
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg"
+      ],
+      [
+        "RL-008",
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg"
+      ],
+      [
+        "RL-009",
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg"
+      ],
+      [
+        "RL-010",
+        "public/images/realmslore-broadcryers-of-waterdeep-part-1-1.jpg"
+      ]
+    ],
+    "3d9afba61dbfdff7f1dbe7288448a66fce0dcaccb16d0a61780e34b16686084a": [
+      [
+        "RL-011",
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg"
+      ],
+      [
+        "RL-012",
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg"
+      ],
+      [
+        "RL-013",
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg"
+      ],
+      [
+        "RL-014",
+        "public/images/realmslore-small-presses-of-waterdeep-part-1-1.jpg"
+      ]
+    ],
+    "6829ad34db45d67349f2d8397cd3b6eac665b9752f260a4a32b24659a1ce670e": [
+      [
+        "RL-015",
+        "public/images/realmslore-dawntree-part-1-1.jpg"
+      ],
+      [
+        "RL-016",
+        "public/images/realmslore-dawntree-part-1-1.jpg"
+      ],
+      [
+        "RL-017",
+        "public/images/realmslore-dawntree-part-1-1.jpg"
+      ],
+      [
+        "RL-018",
+        "public/images/realmslore-dawntree-part-1-1.jpg"
+      ]
+    ],
+    "e8aacdb6de839da552c2864ff1274adeadd88bb8e1aae2cb10cf0c6b3dc58dac": [
+      [
+        "RL-019",
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg"
+      ],
+      [
+        "RL-020",
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg"
+      ],
+      [
+        "RL-021",
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg"
+      ],
+      [
+        "RL-022",
+        "public/images/realmslore-alustriels-latest-consort-part-1-1.jpg"
+      ]
+    ],
+    "79a06efde2dd45ae8147c46ecdfa3952c16750c39ad2d7cad48ac7049f16d690": [
+      [
+        "RL-023",
+        "public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg"
+      ],
+      [
+        "RL-024",
+        "public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg"
+      ],
+      [
+        "RL-025",
+        "public/images/realmslore-moon-doors-of-silverymoon-part-1-1.jpg"
+      ]
+    ],
+    "b397b4d58b5ce0a4ce793414ff6f6dcc5acfaca6db677380daf4f209377c8a3c": [
+      [
+        "RL-026",
+        "public/images/realmslore-storm-silverhands-quieter-days-part-1-1.jpg"
+      ]
+    ]
+  },
+  "figures": 26,
+  "external": 6,
+  "incoming": 4,
+  "internal": 2,
+  "anchors": 65,
+  "edited": 270,
+  "editsFrom": [
+    "RL-021"
+  ]
+}

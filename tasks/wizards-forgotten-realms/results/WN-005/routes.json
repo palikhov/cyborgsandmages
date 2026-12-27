@@ -1,0 +1,39 @@
+{
+  "id": "WN-005",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020327wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Daurgothoth Creeping Doom.html",
+      "title": "Wyrms of the North: Daurgothoth, \"The Creeping Doom\"",
+      "printId": "dnd/wn/20020327a",
+      "listedId": "fr/fx20020327wn",
+      "encoding": "utf-8",
+      "sha256": "12b6c7f4c9a99bfa47bb9d2554fc1e09a353c4b2e6d374445804230e918617c0",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_234_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/a3e21a4b550f686583448bbfcca9716c4c21b8c0883d547548cc2ec0142a98bc.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101200746id_/http://archive.wizards.com/dnd/images/dragon_234_med.jpg",
+      "sha256": "a3e21a4b550f686583448bbfcca9716c4c21b8c0883d547548cc2ec0142a98bc",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

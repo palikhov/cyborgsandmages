@@ -1,0 +1,39 @@
+{
+  "id": "WN-003",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020130wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Balagos Flying Flame.html",
+      "title": "Wyrms of the North: Balagos, \"The Flying Flame\"",
+      "printId": "dnd/wn/20020130a",
+      "listedId": "fr/fx20020130wn",
+      "encoding": "utf-8",
+      "sha256": "a0d1a73b85c3525bb42b2b18fd193219157f38c278c4ea6f27aa1adb3b3cb37e",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_232_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/93667517944722fb5e9b58a200c44c4c46e151fe22ce161a64a541c4c1fd4e51.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101201306id_/http://archive.wizards.com/dnd/images/dragon_232_med.jpg",
+      "sha256": "93667517944722fb5e9b58a200c44c4c46e151fe22ce161a64a541c4c1fd4e51",
+      "width": 186,
+      "height": 236,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

@@ -1,0 +1,14 @@
+{
+  "ok": false,
+  "errors": [
+    "Author tags are allowed only in translations: Эд Гринвуд"
+  ],
+  "warnings": [],
+  "images": 2,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}
+[ELIFECYCLE] Command failed with exit code 1.

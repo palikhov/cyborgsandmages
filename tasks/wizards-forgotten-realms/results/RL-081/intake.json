@@ -1,0 +1,324 @@
+{
+  "id": "RL-081",
+  "slug": "realmslore-safeholds-part-1",
+  "hashes": {
+    "draft": "bf77822bf0dd83e4908364e8c5c630910542d287eda060258262d913be634d49",
+    "snapshot": "422b5f1b76d7ad004ad3f1ea47a170aa3bdfc24b444650d4dad643206e82fb80",
+    "glossary": "9be54895ae7883028f297adb8040e74bc3e6a90f440a9cbc21c2ec155a61e3a4"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Safeholds (Part One)",
+      "proposed": "Предания Королевств. Тайные убежища, часть 1",
+      "current": [
+        "Предания Королевств. Тайные убежища, часть 1"
+      ]
+    },
+    {
+      "name": "Safeholds (Part One)",
+      "proposed": "Тайные убежища, часть 1",
+      "current": [
+        "Тайные убежища, часть 1"
+      ]
+    },
+    {
+      "name": "Safeholds",
+      "proposed": "Тайные убежища",
+      "current": [
+        "Тайные убежища"
+      ]
+    },
+    {
+      "name": "round bed",
+      "proposed": "круглая кровать",
+      "current": [
+        "круглая кровать"
+      ]
+    },
+    {
+      "name": "overclothes",
+      "proposed": "покрывало",
+      "current": [
+        "покрывало"
+      ]
+    },
+    {
+      "name": "desk",
+      "proposed": "письменный стол",
+      "current": [
+        "письменный стол"
+      ]
+    },
+    {
+      "name": "wardrobe",
+      "proposed": "платяной шкаф",
+      "current": [
+        "платяной шкаф"
+      ]
+    },
+    {
+      "name": "knights-and-dragons board",
+      "proposed": "доска для игры в «Рыцари и драконы»",
+      "current": [
+        "доска для игры в «Рыцари и драконы»"
+      ]
+    },
+    {
+      "name": "knights-and-dragons",
+      "proposed": "«Рыцари и драконы»",
+      "current": [
+        "«Рыцари и драконы»"
+      ]
+    },
+    {
+      "name": "lounge chairs",
+      "proposed": "мягкие кресла",
+      "current": [
+        "мягкие кресла"
+      ]
+    },
+    {
+      "name": "elven-make",
+      "proposed": "эльфийская работа",
+      "current": [
+        "эльфийская работа"
+      ]
+    },
+    {
+      "name": "Queen of Cormyr",
+      "proposed": "королева Кормира",
+      "current": [
+        "королева Кормира"
+      ]
+    },
+    {
+      "name": "crofter",
+      "proposed": "крестьянин",
+      "current": [
+        "крестьянин"
+      ]
+    },
+    {
+      "name": "dung-carter",
+      "proposed": "возчик навоза",
+      "current": [
+        "возчик навоза"
+      ]
+    },
+    {
+      "name": "Royal Magician",
+      "proposed": "Королевский маг",
+      "current": [
+        "Королевский маг"
+      ]
+    },
+    {
+      "name": "bedchamber",
+      "proposed": "опочивальня",
+      "current": [
+        "опочивальня"
+      ]
+    },
+    {
+      "name": "Palace servant",
+      "proposed": "дворцовый слуга",
+      "current": [
+        "дворцовый слуга"
+      ]
+    },
+    {
+      "name": "every lass and jack of Cormyr",
+      "proposed": "все девушки и парни Кормира",
+      "current": [
+        "все девушки и парни Кормира"
+      ]
+    },
+    {
+      "name": "overconfident",
+      "proposed": "самоуверенный",
+      "current": [
+        "самоуверенный"
+      ]
+    },
+    {
+      "name": "lucky",
+      "proposed": "удачливый",
+      "current": [
+        "Счастливчик",
+        "удачливый"
+      ]
+    },
+    {
+      "name": "hidden room",
+      "proposed": "потайная комната",
+      "current": [
+        "потайная комната"
+      ]
+    },
+    {
+      "name": "guardian constructs",
+      "proposed": "конструкты-стражи",
+      "current": [
+        "конструкты-стражи"
+      ]
+    },
+    {
+      "name": "love",
+      "proposed": "«любимый»",
+      "current": [
+        "«любимый»"
+      ]
+    },
+    {
+      "name": "safehold",
+      "proposed": "тайное убежище",
+      "current": [
+        "тайное убежище"
+      ]
+    },
+    {
+      "name": "refuge",
+      "proposed": "укрытие",
+      "current": [
+        "убежище",
+        "укрытие"
+      ]
+    },
+    {
+      "name": "magical hiding-hole",
+      "proposed": "волшебный тайник",
+      "current": [
+        "волшебный тайник"
+      ]
+    },
+    {
+      "name": "the Safehold",
+      "proposed": "Тайное Убежище",
+      "current": [
+        "Тайное Убежище"
+      ]
+    },
+    {
+      "name": "the Standing Stone",
+      "proposed": "Стоячий Камень",
+      "current": [
+        "Стоячий Камень"
+      ]
+    },
+    {
+      "name": "Emperor-Wizard of all Cormyr",
+      "proposed": "император-волшебник всего Кормира",
+      "current": [
+        "император-волшебник всего Кормира"
+      ]
+    },
+    {
+      "name": "Emperor-Wizard",
+      "proposed": "император-волшебник",
+      "current": [
+        "император-волшебник"
+      ]
+    },
+    {
+      "name": "Tana",
+      "proposed": "Тана",
+      "current": [
+        "Тана"
+      ]
+    },
+    {
+      "name": "Luse",
+      "proposed": "Лус",
+      "current": [
+        "Лус"
+      ]
+    },
+    {
+      "name": "sword hand",
+      "proposed": "рука, которой держат меч",
+      "current": [
+        "рука, которой держат меч"
+      ]
+    },
+    {
+      "name": "Azoun of Cormyr",
+      "proposed": "Азун Кормирский",
+      "current": [
+        "Азун Кормирский"
+      ]
+    },
+    {
+      "name": "planar fabric",
+      "proposed": "ткань планов",
+      "current": [
+        "ткань планов"
+      ]
+    },
+    {
+      "name": "dimension-spanning magics",
+      "proposed": "магия, связывающая разные измерения",
+      "current": [
+        "магия, связывающая разные измерения"
+      ]
+    },
+    {
+      "name": "slip through the cracks",
+      "proposed": "«просочиться сквозь щели»",
+      "current": [
+        "«просочиться сквозь щели»"
+      ]
+    },
+    {
+      "name": "the fall of Myth Drannor",
+      "proposed": "падение Миф Драннора",
+      "current": [
+        "падение Миф Драннора"
+      ]
+    },
+    {
+      "name": "Year of Doom",
+      "proposed": "Год Гибели",
+      "current": [
+        "Год Гибели"
+      ]
+    },
+    {
+      "name": "Army of Darkness",
+      "proposed": "Армия Тьмы",
+      "current": [
+        "Армия Тьмы"
+      ]
+    },
+    {
+      "name": "elf holds",
+      "proposed": "«эльфийские убежища»",
+      "current": [
+        "«эльфийские убежища»"
+      ]
+    },
+    {
+      "name": "subterranean chamber networks",
+      "proposed": "сети подземных помещений",
+      "current": [
+        "сети подземных помещений"
+      ]
+    },
+    {
+      "name": "\"landlocked\" caches",
+      "proposed": "«отрезанные» тайники",
+      "current": [
+        "«отрезанные» тайники"
+      ]
+    },
+    {
+      "name": "Cormyrean royals",
+      "proposed": "королевская чета Кормира",
+      "current": [
+        "королевская чета Кормира"
+      ]
+    }
+  ]
+}

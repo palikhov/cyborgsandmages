@@ -1,0 +1,63 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Azoun's Offspring.html",
+      "title": "Realmslore: Azoun's Offspring",
+      "printId": "dnd/rl/20061101a",
+      "sha256": "a664fe29916e7b9060140ad5901f79fa7f9f6b13b41927efd29044c3cd94e683",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Azoun's Offspring By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20061101a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20061101a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20061101a&pf=true",
+      "date": "2006-11-01",
+      "by": "Ed Greenwood",
+      "first": "As silently as idle ghosts, the King and Queen of Cormyr stole past the faintly-overheard dwarf",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061101a\">Azoun’s Offspring</a> (2006-11-01)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061101a\">Azoun’s Offspring</a> (2006-11-01)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-091",
+      "characterNames": {},
+      "title": "Realmslore: Azoun's Offspring",
+      "x": "dnd/rl/20061101a",
+      "date": "2006-11-01",
+      "heading": "Azoun's Offspring By Ed Greenwood",
+      "start": "As silently as idle ghosts, the King and Queen of Cormyr stole pa",
+      "beforeBio": "Will Azoun and Filfaeril ever get out of the tavern? Perusing our next column is the only way you'll find out."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20061101a",
+    "realmslore-azouns-offspring",
+    "Realmslore: Azoun's Offspring",
+    "Azoun’s Offspring",
+    "Realmslore Azoun's Offspring By Ed Greenwood",
+    "As silently as idle ghosts, the King and Queen of Cormyr stole past th",
+    "ut of the tavern? Perusing our next column is the only way you'll find out.",
+    "Предания Королевств. Дети Азуна"
+  ],
+  "hits": [],
+  "snapshot": "949d3d1b451040fd3b71946876f022232810ffde61b67ca112345aa5564927f9",
+  "draft": "7f3d13335b2c16552ddc65d2dcfb90124aab197a801c0fbfc338982798606745",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "b": 5,
+    "p": 24,
+    "i": 6,
+    "ul": 1,
+    "li": 4,
+    "img": 2
+  },
+  "articleBlocks": 28
+}

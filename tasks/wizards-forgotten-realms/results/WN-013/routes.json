@@ -1,0 +1,39 @@
+{
+  "id": "WN-013",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030226wn",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/WN/Klauth Old Snarl.html",
+      "title": "Wyrms of the North: Klauth, \"Old Snarl\"",
+      "printId": "dnd/wn/20030226a",
+      "listedId": "fr/fx20030226wn",
+      "encoding": "utf-8",
+      "sha256": "33ffba2f47ca1f52636d589e909079f3e48f0d4c64c526bf2c613719aa9b8154",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101185416id_/http://archive.wizards.com/dnd/images/3E_Dragon_Wall_sm.jpg",
+      "sha256": "3fa4154b4df8beffcf68a0a44565583e1e0985e1b2e37ade98389960a97a3413",
+      "width": 88,
+      "height": 76,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/dragon_244_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/4796674ad2b39fd64173f15ef18a7050837cc538c78d0f6fe3160ecf927055bc.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101195740id_/http://archive.wizards.com/dnd/images/dragon_244_med.jpg",
+      "sha256": "4796674ad2b39fd64173f15ef18a7050837cc538c78d0f6fe3160ecf927055bc",
+      "width": 186,
+      "height": 233,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

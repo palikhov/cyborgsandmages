@@ -1,0 +1,61 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Turnst_1.jpg",
+      "file": "originals/wizards-forgotten-realms/MC/Mintiper's Chapbook-Part 1.jpg",
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/Turnst_1.jpg",
+      "sha256": "1b4803c4b86437159aace4b595ed1881311a44210152e3c606d42d1ff8486353",
+      "width": 487,
+      "height": 326,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "width": 87,
+      "height": 74
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Turnst_1.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\originals\\wizards-forgotten-realms\\MC\\Mintiper's Chapbook-Part 1.jpg",
+      "width": 487,
+      "height": 326
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "path": "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg",
+      "url": "/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 74
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/Turnst_1.jpg",
+      "path": "public/images/mintipers-chapbook-part-1-moonlights-triumph-2.jpg",
+      "url": "/images/mintipers-chapbook-part-1-moonlights-triumph-2.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 487,
+      "height": 326
+    }
+  ]
+}

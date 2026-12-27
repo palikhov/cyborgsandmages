@@ -1,0 +1,627 @@
+{
+  "id": "WN-029",
+  "slug": "wyrms-of-the-north-zundaerazylym",
+  "hashes": {
+    "draft": "608c5400664a6ea15b83136e8b5f75cf966261fb734bf05dc2d35f4f45dea3ad",
+    "snapshot": "e8020b64b3ce42d98a30b32c16d8fb4c9a89f82bef266923ece936dc010e9ca3",
+    "glossary": "295d1145d81bc902f03efb3fae9ccf711c3c0e94e3d79e5fd08efad87b5ba0e6"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Zundaerazylym, the \"Laughing Wyrm\"",
+      "proposed": "Змии Севера. Зундаэразилим, Смеющаяся Драконица",
+      "current": [
+        "Змии Севера. Зундаэразилим, Смеющаяся Драконица"
+      ]
+    },
+    {
+      "name": "Zundaerazylym, the “Laughing Wyrm”",
+      "proposed": "Зундаэразилим, Смеющаяся Драконица",
+      "current": [
+        "Зундаэразилим, Смеющаяся Драконица"
+      ]
+    },
+    {
+      "name": "Zundaerazylym",
+      "proposed": "Зундаэразилим",
+      "current": [
+        "Зундаэразилим"
+      ]
+    },
+    {
+      "name": "the Laughing Wyrm",
+      "proposed": "Смеющаяся Драконица",
+      "current": [
+        "Смеющаяся Драконица"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #259",
+      "proposed": "журнал Dragon № 259",
+      "current": [
+        "журнал Dragon № 259"
+      ]
+    },
+    {
+      "name": "Wyrm of the North",
+      "proposed": "Змий Севера",
+      "current": [
+        "Змий Севера"
+      ]
+    },
+    {
+      "name": "ancient steel dragon",
+      "proposed": "древняя стальная драконица",
+      "current": [
+        "древняя стальная драконица"
+      ]
+    },
+    {
+      "name": "Aerlendan \"Shadowtalons\" Mardilaer",
+      "proposed": "Аэрлендан «Теневые Когти» Мардилаэр",
+      "current": [
+        "Аэрлендан «Теневые Когти» Мардилаэр"
+      ]
+    },
+    {
+      "name": "Aerlendan",
+      "proposed": "Аэрлендан",
+      "current": [
+        "Аэрлендан"
+      ]
+    },
+    {
+      "name": "Shadowtalons",
+      "proposed": "Теневые Когти",
+      "current": [
+        "Теневые Когти"
+      ]
+    },
+    {
+      "name": "Mardilaer",
+      "proposed": "Мардилаэр",
+      "current": [
+        "Мардилаэр"
+      ]
+    },
+    {
+      "name": "Amundra Nelaerdra",
+      "proposed": "Амундра Нелаэрдра",
+      "current": [
+        "Амундра Нелаэрдра"
+      ]
+    },
+    {
+      "name": "Amundra",
+      "proposed": "Амундра",
+      "current": [
+        "Амундра"
+      ]
+    },
+    {
+      "name": "Nelaerdra",
+      "proposed": "Нелаэрдра",
+      "current": [
+        "Нелаэрдра"
+      ]
+    },
+    {
+      "name": "laundress",
+      "proposed": "прачка",
+      "current": [
+        "прачка"
+      ]
+    },
+    {
+      "name": "Moonstone Mask",
+      "proposed": "«Маска Лунного Камня»",
+      "current": [
+        "«Маска Лунного Камня»"
+      ]
+    },
+    {
+      "name": "City of Skilled Hands",
+      "proposed": "Город Мастеров",
+      "current": [
+        "Город Мастеров"
+      ]
+    },
+    {
+      "name": "the Mask",
+      "proposed": "«Маска»",
+      "current": [
+        "«Маска»"
+      ]
+    },
+    {
+      "name": "Ophala Cheldarstorn",
+      "proposed": "Офала Челдарсторн",
+      "current": [
+        "Офала Челдарсторн"
+      ]
+    },
+    {
+      "name": "Ophala",
+      "proposed": "Офала",
+      "current": [
+        "Офала"
+      ]
+    },
+    {
+      "name": "Cheldarstorn",
+      "proposed": "Челдарсторн",
+      "current": [
+        "Челдарсторн"
+      ]
+    },
+    {
+      "name": "Amundia Nelaerdra",
+      "proposed": "Амундра Нелаэрдра",
+      "current": [
+        "Амундра Нелаэрдра"
+      ]
+    },
+    {
+      "name": "Nelaerdia",
+      "proposed": "Нелаэрдра",
+      "current": [
+        "Нелаэрдра"
+      ]
+    },
+    {
+      "name": "Bright Weaves Laundry",
+      "proposed": "прачечная «Яркие ткани»",
+      "current": [
+        "прачечная «Яркие ткани»"
+      ]
+    },
+    {
+      "name": "Laughing Laundress of Neverwinter",
+      "proposed": "Смеющаяся Прачка Невервинтера",
+      "current": [
+        "Смеющаяся Прачка Невервинтера"
+      ]
+    },
+    {
+      "name": "the Laughing Laundress",
+      "proposed": "Смеющаяся Прачка",
+      "current": [
+        "Смеющаяся Прачка"
+      ]
+    },
+    {
+      "name": "Luskanites",
+      "proposed": "лусканцы",
+      "current": [
+        "лусканцы"
+      ]
+    },
+    {
+      "name": "Longbite",
+      "proposed": "Долгосыт",
+      "current": [
+        "Долгосыт",
+        "долгосыт"
+      ]
+    },
+    {
+      "name": "arantym",
+      "proposed": "арантим",
+      "current": [
+        "арантим"
+      ]
+    },
+    {
+      "name": "ripplebark",
+      "proposed": "рябая кора",
+      "current": [
+        "рябая кора"
+      ]
+    },
+    {
+      "name": "longbite",
+      "proposed": "долгосыт",
+      "current": [
+        "Долгосыт",
+        "долгосыт"
+      ]
+    },
+    {
+      "name": "routhduin",
+      "proposed": "роутдуин",
+      "current": [
+        "роутдуин"
+      ]
+    },
+    {
+      "name": "elixir of vitality",
+      "proposed": "эликсир жизненной силы",
+      "current": [
+        "эликсир жизненной силы"
+      ]
+    },
+    {
+      "name": "Soft Claw",
+      "proposed": "Мягкий Коготь",
+      "current": [
+        "Мягкий Коготь"
+      ]
+    },
+    {
+      "name": "Softscale Soak",
+      "proposed": "ванна «Мягкая чешуя»",
+      "current": [
+        "ванна «Мягкая чешуя»"
+      ]
+    },
+    {
+      "name": "Neverwinter Woods",
+      "proposed": "Невервинтерский лес",
+      "current": [
+        "Невервинтерский лес"
+      ]
+    },
+    {
+      "name": "the Soft Claws",
+      "proposed": "Мягкие Когти",
+      "current": [
+        "Мягкие Когти"
+      ]
+    },
+    {
+      "name": "Soak",
+      "proposed": "ванна",
+      "current": [
+        "ванна"
+      ]
+    },
+    {
+      "name": "The Dreaming Wyrm",
+      "proposed": "Мечтающая Драконица",
+      "current": [
+        "Мечтающая Драконица"
+      ]
+    },
+    {
+      "name": "the Never Wyrm",
+      "proposed": "Неверская Драконица",
+      "current": [
+        "Неверская Драконица"
+      ]
+    },
+    {
+      "name": "Protecting Civilization",
+      "proposed": "На защите цивилизации",
+      "current": [
+        "На защите цивилизации"
+      ]
+    },
+    {
+      "name": "The Soft Claws",
+      "proposed": "Мягкие Когти",
+      "current": [
+        "Мягкие Когти"
+      ]
+    },
+    {
+      "name": "nevertokens",
+      "proposed": "неверские жетоны",
+      "current": [
+        "неверские жетоны",
+        "Неверские жетоны"
+      ]
+    },
+    {
+      "name": "Year of the Watching Cold",
+      "proposed": "Год Бдительного Холода",
+      "current": [
+        "Год Бдительного Холода"
+      ]
+    },
+    {
+      "name": "Ensible Mritavvalan",
+      "proposed": "Энсибл Мритаввалан",
+      "current": [
+        "Энсибл Мритаввалан"
+      ]
+    },
+    {
+      "name": "Ensible",
+      "proposed": "Энсибл",
+      "current": [
+        "Энсибл"
+      ]
+    },
+    {
+      "name": "Mritavvalan",
+      "proposed": "Мритаввалан",
+      "current": [
+        "Мритаввалан"
+      ]
+    },
+    {
+      "name": "farhailing spells",
+      "proposed": "заклинания дальней связи",
+      "current": [
+        "заклинания дальней связи"
+      ]
+    },
+    {
+      "name": "Bruldin Oldturret",
+      "proposed": "Брулдин Старая Башня",
+      "current": [
+        "Брулдин Старая Башня"
+      ]
+    },
+    {
+      "name": "Bruldin",
+      "proposed": "Брулдин",
+      "current": [
+        "Брулдин"
+      ]
+    },
+    {
+      "name": "Oldturret",
+      "proposed": "Старая Башня",
+      "current": [
+        "Старая Башня"
+      ]
+    },
+    {
+      "name": "Tamaer Shiversword",
+      "proposed": "Тамаэр Дрожащий Меч",
+      "current": [
+        "Тамаэр Дрожащий Меч"
+      ]
+    },
+    {
+      "name": "Tamaer",
+      "proposed": "Тамаэр",
+      "current": [
+        "Тамаэр"
+      ]
+    },
+    {
+      "name": "Shiversword",
+      "proposed": "Дрожащий Меч",
+      "current": [
+        "Дрожащий Меч"
+      ]
+    },
+    {
+      "name": "Jhavaerra Erbrand",
+      "proposed": "Джаваэрра Эрбранд",
+      "current": [
+        "Джаваэрра Эрбранд"
+      ]
+    },
+    {
+      "name": "Jhavaerra",
+      "proposed": "Джаваэрра",
+      "current": [
+        "Джаваэрра"
+      ]
+    },
+    {
+      "name": "Erbrand",
+      "proposed": "Эрбранд",
+      "current": [
+        "Эрбранд"
+      ]
+    },
+    {
+      "name": "the Claws",
+      "proposed": "Когти",
+      "current": [
+        "Когти"
+      ]
+    },
+    {
+      "name": "Iorl Skyndul",
+      "proposed": "Иорл Скиндул",
+      "current": [
+        "Иорл Скиндул"
+      ]
+    },
+    {
+      "name": "Iorl",
+      "proposed": "Иорл",
+      "current": [
+        "Иорл"
+      ]
+    },
+    {
+      "name": "Skyndul",
+      "proposed": "Скиндул",
+      "current": [
+        "Скиндул"
+      ]
+    },
+    {
+      "name": "Mritavvalans",
+      "proposed": "Мритавваланы",
+      "current": [
+        "Мритавваланы"
+      ]
+    },
+    {
+      "name": "Nevertokens",
+      "proposed": "Неверские жетоны",
+      "current": [
+        "неверские жетоны",
+        "Неверские жетоны"
+      ]
+    },
+    {
+      "name": "nevertoken",
+      "proposed": "неверский жетон",
+      "current": [
+        "неверский жетон"
+      ]
+    },
+    {
+      "name": "blueshine",
+      "proposed": "голубой блеск",
+      "current": [
+        "синее сияние"
+      ]
+    },
+    {
+      "name": "glove of storing",
+      "proposed": "перчатка хранения",
+      "current": [
+        "перчатка хранения"
+      ]
+    },
+    {
+      "name": "trace nevertoken",
+      "proposed": "поиск неверского жетона",
+      "current": [
+        "поиск неверского жетона"
+      ]
+    },
+    {
+      "name": "shrink item",
+      "proposed": "уменьшение предмета",
+      "current": [
+        "уменьшение предмета"
+      ]
+    },
+    {
+      "name": "31d12+186",
+      "proposed": "31к12+186",
+      "current": [
+        "31к12+186"
+      ]
+    },
+    {
+      "name": "poisonous gas",
+      "proposed": "ядовитый газ",
+      "current": [
+        "ядовитый газ"
+      ]
+    },
+    {
+      "name": "major arcane shield",
+      "proposed": "большой щит тайной магии",
+      "current": [
+        "большой щит тайной магии"
+      ]
+    },
+    {
+      "name": "Knowledge (North -- local)",
+      "proposed": "Знание (местность — Север)",
+      "current": [
+        "Знание (местность — Север)"
+      ]
+    },
+    {
+      "name": "Profession (laundress)",
+      "proposed": "Профессия (прачка)",
+      "current": [
+        "Профессия (прачка)"
+      ]
+    },
+    {
+      "name": "Magical Artisan (Craft Wondrous Item)",
+      "proposed": "Мастер магического ремесла (Создание чудесных предметов)",
+      "current": [
+        "Мастер магического ремесла (Создание чудесных предметов)"
+      ]
+    },
+    {
+      "name": "Magical Artisan",
+      "proposed": "Мастер магического ремесла",
+      "current": [
+        "Мастер магического ремесла"
+      ]
+    },
+    {
+      "name": "acidic gas",
+      "proposed": "кислотный газ",
+      "current": [
+        "кислотный газ"
+      ]
+    },
+    {
+      "name": "inhaled",
+      "proposed": "при вдыхании",
+      "current": [
+        "при вдыхании"
+      ]
+    },
+    {
+      "name": "Horizikaul's boom",
+      "proposed": "гром Хоризикаула",
+      "current": [
+        "гром Хоризикаула"
+      ]
+    },
+    {
+      "name": "Balagarn's iron horn",
+      "proposed": "железный рог Балагарна",
+      "current": [
+        "железный рог Балагарна"
+      ]
+    },
+    {
+      "name": "Balagarn",
+      "proposed": "Балагарн",
+      "current": [
+        "Балагарн"
+      ]
+    },
+    {
+      "name": "Darsson's potion",
+      "proposed": "зелье Дарссона",
+      "current": [
+        "зелье Дарссона"
+      ]
+    },
+    {
+      "name": "Darsson",
+      "proposed": "Дарссон",
+      "current": [
+        "Дарссон"
+      ]
+    },
+    {
+      "name": "hardening",
+      "proposed": "упрочнение",
+      "current": [
+        "упрочнение"
+      ]
+    },
+    {
+      "name": "Zajimarn's ice claw prison",
+      "proposed": "темница ледяного когтя Заджимарна",
+      "current": [
+        "темница ледяного когтя Заджимарна"
+      ]
+    },
+    {
+      "name": "Zundaerazylym's Fate",
+      "proposed": "Судьба Зундаэразилим",
+      "current": [
+        "Судьба Зундаэразилим"
+      ]
+    },
+    {
+      "name": "pompitous of love",
+      "proposed": "«помпитус любви»",
+      "current": [
+        "«помпитус любви»"
+      ]
+    },
+    {
+      "name": "Tompkins",
+      "proposed": "Томпкинс",
+      "current": [
+        "Томпкинс"
+      ]
+    }
+  ]
+}

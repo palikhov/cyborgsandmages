@@ -1,0 +1,664 @@
+{
+  "items": [
+    {
+      "id": "RP-008",
+      "state": "done",
+      "title": "Личности Королевств. Телиэн Колоара, истребительница иллитидов",
+      "originalTitle": "Teliene Coloara",
+      "author": "Ramon Arjona",
+      "listedDate": "2002-06-19",
+      "date": "2026-12-27T08:52:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020619rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020619rp",
+          "dnd/rp/20020619a",
+          "Realms Personalities - Teliene Coloara, the Illithid Slayer"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ec941e9622856a27f85fa2283a760b50e9f4901762100f295e57c50b9bef5b47",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.absinthe-literary-review.com",
+        "http://www.strangehorizons.com"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-teliene-coloara-1.jpg": {
+          "sha": "cf328f57a477c3ad29d5e13c8fb744c7adcc54dd8cfc0470c53899de2d903aaf",
+          "width": 166,
+          "height": 196,
+          "alt": "Телиэн Колоара с тёмной отметиной на лице и оружием в руках"
+        }
+      },
+      "terms": 186,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 182,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 06/19/2002 Teliene Coloara, the Illithid Slayer By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20020619rp",
+      "printId": "dnd/rp/20020619a",
+      "mdxSha256": "0161d7ec0f3e870af256ffdddcf8013f28ec8f64559abea4cf8326e68fe146f0",
+      "draftSha256": "89eea93ee0c064f0b70bd4dc045ec8a36b8a87f7132db494ac9fef88a131b16e",
+      "snapshotSha256": "d313054ec823854100a397bc83e4853e1f442e4da6048458d1f05155876da091",
+      "new": 55,
+      "changedLines": 8
+    },
+    {
+      "id": "RP-009",
+      "state": "done",
+      "title": "Личности Королевств. Джаурмаэль Речной Берег, мастер порталов",
+      "originalTitle": "Jhaurmael Riversedge",
+      "author": "Jeff Quick",
+      "listedDate": "2002-07-17",
+      "date": "2026-12-27T08:55:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020717rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020717rp",
+          "dnd/rp/20020717a",
+          "Realms Personalities - Jhaurmael Riversedge, Master of Portals"
+        ]
+      ],
+      "local": 1,
+      "checksum": "aaf8a2c783ac9c128ca5aafcd30f95688ac543a3327cf7ccd8d1964e23a4bc97",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-jhaurmael-riversedge-1.jpg": {
+          "sha": "6f5cacc92171d9f0554ad2883880994a46ae78da953ac9e82574c1907a6bfc1e",
+          "width": 154,
+          "height": 191,
+          "alt": "Джаурмаэль Речной Берег в обруче с камнем и длинных серьгах, с тёмными полосами под глазами"
+        }
+      },
+      "terms": 190,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 185,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portal-master-portals.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 07/17/2002 Jhaurmael Riversedge, Master of Portals By Jeff Quick",
+      "subtitle": null,
+      "x": "fr/fx20020717rp",
+      "printId": "dnd/rp/20020717a",
+      "mdxSha256": "142047e331833062120517e7453925a76106e11bc03e5dd68456b4f6de8722db",
+      "draftSha256": "ef881dbda60b8a43f81a17d890d1c88bae98d9be3bd902b2fa03290ed8b98767",
+      "snapshotSha256": "44ce001e13742ec6236f68dadff3ac70c689b889c033adc87d0232c1bbeb0909",
+      "new": 21,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-010",
+      "state": "done",
+      "title": "Личности Королевств. Акордия Фарн, мать Эклавадры Фарн",
+      "originalTitle": "Akordia Pharn",
+      "author": "Ramon Arjona",
+      "listedDate": "2002-08-14",
+      "date": "2026-12-27T09:02:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020814rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020814rp",
+          "dnd/rp/20020814a",
+          "Realms Personalities - Akordia Pharn, Mother of Eclavdra Pharn"
+        ]
+      ],
+      "local": 1,
+      "checksum": "f9c220369f4298429261ba8a534ade2d7437c1c402a53fd0b314a06f0434ffbf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.absinthe-literary-review.com",
+        "http://www.strangehorizons.com"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-akordia-pharn-1.jpg": {
+          "sha": "a02064f86d99e5428d387815fae72b02dd83a1e6a4aad4c4313b947e684c703f",
+          "width": 154,
+          "height": 184,
+          "alt": "Акордия Фарн в капюшоне"
+        }
+      },
+      "terms": 248,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 243,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 08/14/2002 Akordia Pharn, Mother of Eclavdra Pharn By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20020814rp",
+      "printId": "dnd/rp/20020814a",
+      "mdxSha256": "c48143d77a7343be32496b55445a5ff1194d6d6fe005fe7c6ba0d6b3fb60beb8",
+      "draftSha256": "15d543e7db1da6824979e5bbe3f7d3958536c8cf8368aaff4c52f4a4f1b1ac12",
+      "snapshotSha256": "f1effb327473d55c60858bdaf23dfe7ed2e5b98acac0d8cd198dd42615859fc4",
+      "new": 46,
+      "changedLines": 11
+    },
+    {
+      "id": "RP-011",
+      "state": "done",
+      "title": "Личности Королевств. Тордек Камнелом, дуэргар-клерик Морадина",
+      "originalTitle": "Thordek Stonebreaker",
+      "author": "Ramon Arjona",
+      "listedDate": "2002-09-11",
+      "date": "2026-12-27T09:06:19+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp",
+          "dnd/rp/20020911a",
+          "Realms Personalities - Thordek Stonebreaker, Duergar Cleric of Moradin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0c69c1a687d87a6833aaeeb20d457a6b92675cfea770afdf065f161fa1e79139",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?88686",
+        "http://archive.wizards.com/catalog/product.asp?WTC11964",
+        "http://www.absinthe-literary-review.com",
+        "http://www.strangehorizons.com"
+      ],
+      "count": 4,
+      "files": {
+        "public/images/realms-personalities-thordek-stonebreaker-1.jpg": {
+          "sha": "eb4a9fc61de17a7f331afca55df9fc4970d5fde81671f4fc47f89a6e439fa023",
+          "width": 178,
+          "height": 224,
+          "alt": "Тордек Камнелом с густыми бровями и длинной бородой, с молотом у плеча"
+        }
+      },
+      "terms": 171,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 166,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 09/11/2002 Thordek Stonebreaker, Duergar Cleric of Moradin By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20020911rp",
+      "printId": "dnd/rp/20020911a",
+      "mdxSha256": "5e8b25ed33ed20d92240bb879c66dda6ab4f607f6b212ec9ad089bed5b7746db",
+      "draftSha256": "a2c83dab133b93de1d74fd10f2526cd06500162b58800d638192183638caff6a",
+      "snapshotSha256": "ecd526cc0d6cf8adc8a82a0a5219edb772efc86f75c249ae645ac4ed62a1189f",
+      "new": 25,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-012",
+      "state": "done",
+      "title": "Личности Королевств. Метраммар Аэрасуме",
+      "originalTitle": "Methrammar Aerasume",
+      "author": "Gwendolyn F.M. Kestrel",
+      "listedDate": "2002-10-09",
+      "date": "2026-12-27T09:10:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rp",
+          "dnd/rp/20021009a",
+          "Realms Personalities - Methrammar Aerasumé"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8fceed4a1e5c92d9c0a97932ad1243ed09469a72563bc1856b77487cab0d9587",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.andycollins.net"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-methrammar-aerasume-1.jpg": {
+          "sha": "a0bc5fc2f4779cccabb86432d8839c7dc4f95a9f47b406c0e565afc1724bc188",
+          "width": 182,
+          "height": 178,
+          "alt": "Метраммар Аэрасуме с колчаном стрел за плечом"
+        }
+      },
+      "terms": 268,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 262,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 10/09/2002 Methrammar Aerasumé By Gwendolyn F.M. Kestrel",
+      "subtitle": null,
+      "x": "fr/fx20021009rp",
+      "printId": "dnd/rp/20021009a",
+      "mdxSha256": "9f06278f657d397b8562ee4d4c2e618cb7c7fd75df3a7d24f96f699c45baf666",
+      "draftSha256": "5f5ea39e83c1bd1d2e405a36dd56672a006fc189df4cc9ece9ef29da13608834",
+      "snapshotSha256": "a401798c7a40aca48a06b418592a16b5308242f6744b0f27c2022eed94b3b1d7",
+      "new": 40,
+      "changedLines": 7
+    },
+    {
+      "id": "RP-013",
+      "state": "done",
+      "title": "Личности Королевств. Синдониш, монах Жёлтой Розы",
+      "originalTitle": "Sindonish",
+      "author": "Robert Wiese",
+      "listedDate": "2002-11-06",
+      "date": "2026-12-27T09:15:50+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021106rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021106rp",
+          "dnd/rp/20021106a",
+          "Realms Personalities - Sindonish, Monk of the Yellow Rose"
+        ]
+      ],
+      "local": 1,
+      "checksum": "363bbf698fd22e5717aa2f0ebee548279b432b7b77b50e8f7d89a6a77f020184",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-sindonish-1.jpg": {
+          "sha": "6182fe911d129b96d3d0b2ab1ae30c8134c34d5979fbe452b5f9bf0eb2a116be",
+          "width": 151,
+          "height": 179,
+          "alt": "Синдониш в чёрной маске, открывающей только глаза"
+        }
+      },
+      "terms": 192,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 189,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 11/06/2002 Sindonish, Monk of the Yellow Rose By Robert Wiese",
+      "subtitle": null,
+      "x": "fr/fx20021106rp",
+      "printId": "dnd/rp/20021106a",
+      "mdxSha256": "144513abfc7f7929eb16ab999bac53a60753cb85146e7c5db6cd66901e9f3bba",
+      "draftSha256": "47aa053f657016eefb8c8ba068b587b46abc7d9c5dd4aff669aaa4f626b9ee45",
+      "snapshotSha256": "bbfef6be969e573f747187717b040f6fdb1f613d602be7abc32a23a3c773d811",
+      "new": 55,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-014",
+      "state": "done",
+      "title": "Личности Королевств. Селина Вархаст, убийца-псионик",
+      "originalTitle": "Selinah Varhast",
+      "author": "Robert Wiese",
+      "listedDate": "2002-12-04",
+      "date": "2026-12-27T09:23:07+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp",
+          "dnd/rp/20021204a",
+          "Realms Personalities - Selinah Varhast, Psychic Assassin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9344b96b0d32ee4e628f3c3ac9448b536602b64622054398d86988e8af0324ec",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/dnd/main.asp?x=dnd/psi/welcome,3"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/realms-personalities-selinah-varhast-1.jpg": {
+          "sha": "732a4fd277fbab1db113c9d576c23b5488aebc2187c610ecdcef39e605e6d56a",
+          "width": 155,
+          "height": 186,
+          "alt": "Селина Вархаст с длинными чёрными волосами оглядывается через плечо"
+        }
+      },
+      "terms": 264,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "псионический-вариант",
+        "вариант-с-чародейкой",
+        "-нестандартные-правила",
+        "навыки-которых-нет-в-книге-игрока",
+        "черты-которых-нет-ни-в-книге-игрока-ни-в-руководстве-по-псионике",
+        "заклинания-которых-нет-в-книге-игрока"
+      ],
+      "references": 260,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 12/04/2002 Selinah Varhast, Psychic Assassin By Robert Wiese",
+      "subtitle": null,
+      "x": "fr/fx20021204rp",
+      "printId": "dnd/rp/20021204a",
+      "mdxSha256": "5eebee856e69ca3b63e808d7f63ae09b53b941d22f35ccdfd8e76cf2afc8d440",
+      "draftSha256": "95546ede29e1d535731d9612fd75d04aba54ca477a397da071e500bdf19ca1d1",
+      "snapshotSha256": "a2d40ab27903dfe2258d43e65f4cb64956400edbe98cfd304b810eb88792f944",
+      "new": 63,
+      "changedLines": 11
+    },
+    {
+      "id": "RP-015",
+      "state": "done",
+      "title": "Личности Королевств. Алак Абаэйр, дроу-убийца",
+      "originalTitle": "Alak Abaeir",
+      "author": "Ramon Arjona",
+      "listedDate": "2003-01-01",
+      "date": "2026-12-27T09:27:43+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030101rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20030101rp",
+          "dnd/rp/20030101a",
+          "Realms Personalities - Alak Abaeir, Drow Assassin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "27d624addd1879a4805aec8ea3c5daafb750aab5deb39442b683422e9cae2a5d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-alak-abaeir-1.jpg": {
+          "sha": "156436932c65298092bea2f6aadd89fff7b61586174e50278455c59c4900af1d",
+          "width": 177,
+          "height": 279,
+          "alt": "Алак Абаэйр, остроухий дроу с двумя длинными прядями по бокам лица"
+        }
+      },
+      "terms": 195,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 188,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 01/01/2003 Alak Abaeir, Drow Assassin By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20030101rp",
+      "printId": "dnd/rp/20030101a",
+      "mdxSha256": "0d699a30e0c4e3bd59929d4cec18dc5d0b7341dacfd44b254f35d0370bb5f4c6",
+      "draftSha256": "beeeebe99ccefff2d75a9707df645df1f382288ac349f7f372a0b2968b8a0da3",
+      "snapshotSha256": "2876ebb0dc66f77c1f18b087c38ddf1ab4c007d9b69fd5609cf1bffb5d1e1277",
+      "new": 28,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-016",
+      "state": "done",
+      "title": "Личности Королевств. Джесанта Берил, нарская укротительница демонов",
+      "originalTitle": "Jesanta Beril",
+      "author": "Morrie Mullins",
+      "listedDate": "2003-05-28",
+      "date": "2026-12-27T09:31:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20030528a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20030528a",
+          "dnd/rp/20030528a",
+          "Realms Personalities: Jesanta Beril, Nar Demonbinder"
+        ]
+      ],
+      "local": 1,
+      "checksum": "eb4f863ce3c0562e008d0395b19033abf0e6971d3ded9d5f91f2c64d1bb843e1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-jesanta-beril-1.jpg": {
+          "sha": "cfc0502a577fc2928ad3bfe9c0cb293effd431a51e6862d11af7fc9d08f7b6c5",
+          "width": 181,
+          "height": 217,
+          "alt": "Джесанта Берил с чёрным узором в виде солнца вокруг правого глаза"
+        }
+      },
+      "terms": 319,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "межпространственное-заклинание-метамагия-metamagic",
+        "об-авторе"
+      ],
+      "references": 314,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 05/28/2003 Jesanta Beril, Nar Demonbinder By Morrie Mullins",
+      "subtitle": null,
+      "x": "dnd/rp/20030528a",
+      "printId": "dnd/rp/20030528a",
+      "mdxSha256": "07c53842123062b23df41a6fd1503593c2007c04880276e8ab19c0ba3f38717b",
+      "draftSha256": "9d8edc79cb4aade602509322914310a020bc35bad301769e91bb4d6c6f73e0ff",
+      "snapshotSha256": "9ea90481f7dec97d4ab6a5c51b25d4a3241ec8852b7c3fe0890afedd110df006",
+      "new": 67,
+      "changedLines": 12
+    },
+    {
+      "id": "RP-017",
+      "state": "done",
+      "title": "Личности Королевств. Лирела Драмсингер, мастер Арфистов",
+      "originalTitle": "Lirela Drumsinger",
+      "author": "Skip Williams and Ed Greenwood",
+      "listedDate": "2003-07-02",
+      "date": "2026-12-27T09:35:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20030702a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20030702a",
+          "dnd/rp/20030702a",
+          "Realms Personalities: Lirela Drumsinger, Master Harper"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e069263c20c3b239bc63542f9689bd7d800092118315eb40febb372fddf57264",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-lirela-drumsinger-1.jpg": {
+          "sha": "98f149d33ec44cf2342cd5c095d8c4355684b1883370d6b1ae9dbaab7b0a5923",
+          "width": 187,
+          "height": 221,
+          "alt": "Лирела Драмсингер с прямой чёлкой и узорчатым воротником"
+        }
+      },
+      "terms": 240,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 237,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/02/2003 Lirela Drumsinger, Master Harper By Skip Williams and Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rp/20030702a",
+      "printId": "dnd/rp/20030702a",
+      "mdxSha256": "950fa6318a2f20b1cbdb78c2bb7f4c6869e42c5d52317472c4dc9d14cd5fcdbb",
+      "draftSha256": "e5a4466a8738e370d525470edb478de6014a50d2b59fc62d7fe1d0f3d166eab6",
+      "snapshotSha256": "7543b87f78659b3b71aa3dd5b0c92cbba3c247efbd5aef753be03966e5f032e2",
+      "new": 43,
+      "changedLines": 13
+    }
+  ],
+  "pairs": 2273,
+  "uniqueImages": 10,
+  "new": 443,
+  "changedLines": 100,
+  "backlinkEvidence": {
+    "RP-009": {
+      "old": "dcedaafc0eaf377eb3107d59223a0f4df2fd0df11883e47d0d53fadd4655210f",
+      "new": "abb180e2dfbea4cb4bae6301f5ff2bfa3e0b6bde282bb1efc1aa1589bf31d38c",
+      "dependent": "PG-013",
+      "internal": "/posts/forgotten-realms/realms-personalities-jhaurmael-riversedge"
+    },
+    "RP-011": {
+      "old": "95f4bacaa1780ed8c836128606b55e7197ad35d2a011a82c9bcbc54c4f08319f",
+      "new": "f5bf79f93efe3aced3f6440ba2fe2404f1c4c1deb5b78293ac3363773afbf161",
+      "dependent": "PG-021",
+      "internal": "/posts/forgotten-realms/realms-personalities-thordek-stonebreaker"
+    },
+    "RP-014": {
+      "old": "f5bf79f93efe3aced3f6440ba2fe2404f1c4c1deb5b78293ac3363773afbf161",
+      "new": "96316e12138e274bf1cb0c28f22d01d8b198ffa63ef2e7d1eef915512c5436f9",
+      "dependent": "PG-021",
+      "internal": "/posts/forgotten-realms/realms-personalities-selinah-varhast"
+    }
+  }
+}

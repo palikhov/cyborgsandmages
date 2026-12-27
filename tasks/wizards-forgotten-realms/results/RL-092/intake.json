@@ -1,0 +1,337 @@
+{
+  "id": "RL-092",
+  "slug": "realmslore-the-scarlet-mummers",
+  "hashes": {
+    "draft": "84ccb76f0296fd95df59806d80d6c8a58978409eb8aa6951e32e0f124a9fdf4f",
+    "snapshot": "ed1b3e2beadfdcc572a5874bef73d59daf86e583841f8ff9acdf6ed74621862b",
+    "glossary": "6dcb106bc46178c2c5c8ef8658b2b053abac3ea0f8db66531235d7ff0b7de4c5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: The Scarlet Mummers",
+      "proposed": "Предания Королевств. Алые Лицедеи",
+      "current": [
+        "Предания Королевств. Алые Лицедеи"
+      ]
+    },
+    {
+      "name": "The Scarlet Mummers",
+      "proposed": "Алые Лицедеи",
+      "current": [
+        "Алые Лицедеи"
+      ]
+    },
+    {
+      "name": "senseless double",
+      "proposed": "лишившийся чувств двойник",
+      "current": [
+        "лишившийся чувств двойник"
+      ]
+    },
+    {
+      "name": "red rose",
+      "proposed": "красная роза",
+      "current": [
+        "красная роза"
+      ]
+    },
+    {
+      "name": "Scarlet Mummer",
+      "proposed": "Алый Лицедей",
+      "current": [
+        "Алый Лицедей"
+      ]
+    },
+    {
+      "name": "Lliira",
+      "proposed": "Ллиира",
+      "current": [
+        "Ллиира"
+      ]
+    },
+    {
+      "name": "Mummer",
+      "proposed": "Лицедей",
+      "current": [
+        "Лицедей"
+      ]
+    },
+    {
+      "name": "Lliira's High Revelmistress",
+      "proposed": "верховная распорядительница празднеств Ллииры",
+      "current": [
+        "верховная распорядительница празднеств Ллииры"
+      ]
+    },
+    {
+      "name": "High Revelmistress",
+      "proposed": "верховная распорядительница празднеств",
+      "current": [
+        "верховная распорядительница празднеств"
+      ]
+    },
+    {
+      "name": "militant order",
+      "proposed": "воинствующий орден",
+      "current": [
+        "воинствующий орден"
+      ]
+    },
+    {
+      "name": "the Church of Joy",
+      "proposed": "церковь Радости",
+      "current": [
+        "церковь Радости"
+      ]
+    },
+    {
+      "name": "the Mummers",
+      "proposed": "Лицедеи",
+      "current": [
+        "Лицедеи"
+      ]
+    },
+    {
+      "name": "lay worshippers",
+      "proposed": "миряне",
+      "current": [
+        "миряне"
+      ]
+    },
+    {
+      "name": "worshippers",
+      "proposed": "почитатели",
+      "current": [
+        "почитатели"
+      ]
+    },
+    {
+      "name": "Fierce Joy",
+      "proposed": "«Яростная радость»",
+      "current": [
+        "«Яростная радость»"
+      ]
+    },
+    {
+      "name": "Lliiran priests",
+      "proposed": "жрецы Ллииры",
+      "current": [
+        "жрецы Ллииры"
+      ]
+    },
+    {
+      "name": "Lliiran",
+      "proposed": "Ллииры",
+      "current": [
+        "Ллииры"
+      ]
+    },
+    {
+      "name": "calling cards",
+      "proposed": "«визитные карточки»",
+      "current": [
+        "«визитные карточки»"
+      ]
+    },
+    {
+      "name": "a single, cut rose",
+      "proposed": "одна срезанная роза",
+      "current": [
+        "одна срезанная роза"
+      ]
+    },
+    {
+      "name": "the faithful of Lliira",
+      "proposed": "верные Ллииры",
+      "current": [
+        "верные Ллииры"
+      ]
+    },
+    {
+      "name": "revel",
+      "proposed": "весёлое празднество",
+      "current": [
+        "весёлое празднество"
+      ]
+    },
+    {
+      "name": "worship",
+      "proposed": "богослужение",
+      "current": [
+        "богослужение"
+      ]
+    },
+    {
+      "name": "holy places",
+      "proposed": "святыни",
+      "current": [
+        "святыни"
+      ]
+    },
+    {
+      "name": "Lliirans",
+      "proposed": "приверженцы Ллииры",
+      "current": [
+        "приверженцы Ллииры"
+      ]
+    },
+    {
+      "name": "Loviatans",
+      "proposed": "приверженцы Ловиатар",
+      "current": [
+        "приверженцы Ловиатар"
+      ]
+    },
+    {
+      "name": "higher clergy",
+      "proposed": "старшие по сану священнослужители",
+      "current": [
+        "старшие по сану священнослужители"
+      ]
+    },
+    {
+      "name": "Lliiran temples",
+      "proposed": "храмы Ллииры",
+      "current": [
+        "храмы Ллииры"
+      ]
+    },
+    {
+      "name": "altar of Loviatar",
+      "proposed": "алтарь Ловиатар",
+      "current": [
+        "алтарь Ловиатар"
+      ]
+    },
+    {
+      "name": "blade-boots",
+      "proposed": "сапоги с клинками",
+      "current": [
+        "сапоги с клинками"
+      ]
+    },
+    {
+      "name": "traveling troupe",
+      "proposed": "бродячая труппа",
+      "current": [
+        "бродячая труппа"
+      ]
+    },
+    {
+      "name": "Loviatan temple",
+      "proposed": "храм Ловиатар",
+      "current": [
+        "храм Ловиатар"
+      ]
+    },
+    {
+      "name": "whips",
+      "proposed": "плети",
+      "current": [
+        "плети"
+      ]
+    },
+    {
+      "name": "see them off",
+      "proposed": "«спровадить»",
+      "current": [
+        "«спровадить»"
+      ]
+    },
+    {
+      "name": "informal hierarchy",
+      "proposed": "негласное старшинство",
+      "current": [
+        "негласное старшинство"
+      ]
+    },
+    {
+      "name": "ranks",
+      "proposed": "саны",
+      "current": [
+        "звания",
+        "саны"
+      ]
+    },
+    {
+      "name": "the church of the Joybringer",
+      "proposed": "церковь Несущей Радость",
+      "current": [
+        "церковь Несущей Радость"
+      ]
+    },
+    {
+      "name": "the Joybringer",
+      "proposed": "Несущая Радость",
+      "current": [
+        "Несущая Радость"
+      ]
+    },
+    {
+      "name": "step into action",
+      "proposed": "«вступают в дело»",
+      "current": [
+        "«вступают в дело»"
+      ]
+    },
+    {
+      "name": "Lliiran cleric",
+      "proposed": "клерик Ллииры",
+      "current": [
+        "клерик Ллииры"
+      ]
+    },
+    {
+      "name": "High Revelmistresses",
+      "proposed": "верховные распорядительницы празднеств",
+      "current": [
+        "верховные распорядительницы празднеств"
+      ]
+    },
+    {
+      "name": "false Scarlet Mummers",
+      "proposed": "поддельные Алые Лицедеи",
+      "current": [
+        "поддельные Алые Лицедеи"
+      ]
+    },
+    {
+      "name": "self-interest",
+      "proposed": "своекорыстие",
+      "current": [
+        "своекорыстие"
+      ]
+    },
+    {
+      "name": "rapturous joy",
+      "proposed": "восторженная радость",
+      "current": [
+        "восторженная радость"
+      ]
+    },
+    {
+      "name": "Lliiran clergy",
+      "proposed": "духовенство Ллииры",
+      "current": [
+        "духовенство Ллииры"
+      ]
+    },
+    {
+      "name": "devout worshippers",
+      "proposed": "набожные почитатели",
+      "current": [
+        "набожные почитатели"
+      ]
+    },
+    {
+      "name": "mentors and tutors",
+      "proposed": "наставники и учителя",
+      "current": [
+        "наставники и учителя"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "RP-001",
+  "digest": "11638784a618581c2b62504be2d329c45115b427e8ea6b0ecfb768810ed0e4f9",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/realms-personalities-khemed.mdx",
+    "changedFiles": [
+      "src/content/posts/forgotten-realms/portals-in-time.mdx",
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [
+      "src/content/posts/forgotten-realms/portals-in-time.mdx"
+    ],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/realms-personalities-khemed",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

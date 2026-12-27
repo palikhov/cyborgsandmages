@@ -1,0 +1,661 @@
+{
+  "id": "WN-008",
+  "slug": "wyrms-of-the-north-gaulauntyr",
+  "hashes": {
+    "draft": "eb2414026e8c48164f8efa2498139ec7fd5e300f2d5dd532099413fadb53dd2c",
+    "snapshot": "b70adc1d076fe83a1e2321dcefd74bc9e9b4482273dd86b588633f30aacd8047",
+    "glossary": "ba91e18bf487feecadb6d41213f38cbc55b7e3abdad4406ba0904caa2c793e7f"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Forgotten Realms - Wyrms of the North: Gaulauntyr",
+      "proposed": "Забытые Королевства. Змии Севера. Гаулантир",
+      "current": [
+        "Забытые Королевства. Змии Севера. Гаулантир"
+      ]
+    },
+    {
+      "name": "Wyrms of the North: Gaulauntyr",
+      "proposed": "Змии Севера. Гаулантир",
+      "current": [
+        "Змии Севера. Гаулантир"
+      ]
+    },
+    {
+      "name": "Wyrms of the North: Gaulauntyr, \"Glorytongue\"",
+      "proposed": "Змии Севера. Гаулантир, Дивный Язык",
+      "current": [
+        "Змии Севера. Гаулантир, Дивный Язык"
+      ]
+    },
+    {
+      "name": "Gaulauntyr, “Glorytongue”",
+      "proposed": "Гаулантир, Дивный Язык",
+      "current": [
+        "Гаулантир, Дивный Язык"
+      ]
+    },
+    {
+      "name": "Gaulauntyr",
+      "proposed": "Гаулантир",
+      "current": [
+        "Гаулантир"
+      ]
+    },
+    {
+      "name": "Glorytongue",
+      "proposed": "Дивный Язык",
+      "current": [
+        "Дивный Язык",
+        "дивный язык"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #240",
+      "proposed": "журнал Dragon № 240",
+      "current": [
+        "журнал Dragon № 240"
+      ]
+    },
+    {
+      "name": "Sword Coast Curiosities",
+      "proposed": "«Диковины Побережья Мечей»",
+      "current": [
+        "«Диковины Побережья Мечей»"
+      ]
+    },
+    {
+      "name": "mature adult topaz dragon",
+      "proposed": "зрелый топазный дракон",
+      "current": [
+        "зрелый топазный дракон"
+      ]
+    },
+    {
+      "name": "power",
+      "proposed": "сила",
+      "current": [
+        "сила"
+      ]
+    },
+    {
+      "name": "remote viewing",
+      "proposed": "наблюдение на расстоянии",
+      "current": [
+        "наблюдение на расстоянии"
+      ]
+    },
+    {
+      "name": "unseen servant",
+      "proposed": "невидимый слуга",
+      "current": [
+        "невидимый слуга"
+      ]
+    },
+    {
+      "name": "glorytongue",
+      "proposed": "дивный язык",
+      "current": [
+        "Дивный Язык",
+        "дивный язык"
+      ]
+    },
+    {
+      "name": "the Thief Dragon",
+      "proposed": "Драконица-Воровка",
+      "current": [
+        "Драконица-Воровка"
+      ]
+    },
+    {
+      "name": "touch effects",
+      "proposed": "эффекты касания",
+      "current": [
+        "эффекты касания"
+      ]
+    },
+    {
+      "name": "Jharakkan's Talon",
+      "proposed": "Коготь Джараккана",
+      "current": [
+        "Коготь Джараккана"
+      ]
+    },
+    {
+      "name": "Jharakkan",
+      "proposed": "Джараккан",
+      "current": [
+        "Джараккан"
+      ]
+    },
+    {
+      "name": "Caer Callidyr",
+      "proposed": "Каер Каллидир",
+      "current": [
+        "Каер Каллидир"
+      ]
+    },
+    {
+      "name": "heating-vent",
+      "proposed": "отопительный канал",
+      "current": [
+        "отопительный канал"
+      ]
+    },
+    {
+      "name": "alarm-gong",
+      "proposed": "тревожный гонг",
+      "current": [
+        "тревожный гонг"
+      ]
+    },
+    {
+      "name": "garderobe",
+      "proposed": "отхожее место",
+      "current": [
+        "отхожее место"
+      ]
+    },
+    {
+      "name": "Gaulauntyr's Lair",
+      "proposed": "Логово Гаулантир",
+      "current": [
+        "Логово Гаулантир"
+      ]
+    },
+    {
+      "name": "tidewater cavern",
+      "proposed": "пещера, которую заливает прилив",
+      "current": [
+        "пещера, которую заливает прилив"
+      ]
+    },
+    {
+      "name": "Alsapir's Rock",
+      "proposed": "скала Алсапира",
+      "current": [
+        "скала Алсапира"
+      ]
+    },
+    {
+      "name": "Alsapir",
+      "proposed": "Алсапир",
+      "current": [
+        "Алсапир"
+      ]
+    },
+    {
+      "name": "The Rock",
+      "proposed": "Скала",
+      "current": [
+        "Скала"
+      ]
+    },
+    {
+      "name": "false wall",
+      "proposed": "ложная стена",
+      "current": [
+        "ложная стена"
+      ]
+    },
+    {
+      "name": "Gaulauntyr's Domain",
+      "proposed": "Владения Гаулантир",
+      "current": [
+        "Владения Гаулантир"
+      ]
+    },
+    {
+      "name": "The Deeds of Gaulauntyr",
+      "proposed": "Деяния Гаулантир",
+      "current": [
+        "Деяния Гаулантир"
+      ]
+    },
+    {
+      "name": "Gaulauntyr's Fate",
+      "proposed": "Судьба Гаулантир",
+      "current": [
+        "Судьба Гаулантир"
+      ]
+    },
+    {
+      "name": "Far Isle",
+      "proposed": "Дальний остров",
+      "current": [
+        "Дальний остров"
+      ]
+    },
+    {
+      "name": "keeps",
+      "proposed": "кили",
+      "current": [
+        "цитадель",
+        "кили"
+      ]
+    },
+    {
+      "name": "cone of dehydration",
+      "proposed": "конус обезвоживания",
+      "current": [
+        "конус обезвоживания"
+      ]
+    },
+    {
+      "name": "dehydration",
+      "proposed": "обезвоживание",
+      "current": [
+        "обезвоживание"
+      ]
+    },
+    {
+      "name": "psionic combat modes",
+      "proposed": "способы псионического боя",
+      "current": [
+        "способы псионического боя"
+      ]
+    },
+    {
+      "name": "mind thrust",
+      "proposed": "удар разума",
+      "current": [
+        "удар разума"
+      ]
+    },
+    {
+      "name": "ego whip",
+      "proposed": "кнут эго",
+      "current": [
+        "кнут эго"
+      ]
+    },
+    {
+      "name": "id insinuation",
+      "proposed": "внушение Ид",
+      "current": [
+        "внушение Ид"
+      ]
+    },
+    {
+      "name": "psychic crush",
+      "proposed": "психическое сокрушение",
+      "current": [
+        "психическое сокрушение"
+      ]
+    },
+    {
+      "name": "empty mind",
+      "proposed": "пустой разум",
+      "current": [
+        "пустой разум"
+      ]
+    },
+    {
+      "name": "thought shield",
+      "proposed": "щит мыслей",
+      "current": [
+        "щит мыслей"
+      ]
+    },
+    {
+      "name": "mental barrier",
+      "proposed": "ментальный барьер",
+      "current": [
+        "ментальный барьер"
+      ]
+    },
+    {
+      "name": "tower of iron will",
+      "proposed": "башня железной воли",
+      "current": [
+        "башня железной воли"
+      ]
+    },
+    {
+      "name": "power points",
+      "proposed": "очки сил",
+      "current": [
+        "очки сил"
+      ]
+    },
+    {
+      "name": "psionic resistance",
+      "proposed": "сопротивление псионике",
+      "current": [
+        "сопротивление псионике"
+      ]
+    },
+    {
+      "name": "Knowledge (local [Amn])",
+      "proposed": "Знание (местность [Амн])",
+      "current": [
+        "Знание (местность [Амн])"
+      ]
+    },
+    {
+      "name": "Knowledge (local [Nelanther Isles])",
+      "proposed": "Знание (местность [острова Нелантера])",
+      "current": [
+        "Знание (местность [острова Нелантера])"
+      ]
+    },
+    {
+      "name": "Knowledge (local [Sword Coast])",
+      "proposed": "Знание (местность [Побережье Мечей])",
+      "current": [
+        "Знание (местность [Побережье Мечей])"
+      ]
+    },
+    {
+      "name": "Knowledge (local [Tethyr])",
+      "proposed": "Знание (местность [Тетир])",
+      "current": [
+        "Знание (местность [Тетир])"
+      ]
+    },
+    {
+      "name": "Knowledge (local [the Moonshaes])",
+      "proposed": "Знание (местность [Муншае])",
+      "current": [
+        "Знание (местность [Муншае])"
+      ]
+    },
+    {
+      "name": "Knowledge (local [Waterdeep])",
+      "proposed": "Знание (местность [Вотердип])",
+      "current": [
+        "Знание (местность [Вотердип])"
+      ]
+    },
+    {
+      "name": "Psionic Focus (Psychometabolism)",
+      "proposed": "Псионический фокус (Психометаболизм)",
+      "current": [
+        "Псионический фокус (Психометаболизм)"
+      ]
+    },
+    {
+      "name": "Psionic Focus",
+      "proposed": "Псионический фокус",
+      "current": [
+        "Псионический фокус"
+      ]
+    },
+    {
+      "name": "Psychometabolism",
+      "proposed": "Психометаболизм",
+      "current": [
+        "Психометаболизм"
+      ]
+    },
+    {
+      "name": "egoist",
+      "proposed": "эгоист",
+      "current": [
+        "эгоист"
+      ]
+    },
+    {
+      "name": "manifester level",
+      "proposed": "уровень проявителя",
+      "current": [
+        "уровень проявителя"
+      ]
+    },
+    {
+      "name": "Psionic Powers Known",
+      "proposed": "Известные псионические силы",
+      "current": [
+        "Известные псионические силы"
+      ]
+    },
+    {
+      "name": "d20",
+      "proposed": "к20",
+      "current": [
+        "к20"
+      ]
+    },
+    {
+      "name": "power level",
+      "proposed": "уровень силы",
+      "current": [
+        "уровень силы"
+      ]
+    },
+    {
+      "name": "key ability modifier",
+      "proposed": "модификатор ключевой характеристики",
+      "current": [
+        "модификатор ключевой характеристики"
+      ]
+    },
+    {
+      "name": "far hand",
+      "proposed": "дальняя рука",
+      "current": [
+        "дальняя рука"
+      ]
+    },
+    {
+      "name": "finger of fire",
+      "proposed": "огненный палец",
+      "current": [
+        "огненный палец"
+      ]
+    },
+    {
+      "name": "missive",
+      "proposed": "послание",
+      "current": [
+        "послание"
+      ]
+    },
+    {
+      "name": "my light",
+      "proposed": "мой свет",
+      "current": [
+        "мой свет"
+      ]
+    },
+    {
+      "name": "verve",
+      "proposed": "бодрость",
+      "current": [
+        "бодрость"
+      ]
+    },
+    {
+      "name": "conceal thoughts",
+      "proposed": "сокрытие мыслей",
+      "current": [
+        "сокрытие мыслей"
+      ]
+    },
+    {
+      "name": "empathy",
+      "proposed": "эмпатия",
+      "current": [
+        "эмпатия"
+      ]
+    },
+    {
+      "name": "metacreative power",
+      "proposed": "сила Метатворчества",
+      "current": [
+        "сила Метатворчества"
+      ]
+    },
+    {
+      "name": "body adjustment",
+      "proposed": "коррекция тела",
+      "current": [
+        "коррекция тела"
+      ]
+    },
+    {
+      "name": "claws of the bear",
+      "proposed": "медвежьи когти",
+      "current": [
+        "медвежьи когти"
+      ]
+    },
+    {
+      "name": "false sensory input",
+      "proposed": "ложные ощущения",
+      "current": [
+        "ложные ощущения"
+      ]
+    },
+    {
+      "name": "psychofeedback",
+      "proposed": "психообратная связь",
+      "current": [
+        "психообратная связь"
+      ]
+    },
+    {
+      "name": "Gaulauntyr's Magic",
+      "proposed": "Магия Гаулантир",
+      "current": [
+        "Магия Гаулантир"
+      ]
+    },
+    {
+      "name": "the Talon",
+      "proposed": "Коготь",
+      "current": [
+        "Коготь"
+      ]
+    },
+    {
+      "name": "talon-sheath",
+      "proposed": "ножны для когтя",
+      "current": [
+        "ножны для когтя"
+      ]
+    },
+    {
+      "name": "claw attacks",
+      "proposed": "атаки когтями",
+      "current": [
+        "атаки когтями"
+      ]
+    },
+    {
+      "name": "dragon-sorcerer",
+      "proposed": "дракон-чародей",
+      "current": [
+        "дракон-чародей"
+      ]
+    },
+    {
+      "name": "Highport",
+      "proposed": "Хайпорт",
+      "current": [
+        "Хайпорт"
+      ]
+    },
+    {
+      "name": "Ualintharghar the Devouring Flame",
+      "proposed": "Уалинтаргар Пожирающее Пламя",
+      "current": [
+        "Уалинтаргар Пожирающее Пламя"
+      ]
+    },
+    {
+      "name": "Ualintharghar",
+      "proposed": "Уалинтаргар",
+      "current": [
+        "Уалинтаргар"
+      ]
+    },
+    {
+      "name": "the Devouring Flame",
+      "proposed": "Пожирающее Пламя",
+      "current": [
+        "Пожирающее Пламя"
+      ]
+    },
+    {
+      "name": "Ffolk",
+      "proposed": "ффолки",
+      "current": [
+        "ффолки"
+      ]
+    },
+    {
+      "name": "ring of wizardry",
+      "proposed": "кольцо волшебства",
+      "current": [
+        "кольцо волшебства"
+      ]
+    },
+    {
+      "name": "Display",
+      "proposed": "признак проявления",
+      "current": [
+        "признак проявления"
+      ]
+    },
+    {
+      "name": "Ma",
+      "proposed": "материальный",
+      "current": [
+        "материальный"
+      ]
+    },
+    {
+      "name": "Manifestation Time",
+      "proposed": "время проявления",
+      "current": [
+        "время проявления"
+      ]
+    },
+    {
+      "name": "Diminutive",
+      "proposed": "Миниатюрный",
+      "current": [
+        "Миниатюрный"
+      ]
+    },
+    {
+      "name": "grab",
+      "proposed": "хватать",
+      "current": [
+        "хватать"
+      ]
+    },
+    {
+      "name": "normal vision",
+      "proposed": "обычное зрение",
+      "current": [
+        "обычное зрение"
+      ]
+    },
+    {
+      "name": "harmful effects",
+      "proposed": "вредоносные эффекты",
+      "current": [
+        "вредоносные эффекты"
+      ]
+    },
+    {
+      "name": "setting",
+      "proposed": "сеттинг",
+      "current": [
+        "сеттинг"
+      ]
+    },
+    {
+      "name": "tavern dancer",
+      "proposed": "трактирная танцовщица",
+      "current": [
+        "трактирная танцовщица"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "RP-014",
+  "slug": "realms-personalities-selinah-varhast",
+  "hashes": {
+    "draft": "95546ede29e1d535731d9612fd75d04aba54ca477a397da071e500bdf19ca1d1",
+    "snapshot": "a2d40ab27903dfe2258d43e65f4cb64956400edbe98cfd304b810eb88792f944",
+    "glossary": "900adfc4ab898dc6c02eb2c85c207773036414c506936fde47254809f90e67b9"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "manifest",
+      "proposed": "проявлять",
+      "current": [
+        "проявиться",
+        "грузовая ведомость",
+        "являть"
+      ]
+    },
+    {
+      "name": "1d6+2",
+      "proposed": "1к6+2",
+      "current": [
+        "1к6+2"
+      ]
+    },
+    {
+      "name": "portal",
+      "proposed": "портал",
+      "current": [
+        "портал"
+      ]
+    },
+    {
+      "name": "D",
+      "proposed": "можно прекратить досрочно",
+      "current": [
+        "друид"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "id": "WN-026",
+  "slug": "wyrms-of-the-north-tostyn-alaerthmaugh",
+  "hashes": {
+    "draft": "8ed05adff1fe01ef8b807207a5a018c445e6793351b968da34c7502e8bad53a1",
+    "snapshot": "a70f23b1f4951d8db338fb02f8de98b11c47b645be76311f10965b39f5413b4c",
+    "glossary": "89d65f1a03ba4fa3a8657d785461c30e66c03edbab42935ee42201021ab731b5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Tostyn Alaerthmaugh, \"the Silver Flame\"",
+      "proposed": "Змии Севера. Тостин Алаэртмауг, Серебряное Пламя",
+      "current": [
+        "Змии Севера. Тостин Алаэртмауг, Серебряное Пламя"
+      ]
+    },
+    {
+      "name": "Tostyn Alaerthmaugh, “the Silver Flame”",
+      "proposed": "Тостин Алаэртмауг, Серебряное Пламя",
+      "current": [
+        "Тостин Алаэртмауг, Серебряное Пламя"
+      ]
+    },
+    {
+      "name": "Tostyn Alaerthmaugh",
+      "proposed": "Тостин Алаэртмауг",
+      "current": [
+        "Тостин Алаэртмауг"
+      ]
+    },
+    {
+      "name": "Tostyn",
+      "proposed": "Тостин",
+      "current": [
+        "Тостин"
+      ]
+    },
+    {
+      "name": "Alaerthmaugh",
+      "proposed": "Алаэртмауг",
+      "current": [
+        "Алаэртмауг"
+      ]
+    },
+    {
+      "name": "the Silver Flame",
+      "proposed": "Серебряное Пламя",
+      "current": [
+        "Серебряное Пламя"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #256",
+      "proposed": "журнал Dragon № 256",
+      "current": [
+        "журнал Dragon № 256"
+      ]
+    },
+    {
+      "name": "the Bat Cave",
+      "proposed": "Бэтпещера",
+      "current": [
+        "Бэтпещера"
+      ]
+    },
+    {
+      "name": "mercurial",
+      "proposed": "подвижный, как ртуть",
+      "current": [
+        "переменчивый, как ртуть"
+      ]
+    },
+    {
+      "name": "trade roads",
+      "proposed": "торговые дороги",
+      "current": [
+        "торговые дороги"
+      ]
+    },
+    {
+      "name": "current clack",
+      "proposed": "«свежие толки»",
+      "current": [
+        "«свежие толки»"
+      ]
+    },
+    {
+      "name": "Stealth",
+      "proposed": "скрытность",
+      "current": [
+        "скрытность"
+      ]
+    },
+    {
+      "name": "pirate ship",
+      "proposed": "пиратский корабль",
+      "current": [
+        "пиратский корабль"
+      ]
+    },
+    {
+      "name": "magical pendant",
+      "proposed": "волшебная подвеска",
+      "current": [
+        "волшебная подвеска"
+      ]
+    },
+    {
+      "name": "Thmaughra",
+      "proposed": "Тмаугра",
+      "current": [
+        "Тмаугра"
+      ]
+    },
+    {
+      "name": "metallic ores",
+      "proposed": "металлические руды",
+      "current": [
+        "металлические руды"
+      ]
+    },
+    {
+      "name": "son of Thmaughra",
+      "proposed": "сын Тмаугры",
+      "current": [
+        "сын Тмаугры"
+      ]
+    },
+    {
+      "name": "Acknowledged hatchling of many in not the first brood of Thmaughra, male of her blood",
+      "proposed": "один из многих драконят не из первого выводка Тмаугры, признанный ею самец её крови",
+      "current": [
+        "один из многих драконят не из первого выводка Тмаугры, признанный ею самец её крови"
+      ]
+    },
+    {
+      "name": "Tostyn Alaerthmaugh's Lair",
+      "proposed": "Логово Тостина Алаэртмауга",
+      "current": [
+        "Логово Тостина Алаэртмауга"
+      ]
+    },
+    {
+      "name": "the Everlake",
+      "proposed": "Вечное озеро",
+      "current": [
+        "Вечное озеро"
+      ]
+    },
+    {
+      "name": "shaft of air",
+      "proposed": "воздушная шахта",
+      "current": [
+        "воздушная шахта"
+      ]
+    },
+    {
+      "name": "control amulet",
+      "proposed": "амулет управления",
+      "current": [
+        "амулет управления"
+      ]
+    },
+    {
+      "name": "airshaft",
+      "proposed": "воздушная шахта",
+      "current": [
+        "воздушная шахта"
+      ]
+    },
+    {
+      "name": "fly",
+      "proposed": "полёт",
+      "current": [
+        "полёт"
+      ]
+    },
+    {
+      "name": "entry chamber",
+      "proposed": "входной зал",
+      "current": [
+        "входной зал"
+      ]
+    },
+    {
+      "name": "gargoyle golems",
+      "proposed": "«големы-горгульи»",
+      "current": [
+        "«големы-горгульи»"
+      ]
+    },
+    {
+      "name": "safe passage",
+      "proposed": "«безопасный проход»",
+      "current": [
+        "«безопасный проход»"
+      ]
+    },
+    {
+      "name": "mechanical traps",
+      "proposed": "механические ловушки",
+      "current": [
+        "механические ловушки"
+      ]
+    },
+    {
+      "name": "bosses",
+      "proposed": "умбоны",
+      "current": [
+        "умбоны"
+      ]
+    },
+    {
+      "name": "hold effects",
+      "proposed": "эффекты удержания",
+      "current": [
+        "эффекты удержания"
+      ]
+    },
+    {
+      "name": "sleeping chamber",
+      "proposed": "спальня",
+      "current": [
+        "спальня"
+      ]
+    },
+    {
+      "name": "digging chambers",
+      "proposed": "«залы-выработки»",
+      "current": [
+        "«залы-выработки»"
+      ]
+    },
+    {
+      "name": "siege tower",
+      "proposed": "осадная башня",
+      "current": [
+        "осадная башня"
+      ]
+    },
+    {
+      "name": "lich's coffin",
+      "proposed": "«гроб лича»",
+      "current": [
+        "«гроб лича»"
+      ]
+    },
+    {
+      "name": "dragon disguise",
+      "proposed": "«драконий костюм»",
+      "current": [
+        "«драконий костюм»"
+      ]
+    },
+    {
+      "name": "titan",
+      "proposed": "титан",
+      "current": [
+        "титан"
+      ]
+    },
+    {
+      "name": "Ringforge",
+      "proposed": "Кузня колец",
+      "current": [
+        "Кузня колец"
+      ]
+    },
+    {
+      "name": "Tostyn Alaerthmaugh's Domain",
+      "proposed": "Владения Тостина Алаэртмауга",
+      "current": [
+        "Владения Тостина Алаэртмауга"
+      ]
+    },
+    {
+      "name": "The Deeds of Tostyn Alaerthmaugh",
+      "proposed": "Деяния Тостина Алаэртмауга",
+      "current": [
+        "Деяния Тостина Алаэртмауга"
+      ]
+    },
+    {
+      "name": "ore hordes",
+      "proposed": "орочьи орды",
+      "current": [
+        "орочьи орды"
+      ]
+    },
+    {
+      "name": "watch-mages",
+      "proposed": "дозорные маги",
+      "current": [
+        "дозорные маги"
+      ]
+    },
+    {
+      "name": "forge-ingots",
+      "proposed": "слитки для кузниц",
+      "current": [
+        "слитки для кузниц"
+      ]
+    },
+    {
+      "name": "ore-barges",
+      "proposed": "баржи с рудой",
+      "current": [
+        "баржи с рудой"
+      ]
+    },
+    {
+      "name": "mine tailings",
+      "proposed": "отвалы рудников",
+      "current": [
+        "отвалы рудников"
+      ]
+    },
+    {
+      "name": "15d12+45",
+      "proposed": "15к12+45",
+      "current": [
+        "15к12+45"
+      ]
+    },
+    {
+      "name": "line of light",
+      "proposed": "линия света",
+      "current": [
+        "линия света"
+      ]
+    },
+    {
+      "name": "brilliance",
+      "proposed": "сияние",
+      "current": [
+        "сияние"
+      ]
+    },
+    {
+      "name": "protected sight",
+      "proposed": "защищённое зрение",
+      "current": [
+        "защищённое зрение"
+      ]
+    },
+    {
+      "name": "5d8",
+      "proposed": "5к8",
+      "current": [
+        "5к8"
+      ]
+    },
+    {
+      "name": "gaze screen",
+      "proposed": "заслон от взгляда",
+      "current": [
+        "заслон от взгляда"
+      ]
+    },
+    {
+      "name": "cone of light",
+      "proposed": "конус света",
+      "current": [
+        "конус света"
+      ]
+    },
+    {
+      "name": "dazzle",
+      "proposed": "вызвать рябь в глазах",
+      "current": [
+        "вызвать рябь в глазах"
+      ]
+    },
+    {
+      "name": "light",
+      "proposed": "свет",
+      "current": [
+        "свет"
+      ]
+    },
+    {
+      "name": "pattern",
+      "proposed": "узор",
+      "current": [
+        "узор"
+      ]
+    },
+    {
+      "name": "Laeral's cutting hand",
+      "proposed": "режущая рука Лаэраль",
+      "current": [
+        "режущая рука Лаэраль"
+      ]
+    },
+    {
+      "name": "minor healing spell",
+      "proposed": "слабое заклинание исцеления",
+      "current": [
+        "слабое заклинание исцеления"
+      ]
+    },
+    {
+      "name": "Conditional Skill Synergies",
+      "proposed": "взаимодействие навыков при определённых условиях",
+      "current": [
+        "взаимодействие навыков при определённых условиях"
+      ]
+    },
+    {
+      "name": "Tostyn Alaerthmaugh's Magic",
+      "proposed": "Магия Тостина Алаэртмауга",
+      "current": [
+        "Магия Тостина Алаэртмауга"
+      ]
+    },
+    {
+      "name": "arcane healing magic",
+      "proposed": "целительные чары тайной магии",
+      "current": [
+        "целительные чары тайной магии"
+      ]
+    },
+    {
+      "name": "Chassabra's Pendant",
+      "proposed": "подвеска Чассабры",
+      "current": [
+        "подвеска Чассабры"
+      ]
+    },
+    {
+      "name": "Chassabra",
+      "proposed": "Чассабра",
+      "current": [
+        "Чассабра"
+      ]
+    },
+    {
+      "name": "self-identifying item",
+      "proposed": "предмет, который сам раскрывает свои свойства",
+      "current": [
+        "предмет, который сам раскрывает свои свойства"
+      ]
+    },
+    {
+      "name": "Strong",
+      "proposed": "сильная аура",
+      "current": [
+        "сильная аура"
+      ]
+    },
+    {
+      "name": "Tostyn Alaerthmaugh's Fate",
+      "proposed": "Судьба Тостина Алаэртмауга",
+      "current": [
+        "Судьба Тостина Алаэртмауга"
+      ]
+    },
+    {
+      "name": "war arrow",
+      "proposed": "боевая стрела",
+      "current": [
+        "боевая стрела"
+      ]
+    }
+  ]
+}

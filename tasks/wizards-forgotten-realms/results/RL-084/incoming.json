@@ -1,0 +1,32 @@
+{
+  "article": "src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx",
+  "sha256": "6ef983b56fe5c9abc28c0a559efea73cfde0e1b7ff0b41818713622a8433590a",
+  "before": {
+    "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+    "normalizedUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+    "translations": [],
+    "externalReferences": [
+      {
+        "line": 95,
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+        "paths": [
+          "src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx"
+        ]
+      }
+    ],
+    "ambiguousTranslation": false,
+    "needsVerification": {
+      "translations": [],
+      "externalReferences": []
+    }
+  },
+  "proof": {
+    "urls": [
+      "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a",
+      "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a"
+    ],
+    "evidence": "RL-084. В src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx:229 ссылка «Семберхолм (Часть 1) Легенда и тайна» ведёт на http://archive.wizards.com/default.asp?x=dnd/rl/20060727a. Этот URL целиком совпадает с вложенным в адрес очереди https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060727a. В ES-reference.html две строки того же выпуска от 2006-07-27. HTML Nijineko RL/Semberholme 1.html, index.json и ссылка pf=true подтверждают полный x=dnd/rl/20060727a. В локальном HTML совпадают заголовок Semberholme (Part 1), подзаголовок Legend and Mystery, автор Ed Greenwood, дата и содержание цитаты о падении Миф Драннора, озере Сембер, духах тумана и Кошмарных туманах. Сверка по HTML и тексту места назначения без сетевых запросов и без проверки HTTP-редиректа."
+  },
+  "line": 229,
+  "link": "http://archive.wizards.com/default.asp?x=dnd/rl/20060727a"
+}

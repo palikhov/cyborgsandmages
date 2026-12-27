@@ -1,0 +1,3588 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060809a",
+  "title": "Realmslore: Semberholme (Part 2)",
+  "terms": [
+    {
+      "original": "trap",
+      "translation": "ловушка",
+      "context": "Забытые Королевства, препятствие в подземелье",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-003, PG-008, PG-014, PG-015, PG-017, PG-024, PG-026, RT-013, RT-015, RT-021, BK-007, BK-009, BK-012, BK-015, BK-019, BK-021, BK-022, BK-027, BK-028, RL-024, RL-029, RL-037, RL-043, RL-054, RL-055, RL-075, RL-080, RL-083, RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 178,
+          "match": "traps",
+          "excerpt": "…l, which was known to be known to foes of Cormanthyr, was even fitted with traps to greet intruders, from dells planted with carnivorous forest life to spi…"
+        },
+        {
+          "line": 16,
+          "column": 152,
+          "match": "traps",
+          "excerpt": "…y the precise locations of not merely landmarks and trails, but dwellings, traps, and thousands of hidden caches (mainly in trees, but also crevices, fores…"
+        }
+      ]
+    },
+    {
+      "original": "undeath",
+      "translation": "нежизнь",
+      "context": "Забытые Королевства, состояние",
+      "notes": "Forging the Realms · RU-008, RU-015, PG-012, PG-015, PG-017, BK-021, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 219,
+          "match": "undeath",
+          "excerpt": "…ead that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in…"
+        }
+      ]
+    },
+    {
+      "original": "Moonsea",
+      "translation": "Лунное море",
+      "context": "Забытые Королевства, озеро и прилегающий регион",
+      "notes": "Forging the Realms · PG-004, PG-010, PG-018, PG-019, PG-022, PG-023, PG-030, RT-002, RT-003, RL-016, RL-028, RL-029, RL-070, RL-072, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 523,
+          "match": "Moonsea",
+          "excerpt": "…rrier maze of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, Dragonreach, and the Dragonmere brought their children there to dwell in…"
+        }
+      ]
+    },
+    {
+      "original": "Elminster",
+      "translation": "Эльминстер",
+      "context": "волшебник",
+      "notes": "Гринвуд, м., род. Эльминстера · RU-001, RU-006, BK-001, BK-002, BK-003, BK-021, BK-024, BK-030, BK-032, RL-026, RL-028, RL-051, RL-052, RL-059, RL-060, RL-067, RL-075, RL-076, RL-079, RL-080, RL-082, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 596,
+          "match": "Elminster",
+          "excerpt": "…hat the elves were gone from the lands east of the Thunder Peaks, a deceit Elminster and other allies of the elves willingly abetted). Rumors were even planted…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "magic item",
+      "translation": "магический предмет",
+      "context": "игровой предмет",
+      "notes": "Forging the Realms, м. · RU-001, RU-003, RU-004, RU-005, RU-008, RU-010, RU-015, RU-016, RU-022, PG-001, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-013, PG-014, PG-016, PG-023, PG-025, PG-028, PG-029, PG-030, RT-003, RT-004, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, BK-002, BK-010, BK-016, BK-017, BK-018, BK-019, BK-021, BK-024, BK-026, BK-027, BK-030, RL-029, RL-036, RL-037, RL-054, RL-060, RL-061, RL-067, RL-076, RL-080, RL-082, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 739,
+          "match": "magic items",
+          "excerpt": "…ere even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to…"
+        },
+        {
+          "line": 16,
+          "column": 421,
+          "match": "magic items",
+          "excerpt": "…ns. Their adornments usually double as useful everyday items and treble as magic items. For example, a gem-adorned pendant may function as a magnifying lens, hav…"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 122,
+          "match": "small",
+          "excerpt": "…ten linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>miior</i> (shared flower). Semberholme contains hu…"
+        }
+      ]
+    },
+    {
+      "original": "Spot",
+      "translation": "Наблюдательность",
+      "context": "навык D&D 3.5",
+      "notes": "По зрительному восприятию, ж. · RU-001, RU-004, RU-005, RU-007, RU-009, RU-011, RU-012, RU-014, RU-015, RU-018, RU-022, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-014, RT-021, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 405,
+          "match": "spots",
+          "excerpt": "…ven 'gardening' of the woods to foster tree and shrub growth in particular spots and the shaping of trees to desired configurations. In this way, the elves…"
+        }
+      ]
+    },
+    {
+      "original": "Cormyr",
+      "translation": "Кормир",
+      "context": "королевство",
+      "notes": "Гринвуд, м., род. Кормира · RU-002, PG-002, PG-003, PG-006, PG-007, PG-022, PG-027, RT-002, RT-004, RT-005, RT-010, BK-013, RL-001, RL-005, RL-025, RL-027, RL-028, RL-029, RL-053, RL-056, RL-059, RL-070, RL-072, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 44,
+          "match": "Cormyr",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as ever, rules me.\"</b><…"
+        },
+        {
+          "line": 17,
+          "column": 83,
+          "match": "Cormyr",
+          "excerpt": "…n=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Elven",
+      "translation": "эльфийский",
+      "context": "язык",
+      "notes": "По названию народа, м. · RU-002, RU-028, PG-001, PG-013, PG-024, PG-026, PG-027, PG-030, RT-018, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 328,
+          "match": "elven",
+          "excerpt": "…d cache caves were constructed all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spo…"
+        },
+        {
+          "line": 12,
+          "column": 733,
+          "match": "elven",
+          "excerpt": "…mors were even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or ge…"
+        }
+      ]
+    },
+    {
+      "original": "undead",
+      "translation": "нежить",
+      "context": "тип существ",
+      "notes": "Гринвуд, ж. · RU-002, RU-008, RU-009, RU-013, RU-015, RU-017, RU-018, RU-023, RU-024, RU-026, RU-027, RU-028, PG-002, PG-005, PG-007, PG-009, PG-012, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-022, PG-026, PG-028, PG-030, RT-003, RT-005, RT-009, BK-009, BK-014, BK-015, BK-016, BK-018, BK-024, BK-025, BK-026, BK-030, BK-031, RL-007, RL-022, RL-046, RL-056, RL-075, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 699,
+          "match": "undead",
+          "excerpt": "…f the elves willingly abetted). Rumors were even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the…"
+        }
+      ]
+    },
+    {
+      "original": "warrior",
+      "translation": "ратник",
+      "context": "D&D 3.5, класс НИП",
+      "notes": "Отличать от воина fighter, м. · RU-003, RU-007, RU-022, PG-008, RT-019, BK-009, BK-017, BK-023, RL-016, RL-017, RL-027",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 35,
+          "match": "warrior",
+          "excerpt": "<p align=\"LEFT\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from huma…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 75,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        },
+        {
+          "line": 6,
+          "column": 109,
+          "match": "s",
+          "excerpt": "…ilfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "target",
+      "translation": "цель",
+      "context": "параметр заклинания",
+      "notes": "Гринвуд, ж. · RU-003, RU-008, PG-003, PG-005, PG-012, PG-014, PG-016, PG-021, PG-023, PG-028, PG-029, BK-024, BK-026",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 181,
+          "match": "target",
+          "excerpt": "…w impressive and fortress-like a settlement may be, it is a fixed-location target that foes can ultimately overwhelm with repeated attack.</p>"
+        }
+      ]
+    },
+    {
+      "original": "elves",
+      "translation": "эльф",
+      "context": "народ",
+      "notes": "Гринвуд, м., мн. эльфы · RU-001, RU-004, RU-005, RU-010, RU-016, RU-017, RU-019, RU-020, RU-024, RU-028, PG-001, PG-004, PG-005, PG-008, PG-009, PG-011, PG-012, PG-013, PG-016, PG-020, PG-021, PG-023, PG-024, PG-026, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-010, RT-011, RT-012, RT-013, RT-014, RT-015, BK-011, BK-021, RL-015, RL-016, RL-017, RL-018, RL-029, RL-030, RL-032, RL-050, RL-051, RL-052, RL-053, RL-055, RL-061, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 112,
+          "match": "elves",
+          "excerpt": "…yr rose to its height, Semberholme had largely been left to insane or sick elves. The birthing and child-rearing cradle of the realm (where elf children co…"
+        },
+        {
+          "line": 7,
+          "column": 481,
+          "match": "elves",
+          "excerpt": "…s, a bustling community inside its vast barrier maze of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, Dragonreach, and the Dragonme…"
+        },
+        {
+          "line": 7,
+          "column": 649,
+          "match": "elves",
+          "excerpt": "…eir children there to dwell in relative safety from foes. Very frail elder elves and sick elves were taken to the remote tranquility of Semberholme.</p>"
+        },
+        {
+          "line": 7,
+          "column": 664,
+          "match": "elves",
+          "excerpt": "…ere to dwell in relative safety from foes. Very frail elder elves and sick elves were taken to the remote tranquility of Semberholme.</p>"
+        },
+        {
+          "line": 9,
+          "column": 21,
+          "match": "elves",
+          "excerpt": "<p align=\"LEFT\">The elves took a lesson from the strife in which Cormanthyr was shattered -- no matt…"
+        },
+        {
+          "line": 10,
+          "column": 102,
+          "match": "elves",
+          "excerpt": "…of the Year of Doom (714 DR), the most powerful and influential surviving elves of Cormanthyr made the decision to found no new settlements in Semberholme…"
+        },
+        {
+          "line": 10,
+          "column": 480,
+          "match": "elves",
+          "excerpt": "…spots and the shaping of trees to desired configurations. In this way, the elves created natural walls and tangles that, in combination with the rise and f…"
+        },
+        {
+          "line": 12,
+          "column": 90,
+          "match": "elves",
+          "excerpt": "…\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from human contact, and word was spread that they'd all died o…"
+        },
+        {
+          "line": 12,
+          "column": 529,
+          "match": "elves",
+          "excerpt": "…r (repeatedly -- and of course falsely -- informing all who asked that the elves were gone from the lands east of the Thunder Peaks, a deceit Elminster and…"
+        },
+        {
+          "line": 12,
+          "column": 630,
+          "match": "elves",
+          "excerpt": "…ands east of the Thunder Peaks, a deceit Elminster and other allies of the elves willingly abetted). Rumors were even planted that the crawling undead magi…"
+        },
+        {
+          "line": 16,
+          "column": 57,
+          "match": "elves",
+          "excerpt": "<p align=\"LEFT\">As a result of their lifestyles, Sember elves know intimately the precise locations of not merely landmarks and trails,…"
+        },
+        {
+          "line": 16,
+          "column": 317,
+          "match": "elves",
+          "excerpt": "…and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions. Their adornments usually double as useful every…"
+        },
+        {
+          "line": 16,
+          "column": 727,
+          "match": "elves",
+          "excerpt": "…on</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clea…"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 742,
+          "match": "large",
+          "excerpt": "…e. Elf families \"in the Sember\" moved about constantly, never gathering in large numbers anywhere except in response to intruders.</p>"
+        },
+        {
+          "line": 14,
+          "column": 207,
+          "match": "large",
+          "excerpt": "…consist of linked chambers formed by the cradling, living upper boughs of large trees.)</p>"
+        }
+      ]
+    },
+    {
+      "original": "treasure",
+      "translation": "сокровища",
+      "context": "добыча в комнате",
+      "notes": "По заголовкам серии, мн. ч. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-005, PG-007, PG-008, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-018, PG-019, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, RT-003, RT-009, RT-013, RT-015, RT-019, BK-002, BK-007, BK-009, BK-012, BK-013, BK-014, BK-015, BK-017, BK-019, BK-025, BK-026, BK-027, BK-030, BK-031, RL-012, RL-018, RL-025, RL-039, RL-051, RL-053, RL-055, RL-064, RL-065, RL-067, RL-076, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 852,
+          "match": "treasure",
+          "excerpt": "…he wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024, RL-025, RL-027, RL-029, RL-030, RL-031, RL-032, RL-035, RL-037, RL-038, RL-039, RL-041, RL-042, RL-043, RL-050, RL-051, RL-052, RL-054, RL-057, RL-060, RL-061, RL-068, RL-069, RL-072, RL-073, RL-074, RL-078, RL-080, RL-081, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 240,
+          "match": "human",
+          "excerpt": "…area once again became both sorts of refuge, with the aid of some powerful human and half-elf druids working along its borders. One such was Aubaerus the R…"
+        },
+        {
+          "line": 12,
+          "column": 113,
+          "match": "human",
+          "excerpt": "…rior bands such as the one led by Alok Silverspear, elves disappeared from human contact, and word was spread that they'd all died or been driven out by gr…"
+        },
+        {
+          "line": 13,
+          "column": 79,
+          "match": "humans",
+          "excerpt": "…align=\"LEFT\">To this day, there are no permanent settlements (at least, as humans understand the term) in Semberholme. An unobservant traveler blundering th…"
+        }
+      ]
+    },
+    {
+      "original": "magical",
+      "translation": "магическая",
+      "context": "тип ловушки",
+      "notes": "По механизму, ж. · RU-008, RU-010, RU-015, RU-018, RU-024, BK-009",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 548,
+          "match": "magical",
+          "excerpt": "…function as a magnifying lens, have a hidden carry-cavity for medicinal or magical powder, and have the powers of a <i>lantern of revealing</i>, a <i>periapt…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 378,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "demons",
+      "translation": "демон",
+      "context": "обитатели Бездны",
+      "notes": "Гринвуд, м. · RU-010, PG-007, PG-014, PG-020, PG-021, PG-026, PG-029, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 256,
+          "match": "demons",
+          "excerpt": "…en out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole…"
+        }
+      ]
+    },
+    {
+      "original": "line",
+      "translation": "линия",
+      "context": "форма области действия молнии",
+      "notes": "По геометрии заклинания, ж. · RU-010, RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 75,
+          "match": "lines",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>mii…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 102,
+          "match": "Queen",
+          "excerpt": "…we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        },
+        {
+          "line": 5,
+          "column": 24,
+          "match": "queen",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as…"
+        },
+        {
+          "line": 17,
+          "column": 74,
+          "match": "Queen",
+          "excerpt": "<p align=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.…"
+        }
+      ]
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "фигура в комнате",
+      "notes": "Гринвуд, м., K на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 36,
+          "match": "King",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as ever, rules…"
+        },
+        {
+          "line": 17,
+          "column": 65,
+          "match": "King",
+          "excerpt": "<p align=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031, RL-033, RL-043, RL-051, RL-072, RL-074, RL-075, RL-079, RL-084",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 95,
+          "match": "Dragon",
+          "excerpt": "…\"Could we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Wisdom",
+      "translation": "Мудрость",
+      "context": "характеристика D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-019",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 93,
+          "match": "wisdom",
+          "excerpt": "…b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as ever, rules me.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "DR",
+      "translation": "ЛД",
+      "context": "летосчисление Долин",
+      "notes": "Гринвуд, после года, не склоняется · RU-019, RU-024, RU-028, PG-001, PG-002, PG-005, PG-008, PG-012, PG-013, PG-014, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-030, RT-008, RT-010, RT-011, BK-014, BK-017, BK-021, BK-026, RL-016, RL-017, RL-052, RL-060, RL-061, RL-068, RL-079, RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 53,
+          "match": "DR",
+          "excerpt": "<p align=\"LEFT\">At the end of the Year of Doom (714 DR), the most powerful and influential surviving elves of Cormanthyr made the…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "warrior",
+      "translation": "воин",
+      "context": "изображение на саркофаге",
+      "notes": "Гринвуд, м., здесь не класс НИП · RU-020, PG-015",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 35,
+          "match": "warrior",
+          "excerpt": "<p align=\"LEFT\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from huma…"
+        }
+      ]
+    },
+    {
+      "original": "spike",
+      "translation": "железный штырь",
+      "context": "упор для двери",
+      "notes": "По назначению, м. · RU-024, RU-028, RT-017",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 255,
+          "match": "spike",
+          "excerpt": "…aps to greet intruders, from dells planted with carnivorous forest life to spike-pits (wherein the spikes were magically-altered living needletrunk trees)…"
+        },
+        {
+          "line": 11,
+          "column": 279,
+          "match": "spikes",
+          "excerpt": "…from dells planted with carnivorous forest life to spike-pits (wherein the spikes were magically-altered living needletrunk trees) to gigantic deadfalls of…"
+        }
+      ]
+    },
+    {
+      "original": "gems",
+      "translation": "самоцвет",
+      "context": "добыча из тела верёвочника",
+      "notes": "По обеим подборкам, м., самоцветы · RU-008, RU-015, RU-025, RU-028, PG-003, PG-005, PG-007, PG-010, PG-014, PG-023, PG-024, RT-004, RT-011, RT-014, BK-006, BK-009, BK-010, BK-013, BK-021, BK-027, BK-031, BK-032, RL-012, RL-021, RL-033, RL-034, RL-053, RL-060, RL-068, RL-076, RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 811,
+          "match": "gems",
+          "excerpt": "…en magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Cavern",
+      "translation": "Пещера",
+      "context": "общая локация на первом уровне для комнат 22–24",
+      "notes": "По заголовку и плану, ж., в тексте также большая пещера · RU-025, RU-026, RU-027, RU-028",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 234,
+          "match": "caverns",
+          "excerpt": "…and thousands of hidden caches (mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings). Sember…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 809,
+          "match": "water",
+          "excerpt": "…lways know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Coins",
+      "translation": "монеты",
+      "context": "клады на берегу",
+      "notes": "По легенде, мн. ч. · RU-015, RU-021, RU-026, RU-028, PG-025, BK-001, BK-010, BK-013, BK-022, BK-025, BK-031, RL-005, RL-017, RL-019, RL-029, RL-033, RL-034, RL-038, RL-039, RL-045, RL-046, RL-047, RL-048, RL-053, RL-055, RL-059, RL-060, RL-071, RL-076, RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 802,
+          "match": "coins",
+          "excerpt": "…sumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Level 1 Cavern, Part 2",
+      "translation": "Пещера первого уровня, часть 2",
+      "context": "внутритекстовый вариант заголовка комнаты 23",
+      "notes": "Как в первой части, ж. · RU-027, RU-028",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 26,
+          "match": "Part 2",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        },
+        {
+          "line": 3,
+          "column": 38,
+          "match": "Part 2",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "DR",
+      "translation": "СУ",
+      "context": "снижение урона в параметрах",
+      "notes": "По полной форме, ср., отдельно от летосчисления ЛД · RU-028, PG-010, PG-011, PG-012, PG-015, PG-017, PG-019, PG-021, PG-022, PG-023",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 53,
+          "match": "DR",
+          "excerpt": "<p align=\"LEFT\">At the end of the Year of Doom (714 DR), the most powerful and influential surviving elves of Cormanthyr made the…"
+        }
+      ]
+    },
+    {
+      "original": "poison",
+      "translation": "яд",
+      "context": "H, сокровища, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-005, PG-008, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-025, PG-026, PG-028, PG-030, RT-021, BK-004, BK-010, BK-011, BK-016, BK-022, BK-027, BK-032, RL-011, RL-012, RL-027, RL-032, RL-039, RL-041, RL-046, RL-049, RL-053, RL-054, RL-061, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 648,
+          "match": "poison",
+          "excerpt": "…the powers of a <i>lantern of revealing</i>, a <i>periapt of proof against poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember el…"
+        }
+      ]
+    },
+    {
+      "original": "Myth Drannor",
+      "translation": "Миф Драннор",
+      "context": "город эльфов",
+      "notes": "По Гринвуду, м., Миф Драннора · PG-001, PG-004, PG-005, PG-016, PG-023, RT-003, RT-004, RL-029, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 300,
+          "match": "Myth Drannor",
+          "excerpt": "…ings and learn the ways of the forests rather than the clash and bustle of Myth Drannor or the lassitude and depression of ill and exhausted Tel-quessir) had move…"
+        },
+        {
+          "line": 8,
+          "column": 35,
+          "match": "Myth Drannor",
+          "excerpt": "<p align=\"LEFT\">After the fall of Myth Drannor (and the attacks on the Tangletrees that left it largely ruined and abando…"
+        }
+      ]
+    },
+    {
+      "original": "devil",
+      "translation": "дьявол",
+      "context": "обитатель пещеры у пятого камня",
+      "notes": "По проекту, м., дьявола · PG-001, PG-005, PG-011, PG-020, PG-026, PG-030, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 267,
+          "match": "devils",
+          "excerpt": "…reat lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole, visible e…"
+        }
+      ]
+    },
+    {
+      "original": "Evil",
+      "translation": "Зло",
+      "context": "домен клерика",
+      "notes": "По Гринвуду, ср., Зла · PG-002, PG-014, PG-015, PG-020, PG-022, PG-025, PG-030",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 205,
+          "match": "evils",
+          "excerpt": "…d word was spread that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were s…"
+        }
+      ]
+    },
+    {
+      "original": "poison",
+      "translation": "яд",
+      "context": "заклинание",
+      "notes": "По действию, м., отдельно от вещества · PG-002, PG-011, PG-014, PG-022, PG-025",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 648,
+          "match": "poison",
+          "excerpt": "…the powers of a <i>lantern of revealing</i>, a <i>periapt of proof against poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember el…"
+        }
+      ]
+    },
+    {
+      "original": "evil",
+      "translation": "зло",
+      "context": "подтип пришельца",
+      "notes": "Отдельно от домена, ср. · PG-002, PG-011, PG-022",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 205,
+          "match": "evils",
+          "excerpt": "…d word was spread that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were s…"
+        }
+      ]
+    },
+    {
+      "original": "Attacks",
+      "translation": "атаки",
+      "context": "поле параметров существ",
+      "notes": "По названию графы, мн. · RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 57,
+          "match": "attacks",
+          "excerpt": "<p align=\"LEFT\">After the fall of Myth Drannor (and the attacks on the Tangletrees that left it largely ruined and abandoned), the newly m…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "traps",
+      "translation": "ловушки",
+      "context": "способность плута 3.0",
+      "notes": "По авторскому блоку, мн., отдельно от объекта · PG-003, PG-009, PG-014, PG-017, PG-019, PG-020, PG-029, RT-017, RT-021",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 178,
+          "match": "traps",
+          "excerpt": "…l, which was known to be known to foes of Cormanthyr, was even fitted with traps to greet intruders, from dells planted with carnivorous forest life to spi…"
+        },
+        {
+          "line": 16,
+          "column": 152,
+          "match": "traps",
+          "excerpt": "…y the precise locations of not merely landmarks and trails, but dwellings, traps, and thousands of hidden caches (mainly in trees, but also crevices, fores…"
+        }
+      ]
+    },
+    {
+      "original": "Possessions",
+      "translation": "Имущество",
+      "context": "заголовок списка вещей",
+      "notes": "По назначению, ср. · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-021, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 337,
+          "match": "possessions",
+          "excerpt": "…own cellars of now-vanished ancient buildings). Sember elves have very few possessions. Their adornments usually double as useful everyday items and treble as ma…"
+        }
+      ]
+    },
+    {
+      "original": "druid",
+      "translation": "друид",
+      "context": "класс и член круга, Drd",
+      "notes": "По Гринвуду, м., друида, ж. друидка · PG-004, PG-006, PG-007, PG-008, PG-011, PG-012, PG-013, PG-016, PG-020, PG-026, PG-028, RT-005, RT-009, RT-013, RT-015, RT-019, BK-013, RL-061, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 259,
+          "match": "druids",
+          "excerpt": "…ame both sorts of refuge, with the aid of some powerful human and half-elf druids working along its borders. One such was Aubaerus the Ravenmaster, to whom…"
+        }
+      ]
+    },
+    {
+      "original": "warrior",
+      "translation": "воин",
+      "context": "занятие в противопоставлении садовнику",
+      "notes": "По Гринвуду, м., воина, отдельно от класса и рисунка · PG-004, PG-008, PG-022, PG-024, PG-025, PG-028, PG-030, RT-015, RT-016, RT-017, RT-019, RT-020, BK-006, BK-007, BK-009, BK-012, BK-013, BK-015, BK-017, BK-018, BK-019, BK-021, BK-022, BK-023, BK-027, BK-028, BK-030, BK-032, RL-004, RL-010, RL-027, RL-028, RL-029, RL-058, RL-079, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 35,
+          "match": "warrior",
+          "excerpt": "<p align=\"LEFT\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from huma…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-080, RL-082, RL-083",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "disease",
+      "translation": "болезнь",
+      "context": "категория эффектов",
+      "notes": "По проекту, ж., болезни · PG-005, PG-012, PG-015, PG-017, PG-019, PG-021, PG-022, PG-025, PG-030, RT-015, BK-018, RL-032, RL-041, RL-046, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 234,
+          "match": "disease",
+          "excerpt": "…all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the area. Luvon…"
+        }
+      ]
+    },
+    {
+      "original": "evil",
+      "translation": "злой",
+      "context": "мировоззрение окровавленного существа",
+      "notes": "Отдельно от домена и подтипа, прил. · PG-005, PG-008, PG-010, PG-011, PG-013, PG-014, PG-016, PG-020, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-030, RT-007, RT-019",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 205,
+          "match": "evils",
+          "excerpt": "…d word was spread that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were s…"
+        }
+      ]
+    },
+    {
+      "original": "aid",
+      "translation": "подмога",
+      "context": "заклинание",
+      "notes": "По проекту, ж., подмоги · PG-005, PG-016, PG-017, PG-022",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 219,
+          "match": "aid",
+          "excerpt": "…rotected Semberholme area once again became both sorts of refuge, with the aid of some powerful human and half-elf druids working along its borders. One…"
+        }
+      ]
+    },
+    {
+      "original": "Dragonmere",
+      "translation": "Драконье озеро",
+      "context": "западная часть Моря Упавших Звёзд",
+      "notes": "По Гринвуду, ср., Драконьего озера, у нижней кромки · PG-006, PG-009, RT-005, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 553,
+          "match": "Dragonmere",
+          "excerpt": "…st elves dwelling between the Thunder Peaks, Moonsea, Dragonreach, and the Dragonmere brought their children there to dwell in relative safety from foes. Very f…"
+        }
+      ]
+    },
+    {
+      "original": "half-elf",
+      "translation": "полуэльф",
+      "context": "народ Фарсуна",
+      "notes": "По Гринвуду, м., полуэльфа · PG-009, PG-020, PG-021, PG-025, RT-009, RT-011, BK-021, BK-032, RL-027, RL-031, RL-032, RL-043, RL-061, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 250,
+          "match": "half-elf",
+          "excerpt": "…again became both sorts of refuge, with the aid of some powerful human and half-elf druids working along its borders. One such was Aubaerus the Ravenmaster, t…"
+        }
+      ]
+    },
+    {
+      "original": "gem",
+      "translation": "самоцвет",
+      "context": "слово для перехода в горы Драконьей Челюсти",
+      "notes": "По словарю gems, м., самоцвета, произносится на драконьем · PG-010, PG-019, PG-023, RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 811,
+          "match": "gems",
+          "excerpt": "…en magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        },
+        {
+          "line": 16,
+          "column": 449,
+          "match": "gem",
+          "excerpt": "…double as useful everyday items and treble as magic items. For example, a gem-adorned pendant may function as a magnifying lens, have a hidden carry-cav…"
+        }
+      ]
+    },
+    {
+      "original": "monsters",
+      "translation": "чудовище",
+      "context": "обитатели низкогорий",
+      "notes": "По Гринвуду, ср., чудовища · PG-010, PG-014, PG-021, PG-023, PG-024, PG-026, PG-027, PG-028, PG-029, PG-030, RT-011, RT-013, RT-015, BK-001, BK-002, BK-006, BK-007, BK-008, BK-010, BK-012, BK-013, BK-015, BK-016, BK-018, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-032, RL-001, RL-013, RL-018, RL-021, RL-025, RL-026, RL-027, RL-029, RL-030, RL-032, RL-033, RL-037, RL-043, RL-053, RL-054, RL-056, RL-067, RL-073, RL-075, RL-076, RL-079, RL-081, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 760,
+          "match": "monsters",
+          "excerpt": "…the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the in…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 809,
+          "match": "water",
+          "excerpt": "…lways know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Silvanus",
+      "translation": "Сильванус",
+      "context": "бог природы",
+      "notes": "По Гринвуду, м., Сильвануса · PG-012, BK-013, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 340,
+          "match": "Silvanus",
+          "excerpt": "…working along its borders. One such was Aubaerus the Ravenmaster, to whom Silvanus granted very long life in return for dedication to this task. Aubaerus is…"
+        }
+      ]
+    },
+    {
+      "original": "Cormanthyr",
+      "translation": "Кормантир",
+      "context": "эльфийское королевство",
+      "notes": "По транскрипции, м., Кормантира, историческое государство в отличие от Cormanthor · PG-014, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 29,
+          "match": "Cormanthyr",
+          "excerpt": "<p align=\"LEFT\">By the time Cormanthyr rose to its height, Semberholme had largely been left to insane or sick el…"
+        },
+        {
+          "line": 9,
+          "column": 66,
+          "match": "Cormanthyr",
+          "excerpt": "<p align=\"LEFT\">The elves took a lesson from the strife in which Cormanthyr was shattered -- no matter how impressive and fortress-like a settlement m…"
+        },
+        {
+          "line": 10,
+          "column": 111,
+          "match": "Cormanthyr",
+          "excerpt": "…ear of Doom (714 DR), the most powerful and influential surviving elves of Cormanthyr made the decision to found no new settlements in Semberholme. Instead, the…"
+        },
+        {
+          "line": 11,
+          "column": 145,
+          "match": "Cormanthyr",
+          "excerpt": "…Muirllar were abandoned. Aluiantl, which was known to be known to foes of Cormanthyr, was even fitted with traps to greet intruders, from dells planted with ca…"
+        }
+      ]
+    },
+    {
+      "original": "maze",
+      "translation": "лабиринт",
+      "context": "заклинание",
+      "notes": "По создаваемому пространству, м., лабиринта, со строчной · PG-014, PG-015, BK-009, BK-012",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 454,
+          "match": "maze",
+          "excerpt": "…had moved to the Tangletrees, a bustling community inside its vast barrier maze of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, D…"
+        }
+      ]
+    },
+    {
+      "original": "exhausted",
+      "translation": "истощённый",
+      "context": "усиление утомления",
+      "notes": "По градации состояний, прил. · PG-014",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 356,
+          "match": "exhausted",
+          "excerpt": "…lash and bustle of Myth Drannor or the lassitude and depression of ill and exhausted Tel-quessir) had moved to the Tangletrees, a bustling community inside its…"
+        }
+      ]
+    },
+    {
+      "original": "medallion of thoughts",
+      "translation": "медальон мыслей",
+      "context": "имущество Ззарки",
+      "notes": "По эффекту, м., медальона · PG-015, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 693,
+          "match": "medallion of thoughts",
+          "excerpt": "…a <i>periapt of proof against poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other suppli…"
+        }
+      ]
+    },
+    {
+      "original": "Thunder Peaks",
+      "translation": "Громовые Пики",
+      "context": "горы на юге карты",
+      "notes": "По Гринвуду, мн., Пиков · PG-016, PG-022, RT-002, RT-004, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 508,
+          "match": "Thunder Peaks",
+          "excerpt": "…ide its vast barrier maze of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, Dragonreach, and the Dragonmere brought their children there to…"
+        },
+        {
+          "line": 12,
+          "column": 572,
+          "match": "Thunder Peaks",
+          "excerpt": "…nforming all who asked that the elves were gone from the lands east of the Thunder Peaks, a deceit Elminster and other allies of the elves willingly abetted). Rumo…"
+        }
+      ]
+    },
+    {
+      "original": "Height",
+      "translation": "рост",
+      "context": "параметры персонажей",
+      "notes": "По паре рост и вес, м., роста · PG-017, PG-021, PG-022, PG-023, PG-029, RT-021",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 52,
+          "match": "height",
+          "excerpt": "<p align=\"LEFT\">By the time Cormanthyr rose to its height, Semberholme had largely been left to insane or sick elves. The birthing a…"
+        }
+      ]
+    },
+    {
+      "original": "Wizard Spells/Day",
+      "translation": "заклинания волшебника в день",
+      "context": "число заклинаний за сутки",
+      "notes": "По названию параметра, мн., заклинаний · PG-017",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 25,
+          "match": "day",
+          "excerpt": "<p align=\"LEFT\">To this day, there are no permanent settlements (at least, as humans understand the te…"
+        }
+      ]
+    },
+    {
+      "original": "pearl of power",
+      "translation": "жемчужина силы",
+      "context": "магический предмет",
+      "notes": "По названию, ж., жемчужины · PG-017, PG-019, PG-022, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 665,
+          "match": "pearl of power",
+          "excerpt": "…i>lantern of revealing</i>, a <i>periapt of proof against poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember elves always know where wea…"
+        }
+      ]
+    },
+    {
+      "original": "Undeath",
+      "translation": "Нежизнь",
+      "context": "домен клерика",
+      "notes": "По undeath, ж., Нежизни · PG-019",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 219,
+          "match": "undeath",
+          "excerpt": "…ead that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in…"
+        }
+      ]
+    },
+    {
+      "original": "Cloak",
+      "translation": "Плащ",
+      "context": "член организации",
+      "notes": "По «Утраченным преданиям» № 15, м., Плаща · PG-019",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 825,
+          "match": "cloaks",
+          "excerpt": "…weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "rope",
+      "translation": "верёвка",
+      "context": "снаряжение",
+      "notes": "По контексту, ж., верёвки · PG-020, RT-021, BK-010, BK-013, BK-014, BK-020, RL-034, RL-061, RL-076, RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 61,
+          "match": "rope",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is kn…"
+        }
+      ]
+    },
+    {
+      "original": "Retreat",
+      "translation": "Исход",
+      "context": "переселение эльфов",
+      "notes": "По «Истории Севера», м., Исхода · PG-020",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 392,
+          "match": "retreat",
+          "excerpt": "…Greencloak, the sole, visible elf envoy, 'confirmed' these menaces and the retreat of all but a handful of terrified or insane Tel-quessir (repeatedly -- and…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 75,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        },
+        {
+          "line": 6,
+          "column": 109,
+          "match": "s",
+          "excerpt": "…ilfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "doom",
+      "translation": "рок",
+      "context": "заклинание в параметрах",
+      "notes": "По действию и форме названия заклинания, склоняется по главному слову · PG-022, PG-030",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 43,
+          "match": "Doom",
+          "excerpt": "<p align=\"LEFT\">At the end of the Year of Doom (714 DR), the most powerful and influential surviving elves of Cormanthyr…"
+        }
+      ]
+    },
+    {
+      "original": "evil",
+      "translation": "зло",
+      "context": "угроза в руинах",
+      "notes": "По значению, ср., зла, отдельно от подтипа · PG-023, PG-024, PG-026, PG-028, PG-030, RT-009, RT-012, RL-011",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 205,
+          "match": "evils",
+          "excerpt": "…d word was spread that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were s…"
+        }
+      ]
+    },
+    {
+      "original": "elven",
+      "translation": "эльфийский",
+      "context": "дом и древние королевства",
+      "notes": "От эльф, прил., не язык · PG-023, PG-024, PG-027, PG-030, RT-004, RT-012, RT-015, RT-017, BK-004, BK-021, RL-015, RL-016, RL-018, RL-051, RL-055, RL-081, RL-082, RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 328,
+          "match": "elven",
+          "excerpt": "…d cache caves were constructed all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spo…"
+        },
+        {
+          "line": 12,
+          "column": 733,
+          "match": "elven",
+          "excerpt": "…mors were even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or ge…"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 362,
+          "match": "long",
+          "excerpt": "…ders. One such was Aubaerus the Ravenmaster, to whom Silvanus granted very long life in return for dedication to this task. Aubaerus is still alive and ha…"
+        }
+      ]
+    },
+    {
+      "original": "demon",
+      "translation": "демон",
+      "context": "вид существа, хозяйка башни",
+      "notes": "По виду марилит, м., демона · PG-025",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 256,
+          "match": "demons",
+          "excerpt": "…en out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 101,
+          "match": "up",
+          "excerpt": "…next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 397,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "evil",
+      "translation": "злой",
+      "context": "дескриптор заклинаний домена Зла",
+      "notes": "По домену, прил., отдельно от подтипа и мировоззрения · PG-025",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 205,
+          "match": "evils",
+          "excerpt": "…d word was spread that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were s…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 75,
+          "match": "s",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        },
+        {
+          "line": 6,
+          "column": 109,
+          "match": "s",
+          "excerpt": "…ilfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Area",
+      "translation": "область",
+      "context": "параметр заклинания",
+      "notes": "По охвату, ж., области · PG-029",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 165,
+          "match": "area",
+          "excerpt": "…eft it largely ruined and abandoned), the newly mist-protected Semberholme area once again became both sorts of refuge, with the aid of some powerful huma…"
+        },
+        {
+          "line": 10,
+          "column": 297,
+          "match": "area",
+          "excerpt": "…yle. Thousands of tree homes and cache caves were constructed all over the area, aided by the traditional elven 'gardening' of the woods to foster tree an…"
+        },
+        {
+          "line": 12,
+          "column": 305,
+          "match": "area",
+          "excerpt": "…ic, disease, and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole, visible elf envoy, 'confirmed' these menaces…"
+        }
+      ]
+    },
+    {
+      "original": "Permanent",
+      "translation": "постоянная",
+      "context": "длительность",
+      "notes": "По длительности действия, прил. · PG-029, BK-018, BK-031",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 43,
+          "match": "permanent",
+          "excerpt": "<p align=\"LEFT\">To this day, there are no permanent settlements (at least, as humans understand the term) in Semberholme. An u…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "преодоление снижения урона",
+      "notes": "По типу СУ, ж., магии, отдельно от домена · PG-030",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 227,
+          "match": "magic",
+          "excerpt": "…they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the ar…"
+        },
+        {
+          "line": 12,
+          "column": 706,
+          "match": "magics",
+          "excerpt": "…lves willingly abetted). Rumors were even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderl…"
+        },
+        {
+          "line": 12,
+          "column": 739,
+          "match": "magic",
+          "excerpt": "…ere even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so…"
+        },
+        {
+          "line": 16,
+          "column": 421,
+          "match": "magic",
+          "excerpt": "…ns. Their adornments usually double as useful everyday items and treble as magic items. For example, a gem-adorned pendant may function as a magnifying len…"
+        },
+        {
+          "line": 16,
+          "column": 760,
+          "match": "magic",
+          "excerpt": "…or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blanket…"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "кольцо",
+      "context": "магический предмет бэйнлара",
+      "notes": "По названию предмета, ср., кольца · PG-030, RT-018, BK-010, BK-017, BK-021, BK-031, RL-024, RL-034, RL-037, RL-060, RL-080, RL-081, RL-082, RL-085",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 77,
+          "match": "ring",
+          "excerpt": "…p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Magic",
+      "translation": "Магия",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Магии · PG-030",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 227,
+          "match": "magic",
+          "excerpt": "…they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the ar…"
+        },
+        {
+          "line": 12,
+          "column": 706,
+          "match": "magics",
+          "excerpt": "…lves willingly abetted). Rumors were even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderl…"
+        },
+        {
+          "line": 12,
+          "column": 739,
+          "match": "magic",
+          "excerpt": "…ere even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so…"
+        },
+        {
+          "line": 16,
+          "column": 421,
+          "match": "magic",
+          "excerpt": "…ns. Their adornments usually double as useful everyday items and treble as magic items. For example, a gem-adorned pendant may function as a magnifying len…"
+        },
+        {
+          "line": 16,
+          "column": 760,
+          "match": "magic",
+          "excerpt": "…or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blanket…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 809,
+          "match": "water",
+          "excerpt": "…lways know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Hamlet",
+      "translation": "посёлок",
+      "context": "тип поселения по размеру",
+      "notes": "По отличию от Village в RT-003, м., посёлка · RT-004, RT-013, RT-020, BK-001, BK-007, BK-012, BK-015, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-052, RL-073, RL-078, RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 128,
+          "match": "hamlet",
+          "excerpt": "…nked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>miior</i> (shared flower). Semberholme contains hundreds…"
+        }
+      ]
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "титул правителя",
+      "notes": "По титулу, м., короля, отдельно от шахмат · RU-016, RU-018, PG-004, PG-007, PG-013, PG-030, RT-007, RT-012, RT-016, RT-020, RT-021, BK-001, BK-027, BK-028, BK-029, RL-021, RL-029, RL-056, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 36,
+          "match": "King",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as ever, rules…"
+        },
+        {
+          "line": 17,
+          "column": 65,
+          "match": "King",
+          "excerpt": "<p align=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore…"
+        }
+      ]
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "колдовство чужеземцев",
+      "notes": "По контексту, ж., магии, не тип снижения урона · PG-008, RT-001, RT-005, RT-009, RT-010, RT-011, RT-012, RT-013, RT-015, RT-018, BK-001, BK-002, BK-006, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-023, BK-024, BK-026, BK-029, BK-030, BK-031, BK-032, RL-011, RL-016, RL-019, RL-020, RL-022, RL-023, RL-026, RL-028, RL-029, RL-030, RL-032, RL-035, RL-036, RL-037, RL-042, RL-045, RL-046, RL-051, RL-052, RL-053, RL-054, RL-056, RL-059, RL-064, RL-068, RL-076, RL-080, RL-081, RL-082, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 227,
+          "match": "magic",
+          "excerpt": "…they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the ar…"
+        },
+        {
+          "line": 12,
+          "column": 706,
+          "match": "magics",
+          "excerpt": "…lves willingly abetted). Rumors were even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderl…"
+        },
+        {
+          "line": 12,
+          "column": 739,
+          "match": "magic",
+          "excerpt": "…ere even planted that the crawling undead magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so…"
+        },
+        {
+          "line": 16,
+          "column": 421,
+          "match": "magic",
+          "excerpt": "…ns. Their adornments usually double as useful everyday items and treble as magic items. For example, a gem-adorned pendant may function as a magnifying len…"
+        },
+        {
+          "line": 16,
+          "column": 760,
+          "match": "magic",
+          "excerpt": "…or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blanket…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 82,
+          "match": "Ed Greenwood",
+          "excerpt": "…Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Magical",
+      "translation": "магический",
+      "context": "тип центра власти в поселении",
+      "notes": "По положению перед AL в блоке 3.0, прил., отдельно от ловушек · RT-014",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 548,
+          "match": "magical",
+          "excerpt": "…function as a magnifying lens, have a hidden carry-cavity for medicinal or magical powder, and have the powers of a <i>lantern of revealing</i>, a <i>periapt…"
+        }
+      ]
+    },
+    {
+      "original": "Rumor",
+      "translation": "Слух",
+      "context": "рубрика о свойствах предмета",
+      "notes": "По сообщению учеников, м., слуха · RT-018, RT-019, BK-015",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 656,
+          "match": "Rumors",
+          "excerpt": "…eaks, a deceit Elminster and other allies of the elves willingly abetted). Rumors were even planted that the crawling undead magics fed on and consumed elve…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 82,
+          "match": "Ed",
+          "excerpt": "…Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 85,
+          "match": "Greenwood",
+          "excerpt": "…lmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Thorp",
+      "translation": "хутор",
+      "context": "самый мелкий тип поселения",
+      "notes": "По иерархии поселений на карте, м., хутора · BK-001, BK-015, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-073, RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 113,
+          "match": "thorp",
+          "excerpt": "…lings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>miior</i> (shared flower). Semberholme co…"
+        }
+      ]
+    },
+    {
+      "original": "settlements",
+      "translation": "поселения",
+      "context": "поле описания владений",
+      "notes": "По содержанию списка, мн., поселений · RU-019, RU-026, RU-027, PG-005, PG-013, PG-019, PG-023, PG-024, PG-027, RT-012, RT-017, RT-019, BK-001, BK-002, BK-006, BK-007, BK-008, BK-013, BK-015, BK-020, BK-022, BK-027, BK-030, BK-031, BK-032, RL-031, RL-070, RL-073, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 156,
+          "match": "settlements",
+          "excerpt": "…nfluential surviving elves of Cormanthyr made the decision to found no new settlements in Semberholme. Instead, they adopted a nomadic lifestyle. Thousands of tr…"
+        },
+        {
+          "line": 11,
+          "column": 26,
+          "match": "settlements",
+          "excerpt": "<p align=\"LEFT\">Existing settlements such as Aluiantl, Llanthorn, and Muirllar were abandoned. Aluiantl, which…"
+        },
+        {
+          "line": 13,
+          "column": 53,
+          "match": "settlements",
+          "excerpt": "<p align=\"LEFT\">To this day, there are no permanent settlements (at least, as humans understand the term) in Semberholme. An unobservant t…"
+        },
+        {
+          "line": 15,
+          "column": 233,
+          "match": "settlements",
+          "excerpt": "…/i> (shared flower). Semberholme contains hundreds of miior. Unlike ground settlements, however, these are occupied only from time to time.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwo…"
+        },
+        {
+          "line": 17,
+          "column": 133,
+          "match": "Realmslore",
+          "excerpt": "…re the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 19,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 19,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Well, he’s taken in his last chuteful",
+      "translation": "«Ну вот, принял он свой последний жёлоб»",
+      "context": "поговорка о последней порции",
+      "notes": "По последней порции при погрузке, устойчивая фраза · BK-011",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 21,
+          "match": "Well",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life,…"
+        }
+      ]
+    },
+    {
+      "original": "hunters",
+      "translation": "охотник",
+      "context": "занятие жителей Блоутара",
+      "notes": "По Гринвуду, м., охотника · RU-013, RU-028, PG-019, PG-027, BK-012, BK-013, RL-033, RL-069, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 861,
+          "match": "hunters",
+          "excerpt": "…lands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "bridges",
+      "translation": "мост",
+      "context": "мост через пруд или ручей",
+      "notes": "По назначению, м., моста, отдельно от прозвания моста в BK-013 · RU-020, PG-010, RT-015, BK-014, BK-017, BK-019, RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 66,
+          "match": "bridges",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a…"
+        }
+      ]
+    },
+    {
+      "original": "fortress",
+      "translation": "крепость",
+      "context": "укрепление при пещерах",
+      "notes": "По Гринвуду, ж., крепости · RU-015, RU-016, PG-005, PG-021, PG-023, RT-009, BK-017, BK-019, RL-026, RL-028, RL-035, RL-064, RL-079, RL-085",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 123,
+          "match": "fortress",
+          "excerpt": "…e strife in which Cormanthyr was shattered -- no matter how impressive and fortress-like a settlement may be, it is a fixed-location target that foes can ulti…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051, RL-075, RL-076, RL-077, RL-078, RL-081, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 102,
+          "match": "Queen",
+          "excerpt": "…we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        },
+        {
+          "line": 5,
+          "column": 24,
+          "match": "queen",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as…"
+        },
+        {
+          "line": 17,
+          "column": 74,
+          "match": "Queen",
+          "excerpt": "<p align=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.…"
+        }
+      ]
+    },
+    {
+      "original": "attack",
+      "translation": "атака",
+      "context": "нападение и игровой удар",
+      "notes": "По действию, ж., атаки · RU-022, PG-001, PG-008, PG-018, PG-027, PG-028, RT-001, RT-005, RT-007, RT-010, RT-011, RT-012, RT-015, BK-006, BK-007, BK-008, BK-017, BK-019, BK-023, BK-026, BK-027, BK-031, BK-032, RL-023, RL-025, RL-027, RL-029, RL-032, RL-034, RL-053, RL-079, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 57,
+          "match": "attacks",
+          "excerpt": "<p align=\"LEFT\">After the fall of Myth Drannor (and the attacks on the Tangletrees that left it largely ruined and abandoned), the newly m…"
+        },
+        {
+          "line": 9,
+          "column": 237,
+          "match": "attack",
+          "excerpt": "…s a fixed-location target that foes can ultimately overwhelm with repeated attack.</p>"
+        }
+      ]
+    },
+    {
+      "original": "the Rise",
+      "translation": "Высотка",
+      "context": "одинокий холм у реки",
+      "notes": "По характеру возвышенности, ж., Высотки · BK-032",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 546,
+          "match": "the rise",
+          "excerpt": "…way, the elves created natural walls and tangles that, in combination with the rise and fall of the land, steer intruders along certain routes by making movem…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwo…"
+        },
+        {
+          "line": 17,
+          "column": 133,
+          "match": "Realmslore",
+          "excerpt": "…re the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.</i></p>"
+        },
+        {
+          "line": 19,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 19,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 19,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Filfaeril",
+      "translation": "Филфаэрил",
+      "context": "имя королевы",
+      "notes": "По Гринвуду, ж., не склоняется · RL-002, RL-029, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 33,
+          "match": "Filfaeril",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 95,
+          "match": "Dragon",
+          "excerpt": "…\"Could we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Beyond the Dark Door: Sewers, Cellars, and Secret Passages of Castle Ward",
+      "translation": "«За тёмной дверью. Канализация, подвалы и тайные ходы Замкового района»",
+      "context": "книжка о подземельях",
+      "notes": "По топониму, предложное название · RL-011",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 266,
+          "match": "cellars",
+          "excerpt": "…mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions…"
+        }
+      ]
+    },
+    {
+      "original": "cellars",
+      "translation": "подвал",
+      "context": "часть дома",
+      "notes": "По помещению, м., подвала · RL-011, RL-023, RL-024, RL-025, RL-037, RL-044, RL-058, RL-062, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 266,
+          "match": "cellars",
+          "excerpt": "…mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions…"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "кольцо",
+      "context": "украшение на пальце",
+      "notes": "По предмету, которым стучат по панно, ср., кольца, отдельно от магического предмета · RL-016",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 77,
+          "match": "ring",
+          "excerpt": "…p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "rumor",
+      "translation": "слух",
+      "context": "одно из средств Ларлейка",
+      "notes": "По способу влияния, м., слуха, отдельно от заголовка врезки · RL-021, RL-028, RL-029, RL-030, RL-039, RL-040, RL-053, RL-056, RL-064, RL-065, RL-067, RL-079, RL-080, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 656,
+          "match": "Rumors",
+          "excerpt": "…eaks, a deceit Elminster and other allies of the elves willingly abetted). Rumors were even planted that the crawling undead magics fed on and consumed elve…"
+        }
+      ]
+    },
+    {
+      "original": "Dragonreach",
+      "translation": "Драконий Предел",
+      "context": "область у Внутреннего моря",
+      "notes": "По Гринвуду и zhentarim, м., Драконьего Предела · RL-027, RL-061, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 532,
+          "match": "Dragonreach",
+          "excerpt": "…e of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, Dragonreach, and the Dragonmere brought their children there to dwell in relative safe…"
+        }
+      ]
+    },
+    {
+      "original": "ring",
+      "translation": "круг",
+      "context": "союз бехолдеров, выдающих себя за Ксуллу",
+      "notes": "По контексту группы заговорщиков, м., круга, отдельно от кольца · RL-028",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 77,
+          "match": "ring",
+          "excerpt": "…p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "IV: On the Boil, Part 2",
+      "translation": "IV. Дела кипят, часть 2",
+      "context": "подзаголовок четвёртой части цикла",
+      "notes": "По шапке и первой половине рассказа, мн., дел · RL-029",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 26,
+          "match": "Part 2",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        },
+        {
+          "line": 3,
+          "column": 38,
+          "match": "Part 2",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "pendant",
+      "translation": "подвеска",
+      "context": "предмет для слежки за Каладней",
+      "notes": "По Гринвуду, ж., подвески · RL-029, RL-040, RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 461,
+          "match": "pendant",
+          "excerpt": "…seful everyday items and treble as magic items. For example, a gem-adorned pendant may function as a magnifying lens, have a hidden carry-cavity for medicina…"
+        }
+      ]
+    },
+    {
+      "original": "Wood",
+      "translation": "роща",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По различению меньшего и большего массива деревьев, ж., рощи · RL-031",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 353,
+          "match": "woods",
+          "excerpt": "…ucted all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spots and the shaping of tre…"
+        }
+      ]
+    },
+    {
+      "original": "Forest",
+      "translation": "лес",
+      "context": "слово без нимбранского соответствия",
+      "notes": "По противопоставлению Wood и Forest, м., леса · RL-031",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 256,
+          "match": "forests",
+          "excerpt": "…children could be born amid green growing things and learn the ways of the forests rather than the clash and bustle of Myth Drannor or the lassitude and depr…"
+        },
+        {
+          "line": 11,
+          "column": 240,
+          "match": "forest",
+          "excerpt": "…fitted with traps to greet intruders, from dells planted with carnivorous forest life to spike-pits (wherein the spikes were magically-altered living needl…"
+        },
+        {
+          "line": 16,
+          "column": 227,
+          "match": "forest",
+          "excerpt": "…traps, and thousands of hidden caches (mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings)…"
+        }
+      ]
+    },
+    {
+      "original": "Nimbrian life, coin, and livings",
+      "translation": "нимбрийский уклад жизни, монеты и заработки",
+      "context": "анонс следующего выпуска",
+      "notes": "По авторскому Nimbrian в анонсе, м., уклада · RL-032",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 802,
+          "match": "coins",
+          "excerpt": "…sumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Nimbrian Life, Coin, and Livings",
+      "translation": "Нимбрийский уклад жизни, монеты и заработки",
+      "context": "подзаголовок четвёртой части",
+      "notes": "По анонсу предыдущего выпуска с тем же Nimbrian, м., уклада · RL-033",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 802,
+          "match": "coins",
+          "excerpt": "…sumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "gardening",
+      "translation": "работа в саду",
+      "context": "занятие заключённых",
+      "notes": "По труду на земле, ж., работы · RL-034",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 335,
+          "match": "gardening",
+          "excerpt": "…caves were constructed all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spots and the…"
+        }
+      ]
+    },
+    {
+      "original": "the Fall",
+      "translation": "Падение",
+      "context": "крушение прежнего порядка при падении Лейры и её церкви",
+      "notes": "По контексту и прописной букве, ср., Падения · RL-035",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 23,
+          "match": "the fall",
+          "excerpt": "<p align=\"LEFT\">After the fall of Myth Drannor (and the attacks on the Tangletrees that left it largely r…"
+        }
+      ]
+    },
+    {
+      "original": "cloaks",
+      "translation": "плащи",
+      "context": "одежда нимбральцев",
+      "notes": "По предмету одежды, мн., плащей, отдельно от названия членов организации · RL-035, RL-062, RL-064, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 825,
+          "match": "cloaks",
+          "excerpt": "…weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "weapons",
+      "translation": "оружие",
+      "context": "снаряжение Рыцарей",
+      "notes": "По перечню предметов и видам оружия ниже, ср., оружия · RL-036, RL-045, RL-056, RL-058, RL-062, RL-079, RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 751,
+          "match": "weapons",
+          "excerpt": "…wer</i>, or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks,…"
+        }
+      ]
+    },
+    {
+      "original": "intruder",
+      "translation": "незваный гость",
+      "context": "посторонний, проникший во владения Лордов",
+      "notes": "По вторжению, м., гостя · RL-037, RL-067, RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 583,
+          "match": "intruders",
+          "excerpt": "…and tangles that, in combination with the rise and fall of the land, steer intruders along certain routes by making movement in other directions nigh impossibl…"
+        },
+        {
+          "line": 10,
+          "column": 787,
+          "match": "intruders",
+          "excerpt": "…onstantly, never gathering in large numbers anywhere except in response to intruders.</p>"
+        },
+        {
+          "line": 11,
+          "column": 193,
+          "match": "intruders",
+          "excerpt": "…own to be known to foes of Cormanthyr, was even fitted with traps to greet intruders, from dells planted with carnivorous forest life to spike-pits (wherein th…"
+        }
+      ]
+    },
+    {
+      "original": "refuge",
+      "translation": "убежище",
+      "context": "жилище Лордов, куда может проникнуть чужак",
+      "notes": "По укрытию в Селпире, ср., убежища · RL-037, RL-061, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 202,
+          "match": "refuge",
+          "excerpt": "…the newly mist-protected Semberholme area once again became both sorts of refuge, with the aid of some powerful human and half-elf druids working along its…"
+        }
+      ]
+    },
+    {
+      "original": "wilderlands",
+      "translation": "глушь",
+      "context": "местность за пределами досягаемости дозоров",
+      "notes": "По удалённости от городов, ж., глуши · RL-038, RL-051, RL-076, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 780,
+          "match": "wilderlands",
+          "excerpt": "…magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunte…"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076, RL-077, RL-078, RL-079, RL-080, RL-081, RL-082, RL-083, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "wood",
+      "translation": "дерево",
+      "context": "материал, на который наносят тэйбру",
+      "notes": "По контексту воспламенения, ср., дерева, отдельно от рощи · RL-041, RL-062, RL-070, RL-071, RL-073",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 353,
+          "match": "woods",
+          "excerpt": "…ucted all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spots and the shaping of tre…"
+        }
+      ]
+    },
+    {
+      "original": "dwelling",
+      "translation": "жилой дом",
+      "context": "основная постройка подворья",
+      "notes": "По назначению, м., дома · RL-043, RL-071, RL-072, RL-073, RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 487,
+          "match": "dwelling",
+          "excerpt": "…ustling community inside its vast barrier maze of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, Dragonreach, and the Dragonmere brough…"
+        },
+        {
+          "line": 14,
+          "column": 118,
+          "match": "dwellings",
+          "excerpt": "…es rendered trazaith, means 'living tree homes'. It refers to family-sized dwellings that consist of linked chambers formed by the cradling, living upper bough…"
+        },
+        {
+          "line": 15,
+          "column": 34,
+          "match": "dwellings",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp…"
+        },
+        {
+          "line": 16,
+          "column": 141,
+          "match": "dwellings",
+          "excerpt": "…w intimately the precise locations of not merely landmarks and trails, but dwellings, traps, and thousands of hidden caches (mainly in trees, but also crevices…"
+        }
+      ]
+    },
+    {
+      "original": "tangles",
+      "translation": "путаницы",
+      "context": "сембийское название густых зарослей",
+      "notes": "По переплетению растений, мн., путаниц · RL-043",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 512,
+          "match": "tangles",
+          "excerpt": "…o desired configurations. In this way, the elves created natural walls and tangles that, in combination with the rise and fall of the land, steer intruders a…"
+        }
+      ]
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052, RL-073, RL-074",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "cellar",
+      "translation": "погреб",
+      "context": "подземное помещение под замком",
+      "notes": "По обстановке и расположению, м., погреба · RL-054, RL-071",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 266,
+          "match": "cellars",
+          "excerpt": "…mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions…"
+        }
+      ]
+    },
+    {
+      "original": "Contact",
+      "translation": "контактный",
+      "context": "тип аумрары в таблице ядов",
+      "notes": "По contact poison в № 13, прил., контактного · RL-054",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 119,
+          "match": "contact",
+          "excerpt": "…ands such as the one led by Alok Silverspear, elves disappeared from human contact, and word was spread that they'd all died or been driven out by great lurk…"
+        }
+      ]
+    },
+    {
+      "original": "library",
+      "translation": "библиотека",
+      "context": "сравнение с размерами Вотердипа",
+      "notes": "По Гринвуду, ж., библиотеки · RL-055, RL-077, RL-083",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 128,
+          "match": "libraries",
+          "excerpt": "…nleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance storie…"
+        }
+      ]
+    },
+    {
+      "original": "rope",
+      "translation": "канаты",
+      "context": "снасти, поставляемые флоту",
+      "notes": "По судовому употреблению, мн., канатов, отдельно от верёвки в снаряжении · RL-056, RL-064, RL-069, RL-075, RL-076",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 61,
+          "match": "rope",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is kn…"
+        }
+      ]
+    },
+    {
+      "original": "supplies",
+      "translation": "поставки",
+      "context": "снабжение местности товарами",
+      "notes": "По торговому контексту, мн., поставок · RL-056",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 783,
+          "match": "supplies",
+          "excerpt": "…oughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached ne…"
+        }
+      ]
+    },
+    {
+      "original": "envoy",
+      "translation": "посланник",
+      "context": "служебная роль орсара",
+      "notes": "По Гринвуду и адресатам, м., посланника · RL-057, RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 351,
+          "match": "envoy",
+          "excerpt": "…at were still present in the area. Luvon Greencloak, the sole, visible elf envoy, 'confirmed' these menaces and the retreat of all but a handful of terrifi…"
+        }
+      ]
+    },
+    {
+      "original": "caverns",
+      "translation": "пещеры",
+      "context": "место заточения внутри горы Вотердип",
+      "notes": "По местоположению, мн., пещер, отдельно от комнаты Подгорья · RL-057, RL-067, RL-073, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 234,
+          "match": "caverns",
+          "excerpt": "…and thousands of hidden caches (mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings). Sember…"
+        }
+      ]
+    },
+    {
+      "original": "wood",
+      "translation": "дрова",
+      "context": "топливо для отопления комнат",
+      "notes": "По связи с трутницей, мн., дров, отдельно от дерева как материала · RL-066",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 353,
+          "match": "woods",
+          "excerpt": "…ucted all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spots and the shaping of tre…"
+        }
+      ]
+    },
+    {
+      "original": "lines",
+      "translation": "снасти",
+      "context": "корабельные канаты",
+      "notes": "По пояснению ropes, мн., снастей, отдельно от линии заклинания · RL-069",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 75,
+          "match": "lines",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>mii…"
+        }
+      ]
+    },
+    {
+      "original": "Dragon Queen",
+      "translation": "Королева Дракона",
+      "context": "прозвание Филфаэрил, жены короля Кормира",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., Королевы Дракона, отдельно от WN-027 и Тиамат · RL-070, RL-072, RL-075, RL-076, RL-080, RL-081, RL-085",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 95,
+          "match": "Dragon Queen",
+          "excerpt": "…\"Could we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "cellars",
+      "translation": "погреба",
+      "context": "кратко о хранилищах для корнеплодов",
+      "notes": "По root cellars и cellar, мн., погребов, в том числе отдельно от дома · RL-070",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 266,
+          "match": "cellars",
+          "excerpt": "…mainly in trees, but also crevices, forest caverns, and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions…"
+        }
+      ]
+    },
+    {
+      "original": "Vangerdahast",
+      "translation": "Вангердагаст",
+      "context": "маг, чья сфера переносит королевскую чету",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, м., Вангердагаста · RL-072, RL-076, RL-081, RL-085",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 62,
+          "match": "Vangerdahast",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "King and Queen of Cormyr",
+      "translation": "король и королева Кормира",
+      "context": "Азун и Филфаэрил",
+      "notes": "По парному упоминанию титулов, род. короля и королевы Кормира · RL-072, RL-076, RL-077, RL-078, RL-081, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 65,
+          "match": "King and Queen of Cormyr",
+          "excerpt": "<p align=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "wilderland",
+      "translation": "«дебри»",
+      "context": "местное название глухой лесистой местности на окраинах государств",
+      "notes": "По описанию редких одиночных жилищ, мн., дебрей, оттенок более дикой местности, чем у backland из RL-070 · RL-073, RL-074",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 780,
+          "match": "wilderlands",
+          "excerpt": "…magics fed on and consumed elven magic items and that monsters roamed the wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunte…"
+        }
+      ]
+    },
+    {
+      "original": "land",
+      "translation": "земля",
+      "context": "предмет земельных законов",
+      "notes": "По анонсу RL-074, ж., земли · RL-073, RL-074, RL-079",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 571,
+          "match": "land",
+          "excerpt": "…tural walls and tangles that, in combination with the rise and fall of the land, steer intruders along certain routes by making movement in other directio…"
+        },
+        {
+          "line": 12,
+          "column": 554,
+          "match": "lands",
+          "excerpt": "…ourse falsely -- informing all who asked that the elves were gone from the lands east of the Thunder Peaks, a deceit Elminster and other allies of the elve…"
+        }
+      ]
+    },
+    {
+      "original": "borders",
+      "translation": "границы",
+      "context": "рубежи владений и государств",
+      "notes": "По анонсу RL-074, мн., границ, отдельно от Пограничья · RL-073, RL-074, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 284,
+          "match": "borders",
+          "excerpt": "…with the aid of some powerful human and half-elf druids working along its borders. One such was Aubaerus the Ravenmaster, to whom Silvanus granted very long…"
+        }
+      ]
+    },
+    {
+      "original": "lines",
+      "translation": "канаты",
+      "context": "длинные тросы, по которым спускаются пираты",
+      "notes": "По способу спуска с летучего корабля, мн., канатов, здесь конкретные снасти · RL-075, RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 75,
+          "match": "lines",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>mii…"
+        }
+      ]
+    },
+    {
+      "original": "course",
+      "translation": "курс",
+      "context": "путь судна, неизвестный наблюдателям",
+      "notes": "По навигационному смыслу, м., курса · RL-076",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 478,
+          "match": "course",
+          "excerpt": "…all but a handful of terrified or insane Tel-quessir (repeatedly -- and of course falsely -- informing all who asked that the elves were gone from the lands…"
+        }
+      ]
+    },
+    {
+      "original": "hidden caches",
+      "translation": "тайники",
+      "context": "места хранения рукописей и печатных листков",
+      "notes": "По назначению, мн., тайников · RL-077, RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 176,
+          "match": "hidden caches",
+          "excerpt": "…of not merely landmarks and trails, but dwellings, traps, and thousands of hidden caches (mainly in trees, but also crevices, forest caverns, and even the overgrow…"
+        }
+      ]
+    },
+    {
+      "original": "Paper",
+      "translation": "Бумага",
+      "context": "заголовок раздела о бумаге",
+      "notes": "По материалу для письма, ж., бумаги · RL-077",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 400,
+          "match": "papers",
+          "excerpt": "…slore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "King of Cormyr",
+      "translation": "король Кормира",
+      "context": "титул Азуна в начале сцены",
+      "notes": "По парному King and Queen of Cormyr из RL-072, м., короля Кормира · RL-080, RL-085",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 36,
+          "match": "King of Cormyr",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as ever, rules me.\"</b><…"
+        }
+      ]
+    },
+    {
+      "original": "Queen of Cormyr",
+      "translation": "королева Кормира",
+      "context": "титул Филфаэрил",
+      "notes": "По King and Queen of Cormyr и King of Cormyr, ж., королевы Кормира · RL-081",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 74,
+          "match": "Queen of Cormyr",
+          "excerpt": "<p align=\"LEFT\"><i>In our next column, we'll discover where the King and Queen of Cormyr have ended up and explore another facet of Realmslore with them.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "refuge",
+      "translation": "укрытие",
+      "context": "обычное описание места, отличное от названия safehold",
+      "notes": "По разъяснению Азуна и противопоставлению других укрытий в конце выпуска, ср., укрытия · RL-081, RL-082",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 202,
+          "match": "refuge",
+          "excerpt": "…the newly mist-protected Semberholme area once again became both sorts of refuge, with the aid of some powerful human and half-elf druids working along its…"
+        }
+      ]
+    },
+    {
+      "original": "the fall of Myth Drannor",
+      "translation": "падение Миф Драннора",
+      "context": "катастрофа в эльфийском городе",
+      "notes": "По swords-of-impiltur, ср., падения · RL-081, RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 23,
+          "match": "the fall of Myth Drannor",
+          "excerpt": "<p align=\"LEFT\">After the fall of Myth Drannor (and the attacks on the Tangletrees that left it largely ruined and abando…"
+        }
+      ]
+    },
+    {
+      "original": "Year of Doom",
+      "translation": "Год Гибели",
+      "context": "год падения Миф Драннора",
+      "notes": "По swords-of-impiltur, м., Года Гибели · RL-081, RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 35,
+          "match": "Year of Doom",
+          "excerpt": "<p align=\"LEFT\">At the end of the Year of Doom (714 DR), the most powerful and influential surviving elves of Cormanthyr…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "фигура на доске для игры в «Рыцари и драконы»",
+      "notes": "По названию и описанию игры в RL-081, м., дракона, отдельно от существа и монеты · RL-082",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 95,
+          "match": "Dragon",
+          "excerpt": "…\"Could we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Semberholme",
+      "translation": "Семберхолм",
+      "context": "название цикла, группы эльфийских поселений, озера и его окрестностей",
+      "notes": "По eldreth-veluuthra и тексту обратной ссылки, м., Семберхолма, за пределами пакета встречается также Земберхольм · RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Semberholme",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Semberholme",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 7,
+          "column": 60,
+          "match": "Semberholme",
+          "excerpt": "<p align=\"LEFT\">By the time Cormanthyr rose to its height, Semberholme had largely been left to insane or sick elves. The birthing and child-rear…"
+        },
+        {
+          "line": 7,
+          "column": 710,
+          "match": "Semberholme",
+          "excerpt": "…y frail elder elves and sick elves were taken to the remote tranquility of Semberholme.</p>"
+        },
+        {
+          "line": 8,
+          "column": 153,
+          "match": "Semberholme",
+          "excerpt": "…trees that left it largely ruined and abandoned), the newly mist-protected Semberholme area once again became both sorts of refuge, with the aid of some powerful…"
+        },
+        {
+          "line": 8,
+          "column": 520,
+          "match": "Semberholme",
+          "excerpt": "…oday, some six and a half centuries after first aiding in the \"Shunning of Semberholme.\"</p>"
+        },
+        {
+          "line": 10,
+          "column": 171,
+          "match": "Semberholme",
+          "excerpt": "…iving elves of Cormanthyr made the decision to found no new settlements in Semberholme. Instead, they adopted a nomadic lifestyle. Thousands of tree homes and ca…"
+        },
+        {
+          "line": 13,
+          "column": 110,
+          "match": "Semberholme",
+          "excerpt": "…are no permanent settlements (at least, as humans understand the term) in Semberholme. An unobservant traveler blundering through the region might even think it…"
+        },
+        {
+          "line": 15,
+          "column": 179,
+          "match": "Semberholme",
+          "excerpt": "…ize to a thorp or small hamlet is known as a <i>miior</i> (shared flower). Semberholme contains hundreds of miior. Unlike ground settlements, however, these are…"
+        }
+      ]
+    },
+    {
+      "original": "Legend and Mystery",
+      "translation": "Легенда и тайна",
+      "context": "общий подзаголовок двух выпусков о Семберхолме",
+      "notes": "По шапке RL-084 и RL-085 и ссылке в flutesloot-formulas-for-crafting-popular-magic-items-5e, ж., легенды и тайны · RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 53,
+          "match": "Legend and Mystery",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "mist",
+      "translation": "туман",
+      "context": "угроза, которая окружает королевскую чету",
+      "notes": "По лесной сцене и последующему объяснению чар, м., тумана · RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 138,
+          "match": "mist",
+          "excerpt": "…s on the Tangletrees that left it largely ruined and abandoned), the newly mist-protected Semberholme area once again became both sorts of refuge, with th…"
+        }
+      ]
+    },
+    {
+      "original": "Awed and privileged",
+      "translation": "«Потрясён и польщён»",
+      "context": "иронический повтор Азуна после третьего залпа",
+      "notes": "По паре чести и потрясения в № 7 и реплике Филфаэрил в RL-085, фраза · RL-084",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 45,
+          "match": "awed and privileged",
+          "excerpt": "<p align=\"LEFT\"><b>\"Could we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Sember",
+      "translation": "Сембер",
+      "context": "собственное имя озера в названии Семберхолм",
+      "notes": "По Lake Sember, м., Сембера, при слове озеро не склоняется · RL-084, RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 691,
+          "match": "Sember",
+          "excerpt": "…making movement in other directions nigh impossible. Elf families \"in the Sember\" moved about constantly, never gathering in large numbers anywhere except…"
+        },
+        {
+          "line": 16,
+          "column": 50,
+          "match": "Sember",
+          "excerpt": "<p align=\"LEFT\">As a result of their lifestyles, Sember elves know intimately the precise locations of not merely landmarks and tr…"
+        },
+        {
+          "line": 16,
+          "column": 310,
+          "match": "Sember",
+          "excerpt": "…averns, and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions. Their adornments usually double as useful…"
+        },
+        {
+          "line": 16,
+          "column": 720,
+          "match": "Sember",
+          "excerpt": "…st poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore: Semberholme (Part 2)",
+      "translation": "Предания Королевств. Семберхолм, часть 2",
+      "context": "полное заглавие HTML с рубрикой",
+      "notes": "По заглавию и авторской нумерации RL-084 и RL-085, мн., Преданий Королевств · RL-085",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore: Semberholme (Part 2)",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        }
+      ]
+    },
+    {
+      "original": "Semberholme (Part 2)",
+      "translation": "Семберхолм, часть 2",
+      "context": "заголовок второй статьи о Семберхолме",
+      "notes": "По шапке и заголовку первой части, м., Семберхолма · RL-085",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "Semberholme (Part 2)",
+          "excerpt": "Realmslore: Semberholme (Part 2)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Semberholme (Part 2)",
+          "excerpt": "<p><b>Realmslore</b> <b>Semberholme (Part 2)</b> <b>Legend and Mystery</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "awed and privileged and elsewhere",
+      "translation": "«потрясён, польщён и где-нибудь в другом месте»",
+      "context": "поправка Филфаэрил к словам Азуна",
+      "notes": "По реплике Awed and privileged в RL-084 и немедленному переносу в другое место, фраза · RL-085",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 45,
+          "match": "awed and privileged and elsewhere",
+          "excerpt": "<p align=\"LEFT\"><b>\"Could we amend that to 'awed and privileged and elsewhere', perhaps,\" the Dragon Queen suggested.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "My queen",
+      "translation": "«королева моя»",
+      "context": "обращение Азуна к жене",
+      "notes": "По обращениям my love и My lord, ж., обращение · RL-085",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 21,
+          "match": "My queen",
+          "excerpt": "<p align=\"LEFT\"><b>\"My queen,\" the King of Cormyr replied, putting an arm around her, \"your wisdom, as…"
+        }
+      ]
+    },
+    {
+      "original": "Vangerdahast's ring",
+      "translation": "кольцо Вангердагаста",
+      "context": "кольцо, уносящее супругов из Семберхолма",
+      "notes": "По Vangey's ring в RL-080 и RL-082, ср., кольца · RL-085",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 62,
+          "match": "Vangerdahast's ring",
+          "excerpt": "<p align=\"LEFT\"><b>\"Well, now,\" Filfaeril observed, as</b><b>Vangerdahast's ring flared into life, \"<i>that's</i> a revelation.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Tel-quessir",
+      "translation": "Тель’Квессир",
+      "context": "самоназвание эльфов",
+      "notes": "По variants-of-one-theme-complete-books-of-elves-adnd2 и N'Tel'Quess в RL-084, собирательное, не склоняется, английский ключ через дефис по тексту · RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 366,
+          "match": "Tel-quessir",
+          "excerpt": "…ustle of Myth Drannor or the lassitude and depression of ill and exhausted Tel-quessir) had moved to the Tangletrees, a bustling community inside its vast barrie…"
+        },
+        {
+          "line": 12,
+          "column": 444,
+          "match": "Tel-quessir",
+          "excerpt": "…these menaces and the retreat of all but a handful of terrified or insane Tel-quessir (repeatedly -- and of course falsely -- informing all who asked that the e…"
+        }
+      ]
+    },
+    {
+      "original": "the Tangletrees",
+      "translation": "Запутанные Деревья",
+      "context": "эльфийское поселение, где рождались и росли дети",
+      "notes": "По названию в eldret-veluutra, мн., Запутанных Деревьев · RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 392,
+          "match": "the Tangletrees",
+          "excerpt": "…he lassitude and depression of ill and exhausted Tel-quessir) had moved to the Tangletrees, a bustling community inside its vast barrier maze of living trees. Most e…"
+        },
+        {
+          "line": 8,
+          "column": 68,
+          "match": "the Tangletrees",
+          "excerpt": "<p align=\"LEFT\">After the fall of Myth Drannor (and the attacks on the Tangletrees that left it largely ruined and abandoned), the newly mist-protected Sembe…"
+        }
+      ]
+    },
+    {
+      "original": "barrier maze",
+      "translation": "защитный лабиринт",
+      "context": "живая преграда вокруг Запутанных Деревьев",
+      "notes": "По назначению, м., лабиринта, отдельно от заклинания · RL-085",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 446,
+          "match": "barrier maze",
+          "excerpt": "…uessir) had moved to the Tangletrees, a bustling community inside its vast barrier maze of living trees. Most elves dwelling between the Thunder Peaks, Moonsea, D…"
+        }
+      ]
+    },
+    {
+      "original": "Aubaerus the Ravenmaster",
+      "translation": "Аубаэрус Повелитель Воронов",
+      "context": "друид, охраняющий рубежи Семберхолма",
+      "notes": "По передаче au и ae и значению прозвища, м., Аубаэруса Повелителя Воронов · RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 306,
+          "match": "Aubaerus the Ravenmaster",
+          "excerpt": "…powerful human and half-elf druids working along its borders. One such was Aubaerus the Ravenmaster, to whom Silvanus granted very long life in return for dedication to this…"
+        }
+      ]
+    },
+    {
+      "original": "Aubaerus",
+      "translation": "Аубаэрус",
+      "context": "имя друида",
+      "notes": "По полному имени, м., Аубаэруса · RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 306,
+          "match": "Aubaerus",
+          "excerpt": "…powerful human and half-elf druids working along its borders. One such was Aubaerus the Ravenmaster, to whom Silvanus granted very long life in return for ded…"
+        },
+        {
+          "line": 8,
+          "column": 411,
+          "match": "Aubaerus",
+          "excerpt": "…hom Silvanus granted very long life in return for dedication to this task. Aubaerus is still alive and hale today, some six and a half centuries after first a…"
+        }
+      ]
+    },
+    {
+      "original": "the Ravenmaster",
+      "translation": "Повелитель Воронов",
+      "context": "прозвище Аубаэруса",
+      "notes": "По raven и master, м., Повелителя Воронов · RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 315,
+          "match": "the Ravenmaster",
+          "excerpt": "…human and half-elf druids working along its borders. One such was Aubaerus the Ravenmaster, to whom Silvanus granted very long life in return for dedication to this…"
+        }
+      ]
+    },
+    {
+      "original": "Shunning of Semberholme",
+      "translation": "«Отваживание чужаков от Семберхолма»",
+      "context": "меры по защите эльфийских земель от нежеланных гостей",
+      "notes": "По описанию туманов в RL-084 и распространению ложных слухов, ср., Отваживания чужаков от Семберхолма · RL-085",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 508,
+          "match": "Shunning of Semberholme",
+          "excerpt": "…e and hale today, some six and a half centuries after first aiding in the \"Shunning of Semberholme.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "tree homes",
+      "translation": "дома на деревьях",
+      "context": "семейные жилища в кронах",
+      "notes": "По описанию в № 12, мн., домов · RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 240,
+          "match": "tree homes",
+          "excerpt": "…ts in Semberholme. Instead, they adopted a nomadic lifestyle. Thousands of tree homes and cache caves were constructed all over the area, aided by the tradition…"
+        },
+        {
+          "line": 14,
+          "column": 79,
+          "match": "tree homes",
+          "excerpt": "…align=\"LEFT\">(Trazaethe, a word sometimes rendered trazaith, means 'living tree homes'. It refers to family-sized dwellings that consist of linked chambers form…"
+        }
+      ]
+    },
+    {
+      "original": "cache caves",
+      "translation": "пещеры-тайники",
+      "context": "хранилища по всему Семберхолму",
+      "notes": "По скрытым запасам в № 14, мн., пещер-тайников · RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 255,
+          "match": "cache caves",
+          "excerpt": "…me. Instead, they adopted a nomadic lifestyle. Thousands of tree homes and cache caves were constructed all over the area, aided by the traditional elven 'garden…"
+        }
+      ]
+    },
+    {
+      "original": "gardening",
+      "translation": "«садоводство»",
+      "context": "эльфийское искусство направлять рост леса",
+      "notes": "По описанию и кавычкам, ср., садоводства, отдельно от занятия заключённых · RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 335,
+          "match": "gardening",
+          "excerpt": "…caves were constructed all over the area, aided by the traditional elven 'gardening' of the woods to foster tree and shrub growth in particular spots and the…"
+        }
+      ]
+    },
+    {
+      "original": "tangles",
+      "translation": "переплетения ветвей",
+      "context": "живые препятствия в лесу",
+      "notes": "По способу формирования зарослей, мн., переплетений, отдельно от сембийского названия · RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 512,
+          "match": "tangles",
+          "excerpt": "…o desired configurations. In this way, the elves created natural walls and tangles that, in combination with the rise and fall of the land, steer intruders a…"
+        }
+      ]
+    },
+    {
+      "original": "in the Sember",
+      "translation": "«в Сембере»",
+      "context": "кратко о землях вокруг озера",
+      "notes": "По кавычкам и Sember elves, м., в Сембере · RL-085",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 684,
+          "match": "in the Sember",
+          "excerpt": "…utes by making movement in other directions nigh impossible. Elf families \"in the Sember\" moved about constantly, never gathering in large numbers anywhere except…"
+        }
+      ]
+    },
+    {
+      "original": "Aluiantl",
+      "translation": "Алуиантл",
+      "context": "покинутое поселение с ловушками",
+      "notes": "По написанию и сочетанию tl, м., Алуиантла · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 46,
+          "match": "Aluiantl",
+          "excerpt": "<p align=\"LEFT\">Existing settlements such as Aluiantl, Llanthorn, and Muirllar were abandoned. Aluiantl, which was known to be k…"
+        },
+        {
+          "line": 11,
+          "column": 96,
+          "match": "Aluiantl",
+          "excerpt": "…ting settlements such as Aluiantl, Llanthorn, and Muirllar were abandoned. Aluiantl, which was known to be known to foes of Cormanthyr, was even fitted with t…"
+        }
+      ]
+    },
+    {
+      "original": "Llanthorn",
+      "translation": "Лланторн",
+      "context": "покинутое поселение Семберхолма",
+      "notes": "По удвоенной начальной согласной и th, м., Лланторна · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 56,
+          "match": "Llanthorn",
+          "excerpt": "<p align=\"LEFT\">Existing settlements such as Aluiantl, Llanthorn, and Muirllar were abandoned. Aluiantl, which was known to be known to foe…"
+        }
+      ]
+    },
+    {
+      "original": "Muirllar",
+      "translation": "Муирллар",
+      "context": "покинутое поселение Семберхолма",
+      "notes": "По написанию и удвоенной l, м., Муирллара · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 71,
+          "match": "Muirllar",
+          "excerpt": "<p align=\"LEFT\">Existing settlements such as Aluiantl, Llanthorn, and Muirllar were abandoned. Aluiantl, which was known to be known to foes of Cormanthy…"
+        }
+      ]
+    },
+    {
+      "original": "carnivorous forest life",
+      "translation": "хищные лесные растения",
+      "context": "чем засажены лощины",
+      "notes": "По planted with в перечислении ловушек, мн., растений · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 228,
+          "match": "carnivorous forest life",
+          "excerpt": "…yr, was even fitted with traps to greet intruders, from dells planted with carnivorous forest life to spike-pits (wherein the spikes were magically-altered living needletrun…"
+        }
+      ]
+    },
+    {
+      "original": "spike-pits",
+      "translation": "ловчие ямы с кольями",
+      "context": "ловушки из живых деревьев",
+      "notes": "По pitfall traps в BK-028 и колющим стволам, мн., ям · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 255,
+          "match": "spike-pits",
+          "excerpt": "…aps to greet intruders, from dells planted with carnivorous forest life to spike-pits (wherein the spikes were magically-altered living needletrunk trees) to gi…"
+        }
+      ]
+    },
+    {
+      "original": "needletrunk trees",
+      "translation": "иглостволы",
+      "context": "деревья, превращённые в колья с помощью магии",
+      "notes": "По needle и trunk и устройству ловушки, мн., иглостволов · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 316,
+          "match": "needletrunk trees",
+          "excerpt": "…orest life to spike-pits (wherein the spikes were magically-altered living needletrunk trees) to gigantic deadfalls of immense, delicately-balanced -- and still-growin…"
+        }
+      ]
+    },
+    {
+      "original": "deadfalls",
+      "translation": "давящие ловушки",
+      "context": "падающие на чужаков деревья",
+      "notes": "По устройству из уравновешенных деревьев, мн., ловушек · RL-085",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 347,
+          "match": "deadfalls",
+          "excerpt": "…in the spikes were magically-altered living needletrunk trees) to gigantic deadfalls of immense, delicately-balanced -- and still-growing! -- trees.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Alok Silverspear",
+      "translation": "Алок Серебряное Копьё",
+      "context": "предводитель отряда воинов",
+      "notes": "По имени и значению фамилии, м., Алока Серебряное Копьё · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 72,
+          "match": "Alok Silverspear",
+          "excerpt": "<p align=\"LEFT\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from human contact, and word was spread that they'd all…"
+        }
+      ]
+    },
+    {
+      "original": "Alok",
+      "translation": "Алок",
+      "context": "имя предводителя отряда",
+      "notes": "По полному имени, м., Алока · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 72,
+          "match": "Alok",
+          "excerpt": "<p align=\"LEFT\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from human contact, and word was spread tha…"
+        }
+      ]
+    },
+    {
+      "original": "Silverspear",
+      "translation": "Серебряное Копьё",
+      "context": "вторая часть имени Алока",
+      "notes": "По сложению silver и spear, ср., при мужском имени без изменения · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 77,
+          "match": "Silverspear",
+          "excerpt": "…p align=\"LEFT\">Aside from roving warrior bands such as the one led by Alok Silverspear, elves disappeared from human contact, and word was spread that they'd all…"
+        }
+      ]
+    },
+    {
+      "original": "fell undeath magic",
+      "translation": "зловещая магия нежизни",
+      "context": "угроза из слухов об исчезновении эльфов",
+      "notes": "По undeath и fell magic, ж., магии · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 214,
+          "match": "fell undeath magic",
+          "excerpt": "…s spread that they'd all died or been driven out by great lurking evils of fell undeath magic, disease, and prowling demons and devils that were still present in the ar…"
+        }
+      ]
+    },
+    {
+      "original": "Luvon Greencloak",
+      "translation": "Лувон Зелёный Плащ",
+      "context": "единственный посланник эльфов, появлявшийся на людях",
+      "notes": "По moonstars, м., Лувона Зелёного Плаща · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 311,
+          "match": "Luvon Greencloak",
+          "excerpt": "…sease, and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole, visible elf envoy, 'confirmed' these menaces and the retreat of…"
+        }
+      ]
+    },
+    {
+      "original": "Luvon",
+      "translation": "Лувон",
+      "context": "имя посланника",
+      "notes": "По полному имени в moonstars, м., Лувона · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 311,
+          "match": "Luvon",
+          "excerpt": "…sease, and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole, visible elf envoy, 'confirmed' these menaces and the…"
+        }
+      ]
+    },
+    {
+      "original": "Greencloak",
+      "translation": "Зелёный Плащ",
+      "context": "вторая часть имени Лувона",
+      "notes": "По полному имени в moonstars, м., Зелёного Плаща · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 317,
+          "match": "Greencloak",
+          "excerpt": "…and prowling demons and devils that were still present in the area. Luvon Greencloak, the sole, visible elf envoy, 'confirmed' these menaces and the retreat of…"
+        }
+      ]
+    },
+    {
+      "original": "treasure-hunters",
+      "translation": "охотники за сокровищами",
+      "context": "кого должны отпугнуть слухи о пропаже ценностей",
+      "notes": "По hunters и treasure, мн., охотников · RL-085",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 852,
+          "match": "treasure-hunters",
+          "excerpt": "…he wilderlands consuming coins or gems, so as to discourage the inevitable treasure-hunters.</p>"
+        }
+      ]
+    },
+    {
+      "original": "trazaethe",
+      "translation": "тразаэт",
+      "context": "семейное жилище из живых ветвей",
+      "notes": "По передаче ae и th и пояснению в № 12, м., тразаэта, мн., тразаэтов · RL-085",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 291,
+          "match": "trazaethe",
+          "excerpt": "…s -- even as they trudged right past many of the literally thousands of <i>trazaethe</i> overhead.</p>"
+        },
+        {
+          "line": 14,
+          "column": 18,
+          "match": "Trazaethe",
+          "excerpt": "<p align=\"LEFT\">(Trazaethe, a word sometimes rendered trazaith, means 'living tree homes'. It refers…"
+        }
+      ]
+    },
+    {
+      "original": "trazaith",
+      "translation": "тразайт",
+      "context": "вариант названия тразаэта",
+      "notes": "По передаче ai и th в варианте названия, м., тразайта · RL-085",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 55,
+          "match": "trazaith",
+          "excerpt": "<p align=\"LEFT\">(Trazaethe, a word sometimes rendered trazaith, means 'living tree homes'. It refers to family-sized dwellings that consi…"
+        }
+      ]
+    },
+    {
+      "original": "living tree homes",
+      "translation": "«дома из живых деревьев»",
+      "context": "буквальное значение trazaethe",
+      "notes": "По объяснению о ветвях, образующих комнаты, мн., домов · RL-085",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 72,
+          "match": "living tree homes",
+          "excerpt": "<p align=\"LEFT\">(Trazaethe, a word sometimes rendered trazaith, means 'living tree homes'. It refers to family-sized dwellings that consist of linked chambers form…"
+        }
+      ]
+    },
+    {
+      "original": "rope-bridges",
+      "translation": "верёвочные мосты",
+      "context": "переходы между домами",
+      "notes": "По устройству, мн., мостов · RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 61,
+          "match": "rope-bridges",
+          "excerpt": "<p align=\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a…"
+        }
+      ]
+    },
+    {
+      "original": "ladders",
+      "translation": "лестницы",
+      "context": "переходы между домами",
+      "notes": "По способу соединения жилищ, мн., лестниц · RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 85,
+          "match": "ladders",
+          "excerpt": "…\"LEFT\">A cluster of elf dwellings (often linked by rope-bridges, lines, or ladders) equal in size to a thorp or small hamlet is known as a <i>miior</i> (shar…"
+        }
+      ]
+    },
+    {
+      "original": "miior",
+      "translation": "мииор",
+      "context": "группа жилищ размером с хутор или небольшой посёлок",
+      "notes": "По написанию с удвоенной i, м., мииора · RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 152,
+          "match": "miior",
+          "excerpt": "…nes, or ladders) equal in size to a thorp or small hamlet is known as a <i>miior</i> (shared flower). Semberholme contains hundreds of miior. Unlike ground…"
+        },
+        {
+          "line": 15,
+          "column": 212,
+          "match": "miior",
+          "excerpt": "…known as a <i>miior</i> (shared flower). Semberholme contains hundreds of miior. Unlike ground settlements, however, these are occupied only from time to…"
+        }
+      ]
+    },
+    {
+      "original": "shared flower",
+      "translation": "«общий цветок»",
+      "context": "буквальное значение miior",
+      "notes": "По совместному использованию соседних жилищ, м., цветка · RL-085",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 163,
+          "match": "shared flower",
+          "excerpt": "…ders) equal in size to a thorp or small hamlet is known as a <i>miior</i> (shared flower). Semberholme contains hundreds of miior. Unlike ground settlements, howev…"
+        }
+      ]
+    },
+    {
+      "original": "Sember elves",
+      "translation": "семберские эльфы",
+      "context": "эльфы Семберхолма",
+      "notes": "По названию края и озера, мн., семберских эльфов · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 50,
+          "match": "Sember elves",
+          "excerpt": "<p align=\"LEFT\">As a result of their lifestyles, Sember elves know intimately the precise locations of not merely landmarks and trails,…"
+        },
+        {
+          "line": 16,
+          "column": 310,
+          "match": "Sember elves",
+          "excerpt": "…averns, and even the overgrown cellars of now-vanished ancient buildings). Sember elves have very few possessions. Their adornments usually double as useful every…"
+        },
+        {
+          "line": 16,
+          "column": 720,
+          "match": "Sember elves",
+          "excerpt": "…st poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clea…"
+        }
+      ]
+    },
+    {
+      "original": "adornments",
+      "translation": "украшения",
+      "context": "вещи эльфов с несколькими назначениями",
+      "notes": "По jewelry и функциям подвески, мн., украшений · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 356,
+          "match": "adornments",
+          "excerpt": "…vanished ancient buildings). Sember elves have very few possessions. Their adornments usually double as useful everyday items and treble as magic items. For exa…"
+        }
+      ]
+    },
+    {
+      "original": "magnifying lens",
+      "translation": "увеличительное стекло",
+      "context": "бытовое применение подвески",
+      "notes": "По функции линзы, ср., стекла · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 487,
+          "match": "magnifying lens",
+          "excerpt": "…reble as magic items. For example, a gem-adorned pendant may function as a magnifying lens, have a hidden carry-cavity for medicinal or magical powder, and have the…"
+        }
+      ]
+    },
+    {
+      "original": "carry-cavity",
+      "translation": "отделение",
+      "context": "полость в подвеске для порошка",
+      "notes": "По назначению, ср., отделения · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 518,
+          "match": "carry-cavity",
+          "excerpt": "…le, a gem-adorned pendant may function as a magnifying lens, have a hidden carry-cavity for medicinal or magical powder, and have the powers of a <i>lantern of re…"
+        }
+      ]
+    },
+    {
+      "original": "medicinal or magical powder",
+      "translation": "лекарственный или волшебный порошок",
+      "context": "вещество в потайном отделении",
+      "notes": "По двум назначениям, м., порошка · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 535,
+          "match": "medicinal or magical powder",
+          "excerpt": "…pendant may function as a magnifying lens, have a hidden carry-cavity for medicinal or magical powder, and have the powers of a <i>lantern of revealing</i>, a <i>periapt of pro…"
+        }
+      ]
+    },
+    {
+      "original": "lantern of revealing",
+      "translation": "фонарь обнаружения",
+      "context": "возможное свойство подвески",
+      "notes": "По названию предмета и назначению фонаря, м., фонаря · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 592,
+          "match": "lantern of revealing",
+          "excerpt": "…carry-cavity for medicinal or magical powder, and have the powers of a <i>lantern of revealing</i>, a <i>periapt of proof against poison</i>, a <i>pearl of power</i>, or…"
+        }
+      ]
+    },
+    {
+      "original": "periapt of proof against poison",
+      "translation": "амулет защиты от яда",
+      "context": "возможное свойство подвески",
+      "notes": "По periapt of health и amulet of proof against detection and location, м., амулета · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 623,
+          "match": "periapt of proof against poison",
+          "excerpt": "…magical powder, and have the powers of a <i>lantern of revealing</i>, a <i>periapt of proof against poison</i>, a <i>pearl of power</i>, or a <i>medallion of thoughts</i>. Sember el…"
+        }
+      ]
+    },
+    {
+      "original": "supplies",
+      "translation": "припасы",
+      "context": "запасы в тайниках семберских эльфов",
+      "notes": "По перечню снаряжения, мн., припасов, отдельно от поставок · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 783,
+          "match": "supplies",
+          "excerpt": "…oughts</i>. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached ne…"
+        }
+      ]
+    },
+    {
+      "original": "bandages",
+      "translation": "бинты",
+      "context": "перевязочные материалы в тайниках",
+      "notes": "По роли в перечне рядом с шинами, мн., бинтов · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 793,
+          "match": "bandages",
+          "excerpt": "…. Sember elves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "clean water",
+      "translation": "чистая вода",
+      "context": "запас на случай необходимости",
+      "notes": "По составу припасов, ж., воды · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 803,
+          "match": "clean water",
+          "excerpt": "…lves always know where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "splints",
+      "translation": "шины",
+      "context": "для фиксации повреждённых конечностей",
+      "notes": "По соседству с бинтами, мн., шин · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 816,
+          "match": "splints",
+          "excerpt": "…now where weapons, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "blankets",
+      "translation": "одеяла",
+      "context": "принадлежности для ночлега",
+      "notes": "По соседству с кроватями, мн., одеял · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 833,
+          "match": "blankets",
+          "excerpt": "…, magic, food, and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cots",
+      "translation": "походные кровати",
+      "context": "постели, которые легко унести с собой",
+      "notes": "По кочевому быту, мн., кроватей · RL-085",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 847,
+          "match": "cots",
+          "excerpt": "…and other supplies (bandages, clean water, splints, cloaks, blankets, and cots) are cached nearby.</p>"
+        }
+      ]
+    }
+  ]
+}

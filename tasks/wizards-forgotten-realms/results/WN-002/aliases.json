@@ -1,0 +1,20 @@
+{
+  "url": "http://archive.wizards.com/default.asp?x=dnd/wn/20011205a",
+  "registry": "\n\n- `src/content/posts/translations/alexandrian-forgotten-realms-arveiaturace-white-wyrm.mdx`\n- `src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx`\n\n",
+  "actual": [
+    {
+      "file": "src/content/posts/translations/alexandrian-forgotten-realms-arveiaturace-white-wyrm.mdx",
+      "sha": "bd6a6a4dab68f9793d134f1c37aee5eac7a717bb627e2731ceb9e91fba3424ab",
+      "exact": 0,
+      "realmsHelps": 3
+    },
+    {
+      "file": "src/content/posts/translations/power-score-how-to-run-storm-kings-thunder.mdx",
+      "sha": "bf67df15c8ccc2aad30c6cfae435cd9346c4f9c053a0014742947a292fd79e60",
+      "exact": 1,
+      "realmsHelps": 0
+    }
+  ],
+  "verifiedAliases": [],
+  "reason": "Нет независимого второго текста версии dnd/wn."
+}

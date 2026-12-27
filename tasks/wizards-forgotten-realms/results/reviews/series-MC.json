@@ -1,0 +1,995 @@
+{
+  "items": [
+    {
+      "id": "MC-001",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 1. Торжество Лунного Света",
+      "originalTitle": "Part 1: Moonlight’s Triumph",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T03:28:44+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829a",
+          "dnd/mc/mc20010829a",
+          "Mintiper's Chapbook - Part 1: Moonlight's Triumph"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b99cd5151877ac941d784d3462d968f33a0cda91108ccc538e6398e30297dee4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-2.jpg": {
+          "sha": "1b4803c4b86437159aace4b595ed1881311a44210152e3c606d42d1ff8486353",
+          "width": 487,
+          "height": 326,
+          "alt": "Перевал Камнешарки и курган Лунного Света к юго-востоку от Сандабара"
+        }
+      },
+      "terms": 242,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "торжество-лунного-света",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "источники",
+        "введение",
+        "торжество-лунного-света-1"
+      ],
+      "references": 237,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 1: Moonlight's Triumph by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829a",
+      "mdxSha256": "72a6e772e3ba0b54b7d2fa594b7109df573081f17772b4fa90bd25cb9e315db3",
+      "draftSha256": "e5dbbe850e01d247a3359967c070f94f126370c4c0f4bca836fd32c005240ed2",
+      "snapshotSha256": "76be978915477621b5b664f31bd61818e304ac5bec13d65dd8a091bf8da913cf",
+      "new": 149,
+      "changedLines": 7
+    },
+    {
+      "id": "MC-002",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 2. Древо стенающих душ",
+      "originalTitle": "Part 2: Tree of Wailing Souls",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T03:32:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829b",
+          "dnd/mc/mc20010829b",
+          "Mintiper's Chapbook - Part 2: Tree of Wailing Souls"
+        ]
+      ],
+      "local": 1,
+      "checksum": "39eaa3a25d2aabc77284240ffa30808d5d89bdba734348b9037d1d7f354ebc22",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-2-tree-of-wailing-souls-1.jpg": {
+          "sha": "faabfe6bba1170db5ac2fd96012e31b2f7b932e6fdf0970891ba0a365d48585d",
+          "width": 488,
+          "height": 258,
+          "alt": "Турлангтор к югу от Сандабара и к западу от перевала Камнешарки"
+        }
+      },
+      "terms": 217,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "древо-стенающих-душ",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "источники",
+        "введение",
+        "древо-стенающих-душ-1"
+      ],
+      "references": 213,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\mintipers-chapbook-part-9-hall-of-mists.mdx"
+      ],
+      "sourceHeading": "Mintiper's Chapbook Part 2: Tree of Wailing Souls by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829b",
+      "mdxSha256": "1f7d7a3311624b50f109b86b313f24b173806fb5ecbd340255bbce0f5c9093c1",
+      "draftSha256": "3a5fd5b1f70b7807bfec4d7c6b1af8b39e2844dca781976b9da3e3f56fe60278",
+      "snapshotSha256": "ee7db6c5fef67973f026981accac0f097ebdf6745ad1104aacbe18410b19899e",
+      "new": 95,
+      "changedLines": 12
+    },
+    {
+      "id": "MC-003",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 3. Золотые листья",
+      "originalTitle": "Part 3: Leaves of Gold",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T03:43:46+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829c",
+          "dnd/mc/mc20010829c",
+          "Mintiper's Chapbook - Part 3: Leaves of Gold"
+        ]
+      ],
+      "local": 1,
+      "checksum": "81db8a0221939dbe6b643edf7e494dcd63ede41e63c1c30883bb16d20f7064ef",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-3-leaves-of-gold-1.jpg": {
+          "sha": "330119fad587a76d773349fc378c59430e3313138bb9851a4e28b10962122ba0",
+          "width": 511,
+          "height": 278,
+          "alt": "Леса Турланга и Высокие Деревья на севере Высокого Леса"
+        }
+      },
+      "terms": 211,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "золотые-листья",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "побеги-посоха-хамагессы",
+        "источники",
+        "введение",
+        "золотые-листья-1"
+      ],
+      "references": 208,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 3: Leaves of Gold by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829c",
+      "mdxSha256": "c91effd495c0397f6a11869af20eed2b10788568c2fbc152bdad7846f2ebe615",
+      "draftSha256": "c98ee6fb4721e87dd04c2103dcca0474c63077c0fa2d8d193457ae5ca314392a",
+      "snapshotSha256": "3577ce33df064a558a6ab81148e2d2a0c0fe50d79221369d633f4c3ab231d3e3",
+      "new": 89,
+      "changedLines": 10
+    },
+    {
+      "id": "MC-004",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 4. Склеп Чёрной Длани",
+      "originalTitle": "Part 4: Crypt of the Black Hand",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T03:46:38+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829d",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829d",
+          "dnd/mc/mc20010829d",
+          "Mintiper's Chapbook - Part 4: Crypt of the Black Hand"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cb4cd23ecfac30b8df02d595d53e3998d69c33175cb12ca4ba8559ec65f21847",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-4-crypt-of-the-black-hand-1.jpg": {
+          "sha": "ae765077921993a900da4bf8771e109123ea5ab4386c0ccbb0abb02f7124618f",
+          "width": 356,
+          "height": 195,
+          "alt": "Склеп Чёрной Длани в толще скалы между двумя ярусами катакомб"
+        }
+      },
+      "terms": 260,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "склеп-чёрной-длани",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "источники",
+        "введение",
+        "склеп-чёрной-длани-1"
+      ],
+      "references": 258,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 4: Crypt of the Black Hand by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829d",
+      "mdxSha256": "93b70ff3fd4185960e825cd533d6f549180b7cd59c3bd6d754d40375b381a436",
+      "draftSha256": "8abdf4b5ceb84ca60311ec14a7c3d787b997a3bcba94cc2f5decb492832d0023",
+      "snapshotSha256": "21f2f84300ed6d69b6fc9775a2a9badbc49db5cdb92d30c65806a16444822269",
+      "new": 135,
+      "changedLines": 9
+    },
+    {
+      "id": "MC-005",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 5. Миф Глаурах",
+      "originalTitle": "Part 5: Myth Glaurach",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T04:00:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829e",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829e",
+          "dnd/mc/mc20010829e",
+          "Mintiper's Chapbook - Part 5: Myth Glaurach"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e838db9658a8db40a6a364c009a051c6c7f3f46f03d62676d963d197986ed430",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9",
+        "#10"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-5-myth-glaurach-1.jpg": {
+          "sha": "6062d0cefbb212b762b2a23d1d229dcd900db8a1303aa1ab98c69515981cc90a",
+          "width": 480,
+          "height": 363,
+          "alt": "Миф Глаурах у слияния рек Когтей к востоку от крепости Адских Врат"
+        }
+      },
+      "terms": 492,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "миф-глаурах",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "источники",
+        "введение",
+        "миф-глаурах-1"
+      ],
+      "references": 486,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 5: Myth Glaurach by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829e",
+      "mdxSha256": "cbee6219598e77bf75fbca4188d475c9375ddbe8a86ea907306912501b7b09ea",
+      "draftSha256": "840b622524dc387ca696d47fb480bccba9f96922de97bf0681a21275e3477916",
+      "snapshotSha256": "5f7c6d2353c35d11764f8196b0bf0ea66620fb6f4ebee4bc8aa011dfeabeae87",
+      "new": 233,
+      "changedLines": 30
+    },
+    {
+      "id": "MC-006",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 6. Тропа Туманов",
+      "originalTitle": "Part 6: Trail of Mists",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T04:05:03+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829f",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829f",
+          "dnd/mc/mc20010829f",
+          "Mintiper's Chapbook - Part 6: Trail of Mists"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c96091c150d8aa954733b64efd26523e960132c4d76e208eaab604de214fa2b1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        }
+      },
+      "terms": 354,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "тропа-туманов",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "источники",
+        "введение",
+        "тропа-туманов-1"
+      ],
+      "references": 347,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 6: Trail of Mists by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829f",
+      "mdxSha256": "e824251987a65ca556ca8ae1d5d421e0744c7d064d1a3dbeb48467a5d748459f",
+      "draftSha256": "958d22dc53e73640f0c96b8bc0f7fbbbc0b73939641cdcf041041d0b60c53481",
+      "snapshotSha256": "61e39779f77120db19f6ec96d676bc5362cdbc2185d00b098d5985043f3c2684",
+      "new": 125,
+      "changedLines": 21
+    },
+    {
+      "id": "MC-007",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 7. Златопламень",
+      "originalTitle": "Part 7: Gildenfire",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T04:09:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829g",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829g",
+          "dnd/mc/mc20010829g",
+          "Mintiper's Chapbook - Part 7: Gildenfire"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1fe4c583906a3b3f48a313c9a14887118885f26e0cacf3c9de4ef1924feba0a6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        }
+      },
+      "terms": 262,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "златопламень",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "источники",
+        "введение",
+        "златопламень-1"
+      ],
+      "references": 261,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 7: Gildenfire by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829g",
+      "mdxSha256": "07b3b4a5251905a691af8871c34bbca8b75987389081d39429de23bc268ad172",
+      "draftSha256": "c01841836f1123365c606be3c701ed65f26986e1438d0821e3f8ed7b6d966ac1",
+      "snapshotSha256": "a02e55fa1590a60965909eddc0bb296e201590bc5bbba832543ae857d459beb1",
+      "new": 122,
+      "changedLines": 7
+    },
+    {
+      "id": "MC-008",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 8. Древо-Прародитель",
+      "originalTitle": "Part 8: Grandfather Tree",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-08-29",
+      "date": "2026-12-27T04:22:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20010829h",
+          "dnd/mc/mc20010829h",
+          "Mintiper's Chapbook - Part 8: Grandfather Tree"
+        ]
+      ],
+      "local": 1,
+      "checksum": "03a3fd072128a2792b3a6e829dc9d772eef77a2069f8ff054fbd73f9ba5dfb6a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8",
+        "#9"
+      ],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-8-grandfather-tree-1.jpg": {
+          "sha": "0b000f43f8f8d62ecda4ce772ad30c8d3ab5b46a801eb6cccf5b7ef5ce357d8f",
+          "width": 143,
+          "height": 267,
+          "alt": "Древо-Прародитель, его корни и Зал Туманов"
+        },
+        "public/images/mintipers-chapbook-part-8-grandfather-tree-2.jpg": {
+          "sha": "39eab3f6aa34b919277d842e61cf1c762ba2447a547fc146e8cea8187fc7b5b4",
+          "width": 456,
+          "height": 848,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 356,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "древо-прародитель",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "источники",
+        "введение",
+        "древо-прародитель-1"
+      ],
+      "references": 354,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\mintipers-chapbook-part-9-hall-of-mists.mdx"
+      ],
+      "sourceHeading": "Mintiper's Chapbook Part 8: Grandfather Tree by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20010829h",
+      "mdxSha256": "0aff9d8f79596941acafbd9771ac208d8d4e5f35749f7fc480c23c11aa5e3d33",
+      "draftSha256": "48d5083dc994c45eef02e1f58ad243891251e309795bbe9f8be46e267c63a6b7",
+      "snapshotSha256": "da0ebe2bbf0941eb9394c95f6ee64c1ff6958adef553f2a8ed9188e6da8ef01b",
+      "new": 150,
+      "changedLines": 16
+    },
+    {
+      "id": "MC-009",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 9. Зал Туманов",
+      "originalTitle": "Part 9: Hall of Mists",
+      "author": "Eric L. Boyd",
+      "listedDate": "2001-10-31",
+      "date": "2026-12-27T04:29:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20011031a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20011031a",
+          "dnd/mc/mc20011031a",
+          "Mintiper's Chapbook - Part 9: Hall of Mists"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7b6081b005cf8f2049ed4913d0354892ea78cb4d155e686d2fd445eb293784a9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [
+        "#1",
+        "#2",
+        "#3",
+        "#4",
+        "#5",
+        "#6",
+        "#7",
+        "#8"
+      ],
+      "inside": [
+        "/posts/forgotten-realms/mintipers-chapbook-part-2-tree-of-wailing-souls",
+        "/posts/forgotten-realms/mintipers-chapbook-part-8-grandfather-tree"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        },
+        "public/images/mintipers-chapbook-part-9-hall-of-mists-1.jpg": {
+          "sha": "5e5a3a0122463fb5c074eaade97bfeb84c630ce2c19d69685e463aedcc0a497d",
+          "width": 262,
+          "height": 214,
+          "alt": "Зал Туманов под корнями Древа-Прародителя"
+        },
+        "public/images/mintipers-chapbook-part-9-hall-of-mists-2.jpg": {
+          "sha": "651249d9ea35b99374569d582ee723b5fb910322cb60e8a24b3e0fa7b147c0f6",
+          "width": 600,
+          "height": 482,
+          "alt": "Полный план"
+        }
+      },
+      "terms": 248,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "зал-туманов",
+        "пометки-хранителя",
+        "примечания-летописца",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "источники",
+        "введение",
+        "зал-туманов-1"
+      ],
+      "references": 246,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 9: Hall of Mists by Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20011031a",
+      "mdxSha256": "22a8a2e68e31f4fbc45890e0234de6769071924d252f2228622f5eb51ac38d89",
+      "draftSha256": "a5ed1508cc6b8569be0795f82380d7a955d349924f312dc37dbab147492a5fcb",
+      "snapshotSha256": "a5450b1d22fb0c04abe84116d5b35631d0166e0e9c1690f97805f06c726b767f",
+      "new": 110,
+      "changedLines": 19
+    },
+    {
+      "id": "MC-010",
+      "state": "done",
+      "title": "Записки Минтипера. Часть 10. Справочник летописца",
+      "originalTitle": "Part 10: Chronicler’s Compendium",
+      "author": "Eric L. Boyd",
+      "listedDate": "2002-01-30",
+      "date": "2026-12-27T04:35:31+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20020130a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/mc/mc20020130a",
+          "dnd/mc/mc20020130a",
+          "Mintiper's Chapbook - Part 10: Chronicler's Compendium"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ef9d4287eddb83bfda3c76775b249ff5f0d82067d708933f1e61ff9afb919cec",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg": {
+          "sha": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+          "width": 87,
+          "height": 74,
+          "alt": "«Записки Минтипера»"
+        }
+      },
+      "terms": 433,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "справочник-летописца",
+        "записки-минтипера-часть-1",
+        "записки-минтипера-часть-2",
+        "записки-минтипера-часть-3",
+        "записки-минтипера-часть-4",
+        "записки-минтипера-часть-5",
+        "записки-минтипера-часть-7",
+        "записки-минтипера-часть-8",
+        "записки-минтипера-часть-9"
+      ],
+      "references": 426,
+      "incoming": [],
+      "sourceHeading": "Mintiper's Chapbook Part 10: Chronicler's Compendium By Eric L. Boyd",
+      "subtitle": null,
+      "x": "dnd/mc/mc20020130a",
+      "mdxSha256": "90abcad0fc46838ad2bf285f9ea70691c7bb019a6fbfd08fa8c234fab2a82e5f",
+      "draftSha256": "11a6daaf9645973fdcae544006f2c17848c329457422af5de4d17d28c5564af6",
+      "snapshotSha256": "d5d6690b4478644146fdb4ce00064df910c5639420e1b6a94dad696e1432ac11",
+      "new": 96,
+      "changedLines": 16
+    }
+  ],
+  "pairs": 3075,
+  "uniqueImages": 10,
+  "new": 1304,
+  "changedLines": 147,
+  "intro": "Минтипер Мунсильвер — один из легендарных бардов (*bards*) Забытых Королевств. По всему Северу у очагов издавна поют песни, читают стихи и рассказывают истории о его приключениях. В Хранилище Мудрецов Сильверимуна хранитель Хранилища записал баллады, стихи и рассказы Одинокого Арфиста. Так появились «Записки Минтипера». В руки вашего летописца попали избранные страницы этой книжки, снабжённые пометками. Здесь, в нашей постоянной рубрике, они и увидят свет.",
+  "compendium": {
+    "1": {
+      "Сильмерхельв": [
+        8,
+        5
+      ],
+      "Цаэлинос": [
+        4,
+        4
+      ],
+      "Камнешарки": [
+        11,
+        5
+      ],
+      "курган": [
+        10,
+        6
+      ],
+      "Нимоар": [
+        2,
+        3
+      ]
+    },
+    "2": {
+      "Урсас": [
+        2,
+        2
+      ],
+      "ковена": [
+        2,
+        6
+      ],
+      "Аталантар": [
+        4,
+        2
+      ]
+    },
+    "3": {
+      "Хамагесс": [
+        13,
+        3
+      ]
+    },
+    "4": {
+      "Джаластер": [
+        2,
+        3
+      ],
+      "Тасми": [
+        2,
+        3
+      ],
+      "Чёрной Длани": [
+        23,
+        3
+      ],
+      "Сильверимун": [
+        11,
+        7
+      ]
+    },
+    "5": {
+      "Делимбийр": [
+        3,
+        3
+      ],
+      "Шаррвен": [
+        3,
+        4
+      ],
+      "Звёздных песен": [
+        1,
+        1
+      ]
+    },
+    "7": {
+      "Сорант": [
+        1,
+        6
+      ],
+      "Лунного Леса": [
+        1,
+        2
+      ],
+      "Златоплам": [
+        14,
+        1
+      ]
+    },
+    "8": {
+      "Моргур": [
+        15,
+        4
+      ],
+      "Гардольфссон": [
+        9,
+        2
+      ],
+      "Рыжего Пони": [
+        3,
+        3
+      ],
+      "Золотого Орла": [
+        1,
+        1
+      ],
+      "576 ЛД": [
+        1,
+        1
+      ]
+    },
+    "9": {
+      "Сфера Звёздных Рун": [
+        1,
+        3
+      ],
+      "Ссс’тасинэ’сс": [
+        1,
+        5
+      ],
+      "Турланг": [
+        1,
+        4
+      ],
+      "превращение посоха": [
+        1,
+        1
+      ]
+    }
+  }
+}

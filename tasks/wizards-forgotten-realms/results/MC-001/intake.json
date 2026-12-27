@@ -1,0 +1,72 @@
+{
+  "id": "MC-001",
+  "slug": "mintipers-chapbook-part-1-moonlights-triumph",
+  "hashes": {
+    "draft": "e5dbbe850e01d247a3359967c070f94f126370c4c0f4bca836fd32c005240ed2",
+    "snapshot": "76be978915477621b5b664f31bd61818e304ac5bec13d65dd8a091bf8da913cf",
+    "glossary": "6dcb106bc46178c2c5c8ef8658b2b053abac3ea0f8db66531235d7ff0b7de4c5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Keeper",
+      "proposed": "хранитель",
+      "current": [
+        "держатель",
+        "управляющий",
+        "хозяин лавки"
+      ]
+    },
+    {
+      "name": "Lady’s College",
+      "proposed": "Колледж Леди",
+      "current": [
+        "Колледж Леди"
+      ]
+    },
+    {
+      "name": "Forgotten Realms",
+      "proposed": "Forgotten Realms",
+      "current": [
+        "Забытые Королевства"
+      ]
+    },
+    {
+      "name": "City of Splendors",
+      "proposed": "City of Splendors",
+      "current": [
+        "Город Великолепия"
+      ]
+    },
+    {
+      "name": "The North",
+      "proposed": "The North",
+      "current": [
+        "Север"
+      ]
+    },
+    {
+      "name": "Cities",
+      "proposed": "Cities",
+      "current": [
+        "города"
+      ]
+    },
+    {
+      "name": "Volo’s Guide to All Things Magical",
+      "proposed": "Volo’s Guide to All Things Magical",
+      "current": [
+        "Volo’s Guide to All Things Magical"
+      ]
+    },
+    {
+      "name": "Hellgate Keep",
+      "proposed": "Hellgate Keep",
+      "current": [
+        "крепость Адских Врат"
+      ]
+    }
+  ]
+}

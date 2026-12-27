@@ -1,0 +1,527 @@
+{
+  "id": "WN-019",
+  "slug": "wyrms-of-the-north-nurvureem",
+  "hashes": {
+    "draft": "0381b847c3dda07a1d57f4cacc892fbb74bbf0d9ab2b760505c1ba501cb3e1d3",
+    "snapshot": "1d8b392499d039f4df94980b07d75d097a6ca3732288748367280052366486de",
+    "glossary": "3172ae319ec815b1dfca9bb431c4199a11ff8f2598ef5086a4d6da505a352c43"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Wyrms of the North: Nurvureem, \"The Dark Lady\"",
+      "proposed": "Змии Севера. Нурвурим, Тёмная Госпожа",
+      "current": [
+        "Змии Севера. Нурвурим, Тёмная Госпожа"
+      ]
+    },
+    {
+      "name": "Nurvureem, “The Dark Lady”",
+      "proposed": "Нурвурим, Тёмная Госпожа",
+      "current": [
+        "Нурвурим, Тёмная Госпожа"
+      ]
+    },
+    {
+      "name": "Nurvureem",
+      "proposed": "Нурвурим",
+      "current": [
+        "Нурвурим"
+      ]
+    },
+    {
+      "name": "The Dark Lady",
+      "proposed": "Тёмная Госпожа",
+      "current": [
+        "Тёмная Госпожа"
+      ]
+    },
+    {
+      "name": "Dragon Magazine #249",
+      "proposed": "журнал Dragon № 249",
+      "current": [
+        "журнал Dragon № 249"
+      ]
+    },
+    {
+      "name": "Rundreth",
+      "proposed": "Рандрет",
+      "current": [
+        "Рандрет"
+      ]
+    },
+    {
+      "name": "My Lady of Shadows",
+      "proposed": "«Моя госпожа теней»",
+      "current": [
+        "«Моя госпожа теней»"
+      ]
+    },
+    {
+      "name": "Inder Braelen",
+      "proposed": "Индер Брейлен",
+      "current": [
+        "Индер Брейлен"
+      ]
+    },
+    {
+      "name": "Inder",
+      "proposed": "Индер",
+      "current": [
+        "Индер"
+      ]
+    },
+    {
+      "name": "Year of the Wave",
+      "proposed": "Год Волны",
+      "current": [
+        "Год Волны"
+      ]
+    },
+    {
+      "name": "Amphail",
+      "proposed": "Амфейл",
+      "current": [
+        "Амфейл"
+      ]
+    },
+    {
+      "name": "Rundreth Manor",
+      "proposed": "усадьба Рандрет",
+      "current": [
+        "усадьба Рандрет"
+      ]
+    },
+    {
+      "name": "warrior-adventurer",
+      "proposed": "воин и искатель приключений",
+      "current": [
+        "воин и искатель приключений"
+      ]
+    },
+    {
+      "name": "Galath Rundreth",
+      "proposed": "Галат Рандрет",
+      "current": [
+        "Галат Рандрет"
+      ]
+    },
+    {
+      "name": "Brothers Skladdar",
+      "proposed": "братья Складдары",
+      "current": [
+        "братья Складдары"
+      ]
+    },
+    {
+      "name": "Skladdar",
+      "proposed": "Складдар",
+      "current": [
+        "Складдар"
+      ]
+    },
+    {
+      "name": "Emvorele the Gentle Blade",
+      "proposed": "Эмворель Нежный Клинок",
+      "current": [
+        "Эмворель Нежный Клинок"
+      ]
+    },
+    {
+      "name": "Emvorele",
+      "proposed": "Эмворель",
+      "current": [
+        "Эмворель"
+      ]
+    },
+    {
+      "name": "the Gentle Blade",
+      "proposed": "Нежный Клинок",
+      "current": [
+        "Нежный Клинок"
+      ]
+    },
+    {
+      "name": "outlaw",
+      "proposed": "разбойник",
+      "current": [
+        "разбойник"
+      ]
+    },
+    {
+      "name": "the Lady",
+      "proposed": "Госпожа",
+      "current": [
+        "Госпожа"
+      ]
+    },
+    {
+      "name": "shapechange",
+      "proposed": "менять облик",
+      "current": [
+        "изменение облика",
+        "менять облик"
+      ]
+    },
+    {
+      "name": "Mage Fair",
+      "proposed": "Ярмарка магов",
+      "current": [
+        "Ярмарка магов"
+      ]
+    },
+    {
+      "name": "drow song dragon",
+      "proposed": "дроу из числа песенных драконов",
+      "current": [
+        "дроу из числа песенных драконов"
+      ]
+    },
+    {
+      "name": "The Drow Dragon",
+      "proposed": "Драконица-дроу",
+      "current": [
+        "Драконица-дроу"
+      ]
+    },
+    {
+      "name": "Bargewright Inn",
+      "proposed": "«Трактир баржестроителя»",
+      "current": [
+        "«Трактир баржестроителя»"
+      ]
+    },
+    {
+      "name": "shroud-spinner",
+      "proposed": "«пряха саванов»",
+      "current": [
+        "«пряха саванов»"
+      ]
+    },
+    {
+      "name": "adult",
+      "proposed": "взрослый",
+      "current": [
+        "взрослый"
+      ]
+    },
+    {
+      "name": "adult shadow dragon",
+      "proposed": "взрослый теневой дракон",
+      "current": [
+        "взрослый теневой дракон"
+      ]
+    },
+    {
+      "name": "Nurvureem's Lair",
+      "proposed": "Логово Нурвурим",
+      "current": [
+        "Логово Нурвурим"
+      ]
+    },
+    {
+      "name": "rockfall traps",
+      "proposed": "ловушки, вызывающие камнепад",
+      "current": [
+        "ловушки, вызывающие камнепад"
+      ]
+    },
+    {
+      "name": "servitor creatures",
+      "proposed": "существа-прислужники",
+      "current": [
+        "существа-прислужники"
+      ]
+    },
+    {
+      "name": "Waterdhavian patrols",
+      "proposed": "вотердипские патрули",
+      "current": [
+        "вотердипские патрули"
+      ]
+    },
+    {
+      "name": "Blazhserblane",
+      "proposed": "Блажсерблейн",
+      "current": [
+        "Блажсерблейн"
+      ]
+    },
+    {
+      "name": "+1 jumping long sword",
+      "proposed": "прыгучий длинный меч +1",
+      "current": [
+        "прыгучий длинный меч +1"
+      ]
+    },
+    {
+      "name": "jumping",
+      "proposed": "прыгучее",
+      "current": [
+        "прыгучее"
+      ]
+    },
+    {
+      "name": "Nurvureem's Domain",
+      "proposed": "Владения Нурвурим",
+      "current": [
+        "Владения Нурвурим"
+      ]
+    },
+    {
+      "name": "Way Inn",
+      "proposed": "«Путевой трактир»",
+      "current": [
+        "«Путевой трактир»"
+      ]
+    },
+    {
+      "name": "Oskalymm the Old",
+      "proposed": "Оскалимм Старый",
+      "current": [
+        "Оскалимм Старый"
+      ]
+    },
+    {
+      "name": "Oskalymm",
+      "proposed": "Оскалимм",
+      "current": [
+        "Оскалимм"
+      ]
+    },
+    {
+      "name": "the Old",
+      "proposed": "Старый",
+      "current": [
+        "Старый"
+      ]
+    },
+    {
+      "name": "Andrathanach",
+      "proposed": "Андратанах",
+      "current": [
+        "Андратанах"
+      ]
+    },
+    {
+      "name": "Noanar's Hold",
+      "proposed": "Твердыня Ноанара",
+      "current": [
+        "Твердыня Ноанара"
+      ]
+    },
+    {
+      "name": "Surpuryte",
+      "proposed": "Сурпурайт",
+      "current": [
+        "Сурпурайт"
+      ]
+    },
+    {
+      "name": "Iiurrendeem",
+      "proposed": "Иуррендим",
+      "current": [
+        "Иуррендим"
+      ]
+    },
+    {
+      "name": "The Deeds of Nurvureem",
+      "proposed": "Деяния Нурвурим",
+      "current": [
+        "Деяния Нурвурим"
+      ]
+    },
+    {
+      "name": "Faithful Few",
+      "proposed": "Горстка Верных",
+      "current": [
+        "Горстка Верных"
+      ]
+    },
+    {
+      "name": "Faithful",
+      "proposed": "Верные",
+      "current": [
+        "Верные"
+      ]
+    },
+    {
+      "name": "shadow/song dragon",
+      "proposed": "теневая и песенная драконица",
+      "current": [
+        "теневая и песенная драконица"
+      ]
+    },
+    {
+      "name": "shadow",
+      "proposed": "тень",
+      "current": [
+        "Тень",
+        "тень"
+      ]
+    },
+    {
+      "name": "cone of shadow",
+      "proposed": "конус тени",
+      "current": [
+        "конус тени"
+      ]
+    },
+    {
+      "name": "shadow blend",
+      "proposed": "слияние с тенями",
+      "current": [
+        "слияние с тенями"
+      ]
+    },
+    {
+      "name": "Profession (seamstress)",
+      "proposed": "Профессия (швея)",
+      "current": [
+        "Профессия (швея)"
+      ]
+    },
+    {
+      "name": "morale penalty",
+      "proposed": "штраф боевого духа",
+      "current": [
+        "штраф боевого духа"
+      ]
+    },
+    {
+      "name": "shadowgloom",
+      "proposed": "теневой сумрак",
+      "current": [
+        "теневой сумрак"
+      ]
+    },
+    {
+      "name": "threesteel",
+      "proposed": "тройная сталь",
+      "current": [
+        "тройная сталь"
+      ]
+    },
+    {
+      "name": "Nurvureem's Fate",
+      "proposed": "Судьба Нурвурим",
+      "current": [
+        "Судьба Нурвурим"
+      ]
+    },
+    {
+      "name": "Angrathos \"Swordshatterer\" of Neverwinter",
+      "proposed": "воин из Невервинтера Ангратос по прозвищу Крушитель Мечей",
+      "current": [
+        "воин из Невервинтера Ангратос по прозвищу Крушитель Мечей"
+      ]
+    },
+    {
+      "name": "Angrathos",
+      "proposed": "Ангратос",
+      "current": [
+        "Ангратос"
+      ]
+    },
+    {
+      "name": "Swordshatterer",
+      "proposed": "Крушитель Мечей",
+      "current": [
+        "Крушитель Мечей"
+      ]
+    },
+    {
+      "name": "Nurvureem's Magic",
+      "proposed": "Магия Нурвурим",
+      "current": [
+        "Магия Нурвурим"
+      ]
+    },
+    {
+      "name": "Gloomcloud",
+      "proposed": "облако сумрака",
+      "current": [
+        "облако сумрака"
+      ]
+    },
+    {
+      "name": "Quickshadow",
+      "proposed": "быстрая тень",
+      "current": [
+        "быстрая тень"
+      ]
+    },
+    {
+      "name": "satyr",
+      "proposed": "сатир",
+      "current": [
+        "сатир"
+      ]
+    },
+    {
+      "name": "shortspear",
+      "proposed": "короткое копьё",
+      "current": [
+        "короткое копьё"
+      ]
+    },
+    {
+      "name": "ranged attack roll",
+      "proposed": "бросок дальнобойной атаки",
+      "current": [
+        "бросок дальнобойной атаки"
+      ]
+    },
+    {
+      "name": "ranged attack bonus",
+      "proposed": "бонус дальнобойной атаки",
+      "current": [
+        "бонус дальнобойной атаки"
+      ]
+    },
+    {
+      "name": "proficient",
+      "proposed": "владеющий оружием",
+      "current": [
+        "владеющий оружием"
+      ]
+    },
+    {
+      "name": "improvised throwing weapon",
+      "proposed": "импровизированное метательное оружие",
+      "current": [
+        "импровизированное метательное оружие"
+      ]
+    },
+    {
+      "name": "smite evil",
+      "proposed": "кара зла",
+      "current": [
+        "кара зла"
+      ]
+    },
+    {
+      "name": "Strength bonus",
+      "proposed": "бонус Силы",
+      "current": [
+        "бонус Силы"
+      ]
+    },
+    {
+      "name": "flanking bonus",
+      "proposed": "бонус за взятие в клещи",
+      "current": [
+        "бонус за взятие в клещи"
+      ]
+    },
+    {
+      "name": "animate objects",
+      "proposed": "оживление предметов",
+      "current": [
+        "оживление предметов"
+      ]
+    }
+  ]
+}

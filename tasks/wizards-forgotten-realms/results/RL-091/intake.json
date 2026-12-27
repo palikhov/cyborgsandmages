@@ -1,0 +1,507 @@
+{
+  "id": "RL-091",
+  "slug": "realmslore-azouns-offspring",
+  "hashes": {
+    "draft": "7f3d13335b2c16552ddc65d2dcfb90124aab197a801c0fbfc338982798606745",
+    "snapshot": "949d3d1b451040fd3b71946876f022232810ffde61b67ca112345aa5564927f9",
+    "glossary": "374e05658d19f64ec77ccdfb7a7c1e78683e315886c0642ea8f63dce1e34acc5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Azoun's Offspring",
+      "proposed": "Предания Королевств. Дети Азуна",
+      "current": [
+        "Предания Королевств. Дети Азуна"
+      ]
+    },
+    {
+      "name": "Azoun's Offspring",
+      "proposed": "Дети Азуна",
+      "current": [
+        "Дети Азуна"
+      ]
+    },
+    {
+      "name": "Azoun’s Offspring",
+      "proposed": "Дети Азуна",
+      "current": [
+        "Дети Азуна"
+      ]
+    },
+    {
+      "name": "ghosts",
+      "proposed": "привидения",
+      "current": [
+        "привидения"
+      ]
+    },
+    {
+      "name": "hallway",
+      "proposed": "коридор",
+      "current": [
+        "коридор"
+      ]
+    },
+    {
+      "name": "double",
+      "proposed": "двойник",
+      "current": [
+        "двойник"
+      ]
+    },
+    {
+      "name": "King Azoun IV",
+      "proposed": "король Азун IV",
+      "current": [
+        "король Азун IV"
+      ]
+    },
+    {
+      "name": "hose",
+      "proposed": "чулки",
+      "current": [
+        "чулки"
+      ]
+    },
+    {
+      "name": "guise",
+      "proposed": "обличье",
+      "current": [
+        "обличье"
+      ]
+    },
+    {
+      "name": "Crowned Purple Dragon of Cormyr",
+      "proposed": "«Венценосный Пурпурный Дракон Кормира»",
+      "current": [
+        "«Венценосный Пурпурный Дракон Кормира»"
+      ]
+    },
+    {
+      "name": "costume",
+      "proposed": "костюм",
+      "current": [
+        "костюм"
+      ]
+    },
+    {
+      "name": "her lord husband",
+      "proposed": "её государь и супруг",
+      "current": [
+        "её государь и супруг"
+      ]
+    },
+    {
+      "name": "false Azoun",
+      "proposed": "лже-Азун",
+      "current": [
+        "лже-Азун"
+      ]
+    },
+    {
+      "name": "false king",
+      "proposed": "лжекороль",
+      "current": [
+        "лжекороль"
+      ]
+    },
+    {
+      "name": "tluin it",
+      "proposed": "«тлуин её»",
+      "current": [
+        "«тлуин её»"
+      ]
+    },
+    {
+      "name": "the wayward wife-conquerings",
+      "proposed": "«беспутные победы над чужими жёнами»",
+      "current": [
+        "«беспутные победы над чужими жёнами»"
+      ]
+    },
+    {
+      "name": "King Azoun IV of Cormyr",
+      "proposed": "король Азун IV Кормирский",
+      "current": [
+        "король Азун IV Кормирский"
+      ]
+    },
+    {
+      "name": "A womanizer among the oh-so-willing",
+      "proposed": "«Бабник среди тех, кто ох как не прочь»",
+      "current": [
+        "«Бабник среди тех, кто ох как не прочь»"
+      ]
+    },
+    {
+      "name": "promenade",
+      "proposed": "«променад»",
+      "current": [
+        "Променад",
+        "«променад»"
+      ]
+    },
+    {
+      "name": "lordlings",
+      "proposed": "юные лорды",
+      "current": [
+        "юные лорды"
+      ]
+    },
+    {
+      "name": "coming out",
+      "proposed": "«выход в свет»",
+      "current": [
+        "«выход в свет»"
+      ]
+    },
+    {
+      "name": "throne chamber",
+      "proposed": "тронный зал",
+      "current": [
+        "тронный зал"
+      ]
+    },
+    {
+      "name": "throne",
+      "proposed": "трон",
+      "current": [
+        "трон"
+      ]
+    },
+    {
+      "name": "state chambers",
+      "proposed": "парадные покои",
+      "current": [
+        "парадные покои"
+      ]
+    },
+    {
+      "name": "the bright new blood and hope of the realm",
+      "proposed": "«молодая кровь, светлая надежда королевства»",
+      "current": [
+        "«молодая кровь, светлая надежда королевства»"
+      ]
+    },
+    {
+      "name": "Moderation, my liege?",
+      "proposed": "«А как насчёт умеренности, государь мой?»",
+      "current": [
+        "«А как насчёт умеренности, государь мой?»"
+      ]
+    },
+    {
+      "name": "my liege",
+      "proposed": "государь мой",
+      "current": [
+        "государь мой"
+      ]
+    },
+    {
+      "name": "royal habits",
+      "proposed": "«королевские привычки»",
+      "current": [
+        "«королевские привычки»"
+      ]
+    },
+    {
+      "name": "offspring",
+      "proposed": "дети",
+      "current": [
+        "дети"
+      ]
+    },
+    {
+      "name": "the Dragon's bastards",
+      "proposed": "«бастарды Дракона»",
+      "current": [
+        "«бастарды Дракона»"
+      ]
+    },
+    {
+      "name": "the Brood",
+      "proposed": "«Выводок»",
+      "current": [
+        "«Выводок»"
+      ]
+    },
+    {
+      "name": "Malaglan Spurbright",
+      "proposed": "Малаглан Спурбрайт",
+      "current": [
+        "Малаглан Спурбрайт"
+      ]
+    },
+    {
+      "name": "Malaglan",
+      "proposed": "Малаглан",
+      "current": [
+        "Малаглан"
+      ]
+    },
+    {
+      "name": "Spurbright",
+      "proposed": "Спурбрайт",
+      "current": [
+        "Спурбрайт"
+      ]
+    },
+    {
+      "name": "Cav",
+      "proposed": "кавалер",
+      "current": [
+        "кавалер"
+      ]
+    },
+    {
+      "name": "noble",
+      "proposed": "дворянин",
+      "current": [
+        "знатный",
+        "благородный",
+        "дворянин"
+      ]
+    },
+    {
+      "name": "lady-chaser",
+      "proposed": "любитель погоняться за дамами",
+      "current": [
+        "любитель погоняться за дамами"
+      ]
+    },
+    {
+      "name": "Vorndren Longlance",
+      "proposed": "Ворндрен Лонгланс",
+      "current": [
+        "Ворндрен Лонгланс"
+      ]
+    },
+    {
+      "name": "Vorndren",
+      "proposed": "Ворндрен",
+      "current": [
+        "Ворндрен"
+      ]
+    },
+    {
+      "name": "Longlance",
+      "proposed": "Лонгланс",
+      "current": [
+        "Лонгланс"
+      ]
+    },
+    {
+      "name": "not noble",
+      "proposed": "не дворянин",
+      "current": [
+        "не дворянин"
+      ]
+    },
+    {
+      "name": "swordcaptain",
+      "proposed": "меч-капитан",
+      "current": [
+        "меч-капитан"
+      ]
+    },
+    {
+      "name": "Wyndghallow \"Wyn\"Scatterstars",
+      "proposed": "Виндгаллоу «Вин» Скаттерстарс",
+      "current": [
+        "Виндгаллоу «Вин» Скаттерстарс"
+      ]
+    },
+    {
+      "name": "Wyndghallow",
+      "proposed": "Виндгаллоу",
+      "current": [
+        "Виндгаллоу"
+      ]
+    },
+    {
+      "name": "Wyn",
+      "proposed": "Вин",
+      "current": [
+        "Вин"
+      ]
+    },
+    {
+      "name": "Scatterstars",
+      "proposed": "Скаттерстарс",
+      "current": [
+        "Скаттерстарс"
+      ]
+    },
+    {
+      "name": "Laspeera",
+      "proposed": "Ласпира",
+      "current": [
+        "Ласпира"
+      ]
+    },
+    {
+      "name": "secret agent",
+      "proposed": "тайный агент",
+      "current": [
+        "тайный агент"
+      ]
+    },
+    {
+      "name": "Highknight",
+      "proposed": "Высший рыцарь",
+      "current": [
+        "Высший рыцарь"
+      ]
+    },
+    {
+      "name": "Dowager Queen Filfaeril",
+      "proposed": "вдовствующая королева Филфаэрил",
+      "current": [
+        "вдовствующая королева Филфаэрил"
+      ]
+    },
+    {
+      "name": "Tavantra Indimber",
+      "proposed": "Тавантра Индимбер",
+      "current": [
+        "Тавантра Индимбер"
+      ]
+    },
+    {
+      "name": "Tavantra",
+      "proposed": "Тавантра",
+      "current": [
+        "Тавантра"
+      ]
+    },
+    {
+      "name": "Indimber",
+      "proposed": "Индимбер",
+      "current": [
+        "Индимбер"
+      ]
+    },
+    {
+      "name": "go out into the country",
+      "proposed": "«уехать за город»",
+      "current": [
+        "«уехать за город»"
+      ]
+    },
+    {
+      "name": "Beliard Cormaeril",
+      "proposed": "Белиард Кормаэрил",
+      "current": [
+        "Белиард Кормаэрил"
+      ]
+    },
+    {
+      "name": "Beliard",
+      "proposed": "Белиард",
+      "current": [
+        "Белиард"
+      ]
+    },
+    {
+      "name": "Cormaeril",
+      "proposed": "Кормаэрил",
+      "current": [
+        "Кормаэрил"
+      ]
+    },
+    {
+      "name": "Dauntryn and Delce Dauntinghorn",
+      "proposed": "Донтрин и Делс Донтингхорны",
+      "current": [
+        "Донтрин и Делс Донтингхорны"
+      ]
+    },
+    {
+      "name": "Dauntryn",
+      "proposed": "Донтрин",
+      "current": [
+        "Донтрин"
+      ]
+    },
+    {
+      "name": "Delce",
+      "proposed": "Делс",
+      "current": [
+        "Делс"
+      ]
+    },
+    {
+      "name": "Dauntinghorn",
+      "proposed": "Донтингхорн",
+      "current": [
+        "Донтингхорн"
+      ]
+    },
+    {
+      "name": "Brace Skatterhawk",
+      "proposed": "Брейс Скаттерхок",
+      "current": [
+        "Брейс Скаттерхок"
+      ]
+    },
+    {
+      "name": "Brace",
+      "proposed": "Брейс",
+      "current": [
+        "Брейс"
+      ]
+    },
+    {
+      "name": "Skatterhawk",
+      "proposed": "Скаттерхок",
+      "current": [
+        "Скаттерхок"
+      ]
+    },
+    {
+      "name": "Ondryn Thundersword",
+      "proposed": "Ондрин Тандерсворд",
+      "current": [
+        "Ондрин Тандерсворд"
+      ]
+    },
+    {
+      "name": "Ondryn",
+      "proposed": "Ондрин",
+      "current": [
+        "Ондрин"
+      ]
+    },
+    {
+      "name": "Thundersword",
+      "proposed": "Тандерсворд",
+      "current": [
+        "Тандерсворд"
+      ]
+    },
+    {
+      "name": "True King of Cormyr",
+      "proposed": "истинный король Кормира",
+      "current": [
+        "истинный король Кормира"
+      ]
+    },
+    {
+      "name": "Holy Sune",
+      "proposed": "святая Сьюни",
+      "current": [
+        "святая Сьюни"
+      ]
+    },
+    {
+      "name": "Sune",
+      "proposed": "Сьюни",
+      "current": [
+        "Сьюни"
+      ]
+    }
+  ]
+}

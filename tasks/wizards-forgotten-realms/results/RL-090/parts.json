@@ -1,0 +1,61 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Daily Dwarf Common.html",
+      "title": "Realmslore: Daily Dwarf Common",
+      "printId": "dnd/rl/20061018a",
+      "sha256": "0a624cb29b487e0a79e485b15e88f6888bb10a1fe3d89bbf79b81cc36adf4b74",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Daily Dwarf Common By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20061018a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20061018a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20061018a&dcmp=EMC-DNDBIWEEKLY20061020&pf=true",
+      "date": "2006-10-18",
+      "by": "Ed Greenwood",
+      "first": "\"Now,\" Azoun murmured. \"Just through here . . .\"",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061018a\">Daily Dwarf Common</a> (2006-10-18)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20061018a\">Daily Dwarf Common</a> (2006-10-18)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-090",
+      "characterNames": {},
+      "title": "Realmslore: Daily Dwarf Common",
+      "x": "dnd/rl/20061018a",
+      "date": "2006-10-18",
+      "heading": "Daily Dwarf Common By Ed Greenwood",
+      "start": "\"Now,\" Azoun murmured. \"Just through here . . .\" He reached back ",
+      "beforeBio": " Filfaeril, still in the tavern that's much more than a tavern, are eavesdropping on a dwarf. Our next column will reveal what happens to them next -- and more."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20061018a",
+    "realmslore-daily-dwarf-common",
+    "Realmslore: Daily Dwarf Common",
+    "Daily Dwarf Common",
+    "Realmslore Daily Dwarf Common By Ed Greenwood",
+    "\"Now,\" Azoun murmured. \"Just through here . . .\"",
+    "a dwarf. Our next column will reveal what happens to them next -- and more.",
+    "Предания Королевств. Как дварфы говорят на Общем"
+  ],
+  "hits": [],
+  "snapshot": "70c638e50f1b018b0485ee166aba0f8e54ca7e4c75413dad0234c9a5e7def410",
+  "draft": "bbb8563071aca8c8b87b7ecc5b5db08812b8e476032fd61a54980a8b96699b34",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "b": 19,
+    "p": 25,
+    "i": 3,
+    "img": 2
+  },
+  "articleBlocks": 25
+}

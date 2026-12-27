@@ -1,0 +1,21 @@
+{
+  "id": "RL-079",
+  "slug": "realmslore-the-vigilant-baron-part-1",
+  "hashes": {
+    "draft": "93a67c27db35d6d0504e28f151dc7020c7b17201943fc4717d0e196d1f6ea6ff",
+    "snapshot": "0e572104954e326c7e91e2598e74cb131f062f3f40417e1e0e9b0b35ad2ad40c",
+    "glossary": "f59c624bcaea43d69688677c1e45379d3ca50650cce0dbdda14f32b0cedcafc8"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "outlaws",
+      "proposed": "беглые преступники",
+      "current": [
+        "объявленные вне закона"
+      ]
+    }
+  ]
+}

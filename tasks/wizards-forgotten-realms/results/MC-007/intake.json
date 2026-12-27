@@ -1,0 +1,870 @@
+{
+  "id": "MC-007",
+  "slug": "mintipers-chapbook-part-7-gildenfire",
+  "hashes": {
+    "draft": "c01841836f1123365c606be3c701ed65f26986e1438d0821e3f8ed7b6d966ac1",
+    "snapshot": "a02e55fa1590a60965909eddc0bb296e201590bc5bbba832543ae857d459beb1",
+    "glossary": "c783ccd785c5cefbf1490e3202c69bf947072b32d02d8dc3463313cee4f1e129"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Mintiper's Chapbook - Part 7: Gildenfire",
+      "proposed": "Записки Минтипера. Часть 7. Златопламень",
+      "current": [
+        "Записки Минтипера. Часть 7. Златопламень"
+      ]
+    },
+    {
+      "name": "Part 7: Gildenfire",
+      "proposed": "Часть 7. Златопламень",
+      "current": [
+        "Часть 7. Златопламень"
+      ]
+    },
+    {
+      "name": "Gildenfire",
+      "proposed": "Златопламень",
+      "current": [
+        "Златопламень"
+      ]
+    },
+    {
+      "name": "wyrm of golden hue",
+      "proposed": "дракон золотого цвета",
+      "current": [
+        "дракон золотого цвета"
+      ]
+    },
+    {
+      "name": "golden dragon",
+      "proposed": "золотой дракон",
+      "current": [
+        "золотой дракон"
+      ]
+    },
+    {
+      "name": "sentient races",
+      "proposed": "разумные народы",
+      "current": [
+        "разумные народы"
+      ]
+    },
+    {
+      "name": "man in green",
+      "proposed": "человек в зелёном",
+      "current": [
+        "человек в зелёном"
+      ]
+    },
+    {
+      "name": "cycle of the moon",
+      "proposed": "луна",
+      "current": [
+        "луна"
+      ]
+    },
+    {
+      "name": "gilded fire",
+      "proposed": "золотой огонь",
+      "current": [
+        "золотой огонь"
+      ]
+    },
+    {
+      "name": "nature’s hand",
+      "proposed": "длань природы",
+      "current": [
+        "длань природы"
+      ]
+    },
+    {
+      "name": "By Gilded Fire",
+      "proposed": "«Золотым огнём»",
+      "current": [
+        "«Золотым огнём»"
+      ]
+    },
+    {
+      "name": "parable",
+      "proposed": "притча",
+      "current": [
+        "притча"
+      ]
+    },
+    {
+      "name": "druidic faiths",
+      "proposed": "друидские вероучения",
+      "current": [
+        "друидские вероучения"
+      ]
+    },
+    {
+      "name": "the hand of nature",
+      "proposed": "длань природы",
+      "current": [
+        "длань природы"
+      ]
+    },
+    {
+      "name": "cycle of life",
+      "proposed": "круговорот жизни",
+      "current": [
+        "круговорот жизни"
+      ]
+    },
+    {
+      "name": "gold dragon",
+      "proposed": "золотой дракон",
+      "current": [
+        "золотой дракон"
+      ]
+    },
+    {
+      "name": "fiery breath",
+      "proposed": "огненное дыхание",
+      "current": [
+        "огненное дыхание"
+      ]
+    },
+    {
+      "name": "druids of the High Forest",
+      "proposed": "друиды Высокого Леса",
+      "current": [
+        "друиды Высокого Леса"
+      ]
+    },
+    {
+      "name": "Sinklayr Greenstroke",
+      "proposed": "Синклейр Зелёный Росчерк",
+      "current": [
+        "Синклейр Зелёный Росчерк"
+      ]
+    },
+    {
+      "name": "Sinklayr",
+      "proposed": "Синклейр",
+      "current": [
+        "Синклейр"
+      ]
+    },
+    {
+      "name": "Greenstroke",
+      "proposed": "Зелёный Росчерк",
+      "current": [
+        "Зелёный Росчерк"
+      ]
+    },
+    {
+      "name": "Grand Druid of the North",
+      "proposed": "верховный друид Севера",
+      "current": [
+        "верховный друид Севера"
+      ]
+    },
+    {
+      "name": "Grand Druid",
+      "proposed": "верховный друид",
+      "current": [
+        "верховный друид"
+      ]
+    },
+    {
+      "name": "Mielikkian faith",
+      "proposed": "вера в Миликки",
+      "current": [
+        "вера в Миликки"
+      ]
+    },
+    {
+      "name": "Hierophant Adept",
+      "proposed": "адепт-иерофант",
+      "current": [
+        "адепт-иерофант"
+      ]
+    },
+    {
+      "name": "Druid Dragon",
+      "proposed": "Дракон-Друид",
+      "current": [
+        "Дракон-Друид"
+      ]
+    },
+    {
+      "name": "tree-city",
+      "proposed": "город на деревьях",
+      "current": [
+        "город на деревьях"
+      ]
+    },
+    {
+      "name": "Teuveamanthaar",
+      "proposed": "Тевеамантаар",
+      "current": [
+        "Тевеамантаар"
+      ]
+    },
+    {
+      "name": "fall of Eaerlann",
+      "proposed": "падение Иэрланна",
+      "current": [
+        "падение Иэрланна"
+      ]
+    },
+    {
+      "name": "Supreme Ranger",
+      "proposed": "Верховная Следопытка",
+      "current": [
+        "Верховная Следопытка"
+      ]
+    },
+    {
+      "name": "Uthgang Jyarl",
+      "proposed": "Утганг Ярл",
+      "current": [
+        "Утганг Ярл"
+      ]
+    },
+    {
+      "name": "Uthgang",
+      "proposed": "Утганг",
+      "current": [
+        "Утганг"
+      ]
+    },
+    {
+      "name": "Jyarl",
+      "proposed": "Ярл",
+      "current": [
+        "Ярл"
+      ]
+    },
+    {
+      "name": "D",
+      "proposed": "друид",
+      "current": [
+        "друид"
+      ]
+    },
+    {
+      "name": "Great Druid of the North",
+      "proposed": "главный друид Севера",
+      "current": [
+        "главный друид Севера"
+      ]
+    },
+    {
+      "name": "Great Druid",
+      "proposed": "главный друид",
+      "current": [
+        "главный друид"
+      ]
+    },
+    {
+      "name": "Regent of Teuveamanthaar",
+      "proposed": "регент Тевеамантаара",
+      "current": [
+        "регент Тевеамантаара"
+      ]
+    },
+    {
+      "name": "Initiates of the 11th Circle",
+      "proposed": "посвящённые 11-го круга",
+      "current": [
+        "посвящённые 11-го круга"
+      ]
+    },
+    {
+      "name": "Initiates",
+      "proposed": "посвящённые",
+      "current": [
+        "посвящённые"
+      ]
+    },
+    {
+      "name": "Elighaer Teushandor",
+      "proposed": "Элигаэр Теушандор",
+      "current": [
+        "Элигаэр Теушандор"
+      ]
+    },
+    {
+      "name": "Elighaer",
+      "proposed": "Элигаэр",
+      "current": [
+        "Элигаэр"
+      ]
+    },
+    {
+      "name": "Teushandor",
+      "proposed": "Теушандор",
+      "current": [
+        "Теушандор"
+      ]
+    },
+    {
+      "name": "hem",
+      "proposed": "мужчина-полуэльф",
+      "current": [
+        "мужчина-полуэльф"
+      ]
+    },
+    {
+      "name": "Sarragh of the Sparrows",
+      "proposed": "Сарра Воробьиная",
+      "current": [
+        "Сарра Воробьиная"
+      ]
+    },
+    {
+      "name": "Sarragh",
+      "proposed": "Сарра",
+      "current": [
+        "Сарра"
+      ]
+    },
+    {
+      "name": "of the Sparrows",
+      "proposed": "Воробьиная",
+      "current": [
+        "Воробьиная"
+      ]
+    },
+    {
+      "name": "Vaeros Fireshield",
+      "proposed": "Ваэрос Огненный Щит",
+      "current": [
+        "Ваэрос Огненный Щит"
+      ]
+    },
+    {
+      "name": "Vaeros",
+      "proposed": "Ваэрос",
+      "current": [
+        "Ваэрос"
+      ]
+    },
+    {
+      "name": "Fireshield",
+      "proposed": "Огненный Щит",
+      "current": [
+        "Огненный Щит"
+      ]
+    },
+    {
+      "name": "hef",
+      "proposed": "полуэльфийка",
+      "current": [
+        "полуэльфийка"
+      ]
+    },
+    {
+      "name": "M",
+      "proposed": "маг",
+      "current": [
+        "маг"
+      ]
+    },
+    {
+      "name": "Vanuseed",
+      "proposed": "Ванусид",
+      "current": [
+        "Ванусид"
+      ]
+    },
+    {
+      "name": "Year of the Burning Tree",
+      "proposed": "Год Горящего Дерева",
+      "current": [
+        "Год Горящего Дерева"
+      ]
+    },
+    {
+      "name": "old",
+      "proposed": "старый",
+      "current": [
+        "старый"
+      ]
+    },
+    {
+      "name": "Aerosclughpalar",
+      "proposed": "Аэросклагпалар",
+      "current": [
+        "Аэросклагпалар"
+      ]
+    },
+    {
+      "name": "N(LG)",
+      "proposed": "нейтральный (законно-добрый)",
+      "current": [
+        "нейтральный (законно-добрый)"
+      ]
+    },
+    {
+      "name": "Initiate of the 11th Circle",
+      "proposed": "посвящённый 11-го круга",
+      "current": [
+        "посвящённый 11-го круга"
+      ]
+    },
+    {
+      "name": "Forestarm",
+      "proposed": "Длань Леса",
+      "current": [
+        "Длань Леса"
+      ]
+    },
+    {
+      "name": "church of Mielikki",
+      "proposed": "церковь Миликки",
+      "current": [
+        "церковь Миликки"
+      ]
+    },
+    {
+      "name": "rogue",
+      "proposed": "отщепенец",
+      "current": [
+        "плут",
+        "отщепенец"
+      ]
+    },
+    {
+      "name": "His Resplendence Lareth, King of Justice",
+      "proposed": "Его Сиятельство Ларет, Король Справедливости",
+      "current": [
+        "Его Сиятельство Ларет, Король Справедливости"
+      ]
+    },
+    {
+      "name": "His Resplendence",
+      "proposed": "Его Сиятельство",
+      "current": [
+        "Его Сиятельство"
+      ]
+    },
+    {
+      "name": "Lareth",
+      "proposed": "Ларет",
+      "current": [
+        "Ларет"
+      ]
+    },
+    {
+      "name": "King of Justice",
+      "proposed": "Король Справедливости",
+      "current": [
+        "Король Справедливости"
+      ]
+    },
+    {
+      "name": "nature faiths",
+      "proposed": "религии, основанные на почитании природы",
+      "current": [
+        "религии, основанные на почитании природы"
+      ]
+    },
+    {
+      "name": "Circles",
+      "proposed": "круги",
+      "current": [
+        "круги"
+      ]
+    },
+    {
+      "name": "Hierophant Druids",
+      "proposed": "друиды-иерофанты",
+      "current": [
+        "друиды-иерофанты"
+      ]
+    },
+    {
+      "name": "Aubaerus the Ravenmaster of the Thunder Peaks",
+      "proposed": "Аубаэрус Повелитель Воронов из Громовых Пиков",
+      "current": [
+        "Аубаэрус Повелитель Воронов из Громовых Пиков"
+      ]
+    },
+    {
+      "name": "Khamlautas Iriphar of Cormyr",
+      "proposed": "Хамлаутас Ирифар из Кормира",
+      "current": [
+        "Хамлаутас Ирифар из Кормира"
+      ]
+    },
+    {
+      "name": "Khamlautas Iriphar",
+      "proposed": "Хамлаутас Ирифар",
+      "current": [
+        "Хамлаутас Ирифар"
+      ]
+    },
+    {
+      "name": "Khamlautas",
+      "proposed": "Хамлаутас",
+      "current": [
+        "Хамлаутас"
+      ]
+    },
+    {
+      "name": "Iriphar",
+      "proposed": "Ирифар",
+      "current": [
+        "Ирифар"
+      ]
+    },
+    {
+      "name": "Pheszeltan of the Forgotten Forest",
+      "proposed": "Фезельтан из Забытого леса",
+      "current": [
+        "Фезельтан из Забытого леса"
+      ]
+    },
+    {
+      "name": "Pheszeltan",
+      "proposed": "Фезельтан",
+      "current": [
+        "Фезельтан"
+      ]
+    },
+    {
+      "name": "Lady Shadowmoon Crystalembers of Ilighôn",
+      "proposed": "леди Шэдоумун Кристалэмберс с Илигона",
+      "current": [
+        "леди Шэдоумун Кристалэмберс с Илигона"
+      ]
+    },
+    {
+      "name": "Lady Shadowmoon Crystalembers",
+      "proposed": "леди Шэдоумун Кристалэмберс",
+      "current": [
+        "леди Шэдоумун Кристалэмберс"
+      ]
+    },
+    {
+      "name": "Shadowmoon",
+      "proposed": "Шэдоумун",
+      "current": [
+        "Шэдоумун"
+      ]
+    },
+    {
+      "name": "Crystalembers",
+      "proposed": "Кристалэмберс",
+      "current": [
+        "Кристалэмберс"
+      ]
+    },
+    {
+      "name": "ef",
+      "proposed": "эльфийка",
+      "current": [
+        "эльфийка"
+      ]
+    },
+    {
+      "name": "Shinthala Deepcrest of Ilighôn",
+      "proposed": "Шинтала Дипкрест с Илигона",
+      "current": [
+        "Шинтала Дипкрест с Илигона"
+      ]
+    },
+    {
+      "name": "Shinthala Deepcrest",
+      "proposed": "Шинтала Дипкрест",
+      "current": [
+        "Шинтала Дипкрест"
+      ]
+    },
+    {
+      "name": "Shinthala",
+      "proposed": "Шинтала",
+      "current": [
+        "Шинтала"
+      ]
+    },
+    {
+      "name": "Deepcrest",
+      "proposed": "Дипкрест",
+      "current": [
+        "Дипкрест"
+      ]
+    },
+    {
+      "name": "Grand Cabal of the Emerald Enclave",
+      "proposed": "Великий Кабал Изумрудного Анклава",
+      "current": [
+        "Великий Кабал Изумрудного Анклава"
+      ]
+    },
+    {
+      "name": "Grand Cabal",
+      "proposed": "Великий Кабал",
+      "current": [
+        "Великий Кабал"
+      ]
+    },
+    {
+      "name": "weir trees",
+      "proposed": "вейры",
+      "current": [
+        "вейры"
+      ]
+    },
+    {
+      "name": "weir tree",
+      "proposed": "вейр",
+      "current": [
+        "вейр"
+      ]
+    },
+    {
+      "name": "will o’ wisps",
+      "proposed": "блуждающие огоньки",
+      "current": [
+        "блуждающие огоньки"
+      ]
+    },
+    {
+      "name": "permanent illusion",
+      "proposed": "постоянная иллюзия",
+      "current": [
+        "постоянная иллюзия"
+      ]
+    },
+    {
+      "name": "Amber Acorns of the Moonwood Circle",
+      "proposed": "Янтарные жёлуди Круга Лунного Леса",
+      "current": [
+        "Янтарные жёлуди Круга Лунного Леса"
+      ]
+    },
+    {
+      "name": "Moonwood Circle",
+      "proposed": "Круг Лунного Леса",
+      "current": [
+        "Круг Лунного Леса"
+      ]
+    },
+    {
+      "name": "Haircloth Mantle of Tappan",
+      "proposed": "Власяная мантия Таппана",
+      "current": [
+        "Власяная мантия Таппана"
+      ]
+    },
+    {
+      "name": "Tappan",
+      "proposed": "Таппан",
+      "current": [
+        "Таппан"
+      ]
+    },
+    {
+      "name": "Silver Sickles of Soranth",
+      "proposed": "Серебряные серпы Соранта",
+      "current": [
+        "Серебряные серпы Соранта"
+      ]
+    },
+    {
+      "name": "Soranth",
+      "proposed": "Сорант",
+      "current": [
+        "Сорант"
+      ]
+    },
+    {
+      "name": "Dragon #260",
+      "proposed": "Dragon № 260",
+      "current": [
+        "Dragon № 260"
+      ]
+    },
+    {
+      "name": "FOR1 – The Draconomicon",
+      "proposed": "FOR1 — The Draconomicon",
+      "current": [
+        "FOR1 — The Draconomicon"
+      ]
+    },
+    {
+      "name": "The Draconomicon",
+      "proposed": "The Draconomicon",
+      "current": [
+        "The Draconomicon"
+      ]
+    },
+    {
+      "name": "Hierophant",
+      "proposed": "иерофант",
+      "current": [
+        "иерофант"
+      ]
+    },
+    {
+      "name": "Forgotten Realms: DM’s Sourcebook of the Realms",
+      "proposed": "Forgotten Realms: DM’s Sourcebook of the Realms",
+      "current": [
+        "Forgotten Realms: DM’s Sourcebook of the Realms"
+      ]
+    },
+    {
+      "name": "DM’s Sourcebook of the Realms",
+      "proposed": "DM’s Sourcebook of the Realms",
+      "current": [
+        "DM’s Sourcebook of the Realms"
+      ]
+    },
+    {
+      "name": "Forgotten Realms: Running the Realms",
+      "proposed": "Forgotten Realms: Running the Realms",
+      "current": [
+        "Forgotten Realms: Running the Realms"
+      ]
+    },
+    {
+      "name": "Running the Realms",
+      "proposed": "Running the Realms",
+      "current": [
+        "Running the Realms"
+      ]
+    },
+    {
+      "name": "Pheszletan of the Forgotten Forest",
+      "proposed": "Фезельтан из Забытого леса",
+      "current": [
+        "Фезельтан из Забытого леса"
+      ]
+    },
+    {
+      "name": "Pheszletan",
+      "proposed": "Фезельтан",
+      "current": [
+        "Фезельтан"
+      ]
+    },
+    {
+      "name": "Forgotten Realms: Cyclopedia of the Realms",
+      "proposed": "Forgotten Realms: Cyclopedia of the Realms",
+      "current": [
+        "Forgotten Realms: Cyclopedia of the Realms"
+      ]
+    },
+    {
+      "name": "Forgotten Realms: A Grand Tour of the Realms",
+      "proposed": "Forgotten Realms: A Grand Tour of the Realms",
+      "current": [
+        "Forgotten Realms: A Grand Tour of the Realms"
+      ]
+    },
+    {
+      "name": "A Grand Tour of the Realms",
+      "proposed": "A Grand Tour of the Realms",
+      "current": [
+        "A Grand Tour of the Realms"
+      ]
+    },
+    {
+      "name": "Elminster’s Ecologies: Appendix I: Hill of Lost Souls",
+      "proposed": "Elminster’s Ecologies: Appendix I: Hill of Lost Souls",
+      "current": [
+        "Elminster’s Ecologies: Appendix I: Hill of Lost Souls"
+      ]
+    },
+    {
+      "name": "Elminster’s Ecologies",
+      "proposed": "Elminster’s Ecologies",
+      "current": [
+        "Elminster’s Ecologies"
+      ]
+    },
+    {
+      "name": "Appendix I",
+      "proposed": "Appendix I",
+      "current": [
+        "Appendix I"
+      ]
+    },
+    {
+      "name": "Hill of Lost Souls",
+      "proposed": "Hill of Lost Souls",
+      "current": [
+        "холм Потерянных Душ",
+        "Hill of Lost Souls"
+      ]
+    },
+    {
+      "name": "The Vilhon Reach: Dungeon Master’s Reference",
+      "proposed": "The Vilhon Reach: Dungeon Master’s Reference",
+      "current": [
+        "The Vilhon Reach: Dungeon Master’s Reference"
+      ]
+    },
+    {
+      "name": "The Vilhon Reach",
+      "proposed": "The Vilhon Reach",
+      "current": [
+        "The Vilhon Reach"
+      ]
+    },
+    {
+      "name": "Dungeon Master’s Reference",
+      "proposed": "Dungeon Master’s Reference",
+      "current": [
+        "Dungeon Master’s Reference"
+      ]
+    },
+    {
+      "name": "weir wood",
+      "proposed": "вейрвуд",
+      "current": [
+        "вейрвуд"
+      ]
+    },
+    {
+      "name": "Ruins of Myth Drannor: Campaign Guide to Myth Drannor",
+      "proposed": "Ruins of Myth Drannor: Campaign Guide to Myth Drannor",
+      "current": [
+        "Ruins of Myth Drannor: Campaign Guide to Myth Drannor"
+      ]
+    },
+    {
+      "name": "Campaign Guide to Myth Drannor",
+      "proposed": "Campaign Guide to Myth Drannor",
+      "current": [
+        "Campaign Guide to Myth Drannor"
+      ]
+    },
+    {
+      "name": "Dragon #125",
+      "proposed": "Dragon № 125",
+      "current": [
+        "Dragon № 125"
+      ]
+    },
+    {
+      "name": "Tappan the Undying",
+      "proposed": "Таппан Неумирающий",
+      "current": [
+        "Таппан Неумирающий"
+      ]
+    },
+    {
+      "name": "the Undying",
+      "proposed": "Неумирающий",
+      "current": [
+        "Неумирающий"
+      ]
+    },
+    {
+      "name": "Dragon #119",
+      "proposed": "Dragon № 119",
+      "current": [
+        "Dragon № 119"
+      ]
+    }
+  ]
+}

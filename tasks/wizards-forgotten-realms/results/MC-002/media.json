@@ -1,0 +1,63 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100810id_/http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "sha256": "dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853",
+      "width": 87,
+      "height": 74,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Turlan_1.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/faabfe6bba1170db5ac2fd96012e31b2f7b932e6fdf0970891ba0a365d48585d.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604100802id_/http://www.wizards.com/forgottenrealms/images/Turlan_1.jpg",
+      "sha256": "faabfe6bba1170db5ac2fd96012e31b2f7b932e6fdf0970891ba0a365d48585d",
+      "width": 488,
+      "height": 258,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\dad494c79a0f203186f218e43179ad996c9fbacf4fd2720e98b69e58fb79b853.jpg",
+      "width": 87,
+      "height": 74,
+      "match": "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg"
+    },
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/Turlan_1.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\faabfe6bba1170db5ac2fd96012e31b2f7b932e6fdf0970891ba0a365d48585d.jpg",
+      "width": 488,
+      "height": 258
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/mint_book.jpg",
+      "path": "public/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg",
+      "url": "/images/mintipers-chapbook-part-1-moonlights-triumph-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 74
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/Turlan_1.jpg",
+      "path": "public/images/mintipers-chapbook-part-2-tree-of-wailing-souls-1.jpg",
+      "url": "/images/mintipers-chapbook-part-2-tree-of-wailing-souls-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 488,
+      "height": 258
+    }
+  ]
+}
