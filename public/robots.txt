@@ -1,3 +1,8 @@
+User-agent: Meta-WebIndexer
+User-agent: Baiduspider
+User-agent: Baiduspider-render
+Disallow: /
+
 User-agent: *
 Disallow: /_vercel/insights/
 Allow: /
