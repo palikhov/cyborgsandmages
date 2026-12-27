@@ -82,6 +82,26 @@ const { Content, headings, remarkPluginFrontmatter } = await post.render();
 		/>
 	</div>
 
+	<script is:inline data-astro-rerun>
+		(() => {
+			if (navigator.connection?.saveData || !window.IntersectionObserver) return;
+			const images = document.querySelectorAll('[data-article-body] img[loading="lazy"]');
+			if (!images.length) return;
+
+			// Give large illustrations about 1.3 seconds at 4,000 px/s, keeping native srcset selection.
+			const observer = new IntersectionObserver(entries => {
+				for (const { target, isIntersecting } of entries) {
+					if (!isIntersecting) continue;
+					observer.unobserve(target);
+					if (!target.complete) target.loading = "eager";
+				}
+			}, { rootMargin: "5120px 0px" });
+
+			images.forEach(image => observer.observe(image));
+			document.addEventListener("astro:before-swap", () => observer.disconnect(), { once: true });
+		})();
+	</script>
+
 	<SeriesNavigation {guide} slug={post.slug} />
 	<RelatedPosts posts={relatedPosts} />
 </ArticleLayout>
