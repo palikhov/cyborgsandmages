@@ -1,0 +1,376 @@
+{
+  "id": "RL-075",
+  "slug": "realmslore-the-lost-ship-part-1",
+  "hashes": {
+    "draft": "e25f9d81288e957e2e8feb899729d40682fa59778239918fcf32de1ce3102a58",
+    "snapshot": "19e345c883c36af4a538f3982db535a26589755174a2b1fdfb2085b9ff8d91bb",
+    "glossary": "7d65745a347c01b7a831174aa3a884120fd55fe1f4e7a1f7e8219dde51508ec9"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: The Lost Ship (Part One)",
+      "proposed": "Предания Королевств. «Затерянный корабль», часть 1",
+      "current": [
+        "Предания Королевств. «Затерянный корабль», часть 1"
+      ]
+    },
+    {
+      "name": "The Lost Ship (Part One)",
+      "proposed": "«Затерянный корабль», часть 1",
+      "current": [
+        "«Затерянный корабль», часть 1"
+      ]
+    },
+    {
+      "name": "Vangey's device",
+      "proposed": "устройство Ванги",
+      "current": [
+        "устройство Ванги"
+      ]
+    },
+    {
+      "name": "dearest",
+      "proposed": "«дорогая»",
+      "current": [
+        "«дорогая»"
+      ]
+    },
+    {
+      "name": "planks",
+      "proposed": "доски",
+      "current": [
+        "доски"
+      ]
+    },
+    {
+      "name": "ship's rail",
+      "proposed": "корабельные перила",
+      "current": [
+        "корабельные перила"
+      ]
+    },
+    {
+      "name": "wraith-wizards",
+      "proposed": "волшебники-привидения",
+      "current": [
+        "волшебники-привидения"
+      ]
+    },
+    {
+      "name": "ancient Netheril",
+      "proposed": "древний Незерил",
+      "current": [
+        "древний Незерил"
+      ]
+    },
+    {
+      "name": "drain the lives",
+      "proposed": "высасывать жизнь",
+      "current": [
+        "высасывать жизнь"
+      ]
+    },
+    {
+      "name": "possess the bodies",
+      "proposed": "вселяться в тела",
+      "current": [
+        "вселяться в тела"
+      ]
+    },
+    {
+      "name": "steal the spells",
+      "proposed": "красть заклинания",
+      "current": [
+        "красть заклинания"
+      ]
+    },
+    {
+      "name": "creche",
+      "proposed": "инкубатор",
+      "current": [
+        "инкубатор"
+      ]
+    },
+    {
+      "name": "dragon eggs",
+      "proposed": "драконьи яйца",
+      "current": [
+        "драконьи яйца"
+      ]
+    },
+    {
+      "name": "hatchlings",
+      "proposed": "драконята",
+      "current": [
+        "драконята"
+      ]
+    },
+    {
+      "name": "magical temple",
+      "proposed": "волшебный храм",
+      "current": [
+        "волшебный храм"
+      ]
+    },
+    {
+      "name": "counter",
+      "proposed": "кормовой подзор",
+      "current": [
+        "кормовой подзор"
+      ]
+    },
+    {
+      "name": "bows",
+      "proposed": "нос корабля",
+      "current": [
+        "луки",
+        "нос корабля"
+      ]
+    },
+    {
+      "name": "Sky Witch",
+      "proposed": "«Небесная ведьма»",
+      "current": [
+        "«Небесная ведьма»"
+      ]
+    },
+    {
+      "name": "Laeroth's Revenge",
+      "proposed": "«Месть Лаэрота»",
+      "current": [
+        "«Месть Лаэрота»"
+      ]
+    },
+    {
+      "name": "Laeroth",
+      "proposed": "Лаэрот",
+      "current": [
+        "Лаэрот"
+      ]
+    },
+    {
+      "name": "Dire Queen",
+      "proposed": "«Грозная королева»",
+      "current": [
+        "«Грозная королева»"
+      ]
+    },
+    {
+      "name": "Sailors on the Sea of Air",
+      "proposed": "«Моряки воздушного моря»",
+      "current": [
+        "«Моряки воздушного моря»"
+      ]
+    },
+    {
+      "name": "flying ship",
+      "proposed": "летучий корабль",
+      "current": [
+        "летучий корабль"
+      ]
+    },
+    {
+      "name": "hull",
+      "proposed": "корпус",
+      "current": [
+        "корпус"
+      ]
+    },
+    {
+      "name": "upperworks",
+      "proposed": "надстройки",
+      "current": [
+        "надстройки"
+      ]
+    },
+    {
+      "name": "nonferrous",
+      "proposed": "цветной",
+      "current": [
+        "цветной"
+      ]
+    },
+    {
+      "name": "yards",
+      "proposed": "реи",
+      "current": [
+        "ярд",
+        "дворы",
+        "реи"
+      ]
+    },
+    {
+      "name": "heavy hemp",
+      "proposed": "толстая пенька",
+      "current": [
+        "толстая пенька"
+      ]
+    },
+    {
+      "name": "rigging",
+      "proposed": "оснастка",
+      "current": [
+        "оснастка"
+      ]
+    },
+    {
+      "name": "brigantine",
+      "proposed": "«бригантина»",
+      "current": [
+        "«бригантина»"
+      ]
+    },
+    {
+      "name": "square-rigged sails",
+      "proposed": "прямые паруса",
+      "current": [
+        "прямые паруса"
+      ]
+    },
+    {
+      "name": "foremast",
+      "proposed": "фок-мачта",
+      "current": [
+        "фок-мачта"
+      ]
+    },
+    {
+      "name": "jibs",
+      "proposed": "кливера",
+      "current": [
+        "кливера"
+      ]
+    },
+    {
+      "name": "bowsprit",
+      "proposed": "бушприт",
+      "current": [
+        "бушприт"
+      ]
+    },
+    {
+      "name": "mizzenmast",
+      "proposed": "бизань-мачта",
+      "current": [
+        "бизань-мачта"
+      ]
+    },
+    {
+      "name": "mizzen",
+      "proposed": "бизань",
+      "current": [
+        "бизань"
+      ]
+    },
+    {
+      "name": "gaff",
+      "proposed": "гафель",
+      "current": [
+        "гафель"
+      ]
+    },
+    {
+      "name": "square-rigged topsails",
+      "proposed": "прямые марсели",
+      "current": [
+        "прямые марсели"
+      ]
+    },
+    {
+      "name": "foredeck",
+      "proposed": "бак",
+      "current": [
+        "бак"
+      ]
+    },
+    {
+      "name": "poop",
+      "proposed": "ют",
+      "current": [
+        "ют"
+      ]
+    },
+    {
+      "name": "bunk beds",
+      "proposed": "двухъярусные койки",
+      "current": [
+        "двухъярусные койки"
+      ]
+    },
+    {
+      "name": "chart tables",
+      "proposed": "штурманские столы",
+      "current": [
+        "штурманские столы"
+      ]
+    },
+    {
+      "name": "main deck",
+      "proposed": "главная палуба",
+      "current": [
+        "главная палуба"
+      ]
+    },
+    {
+      "name": "hold",
+      "proposed": "трюм",
+      "current": [
+        "удел",
+        "«держание»",
+        "трюм"
+      ]
+    },
+    {
+      "name": "bilge",
+      "proposed": "льяло",
+      "current": [
+        "льяло"
+      ]
+    },
+    {
+      "name": "magical curse",
+      "proposed": "магическое проклятие",
+      "current": [
+        "магическое проклятие"
+      ]
+    },
+    {
+      "name": "potion bottle",
+      "proposed": "склянка для зелья",
+      "current": [
+        "склянка для зелья"
+      ]
+    },
+    {
+      "name": "flask",
+      "proposed": "фляга",
+      "current": [
+        "фляга"
+      ]
+    },
+    {
+      "name": "4+1d4",
+      "proposed": "4 + 1к4",
+      "current": [
+        "4 + 1к4"
+      ]
+    },
+    {
+      "name": "recent errata",
+      "proposed": "последние исправления",
+      "current": [
+        "последние исправления"
+      ]
+    },
+    {
+      "name": "1d8",
+      "proposed": "1к8",
+      "current": [
+        "1к8"
+      ]
+    }
+  ]
+}

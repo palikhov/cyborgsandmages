@@ -1,0 +1,73 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Everyday Writing in the Realms 1.html",
+      "title": "Realmslore: Everyday Writing in the Realms (Part One)",
+      "printId": "dnd/rl/20060419a",
+      "sha256": "27d487ec75205a76f08725b88d43a085b57c73561945e72259f80b24e5ec5a89",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore Everyday Writing in the Realms (Part One) By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060419a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060419a&pf=true",
+      "date": "2006-04-19",
+      "by": "Ed Greenwood",
+      "first": "Blue mists swirled, and the whistle of the wind was suddenly -- gone.",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a\">Everyday Writing in the Realms (Part One)</a> (2006-04-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a\">Everyday Writing in the Realms (Part One)</a> (2006-04-19)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-077",
+      "characterNames": {},
+      "title": "Realmslore: Everyday Writing in the Realms (Part One)",
+      "x": "dnd/rl/20060419a",
+      "date": "2006-04-19",
+      "heading": "Everyday Writing in the Realms (Part One) By Ed Greenwood",
+      "start": "Blue mists swirled, and the whistle of the wind was suddenly -- g",
+      "beforeBio": " passing tortoises to jot notes on, 'tis good we now know all about what to write on. Our next column (of course) will delve into inks -- and some alternatives."
+    },
+    {
+      "id": "RL-078",
+      "characterNames": {},
+      "title": "Realmslore: Everyday Writing in the Realms (Part Two)",
+      "x": "dnd/rl/20060503a",
+      "date": "2006-05-03",
+      "heading": "Everyday Writing in the Realms (Part Two) By Ed Greenwood",
+      "start": "\"Should I use Vangey's toy again?\" Azoun asked his queen. \"Or exp",
+      "beforeBio": "Our next column will leave matters of recording behind, and turn in quite a different direction. As will, most likely, the King and Queen of Cormyr."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20060419a",
+    "realmslore-everyday-writing-in-the-realms-part-1",
+    "Realmslore: Everyday Writing in the Realms (Part One)",
+    "Everyday Writing in the Realms (Part One)",
+    "Realmslore Everyday Writing in the Realms (Part One) By Ed Greenwood",
+    "Blue mists swirled, and the whistle of the wind was suddenly -- gone.",
+    " Our next column (of course) will delve into inks -- and some alternatives.",
+    "Предания Королевств. Письмо в повседневной жизни Королевств, часть 1"
+  ],
+  "hits": [
+    "src/content/posts\\forgotten-realms\\lightsinger-theater.mdx"
+  ],
+  "snapshot": "e6d362688d024fc097bd2ff8317fea0d9dabca23c9a743398440d0fcd26d17f4",
+  "draft": "4ac36b69154c2d5bf33ad21557150db39d1e14b6566a4495de58426473f21413",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "p": 25,
+    "b": 14,
+    "i": 10,
+    "img": 2
+  },
+  "articleBlocks": 25
+}

@@ -1,0 +1,2517 @@
+{
+  "id": "RL-076",
+  "current": [
+    {
+      "original": "portal",
+      "translation": "портал",
+      "context": "Забытые Королевства, магический переход",
+      "notes": "Forging the Realms · RU-001, RU-004, RU-014, RU-016, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-010, RT-014, RT-015, RT-018, BK-003, BK-009, BK-014, BK-016, BK-026, BK-028, RL-012, RL-025, RL-028, RL-029, RL-030, RL-037, RL-054, RL-055, RL-060, RL-070, RL-076"
+    },
+    {
+      "original": "Faerûn, Faerun",
+      "translation": "Фаэрун",
+      "context": "Забытые Королевства, материк",
+      "notes": "Forging the Realms · RU-001, RU-006, RU-014, RU-015, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-029, PG-030, RT-001, RT-002, RT-003, RT-004, RT-008, RT-011, RT-012, RT-013, RT-014, RT-015, RT-018, RT-020, BK-001, BK-002, BK-003, BK-006, BK-007, BK-008, BK-009, BK-010, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-024, BK-026, BK-027, BK-031, RL-003, RL-011, RL-015, RL-016, RL-017, RL-025, RL-026, RL-030, RL-032, RL-033, RL-036, RL-040, RL-052, RL-054, RL-064, RL-068, RL-070, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "Shining South",
+      "translation": "Сияющий Юг",
+      "context": "Забытые Королевства, регион",
+      "notes": "Forging the Realms · RT-008"
+    },
+    {
+      "original": "Elminster",
+      "translation": "Эльминстер",
+      "context": "волшебник",
+      "notes": "Гринвуд, м., род. Эльминстера · RU-001, RU-006, BK-001, BK-002, BK-003, BK-021, BK-024, BK-030, BK-032, RL-026, RL-028, RL-051, RL-052, RL-059, RL-060, RL-067, RL-075, RL-076"
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "plane",
+      "translation": "план",
+      "context": "космология",
+      "notes": "Гринвуд, м. · RU-001, RU-008, RU-015, RU-028, PG-001, PG-003, PG-006, PG-013, PG-015, PG-016, PG-020, PG-021, PG-022, PG-023, PG-024, PG-026, BK-016, BK-023, BK-027, BK-030, RL-076"
+    },
+    {
+      "original": "magic item",
+      "translation": "магический предмет",
+      "context": "игровой предмет",
+      "notes": "Forging the Realms, м. · RU-001, RU-003, RU-004, RU-005, RU-008, RU-010, RU-015, RU-016, RU-022, PG-001, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-013, PG-014, PG-016, PG-023, PG-025, PG-028, PG-029, PG-030, RT-003, RT-004, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, BK-002, BK-010, BK-016, BK-017, BK-018, BK-019, BK-021, BK-024, BK-026, BK-027, BK-030, RL-029, RL-036, RL-037, RL-054, RL-060, RL-061, RL-067, RL-076"
+    },
+    {
+      "original": "teleport",
+      "translation": "телепортация",
+      "context": "заклинание",
+      "notes": "Гринвуд, ж., отличать от подшколы · RU-001, RU-010, RU-028, PG-010, PG-011, PG-013, PG-014, PG-015, PG-017, PG-019, PG-021, PG-024, PG-027, RT-018, BK-023, BK-026, RL-020, RL-022, RL-024, RL-030, RL-037, RL-076"
+    },
+    {
+      "original": "Climb",
+      "translation": "Лазание",
+      "context": "навык D&D 3.5",
+      "notes": "По проверке на потолке, ср. · RU-001, RU-010, RU-012, RU-014, RU-018, RU-021, RU-022, RU-023, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-011, PG-014, PG-015, PG-017, PG-019, PG-020, PG-025, PG-026, PG-029, PG-030, RT-021, RL-006"
+    },
+    {
+      "original": "Spot",
+      "translation": "Наблюдательность",
+      "context": "навык D&D 3.5",
+      "notes": "По зрительному восприятию, ж. · RU-001, RU-004, RU-005, RU-007, RU-009, RU-011, RU-012, RU-014, RU-015, RU-018, RU-022, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-014, RT-021, RL-006, RL-020"
+    },
+    {
+      "original": "Cormyr",
+      "translation": "Кормир",
+      "context": "королевство",
+      "notes": "Гринвуд, м., род. Кормира · RU-002, PG-002, PG-003, PG-006, PG-007, PG-022, PG-027, RT-002, RT-004, RT-005, RT-010, BK-013, RL-001, RL-005, RL-025, RL-027, RL-028, RL-029, RL-053, RL-056, RL-059, RL-070, RL-072, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "spellbook",
+      "translation": "книга заклинаний",
+      "context": "предмет волшебника",
+      "notes": "Гринвуд, ж. · RU-003, RU-024, RU-028, PG-003, PG-005, PG-010, PG-012, PG-015, PG-017, PG-019, PG-023, PG-024, PG-025, PG-027, PG-029, RT-018, BK-021, BK-026, RL-020, RL-076"
+    },
+    {
+      "original": "Shining South",
+      "translation": "Сияющий Юг",
+      "context": "книга D&D",
+      "notes": "По названию региона, м. · RU-003, RL-076"
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029"
+    },
+    {
+      "original": "range",
+      "translation": "дистанция",
+      "context": "параметр заклинания",
+      "notes": "Гринвуд, ж. · RU-003, RU-027, PG-005, PG-012, PG-014, PG-019, PG-021, PG-023, PG-028, PG-029, RL-027"
+    },
+    {
+      "original": "reach",
+      "translation": "досягаемость",
+      "context": "параметр атаки",
+      "notes": "Гринвуд, ж. · RU-004, RU-011, RU-025, RU-026, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-029, PG-030, BK-009"
+    },
+    {
+      "original": "creature",
+      "translation": "существо",
+      "context": "обитатель подземелья, D&D 3.5",
+      "notes": "По употреблению в проекте, ср. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-007, RT-010, RT-011, RT-013, RT-014, RT-017, BK-003, BK-006, BK-007, BK-014, BK-018, BK-024, BK-025, BK-026, RL-023, RL-024, RL-029, RL-041, RL-054, RL-061, RL-076"
+    },
+    {
+      "original": "treasure",
+      "translation": "сокровища",
+      "context": "добыча в комнате",
+      "notes": "По заголовкам серии, мн. ч. · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-005, PG-007, PG-008, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-018, PG-019, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, RT-003, RT-009, RT-013, RT-015, RT-019, BK-002, BK-007, BK-009, BK-012, BK-013, BK-014, BK-015, BK-017, BK-019, BK-025, BK-026, BK-027, BK-030, BK-031, RL-012, RL-018, RL-025, RL-039, RL-051, RL-053, RL-055, RL-064, RL-065, RL-067, RL-076"
+    },
+    {
+      "original": "level",
+      "translation": "уровень",
+      "context": "уровень персонажа, D&D 3.5",
+      "notes": "По серии, м. · RU-002, RU-003, RU-007, RU-008, RU-010, RU-012, RU-013, RU-014, RU-015, RU-018, RU-019, RU-021, RU-022, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-017, RT-018, RT-019, BK-001, BK-002, BK-003, BK-007, BK-019, BK-021, BK-022, BK-023, BK-025, RL-024, RL-027, RL-029, RL-036, RL-037"
+    },
+    {
+      "original": "dying",
+      "translation": "при смерти",
+      "context": "D&D 3.5, состояние",
+      "notes": "По контексту, неизменное сочетание · RU-007"
+    },
+    {
+      "original": "open/close",
+      "translation": "открыть/закрыть",
+      "context": "заклинание D&D 3.5",
+      "notes": "По двум действиям, не склоняется · RU-008, RU-028, PG-005, PG-007, PG-010, PG-011, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-025, PG-027, RT-018, RL-020"
+    },
+    {
+      "original": "concentration",
+      "translation": "сосредоточенность",
+      "context": "внимание при работе с ловушкой",
+      "notes": "По контексту, ж., отдельная проверка навыка не указана · RU-008, RL-076"
+    },
+    {
+      "original": "magical",
+      "translation": "магическая",
+      "context": "тип ловушки",
+      "notes": "По механизму, ж. · RU-008, RU-010, RU-015, RU-018, RU-024, BK-009"
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030"
+    },
+    {
+      "original": "concentration",
+      "translation": "концентрация",
+      "context": "поддержание заклинания D&D 3.5",
+      "notes": "Гринвуд, ж., не навык · RU-009"
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011"
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "фигура в комнате",
+      "notes": "Гринвуд, м., K на плане · RU-011"
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031, RL-033, RL-043, RL-051, RL-072, RL-074, RL-075"
+    },
+    {
+      "original": "spellcaster",
+      "translation": "заклинатель",
+      "context": "персонаж, способный творить заклинания",
+      "notes": "По Гринвуду, м. · RU-005, RU-014, RU-016, RU-020, RU-025, RU-028, PG-001, PG-005, PG-006, PG-008, PG-009, PG-010, PG-013, PG-015, PG-020, PG-021, PG-022, PG-023, PG-026, RT-009, RT-012, RT-018, BK-018, BK-023, BK-024, RL-075, RL-076"
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020"
+    },
+    {
+      "original": "Random",
+      "translation": "Случайная комната",
+      "context": "значение 101 в списке",
+      "notes": "По действию переключателя, ж. · RU-020"
+    },
+    {
+      "original": "Table",
+      "translation": "стол",
+      "context": "круг на плане Мастера",
+      "notes": "По легенде, м. · RU-019, RU-024, RU-028, RL-008, RL-038"
+    },
+    {
+      "original": "gems",
+      "translation": "самоцвет",
+      "context": "добыча из тела верёвочника",
+      "notes": "По обеим подборкам, м., самоцветы · RU-008, RU-015, RU-025, RU-028, PG-003, PG-005, PG-007, PG-010, PG-014, PG-023, PG-024, RT-004, RT-011, RT-014, BK-006, BK-009, BK-010, BK-013, BK-021, BK-027, BK-031, BK-032, RL-012, RL-021, RL-033, RL-034, RL-053, RL-060, RL-068, RL-076"
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027"
+    },
+    {
+      "original": "Coins",
+      "translation": "монеты",
+      "context": "клады на берегу",
+      "notes": "По легенде, мн. ч. · RU-015, RU-021, RU-026, RU-028, PG-025, BK-001, BK-010, BK-013, BK-022, BK-025, BK-031, RL-005, RL-017, RL-019, RL-029, RL-033, RL-034, RL-038, RL-039, RL-045, RL-046, RL-047, RL-048, RL-053, RL-055, RL-059, RL-060, RL-071, RL-076"
+    },
+    {
+      "original": "wraith",
+      "translation": "привидение",
+      "context": "нежить D&D 3.5",
+      "notes": "По обеим подборкам и forging-the-realms-the-gem-in-the-wall, ср., отдельно от призрака и спектра. В srd-51-monsters «призрак» · RU-027, PG-019, BK-031, RL-051, RL-075, RL-076"
+    },
+    {
+      "original": "Fog",
+      "translation": "туман",
+      "context": "План комнаты 24 и легенда, D&D 3.5",
+      "notes": "По обозначениям на плане Мастера · RU-020, RU-028, RL-075, RL-076"
+    },
+    {
+      "original": "Toril",
+      "translation": "Торил",
+      "context": "мир",
+      "notes": "Гринвуд, м., Торила · RU-028, PG-001, PG-009, PG-010, PG-013, PG-020, PG-027, RT-013, BK-021, RL-070, RL-074, RL-076"
+    },
+    {
+      "original": "spell",
+      "translation": "заклинание",
+      "context": "магия D&D",
+      "notes": "Гринвуд, ср. · RU-001, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-023, RU-024, RU-025, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, RT-021, BK-001, BK-002, BK-004, BK-008, BK-009, BK-010, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-031, BK-032, RL-001, RL-007, RL-011, RL-014, RL-018, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-029, RL-030, RL-034, RL-035, RL-037, RL-042, RL-046, RL-051, RL-052, RL-053, RL-054, RL-059, RL-060, RL-068, RL-071, RL-072, RL-075, RL-076"
+    },
+    {
+      "original": "Concentration",
+      "translation": "Концентрация",
+      "context": "навык D&D 3.5",
+      "notes": "Отдельно от поддержания заклинаний, ж. · RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-027, PG-030, RT-018, RL-020"
+    },
+    {
+      "original": "slow",
+      "translation": "замедление",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, подготовленные заклинания · RU-028, PG-010, PG-011, PG-012, PG-013, PG-015, PG-017, PG-021, PG-024, RT-018, RL-020"
+    },
+    {
+      "original": "gust of wind",
+      "translation": "порыв ветра",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, имущество и книга заклинаний · RU-028, PG-011, PG-017, RL-076"
+    },
+    {
+      "original": "sending",
+      "translation": "послание",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, имущество и книга заклинаний · RU-028, PG-009, RT-018, BK-020, RL-020"
+    },
+    {
+      "original": "sonic",
+      "translation": "звук",
+      "context": "I, иртак, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-003, PG-017, PG-025, PG-029, RL-076"
+    },
+    {
+      "original": "range",
+      "translation": "дистанция",
+      "context": "дальность взрыва иртака",
+      "notes": "По описанию способности, ж. · RU-028, PG-015"
+    },
+    {
+      "original": "mage",
+      "translation": "маг",
+      "context": "владеющий магией, не обязательно волшебник",
+      "notes": "По Гринвуду, м., мага · PG-001, PG-007, PG-009, PG-020, PG-025, PG-027, PG-030, RT-007, RT-009, RT-016, BK-001, BK-002, BK-009, BK-010, BK-011, BK-012, BK-015, BK-016, BK-018, BK-019, BK-021, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-016, RL-022, RL-025, RL-028, RL-030, RL-037, RL-051, RL-052, RL-075"
+    },
+    {
+      "original": "Heartlands",
+      "translation": "Сердцеземье",
+      "context": "обширный регион Фаэруна",
+      "notes": "По Гринвуду, ср., Сердцеземья · PG-002, PG-022, RT-013, BK-001, RL-052, RL-075, RL-076"
+    },
+    {
+      "original": "Face",
+      "translation": "занимаемая площадь",
+      "context": "две стороны занимаемого пространства в 3.0",
+      "notes": "По размерности, ж., площади · PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015"
+    },
+    {
+      "original": "Shining Sea",
+      "translation": "Сияющее море",
+      "context": "море у Вотердипа по тексту автора",
+      "notes": "По Гринвуду, ср., моря, географическое расхождение отмечено · PG-002, PG-007, PG-021, PG-024, BK-001, BK-011, BK-015, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-030, RL-041, RL-076"
+    },
+    {
+      "original": "In the Realms",
+      "translation": "В Королевствах",
+      "context": "подраздел об истории офидианов",
+      "notes": "По названию сеттинга, предложный падеж · PG-002, PG-005, RL-071, RL-073"
+    },
+    {
+      "original": "Attacks",
+      "translation": "атаки",
+      "context": "поле параметров существ",
+      "notes": "По названию графы, мн. · RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-029, PG-030"
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "good",
+      "translation": "добрый",
+      "context": "составляющая мировоззрения бога",
+      "notes": "По проекту, в сочетаниях законно-добрый · PG-003, PG-016, PG-017, PG-020, PG-022, PG-025, RT-019"
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "unconscious",
+      "translation": "без сознания",
+      "context": "состояние",
+      "notes": "По Гринвуду, неизменяемое сочетание · PG-005, PG-018, RL-076"
+    },
+    {
+      "original": "Re",
+      "translation": "Ра",
+      "context": "бог солнца, отец Гора",
+      "notes": "По форме Гор-Ра у Гринвуда, м., не склоняется · PG-005"
+    },
+    {
+      "original": "prayer",
+      "translation": "молитва",
+      "context": "заклинание",
+      "notes": "По форме обращения к богу, ж., молитвы · PG-005, PG-016, PG-022"
+    },
+    {
+      "original": "Magic of Faerûn",
+      "translation": "Магия Фаэруна",
+      "context": "книга D&D",
+      "notes": "По Гринвуду, ж., Магии · PG-005, PG-009, PG-011, PG-022, BK-016, BK-021, RL-076"
+    },
+    {
+      "original": "ethereal",
+      "translation": "эфирный",
+      "context": "состояние существа",
+      "notes": "По проекту, прил. · PG-005, PG-010, PG-011, PG-012, PG-014, PG-015, RL-076"
+    },
+    {
+      "original": "travel",
+      "translation": "путешествие",
+      "context": "устный ключ для перехода на Тарсулт",
+      "notes": "По смыслу, ср., путешествия, произносится на древнем незерильском · PG-007"
+    },
+    {
+      "original": "Travel",
+      "translation": "Путешествия",
+      "context": "домен клерика",
+      "notes": "По назначению, мн., Путешествий · PG-009"
+    },
+    {
+      "original": "monsters",
+      "translation": "чудовище",
+      "context": "обитатели низкогорий",
+      "notes": "По Гринвуду, ср., чудовища · PG-010, PG-014, PG-021, PG-023, PG-024, PG-026, PG-027, PG-028, PG-029, PG-030, RT-011, RT-013, RT-015, BK-001, BK-002, BK-006, BK-007, BK-008, BK-010, BK-012, BK-013, BK-015, BK-016, BK-018, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-032, RL-001, RL-013, RL-018, RL-021, RL-025, RL-026, RL-027, RL-029, RL-030, RL-032, RL-033, RL-037, RL-043, RL-053, RL-054, RL-056, RL-067, RL-073, RL-075, RL-076"
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022"
+    },
+    {
+      "original": "Helm",
+      "translation": "Хельм",
+      "context": "бог-защитник",
+      "notes": "По Гринвуду и тегам, м., Хельма, отдельно от шлема · PG-013, PG-022, PG-025, BK-028, BK-029, RL-063"
+    },
+    {
+      "original": "range",
+      "translation": "дальность",
+      "context": "зона действия темнозрения",
+      "notes": "По контексту, ж., дальности, отдельно от дистанции заклинания · PG-014, PG-016, PG-017, PG-019, PG-020, PG-021, RT-021"
+    },
+    {
+      "original": "Death",
+      "translation": "Смерть",
+      "context": "домен клерика",
+      "notes": "По домену, ж., Смерти · PG-015, PG-019"
+    },
+    {
+      "original": "Manual of the Planes",
+      "translation": "Руководство по планам",
+      "context": "книга D&D",
+      "notes": "По модели Руководства Мастера, ср., Руководства · PG-015, RL-076"
+    },
+    {
+      "original": "harm",
+      "translation": "причинение вреда",
+      "context": "заклинание",
+      "notes": "По эффекту, ср., причинения · PG-016, PG-022"
+    },
+    {
+      "original": "Good",
+      "translation": "Добро",
+      "context": "домен",
+      "notes": "По парному домену Зло, ср., Добра · PG-017"
+    },
+    {
+      "original": "rope",
+      "translation": "верёвка",
+      "context": "снаряжение",
+      "notes": "По контексту, ж., верёвки · PG-020, RT-021, BK-010, BK-013, BK-014, BK-020, RL-034, RL-061, RL-076"
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029"
+    },
+    {
+      "original": "Sea of Swords",
+      "translation": "Море Мечей",
+      "context": "место появления водоворота",
+      "notes": "По Гринвуду, ср., Моря · PG-021, RL-076"
+    },
+    {
+      "original": "rock",
+      "translation": "камень",
+      "context": "фамильяр и игра слов",
+      "notes": "По контексту и созвучию rock с roc в оригинале, м., камня · PG-022, RL-076"
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "покойный король Кормира",
+      "notes": "По Гринвуду, м., Азуна · PG-022, BK-013, RL-002, RL-027, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023"
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025"
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025"
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025"
+    },
+    {
+      "original": "Environment",
+      "translation": "среда обитания",
+      "context": "параметр существа",
+      "notes": "По формату 3.5, ж., среды · PG-026"
+    },
+    {
+      "original": "Close",
+      "translation": "ближняя",
+      "context": "дистанция заклинания",
+      "notes": "В паре с Long, прил., ближней · PG-028"
+    },
+    {
+      "original": "Ethereal",
+      "translation": "Эфир",
+      "context": "краткое название Эфирного плана",
+      "notes": "По полной форме, м., Эфира · PG-028"
+    },
+    {
+      "original": "You",
+      "translation": "вы",
+      "context": "цель заклинания",
+      "notes": "По обращению к заклинателю, местоимение · PG-029"
+    },
+    {
+      "original": "good",
+      "translation": "хорошая",
+      "context": "манёвренность в полёте",
+      "notes": "По категории, прил., отдельно от мировоззрения · PG-029, PG-030"
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "преодоление снижения урона",
+      "notes": "По типу СУ, ж., магии, отдельно от домена · PG-030"
+    },
+    {
+      "original": "Magic",
+      "translation": "Магия",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Магии · PG-030"
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030"
+    },
+    {
+      "original": "magical effect",
+      "translation": "магический эффект",
+      "context": "действие магии в Анхвуде",
+      "notes": "По Гринвуду, м., эффекта · RT-005, RT-015, RL-076"
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "титул правителя",
+      "notes": "По титулу, м., короля, отдельно от шахмат · RU-016, RU-018, PG-004, PG-007, PG-013, PG-030, RT-007, RT-012, RT-016, RT-020, RT-021, BK-001, BK-027, BK-028, BK-029, RL-021, RL-029, RL-056, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "magic",
+      "translation": "магия",
+      "context": "колдовство чужеземцев",
+      "notes": "По контексту, ж., магии, не тип снижения урона · PG-008, RT-001, RT-005, RT-009, RT-010, RT-011, RT-012, RT-013, RT-015, RT-018, BK-001, BK-002, BK-006, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-023, BK-024, BK-026, BK-029, BK-030, BK-031, BK-032, RL-011, RL-016, RL-019, RL-020, RL-022, RL-023, RL-026, RL-028, RL-029, RL-030, RL-032, RL-035, RL-036, RL-037, RL-042, RL-045, RL-046, RL-051, RL-052, RL-053, RL-054, RL-056, RL-059, RL-064, RL-068, RL-076"
+    },
+    {
+      "original": "ships",
+      "translation": "корабль",
+      "context": "морское судно",
+      "notes": "По контексту стоянки в гавани, м., корабля, отдельно от фигур · RU-005, PG-002, PG-003, PG-007, PG-009, PG-012, PG-013, RT-001, RT-003, RT-012, BK-031, RL-030, RL-031, RL-032, RL-033, RL-045, RL-049, RL-053, RL-054, RL-057, RL-060, RL-061, RL-062, RL-063, RL-064, RL-068, RL-069, RL-075, RL-076"
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "Magical",
+      "translation": "магический",
+      "context": "тип центра власти в поселении",
+      "notes": "По положению перед AL в блоке 3.0, прил., отдельно от ловушек · RT-014"
+    },
+    {
+      "original": "Helm",
+      "translation": "Хельм",
+      "context": "кратко о лорде Сандабара",
+      "notes": "По полному имени, м., Хельма, отдельно от бога · RT-016, RL-021"
+    },
+    {
+      "original": "feet",
+      "translation": "фут",
+      "context": "единица длины",
+      "notes": "По шкале расстояний D&D, м., фута · RU-001, RU-002, RU-003, RU-004, RU-005, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-005, PG-006, PG-007, PG-008, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-026, PG-027, PG-028, PG-029, RT-013, RT-017, RT-018, RT-020, RT-021, BK-008, BK-009, BK-021, BK-023, BK-024, BK-025, BK-026, BK-029, RL-006, RL-024, RL-025, RL-054, RL-062, RL-065, RL-068, RL-073, RL-076"
+    },
+    {
+      "original": "death",
+      "translation": "смерть",
+      "context": "предмет изучения ордена",
+      "notes": "По контексту, ж., смерти, отдельно от домена · RT-020, BK-007, BK-008, BK-010, BK-014, BK-015, BK-016, BK-018, RL-017, RL-046, RL-056, RL-059, RL-060, RL-076"
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032"
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032"
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "brigands",
+      "translation": "разбойник",
+      "context": "налётчик из Шаара",
+      "notes": "По роду занятий, м., разбойника · BK-001, BK-004, BK-006, BK-009, BK-011, BK-013, BK-017, BK-018, BK-021, BK-022, BK-025, BK-027, BK-030, BK-032, RL-002, RL-044, RL-076"
+    },
+    {
+      "original": "Good/Moderate",
+      "translation": "хорошее качество, умеренные цены",
+      "context": "оценка заведения",
+      "notes": "По шкале BK-007 и BK-013 · BK-009, BK-010, BK-011, BK-013, BK-015, BK-021, BK-027, BK-029, BK-032"
+    },
+    {
+      "original": "Good",
+      "translation": "хорошее качество",
+      "context": "оценка заведения",
+      "notes": "По шкале качества, ср., качества, отдельно от домена · BK-009, BK-010, BK-011, BK-012, BK-013, BK-015, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-032"
+    },
+    {
+      "original": "swords",
+      "translation": "меч",
+      "context": "оружие стражи",
+      "notes": "По типу оружия, м., меча · RU-005, RU-012, RU-020, RU-021, PG-002, PG-029, RT-001, RT-017, BK-001, BK-006, BK-010, BK-011, BK-017, BK-021, BK-023, BK-026, BK-027, RL-002, RL-013, RL-036, RL-057"
+    },
+    {
+      "original": "Good/Expensive",
+      "translation": "хорошее качество, высокие цены",
+      "context": "оценка заведения",
+      "notes": "По двум шкалам BK-009–010 · BK-011, BK-012, BK-013, BK-022, BK-025, BK-029"
+    },
+    {
+      "original": "sourcebook",
+      "translation": "справочник",
+      "context": "книга о чудовищах",
+      "notes": "По Гринвуду, м., справочника · RU-003, PG-016, BK-014, RL-040, RL-054, RL-069, RL-076"
+    },
+    {
+      "original": "limners",
+      "translation": "иллюстратор",
+      "context": "художник по книгам",
+      "notes": "По «Могуществу Фаэруна», м., иллюстратора · BK-016, RL-076"
+    },
+    {
+      "original": "cartographers",
+      "translation": "картограф",
+      "context": "составитель карты",
+      "notes": "По профессии, м., картографа · PG-024, BK-001, BK-020, RL-076"
+    },
+    {
+      "original": "Good/Cheap",
+      "translation": "хорошее качество, низкие цены",
+      "context": "оценка заведения",
+      "notes": "По шкалам качества и цен BK-007 и BK-010 · BK-020, BK-023, BK-025, BK-029"
+    },
+    {
+      "original": "bears",
+      "translation": "медведь",
+      "context": "зверь, с которым борется маг",
+      "notes": "По Гринвуду, м., медведя · BK-021, RL-033, RL-043"
+    },
+    {
+      "original": "scribe",
+      "translation": "писец",
+      "context": "ведёт переписку",
+      "notes": "По обязанности, м., писца · PG-024, BK-022, RL-002, RL-027, RL-044, RL-061, RL-076"
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051, RL-075, RL-076"
+    },
+    {
+      "original": "attack",
+      "translation": "атака",
+      "context": "нападение и игровой удар",
+      "notes": "По действию, ж., атаки · RU-022, PG-001, PG-008, PG-018, PG-027, PG-028, RT-001, RT-005, RT-007, RT-010, RT-011, RT-012, RT-015, BK-006, BK-007, BK-008, BK-017, BK-019, BK-023, BK-026, BK-027, BK-031, BK-032, RL-023, RL-025, RL-027, RL-029, RL-032, RL-034, RL-053"
+    },
+    {
+      "original": "Old Mage",
+      "translation": "Старый Маг",
+      "context": "прозвище Эльминстера",
+      "notes": "По обоим словарям Гринвуда, м., Старого Мага · BK-030, RL-051, RL-052, RL-059, RL-076"
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "II: The Real Tempestra, Part Two",
+      "translation": "II. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок второй части",
+      "notes": "По шапке и title, в RL-005 Part Two повторено, заголовок не склоняется · RL-004"
+    },
+    {
+      "original": "III: The Real Tempestra, Part Two",
+      "translation": "III. Кто такая Темпестра на самом деле, часть 2",
+      "context": "подзаголовок третьей части",
+      "notes": "В title Part Three, в шапке III и Part Two как в RL-004, не склоняется · RL-005"
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010"
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008"
+    },
+    {
+      "original": "IV: Know Thy Sources, Part Two",
+      "translation": "IV. Знай свои источники, часть 2",
+      "context": "подзаголовок четвёртой части",
+      "notes": "Продолжение прогулки из RL-009, ч. 2 · RL-010"
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part Two",
+      "translation": "Малые печатни Вотердипа, часть 2",
+      "context": "заглавие второй части",
+      "notes": "По RL-011, мн., печатен · RL-012"
+    },
+    {
+      "original": "III: Titles of Note, Part Two",
+      "translation": "III. Примечательные книжки, часть 2",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По подзаголовку RL-012, мн., книжек · RL-013"
+    },
+    {
+      "original": "Dawntree, Part Two",
+      "translation": "Рассветное Древо, часть 2",
+      "context": "о Тасаре и его мечте",
+      "notes": "По RL-015, ср., Рассветного Древа · RL-016"
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "оружие под плащом Ормсиира",
+      "notes": "По Гринвуду, м., меча · RL-018, RL-020, RL-025, RL-064, RL-074, RL-076"
+    },
+    {
+      "original": "Sword",
+      "translation": "Меч",
+      "context": "часть прозвища Ларлейка",
+      "notes": "Метафора остроты ума, м., Меча · RL-019"
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part Two",
+      "translation": "Новый возлюбленный Алустриэль, часть 2",
+      "context": "второй выпуск о Ларлейке",
+      "notes": "По шапке и нумерации, м., нового возлюбленного · RL-020"
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part Two",
+      "translation": "Лунные двери Сильверимуна, часть 2",
+      "context": "вторая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-024"
+    },
+    {
+      "original": "limners",
+      "translation": "живописцы",
+      "context": "мастера росписи интерьеров",
+      "notes": "По занятию артели, мн., живописцев, отдельно от книжных иллюстраторов · RL-025"
+    },
+    {
+      "original": "haunted",
+      "translation": "с привидениями",
+      "context": "молва о доме Шторм",
+      "notes": "По Гринвуду, предложная конструкция · RL-026, RL-067, RL-075, RL-076"
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part Two",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 2",
+      "context": "название второй части цикла",
+      "notes": "По заглавию HTML и первой части, мн., Тихих дней · RL-027"
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "здесь младенец Азун V",
+      "notes": "По полному имени, м., Азуна, отдельно от покойного короля Азуна IV · RL-029"
+    },
+    {
+      "original": "The Realm of Nimbral, Part Two",
+      "translation": "Островное государство Нимбрал, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По HTML и заглавию первой части, ср., Островного государства Нимбрал · RL-031"
+    },
+    {
+      "original": "Faint",
+      "translation": "слабая",
+      "context": "сила ауры магического предмета",
+      "notes": "По шкале силы ауры, прил., в тексте мн. слабые · RL-034"
+    },
+    {
+      "original": "wilderlands",
+      "translation": "глушь",
+      "context": "местность за пределами досягаемости дозоров",
+      "notes": "По удалённости от городов, ж., глуши · RL-038, RL-051, RL-076"
+    },
+    {
+      "original": "bows",
+      "translation": "луки",
+      "context": "оружие конных дозорных",
+      "notes": "По описанию вооружения, мн., луков · RL-038"
+    },
+    {
+      "original": "prayer",
+      "translation": "молитва",
+      "context": "обращение Ралдемарров к богу",
+      "notes": "По действию героев, ж., молитвы, отдельно от заклинания · RL-038, RL-039, RL-076"
+    },
+    {
+      "original": "The Chalice of Serpents, Part Two",
+      "translation": "Чаша Змей, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По шапке и заглавию первой части, ж., Чаши Змей · RL-039"
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "The Black Mysteries, Part Two",
+      "translation": "Чёрные тайны, часть 2",
+      "context": "заглавие второй части цикла",
+      "notes": "По шапке HTML и заглавию первой части, мн., Чёрных тайн · RL-041"
+    },
+    {
+      "original": "down",
+      "translation": "усадьба",
+      "context": "богатое сельское подворье",
+      "notes": "По описанию владений купца в обеих первых частях, ж., усадьбы, отдельно от направления Down · RL-043, RL-044, RL-045"
+    },
+    {
+      "original": "vines",
+      "translation": "вьющиеся растения",
+      "context": "часть живых изгородей",
+      "notes": "По способности оплетать ограду, мн., растений · RL-043, RL-071, RL-073"
+    },
+    {
+      "original": "Melvos Hammerstars, Part Two",
+      "translation": "Мелвос Хаммерстарс, часть 2",
+      "context": "вторая статья цикла о купце из Саэрлуна",
+      "notes": "По заглавию в шапке и очереди, м., Мелвоса Хаммерстарса, ж., части · RL-044"
+    },
+    {
+      "original": "The Flourishing Career of Melvos Hammerstars, Part Two",
+      "translation": "Блестящая карьера Мелвоса Хаммерстарса, часть 2",
+      "context": "полный вариант названия второй статьи цикла",
+      "notes": "По title и ссылке на ту же статью в боковом указателе Wizards, ж., карьеры, части · RL-044"
+    },
+    {
+      "original": "Trusting in Lore, Part Two",
+      "translation": "Можно ли верить преданиям? Часть 2",
+      "context": "название второй статьи о легенде Тарнвуда",
+      "notes": "По согласию с первой частью и заключительному предупреждению монаха, ж., части · RL-052"
+    },
+    {
+      "original": "hold",
+      "translation": "удел",
+      "context": "людское владение на северном Побережье Мечей",
+      "notes": "По неопределённому статусу в кавычках, владение людей в отличие от крепости и трюма, м., удела · RL-052"
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052, RL-073, RL-074"
+    },
+    {
+      "original": "Laughing Lass, Part Two",
+      "translation": "«Хохотушка», часть 2",
+      "context": "заглавие продолжения рассказа о затонувшей каракке",
+      "notes": "По имени корабля и нумерации двух частей, ж., части · RL-054"
+    },
+    {
+      "original": "The Truth",
+      "translation": "Правда",
+      "context": "название раздела об истинной судьбе корабля",
+      "notes": "По раскрытию слухов из первой части, ж., правды · RL-054"
+    },
+    {
+      "original": "decks",
+      "translation": "палубы",
+      "context": "убежище водяных чудовищ",
+      "notes": "По корабельному значению, мн., палуб · RL-054, RL-075, RL-076"
+    },
+    {
+      "original": "Villainous Lures, Part Two",
+      "translation": "Злодейские приманки, часть 2",
+      "context": "заглавие продолжения об уловках злодеев",
+      "notes": "По общему названию с RL-055 и нумерации оригинала, ж., части · RL-056"
+    },
+    {
+      "original": "rope",
+      "translation": "канаты",
+      "context": "снасти, поставляемые флоту",
+      "notes": "По судовому употреблению, мн., канатов, отдельно от верёвки в снаряжении · RL-056, RL-064, RL-069, RL-075, RL-076"
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "второе звание Стражи",
+      "notes": "По образу оружия и паре с армаром, м., меча, не оружие · RL-057"
+    },
+    {
+      "original": "hilt",
+      "translation": "рукоять",
+      "context": "часть оружия на знаке различия",
+      "notes": "По рисунку кинжала и мечей, ж., рукояти · RL-057, RL-058, RL-076"
+    },
+    {
+      "original": "The City Watch of Waterdeep, Part Two",
+      "translation": "Городская стража Вотердипа, часть 2",
+      "context": "продолжение статьи о службе Стражи",
+      "notes": "По названию службы и авторскому номеру части, ж., части · RL-058"
+    },
+    {
+      "original": "death",
+      "translation": "смертная казнь",
+      "context": "мера наказания за опасные подвалы и подкопы",
+      "notes": "По punishable by death, ж., казни, отдельно от смерти как предмета изучения · RL-062"
+    },
+    {
+      "original": "Helm",
+      "translation": "Шлем",
+      "context": "шестое звание Дубинок",
+      "notes": "По образу доспеха, м., Шлема, отдельно от Хельма и краткого имени лорда · RL-069"
+    },
+    {
+      "original": "Eyes",
+      "translation": "Очи",
+      "context": "кратко о носителях звания Бдительное Око",
+      "notes": "По составу патруля, мн., Очей, ед. Око · RL-069"
+    },
+    {
+      "original": "Dragon Queen",
+      "translation": "Королева Дракона",
+      "context": "прозвание Филфаэрил, жены короля Кормира",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., Королевы Дракона, отдельно от WN-027 и Тиамат · RL-070, RL-072, RL-075, RL-076"
+    },
+    {
+      "original": "boards",
+      "translation": "доски",
+      "context": "части деревянного пресса",
+      "notes": "По описанию конструкции, мн., досок · RL-070, RL-071, RL-073, RL-076"
+    },
+    {
+      "original": "King Azoun",
+      "translation": "король Азун",
+      "context": "король Кормира, муж Филфаэрил",
+      "notes": "По Azoun в словаре и RL-071, м., короля Азуна · RL-072, RL-073, RL-074, RL-076"
+    },
+    {
+      "original": "Vangerdahast",
+      "translation": "Вангердагаст",
+      "context": "маг, чья сфера переносит королевскую чету",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, м., Вангердагаста · RL-072, RL-076"
+    },
+    {
+      "original": "King and Queen of Cormyr",
+      "translation": "король и королева Кормира",
+      "context": "Азун и Филфаэрил",
+      "notes": "По парному упоминанию титулов, род. короля и королевы Кормира · RL-072, RL-076"
+    },
+    {
+      "original": "cities",
+      "translation": "города",
+      "context": "крупные городские поселения",
+      "notes": "По сопоставлению с towns, мн., городов · RL-073, RL-076"
+    },
+    {
+      "original": "feet",
+      "translation": "«лапы»",
+      "context": "образное название наклонных опор стены",
+      "notes": "По авторскому пояснению к buttresses, мн., лап, отдельно от единицы длины · RL-073"
+    },
+    {
+      "original": "Az",
+      "translation": "Аз",
+      "context": "как Филфаэрил зовёт мужа",
+      "notes": "По сокращению имени Азун и повтору в RL-076, м., Аза · RL-074, RL-076"
+    },
+    {
+      "original": "helm",
+      "translation": "шлем",
+      "context": "предмет доспеха Пурпурного Дракона",
+      "notes": "По подборке Гринвуда, м., шлема, отдельно от звания · RL-074"
+    },
+    {
+      "original": "what the local lord or dominant power says, goes",
+      "translation": "«как скажет местный лорд или тот, в чьих руках власть, так и будет»",
+      "context": "правило повиновения местной власти",
+      "notes": "По смыслу и разговорной форме, фраза · RL-074"
+    },
+    {
+      "original": "hold",
+      "translation": "«держание»",
+      "context": "право жить на земле правителя пожизненно или на определённых условиях",
+      "notes": "По значению в земельном праве, ср., держания, отдельно от удела · RL-074"
+    },
+    {
+      "original": "the Lost Ship",
+      "translation": "«Затерянный корабль»",
+      "context": "прозвище судна в анонсе",
+      "notes": "По встрече с кораблём в RL-075 и словам Азуна в RL-076, м., «Затерянного корабля» · RL-074, RL-075, RL-076"
+    },
+    {
+      "original": "bows",
+      "translation": "нос корабля",
+      "context": "передняя часть судна",
+      "notes": "По корабельному значению, м., носа, отдельно от оружия · RL-075, RL-076"
+    },
+    {
+      "original": "hold",
+      "translation": "трюм",
+      "context": "нижнее помещение корабля",
+      "notes": "По подборке Гринвуда и holds в RL-054, м., трюма, отдельно от удела и держания · RL-075, RL-076"
+    },
+    {
+      "original": "bilge",
+      "translation": "льяло",
+      "context": "углубление под трюмом, в котором собирается вода",
+      "notes": "По расположению и переходу в RL-076, ср., льяла · RL-075, RL-076"
+    },
+    {
+      "original": "Realmslore: The Lost Ship (Part Two)",
+      "translation": "Предания Королевств. «Затерянный корабль», часть 2",
+      "context": "полный заголовок в HTML title",
+      "notes": "По RL-075 и авторской нумерации, мн., Преданий Королевств · RL-076"
+    },
+    {
+      "original": "The Lost Ship (Part Two)",
+      "translation": "«Затерянный корабль», часть 2",
+      "context": "видимый заголовок второй из двух статей о корабле",
+      "notes": "По первому заголовку в RL-075, ж., части · RL-076"
+    },
+    {
+      "original": "rope-ends",
+      "translation": "концы канатов",
+      "context": "снасти, качающиеся в тумане",
+      "notes": "По rope и описанию корабля в RL-075, мн., концов канатов · RL-076"
+    },
+    {
+      "original": "Royal Dragon",
+      "translation": "Королевский Дракон",
+      "context": "обращение Филфаэрил к Азуну",
+      "notes": "По титулу Дракон Кормира и парному прозвищу Королева Дракона, м., Королевского Дракона · RL-076"
+    },
+    {
+      "original": "translucent",
+      "translation": "полупрозрачный",
+      "context": "вид корабля, проходящего сквозь препятствия",
+      "notes": "По отличию видимой перемены от догадки Эльминстера об эфирности, прил., м. · RL-076"
+    },
+    {
+      "original": "ghostly ship",
+      "translation": "призрачный корабль",
+      "context": "облик «Затерянного корабля»",
+      "notes": "По характеристике в RL-075, м., корабля · RL-076"
+    },
+    {
+      "original": "course",
+      "translation": "курс",
+      "context": "путь судна, неизвестный наблюдателям",
+      "notes": "По навигационному смыслу, м., курса · RL-076"
+    },
+    {
+      "original": "crew",
+      "translation": "команда",
+      "context": "люди, управляющие кораблём",
+      "notes": "По отсутствию экипажа, ж., команды · RL-076"
+    },
+    {
+      "original": "helm",
+      "translation": "руль",
+      "context": "место, где обычно стоит рулевой",
+      "notes": "По судовому значению at the helm, м., руля, отдельно от шлема · RL-076"
+    },
+    {
+      "original": "gales",
+      "translation": "бури",
+      "context": "не меняют хода корабля",
+      "notes": "По упоминанию сильного ветра, мн., бурь · RL-076"
+    },
+    {
+      "original": "prevailing winds",
+      "translation": "господствующие ветры",
+      "context": "постоянные ветры в районе плавания",
+      "notes": "По навигационному значению, мн., ветров · RL-076"
+    },
+    {
+      "original": "sending",
+      "translation": "«отправить»",
+      "context": "возможность послать корабль в место из сна",
+      "notes": "По контексту навигации и авторским кавычкам, глагол, отдельно от заклинания · RL-076"
+    },
+    {
+      "original": "loot",
+      "translation": "добыча",
+      "context": "материальные ценности на борту",
+      "notes": "По противопоставлению шёпоту привидений, ж., добычи · RL-076"
+    },
+    {
+      "original": "passengers",
+      "translation": "пассажиры",
+      "context": "обитатели корабля, не принадлежащие к экипажу",
+      "notes": "По отсутствию команды и перевозке путников, мн., пассажиров · RL-076"
+    },
+    {
+      "original": "what the wraiths whisper",
+      "translation": "«то, что шепчут привидения»",
+      "context": "подлинное сокровище корабля",
+      "notes": "По wraith из RL-075 и хору голосов, фраза · RL-076"
+    },
+    {
+      "original": "sonic spells",
+      "translation": "звуковые заклинания",
+      "context": "заклинания, которых не слышно с расстояния более десяти футов от корабля",
+      "notes": "По sonic и описанию звукового эффекта, мн., заклинаний · RL-076"
+    },
+    {
+      "original": "trance",
+      "translation": "транс",
+      "context": "состояние, в котором слышны голоса",
+      "notes": "По описанию молитвы и занятий, м., транса · RL-076"
+    },
+    {
+      "original": "spell-study",
+      "translation": "изучение заклинаний",
+      "context": "занятие, при котором слышат голоса",
+      "notes": "По контексту погружения в транс, ср., изучения · RL-076"
+    },
+    {
+      "original": "wraith doorways",
+      "translation": "призрачные врата",
+      "context": "особый вид порталов на борту",
+      "notes": "По сравнению с порталами и отсылке к с. 57 «Сияющего Юга», мн., врат · RL-076"
+    },
+    {
+      "original": "vines",
+      "translation": "лианы",
+      "context": "свисающие растения, на которых раскачиваются, чтобы попасть на палубу",
+      "notes": "По способу перемещения, мн., лиан, отдельно от растений изгородей · RL-076"
+    },
+    {
+      "original": "desert sandstorm",
+      "translation": "песчаная буря в пустыне",
+      "context": "не меняет условий на борту",
+      "notes": "По перечислению погоды, ж., бури · RL-076"
+    },
+    {
+      "original": "brigand raids",
+      "translation": "разбойничьи набеги",
+      "context": "корабль служит базой для разбойников",
+      "notes": "По назначению вылазок, мн., набегов · RL-076"
+    },
+    {
+      "original": "inventors",
+      "translation": "изобретатели",
+      "context": "одна из групп, которым не советуют ставить опыты на корабле",
+      "notes": "По противопоставлению заклинателям, мн., изобретателей · RL-076"
+    },
+    {
+      "original": "deck boards",
+      "translation": "доски палубы",
+      "context": "настил, который пытаются резать или отрывать",
+      "notes": "По материалу и расположению, мн., досок · RL-076"
+    },
+    {
+      "original": "level",
+      "translation": "ярус",
+      "context": "один из уровней корабля",
+      "notes": "По трём этапам падения и подборке Гринвуда, м., яруса, отдельно от уровня персонажа · RL-076"
+    },
+    {
+      "original": "condensation",
+      "translation": "капли влаги",
+      "context": "питьевая вода, оседающая из тумана",
+      "notes": "По способу получения, мн., капель · RL-076"
+    },
+    {
+      "original": "ethereal affects",
+      "translation": "эфирные эффекты",
+      "context": "проявления эфирности в «Руководстве по планам»",
+      "notes": "По значению effects в первом перечислении и параллельным пунктам, мн., эффектов, исходное affects · RL-076"
+    },
+    {
+      "original": "Places of Power",
+      "translation": "«Места силы»",
+      "context": "глава в «Магии Фаэруна»",
+      "notes": "По названию раздела и описанию феноменов, мн., мест силы · RL-076"
+    },
+    {
+      "original": "Vangerdahast's magic item",
+      "translation": "магический предмет Вангердагаста",
+      "context": "вещь, с которой связано путешествие Азуна и Филфаэрил",
+      "notes": "По magic item и имени владельца из RL-072, м., предмета · RL-076"
+    }
+  ],
+  "greenwood-translation": [
+    [
+      "Forgotten Realms",
+      "Забытые Королевства",
+      "сеттинг",
+      "только тег",
+      "тег",
+      "168888535",
+      "tag-system.md. Только при содержательном раскрытии."
+    ],
+    [
+      "Cormyr",
+      "Кормир",
+      "регион",
+      "только тег",
+      "тег",
+      "129635361",
+      "tag-system.md. Только при содержательном раскрытии."
+    ],
+    [
+      "Elminster",
+      "Эльминстер",
+      "персонаж",
+      "только тег",
+      "тег",
+      "130550543",
+      "tag-system.md. Только при содержательном раскрытии."
+    ],
+    [
+      "Realmslore",
+      "Предания Королевств",
+      "цикл",
+      "название серии",
+      "сверено",
+      "78615782, 105561935, 174295004, 79329740, 79842695, 80151351, 80482910, 80811231, 81162539, 81507915, 81826550, 82167474, 82537230, 82862588, 83216416, 83577599, 83932426, 84307666",
+      "Заголовки выпусков с расшифровками и сценариями."
+    ],
+    [
+      "Realmslore",
+      "предания Королевств",
+      "выражение",
+      "общее название сведений о мире",
+      "сверено",
+      "131597406, 132124510, 132892881, 138986992, 168227245, 168888535, 169485471, 176843943, 176199286, 150800458, 152076927, 175519029, 79623530, 81297226, 82538698, 83066906, 100058610, 101109369, 105561935, 119236204, 141463870, 79329740, 80151351, 80482910, 82167474, 82537230",
+      "Вступление к № 6. В данном месте не название цикла расшифровок."
+    ],
+    [
+      "Faerûn",
+      "Фаэрун",
+      "география",
+      "континент",
+      "сверено",
+      "129635361, 130550543, 131597406, 132124510, 132892881, 168888535, 176843943, 176199286, 149182344, 153102873, 167589177, 168889752, 173499430, 78325342, 78325427, 78763469, 79088174, 79943948, 80636877, 81664332, 82365308, 83066906, 83754888, 84135784, 84492552, 84699632, 85125423, 85610279, 86727842, 87400285, 87522638, 89958399, 91198110, 94476766, 98370508, 102237244, 103498379, 106198669, 106439878, 107205199, 109153237, 110767783, 119236204, 119936380, 141463870, 151804069, 151816354, 151821131, 151893861, 80811231, 82167474, 82862588, 83216416, 83577599, 83932426, 84307666",
+      "Написание в ed-greenwood-a-new-road-to-lichdom.mdx."
+    ],
+    [
+      "Cormyr",
+      "Кормир",
+      "регион",
+      "королевство",
+      "сверено",
+      "129635361, 129694659, 132124510, 132892881, 176843943, 176199286, 148626567, 154347022, 157346151, 78661746, 79276925, 79943948, 83396924, 83754888, 85125423, 85610279, 85816962, 87400285, 89290683, 89958399, 91198110, 95736617, 98370508, 99394551, 100058610, 101109369, 105561935, 106198669, 108837129, 109153237, 111681757, 136270537, 141464037, 151804069, 79329740, 80482910, 82537230, 82862588, 83216416",
+      "См. ed-greenwood-alaundo-prophecies.mdx."
+    ],
+    [
+      "Elminster",
+      "Эльминстер",
+      "персонаж",
+      "маг",
+      "сверено",
+      "130550543, 131597406, 132124510, 168227245, 168888535, 176843943, 176199286, 148626567, 150325619, 156680358, 168229106, 78325068, 78325342, 78763469, 80271754, 82365308, 83754888, 85125423, 85610279, 85816962, 86727842, 86995475, 87400285, 91198110, 92551615, 93919319, 97050794, 99394551, 100058610, 101109369, 101959856, 103098399, 103498379, 105561935, 106439878, 109152064, 110767783, 111681757, 120482024, 141463870, 141464037, 141529930, 151804069, 151816354, 151893861, 163114357, 174295004, 78615782, 79842695, 80151351, 80482910, 80811231, 81507915, 81826550, 82167474, 82537230, 83216416, 83577599",
+      "См. ed-greenwood-a-new-road-to-lichdom.mdx."
+    ],
+    [
+      "Realms",
+      "Королевства",
+      "сеттинг",
+      "краткое название Забытых Королевств",
+      "сверено",
+      "129635361, 129694659, 129937492, 130550543, 131597406, 132124510, 132892881, 138986992, 168227245, 168888535, 169485471, 176843943, 176199286, 146450368, 148037677, 149182344, 153176936, 154347022, 158553856, 161165477, 162409148, 163029022, 164955415, 168229106, 173185312, 176848827, 177496934, 78325502, 78763469, 79276925, 79623530, 80636877, 81297226, 81664332, 82007616, 82365308, 82538698, 82710373, 82716185, 83066906, 83396924, 83754888, 84135784, 84492552, 84699632, 84836825, 85610279, 85816962, 86727842, 86995475, 87400285, 87522638, 87921923, 89290683, 89958399, 91196225, 93095231, 93919319, 94476766, 98370508, 99394551, 100058610, 100062868, 101109369, 101959856, 103098399, 103498379, 105561935, 106439878, 107906470, 108837129, 109153237, 110767783, 117164311, 119183098, 119236204, 119936380, 120482024, 120565518, 136270537, 141463870, 141529930, 151734399, 151804069, 151816354, 151821131, 151893861, 163114357, 174292903, 174295004, 78615782, 79329740, 79842695, 80151351, 80482910, 80811231, 81162539, 81507915, 81826550, 82167474, 82537230, 82862588, 83216416, 83577599, 83932426, 84307666",
+      "Заголовок и авторская речь"
+    ],
+    [
+      "Toril",
+      "Торил",
+      "мир",
+      "мир Королевств",
+      "сверено",
+      "129635361, 129937492, 130550543, 131597406, 138986992, 168227245, 168888535, 176843943, 176199286, 153102873, 168229106, 78325502, 79088174, 81664332, 82365308, 83754888, 85610279, 87400285, 91196225, 92551615, 93095231, 98979486, 99394551, 101959856, 103098399, 109152064, 110767783, 119183098, 151804069, 174295004, 81507915, 81826550, 82862588, 83216416",
+      "По контексту «мир Королевств» и значению оригинала"
+    ],
+    [
+      "Heartlands",
+      "Сердцеземье",
+      "регион",
+      "празднование начала весны",
+      "сверено",
+      "129694659, 78325502, 81664332, 83396924, 83754888, 84135784, 84492552, 84699632, 85816962, 86727842, 87400285, 89290683, 89958399, 91198110, 93919319, 95736617, 97050794, 98370508, 101109369, 106198669, 109153237, 141463870, 151821131, 78615782, 80482910, 82167474, 83577599, 84307666",
+      "По контексту «празднование начала весны» и значению оригинала"
+    ],
+    [
+      "Queen",
+      "королева",
+      "титул",
+      "Тетир",
+      "сверено",
+      "129937492, 79088174, 84307666",
+      "По контексту «Тетир» и значению оригинала"
+    ],
+    [
+      "spellbooks",
+      "книга заклинаний",
+      "предмет",
+      "записи заклинателя",
+      "сверено",
+      "130550543, 150325619, 82538698, 83396924, 87400285, 91198110, 93919319, 100058610, 100062868, 101959856, 119236204, 79842695, 82167474, 83577599, 84307666",
+      "По контексту «записи заклинателя» и значению оригинала"
+    ],
+    [
+      "concentration",
+      "концентрация",
+      "правила",
+      "сотворение заклинания",
+      "сверено",
+      "130550543, 82878148, 119936380, 151734399",
+      "По контексту «сотворение заклинания» и значению оригинала"
+    ],
+    [
+      "wraith",
+      "привидение",
+      "существо",
+      "сравнение с обликом Хаэрадонтры",
+      "сверено",
+      "132892881, 92551615, 99394551, 110767783, 141463870, 83216416",
+      "Ср. № 63"
+    ],
+    [
+      "Sea of Swords",
+      "Море Мечей",
+      "море",
+      "место мнимых открытий",
+      "сверено",
+      "138986992, 176843943, 176199286, 80636877, 83754888, 84699632, 119936380, 82862588",
+      "По контексту «место мнимых открытий» и значению оригинала"
+    ],
+    [
+      "Shining Sea",
+      "Сияющее море",
+      "море",
+      "у Пограничных Королевств",
+      "сверено",
+      "138986992, 78325342, 78325502, 78763469, 84699632, 78615782, 82537230, 83577599",
+      "По контексту «у Пограничных Королевств» и значению оригинала"
+    ],
+    [
+      "Forgotten Realms",
+      "Забытые Королевства",
+      "сеттинг",
+      "название в тексте",
+      "сверено",
+      "168888535, 165704959, 168889752, 81664332, 82007616, 82365308, 103937876, 108837129, 110286829, 141529930, 151734399, 151816354, 151821131, 151893861, 163114357, 174295004, 79329740, 79842695, 80151351, 80482910, 80811231, 81162539, 81507915, 81826550, 82167474, 82862588, 83216416",
+      "По контексту «название в тексте» и значению оригинала"
+    ],
+    [
+      "Helm",
+      "Хельм",
+      "божество",
+      "церковь Хельма",
+      "сверено",
+      "169485471, 152634235, 85815342, 93095231, 93372455, 163114357, 82862588",
+      "Как в order-of-gilded-eye"
+    ],
+    [
+      "portals",
+      "портал",
+      "магия",
+      "легенда о Затерянном замке",
+      "сверено",
+      "176843943, 148037677, 78325502, 79623530, 80993576, 81297226, 81664332, 82710373, 105561935, 110767783, 120482024, 141463870, 141529930, 151816354, 80151351, 80811231, 83216416",
+      "По контексту «легенда о Затерянном замке» и значению оригинала"
+    ],
+    [
+      "Azoun",
+      "Азун",
+      "имя правителя",
+      "отец героев",
+      "сверено",
+      "176843943, 79943948, 85125423, 85610279, 100058610, 79329740",
+      "Как в № 29 и 50"
+    ],
+    [
+      "mage",
+      "маг",
+      "обозначение персонажа",
+      "маг без уточнения класса",
+      "сверено",
+      "146156269, 152076927, 156680358, 78763469, 81664332, 83066906, 83396924, 85816962, 93919319, 94476766, 100058610, 101109369, 101959856, 103937876, 106439878, 107205199, 107906470, 110767783, 111681757, 119183098, 119236204, 129550964, 136270537, 141463870, 151821131, 151893861, 163114357, 80482910, 82167474, 82537230, 82862588, 83577599",
+      "Старый маг из Тенистой Долины и молодые маги Зентарим (mages). Не название класса"
+    ],
+    [
+      "mists",
+      "Туманы",
+      "явление",
+      "Равенлофт",
+      "сверено",
+      "146156269, 81664332",
+      "По контексту «Равенлофт» и значению оригинала"
+    ],
+    [
+      "Vangerdahast",
+      "Вангердагаст",
+      "персонаж",
+      "маг Кормира",
+      "сверено",
+      "148626567, 79943948, 85125423, 101109369",
+      "По Lost Lore № 13, 50 и трём другим переводам. Вне пакета встречаются Вангэрдахаст и Вангерхаст"
+    ],
+    [
+      "gentle",
+      "добрый человек",
+      "обращение",
+      "к одному незнакомцу",
+      "сверено",
+      "149182344",
+      "Форма для любого гендера, сохранено исходное слово для сопоставления"
+    ],
+    [
+      "Three",
+      "Тройка",
+      "краткое название",
+      "Мёртвая Тройка",
+      "сверено",
+      "152634235",
+      "По контексту «Мёртвая Тройка» и значению оригинала"
+    ],
+    [
+      "magic items",
+      "магический предмет",
+      "правила",
+      "товарные образцы в поездке",
+      "сверено",
+      "158553856, 163673623, 167589177, 78325068, 78325502, 81664332, 82007616, 82710373, 83396924, 85610279, 85816962, 86727842, 87400285, 89958399, 91198110, 94536293, 95736617, 100058610, 101959856, 102237244, 103098399, 105561935, 107205199, 108837129, 110767783, 111681757, 119936380, 141463870, 141529930, 151734399, 174292903, 79842695, 81826550, 82167474, 82537230, 83216416, 83577599, 84307666",
+      "Общее обозначение категории предметов"
+    ],
+    [
+      "Wall",
+      "Стена",
+      "краткое название",
+      "Стена Неверующих",
+      "сверено",
+      "163673623",
+      "По Lost Lore № 49, в вопросе только краткое название"
+    ],
+    [
+      "spellcasters",
+      "заклинатель",
+      "роль",
+      "прежде разумные существа",
+      "сверено",
+      "163673623, 81664332, 82365308, 82538698, 84836825, 85610279, 91198110, 109152064, 119236204, 82167474",
+      "По контексту «прежде разумные существа» и значению оригинала"
+    ],
+    [
+      "house",
+      "знатный дом",
+      "общественное устройство",
+      "знатные семьи дроу",
+      "сверено",
+      "176200184, 81297226, 79329740",
+      "По «Знатным домам Т’Линдхета»"
+    ],
+    [
+      "spell",
+      "заклинание",
+      "понятие",
+      "предполагаемый способ извлечения минералов",
+      "сверено",
+      "176848827, 78325068, 78325502, 79623530, 80636877, 81664332, 82007616, 82538698, 82710373, 82878148, 83754888, 84135784, 85610279, 85816962, 86727842, 89790390, 89958399, 91198110, 91859072, 92551615, 93095231, 93372455, 93919319, 94476766, 94536293, 95736617, 98979486, 99394551, 100058610, 100062868, 101109369, 101959856, 102237244, 103498379, 109152064, 110286829, 110767783, 111681757, 119236204, 119936380, 120482024, 120565518, 136270537, 141463870, 141529930, 151734399, 151816354, 151821131, 151893861, 163114357, 174295004, 78615782, 79329740, 79842695, 80151351, 80482910, 81162539, 81507915, 81826550, 82167474, 82537230, 82862588, 83216416, 83932426, 84307666",
+      "Общее слово, не имя конкретного заклинания"
+    ],
+    [
+      "level",
+      "уровень",
+      "игровой параметр",
+      "уровень волшебника",
+      "сверено",
+      "78325342, 79623530, 81664332, 82007616, 82538698, 84836825, 85610279, 94536293, 100062868, 107906470, 109152064, 119236204, 119936380, 136270537, 141463870, 151734399, 151804069, 151893861, 163114357, 174295004, 78615782, 79842695, 81507915, 81826550, 82537230, 83932426",
+      "По контексту «уровень волшебника» и значению оригинала"
+    ],
+    [
+      "planes",
+      "план",
+      "космология",
+      "иные планы",
+      "сверено",
+      "78763469, 79623530, 81664332, 82007616, 85610279, 102237244, 103098399, 111681757, 141529930, 82537230",
+      "По контексту «иные планы» и значению оригинала"
+    ],
+    [
+      "Dragon",
+      "Dragon",
+      "журнал",
+      "место публикации цикла",
+      "сверено",
+      "79623530, 84135784, 94536293, 119183098, 79329740, 80151351, 81826550",
+      "Оригинальное название журнала для поиска"
+    ],
+    [
+      "Queen",
+      "королева",
+      "титул",
+      "правительница Кормира",
+      "сверено",
+      "79943948, 85125423",
+      "Супруга Азуна"
+    ],
+    [
+      "King",
+      "король",
+      "титул",
+      "монарх Кормира",
+      "сверено",
+      "79943948, 85125423, 85610279, 86727842, 87400285, 91198110, 91859072, 100058610, 105561935, 141464037, 79329740",
+      "По контексту «монарх Кормира» и значению оригинала"
+    ],
+    [
+      "Old Mage",
+      "Старый Маг",
+      "прозвище",
+      "Эльминстер",
+      "сверено",
+      "80271754, 85816962, 93919319, 101109369",
+      "По Lost Lore № 23"
+    ],
+    [
+      "Ed Greenwood",
+      "Эд Гринвуд",
+      "автор",
+      "подпись в конце статьи",
+      "сверено",
+      "81297226, 82365308, 82538698, 85610279, 78615782, 79329740, 80151351, 80482910, 80811231, 81162539, 81507915, 81826550, 82167474, 82537230, 82862588, 83216416",
+      "Устоявшееся написание, в метаданных Ed Greenwood"
+    ],
+    [
+      "dragon",
+      "дракон",
+      "монета",
+      "золото Невервинтера, Вотердипа и Сильверимуна",
+      "сверено",
+      "82365308, 94536293",
+      "По «Деньгам Королевств», множественное драконы"
+    ],
+    [
+      "sword",
+      "меч",
+      "монета",
+      "электрумовая, Сильверимун",
+      "сверено",
+      "82365308",
+      "По «Деньгам Королевств»"
+    ],
+    [
+      "sun",
+      "солнце",
+      "монета",
+      "платиновая, Вотердип",
+      "сверено",
+      "82365308",
+      "По «Деньгам Королевств»"
+    ],
+    [
+      "Ed",
+      "Эд",
+      "подпись",
+      "Гринвуд в письме читателям",
+      "сверено",
+      "82538698, 85610279, 85816962, 86727842, 86995475, 93919319",
+      "Краткая форма имени"
+    ],
+    [
+      "Range",
+      "дистанция",
+      "параметр",
+      "дальность заклинания",
+      "сверено",
+      "82538698, 82878148, 107906470, 119236204, 141463870, 151734399",
+      "По контексту «дальность заклинания» и значению оригинала"
+    ],
+    [
+      "Queen",
+      "королева",
+      "титул",
+      "возможно, самозваная правительница под Дамбратом",
+      "сверено",
+      "83066906",
+      "Сохранены авторские кавычки, отличать от Кормира и Тетира"
+    ],
+    [
+      "hold",
+      "твердыня",
+      "тип поселения",
+      "укреплённое поселение великанов",
+      "сверено",
+      "83754888, 84492552, 85816962",
+      "По контексту «укреплённое поселение великанов» и значению оригинала"
+    ],
+    [
+      "The Dragon",
+      "The Dragon",
+      "журнал",
+      "выпуск 47",
+      "сверено",
+      "84135784, 98370508, 119183098, 80151351",
+      "Форма из начала статьи, ниже Dragon"
+    ],
+    [
+      "Death",
+      "смертная казнь",
+      "наказание",
+      "за убийство в Вотердипе",
+      "сверено",
+      "84699632",
+      "По контексту «за убийство в Вотердипе» и значению оригинала"
+    ],
+    [
+      "Dragon Queen",
+      "Королева Дракона",
+      "прозвание",
+      "Филфаэрил в Кормире",
+      "сверено",
+      "85125423",
+      "Дракон как символ Кормира, не титул Тиамат"
+    ],
+    [
+      "dragon",
+      "дракон",
+      "метафора",
+      "Лаэраль в глазах лордов",
+      "сверено",
+      "86995475",
+      "Не монета, не название журнала"
+    ],
+    [
+      "hold",
+      "владение",
+      "территория",
+      "земли между дорогами",
+      "сверено",
+      "91196225",
+      "Здесь не укрепление"
+    ],
+    [
+      "monsters",
+      "чудовище",
+      "собирательное обозначение",
+      "кавычки рассказчика о джунглях",
+      "сверено",
+      "92551615, 93095231, 94536293, 98370508, 102237244, 103498379, 105561935, 106198669, 136270537, 141463870, 151821131, 81162539, 81826550, 82862588, 83216416, 83577599",
+      "По контексту «кавычки рассказчика о джунглях» и значению оригинала"
+    ],
+    [
+      "helm",
+      "шлем",
+      "снаряжение",
+      "Доув и Калдрен",
+      "сверено",
+      "95734342",
+      "Не бог Хельм"
+    ],
+    [
+      "sword",
+      "меч",
+      "предмет",
+      "Доув",
+      "сверено",
+      "95734342, 95736617, 98370508, 103098399, 111026748, 151816354, 79842695, 80151351, 80811231",
+      "Отдельно от монеты"
+    ],
+    [
+      "king",
+      "король",
+      "титул",
+      "безымянный монарх, задумавший вторжение",
+      "сверено",
+      "95736617",
+      "По контексту «безымянный монарх, задумавший вторжение» и значению оригинала"
+    ],
+    [
+      "gems",
+      "самоцвет",
+      "ценности",
+      "плата Врорку и Лорду",
+      "сверено",
+      "98979486, 120565518, 151734399, 151821131, 80151351, 83577599, 84307666",
+      "По контексту «плата Врорку и Лорду» и значению оригинала"
+    ],
+    [
+      "ancient",
+      "древний",
+      "возраст",
+      "возраст серебряной драконицы",
+      "сверено",
+      "102237244, 119936380",
+      "По контексту «возраст серебряной драконицы» и значению оригинала"
+    ],
+    [
+      "king",
+      "король",
+      "титул",
+      "одинокий старый монарх",
+      "сверено",
+      "103937876",
+      "Не правитель Кормира"
+    ],
+    [
+      "queen",
+      "королева",
+      "титул",
+      "будущая жена короля в сказке",
+      "сверено",
+      "103937876",
+      "По контексту «будущая жена короля в сказке» и значению оригинала"
+    ],
+    [
+      "King",
+      "король",
+      "титул",
+      "монарх произвольного королевства",
+      "сверено",
+      "108837129, 79842695, 80151351, 80811231, 81507915, 81826550, 82167474, 82537230",
+      "Не конкретный король Кормира или персонаж сказки"
+    ],
+    [
+      "Gift",
+      "Дар",
+      "способность",
+      "дар к магии у Мормурры",
+      "сверено",
+      "109152064, 109153237",
+      "Прописная как в тексте документа"
+    ],
+    [
+      "scribes",
+      "писец",
+      "занятие",
+      "наём в знатный дом",
+      "сверено",
+      "109153237, 151816354",
+      "По контексту «наём в знатный дом» и значению оригинала"
+    ],
+    [
+      "By",
+      "волю",
+      "первое слово формулы",
+      "выбор цели",
+      "сверено",
+      "119236204",
+      "Первое слово стихотворного перевода, дано с оригиналом By"
+    ],
+    [
+      "sun",
+      "солнце",
+      "небесное тело",
+      "сравнение с луной",
+      "сверено",
+      "119936380, 151816354",
+      "Отдельно от платиновой монеты"
+    ],
+    [
+      "queen",
+      "королева",
+      "титул",
+      "одна из версий о тайной личности Ведьмы",
+      "сверено",
+      "141529930",
+      "По контексту «одна из версий о тайной личности Ведьмы» и значению оригинала"
+    ],
+    [
+      "teleports",
+      "телепортировать",
+      "магия",
+      "перенос духовных наг на равнины",
+      "сверено",
+      "163114357, 81507915",
+      "По контексту «перенос духовных наг на равнины» и значению оригинала"
+    ],
+    [
+      "Slow",
+      "Медлительный",
+      "прозвище",
+      "Словар",
+      "сверено",
+      "174295004",
+      "По контексту «Словар» и значению оригинала"
+    ],
+    [
+      "Ed",
+      "Эд",
+      "собеседник",
+      "Эд Гринвуд в видео",
+      "сверено",
+      "78615782, 79329740, 79842695, 80151351, 80482910, 80811231, 81162539, 81507915, 81826550, 82167474, 82537230, 82862588, 83216416",
+      "М., род. Эда"
+    ],
+    [
+      "base",
+      "электорат",
+      "каламбур",
+      "созвучие с bass",
+      "сверено",
+      "78615782",
+      "Игра на басах и базе поддержки"
+    ],
+    [
+      "Cormyr",
+      "Cormyr",
+      "книга",
+      "пособие для второй редакции",
+      "сверено",
+      "79329740",
+      "Названо отдельно от романа"
+    ],
+    [
+      "Magic of Faerûn",
+      "Магия Фаэруна",
+      "книга",
+      "площадь в Сюзейле",
+      "сверено",
+      "79329740",
+      "По контексту «площадь в Сюзейле» и значению оригинала"
+    ],
+    [
+      "Greenwood",
+      "Гринвуд",
+      "фамилия",
+      "мистер Гринвуд",
+      "сверено",
+      "80151351",
+      "М., род. Гринвуда"
+    ],
+    [
+      "home",
+      "дом",
+      "значение названия",
+      "Фаэрун на древнем языке",
+      "сверено",
+      "80811231",
+      "По контексту «Фаэрун на древнем языке» и значению оригинала"
+    ],
+    [
+      "raised",
+      "вернуть к жизни",
+      "магия",
+      "оживление погибших, без указания заклинания",
+      "сверено",
+      "81162539",
+      "По контексту «оживление погибших, без указания заклинания» и значению оригинала"
+    ],
+    [
+      "feet",
+      "фут",
+      "мера",
+      "расстояние до другого отдела",
+      "сверено",
+      "82537230, 83577599, 83932426, 84307666",
+      "По контексту «расстояние до другого отдела» и значению оригинала"
+    ],
+    [
+      "teleports",
+      "телепортироваться",
+      "магия",
+      "самопроизвольный перенос предмета",
+      "сверено",
+      "83932426",
+      "По контексту «самопроизвольный перенос предмета» и значению оригинала"
+    ]
+  ],
+  "forging-the-realms": [
+    [
+      "Forgotten Realms",
+      "Забытые Королевства",
+      "сеттинг",
+      "название в тексте",
+      "сверено",
+      "FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094, FTR-095, FTR-096, FTR-097, FTR-099, FTR-100",
+      "По глоссарию Гринвуда. По контексту «название в тексте» и значению оригинала"
+    ],
+    [
+      "Ed Greenwood",
+      "Эд Гринвуд",
+      "автор",
+      "автор рубрики",
+      "сверено",
+      "FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094, FTR-095, FTR-100",
+      "По глоссарию Гринвуда в том же значении"
+    ],
+    [
+      "Realms",
+      "Королевства",
+      "сеттинг",
+      "краткое название Забытых Королевств",
+      "сверено",
+      "FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094, FTR-095, FTR-096, FTR-097, FTR-098, FTR-099, FTR-100, FTR-101",
+      "По глоссарию Гринвуда. Заголовок и авторская речь"
+    ],
+    [
+      "Ed",
+      "Эд",
+      "имя",
+      "Гринвуд в подводке",
+      "сверено",
+      "FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-045, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094, FTR-095, FTR-101",
+      "По написанию оригинала и контексту «Гринвуд в подводке»"
+    ],
+    [
+      "Elminster",
+      "Эльминстер",
+      "персонаж",
+      "маг",
+      "сверено",
+      "FTR-001, FTR-002, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-023, FTR-024, FTR-025, FTR-032, FTR-034, FTR-035, FTR-040, FTR-045, FTR-047, FTR-048, FTR-052, FTR-054, FTR-057, FTR-058, FTR-059, FTR-060, FTR-064, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-076, FTR-077, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-086, FTR-093, FTR-096, FTR-098, FTR-100, FTR-101, FTR-102",
+      "По глоссарию Гринвуда. См. ed-greenwood-a-new-road-to-lichdom.mdx."
+    ],
+    [
+      "gems",
+      "самоцвет",
+      "ценности",
+      "недоразумение в Мирабаре",
+      "сверено",
+      "FTR-001, FTR-015, FTR-018, FTR-020, FTR-024, FTR-030, FTR-033, FTR-034, FTR-043, FTR-045, FTR-048, FTR-062, FTR-073, FTR-074, FTR-077, FTR-079, FTR-083, FTR-084, FTR-094, FTR-096, FTR-098",
+      "По глоссарию Гринвуда в том же значении"
+    ],
+    [
+      "Sea of Swords",
+      "Море Мечей",
+      "море",
+      "к западу от Побережья Мечей",
+      "сверено",
+      "FTR-001",
+      "По глоссарию Гринвуда в том же значении"
+    ],
+    [
+      "portals",
+      "портал",
+      "магия",
+      "врата между мирами",
+      "сверено",
+      "FTR-001, FTR-034, FTR-040, FTR-081",
+      "По глоссарию Гринвуда в том же значении"
+    ],
+    [
+      "About the Author",
+      "Об авторе",
+      "подзаголовок",
+      "биографическая справка",
+      "сверено",
+      "FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094",
+      "По контексту «биографическая справка» и значению оригинала"
+    ],
+    [
+      "Realmslore",
+      "предания Королевств",
+      "выражение",
+      "общее название сведений о мире",
+      "сверено",
+      "FTR-001, FTR-002, FTR-003, FTR-004, FTR-005, FTR-006, FTR-008, FTR-009, FTR-010, FTR-011, FTR-012, FTR-013, FTR-014, FTR-015, FTR-016, FTR-017, FTR-018, FTR-019, FTR-020, FTR-021, FTR-022, FTR-023, FTR-024, FTR-025, FTR-026, FTR-027, FTR-028, FTR-029, FTR-030, FTR-031, FTR-032, FTR-033, FTR-034, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-041, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-049, FTR-050, FTR-051, FTR-052, FTR-053, FTR-054, FTR-055, FTR-056, FTR-057, FTR-058, FTR-059, FTR-060, FTR-061, FTR-062, FTR-063, FTR-064, FTR-065, FTR-066, FTR-067, FTR-068, FTR-069, FTR-070, FTR-071, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-079, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094",
+      "По глоссарию Гринвуда. Вступление к № 6. В данном месте не название цикла расшифровок."
+    ],
+    [
+      "monsters",
+      "чудовище",
+      "собирательное обозначение",
+      "Ham Acting Across a Table · собирательное обозначение",
+      "сверено",
+      "FTR-002, FTR-003, FTR-008, FTR-009, FTR-010, FTR-011, FTR-013, FTR-015, FTR-020, FTR-022, FTR-023, FTR-024, FTR-025, FTR-028, FTR-029, FTR-033, FTR-036, FTR-037, FTR-044, FTR-045, FTR-047, FTR-055, FTR-057, FTR-061, FTR-062, FTR-067, FTR-068, FTR-070, FTR-075, FTR-076, FTR-078, FTR-080, FTR-081, FTR-082, FTR-083, FTR-096, FTR-098, FTR-100, FTR-101",
+      "По глоссарию Гринвуда, monsters в том же значении"
+    ],
+    [
+      "spells",
+      "заклинание",
+      "магия",
+      "игровое волшебство",
+      "сверено",
+      "FTR-002, FTR-003, FTR-009, FTR-010, FTR-012, FTR-014, FTR-024, FTR-026, FTR-027, FTR-028, FTR-030, FTR-034, FTR-035, FTR-036, FTR-037, FTR-041, FTR-045, FTR-052, FTR-053, FTR-055, FTR-056, FTR-058, FTR-062, FTR-063, FTR-066, FTR-067, FTR-070, FTR-072, FTR-075, FTR-076, FTR-077, FTR-081, FTR-082, FTR-083, FTR-084, FTR-085, FTR-086, FTR-093, FTR-094, FTR-096, FTR-097, FTR-098, FTR-101, FTR-102",
+      "По контексту «игровое волшебство» и значению оригинала"
+    ],
+    [
+      "king",
+      "король",
+      "титул",
+      "правитель в примере морального выбора",
+      "сверено",
+      "FTR-002, FTR-004, FTR-011, FTR-014, FTR-016, FTR-020, FTR-021, FTR-027, FTR-028, FTR-034, FTR-035, FTR-042, FTR-050, FTR-070, FTR-094, FTR-097, FTR-102",
+      "По контексту «правитель в примере морального выбора» и значению оригинала"
+    ],
+    [
+      "dragon",
+      "дракон",
+      "существо",
+      "Мастер изображает дракона",
+      "сверено",
+      "FTR-002, FTR-010, FTR-014, FTR-018, FTR-021, FTR-024, FTR-027, FTR-028, FTR-032, FTR-035, FTR-045, FTR-047, FTR-050, FTR-054, FTR-057, FTR-058, FTR-060, FTR-073, FTR-074, FTR-075, FTR-080, FTR-081, FTR-083, FTR-094, FTR-095",
+      "Единственное число dragons"
+    ],
+    [
+      "Cormyr",
+      "Кормир",
+      "регион",
+      "Just a Typical Night in an Inn · регион",
+      "сверено",
+      "FTR-003, FTR-008, FTR-009, FTR-010, FTR-012, FTR-013, FTR-017, FTR-018, FTR-019, FTR-020, FTR-029, FTR-032, FTR-035, FTR-036, FTR-037, FTR-038, FTR-039, FTR-040, FTR-042, FTR-043, FTR-044, FTR-046, FTR-047, FTR-048, FTR-050, FTR-058, FTR-066, FTR-069, FTR-072, FTR-073, FTR-078, FTR-081, FTR-095, FTR-096, FTR-102",
+      "По глоссарию Гринвуда, Cormyr в том же значении"
+    ],
+    [
+      "Helm",
+      "«Шлем»",
+      "краткое название",
+      "постоялый двор",
+      "сверено",
+      "FTR-003",
+      "Сокращение «Шлем и очаг», не бог"
+    ],
+    [
+      "mage",
+      "маг",
+      "обозначение персонажа",
+      "Just a Typical Night in an Inn · обозначение персонажа",
+      "сверено",
+      "FTR-003, FTR-009, FTR-028, FTR-035, FTR-036, FTR-072, FTR-073, FTR-075, FTR-076, FTR-093",
+      "По глоссарию Гринвуда, mage в том же значении"
+    ],
+    [
+      "feet",
+      "фут",
+      "мера",
+      "Only My... · мера",
+      "сверено",
+      "FTR-006, FTR-009, FTR-014, FTR-047, FTR-049, FTR-051, FTR-060, FTR-074, FTR-076, FTR-079",
+      "По глоссарию Гринвуда, feet в том же значении"
+    ],
+    [
+      "magic items",
+      "магический предмет",
+      "правила",
+      "Only My... · правила",
+      "сверено",
+      "FTR-006, FTR-009, FTR-010, FTR-012, FTR-018, FTR-021, FTR-028, FTR-033, FTR-035, FTR-047, FTR-057, FTR-074, FTR-075, FTR-081, FTR-086, FTR-093, FTR-096, FTR-098, FTR-100",
+      "По глоссарию Гринвуда, magic items в том же значении"
+    ],
+    [
+      "level",
+      "уровень",
+      "игровой параметр",
+      "Only My... · игровой параметр",
+      "сверено",
+      "FTR-006, FTR-034, FTR-101",
+      "По глоссарию Гринвуда, level в том же значении"
+    ],
+    [
+      "Old Mage",
+      "Старый Маг",
+      "прозвище",
+      "The Surprise Adventure · прозвище",
+      "сверено",
+      "FTR-009, FTR-076",
+      "По глоссарию Гринвуда, Old Mage в том же значении"
+    ],
+    [
+      "queen",
+      "королева",
+      "титул",
+      "правительница одного из Пограничных Королевств",
+      "сверено",
+      "FTR-010",
+      "По контексту «правительница одного из Пограничных Королевств» и значению оригинала"
+    ],
+    [
+      "Faerûn",
+      "Фаэрун",
+      "география",
+      "The Friendly Monster · география",
+      "сверено",
+      "FTR-010, FTR-011, FTR-015, FTR-022, FTR-023, FTR-024, FTR-032, FTR-035, FTR-039, FTR-040, FTR-041, FTR-044, FTR-045, FTR-046, FTR-047, FTR-051, FTR-052, FTR-053, FTR-054, FTR-058, FTR-060, FTR-061, FTR-064, FTR-067, FTR-068, FTR-069, FTR-072, FTR-073, FTR-074, FTR-075, FTR-076, FTR-077, FTR-078, FTR-080, FTR-081, FTR-082, FTR-083, FTR-084, FTR-086, FTR-094, FTR-097, FTR-098, FTR-099, FTR-100, FTR-101, FTR-102",
+      "По глоссарию Гринвуда, Faerûn в том же значении"
+    ],
+    [
+      "Shining Sea",
+      "Сияющее море",
+      "море",
+      "Making the Trains Run on Time · море",
+      "сверено",
+      "FTR-011, FTR-084",
+      "По глоссарию Гринвуда, Shining Sea в том же значении"
+    ],
+    [
+      "Dragon",
+      "Dragon",
+      "журнал",
+      "Making the Trains Run on Time · журнал",
+      "сверено",
+      "FTR-011, FTR-070",
+      "По глоссарию Гринвуда, Dragon в том же значении"
+    ],
+    [
+      "Heartlands",
+      "Сердцеземье",
+      "регион",
+      "So What Do Ye Do for a Living? · регион",
+      "сверено",
+      "FTR-012, FTR-022, FTR-025, FTR-030, FTR-031, FTR-032, FTR-036, FTR-046, FTR-058, FTR-059, FTR-061, FTR-065, FTR-071, FTR-073, FTR-076, FTR-079, FTR-082, FTR-083, FTR-098",
+      "По глоссарию Гринвуда, Heartlands в том же значении"
+    ],
+    [
+      "magic item",
+      "магический предмет",
+      "правила",
+      "источник превращения",
+      "сверено",
+      "FTR-013, FTR-034, FTR-054, FTR-056, FTR-086",
+      "По magic items"
+    ],
+    [
+      "Vangerdahast",
+      "Вангердагаст",
+      "персонаж",
+      "All the News, and Then Some · персонаж",
+      "сверено",
+      "FTR-013, FTR-017, FTR-046, FTR-047, FTR-056, FTR-081, FTR-095, FTR-096",
+      "По глоссарию Гринвуда, Vangerdahast в том же значении"
+    ],
+    [
+      "level",
+      "ярус",
+      "часть подземелья",
+      "верхний ярус Подгорья",
+      "сверено",
+      "FTR-016, FTR-027",
+      "Не уровень персонажа"
+    ],
+    [
+      "queen",
+      "королева",
+      "титул",
+      "пример неудачного выхода",
+      "сверено",
+      "FTR-017, FTR-021, FTR-050",
+      "Не установлен конкретный персонаж"
+    ],
+    [
+      "spell",
+      "заклинание",
+      "понятие",
+      "When Stuff Happens, What's a DM to do? · понятие",
+      "сверено",
+      "FTR-017, FTR-027, FTR-028, FTR-030, FTR-034, FTR-052, FTR-054, FTR-060, FTR-063, FTR-066, FTR-077, FTR-081, FTR-082, FTR-083, FTR-086, FTR-093, FTR-094, FTR-096, FTR-098, FTR-101, FTR-102",
+      "По глоссарию Гринвуда, spell в том же значении"
+    ],
+    [
+      "spellbooks",
+      "книга заклинаний",
+      "предмет",
+      "When Stuff Happens, Leaving a Legacy · предмет",
+      "сверено",
+      "FTR-018, FTR-045, FTR-052, FTR-093",
+      "По глоссарию Гринвуда, spellbooks в том же значении"
+    ],
+    [
+      "Dragon",
+      "Дракон",
+      "сокращение",
+      "кормирский солдат",
+      "сверено",
+      "FTR-020",
+      "По Purple Dragon, не чудовище или журнал"
+    ],
+    [
+      "spellcasters",
+      "заклинатель",
+      "роль",
+      "New Ships of the Air · роль",
+      "сверено",
+      "FTR-024, FTR-028, FTR-054, FTR-062, FTR-065, FTR-077",
+      "По глоссарию Гринвуда, spellcasters в том же значении"
+    ],
+    [
+      "magical effects",
+      "магический эффект",
+      "магия",
+      "долговременное действие заклинаний",
+      "сверено",
+      "FTR-028, FTR-035, FTR-051, FTR-062, FTR-076, FTR-086",
+      "По контексту «долговременное действие заклинаний» и значению оригинала"
+    ],
+    [
+      "sun",
+      "солнце",
+      "небесное тело",
+      "The Stench Carts · небесное тело",
+      "сверено",
+      "FTR-031, FTR-044, FTR-074",
+      "По глоссарию Гринвуда, sun в том же значении"
+    ],
+    [
+      "Shining South",
+      "Сияющий Юг",
+      "регион",
+      "джунгли",
+      "сверено",
+      "FTR-032, FTR-079",
+      "По Lost Lore № 11 и 31"
+    ],
+    [
+      "Horse",
+      "Конь",
+      "прозвище",
+      "детское прозвище Флэрна",
+      "сверено",
+      "FTR-032",
+      "По контексту «детское прозвище Флэрна» и значению оригинала"
+    ],
+    [
+      "Queen",
+      "королева",
+      "титул",
+      "героиня Дюма",
+      "сверено",
+      "FTR-033",
+      "По контексту «героиня Дюма» и значению оригинала"
+    ],
+    [
+      "hold",
+      "трюм",
+      "часть корабля",
+      "перевозка грузов",
+      "сверено",
+      "FTR-033",
+      "По контексту «перевозка грузов» и значению оригинала"
+    ],
+    [
+      "home",
+      "домашняя",
+      "определение",
+      "кампания автора",
+      "сверено",
+      "FTR-033, FTR-034, FTR-039",
+      "По контексту «кампания автора» и значению оригинала"
+    ],
+    [
+      "haunted",
+      "с привидениями",
+      "поверье",
+      "о разумных коронах",
+      "сверено",
+      "FTR-034, FTR-035, FTR-037",
+      "По контексту «о разумных коронах» и значению оригинала"
+    ],
+    [
+      "helm",
+      "шлем",
+      "снаряжение",
+      "The Haunted Armor of Lornalar · снаряжение",
+      "сверено",
+      "FTR-035, FTR-053, FTR-063",
+      "По глоссарию Гринвуда, helm в том же значении"
+    ],
+    [
+      "teleports",
+      "телепортироваться",
+      "магия",
+      "The Haunted Armor of Lornalar · магия",
+      "сверено",
+      "FTR-035, FTR-062, FTR-077",
+      "По глоссарию Гринвуда, teleports в том же значении"
+    ],
+    [
+      "feet",
+      "пятки",
+      "приспособление",
+      "на шестах лодочников",
+      "сверено",
+      "FTR-036",
+      "По контексту «на шестах лодочников» и значению оригинала"
+    ],
+    [
+      "Swords",
+      "Мечи",
+      "отряд",
+      "сокращённо об отряде Олоне",
+      "сверено",
+      "FTR-037",
+      "По контексту «сокращённо об отряде Олоне» и значению оригинала"
+    ],
+    [
+      "heartlands",
+      "глубинка",
+      "местность",
+      "сельские районы Чессенты, не регион Сердцеземье",
+      "сверено",
+      "FTR-040",
+      "По контексту «сельские районы Чессенты, не регион Сердцеземье» и значению оригинала"
+    ],
+    [
+      "queen",
+      "королева",
+      "титул",
+      "будущая правительница в тосте",
+      "сверено",
+      "FTR-041",
+      "По контексту «будущая правительница в тосте» и значению оригинала"
+    ],
+    [
+      "scribes",
+      "писец",
+      "занятие",
+      "The Halarkenblood Mystery · занятие",
+      "сверено",
+      "FTR-042, FTR-045, FTR-048, FTR-095",
+      "По глоссарию Гринвуда, scribes в том же значении"
+    ],
+    [
+      "Toril",
+      "Торил",
+      "мир",
+      "The Moondark Mystery · мир",
+      "сверено",
+      "FTR-045, FTR-083, FTR-094, FTR-097, FTR-098, FTR-100, FTR-102",
+      "По глоссарию Гринвуда, Toril в том же значении"
+    ],
+    [
+      "hold",
+      "твердыня",
+      "тип поселения",
+      "The Moondark Mystery · тип поселения",
+      "сверено",
+      "FTR-045, FTR-078",
+      "По глоссарию Гринвуда, hold в том же значении"
+    ],
+    [
+      "ancient",
+      "древний",
+      "возраст",
+      "The Dream of Empire · возраст",
+      "сверено",
+      "FTR-047, FTR-074, FTR-083, FTR-094",
+      "По глоссарию Гринвуда, ancient в том же значении"
+    ],
+    [
+      "slow",
+      "замедление",
+      "магический эффект",
+      "глазные лучи",
+      "сверено",
+      "FTR-051",
+      "По контексту «глазные лучи» и значению оригинала"
+    ],
+    [
+      "wraith",
+      "привидение",
+      "существо",
+      "A Handful of Hauntings · существо",
+      "сверено",
+      "FTR-053",
+      "По глоссарию Гринвуда, wraith в том же значении"
+    ],
+    [
+      "Fate",
+      "судьба",
+      "понятие",
+      "воля богов",
+      "сверено",
+      "FTR-058",
+      "По контексту «воля богов» и значению оригинала"
+    ],
+    [
+      "True",
+      "Верные",
+      "сокращение",
+      "хранители",
+      "сверено",
+      "FTR-061",
+      "По контексту «хранители» и значению оригинала"
+    ],
+    [
+      "wraiths",
+      "привидения",
+      "существо",
+      "стражи",
+      "сверено",
+      "FTR-062",
+      "По «Утраченным преданиям» № 8"
+    ],
+    [
+      "Unconscious",
+      "без сознания",
+      "состояние",
+      "после окрика",
+      "сверено",
+      "FTR-067",
+      "По контексту «после окрика» и значению оригинала"
+    ],
+    [
+      "bears",
+      "медведи",
+      "животные",
+      "пример",
+      "сверено",
+      "FTR-067",
+      "По контексту «пример» и значению оригинала"
+    ],
+    [
+      "realms",
+      "королевства",
+      "территории",
+      "объекты манипуляций",
+      "сверено",
+      "FTR-067",
+      "По контексту «объекты манипуляций» и значению оригинала"
+    ],
+    [
+      "True",
+      "Истинные",
+      "самоназвание",
+      "бехолдеры без артикля",
+      "сверено",
+      "FTR-067",
+      "По контексту «бехолдеры без артикля» и значению оригинала"
+    ],
+    [
+      "range",
+      "расстояние",
+      "предел",
+      "удаление частей друг от друга",
+      "сверено",
+      "FTR-070",
+      "По контексту «удаление частей друг от друга» и значению оригинала"
+    ],
+    [
+      "Hand",
+      "Рука",
+      "сокращение",
+      "торговый агент",
+      "сверено",
+      "FTR-071",
+      "По контексту «торговый агент» и значению оригинала"
+    ],
+    [
+      "free",
+      "вольные",
+      "статус",
+      "несколько хозяев",
+      "сверено",
+      "FTR-071",
+      "По контексту «несколько хозяев» и значению оригинала"
+    ],
+    [
+      "range",
+      "дистанция",
+      "параметр",
+      "The Horned Skull · параметр",
+      "сверено",
+      "FTR-086, FTR-094",
+      "По глоссарию Гринвуда, Range в том же значении"
+    ],
+    [
+      "reach",
+      "досягаемость",
+      "параметр",
+      "от орнчерепа",
+      "сверено",
+      "FTR-086",
+      "По контексту «от орнчерепа» и значению оригинала"
+    ],
+    [
+      "Hand",
+      "Рука",
+      "агент",
+      "один из слуг Чарозмея",
+      "сверено",
+      "FTR-094",
+      "По контексту «один из слуг Чарозмея» и значению оригинала"
+    ],
+    [
+      "sourcebook",
+      "справочник",
+      "издание",
+      "о Подземье",
+      "сверено",
+      "FTR-096",
+      "По контексту «о Подземье» и значению оригинала"
+    ],
+    [
+      "THE THREE",
+      "Трое",
+      "объединение",
+      "три наследника",
+      "сверено",
+      "FTR-100",
+      "По сочетанию с Court of the Three, не Мёртвая Тройка"
+    ],
+    [
+      "Three",
+      "Трое",
+      "самоназвание",
+      "новый союз",
+      "сверено",
+      "FTR-100",
+      "По контексту «новый союз» и значению оригинала"
+    ],
+    [
+      "planes",
+      "план",
+      "космология",
+      "Manshoon the Manyfaced · космология",
+      "сверено",
+      "FTR-102",
+      "По глоссарию Гринвуда, planes в том же значении"
+    ]
+  ]
+}

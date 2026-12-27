@@ -1,0 +1,431 @@
+{
+  "id": "RL-072",
+  "slug": "realmslore-rural-realms-architecture-part-3",
+  "hashes": {
+    "draft": "83c9bc580a40c8fed0215c9adc9ae6445acbf366e6407bc0855118074b039e6c",
+    "snapshot": "3d0642c6541a6c05dc932b9629275f1701b2378d218989b31497608d468ef8f8",
+    "glossary": "e484dd82c5fd7f55b4ef86a8b92e08cca11f572db797de32bfc148f6034e3a6e"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Rural Realms Architecture (Part Three)",
+      "proposed": "Сельская архитектура Королевств, часть 3",
+      "current": [
+        "Сельская архитектура Королевств, часть 3"
+      ]
+    },
+    {
+      "name": "downspout",
+      "proposed": "водосточная труба",
+      "current": [
+        "водосточная труба"
+      ]
+    },
+    {
+      "name": "dew",
+      "proposed": "роса",
+      "current": [
+        "роса"
+      ]
+    },
+    {
+      "name": "vermin",
+      "proposed": "вредители",
+      "current": [
+        "вредители"
+      ]
+    },
+    {
+      "name": "rainwater",
+      "proposed": "дождевая вода",
+      "current": [
+        "дождевая вода"
+      ]
+    },
+    {
+      "name": "downspout barrels",
+      "proposed": "бочки под водосточными трубами",
+      "current": [
+        "бочки под водосточными трубами"
+      ]
+    },
+    {
+      "name": "plungepours",
+      "proposed": "«водосборники»",
+      "current": [
+        "«водосборники»"
+      ]
+    },
+    {
+      "name": "ponds",
+      "proposed": "пруды",
+      "current": [
+        "пруды"
+      ]
+    },
+    {
+      "name": "rooftop cisterns",
+      "proposed": "цистерны на крышах",
+      "current": [
+        "цистерны на крышах"
+      ]
+    },
+    {
+      "name": "cisterns",
+      "proposed": "цистерны",
+      "current": [
+        "цистерны"
+      ]
+    },
+    {
+      "name": "holds",
+      "proposed": "скотоводческие усадьбы",
+      "current": [
+        "трюмы",
+        "скотоводческие усадьбы"
+      ]
+    },
+    {
+      "name": "downward",
+      "proposed": "«нижние»",
+      "current": [
+        "«нижние»"
+      ]
+    },
+    {
+      "name": "tongues",
+      "proposed": "«языки»",
+      "current": [
+        "языки",
+        "«языки»"
+      ]
+    },
+    {
+      "name": "corner tongues",
+      "proposed": "«угловые языки»",
+      "current": [
+        "«угловые языки»"
+      ]
+    },
+    {
+      "name": "shallow channels",
+      "proposed": "неглубокие желобки",
+      "current": [
+        "неглубокие желобки"
+      ]
+    },
+    {
+      "name": "rainbarrels",
+      "proposed": "бочки для дождевой воды",
+      "current": [
+        "бочки для дождевой воды"
+      ]
+    },
+    {
+      "name": "troughs",
+      "proposed": "корыта",
+      "current": [
+        "корыта"
+      ]
+    },
+    {
+      "name": "hollowed-out logs",
+      "proposed": "выдолбленные брёвна",
+      "current": [
+        "выдолбленные брёвна"
+      ]
+    },
+    {
+      "name": "tar-sealed slate",
+      "proposed": "просмолённый сланец",
+      "current": [
+        "просмолённый сланец"
+      ]
+    },
+    {
+      "name": "metal-plate-over-log",
+      "proposed": "брёвна под металлическими пластинами",
+      "current": [
+        "брёвна под металлическими пластинами"
+      ]
+    },
+    {
+      "name": "gutters",
+      "proposed": "желоба",
+      "current": [
+        "желоба"
+      ]
+    },
+    {
+      "name": "eavestroughs",
+      "proposed": "«карнизные желоба»",
+      "current": [
+        "«карнизные желоба»"
+      ]
+    },
+    {
+      "name": "gargoyles",
+      "proposed": "«горгульи»",
+      "current": [
+        "горгулья",
+        "«горгульи»"
+      ]
+    },
+    {
+      "name": "spouts",
+      "proposed": "водосливы",
+      "current": [
+        "водосливы"
+      ]
+    },
+    {
+      "name": "abbeys",
+      "proposed": "аббатства",
+      "current": [
+        "аббатства"
+      ]
+    },
+    {
+      "name": "cylindrical tile",
+      "proposed": "керамические цилиндры",
+      "current": [
+        "керамические цилиндры"
+      ]
+    },
+    {
+      "name": "flaring flange",
+      "proposed": "раструб",
+      "current": [
+        "раструб"
+      ]
+    },
+    {
+      "name": "drain-tiles",
+      "proposed": "керамические звенья водостока",
+      "current": [
+        "керамические звенья водостока"
+      ]
+    },
+    {
+      "name": "lime",
+      "proposed": "известь",
+      "current": [
+        "известь"
+      ]
+    },
+    {
+      "name": "cement",
+      "proposed": "цемент",
+      "current": [
+        "цемент"
+      ]
+    },
+    {
+      "name": "stone-lined shafts",
+      "proposed": "облицованные камнем шахты",
+      "current": [
+        "облицованные камнем шахты"
+      ]
+    },
+    {
+      "name": "scraping-rods",
+      "proposed": "шесты со скребками",
+      "current": [
+        "шесты со скребками"
+      ]
+    },
+    {
+      "name": "cast iron",
+      "proposed": "чугун",
+      "current": [
+        "чугун"
+      ]
+    },
+    {
+      "name": "stone sections",
+      "proposed": "каменные звенья",
+      "current": [
+        "каменные звенья"
+      ]
+    },
+    {
+      "name": "bound-together log sections",
+      "proposed": "связанные вместе обрезки брёвен",
+      "current": [
+        "связанные вместе отрезки брёвен"
+      ]
+    },
+    {
+      "name": "sculpted stone",
+      "proposed": "резной камень",
+      "current": [
+        "резной камень"
+      ]
+    },
+    {
+      "name": "scaled serpents",
+      "proposed": "чешуйчатые змеи",
+      "current": [
+        "чешуйчатые змеи"
+      ]
+    },
+    {
+      "name": "dolphins",
+      "proposed": "дельфины",
+      "current": [
+        "дельфины"
+      ]
+    },
+    {
+      "name": "alloys",
+      "proposed": "сплавы",
+      "current": [
+        "сплавы"
+      ]
+    },
+    {
+      "name": "daubing-paddles",
+      "proposed": "лопатки для обмазки",
+      "current": [
+        "лопатки для обмазки"
+      ]
+    },
+    {
+      "name": "mortar",
+      "proposed": "строительный раствор",
+      "current": [
+        "строительный раствор"
+      ]
+    },
+    {
+      "name": "hearth",
+      "proposed": "очаг",
+      "current": [
+        "очаг"
+      ]
+    },
+    {
+      "name": "glassy, sealed surface",
+      "proposed": "непроницаемая стекловидная поверхность",
+      "current": [
+        "непроницаемая стекловидная поверхность"
+      ]
+    },
+    {
+      "name": "chimney fires",
+      "proposed": "«пожары в трубах»",
+      "current": [
+        "«пожары в трубах»"
+      ]
+    },
+    {
+      "name": "soot",
+      "proposed": "сажа",
+      "current": [
+        "сажа"
+      ]
+    },
+    {
+      "name": "cobblestone floors",
+      "proposed": "булыжные полы",
+      "current": [
+        "булыжные полы"
+      ]
+    },
+    {
+      "name": "charcoal",
+      "proposed": "древесный уголь",
+      "current": [
+        "древесный уголь"
+      ]
+    },
+    {
+      "name": "grand hearths",
+      "proposed": "«большие очаги»",
+      "current": [
+        "«большие очаги»"
+      ]
+    },
+    {
+      "name": "King Azoun",
+      "proposed": "король Азун",
+      "current": [
+        "король Азун"
+      ]
+    },
+    {
+      "name": "hedge fence",
+      "proposed": "живая изгородь",
+      "current": [
+        "живая изгородь"
+      ]
+    },
+    {
+      "name": "stumps",
+      "proposed": "пни",
+      "current": [
+        "пни"
+      ]
+    },
+    {
+      "name": "scrub trees",
+      "proposed": "низкорослые деревца",
+      "current": [
+        "низкорослые деревца"
+      ]
+    },
+    {
+      "name": "edible berry-bushes",
+      "proposed": "кусты со съедобными ягодами",
+      "current": [
+        "кусты со съедобными ягодами"
+      ]
+    },
+    {
+      "name": "Sword-sag fences",
+      "proposed": "изгороди «провисший меч»",
+      "current": [
+        "изгороди «провисший меч»"
+      ]
+    },
+    {
+      "name": "split-rail fences",
+      "proposed": "изгороди из колотых жердей",
+      "current": [
+        "изгороди из колотых жердей"
+      ]
+    },
+    {
+      "name": "posts",
+      "proposed": "столбы",
+      "current": [
+        "стойки",
+        "столбы"
+      ]
+    },
+    {
+      "name": "Vangerdahast",
+      "proposed": "Вангердагаст",
+      "current": [
+        "Вангердагаст"
+      ]
+    },
+    {
+      "name": "teleportation orb",
+      "proposed": "сфера телепортации",
+      "current": [
+        "сфера телепортации"
+      ]
+    },
+    {
+      "name": "King and Queen of Cormyr",
+      "proposed": "король и королева Кормира",
+      "current": [
+        "король и королева Кормира"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "id": "RL-073",
+  "slug": "realmslore-rural-realms-architecture-part-4",
+  "hashes": {
+    "draft": "998852d6467d86190bf810270d3d0d71b5ade457de46e3d64b42a3badcdac3c8",
+    "snapshot": "03399f578420dda6e42b2868b4aefccc0e9582973b87d873fae98f328f2da07c",
+    "glossary": "4f94eb5e25afae9bd701e90b7a20c2182673a2ab89a05956efd19e71a6ca1a31"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Rural Realms Architecture (Part Four)",
+      "proposed": "Сельская архитектура Королевств, часть 4",
+      "current": [
+        "Сельская архитектура Королевств, часть 4"
+      ]
+    },
+    {
+      "name": "Lord of my heart",
+      "proposed": "«Властелин сердца моего»",
+      "current": [
+        "«Властелин сердца моего»"
+      ]
+    },
+    {
+      "name": "translocation",
+      "proposed": "перемещение",
+      "current": [
+        "перемещение"
+      ]
+    },
+    {
+      "name": "garters",
+      "proposed": "подвязки",
+      "current": [
+        "подвязки"
+      ]
+    },
+    {
+      "name": "wilderland",
+      "proposed": "«дебри»",
+      "current": [
+        "«дебри»"
+      ]
+    },
+    {
+      "name": "frontiers",
+      "proposed": "пограничные земли",
+      "current": [
+        "пограничные земли"
+      ]
+    },
+    {
+      "name": "subsistence crop planting",
+      "proposed": "посевы для собственных нужд",
+      "current": [
+        "посевы для собственных нужд"
+      ]
+    },
+    {
+      "name": "waymoot",
+      "proposed": "перекрёсток",
+      "current": [
+        "Веймут",
+        "перекрёсток"
+      ]
+    },
+    {
+      "name": "waystop",
+      "proposed": "остановка в пути",
+      "current": [
+        "остановка в пути"
+      ]
+    },
+    {
+      "name": "stream",
+      "proposed": "ручей",
+      "current": [
+        "ручей"
+      ]
+    },
+    {
+      "name": "open-air market",
+      "proposed": "рынок под открытым небом",
+      "current": [
+        "рынок под открытым небом"
+      ]
+    },
+    {
+      "name": "farmers",
+      "proposed": "земледельцы",
+      "current": [
+        "земледельцы"
+      ]
+    },
+    {
+      "name": "public well",
+      "proposed": "общий колодец",
+      "current": [
+        "общий колодец"
+      ]
+    },
+    {
+      "name": "services",
+      "proposed": "услуги",
+      "current": [
+        "услуги"
+      ]
+    },
+    {
+      "name": "\"anchor\" business",
+      "proposed": "«главное» дело",
+      "current": [
+        "«главное» дело"
+      ]
+    },
+    {
+      "name": "workshop",
+      "proposed": "мастерская",
+      "current": [
+        "мастерская"
+      ]
+    },
+    {
+      "name": "cooper",
+      "proposed": "бондарь",
+      "current": [
+        "бондарь"
+      ]
+    },
+    {
+      "name": "barrel-maker",
+      "proposed": "бочар",
+      "current": [
+        "бочар"
+      ]
+    },
+    {
+      "name": "wagon-maker",
+      "proposed": "тележник",
+      "current": [
+        "тележник"
+      ]
+    },
+    {
+      "name": "trade route",
+      "proposed": "торговый путь",
+      "current": [
+        "торговый путь"
+      ]
+    },
+    {
+      "name": "steads",
+      "proposed": "«дворы»",
+      "current": [
+        "дворишки",
+        "«дворы»"
+      ]
+    },
+    {
+      "name": "cleared land",
+      "proposed": "расчищенная земля",
+      "current": [
+        "расчищенная земля"
+      ]
+    },
+    {
+      "name": "shingle",
+      "proposed": "гонт",
+      "current": [
+        "гонт"
+      ]
+    },
+    {
+      "name": "vine-edibles",
+      "proposed": "съедобные вьющиеся растения",
+      "current": [
+        "съедобные вьющиеся растения"
+      ]
+    },
+    {
+      "name": "kitchen garden",
+      "proposed": "огород",
+      "current": [
+        "огород"
+      ]
+    },
+    {
+      "name": "out back",
+      "proposed": "«на задах»",
+      "current": [
+        "«на задах»"
+      ]
+    },
+    {
+      "name": "privy",
+      "proposed": "уборная",
+      "current": [
+        "уборная"
+      ]
+    },
+    {
+      "name": "roads",
+      "proposed": "дороги",
+      "current": [
+        "дороги"
+      ]
+    },
+    {
+      "name": "tracks",
+      "proposed": "тропы",
+      "current": [
+        "тропы"
+      ]
+    },
+    {
+      "name": "clay brick",
+      "proposed": "глиняный кирпич",
+      "current": [
+        "глиняный кирпич"
+      ]
+    },
+    {
+      "name": "wattle-and-daub",
+      "proposed": "плетень с глиняной обмазкой",
+      "current": [
+        "плетень с глиняной обмазкой"
+      ]
+    },
+    {
+      "name": "community leaders",
+      "proposed": "главы общин",
+      "current": [
+        "главы общин"
+      ]
+    },
+    {
+      "name": "communal outdoor ovens",
+      "proposed": "общие печи под открытым небом",
+      "current": [
+        "общие печи под открытым небом"
+      ]
+    },
+    {
+      "name": "roasting-hearths",
+      "proposed": "очаги для жарки",
+      "current": [
+        "очаги для жарки"
+      ]
+    },
+    {
+      "name": "midden",
+      "proposed": "«помойная куча»",
+      "current": [
+        "«помойная куча»"
+      ]
+    },
+    {
+      "name": "dump",
+      "proposed": "«свалка»",
+      "current": [
+        "«свалка»"
+      ]
+    },
+    {
+      "name": "tip",
+      "proposed": "«мусорная куча»",
+      "current": [
+        "«мусорная куча»"
+      ]
+    },
+    {
+      "name": "metal",
+      "proposed": "металл",
+      "current": [
+        "металл"
+      ]
+    },
+    {
+      "name": "lookout",
+      "proposed": "наблюдательный пост",
+      "current": [
+        "наблюдательный пост"
+      ]
+    },
+    {
+      "name": "tower",
+      "proposed": "башня",
+      "current": [
+        "башня"
+      ]
+    },
+    {
+      "name": "signal beacon bonfire",
+      "proposed": "сигнальный костёр",
+      "current": [
+        "сигнальный костёр"
+      ]
+    },
+    {
+      "name": "army",
+      "proposed": "войско",
+      "current": [
+        "войско"
+      ]
+    },
+    {
+      "name": "corduroy road",
+      "proposed": "«гать»",
+      "current": [
+        "«гать»"
+      ]
+    },
+    {
+      "name": "ditches",
+      "proposed": "канавы",
+      "current": [
+        "канавы"
+      ]
+    },
+    {
+      "name": "cities",
+      "proposed": "города",
+      "current": [
+        "города"
+      ]
+    },
+    {
+      "name": "earth roads",
+      "proposed": "грунтовые дороги",
+      "current": [
+        "грунтовые дороги"
+      ]
+    },
+    {
+      "name": "cobblestones",
+      "proposed": "булыжники",
+      "current": [
+        "булыжники"
+      ]
+    },
+    {
+      "name": "gravel",
+      "proposed": "гравий",
+      "current": [
+        "гравий"
+      ]
+    },
+    {
+      "name": "culverts",
+      "proposed": "водопропускные трубы",
+      "current": [
+        "водопропускные трубы"
+      ]
+    },
+    {
+      "name": "springs",
+      "proposed": "родники",
+      "current": [
+        "родники"
+      ]
+    },
+    {
+      "name": "stone lintel arches",
+      "proposed": "каменные арочные перемычки",
+      "current": [
+        "каменные арочные перемычки"
+      ]
+    },
+    {
+      "name": "ridge or spine",
+      "proposed": "гребень или выступ",
+      "current": [
+        "гребень или выступ"
+      ]
+    },
+    {
+      "name": "trough or indentation",
+      "proposed": "паз или выемка",
+      "current": [
+        "паз или выемка"
+      ]
+    },
+    {
+      "name": "side pressure",
+      "proposed": "боковое давление",
+      "current": [
+        "боковое давление"
+      ]
+    },
+    {
+      "name": "feet",
+      "proposed": "«лапы»",
+      "current": [
+        "фут",
+        "«лапы»"
+      ]
+    },
+    {
+      "name": "expansion joints",
+      "proposed": "«деформационные швы»",
+      "current": [
+        "«деформационные швы»"
+      ]
+    },
+    {
+      "name": "cloak walls",
+      "proposed": "«стены-плащи»",
+      "current": [
+        "«стены-плащи»"
+      ]
+    },
+    {
+      "name": "L",
+      "proposed": "L",
+      "current": [
+        "L"
+      ]
+    },
+    {
+      "name": "niches",
+      "proposed": "ниши",
+      "current": [
+        "ниши"
+      ]
+    },
+    {
+      "name": "payments",
+      "proposed": "плата",
+      "current": [
+        "плата"
+      ]
+    },
+    {
+      "name": "overseer",
+      "proposed": "распорядитель",
+      "current": [
+        "распорядитель"
+      ]
+    },
+    {
+      "name": "paid laborers",
+      "proposed": "наёмные работники",
+      "current": [
+        "наёмные работники"
+      ]
+    },
+    {
+      "name": "glaziers",
+      "proposed": "стекольщики",
+      "current": [
+        "стекольщики"
+      ]
+    },
+    {
+      "name": "tilers",
+      "proposed": "укладчики черепицы",
+      "current": [
+        "укладчики черепицы"
+      ]
+    },
+    {
+      "name": "harhands",
+      "proposed": "«подручные»",
+      "current": [
+        "«подручные»"
+      ]
+    },
+    {
+      "name": "farmer",
+      "proposed": "земледелец",
+      "current": [
+        "хозяйка фермы",
+        "земледелец"
+      ]
+    },
+    {
+      "name": "retired soldier",
+      "proposed": "отставной солдат",
+      "current": [
+        "отставной солдат"
+      ]
+    },
+    {
+      "name": "North American",
+      "proposed": "житель Северной Америки",
+      "current": [
+        "житель Северной Америки"
+      ]
+    },
+    {
+      "name": "contractor",
+      "proposed": "«подрядчик»",
+      "current": [
+        "«подрядчик»"
+      ]
+    },
+    {
+      "name": "Master builders",
+      "proposed": "«мастера-строители»",
+      "current": [
+        "«мастера-строители»"
+      ]
+    },
+    {
+      "name": "engineers",
+      "proposed": "«инженеры»",
+      "current": [
+        "«инженеры»"
+      ]
+    },
+    {
+      "name": "architects",
+      "proposed": "«архитекторы»",
+      "current": [
+        "«архитекторы»"
+      ]
+    },
+    {
+      "name": "royalty",
+      "proposed": "коронованные особы",
+      "current": [
+        "коронованные особы"
+      ]
+    },
+    {
+      "name": "patrons",
+      "proposed": "заказчики",
+      "current": [
+        "посетители",
+        "заказчики"
+      ]
+    },
+    {
+      "name": "design",
+      "proposed": "«проектировать»",
+      "current": [
+        "«проектировать»"
+      ]
+    },
+    {
+      "name": "ordained priests",
+      "proposed": "посвящённые в сан жрецы",
+      "current": [
+        "посвящённые в сан жрецы"
+      ]
+    },
+    {
+      "name": "customs",
+      "proposed": "обычаи",
+      "current": [
+        "обычаи"
+      ]
+    },
+    {
+      "name": "land",
+      "proposed": "земля",
+      "current": [
+        "земля"
+      ]
+    },
+    {
+      "name": "borders",
+      "proposed": "границы",
+      "current": [
+        "границы"
+      ]
+    }
+  ]
+}

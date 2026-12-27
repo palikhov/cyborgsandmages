@@ -1,0 +1,71 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/RL/Lost Ship 2.html",
+      "title": "Realmslore: The Lost Ship (Part Two)",
+      "printId": "dnd/rl/20060405a",
+      "sha256": "0f9fd3626b106cca3c1be852f66c12b38795db1ef783934574c38d9c73f7fe1f",
+      "encoding": "utf-8",
+      "type": "html",
+      "headline": "Realmslore The Lost Ship (Part Two) By Ed Greenwood",
+      "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060405a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060405a&dcmp=ILC-RSSDND&pf=true",
+      "date": "2006-04-05",
+      "by": "Ed Greenwood",
+      "first": "The Dragon Queen's eyes narrowed. \"That's nice,\" she said icily, glancing up at swaying rope-en",
+      "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a\">The Lost Ship (Part Two)</a> (2006-04-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a\">The Lost Ship (Part Two)</a> (2006-04-05)</li>"
+      ],
+      "links": [],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "RL-075",
+      "characterNames": {},
+      "title": "Realmslore: The Lost Ship (Part One)",
+      "x": "dnd/rl/20060322a",
+      "date": "2006-03-22",
+      "heading": "The Lost Ship (Part One) By Ed Greenwood",
+      "start": "The blue mists fell away once more, leaving the king and queen st",
+      "beforeBio": "There's obviously a lot more to learn about the Lost Ship, and our next column will explore as much as is known. Lucky Azoun and Filfaeril."
+    },
+    {
+      "id": "RL-076",
+      "characterNames": {},
+      "title": "Realmslore: The Lost Ship (Part Two)",
+      "x": "dnd/rl/20060405a",
+      "date": "2006-04-05",
+      "heading": "The Lost Ship (Part Two) By Ed Greenwood",
+      "start": "The Dragon Queen's eyes narrowed. \"That's nice,\" she said icily, ",
+      "beforeBio": "dventure involving Vangerdahast's magic item obviously occurred before Azoun's death in battle, they just as obviously survived this little foray. More or less."
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/rl/20060405a",
+    "realmslore-the-lost-ship-part-2",
+    "Realmslore: The Lost Ship (Part Two)",
+    "The Lost Ship (Part Two)",
+    "Realmslore The Lost Ship (Part Two) By Ed Greenwood",
+    "The Dragon Queen's eyes narrowed. \"That's nice,\" she said icily, glanc",
+    "in battle, they just as obviously survived this little foray. More or less.",
+    "Предания Королевств. «Затерянный корабль», часть 2"
+  ],
+  "hits": [],
+  "snapshot": "e4148d956882fc1be9b986d7f64b9de2c5853fce78a96780602ecccd004ebc99",
+  "draft": "d9978c81344692c79315260bed2e2b9836301bdb3a6d2afcfd67102c97ede52b",
+  "elements": {
+    "tr": 1,
+    "td": 2,
+    "p": 22,
+    "b": 9,
+    "i": 14,
+    "img": 2
+  },
+  "articleBlocks": 22
+}

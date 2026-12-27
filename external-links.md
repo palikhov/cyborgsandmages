@@ -80,6 +80,10 @@
 
 - `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/er/20040125a>
+
+- `src/content/posts/forgotten-realms/realmslore-the-lost-ship-part-1.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ex/20060802b>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`

@@ -170,3 +170,12 @@
 
 ## Файлы
 
+## Публикация в репозитории
+
+Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет.
+
+[Готовый MDX](../../../../src/content/posts/forgotten-realms/realmslore-rural-realms-architecture-part-1.mdx) · [Запись в реестре](https://cyborgsandmages.com/posts/forgotten-realms/realmslore-rural-realms-architecture-part-1) · 2026-12-27T01:57:34+02:00
+
+Автоматических замен в статье — 0. Старые публикации с заменами — нет. Новых внешних URL — 0.
+
+[validate](validate-final.txt) · [preview](preview-final.txt) · [apply](apply-final.txt) · [check](check-final.txt) · [terms](terms-final.txt)

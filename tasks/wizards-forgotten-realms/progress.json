@@ -21375,7 +21375,7 @@
   },
   "RL-070": {
     "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-070",
-    "state": "working",
+    "state": "done",
     "sourceFiles": [
       {
         "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 1.html",
@@ -21387,12 +21387,14 @@
       }
     ],
     "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-070\\article-3752ec5d93e840f93907f264ea509e9583a3613b02f8aa8ea637858124821ccf.json",
-    "step": "preview",
-    "next": "Вручную сверить план перед регистрацией",
+    "step": "check",
     "checks": {
       "select": true,
       "validate": true,
-      "preview": true
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
     },
     "parts": [
       {
@@ -21432,6 +21434,440 @@
     "recheck": "[19 блоков](numbers.json), [121 пара](glossary-cross.json), 70 новых. Обе подборки 165 и 140/74/53, перед приёмкой 166 и 141/74/53, после 235 и 218/74/53. [Правки](editorial-diff.json) прочитаны в контексте. Редактор подтвердил № 3, 4, 12, отличия домиков от домишек и погребов от подвалов, контрольные суммы и обе подборки.",
     "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 1, x=dnd/rl/20060111a в печатной ссылке, 11 января 2006 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сверены все четыре части Rural Realms Architecture, [таблица 590 в пакете и оригинале](packet-check.json), запись в index.json и переходы между выпусками. Рубрика указана в шапке отдельно от title. Доступность URL в сети повторно не проверялась. Первая беседа Филфаэрил с мужем после Утмира. Анонс крыш относится к RL-071.",
     "formatReview": "С шапкой 19 абзацев. В 18 блоках авторского текста проверены пять жирных абзацев диалога, два вложенных выделения, now в описании рубки, курсив анонса и биография. Ссылка только на оригинал.",
-    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты."
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-071": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-071",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 2.html",
+        "title": "Rural Realms Architecture (Part Two)",
+        "printId": "dnd/rl/20060125a",
+        "sha256": "b529d9dbdb57b0f7874a2e1ce9cd3790285efba31a134baf0cfca5571e147beb",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-071\\article-8086e3cd9575cedab8fd238683b9d04157fa1ad53e0a78df812e0205a97eb898.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 2.html",
+        "title": "Rural Realms Architecture (Part Two)",
+        "printId": "dnd/rl/20060125a",
+        "sha256": "b529d9dbdb57b0f7874a2e1ce9cd3790285efba31a134baf0cfca5571e147beb",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Rural Realms Architecture (Part Two) By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060125a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060125a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060125a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2006-01-25",
+        "by": "Ed Greenwood",
+        "first": "Filfaeril sighed. \"And where has Vangey's little toy sent us now? \"",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060125a\">Rural Realms Architecture (Part Two)</a> (2006-01-25)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060125a\">Rural Realms Architecture (Part Two)</a> (2006-01-25)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060125a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Сельская архитектура Королевств, часть 2",
+    "glossary": "Rural Realms Architecture (Part Two), Vangey, Vangey's little toy, snow-blades, slates, roof-face, Dragon of my heart, her lord, hatches, crossbars, sockets, turn-wheels, screws, crossbraces, attics, chimney, rooftop chimney niches, floorboards, pasture, fenceline, roof-beams, braces, doubled construction, posts, false front, wooden trusses, internal braces, log sidewalls, treetrunk posts, truss-beam, moss, half-round, wood shingles, shakes, threshold-stones, cutting-tables, fiery missiles, slate quarries, wooden pegs, battle-mages, explosive spells, shards of tile, Thatch roofs, reeds, thatchers, mud slather, sod roofs, cross-beams, subfloors, aloft, upstairs, travel chests, stable lofts, within the trusses, drainpipes, farm fences, fences",
+    "termUsage": "114 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-rural-realms-architecture-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-071\\publication.json",
+    "fidelity": "Проверены оба обращения, узнавание Арабеля по снегорезам, опасность для десятков людей и повозок, шутка об ответе до темноты. Сопоставлены оба риска прыжка, три запора и два способа взлома, порядок популярности тайников и роли стоек в сдвоенной опоре. Проверены место клиньев, способы настила и исключения для сланца и черепицы, действие бури и заклинаний, болотный камыш и дернина. Различены низкий чердак, подполье на склоне и высокая комната между фермами. Условия ночлега слуг и все три темы анонса сохранены.",
+    "independent": "[Редактор](independent.md) сверил [переданный черновик](intake.json). В № 7 риск оценивают до прыжка, в № 9 уточнены сравнение тайников и управление, в № 11 назван один бревенчатый дом на хуторе.",
+    "proofreading": "Перечитаны описание, диалог, пояснения, анонс и биография. Сохранены домашнее обращение и ответ, который должен сам представиться королю. Азун IV, Ванги и Филфаэрил согласованы с продолжением. Различены стропильная ферма и хозяйство, боевые маги вообще и организация Кормира, кровельные люки и дверные лючки. Заклинание «Рой метеоров» из основной таблицы отмечено в отчёте без повтора в разделе Королевств.",
+    "recheck": "[19 блоков](numbers.json), [114 пар](glossary-cross.json), 57 новых. Подборки 142 и 115/43/42, перед приёмкой 149 и 123/43/42, после 206 и 191/43/42. [Правки](editorial-diff.json) проверены с соседними фразами. Редактор подтвердил № 7, 9 и 11, обе актуальные подборки, идентичность версий и результаты сверки.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 2, x=dnd/rl/20060125a в печатной ссылке, 25 января 2006 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сверены все четыре части Rural Realms Architecture, [таблица 590 в пакете и оригинале](packet-check.json), запись в index.json и переходы между выпусками. Рубрика указана в шапке отдельно от title. Доступность URL в сети повторно не проверялась. Печать с параметрами dcmp=ILC-RSSDND и pf=true. Обещание рассказать о крышах выполнено, вопрос о спуске получает ответ в RL-072.",
+    "formatReview": "19 абзацев, включая шапку. Сохранены пять жирных абзацев в начале, акценты на now, down и very, курсив названия заклинания на английском и анонса. Ссылок, кроме оригинала, нет.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-072": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-072",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 3.html",
+        "title": "Rural Realms Architecture (Part Three)",
+        "printId": "dnd/rl/20060208a",
+        "sha256": "8979220ac1a46416ad40a75f97c586e0820165cbb1ea44d55b66d821fc1f9611",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-072\\article-b20d8c4904b4d15a3f0a02f518678f99183cdf22f5464973de1ec78eb6abe470.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 3.html",
+        "title": "Rural Realms Architecture (Part Three)",
+        "printId": "dnd/rl/20060208a",
+        "sha256": "8979220ac1a46416ad40a75f97c586e0820165cbb1ea44d55b66d821fc1f9611",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Rural Realms Architecture (Part Three) By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060208a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060208a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2006-02-08",
+        "by": "Ed Greenwood",
+        "first": "\"Aha!\" Azoun exclaimed, in sudden triumph. \"We'll descend yon downspout!\"",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060208a\">Rural Realms Architecture (Part Three)</a> (2006-02-08)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060208a\">Rural Realms Architecture (Part Three)</a> (2006-02-08)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Сельская архитектура Королевств, часть 3",
+    "glossary": "Rural Realms Architecture (Part Three), downspout, dew, vermin, rainwater, downspout barrels, plungepours, ponds, rooftop cisterns, cisterns, holds, downward, tongues, corner tongues, shallow channels, rainbarrels, troughs, hollowed-out logs, tar-sealed slate, metal-plate-over-log, gutters, eavestroughs, gargoyles, spouts, abbeys, cylindrical tile, flaring flange, drain-tiles, lime, cement, stone-lined shafts, scraping-rods, cast iron, stone sections, bound-together log sections, sculpted stone, scaled serpents, dolphins, alloys, daubing-paddles, mortar, hearth, glassy, sealed surface, chimney fires, soot, cobblestone floors, charcoal, grand hearths, King Azoun, hedge fence, stumps, scrub trees, edible berry-bushes, Sword-sag fences, split-rail fences, posts, Vangerdahast, teleportation orb, King and Queen of Cormyr",
+    "termUsage": "129 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-rural-realms-architecture-part-3.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-072\\publication.json",
+    "fidelity": "Сверены три назначения кровли, способы сбора воды, предел использования цистерн, размещение «языков», перелив бочек, водосливы, исключения для храмов и каменоломен. Сопоставлены керамические звенья и ежегодный ремонт, ширина шахт, сезон службы дерева, украшения, болты и доступ к стыкам металлических труб. Проверены все примеры тех, кто лезет по трубам, устройство дымовых труб в Ташаларе, медленный обжиг и охлаждение, воспламенение сажи, топливо и проветривание, размеры очагов, оба вида изгородей и укладка жердей. Для двух северных областей использовано полное наименование из RL-070, для усадеб пояснение из RL-073.",
+    "independent": "[Сверка](independent.md) [того же черновика](intake.json) подтверждает чтение high winds. Учтены замечания к vermin, holds, отрезкам брёвен, водосливам и движению по дымоходу. В словаре «вредная живность» уточнена до регистрации по тексту. Контекст усадеб и отрезки уточнены уже при внесении.",
+    "proofreading": "Перечитаны обе сцены, авторские пояснения, описание, анонс и биография. Снят повтор в определении угловых языков. Упрощено описание обжига. Сохранена шутка о подслушивающем короле. Различены водосточные и дымовые трубы, горгулья и «горгулья» как водослив, стойки крыши и столбы изгороди. Чешуйчатый доспех дан в сравнении вне блока параметров.",
+    "recheck": "[21 блок](numbers.json), [129 пар](glossary-cross.json), 59 новых. Подборки 149 и 122/63/53, перед приёмкой 160 и 132/63/53, после внесения и после уточнения vermin по 216 и 206/63/53. [Правки](editorial-diff.json) проверены по окружающим фразам. Редактор подтвердил № 4, 6, 10, 13 и 14, значения в обеих новых подборках и версии файлов.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 3, x=dnd/rl/20060208a в печатной ссылке, 8 февраля 2006 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сверены все четыре части Rural Realms Architecture, [таблица 590 в пакете и оригинале](packet-check.json), запись в index.json и переходы между выпусками. Рубрика указана в шапке отдельно от title. Доступность URL в сети повторно не проверялась. Реплика Азуна продолжает сцену в Арабеле, анонс деревни подтверждён RL-073. В № 13 HTML и снимок содержат high windows. По смыслу укрепления трубы раствором и параллели high winds в RL-071 и RL-062 принято «сильный ветер». Это редакторское чтение, второй версии не найдено.",
+    "formatReview": "21 абзац с шапкой. Проверены обе сцены, жирные № 2, 3, 15–17 и акценты quickly и does. В анонсе везде курсив, включая английское название сферы. Ссылка только на оригинал.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-073": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-073",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 4.html",
+        "title": "Rural Realms Architecture (Part Four)",
+        "printId": "dnd/rl/20060222a",
+        "sha256": "05e05b6e5e0619e84584ab190581a0a09fa9ff974e3d41a89824d79931636054",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-073\\article-68dc1f05c78e4a0de0e1ac3ee4bf55bde647da5ac5f4a88b95aede2e4025a3dc.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Rural Realms Architecture 4.html",
+        "title": "Rural Realms Architecture (Part Four)",
+        "printId": "dnd/rl/20060222a",
+        "sha256": "05e05b6e5e0619e84584ab190581a0a09fa9ff974e3d41a89824d79931636054",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Rural Realms Architecture (Part Four) By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060222a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060222a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060222a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2006-02-22",
+        "by": "Ed Greenwood",
+        "first": "Queen Filfaeril did not entirely manage to keep a sigh out of her voice. \"Lord of my heart, whe",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060222a\">Rural Realms Architecture (Part Four)</a> (2006-02-22)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060222a\">Rural Realms Architecture (Part Four)</a> (2006-02-22)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060222a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Сельская архитектура Королевств, часть 4",
+    "glossary": "Rural Realms Architecture (Part Four), Lord of my heart, translocation, garters, wilderland, frontiers, subsistence crop planting, waymoot, waystop, stream, open-air market, farmers, public well, services, \"anchor\" business, workshop, cooper, barrel-maker, wagon-maker, trade route, steads, steading, cleared land, shingle, vine-edibles, kitchen garden, out back, jakes, outhouse, privy, roads, tracks, clay brick, wattle-and-daub, community leaders, communal outdoor ovens, roasting-hearths, midden, dump, tip, metal, lookout, tower, signal beacon bonfire, army, corduroy road, ditches, cities, earth roads, cobblestones, gravel, culverts, springs, stone lintel arches, ridge or spine, trough or indentation, side pressure, feet, expansion joints, cloak walls, L, niches, payments, overseer, paid laborers, glaziers, tilers, harhands, farmer, retired soldier, North American, contractor, Master builders, engineers, architects, royalty, patrons, design, ordained priests, customs, land, borders",
+    "termUsage": "169 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-rural-realms-architecture-part-4.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-073\\publication.json",
+    "fidelity": "Сопоставлены обращение, голубая дымка и два кинжала, переход от дебрей к населённым местам, виды поселений, рынок не реже раза в декаду, колодец и пруд, условия появления постоялого двора. Различены жилище и участок, два огорода, состав отходов и повторное использование вещей. Проверены костёр, гать, канавы, покрытие и риск размыва на склонах и у подножия. Гномья кладка сверена по форме стыка, направлению давления и положению контрфорсов. Проверены поворот и длина стены-плаща, ниши, типы работников, найм, аренда, сходство построек и принадлежность мастеров к вере.",
+    "independent": "[Заключение](independent.md) по [тому же черновику](intake.json). Возвращена оговорка о большинстве огородов, выверен предлог при Фаэруне. Члены королевских семей включают не только правителей. Уточнены royalty, отдельное определение хутора с землёй, нужник за огородом и поясняющее «отхожее место».",
+    "proofreading": "Вычитаны описание, повтор вопроса королевы, реплики, объяснения и анонс. В № 7 устранён повтор при пояснении типа хозяйств. «Дебри» отличены от обжитой глуши RL-070. Контексты waymoot и Веймута, дворов и дворишек, лап и футов, земледельца и хозяйки фермы, заказчиков и посетителей сверены. Анонс относится к следующему самостоятельному выпуску.",
+    "recheck": "[20 блоков](numbers.json), [169 пар](glossary-cross.json), 82 новых. Подборки 199 и 174/71/68, перед приёмкой 203 и 177/71/68, при внесении 283 и 266/71/68, после уточнений 285 и 268/71/68. [Различия](editorial-diff.json) прочитаны с контекстом. Редактор повторно подтвердил № 7, 9, 11 и 17, четыре словарные записи, обе подборки и суммы файлов.",
+    "sourceReview": "Приняты handoff, снимок и [оригинал Nijineko](parts.json) UTF-8. Эд Гринвуд, часть 4, x=dnd/rl/20060222a в печатной ссылке, 22 февраля 2006 года по шапке и ES-reference. Сверены заголовки, даты и границы цикла, оба реестра, URL, slug, фрагменты. Дублей нет. Сверены все четыре части Rural Realms Architecture, [таблица 590 в пакете и оригинале](packet-check.json), запись в index.json и переходы между выпусками. Рубрика указана в шапке отдельно от title. Доступность URL в сети повторно не проверялась. Печать с dcmp=ILC-RSSDND и pf=true. Деревня анонсирована в RL-072. Приключения монархов продолжаются в RL-074, но выпуск о земле и границах имеет собственное заглавие.",
+    "formatReview": "20 абзацев с шапкой. Проверены четыре жирных абзаца разговора, акценты now и which, курсив анонса и выделения в биографии. Буква L сохранена латинской по форме стены. Ссылка только на оригинал.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-074": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-074",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Borders and Land-Law.html",
+        "title": "Realmslore: Borders and Land-Law",
+        "printId": "dnd/rl/20060308a",
+        "sha256": "dd31fad97b241ac4de6dfa4edde617b3de84f3e838583f0a5e5087a0ac01295c",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-074\\article-fa08a30994034ff306a99df4e22d3ca391f3a7c0c5ad269499b17671fb974c2b.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Borders and Land-Law.html",
+        "title": "Realmslore: Borders and Land-Law",
+        "printId": "dnd/rl/20060308a",
+        "sha256": "dd31fad97b241ac4de6dfa4edde617b3de84f3e838583f0a5e5087a0ac01295c",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Borders and Land-Law By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060308a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060308a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060308a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2006-03-08",
+        "by": "Ed Greenwood",
+        "first": "Queen Filfaeril stepped out of the blue mists, blinked at what she beheld before her, and came ",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060308a\">Borders and Land-Law</a> (2006-03-08)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060308a\">Borders and Land-Law</a> (2006-03-08)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060308a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. Границы и земельное право",
+    "glossary": "Realmslore: Borders and Land-Law, Borders and Land-Law, land-law, Lord husband mine, Az, King Azoun of Cormyr, Purple Dragon helm, helm, Tun border marker, Tun, border marker, savage wilderlands, written code, unwritten rules, NPC rulers, just plain inhabitants, PC adventurers, Arunsun, Hearken, and gain wisdom. Perhaps., formal land-law, might makes right, what the local lord or dominant power says, goes, my sword is the law, the way things are done, rules of the road, things all can count on, Lord of Murder, innkeeper, stable, paddock-space, room-and-board, written deeds, master map, land ownership, street law, squatting, solemn agreements, treaties, border patrols, garrisons, an undefended border is, over time, a lost border, tenants, renters, hold, Adventurers beware., the Lost Ship",
+    "termUsage": "122 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-borders-and-land-law.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-074\\publication.json",
+    "fidelity": "Проверены ландшафт, черепа, шлем, вопрос о Ванги и то, что даже нечеловеческие правила действуют в дебрях. Сверены исключение для рек, четыре группы читателей, слова Келбена, роль обычая и спор об изгороди. Сохранены две развязки примера с Цириком, разрешения на плату и охрану, четыре запрета, виды сдачи внаём. Проверены купчие, сводная карта и закон улицы, свидетели и границы, преследование, дозоры, фактическая власть на местах. В Пограничных Королевствах выделены арендаторы и другие держатели, срок жизни, служба или плата, возможность потерять всё и три обязанности покупателя.",
+    "independent": "[Заключение](independent.md) относится к [принятому черновику](intake.json). Исправлено на «по всему Торилу». Уточнено официальное установление земельного права, без ограничения письменным сводом. Местная сила в № 18 может быть и группой.",
+    "proofreading": "Вычитаны описание, шесть начальных абзацев, правовые примеры, слова крестьянина и Келбена, предупреждение и анонс. В № 14 перестроены фразы о служителе Цирика, в № 17 явно сказано, когда на границу полагаться нельзя. Различены шлем Пурпурного Дракона, Шлем как звание и Хельм, формы hold и tenants. Владыка Убийства здесь Цирик. Жрецы следят за обычаями, их классы и игровые параметры не названы.",
+    "recheck": "[23 блока](numbers.json), [122 пары](glossary-cross.json), 46 новых. Подборки 158 и 138/79/78, до внесения 167 и 145/79/78, после 212 и 202/79/78. [Изменения](editorial-diff.json) перечитаны в контексте. При первом повторном чтении редактор выявил двусмысленность «Иначе» после отрицания и рекомендовал яснее выразить угрозу хозяину. Уточнены «Без такой охраны» и «ждать смерти от рук караванщиков». Редактор вновь сопоставил № 14 и 17, подтвердил условия, обе развязки, контрольные суммы и актуальные подборки.",
+    "sourceReview": "Эд Гринвуд, 8 марта 2006 года. По handoff, [HTML Nijineko](parts.json), шапке, печатной ссылке и ES-reference сверены x=dnd/rl/20060308a, дата, заголовок и границы, [индекс и пакет UTF-8](packet-check.json). Полный HTML title с префиксом Realmslore: сохранён для реестра. В шапке рубрика дана отдельно от заголовка из очереди. Для словаря проверены обе формы. По адресам, заголовкам, slug, обоим реестрам и фрагментам дублей нет. Сетевая доступность повторно не проверялась. Самостоятельная статья, продолжает диалоги RL-070–073 и анонсирует RL-075. Сверены болото Тан в PG-007 и сочетание «на Ториле» в PG-001, PG-013 и PG-027.",
+    "formatReview": "23 абзаца с шапкой. Сверены шесть жирных абзацев, акценты на «что-то», «мера» и «тебя», выделение названия мира, анонс и биография. В тексте нет ссылок, кроме оригинала.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-075": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-075",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Lost Ship 1.html",
+        "title": "Realmslore: The Lost Ship (Part One)",
+        "printId": "dnd/rl/20060322a",
+        "sha256": "df15f992b5d9f81fae10fd0e70eed0adcc6944cad07f2ef812f24eec2cde6e8c",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-075\\article-44976a497590b496451c9864f9cf460b6c6ceda173031ca3b62c7d557cf01bad.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Lost Ship 1.html",
+        "title": "Realmslore: The Lost Ship (Part One)",
+        "printId": "dnd/rl/20060322a",
+        "sha256": "df15f992b5d9f81fae10fd0e70eed0adcc6944cad07f2ef812f24eec2cde6e8c",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Lost Ship (Part One) By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060322a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060322a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2006-03-22",
+        "by": "Ed Greenwood",
+        "first": "The blue mists fell away once more, leaving the king and queen standing together in chill, clin",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060322a\">The Lost Ship (Part One)</a> (2006-03-22)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060322a\">The Lost Ship (Part One)</a> (2006-03-22)</li>"
+        ],
+        "links": [
+          "http://archive.wizards.com/default.asp?x=dnd/er/20040125a"
+        ],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. «Затерянный корабль», часть 1",
+    "glossary": "Realmslore: The Lost Ship (Part One), The Lost Ship (Part One), Vangey's device, dearest, planks, ship's rail, wraith-wizards, ancient Netheril, drain the lives, possess the bodies, steal the spells, creche, dragon eggs, hatchlings, magical temple, lines, counter, bows, Sky Witch, Laeroth's Revenge, Laeroth, Dire Queen, Sailors on the Sea of Air, flying ship, hull, upperworks, nonferrous, yards, heavy hemp, rigging, brigantine, square-rigged sails, foremast, jibs, bowsprit, mizzenmast, mizzen, gaff, square-rigged topsails, foredeck, poop, bunk beds, chart tables, hatches, main deck, hold, bilge, magical curse, potion bottle, flask, 4+1d4, recent errata, 1d8",
+    "termUsage": "122 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-lost-ship-part-1.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-075\\publication.json",
+    "fidelity": "Сверены исчезновение в тумане, жест королевы, запах волн, вид верхушек деревьев, семь слухов и пределы знаний Эльминстера. Сопоставлены три надписи, статья в Dragon № 124 и предположение о происхождении корабля. Сохранены странности оригинала yards (ropes) — «реи (канаты)» и бизань-мачта на названной бригантине. Сверены материал корпуса и надстроек, четыре прямых паруса, три и два кливера, гафель, два марселя, отсутствие реакции снастей на ветер, четыре и семь ступеней, каюты, люки и трюм. Льяло содержит проклятую воду. Превращение длится 4 + 1к4 часа, затем смена облика действует 1к8 дней. При нескольких каплях скованность, онемение, −1 к Ловкости и изменение цвета кожи, состояние проходит через 4 + 1к4 часа. Не закрытая в HTML скобка о с. 305 и поправках разрешена отдельной фразой.",
+    "independent": "[Независимая сверка](independent.md) [той же версии](intake.json) подтвердила порядок действия проклятия. Упрощена фраза об оснастке с оговоркой о прошлом, пояснение о ценностях встроено в предложение перед замечанием Эльминстера.",
+    "proofreading": "Перечитаны все реплики, слухи, описание, параметры и анонс. Ванги и Фи, Дракон Кормира и Королева Дракона согласованы. Обозначение судна взято из RL-074. Незерил по основной таблице без дублирования. Различены нос судна и луки, реи и ярды, трюм и держание, палубные люки и выходы на крышу, канаты для спуска и снасти вообще.",
+    "recheck": "[18 блоков, числа и ссылка](numbers.json), [122 пары](glossary-cross.json), 53 новые. Обе подборки 153 и 131/73/64, перед внесением 155 и 133/73/64, после 208 и 202/73/64. [Правки](editorial-diff.json) проверены на месте. Редактор подтвердил № 13–14, hatches и lines, x и адрес исправлений, версии файлов и обе подборки.",
+    "sourceReview": "Эд Гринвуд, 22 марта 2006 года. По handoff, [HTML Nijineko](parts.json), шапке, печатной ссылке и ES-reference сверены x=dnd/rl/20060322a, дата, заголовок и границы, [индекс и пакет UTF-8](packet-check.json). Полный HTML title с префиксом Realmslore: сохранён для реестра. В шапке рубрика дана отдельно от заголовка из очереди. Для словаря проверены обе формы. По адресам, заголовкам, slug, обоим реестрам и фрагментам дублей нет. Сетевая доступность повторно не проверялась. Первая из двух частей. Сверены анонс RL-074 и повтор вопроса королевы в RL-076. Печать с dcmp=ILC-RSSDND и pf=true.",
+    "formatReview": "18 блоков с шапкой. Сверены шесть выделенных абзацев, два акцента в реплике, жирное Dragon, курсив Бестиария и анонса. Одна ссылка recent errata с исходным x=dnd/er/20040125a, по пакету относительный путь развёрнут на archive.wizards.com. В ES-reference этот ключ общий для нескольких исправлений. [Варианты](variants.json) с отметкой 20081203121933 в реестре и в delta-spells-through-ages-polymorph ведут через Wayback на www, HTTP и HTTPS. Подтверждено совпадение ключа, алиасы не назначены. Прямого запроса не было.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). В translated-articles.md один адрес, в external-links.md одна [новая запись](link-result.json) с единственной ссылкой на опубликованный MDX. Хеш прежней статьи со ссылкой на архив исправлений и запись о ней не изменились. Замен ссылок и обратных ссылок нет."
+  },
+  "RL-076": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-076",
+    "state": "done",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Lost Ship 2.html",
+        "title": "Realmslore: The Lost Ship (Part Two)",
+        "printId": "dnd/rl/20060405a",
+        "sha256": "0f9fd3626b106cca3c1be852f66c12b38795db1ef783934574c38d9c73f7fe1f",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-076\\article-beec4380d198bd07d59ffafc6e218732c873026a22492f49ebc1de21669fc2cd.json",
+    "step": "check",
+    "checks": {
+      "select": true,
+      "validate": true,
+      "preview": true,
+      "apply": true,
+      "check": true,
+      "terms": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Lost Ship 2.html",
+        "title": "Realmslore: The Lost Ship (Part Two)",
+        "printId": "dnd/rl/20060405a",
+        "sha256": "0f9fd3626b106cca3c1be852f66c12b38795db1ef783934574c38d9c73f7fe1f",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore The Lost Ship (Part Two) By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060405a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060405a&dcmp=ILC-RSSDND&pf=true",
+        "date": "2006-04-05",
+        "by": "Ed Greenwood",
+        "first": "The Dragon Queen's eyes narrowed. \"That's nice,\" she said icily, glancing up at swaying rope-en",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a\">The Lost Ship (Part Two)</a> (2006-04-05)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a\">The Lost Ship (Part Two)</a> (2006-04-05)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060405a",
+    "assets": 0,
+    "attachments": 0,
+    "title": "Предания Королевств. «Затерянный корабль», часть 2",
+    "glossary": "Realmslore: The Lost Ship (Part Two), The Lost Ship (Part Two), rope-ends, Royal Dragon, translucent, ghostly ship, course, crew, helm, gales, prevailing winds, sending, loot, passengers, what the wraiths whisper, sonic spells, trance, spell-study, wraith doorways, vines, desert sandstorm, brigand raids, inventors, deck boards, level, condensation, ethereal affects, Places of Power, Vangerdahast's magic item",
+    "termUsage": "99 значений, первые употребления и решения в отчёте.",
+    "article": "src/content/posts/forgotten-realms/realmslore-the-lost-ship-part-2.mdx",
+    "manifest": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-076\\publication.json",
+    "fidelity": "Сверены скала, мнение Эльминстера об эфирности, исключения для городов и двух морей, высота 60 футов, скорость лошади, ветры, магия и спорная возможность направлять судно во сне. Проверены исключения для добычи, слышимость в одну сторону до 10 футов, четыре состояния слушателей и четыре вида сведений, пути на корабль и с него, случайные порталы, лианы, канаты, препятствия и сны. Эфирность передаётся существам на затронутой части корабля. Сохранены три крайних условия погоды, варианты использования и изгнания, падения с палубы в трюм, в льяло и на землю только при продолжении опытов. Сверены вода из тумана, отсутствие провизии, три группы эффектов, неизвестность судьбы и связь с гибелью Азуна.",
+    "independent": "[Редактор](independent.md) по [той же версии](intake.json) подтвердил условия трёх падений и различие воды в льяле и конденсата. В № 13 снято лишнее предположение о том, что путешественники поджидали корабль. В № 15 корабль проходит сквозь бурю, а не сквозь вой. В № 9 уточнено направление заклинаний, в № 13 названо подлежащее «врата».",
+    "proofreading": "Перечитаны вопросы, каламбур об ответе, описания, оговорки о слухах, биография и последняя шутка. В № 18 по перечислению ethereal affects понято как эфирные эффекты, в снимке написание сохранено. Различены руль и шлем, «отправить» и заклинание послание, лианы и садовые растения, ярус и уровень персонажа. Врата названы призрачными, не приписано участие привидений.",
+    "recheck": "[22 блока](numbers.json), [99 пар](glossary-cross.json), 29 новых. Подборки 175 и 156/75/71, перед приёмкой 178 и 159/75/71, после 207 и 199/75/71. [Правки](editorial-diff.json) проверены в контексте. Редактор подтвердил правки № 9, 13 и 15, способы применения заклинаний, оба условия обнаружения врат, три вида погоды, хеши и актуальность двух подборок.",
+    "sourceReview": "Эд Гринвуд, 5 апреля 2006 года. По handoff, [HTML Nijineko](parts.json), шапке, печатной ссылке и ES-reference сверены x=dnd/rl/20060405a, дата, заголовок и границы, [индекс и пакет UTF-8](packet-check.json). Полный HTML title с префиксом Realmslore: сохранён для реестра. В шапке рубрика дана отдельно от заголовка из очереди. Для словаря проверены обе формы. По адресам, заголовкам, slug, обоим реестрам и фрагментам дублей нет. Сетевая доступность повторно не проверялась. Вторая часть продолжает ответ Азуна из RL-075. Повторены интонация и вопрос Филфаэрил. Сверены название из анонса RL-074 и уход с корабля в RL-077.",
+    "formatReview": "22 блока с шапкой. Сохранены шесть выделенных абзацев, курсив в вопросах, названиях книг и заклинаний, у порталов и в анонсе. Ссылка только на оригинал, три книги и с. 57 без URL.",
+    "imageReview": "В [разметке](parts.json) авторского текста нет иллюстраций, карт и подписей. Линия DnD_cb_line.jpg отделяет биографию, cleardot.gif размером 1×410 занимает пустую боковую ячейку. Заставка rl_sm1.jpg и графика навигации находятся вне текста. Обе группы медиа, включая linkedImages, и список приложений пусты.",
+    "technical": "Обе подборки актуальны. В pipeline завершены validate, preview, проверка перед записью, apply, check с пустым планом и terms one без замечаний. [Согласованный план](pipeline/plan.json) · [Подборки](selections.json). Зарегистрирован один адрес в translated-articles.md. Обратных ссылок нет."
+  },
+  "RL-077": {
+    "cacheDir": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-077",
+    "state": "working",
+    "sourceFiles": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Everyday Writing in the Realms 1.html",
+        "title": "Realmslore: Everyday Writing in the Realms (Part One)",
+        "printId": "dnd/rl/20060419a",
+        "sha256": "27d487ec75205a76f08725b88d43a085b57c73561945e72259f80b24e5ec5a89",
+        "encoding": "utf-8",
+        "type": "html"
+      }
+    ],
+    "snapshot": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\RL-077\\article-465c07b83ade158956b40d32ab7eb3699716bcf0bb7da212af4aeffce6caca57.json",
+    "step": "media",
+    "next": "Подтверждено отсутствие иллюстраций, сверить термины",
+    "checks": {
+      "select": true
+    },
+    "parts": [
+      {
+        "file": "originals/wizards-forgotten-realms/RL/Everyday Writing in the Realms 1.html",
+        "title": "Realmslore: Everyday Writing in the Realms (Part One)",
+        "printId": "dnd/rl/20060419a",
+        "sha256": "27d487ec75205a76f08725b88d43a085b57c73561945e72259f80b24e5ec5a89",
+        "encoding": "utf-8",
+        "type": "html",
+        "headline": "Realmslore Everyday Writing in the Realms (Part One) By Ed Greenwood",
+        "source": "http://www.wizards.com/default.asp?x=dnd/rl/20060419a",
+        "url": "http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+        "print": "http://www.wizards.com/default.asp?x=dnd/rl/20060419a&pf=true",
+        "date": "2006-04-19",
+        "by": "Ed Greenwood",
+        "first": "Blue mists swirled, and the whistle of the wind was suddenly -- gone.",
+        "last": "Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .",
+        "matches": [
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a\">Everyday Writing in the Realms (Part One)</a> (2006-04-19)</li>",
+          "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a\">Everyday Writing in the Realms (Part One)</a> (2006-04-19)</li>"
+        ],
+        "links": [],
+        "art": []
+      }
+    ],
+    "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060419a",
+    "assets": 0,
+    "attachments": 0
   }
 }

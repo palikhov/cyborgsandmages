@@ -1,0 +1,3596 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060322a",
+  "title": "Realmslore: The Lost Ship (Part One)",
+  "terms": [
+    {
+      "original": "Netheril",
+      "translation": "Незерил",
+      "context": "Забытые Королевства",
+      "notes": "Жители «незерильцы», прилагательное «незерильский».",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 97,
+          "match": "Netheril",
+          "excerpt": "…say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies or steal the spells o…"
+        }
+      ]
+    },
+    {
+      "original": "trap",
+      "translation": "ловушка",
+      "context": "Забытые Королевства, препятствие в подземелье",
+      "notes": "Forging the Realms · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-003, PG-008, PG-014, PG-015, PG-017, PG-024, PG-026, RT-013, RT-015, RT-021, BK-007, BK-009, BK-012, BK-015, BK-019, BK-021, BK-022, BK-027, BK-028, RL-024, RL-029, RL-037, RL-043, RL-054, RL-055, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 33,
+          "match": "trap",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who h…"
+        }
+      ]
+    },
+    {
+      "original": "Faerûn, Faerun",
+      "translation": "Фаэрун",
+      "context": "Забытые Королевства, материк",
+      "notes": "Forging the Realms · RU-001, RU-006, RU-014, RU-015, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-029, PG-030, RT-001, RT-002, RT-003, RT-004, RT-008, RT-011, RT-012, RT-013, RT-014, RT-015, RT-018, RT-020, BK-001, BK-002, BK-003, BK-006, BK-007, BK-008, BK-009, BK-010, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-024, BK-026, BK-027, BK-031, RL-003, RL-011, RL-015, RL-016, RL-017, RL-025, RL-026, RL-030, RL-032, RL-033, RL-036, RL-040, RL-052, RL-054, RL-064, RL-068, RL-070, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 111,
+          "match": "Faerûn",
+          "excerpt": "…rtlands of the Realms, and anyone who betimes visits a tavern elsewhere in Faerûn, too, has heard of the \"Lost Ship.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "Elminster",
+      "translation": "Эльминстер",
+      "context": "волшебник",
+      "notes": "Гринвуд, м., род. Эльминстера · RU-001, RU-006, BK-001, BK-002, BK-003, BK-021, BK-024, BK-030, BK-032, RL-026, RL-028, RL-051, RL-052, RL-059, RL-060, RL-067, RL-075",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 17,
+          "match": "Elminster",
+          "excerpt": "<p align=\"left\">Elminster, of course, knows rather more about it, though even he doesn't know how it…"
+        },
+        {
+          "line": 16,
+          "column": 497,
+          "match": "Elminster",
+          "excerpt": "…ed passengers and their (picked-over, worthless) moldering belongings. (As Elminster wryly observed, the chief cargo carried by the ghostly vessel seems to be…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "класс D&D",
+      "notes": "Гринвуд, Wiz, м. · RU-001, RU-003, RU-005, RU-010, RU-013, RU-014, RU-015, RU-019, RU-020, RU-021, RU-027, RU-028, PG-001, PG-002, PG-003, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-002, RT-005, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-017, BK-002, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-030, BK-031, RL-014, RL-020, RL-022, RL-024, RL-027, RL-028, RL-030, RL-035, RL-036, RL-037, RL-048, RL-051, RL-054, RL-059, RL-060, RL-064, RL-068, RL-069, RL-073, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 78,
+          "match": "wizards",
+          "excerpt": "…align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies o…"
+        }
+      ]
+    },
+    {
+      "original": "Small",
+      "translation": "Маленький",
+      "context": "размер D&D 3.5",
+      "notes": "По правилам размеров, согласуется с существом · RU-001, RU-007, RU-011, RU-014, RU-015, RU-019, RU-028, PG-003, PG-009, PG-011, PG-013, PG-014, PG-015, PG-016, PG-017, PG-020, PG-029",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 141,
+          "match": "small",
+          "excerpt": "…th a raised-four-steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are be…"
+        }
+      ]
+    },
+    {
+      "original": "run",
+      "translation": "бег",
+      "context": "действие D&D 3.5",
+      "notes": "По передвижению, м. · RU-001, RU-007, RU-014, RU-021, RU-025, RU-026, RU-027, RU-028, PG-011, PG-012, PG-014",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 178,
+          "match": "run",
+          "excerpt": "…dark planks underfoot. A drift of mist swallowed him, and his queen had to run to keep him from entirely disappearing from view.</b></p>"
+        },
+        {
+          "line": 11,
+          "column": 210,
+          "match": "run",
+          "excerpt": "…of the Realms, hither and yon, flying low and silent yet never seeming to run into trees, the spires of tall keeps, or mountainsides.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Cormyr",
+      "translation": "Кормир",
+      "context": "королевство",
+      "notes": "Гринвуд, м., род. Кормира · RU-002, PG-002, PG-003, PG-006, PG-007, PG-022, PG-027, RT-002, RT-004, RT-005, RT-010, BK-013, RL-001, RL-005, RL-025, RL-027, RL-028, RL-029, RL-053, RL-056, RL-059, RL-070, RL-072, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 55,
+          "match": "Cormyr",
+          "excerpt": "<p align=\"left\"><b>\"A moment, dearest,\" the Dragon of Cormyr replied, striding a few steps across the dark planks underfoot. A drift of…"
+        }
+      ]
+    },
+    {
+      "original": "undead",
+      "translation": "нежить",
+      "context": "тип существ",
+      "notes": "Гринвуд, ж. · RU-002, RU-008, RU-009, RU-013, RU-015, RU-017, RU-018, RU-023, RU-024, RU-026, RU-027, RU-028, PG-002, PG-005, PG-007, PG-009, PG-012, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-022, PG-026, PG-028, PG-030, RT-003, RT-005, RT-009, BK-009, BK-014, BK-015, BK-016, BK-018, BK-024, BK-025, BK-026, BK-030, BK-031, RL-007, RL-022, RL-046, RL-056, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 281,
+          "match": "undead",
+          "excerpt": "…gh to venture aboard. Others say it's a haunted ship of insane, despairing undead who endlessly flee something even more terrible that pursues them through…"
+        }
+      ]
+    },
+    {
+      "original": "Strength",
+      "translation": "Сила",
+      "context": "характеристика",
+      "notes": "D&D, ж. · RU-003, RU-007, RU-008, RU-009, RU-012, RU-013, RU-024, RU-025, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-013, BK-019, RL-017",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 347,
+          "match": "strength",
+          "excerpt": "…as soap, that can be scraped away but promptly melts into air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matchin…"
+        }
+      ]
+    },
+    {
+      "original": "Monster Manual",
+      "translation": "Бестиарий",
+      "context": "книга D&D",
+      "notes": "Гринвуд, м. · RU-003, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-009, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RL-067, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 435,
+          "match": "Monster Manual",
+          "excerpt": "…d received the effects of an alternate form effect (see page 305 of the <i>Monster Manual</i>, plus its most <a href=\"/default.asp?x=dnd/er/20040125a\">recent errata…"
+        }
+      ]
+    },
+    {
+      "original": "light",
+      "translation": "свет",
+      "context": "заклинание",
+      "notes": "По терминологии D&D, м. · RU-003, RU-008, RU-017, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-027, PG-029, RT-017, RT-018, BK-021, RL-020",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 690,
+          "match": "light",
+          "excerpt": "…taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 109,
+          "match": "s",
+          "excerpt": "…ke this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 115,
+          "match": "s",
+          "excerpt": "…ng at a low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard against over…"
+        },
+        {
+          "line": 12,
+          "column": 29,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril…"
+        },
+        {
+          "line": 12,
+          "column": 242,
+          "match": "s",
+          "excerpt": "…the spells of any mages foolhardy enough to venture aboard. Others say it's a haunted ship of insane, despairing undead who endlessly flee something e…"
+        },
+        {
+          "line": 12,
+          "column": 397,
+          "match": "s",
+          "excerpt": "…more terrible that pursues them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and…"
+        },
+        {
+          "line": 14,
+          "column": 156,
+          "match": "s",
+          "excerpt": "…w recent, fanciful, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"…"
+        },
+        {
+          "line": 15,
+          "column": 978,
+          "match": "s",
+          "excerpt": "…utter, and dangle everywhere, without responding to the \"wind\" of the ship's passage or prevailing breezes around it, and the ruinous nature of this ri…"
+        },
+        {
+          "line": 17,
+          "column": 675,
+          "match": "s",
+          "excerpt": "…stiff and numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 h…"
+        },
+        {
+          "line": 18,
+          "column": 26,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>There's obviously a lot more to learn about the Lost Ship, and our next column wil…"
+        }
+      ]
+    },
+    {
+      "original": "Huge",
+      "translation": "Огромный",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-028, PG-002, PG-005, PG-008, PG-010, PG-011, PG-012, PG-014, PG-030",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 574,
+          "match": "huge",
+          "excerpt": "…food for hungry hatchlings. Or it may be the abandoned home of a god, or a huge sentient monster masquerading as a ship, or a magical temple stolen from i…"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 800,
+          "match": "large",
+          "excerpt": "…er two jibs between the foremast and the mizzenmast, and on that mizzen, a large gaff surmounted by two square-rigged topsails. Streamers of torn sail and…"
+        }
+      ]
+    },
+    {
+      "original": "adventurer",
+      "translation": "искатель приключений",
+      "context": "участник похода в подземелье",
+      "notes": "Гринвуд, м., мн. искатели приключений · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-021, PG-022, PG-023, PG-024, PG-027, PG-028, PG-029, PG-030, RT-001, RT-003, RT-004, RT-006, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-015, RT-017, RT-018, RT-020, RT-021, BK-001, BK-002, BK-005, BK-006, BK-007, BK-009, BK-010, BK-011, BK-012, BK-013, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-013, RL-018, RL-025, RL-053, RL-054, RL-056, RL-061, RL-064, RL-071, RL-072, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 481,
+          "match": "adventurers",
+          "excerpt": "…ised creche for dragon eggs, girded about with spells to snare and capture adventurers to be food for hungry hatchlings. Or it may be the abandoned home of a god…"
+        }
+      ]
+    },
+    {
+      "original": "penalty",
+      "translation": "штраф",
+      "context": "D&D 3.5, модификатор",
+      "notes": "По употреблению в проекте, м. · RU-005, RU-007, RU-009, RU-012, RU-015, RU-018, RU-019, RU-023, RU-024, RU-028, PG-002, PG-005, PG-011, PG-012, PG-014, PG-015, PG-016, PG-019, PG-020, PG-022, PG-029, RT-017, RL-036, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 628,
+          "match": "penalty",
+          "excerpt": "…Beings who sample mere drops immediately feel stiff and numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray,…"
+        }
+      ]
+    },
+    {
+      "original": "layer",
+      "translation": "слой",
+      "context": "часть Бездны",
+      "notes": "Гринвуд, м. · RU-008",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 189,
+          "match": "layer",
+          "excerpt": "…ooden hull is exposed), with upperworks largely clad in a smooth, seamless layer of (unknown, but inert, nonferrous, and seemingly useless) gray metal as s…"
+        }
+      ]
+    },
+    {
+      "original": "magical",
+      "translation": "магическая",
+      "context": "тип ловушки",
+      "notes": "По механизму, ж. · RU-008, RU-010, RU-015, RU-018, RU-024, BK-009",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 625,
+          "match": "magical",
+          "excerpt": "…ned home of a god, or a huge sentient monster masquerading as a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in…"
+        },
+        {
+          "line": 17,
+          "column": 124,
+          "match": "magical",
+          "excerpt": "…f black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enough to fil…"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 378,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "line",
+      "translation": "линия",
+      "context": "форма области действия молнии",
+      "notes": "По геометрии заклинания, ж. · RU-010, RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 772,
+          "match": "lines",
+          "excerpt": "…adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or months later. T…"
+        }
+      ]
+    },
+    {
+      "original": "turn",
+      "translation": "ход",
+      "context": "D&D 3.5, часть раунда",
+      "notes": "Гринвуд, м. · RU-010, RU-011, RU-025, PG-007, PG-014, PG-026",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 234,
+          "match": "turns",
+          "excerpt": "…h to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form…"
+        },
+        {
+          "line": 17,
+          "column": 682,
+          "match": "turns",
+          "excerpt": "…nd numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 77,
+          "match": "queen",
+          "excerpt": "…p align=\"left\"><b>The blue mists fell away once more, leaving the king and queen standing together in chill, clinging gray-white fog.</b></p>"
+        },
+        {
+          "line": 6,
+          "column": 165,
+          "match": "queen",
+          "excerpt": "…s across the dark planks underfoot. A drift of mist swallowed him, and his queen had to run to keep him from entirely disappearing from view.</b></p>"
+        },
+        {
+          "line": 8,
+          "column": 54,
+          "match": "Queen",
+          "excerpt": "<p align=\"left\"><b>\"Where <i>are</i> we?\" the Dragon Queen demanded, rubbing her shoulder against his in the unspoken signal that she…"
+        },
+        {
+          "line": 14,
+          "column": 178,
+          "match": "Queen",
+          "excerpt": "…d largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors on the Sea of Air\"…"
+        }
+      ]
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "фигура в комнате",
+      "notes": "Гринвуд, м., K на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 68,
+          "match": "king",
+          "excerpt": "<p align=\"left\"><b>The blue mists fell away once more, leaving the king and queen standing together in chill, clinging gray-white fog.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "wizard",
+      "translation": "волшебник",
+      "context": "чёрная фигура W",
+      "notes": "По описанию статуи, м., отдельно от класса · RU-011",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 78,
+          "match": "wizards",
+          "excerpt": "…align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies o…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031, RL-033, RL-043, RL-051, RL-072, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 45,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>\"A moment, dearest,\" the Dragon of Cormyr replied, striding a few steps across the dark planks underfoot.…"
+        },
+        {
+          "line": 8,
+          "column": 47,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>\"Where <i>are</i> we?\" the Dragon Queen demanded, rubbing her shoulder against his in the unspoken signal th…"
+        },
+        {
+          "line": 12,
+          "column": 422,
+          "match": "dragon",
+          "excerpt": "…s them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and capture adventurers to be food…"
+        },
+        {
+          "line": 14,
+          "column": 279,
+          "match": "Dragon",
+          "excerpt": "…s skyship (as described in \"Sailors on the Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly of early Halruaan build, and it has been sailin…"
+        }
+      ]
+    },
+    {
+      "original": "spellcaster",
+      "translation": "заклинатель",
+      "context": "персонаж, способный творить заклинания",
+      "notes": "По Гринвуду, м. · RU-005, RU-014, RU-016, RU-020, RU-025, RU-028, PG-001, PG-005, PG-006, PG-008, PG-009, PG-010, PG-013, PG-015, PG-020, PG-021, PG-022, PG-023, PG-026, RT-009, RT-012, RT-018, BK-018, BK-023, BK-024, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 42,
+          "match": "spellcasters",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain th…"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 99,
+          "match": "will",
+          "excerpt": "…e's obviously a lot more to learn about the Lost Ship, and our next column will explore as much as is known. Lucky Azoun and Filfaeril.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Halruaan",
+      "translation": "халруаанский язык",
+      "context": "язык Халруаа",
+      "notes": "По названию страны в проекте, м. · RU-015, RU-024, RT-018, RL-031",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 322,
+          "match": "Halruaan",
+          "excerpt": "…Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly of early Halruaan build, and it has been sailing for centuries.</p>"
+        }
+      ]
+    },
+    {
+      "original": "alternate form",
+      "translation": "смена облика",
+      "context": "способность вампира",
+      "notes": "По действию, ж. · RU-017, PG-002, PG-012, PG-015, PG-019, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 389,
+          "match": "alternate form",
+          "excerpt": "…is fully assumed, treat the victim as if it had received the effects of an alternate form effect (see page 305 of the <i>Monster Manual</i>, plus its most <a href=\"…"
+        }
+      ]
+    },
+    {
+      "original": "Dexterity",
+      "translation": "Ловкость",
+      "context": "полное название характеристики",
+      "notes": "По проекту, ж., сокращение Dex · RU-018, RU-028, PG-002, PG-003, PG-011, PG-014, PG-017, PG-019, PG-026, BK-019, BK-024, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 639,
+          "match": "Dexterity",
+          "excerpt": "…sample mere drops immediately feel stiff and numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this con…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Gray Render",
+      "translation": "серый рендер",
+      "context": "миниатюра Underdark 48/60",
+      "notes": "По «Куя Королевства», м. · RU-021",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 247,
+          "match": "gray render",
+          "excerpt": "…re than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form is fully assumed, t…"
+        }
+      ]
+    },
+    {
+      "original": "curse",
+      "translation": "проклятие",
+      "context": "предположение ученицы и вариант из зацепок",
+      "notes": "По Гринвуду, ср. · RU-023, RU-024, PG-002, PG-012, PG-015, PG-017, PG-019, PG-022, BK-011, BK-012, BK-016, BK-027, BK-030, RL-053, RL-055, RL-059, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 132,
+          "match": "curse",
+          "excerpt": "…ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enough to fill a po…"
+        }
+      ]
+    },
+    {
+      "original": "Table",
+      "translation": "стол",
+      "context": "круг на плане Мастера",
+      "notes": "По легенде, м. · RU-019, RU-024, RU-028, RL-008, RL-038",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 196,
+          "match": "tables",
+          "excerpt": "…d-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors…"
+        }
+      ]
+    },
+    {
+      "original": "Chair",
+      "translation": "кресло",
+      "context": "условный знак у стола",
+      "notes": "По тексту wing-backed armchair, ср. · RU-024",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 208,
+          "match": "chairs",
+          "excerpt": "…s poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors and in the…"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 79,
+          "match": "water",
+          "excerpt": "…align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enoug…"
+        }
+      ]
+    },
+    {
+      "original": "wraith",
+      "translation": "привидение",
+      "context": "нежить D&D 3.5",
+      "notes": "По обеим подборкам и forging-the-realms-the-gem-in-the-wall, ср., отдельно от призрака и спектра. В srd-51-monsters «призрак» · RU-027, PG-019, BK-031, RL-051, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 71,
+          "match": "wraith",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the…"
+        }
+      ]
+    },
+    {
+      "original": "Fog",
+      "translation": "туман",
+      "context": "План комнаты 24 и легенда, D&D 3.5",
+      "notes": "По обозначениям на плане Мастера · RU-020, RU-028, RL-075",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 131,
+          "match": "fog",
+          "excerpt": "…leaving the king and queen standing together in chill, clinging gray-white fog.</b></p>"
+        },
+        {
+          "line": 9,
+          "column": 114,
+          "match": "fog",
+          "excerpt": "…ise if you did, Fee,\" her husband replied, pointing at a sudden gap in the fog, that opened on a glimpse of treetops, \"being as we're sailing on air.\"</b…"
+        }
+      ]
+    },
+    {
+      "original": "spell",
+      "translation": "заклинание",
+      "context": "магия D&D",
+      "notes": "Гринвуд, ср. · RU-001, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-023, RU-024, RU-025, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, RT-021, BK-001, BK-002, BK-004, BK-008, BK-009, BK-010, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-031, BK-032, RL-001, RL-007, RL-011, RL-014, RL-018, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-029, RL-030, RL-034, RL-035, RL-037, RL-042, RL-046, RL-051, RL-052, RL-053, RL-054, RL-059, RL-060, RL-068, RL-071, RL-072, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 172,
+          "match": "spells",
+          "excerpt": "…Netheril, who haunt it, drain the lives or possess the bodies or steal the spells of any mages foolhardy enough to venture aboard. Others say it's a haunted…"
+        },
+        {
+          "line": 12,
+          "column": 453,
+          "match": "spells",
+          "excerpt": "…others believe it's a disguised creche for dragon eggs, girded about with spells to snare and capture adventurers to be food for hungry hatchlings. Or it m…"
+        }
+      ]
+    },
+    {
+      "original": "fly",
+      "translation": "полёт",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-012, PG-014, PG-015, PG-017, PG-019, PG-022, PG-023, PG-024, PG-029, RT-018, BK-021, RL-020",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 110,
+          "match": "fly",
+          "excerpt": "…se, knows rather more about it, though even he doesn't know how it came to fly endlessly, and to what purpose.</p>"
+        }
+      ]
+    },
+    {
+      "original": "mage",
+      "translation": "маг",
+      "context": "владеющий магией, не обязательно волшебник",
+      "notes": "По Гринвуду, м., мага · PG-001, PG-007, PG-009, PG-020, PG-025, PG-027, PG-030, RT-007, RT-009, RT-016, BK-001, BK-002, BK-009, BK-010, BK-011, BK-012, BK-015, BK-016, BK-018, BK-019, BK-021, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-016, RL-022, RL-025, RL-028, RL-030, RL-037, RL-051, RL-052, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 186,
+          "match": "mages",
+          "excerpt": "…haunt it, drain the lives or possess the bodies or steal the spells of any mages foolhardy enough to venture aboard. Others say it's a haunted ship of insa…"
+        }
+      ]
+    },
+    {
+      "original": "tenday",
+      "translation": "декада",
+      "context": "десять дней календаря Королевств",
+      "notes": "По Гринвуду, ж., декады · PG-001, PG-005, PG-007, PG-013, PG-018, PG-027, RT-004, RT-013, BK-001, BK-010, BK-013, BK-021, BK-027, RL-007, RL-024, RL-045, RL-046, RL-047, RL-063, RL-073, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 826,
+          "match": "tendays",
+          "excerpt": "…ropping down on long lines to raid and plunder, only to be picked up again tendays or months later. There are almost as many tales as there are tellers, each…"
+        }
+      ]
+    },
+    {
+      "original": "Heartlands",
+      "translation": "Сердцеземье",
+      "context": "обширный регион Фаэруна",
+      "notes": "По Гринвуду, ср., Сердцеземья · PG-002, PG-022, RT-013, BK-001, RL-052, RL-075",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 33,
+          "match": "Heartlands",
+          "excerpt": "<p align=\"left\">Everyone in the Heartlands of the Realms, and anyone who betimes visits a tavern elsewhere in Faerûn,…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 51,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">Everyone in the Heartlands of the Realms, and anyone who betimes visits a tavern elsewhere in Faerûn, too, has hear…"
+        },
+        {
+          "line": 11,
+          "column": 143,
+          "match": "Realms",
+          "excerpt": "…dictory, but all agree that for years it has been sailing the skies of the Realms, hither and yon, flying low and silent yet never seeming to run into trees…"
+        },
+        {
+          "line": 20,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Re",
+      "translation": "Ра",
+      "context": "бог солнца, отец Гора",
+      "notes": "По форме Гор-Ра у Гринвуда, м., не склоняется · PG-005",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 170,
+          "match": "re",
+          "excerpt": "…sudden gap in the fog, that opened on a glimpse of treetops, \"being as we're sailing on air.\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Steady, soldiers",
+      "translation": "Спокойно, воины",
+      "context": "дварфийская фраза-ключ",
+      "notes": "По приказу держать себя в руках, неизменная команда · PG-008",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 232,
+          "match": "steady",
+          "excerpt": "…rouching low to guard against overbalancing -- though the ship seemed rock-steady beneath them -- and nodding rather grimly.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 79,
+          "match": "water",
+          "excerpt": "…align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enoug…"
+        }
+      ]
+    },
+    {
+      "original": "potion",
+      "translation": "зелье",
+      "context": "жидкий магический предмет",
+      "notes": "По проекту, ср., зелья · PG-003, PG-009, PG-010, PG-019, PG-022, PG-030, RT-021, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 210,
+          "match": "potion",
+          "excerpt": "…se. Anyone foolish enough to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4…"
+        }
+      ]
+    },
+    {
+      "original": "Shade",
+      "translation": "Город Теней",
+      "context": "столица шейдов",
+      "notes": "По Гринвуду и City of Shade в PG-006, м., Города Теней, также сокращение названия державы · PG-011, PG-015, PG-023, RL-028",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 696,
+          "match": "shade",
+          "excerpt": "…g a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Chill",
+      "translation": "стужа",
+      "context": "атака корраши",
+      "notes": "По дополнительному урону, ж., стужи · PG-011",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 104,
+          "match": "chill",
+          "excerpt": "…mists fell away once more, leaving the king and queen standing together in chill, clinging gray-white fog.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Wizard Spells/Day",
+      "translation": "заклинания волшебника в день",
+      "context": "число заклинаний за сутки",
+      "notes": "По названию параметра, мн., заклинаний · PG-017",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 548,
+          "match": "days",
+          "excerpt": "…ref=\"/default.asp?x=dnd/er/20040125a\">recent errata</a> that lasts for 1d8 days. Beings who sample mere drops immediately feel stiff and numb, taking a -1…"
+        }
+      ]
+    },
+    {
+      "original": "rope",
+      "translation": "верёвка",
+      "context": "снаряжение",
+      "notes": "По контексту, ж., верёвки · PG-020, RT-021, BK-010, BK-013, BK-014, BK-020, RL-034, RL-061",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 375,
+          "match": "ropes",
+          "excerpt": "…d away but promptly melts into air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matching gray in hue -- as are i…"
+        },
+        {
+          "line": 15,
+          "column": 889,
+          "match": "ropes",
+          "excerpt": "…mounted by two square-rigged topsails. Streamers of torn sail and detached ropes sway, flutter, and dangle everywhere, without responding to the \"wind\" of…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 109,
+          "match": "s",
+          "excerpt": "…ke this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 115,
+          "match": "s",
+          "excerpt": "…ng at a low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard against over…"
+        },
+        {
+          "line": 12,
+          "column": 29,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril…"
+        },
+        {
+          "line": 12,
+          "column": 242,
+          "match": "s",
+          "excerpt": "…the spells of any mages foolhardy enough to venture aboard. Others say it's a haunted ship of insane, despairing undead who endlessly flee something e…"
+        },
+        {
+          "line": 12,
+          "column": 397,
+          "match": "s",
+          "excerpt": "…more terrible that pursues them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and…"
+        },
+        {
+          "line": 14,
+          "column": 156,
+          "match": "s",
+          "excerpt": "…w recent, fanciful, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"…"
+        },
+        {
+          "line": 15,
+          "column": 978,
+          "match": "s",
+          "excerpt": "…utter, and dangle everywhere, without responding to the \"wind\" of the ship's passage or prevailing breezes around it, and the ruinous nature of this ri…"
+        },
+        {
+          "line": 17,
+          "column": 675,
+          "match": "s",
+          "excerpt": "…stiff and numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 h…"
+        },
+        {
+          "line": 18,
+          "column": 26,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>There's obviously a lot more to learn about the Lost Ship, and our next column wil…"
+        }
+      ]
+    },
+    {
+      "original": "rock",
+      "translation": "камень",
+      "context": "фамильяр и игра слов",
+      "notes": "По контексту и созвучию rock с roc в оригинале, м., камня · PG-022",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 227,
+          "match": "rock",
+          "excerpt": "…ge, crouching low to guard against overbalancing -- though the ship seemed rock-steady beneath them -- and nodding rather grimly.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "покойный король Кормира",
+      "notes": "По Гринвуду, м., Азуна · PG-022, BK-013, RL-002, RL-027, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 123,
+          "match": "Azoun",
+          "excerpt": "…low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard against overbalancing --…"
+        },
+        {
+          "line": 18,
+          "column": 139,
+          "match": "Azoun",
+          "excerpt": "…the Lost Ship, and our next column will explore as much as is known. Lucky Azoun and Filfaeril.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 767,
+          "match": "long",
+          "excerpt": "…, now adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or months la…"
+        },
+        {
+          "line": 16,
+          "column": 339,
+          "match": "long",
+          "excerpt": "…cabin floors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated quite a collection of mu…"
+        }
+      ]
+    },
+    {
+      "original": "Wizards",
+      "translation": "Wizards",
+      "context": "сокращённое название издателя в биографии",
+      "notes": "По полному названию, нескл. · PG-025, PG-027, PG-030",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 78,
+          "match": "wizards",
+          "excerpt": "…align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies o…"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 817,
+          "match": "up",
+          "excerpt": "…aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or months later. There are almost as many tales as there are…"
+        },
+        {
+          "line": 20,
+          "column": 397,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 759,
+          "match": "down",
+          "excerpt": "…thieves, now adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or m…"
+        },
+        {
+          "line": 16,
+          "column": 327,
+          "match": "down",
+          "excerpt": "…tches in the cabin floors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated quite a coll…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 109,
+          "match": "s",
+          "excerpt": "…ke this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        },
+        {
+          "line": 7,
+          "column": 115,
+          "match": "s",
+          "excerpt": "…ng at a low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard against over…"
+        },
+        {
+          "line": 12,
+          "column": 29,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril…"
+        },
+        {
+          "line": 12,
+          "column": 242,
+          "match": "s",
+          "excerpt": "…the spells of any mages foolhardy enough to venture aboard. Others say it's a haunted ship of insane, despairing undead who endlessly flee something e…"
+        },
+        {
+          "line": 12,
+          "column": 397,
+          "match": "s",
+          "excerpt": "…more terrible that pursues them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and…"
+        },
+        {
+          "line": 14,
+          "column": 156,
+          "match": "s",
+          "excerpt": "…w recent, fanciful, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"…"
+        },
+        {
+          "line": 15,
+          "column": 978,
+          "match": "s",
+          "excerpt": "…utter, and dangle everywhere, without responding to the \"wind\" of the ship's passage or prevailing breezes around it, and the ruinous nature of this ri…"
+        },
+        {
+          "line": 17,
+          "column": 675,
+          "match": "s",
+          "excerpt": "…stiff and numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 h…"
+        },
+        {
+          "line": 18,
+          "column": 26,
+          "match": "s",
+          "excerpt": "<p align=\"left\"><i>There's obviously a lot more to learn about the Lost Ship, and our next column wil…"
+        }
+      ]
+    },
+    {
+      "original": "You",
+      "translation": "вы",
+      "context": "цель заклинания",
+      "notes": "По обращению к заклинателю, местоимение · PG-029",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 93,
+          "match": "you",
+          "excerpt": "…b>\"I begin to like this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        },
+        {
+          "line": 9,
+          "column": 46,
+          "match": "you",
+          "excerpt": "<p align=\"left\"><b>\"'Twould be a surprise if you did, Fee,\" her husband replied, pointing at a sudden gap in the fog, that…"
+        }
+      ]
+    },
+    {
+      "original": "Run",
+      "translation": "Бег",
+      "context": "черта коня",
+      "notes": "По действию run, м., бега, отдельно от действия · PG-029",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 178,
+          "match": "run",
+          "excerpt": "…dark planks underfoot. A drift of mist swallowed him, and his queen had to run to keep him from entirely disappearing from view.</b></p>"
+        },
+        {
+          "line": 11,
+          "column": 210,
+          "match": "run",
+          "excerpt": "…of the Realms, hither and yon, flying low and silent yet never seeming to run into trees, the spires of tall keeps, or mountainsides.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 79,
+          "match": "water",
+          "excerpt": "…align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enoug…"
+        }
+      ]
+    },
+    {
+      "original": "Keep",
+      "translation": "твердыня",
+      "context": "сокращение Зентильской твердыни",
+      "notes": "По полному названию, ж., твердыни · RT-003",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 185,
+          "match": "keep",
+          "excerpt": "…anks underfoot. A drift of mist swallowed him, and his queen had to run to keep him from entirely disappearing from view.</b></p>"
+        },
+        {
+          "line": 11,
+          "column": 245,
+          "match": "keeps",
+          "excerpt": "…ing low and silent yet never seeming to run into trees, the spires of tall keeps, or mountainsides.</p>"
+        }
+      ]
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "титул правителя",
+      "notes": "По титулу, м., короля, отдельно от шахмат · RU-016, RU-018, PG-004, PG-007, PG-013, PG-030, RT-007, RT-012, RT-016, RT-020, RT-021, BK-001, BK-027, BK-028, BK-029, RL-021, RL-029, RL-056, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 68,
+          "match": "king",
+          "excerpt": "<p align=\"left\"><b>The blue mists fell away once more, leaving the king and queen standing together in chill, clinging gray-white fog.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "yards",
+      "translation": "ярд",
+      "context": "расстояние при испытании",
+      "notes": "Сохранены исходные единицы, м., ярда · PG-005, PG-015, PG-022, PG-029, RT-010",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 368,
+          "match": "yards",
+          "excerpt": "…scraped away but promptly melts into air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matching gray in hue -- a…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 60,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 20,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Magical",
+      "translation": "магический",
+      "context": "тип центра власти в поселении",
+      "notes": "По положению перед AL в блоке 3.0, прил., отдельно от ловушек · RT-014",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 625,
+          "match": "magical",
+          "excerpt": "…ned home of a god, or a huge sentient monster masquerading as a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in…"
+        },
+        {
+          "line": 17,
+          "column": 124,
+          "match": "magical",
+          "excerpt": "…f black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enough to fil…"
+        }
+      ]
+    },
+    {
+      "original": "Window",
+      "translation": "окно",
+      "context": "знак на плане",
+      "notes": "По изображению, ср., окна · RT-020, RL-070, RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 170,
+          "match": "windows",
+          "excerpt": "…ck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and ha…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 60,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 20,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 63,
+          "match": "Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 20,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "keeps",
+      "translation": "цитадель",
+      "context": "укрепление, которое может перевернуть магия",
+      "notes": "По типу укрепления, ж., цитадели · BK-001, BK-004, RL-071, RL-075",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 245,
+          "match": "keeps",
+          "excerpt": "…ing low and silent yet never seeming to run into trees, the spires of tall keeps, or mountainsides.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 20,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 20,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 20,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "цитадель",
+      "context": "укреплённое жилище магов",
+      "notes": "По keeps в BK-001, ж., цитадели · PG-013, PG-014, PG-024, RT-005, BK-002, BK-006, BK-007, BK-009, BK-012, BK-017, BK-019",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 185,
+          "match": "keep",
+          "excerpt": "…anks underfoot. A drift of mist swallowed him, and his queen had to run to keep him from entirely disappearing from view.</b></p>"
+        },
+        {
+          "line": 11,
+          "column": 245,
+          "match": "keeps",
+          "excerpt": "…ing low and silent yet never seeming to run into trees, the spires of tall keeps, or mountainsides.</p>"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "храм",
+      "context": "место поклонения божеству",
+      "notes": "По контексту, м., храма · RU-001, RU-012, RU-015, RU-019, RU-024, RU-026, PG-002, PG-010, PG-012, PG-013, PG-014, PG-015, PG-017, PG-020, PG-023, PG-024, PG-025, PG-027, PG-028, PG-030, RT-003, RT-004, RT-012, RT-020, BK-002, BK-003, BK-005, BK-019, RL-040, RL-041, RL-046, RL-054, RL-055, RL-057, RL-063, RL-064, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 633,
+          "match": "temple",
+          "excerpt": "…of a god, or a huge sentient monster masquerading as a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in the sk…"
+        }
+      ]
+    },
+    {
+      "original": "tavern",
+      "translation": "таверна",
+      "context": "место выпивки в городе",
+      "notes": "По функции, ж., таверны · RU-018, PG-001, PG-002, PG-007, PG-017, PG-022, RT-004, RT-005, RT-010, RT-017, RT-021, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-019, BK-021, BK-022, BK-023, BK-026, BK-027, BK-028, BK-029, BK-031, BK-032, RL-001, RL-005, RL-009, RL-011, RL-012, RL-013, RL-014, RL-016, RL-036, RL-038, RL-039, RL-043, RL-047, RL-049, RL-057, RL-059, RL-061, RL-063, RL-064, RL-066, RL-069, RL-070, RL-071, RL-072, RL-073, RL-075",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 91,
+          "match": "tavern",
+          "excerpt": "…>Everyone in the Heartlands of the Realms, and anyone who betimes visits a tavern elsewhere in Faerûn, too, has heard of the \"Lost Ship.\"</p>"
+        }
+      ]
+    },
+    {
+      "original": "pirate",
+      "translation": "пират",
+      "context": "занятие основателя",
+      "notes": "По роду занятий, м., пирата · PG-003, PG-007, PG-013, PG-019, PG-024, PG-030, BK-008, BK-010, BK-016, BK-021, BK-026, RL-030, RL-032, RL-033, RL-050, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 728,
+          "match": "pirates",
+          "excerpt": "…ts rightful place by now-cursed thieves, now adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be…"
+        }
+      ]
+    },
+    {
+      "original": "Asp",
+      "translation": "улица Аспида",
+      "context": "угол двух улиц",
+      "notes": "По названию змеи и общему Streets, ж., улицы · BK-011",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 487,
+          "match": "asp",
+          "excerpt": "…see page 305 of the <i>Monster Manual</i>, plus its most <a href=\"/default.asp?x=dnd/er/20040125a\">recent errata</a> that lasts for 1d8 days. Beings who…"
+        }
+      ]
+    },
+    {
+      "original": "the Hold",
+      "translation": "«Оплот»",
+      "context": "сокращённо о дворе Саброра",
+      "notes": "По полному названию, м., «Оплота» · BK-013",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 23,
+          "match": "the hold",
+          "excerpt": "<p align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with…"
+        }
+      ]
+    },
+    {
+      "original": "Halruaan",
+      "translation": "халруаанец",
+      "context": "уроженец Халруаа",
+      "notes": "По «Легендарным персонажам Королевств», м., халруаанца, отдельно от языка · BK-015, BK-023",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 322,
+          "match": "Halruaan",
+          "excerpt": "…Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly of early Halruaan build, and it has been sailing for centuries.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Halruaan",
+      "translation": "халруаанский",
+      "context": "прилагательное от Халруаа",
+      "notes": "По названию страны в словаре, прил., отдельно от языка и жителя · BK-015, RL-036, RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 322,
+          "match": "Halruaan",
+          "excerpt": "…Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly of early Halruaan build, and it has been sailing for centuries.</p>"
+        }
+      ]
+    },
+    {
+      "original": "thieves",
+      "translation": "вор",
+      "context": "преступник, которого ловит стража",
+      "notes": "По Гринвуду, м., вора · RU-026, PG-002, PG-007, PG-011, PG-029, RT-015, BK-009, BK-010, BK-011, BK-016, BK-019, BK-023, BK-024, BK-027, RL-002, RL-004, RL-023, RL-024, RL-045, RL-050, RL-055, RL-059, RL-060, RL-064, RL-066, RL-072, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 685,
+          "match": "thieves",
+          "excerpt": "…s a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in the skies. Some say pirates dwell aboard, dropping down on…"
+        }
+      ]
+    },
+    {
+      "original": "skyship",
+      "translation": "небесный корабль",
+      "context": "средство полёта между сферами",
+      "notes": "По Гринвуду, м., корабля · BK-021, RL-030, RL-037, RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 206,
+          "match": "skyship",
+          "excerpt": "…s (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors on the Sea of Air\" in issue #124 of <b>Dragon</b…"
+        }
+      ]
+    },
+    {
+      "original": "bears",
+      "translation": "медведь",
+      "context": "зверь, с которым борется маг",
+      "notes": "По Гринвуду, м., медведя · BK-021, RL-033, RL-043",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 33,
+          "match": "bears",
+          "excerpt": "<p align=\"left\">\"The Lost Ship\" bears no name on its counter or bows beyond a few recent, fanciful, and largely…"
+        }
+      ]
+    },
+    {
+      "original": "1d4",
+      "translation": "1к4",
+      "context": "длительность в ходах",
+      "notes": "По обозначению костей проекта, четырёхгранная кость · RU-008, RU-015, RU-017, RU-021, RU-028, PG-002, PG-005, PG-007, PG-009, PG-010, PG-012, PG-014, PG-015, PG-019, PG-023, PG-025, PG-026, PG-029, PG-030, RT-018, RT-021, BK-021, BK-024, RL-006, RL-020, RL-041, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 288,
+          "match": "1d4",
+          "excerpt": "…ion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form is fully assumed, treat the victim as if it had rece…"
+        },
+        {
+          "line": 17,
+          "column": 746,
+          "match": "1d4",
+          "excerpt": "…tim's skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051, RL-075",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 77,
+          "match": "queen",
+          "excerpt": "…p align=\"left\"><b>The blue mists fell away once more, leaving the king and queen standing together in chill, clinging gray-white fog.</b></p>"
+        },
+        {
+          "line": 6,
+          "column": 165,
+          "match": "queen",
+          "excerpt": "…s across the dark planks underfoot. A drift of mist swallowed him, and his queen had to run to keep him from entirely disappearing from view.</b></p>"
+        },
+        {
+          "line": 8,
+          "column": 54,
+          "match": "Queen",
+          "excerpt": "<p align=\"left\"><b>\"Where <i>are</i> we?\" the Dragon Queen demanded, rubbing her shoulder against his in the unspoken signal that she…"
+        },
+        {
+          "line": 14,
+          "column": 178,
+          "match": "Queen",
+          "excerpt": "…d largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors on the Sea of Air\"…"
+        }
+      ]
+    },
+    {
+      "original": "gray render",
+      "translation": "серый рендер",
+      "context": "существо, из которого сделали зомби",
+      "notes": "По «Куя Королевства», м., рендера, отдельно от миниатюры · BK-026, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 247,
+          "match": "gray render",
+          "excerpt": "…re than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form is fully assumed, t…"
+        }
+      ]
+    },
+    {
+      "original": "device",
+      "translation": "гербовая фигура",
+      "context": "знак на каменных дверях",
+      "notes": "По Гринвуду, ж., фигуры · BK-026, RL-049",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 111,
+          "match": "device",
+          "excerpt": "…this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "turn",
+      "translation": "ход",
+      "context": "мера длительности у Гринвуда, без указания соотношения с раундом",
+      "notes": "В Шантале 1к4 хода, у озера один непрерывный ход, м., хода, без пересчёта · BK-024, BK-030",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 234,
+          "match": "turns",
+          "excerpt": "…h to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form…"
+        },
+        {
+          "line": 17,
+          "column": 682,
+          "match": "turns",
+          "excerpt": "…nd numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 20,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 20,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 20,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Filfaeril",
+      "translation": "Филфаэрил",
+      "context": "имя королевы",
+      "notes": "По Гринвуду, ж., не склоняется · RL-002, RL-029, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 58,
+          "match": "Filfaeril",
+          "excerpt": "<p align=\"left\"><b>\"I begin to like this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straigh…"
+        },
+        {
+          "line": 18,
+          "column": 149,
+          "match": "Filfaeril",
+          "excerpt": "…hip, and our next column will explore as much as is known. Lucky Azoun and Filfaeril.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "guard",
+      "translation": "стражник",
+      "context": "охраняет дворцовую территорию",
+      "notes": "По Гринвуду, м., стражника · RL-005, RL-014, RL-020, RL-025, RL-043",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 173,
+          "match": "guard",
+          "excerpt": "…e design. A ship's rail. Azoun was peering over the edge, crouching low to guard against overbalancing -- though the ship seemed rock-steady beneath them -…"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 45,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>\"A moment, dearest,\" the Dragon of Cormyr replied, striding a few steps across the dark planks underfoot.…"
+        },
+        {
+          "line": 8,
+          "column": 47,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>\"Where <i>are</i> we?\" the Dragon Queen demanded, rubbing her shoulder against his in the unspoken signal th…"
+        },
+        {
+          "line": 12,
+          "column": 422,
+          "match": "dragon",
+          "excerpt": "…s them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and capture adventurers to be food…"
+        },
+        {
+          "line": 14,
+          "column": 279,
+          "match": "Dragon",
+          "excerpt": "…s skyship (as described in \"Sailors on the Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly of early Halruaan build, and it has been sailin…"
+        }
+      ]
+    },
+    {
+      "original": "Guard",
+      "translation": "Гвардия",
+      "context": "сокращение Городской гвардии Вотердипа",
+      "notes": "По City Guard в RU-015, ж., Гвардии, отдельно от Стражи · RL-008, RL-018, RL-057, RL-058",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 173,
+          "match": "guard",
+          "excerpt": "…e design. A ship's rail. Azoun was peering over the edge, crouching low to guard against overbalancing -- though the ship seemed rock-steady beneath them -…"
+        }
+      ]
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 119,
+          "match": "cast",
+          "excerpt": "…ull of black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enoug…"
+        }
+      ]
+    },
+    {
+      "original": "III: Know Thy Sources, Part One",
+      "translation": "III. Знай свои источники, часть 1",
+      "context": "подзаголовок третьего выпуска",
+      "notes": "По форме обращения, первая половина прогулки, ч. 1 · RL-009",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "sailors",
+      "translation": "моряк",
+      "context": "в Портовом районе",
+      "notes": "По занятию, м., моряка · RL-010, RL-030, RL-053, RL-061, RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 232,
+          "match": "Sailors",
+          "excerpt": "…Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors on the Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly o…"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part One",
+      "translation": "Малые печатни Вотердипа, часть 1",
+      "context": "первый выпуск о печатнях",
+      "notes": "По printing establishment из RL-008, мн., печатен · RL-011",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "II: Titles of Note, Part One",
+      "translation": "II. Примечательные книжки, часть 1",
+      "context": "подзаголовок второго выпуска",
+      "notes": "По обзору изданий, мн., книжек · RL-012",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part One",
+      "translation": "Рассветное Древо, часть 1",
+      "context": "первый выпуск о замысле эльфов",
+      "notes": "По имени королевства, ср., Рассветного Древа · RL-015",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part One",
+      "translation": "Новый возлюбленный Алустриэль, часть 1",
+      "context": "первый выпуск о Ларлейке",
+      "notes": "По сюжетному пояснению lover, м., нового возлюбленного · RL-019",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Moon Doors of Silverymoon, Part One",
+      "translation": "Лунные двери Сильверимуна, часть 1",
+      "context": "первая часть цикла о дверцах",
+      "notes": "По заглавию HTML, мн., Лунных дверей Сильверимуна · RL-023",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "hatches",
+      "translation": "лючки",
+      "context": "маленькие проёмы в дверях или стенах",
+      "notes": "По форме и размеру, мн., лючков · RL-023, RL-025",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 250,
+          "match": "hatches",
+          "excerpt": "…ws, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors and in the main deck adjacent to the cabins lead down…"
+        }
+      ]
+    },
+    {
+      "original": "drops",
+      "translation": "передачи",
+      "context": "название доставки через лунную дверь",
+      "notes": "По посылкам, запискам и молоку, мн., передач · RL-023",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 186,
+          "match": "drops",
+          "excerpt": "…y-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The ph…"
+        },
+        {
+          "line": 17,
+          "column": 577,
+          "match": "drops",
+          "excerpt": "…040125a\">recent errata</a> that lasts for 1d8 days. Beings who sample mere drops immediately feel stiff and numb, taking a -1 penalty to Dexterity. Additio…"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part One",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию HTML и обыгрыванию имени, мн., Тихих дней · RL-026",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "haunted",
+      "translation": "с привидениями",
+      "context": "молва о доме Шторм",
+      "notes": "По Гринвуду, предложная конструкция · RL-026, RL-067, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 246,
+          "match": "haunted",
+          "excerpt": "…spells of any mages foolhardy enough to venture aboard. Others say it's a haunted ship of insane, despairing undead who endlessly flee something even more t…"
+        }
+      ]
+    },
+    {
+      "original": "rightful",
+      "translation": "правомерный",
+      "context": "о допустимости использования людей",
+      "notes": "По мнению Шторм, прил., в тексте «правомерным» · RL-027",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 656,
+          "match": "rightful",
+          "excerpt": "…ntient monster masquerading as a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in the skies. Some say pirates dwe…"
+        }
+      ]
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "здесь младенец Азун V",
+      "notes": "По полному имени, м., Азуна, отдельно от покойного короля Азуна IV · RL-029",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 123,
+          "match": "Azoun",
+          "excerpt": "…low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard against overbalancing --…"
+        },
+        {
+          "line": 18,
+          "column": 139,
+          "match": "Azoun",
+          "excerpt": "…the Lost Ship, and our next column will explore as much as is known. Lucky Azoun and Filfaeril.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part One",
+      "translation": "Островное государство Нимбрал, часть 1",
+      "context": "название первой части цикла",
+      "notes": "По заглавию, описанию island realm и названию в BK-017, ср., Островного государства Нимбрал · RL-030",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "spires",
+      "translation": "шпили",
+      "context": "навершия замков",
+      "notes": "По FTR и очертаниям построек, мн., шпилей · RL-032, RL-045, RL-075",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 230,
+          "match": "spires",
+          "excerpt": "…er and yon, flying low and silent yet never seeming to run into trees, the spires of tall keeps, or mountainsides.</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Chalice of Serpents, Part One",
+      "translation": "Чаша Змей, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По HTML и названию предмета, ж., Чаши Змей · RL-038",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "bows",
+      "translation": "луки",
+      "context": "оружие конных дозорных",
+      "notes": "По описанию вооружения, мн., луков · RL-038",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 65,
+          "match": "bows",
+          "excerpt": "<p align=\"left\">\"The Lost Ship\" bears no name on its counter or bows beyond a few recent, fanciful, and largely defaced scribblings (\"Sky Witch…"
+        },
+        {
+          "line": 16,
+          "column": 105,
+          "match": "bows",
+          "excerpt": "…has a low-profile, slender hull, with a raised-four-steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk…"
+        }
+      ]
+    },
+    {
+      "original": "chair",
+      "translation": "стул",
+      "context": "место для ларца в таверне",
+      "notes": "По функции, м., стула, отдельно от кресла на плане · RL-038, RL-064, RL-066, RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 208,
+          "match": "chairs",
+          "excerpt": "…s poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors and in the…"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part One",
+      "translation": "Чёрные тайны, часть 1",
+      "context": "заглавие первой части цикла",
+      "notes": "По шапке HTML и анонсу второй части «Чаши Змей», мн., Чёрных тайн · RL-040",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "drops",
+      "translation": "капли",
+      "context": "мера масла мейэрейд",
+      "notes": "По количеству масла, мн., капель, отдельно от тайных передач · RL-041, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 186,
+          "match": "drops",
+          "excerpt": "…y-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The ph…"
+        },
+        {
+          "line": 17,
+          "column": 577,
+          "match": "drops",
+          "excerpt": "…040125a\">recent errata</a> that lasts for 1d8 days. Beings who sample mere drops immediately feel stiff and numb, taking a -1 penalty to Dexterity. Additio…"
+        }
+      ]
+    },
+    {
+      "original": "The Flourishing Career of Melvos Hammerstars, Part One",
+      "translation": "Блестящая карьера Мелвоса Хаммерстарса, часть 1",
+      "context": "вариант названия первой части в HTML title",
+      "notes": "По общему названию цикла в восьми HTML, ж., карьеры · RL-043",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Melvos Hammerstars, Part One",
+      "translation": "Мелвос Хаммерстарс, часть 1",
+      "context": "заглавие первой части цикла в шапке",
+      "notes": "По очереди и шапке, м., Мелвоса Хаммерстарса · RL-043",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "down",
+      "translation": "усадьба",
+      "context": "богатое сельское подворье",
+      "notes": "По описанию владений купца в обеих первых частях, ж., усадьбы, отдельно от направления Down · RL-043, RL-044, RL-045",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 759,
+          "match": "down",
+          "excerpt": "…thieves, now adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or m…"
+        },
+        {
+          "line": 16,
+          "column": 327,
+          "match": "down",
+          "excerpt": "…tches in the cabin floors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated quite a coll…"
+        }
+      ]
+    },
+    {
+      "original": "yards",
+      "translation": "дворы",
+      "context": "площадки при доме",
+      "notes": "По описанию хозяйства, мн., дворов, отдельно от ярдов · RL-043",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 368,
+          "match": "yards",
+          "excerpt": "…scraped away but promptly melts into air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matching gray in hue -- a…"
+        }
+      ]
+    },
+    {
+      "original": "cabins",
+      "translation": "избушки",
+      "context": "пояснение к арнделям",
+      "notes": "По размеру и расположению в лесу, мн., избушек · RL-043, RL-073",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 158,
+          "match": "Cabins",
+          "excerpt": "…steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised…"
+        },
+        {
+          "line": 16,
+          "column": 315,
+          "match": "cabins",
+          "excerpt": "…ecks, and hatches in the cabin floors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated qu…"
+        }
+      ]
+    },
+    {
+      "original": "Trusting in Lore, Part One",
+      "translation": "Можно ли верить преданиям? Часть 1",
+      "context": "заглавие первой из двух статей о Тарнвуде",
+      "notes": "По теме достоверности преданий и выводу второй части, ж., части · RL-051",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "удел",
+      "context": "людское владение на северном Побережье Мечей",
+      "notes": "По неопределённому статусу в кавычках, владение людей в отличие от крепости и трюма, м., удела · RL-052",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 349,
+          "match": "hold",
+          "excerpt": "…ors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated quite a collection of murdered pas…"
+        },
+        {
+          "line": 17,
+          "column": 27,
+          "match": "hold",
+          "excerpt": "<p align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with…"
+        }
+      ]
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052, RL-073, RL-074",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 51,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">Everyone in the Heartlands of the Realms, and anyone who betimes visits a tavern elsewhere in Faerûn, too, has hear…"
+        },
+        {
+          "line": 11,
+          "column": 143,
+          "match": "Realms",
+          "excerpt": "…dictory, but all agree that for years it has been sailing the skies of the Realms, hither and yon, flying low and silent yet never seeming to run into trees…"
+        },
+        {
+          "line": 20,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Lucky",
+      "translation": "Счастливчик",
+      "context": "прозвище Морлила",
+      "notes": "По значению, м., Счастливчика · RL-052",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 133,
+          "match": "Lucky",
+          "excerpt": "…about the Lost Ship, and our next column will explore as much as is known. Lucky Azoun and Filfaeril.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Laughing Lass, Part One",
+      "translation": "«Хохотушка», часть 1",
+      "context": "название первой из двух статей о затонувшем корабле",
+      "notes": "По названию каракки и нумерации Гринвуда, ж., части · RL-053",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "lure",
+      "translation": "приманка",
+      "context": "предполагаемая роль затонувшей каракки",
+      "notes": "По версии о заманивании искателей приключений, ж., приманки · RL-053, RL-054, RL-055, RL-056, RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 58,
+          "match": "lure",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives…"
+        }
+      ]
+    },
+    {
+      "original": "decks",
+      "translation": "палубы",
+      "context": "убежище водяных чудовищ",
+      "notes": "По корабельному значению, мн., палуб · RL-054, RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 239,
+          "match": "decks",
+          "excerpt": "…with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors and in the main deck adjacent to the cabi…"
+        }
+      ]
+    },
+    {
+      "original": "cabins",
+      "translation": "каюты",
+      "context": "помещения затонувшей каракки",
+      "notes": "По морскому употреблению, мн., кают, отдельно от избушек · RL-054, RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 158,
+          "match": "Cabins",
+          "excerpt": "…steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised…"
+        },
+        {
+          "line": 16,
+          "column": 315,
+          "match": "cabins",
+          "excerpt": "…ecks, and hatches in the cabin floors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated qu…"
+        }
+      ]
+    },
+    {
+      "original": "Villainous Lures, Part One",
+      "translation": "Злодейские приманки, часть 1",
+      "context": "название первой статьи о злодеях",
+      "notes": "По образу приманки и номеру части, ж., части · RL-055",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "library",
+      "translation": "библиотека",
+      "context": "сравнение с размерами Вотердипа",
+      "notes": "По Гринвуду, ж., библиотеки · RL-055",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 128,
+          "match": "libraries",
+          "excerpt": "…nleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance storie…"
+        }
+      ]
+    },
+    {
+      "original": "victim",
+      "translation": "жертва",
+      "context": "тот, кого заманивают в ловушку",
+      "notes": "По роли в обмане, ж., жертвы · RL-055, RL-056, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 342,
+          "match": "victim",
+          "excerpt": "…sical change takes 4+1d4 hours; after the form is fully assumed, treat the victim as if it had received the effects of an alternate form effect (see page 30…"
+        },
+        {
+          "line": 17,
+          "column": 668,
+          "match": "victim",
+          "excerpt": "…y feel stiff and numb, taking a -1 penalty to Dexterity. Additionally, the victim's skin turns a light shade of gray, but this condition passes off in 4+1d4…"
+        }
+      ]
+    },
+    {
+      "original": "X",
+      "translation": "X",
+      "context": "условное обозначение в названиях храма и должности жреца",
+      "notes": "Сохранена латинская буква для подстановки, не склоняется · RL-055",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 491,
+          "match": "x",
+          "excerpt": "…page 305 of the <i>Monster Manual</i>, plus its most <a href=\"/default.asp?x=dnd/er/20040125a\">recent errata</a> that lasts for 1d8 days. Beings who sa…"
+        }
+      ]
+    },
+    {
+      "original": "raid",
+      "translation": "облава",
+      "context": "действие властей в Аткатле",
+      "notes": "По цели массовой операции, ж., облавы · RL-055, RL-056",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 781,
+          "match": "raid",
+          "excerpt": "…n the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or months later. There are…"
+        }
+      ]
+    },
+    {
+      "original": "sails",
+      "translation": "паруса",
+      "context": "снаряжение военных кораблей",
+      "notes": "По назначению, мн., парусов · RL-056, RL-066, RL-069, RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 458,
+          "match": "sails",
+          "excerpt": "…eem to be \"normal\" heavy hemp but are a matching gray in hue -- as are its sails, which are largely in tatters. Its rigging is, or appears to once have bee…"
+        },
+        {
+          "line": 15,
+          "column": 631,
+          "match": "sails",
+          "excerpt": "…orld would term that of a \"brigantine:\" two masts, with four square-rigged sails on the foremast, three jibs (triangular sails) between that mast and the b…"
+        },
+        {
+          "line": 15,
+          "column": 677,
+          "match": "sails",
+          "excerpt": "…sts, with four square-rigged sails on the foremast, three jibs (triangular sails) between that mast and the bowsprit, another two jibs between the foremast…"
+        },
+        {
+          "line": 15,
+          "column": 1104,
+          "match": "sails",
+          "excerpt": "…ruinous nature of this rigging seems to have no effect on the way the ship sails.</p>"
+        }
+      ]
+    },
+    {
+      "original": "rope",
+      "translation": "канаты",
+      "context": "снасти, поставляемые флоту",
+      "notes": "По судовому употреблению, мн., канатов, отдельно от верёвки в снаряжении · RL-056, RL-064, RL-069, RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 375,
+          "match": "ropes",
+          "excerpt": "…d away but promptly melts into air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matching gray in hue -- as are i…"
+        },
+        {
+          "line": 15,
+          "column": 889,
+          "match": "ropes",
+          "excerpt": "…mounted by two square-rigged topsails. Streamers of torn sail and detached ropes sway, flutter, and dangle everywhere, without responding to the \"wind\" of…"
+        }
+      ]
+    },
+    {
+      "original": "The City Watch of Waterdeep, Part One",
+      "translation": "Городская стража Вотердипа, часть 1",
+      "context": "название первой статьи о Страже",
+      "notes": "По названию службы и нумерации Гринвуда, ж., части · RL-057",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part One",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 40,
+          "match": "Part One",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "hour",
+      "translation": "час",
+      "context": "неизвестное в Королевствах слово в пояснении автора",
+      "notes": "По интервалу между ударами колоколов, м., часа · RL-057, RL-063, RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 292,
+          "match": "hours",
+          "excerpt": "…bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form is fully assumed, treat the victim as if it had received t…"
+        },
+        {
+          "line": 17,
+          "column": 750,
+          "match": "hours",
+          "excerpt": "…s skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "висок",
+      "context": "место, по которому стражник стучит пальцем",
+      "notes": "По анатомии жеста, м., виска, отдельно от храма · RL-058",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 633,
+          "match": "temple",
+          "excerpt": "…of a god, or a huge sentient monster masquerading as a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in the sk…"
+        }
+      ]
+    },
+    {
+      "original": "bunk",
+      "translation": "койка",
+      "context": "спальное место в казарме",
+      "notes": "По назначению, ж., койки · RL-058, RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 179,
+          "match": "bunk",
+          "excerpt": "…bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches…"
+        }
+      ]
+    },
+    {
+      "original": "masts",
+      "translation": "мачты",
+      "context": "части кораблей, которые меняют в Утмире",
+      "notes": "По контексту ремонта, мн., мачт · RL-069, RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 600,
+          "match": "masts",
+          "excerpt": "…once have been, what our real world would term that of a \"brigantine:\" two masts, with four square-rigged sails on the foremast, three jibs (triangular sai…"
+        }
+      ]
+    },
+    {
+      "original": "lines",
+      "translation": "снасти",
+      "context": "корабельные канаты",
+      "notes": "По пояснению ropes, мн., снастей, отдельно от линии заклинания · RL-069",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 772,
+          "match": "lines",
+          "excerpt": "…adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or months later. T…"
+        }
+      ]
+    },
+    {
+      "original": "blue mists",
+      "translation": "голубая дымка",
+      "context": "сопровождает переход королевской четы через портал",
+      "notes": "По цвету и повтору в RL-073 и RL-074, ж., дымки · RL-070, RL-073, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 24,
+          "match": "blue mists",
+          "excerpt": "<p align=\"left\"><b>The blue mists fell away once more, leaving the king and queen standing together in chill…"
+        }
+      ]
+    },
+    {
+      "original": "Dragon Queen",
+      "translation": "Королева Дракона",
+      "context": "прозвание Филфаэрил, жены короля Кормира",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., Королевы Дракона, отдельно от WN-027 и Тиамат · RL-070, RL-072, RL-075",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 47,
+          "match": "Dragon Queen",
+          "excerpt": "<p align=\"left\"><b>\"Where <i>are</i> we?\" the Dragon Queen demanded, rubbing her shoulder against his in the unspoken signal that she…"
+        }
+      ]
+    },
+    {
+      "original": "Dragon of Cormyr",
+      "translation": "Дракон Кормира",
+      "context": "прозвание мужа Филфаэрил, короля Азуна IV",
+      "notes": "По Cormyr, парному Dragon Queen и RL-071, м., Дракона Кормира · RL-070, RL-075",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 45,
+          "match": "Dragon of Cormyr",
+          "excerpt": "<p align=\"left\"><b>\"A moment, dearest,\" the Dragon of Cormyr replied, striding a few steps across the dark planks underfoot. A drift of…"
+        }
+      ]
+    },
+    {
+      "original": "Fee",
+      "translation": "Фи",
+      "context": "домашнее имя королевы Филфаэрил",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., не склоняется · RL-070, RL-075",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 55,
+          "match": "Fee",
+          "excerpt": "<p align=\"left\"><b>\"'Twould be a surprise if you did, Fee,\" her husband replied, pointing at a sudden gap in the fog, that opened on…"
+        }
+      ]
+    },
+    {
+      "original": "Vangey",
+      "translation": "Ванги",
+      "context": "домашнее прозвище Вангердагаста в семье короля Кормира",
+      "notes": "По подборке Гринвуда, м., не склоняется · RL-071, RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 102,
+          "match": "Vangey",
+          "excerpt": "…n to like this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "hatches",
+      "translation": "люки",
+      "context": "запираемые изнутри выходы с чердака на крышу",
+      "notes": "По проходу для человека, мн., люков, отдельно от дверных лючков в RL-023 · RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 250,
+          "match": "hatches",
+          "excerpt": "…ws, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors and in the main deck adjacent to the cabins lead down…"
+        }
+      ]
+    },
+    {
+      "original": "metal",
+      "translation": "металл",
+      "context": "материал для многократного использования",
+      "notes": "По перечислению материалов, м., металла · RL-073, RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 259,
+          "match": "metal",
+          "excerpt": "…less layer of (unknown, but inert, nonferrous, and seemingly useless) gray metal as soft as soap, that can be scraped away but promptly melts into air, and…"
+        }
+      ]
+    },
+    {
+      "original": "design",
+      "translation": "«проектировать»",
+      "context": "работа плотников на стадии замысла здания",
+      "notes": "По авторским кавычкам, глагол, несов. · RL-073",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 100,
+          "match": "design",
+          "excerpt": "…ound him standing at a low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard ag…"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "«держание»",
+      "context": "право жить на земле правителя пожизненно или на определённых условиях",
+      "notes": "По значению в земельном праве, ср., держания, отдельно от удела · RL-074",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 349,
+          "match": "hold",
+          "excerpt": "…ors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated quite a collection of murdered pas…"
+        },
+        {
+          "line": 17,
+          "column": 27,
+          "match": "hold",
+          "excerpt": "<p align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with…"
+        }
+      ]
+    },
+    {
+      "original": "the Lost Ship",
+      "translation": "«Затерянный корабль»",
+      "context": "прозвище судна в анонсе",
+      "notes": "По встрече с кораблём в RL-075 и словам Азуна в RL-076, м., «Затерянного корабля» · RL-074, RL-075",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Lost Ship",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Lost Ship",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 14,
+          "column": 18,
+          "match": "The Lost Ship",
+          "excerpt": "<p align=\"left\">\"The Lost Ship\" bears no name on its counter or bows beyond a few recent, fanciful, and l…"
+        },
+        {
+          "line": 16,
+          "column": 17,
+          "match": "The Lost Ship",
+          "excerpt": "<p align=\"left\">The Lost Ship has a low-profile, slender hull, with a raised-four-steps foredeck in the…"
+        },
+        {
+          "line": 18,
+          "column": 64,
+          "match": "the Lost Ship",
+          "excerpt": "<p align=\"left\"><i>There's obviously a lot more to learn about the Lost Ship, and our next column will explore as much as is known. Lucky Azoun and Fil…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore: The Lost Ship (Part One)",
+      "translation": "Предания Королевств. «Затерянный корабль», часть 1",
+      "context": "полный заголовок в HTML title",
+      "notes": "По заголовку с рубрикой и анонсу RL-074, мн., Преданий Королевств · RL-075",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Realmslore: The Lost Ship (Part One)",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        }
+      ]
+    },
+    {
+      "original": "The Lost Ship (Part One)",
+      "translation": "«Затерянный корабль», часть 1",
+      "context": "видимое название первой из двух статей о летучем корабле",
+      "notes": "По авторской нумерации и прозвищу в RL-074, ж., части · RL-075",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 13,
+          "match": "The Lost Ship (Part One)",
+          "excerpt": "Realmslore: The Lost Ship (Part One)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "The Lost Ship (Part One)",
+          "excerpt": "<p><b>Realmslore</b> <b>The Lost Ship (Part One)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Vangey's device",
+      "translation": "устройство Ванги",
+      "context": "вещь, при помощи которой королевская чета перемещается по Торилу",
+      "notes": "По Vangey’s little toy в RL-071 и teleportation orb в RL-072, ср., устройства, отдельно от гербовой фигуры · RL-075",
+      "occurrences": [
+        {
+          "line": 5,
+          "column": 102,
+          "match": "Vangey's device",
+          "excerpt": "…n to like this less and less,\" Filfaeril announced firmly. \"Can't you work Vangey's device so as to take us straight back home?\"</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "dearest",
+      "translation": "«дорогая»",
+      "context": "ласковое обращение Азуна к жене",
+      "notes": "По семейному диалогу в RL-070–074, ж., обращение · RL-075",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 31,
+          "match": "dearest",
+          "excerpt": "<p align=\"left\"><b>\"A moment, dearest,\" the Dragon of Cormyr replied, striding a few steps across the dark plank…"
+        }
+      ]
+    },
+    {
+      "original": "planks",
+      "translation": "доски",
+      "context": "настил под ногами Азуна и Филфаэрил",
+      "notes": "По материалу палубы, мн., досок · RL-075",
+      "occurrences": [
+        {
+          "line": 6,
+          "column": 108,
+          "match": "planks",
+          "excerpt": "…arest,\" the Dragon of Cormyr replied, striding a few steps across the dark planks underfoot. A drift of mist swallowed him, and his queen had to run to keep…"
+        }
+      ]
+    },
+    {
+      "original": "ship's rail",
+      "translation": "корабельные перила",
+      "context": "перила у края палубы",
+      "notes": "По описанию ограждения палубы, мн., перил · RL-075",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 110,
+          "match": "ship's rail",
+          "excerpt": "…tanding at a low, stout wooden rail, of strangely fluted, ornate design. A ship's rail. Azoun was peering over the edge, crouching low to guard against overbalan…"
+        }
+      ]
+    },
+    {
+      "original": "wraith-wizards",
+      "translation": "волшебники-привидения",
+      "context": "легендарные обитатели корабля из древнего Незерила",
+      "notes": "По wraith и wizard в глоссарии, мн., волшебников-привидений · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 71,
+          "match": "wraith-wizards",
+          "excerpt": "<p align=\"left\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies o…"
+        }
+      ]
+    },
+    {
+      "original": "ancient Netheril",
+      "translation": "древний Незерил",
+      "context": "родина волшебников-привидений по одной из легенд",
+      "notes": "По подборке Гринвуда и основной таблице, м., древнего Незерила · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 89,
+          "match": "ancient Netheril",
+          "excerpt": "…t\">Some say it's a trap for spellcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies or steal the spells o…"
+        }
+      ]
+    },
+    {
+      "original": "drain the lives",
+      "translation": "высасывать жизнь",
+      "context": "первое из трёх бедствий для магов на корабле",
+      "notes": "По способу нападения привидений, глагольный оборот · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 121,
+          "match": "drain the lives",
+          "excerpt": "…lcasters, a lure whereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies or steal the spells of any mages foolhardy enough to…"
+        }
+      ]
+    },
+    {
+      "original": "possess the bodies",
+      "translation": "вселяться в тела",
+      "context": "второе бедствие для магов",
+      "notes": "По воздействию привидений, глагольный оборот · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 140,
+          "match": "possess the bodies",
+          "excerpt": "…ereby wraith-wizards of ancient Netheril, who haunt it, drain the lives or possess the bodies or steal the spells of any mages foolhardy enough to venture aboard. Other…"
+        }
+      ]
+    },
+    {
+      "original": "steal the spells",
+      "translation": "красть заклинания",
+      "context": "третье бедствие для магов",
+      "notes": "По предмету кражи, глагольный оборот · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 162,
+          "match": "steal the spells",
+          "excerpt": "…f ancient Netheril, who haunt it, drain the lives or possess the bodies or steal the spells of any mages foolhardy enough to venture aboard. Others say it's a haunted…"
+        }
+      ]
+    },
+    {
+      "original": "creche",
+      "translation": "инкубатор",
+      "context": "вымышленное место для выведения драконят",
+      "notes": "По яйцам и голодным детёнышам, м., инкубатора · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 411,
+          "match": "creche",
+          "excerpt": "…that pursues them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and capture adventurers…"
+        }
+      ]
+    },
+    {
+      "original": "dragon eggs",
+      "translation": "драконьи яйца",
+      "context": "предполагаемый груз летучего корабля",
+      "notes": "По подборке Гринвуда и легенде о драконятах, мн., яиц · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 422,
+          "match": "dragon eggs",
+          "excerpt": "…s them through the skies. Still others believe it's a disguised creche for dragon eggs, girded about with spells to snare and capture adventurers to be food for…"
+        }
+      ]
+    },
+    {
+      "original": "hatchlings",
+      "translation": "драконята",
+      "context": "вылупившиеся детёныши драконов",
+      "notes": "По подборке Гринвуда и dragon eggs, мн., драконят · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 515,
+          "match": "hatchlings",
+          "excerpt": "…d about with spells to snare and capture adventurers to be food for hungry hatchlings. Or it may be the abandoned home of a god, or a huge sentient monster masq…"
+        }
+      ]
+    },
+    {
+      "original": "magical temple",
+      "translation": "волшебный храм",
+      "context": "одна из версий происхождения корабля",
+      "notes": "По предположению о ворах и проклятии, м., храма · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 625,
+          "match": "magical temple",
+          "excerpt": "…ned home of a god, or a huge sentient monster masquerading as a ship, or a magical temple stolen from its rightful place by now-cursed thieves, now adrift in the sk…"
+        }
+      ]
+    },
+    {
+      "original": "lines",
+      "translation": "канаты",
+      "context": "длинные тросы, по которым спускаются пираты",
+      "notes": "По способу спуска с летучего корабля, мн., канатов, здесь конкретные снасти · RL-075",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 772,
+          "match": "lines",
+          "excerpt": "…adrift in the skies. Some say pirates dwell aboard, dropping down on long lines to raid and plunder, only to be picked up again tendays or months later. T…"
+        }
+      ]
+    },
+    {
+      "original": "counter",
+      "translation": "кормовой подзор",
+      "context": "свес кормы, на котором может стоять название судна",
+      "notes": "По судовому значению и противопоставлению носу, м., подзора · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 54,
+          "match": "counter",
+          "excerpt": "<p align=\"left\">\"The Lost Ship\" bears no name on its counter or bows beyond a few recent, fanciful, and largely defaced scribblings (\"S…"
+        }
+      ]
+    },
+    {
+      "original": "bows",
+      "translation": "нос корабля",
+      "context": "передняя часть судна",
+      "notes": "По корабельному значению, м., носа, отдельно от оружия · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 65,
+          "match": "bows",
+          "excerpt": "<p align=\"left\">\"The Lost Ship\" bears no name on its counter or bows beyond a few recent, fanciful, and largely defaced scribblings (\"Sky Witch…"
+        },
+        {
+          "line": 16,
+          "column": 105,
+          "match": "bows",
+          "excerpt": "…has a low-profile, slender hull, with a raised-four-steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk…"
+        }
+      ]
+    },
+    {
+      "original": "Sky Witch",
+      "translation": "«Небесная ведьма»",
+      "context": "одно из названий, нацарапанных на корабле",
+      "notes": "По образу летящей ведьмы, ж., «Небесной ведьмы» · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 135,
+          "match": "Sky Witch",
+          "excerpt": "…r or bows beyond a few recent, fanciful, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as d…"
+        }
+      ]
+    },
+    {
+      "original": "Laeroth's Revenge",
+      "translation": "«Месть Лаэрота»",
+      "context": "второе название на корабле",
+      "notes": "По передаче Laeroth в a-brief-history-of-toril, ж., «Мести Лаэрота» · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 148,
+          "match": "Laeroth's Revenge",
+          "excerpt": "…ond a few recent, fanciful, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors…"
+        }
+      ]
+    },
+    {
+      "original": "Laeroth",
+      "translation": "Лаэрот",
+      "context": "имя в одной из надписей",
+      "notes": "По форме в a-brief-history-of-toril, м., Лаэрота, личность не установлена · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 148,
+          "match": "Laeroth",
+          "excerpt": "…ond a few recent, fanciful, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in…"
+        }
+      ]
+    },
+    {
+      "original": "Dire Queen",
+      "translation": "«Грозная королева»",
+      "context": "третье название на корабле",
+      "notes": "По эпитету dire в названии судна, ж., «Грозной королевы» · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 173,
+          "match": "Dire Queen",
+          "excerpt": "…l, and largely defaced scribblings (\"Sky Witch,\" \"Laeroth's Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors on the Sea of Air\"…"
+        }
+      ]
+    },
+    {
+      "original": "Sailors on the Sea of Air",
+      "translation": "«Моряки воздушного моря»",
+      "context": "статья в журнале Dragon № 124",
+      "notes": "По образу моря в названии и небесному кораблю, мн., «Моряков воздушного моря» · RL-075",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 232,
+          "match": "Sailors on the Sea of Air",
+          "excerpt": "…Revenge,\" and \"Dire Queen\" are but three). This skyship (as described in \"Sailors on the Sea of Air\" in issue #124 of <b>Dragon</b> Magazine), is possibly of early Halruaan b…"
+        }
+      ]
+    },
+    {
+      "original": "flying ship",
+      "translation": "летучий корабль",
+      "context": "описание судна по способности летать",
+      "notes": "По движению по воздуху, м., корабля · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 36,
+          "match": "flying ship",
+          "excerpt": "<p align=\"left\">In appearance, the flying ship is ghostly gray, darkening to a deep brown underneath (where the wooden hu…"
+        }
+      ]
+    },
+    {
+      "original": "hull",
+      "translation": "корпус",
+      "context": "основа корабля",
+      "notes": "По описанию формы и материала, м., корпуса · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 120,
+          "match": "hull",
+          "excerpt": "…ip is ghostly gray, darkening to a deep brown underneath (where the wooden hull is exposed), with upperworks largely clad in a smooth, seamless layer of (…"
+        },
+        {
+          "line": 16,
+          "column": 58,
+          "match": "hull",
+          "excerpt": "<p align=\"left\">The Lost Ship has a low-profile, slender hull, with a raised-four-steps foredeck in the bows and a raised-seven-steps po…"
+        }
+      ]
+    },
+    {
+      "original": "upperworks",
+      "translation": "надстройки",
+      "context": "верхняя часть судна под слоем металла",
+      "notes": "По расположению над корпусом, мн., надстроек · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 143,
+          "match": "upperworks",
+          "excerpt": "…kening to a deep brown underneath (where the wooden hull is exposed), with upperworks largely clad in a smooth, seamless layer of (unknown, but inert, nonferrou…"
+        }
+      ]
+    },
+    {
+      "original": "nonferrous",
+      "translation": "цветной",
+      "context": "характеристика неизвестного металла",
+      "notes": "По отсутствию железа, прил., м. · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 219,
+          "match": "nonferrous",
+          "excerpt": "…pperworks largely clad in a smooth, seamless layer of (unknown, but inert, nonferrous, and seemingly useless) gray metal as soft as soap, that can be scraped aw…"
+        }
+      ]
+    },
+    {
+      "original": "yards",
+      "translation": "реи",
+      "context": "элемент оснастки, в оригинале с пояснением ropes",
+      "notes": "По значению в морском деле, мн., реев, отдельно от ярдов и дворов, в источнике реи названы канатами · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 368,
+          "match": "yards",
+          "excerpt": "…scraped away but promptly melts into air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matching gray in hue -- a…"
+        }
+      ]
+    },
+    {
+      "original": "heavy hemp",
+      "translation": "толстая пенька",
+      "context": "материал снастей",
+      "notes": "По корабельным канатам, ж., пеньки · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 402,
+          "match": "heavy hemp",
+          "excerpt": "…nto air, and has no strength at all. Its yards (ropes) seem to be \"normal\" heavy hemp but are a matching gray in hue -- as are its sails, which are largely in t…"
+        }
+      ]
+    },
+    {
+      "original": "rigging",
+      "translation": "оснастка",
+      "context": "совокупность мачт, парусов и снастей судна",
+      "notes": "По описанию парусного вооружения, ж., оснастки, для отдельных снастей также такелаж по подборке Гринвуда · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 499,
+          "match": "rigging",
+          "excerpt": "…atching gray in hue -- as are its sails, which are largely in tatters. Its rigging is, or appears to once have been, what our real world would term that of a…"
+        },
+        {
+          "line": 15,
+          "column": 1052,
+          "match": "rigging",
+          "excerpt": "…'s passage or prevailing breezes around it, and the ruinous nature of this rigging seems to have no effect on the way the ship sails.</p>"
+        }
+      ]
+    },
+    {
+      "original": "brigantine",
+      "translation": "«бригантина»",
+      "context": "тип корабля по парусному вооружению",
+      "notes": "По авторскому сопоставлению с нашим миром, ж., бригантины · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 583,
+          "match": "brigantine",
+          "excerpt": "…s, or appears to once have been, what our real world would term that of a \"brigantine:\" two masts, with four square-rigged sails on the foremast, three jibs (tr…"
+        }
+      ]
+    },
+    {
+      "original": "square-rigged sails",
+      "translation": "прямые паруса",
+      "context": "четыре паруса на фок-мачте",
+      "notes": "По их постановке, мн., парусов · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 617,
+          "match": "square-rigged sails",
+          "excerpt": "…hat our real world would term that of a \"brigantine:\" two masts, with four square-rigged sails on the foremast, three jibs (triangular sails) between that mast and the b…"
+        }
+      ]
+    },
+    {
+      "original": "foremast",
+      "translation": "фок-мачта",
+      "context": "передняя мачта",
+      "notes": "По морской терминологии, ж., фок-мачты · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 644,
+          "match": "foremast",
+          "excerpt": "…rm that of a \"brigantine:\" two masts, with four square-rigged sails on the foremast, three jibs (triangular sails) between that mast and the bowsprit, another…"
+        },
+        {
+          "line": 15,
+          "column": 749,
+          "match": "foremast",
+          "excerpt": "…ar sails) between that mast and the bowsprit, another two jibs between the foremast and the mizzenmast, and on that mizzen, a large gaff surmounted by two squ…"
+        }
+      ]
+    },
+    {
+      "original": "jibs",
+      "translation": "кливера",
+      "context": "треугольные паруса спереди и между мачтами",
+      "notes": "По буквальному названию в обеих позициях оригинала, мн., кливеров · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 660,
+          "match": "jibs",
+          "excerpt": "…igantine:\" two masts, with four square-rigged sails on the foremast, three jibs (triangular sails) between that mast and the bowsprit, another two jibs be…"
+        },
+        {
+          "line": 15,
+          "column": 732,
+          "match": "jibs",
+          "excerpt": "…ee jibs (triangular sails) between that mast and the bowsprit, another two jibs between the foremast and the mizzenmast, and on that mizzen, a large gaff…"
+        }
+      ]
+    },
+    {
+      "original": "bowsprit",
+      "translation": "бушприт",
+      "context": "выступающий вперёд брус в носу корабля",
+      "notes": "По расположению, м., бушприта · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 710,
+          "match": "bowsprit",
+          "excerpt": "…s on the foremast, three jibs (triangular sails) between that mast and the bowsprit, another two jibs between the foremast and the mizzenmast, and on that miz…"
+        }
+      ]
+    },
+    {
+      "original": "mizzenmast",
+      "translation": "бизань-мачта",
+      "context": "вторая мачта корабля по описанию автора",
+      "notes": "По прямому значению вопреки обычному устройству бригантины, ж., бизань-мачты · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 766,
+          "match": "mizzenmast",
+          "excerpt": "…that mast and the bowsprit, another two jibs between the foremast and the mizzenmast, and on that mizzen, a large gaff surmounted by two square-rigged topsails…"
+        }
+      ]
+    },
+    {
+      "original": "mizzen",
+      "translation": "бизань",
+      "context": "сокращённое обозначение бизань-мачты",
+      "notes": "По повтору в том же предложении, ж., бизани · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 790,
+          "match": "mizzen",
+          "excerpt": "…rit, another two jibs between the foremast and the mizzenmast, and on that mizzen, a large gaff surmounted by two square-rigged topsails. Streamers of torn…"
+        }
+      ]
+    },
+    {
+      "original": "gaff",
+      "translation": "гафель",
+      "context": "наклонный рангоутный брус на второй мачте",
+      "notes": "По прямому морскому значению, м., гафеля · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 806,
+          "match": "gaff",
+          "excerpt": "…jibs between the foremast and the mizzenmast, and on that mizzen, a large gaff surmounted by two square-rigged topsails. Streamers of torn sail and detac…"
+        }
+      ]
+    },
+    {
+      "original": "square-rigged topsails",
+      "translation": "прямые марсели",
+      "context": "два верхних паруса на бизани",
+      "notes": "По морскому значению, мн., марселей · RL-075",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 829,
+          "match": "square-rigged topsails",
+          "excerpt": "…ast and the mizzenmast, and on that mizzen, a large gaff surmounted by two square-rigged topsails. Streamers of torn sail and detached ropes sway, flutter, and dangle every…"
+        }
+      ]
+    },
+    {
+      "original": "foredeck",
+      "translation": "бак",
+      "context": "приподнятая носовая палуба",
+      "notes": "По положению и подъёму на четыре ступени, м., бака · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 89,
+          "match": "foredeck",
+          "excerpt": "…t\">The Lost Ship has a low-profile, slender hull, with a raised-four-steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with wi…"
+        }
+      ]
+    },
+    {
+      "original": "poop",
+      "translation": "ют",
+      "context": "приподнятая кормовая палуба",
+      "notes": "По авторскому пояснению small aft и подъёму на семь ступеней, м., юта · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 135,
+          "match": "poop",
+          "excerpt": "…ll, with a raised-four-steps foredeck in the bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs…"
+        }
+      ]
+    },
+    {
+      "original": "bunk beds",
+      "translation": "двухъярусные койки",
+      "context": "спальные места в каютах",
+      "notes": "По bunk и судовому контексту, мн., коек · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 179,
+          "match": "bunk beds",
+          "excerpt": "…bows and a raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in th…"
+        }
+      ]
+    },
+    {
+      "original": "chart tables",
+      "translation": "штурманские столы",
+      "context": "столы для карт в каютах",
+      "notes": "По корабельному назначению, мн., столов · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 190,
+          "match": "chart tables",
+          "excerpt": "…raised-seven-steps poop (small aft) deck. Cabins with windows, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors…"
+        }
+      ]
+    },
+    {
+      "original": "hatches",
+      "translation": "люки",
+      "context": "проёмы для спуска с палубы или из кают в трюм",
+      "notes": "По расположению на судне, мн., люков, в отличие от выхода на крышу · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 250,
+          "match": "hatches",
+          "excerpt": "…ws, bunk beds, chart tables, and chairs are beneath both raised decks, and hatches in the cabin floors and in the main deck adjacent to the cabins lead down…"
+        }
+      ]
+    },
+    {
+      "original": "main deck",
+      "translation": "главная палуба",
+      "context": "место расположения люков у кают",
+      "notes": "По положению на корабле, ж., палубы · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 289,
+          "match": "main deck",
+          "excerpt": "…are beneath both raised decks, and hatches in the cabin floors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centu…"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "трюм",
+      "context": "нижнее помещение корабля",
+      "notes": "По подборке Гринвуда и holds в RL-054, м., трюма, отдельно от удела и держания · RL-075",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 349,
+          "match": "hold",
+          "excerpt": "…ors and in the main deck adjacent to the cabins lead down into a long, low hold that over the centuries has accumulated quite a collection of murdered pas…"
+        },
+        {
+          "line": 17,
+          "column": 27,
+          "match": "hold",
+          "excerpt": "<p align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with…"
+        }
+      ]
+    },
+    {
+      "original": "bilge",
+      "translation": "льяло",
+      "context": "углубление под трюмом, в котором собирается вода",
+      "notes": "По расположению и переходу в RL-076, ср., льяла · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 37,
+          "match": "bilge",
+          "excerpt": "<p align=\"left\">Under the hold is a bilge full of black, ill-smelling ancient water that is tainted with a many-time…"
+        }
+      ]
+    },
+    {
+      "original": "magical curse",
+      "translation": "магическое проклятие",
+      "context": "проклятие воды на дне корабля",
+      "notes": "По подборке Гринвуда и многократному наложению, ср., проклятия · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 124,
+          "match": "magical curse",
+          "excerpt": "…f black, ill-smelling ancient water that is tainted with a many-times-cast magical curse. Anyone foolish enough to drink more than a few drops (enough to fill a po…"
+        }
+      ]
+    },
+    {
+      "original": "potion bottle",
+      "translation": "склянка для зелья",
+      "context": "мера проклятой воды",
+      "notes": "По вместимости сосуда для зелья, ж., склянки · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 210,
+          "match": "potion bottle",
+          "excerpt": "…se. Anyone foolish enough to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours;…"
+        }
+      ]
+    },
+    {
+      "original": "flask",
+      "translation": "фляга",
+      "context": "вторая мера количества воды",
+      "notes": "По подборке Гринвуда, ж., фляги · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 227,
+          "match": "flask",
+          "excerpt": "…h enough to drink more than a few drops (enough to fill a potion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after th…"
+        }
+      ]
+    },
+    {
+      "original": "4+1d4",
+      "translation": "4 + 1к4",
+      "context": "часы превращения или длительность последствий нескольких капель",
+      "notes": "По 1d4 и арифметике оригинала, выражение · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 286,
+          "match": "4+1d4",
+          "excerpt": "…otion bottle or flask) turns into a gray render. The physical change takes 4+1d4 hours; after the form is fully assumed, treat the victim as if it had rece…"
+        },
+        {
+          "line": 17,
+          "column": 744,
+          "match": "4+1d4",
+          "excerpt": "…ictim's skin turns a light shade of gray, but this condition passes off in 4+1d4 hours.</p>"
+        }
+      ]
+    },
+    {
+      "original": "recent errata",
+      "translation": "последние исправления",
+      "context": "ссылка на поправки к Бестиарию",
+      "notes": "По x=dnd/er/20040125a и ссылке в delta-spells-through-ages-polymorph, мн., исправлений · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 511,
+          "match": "recent errata",
+          "excerpt": "…onster Manual</i>, plus its most <a href=\"/default.asp?x=dnd/er/20040125a\">recent errata</a> that lasts for 1d8 days. Beings who sample mere drops immediately feel…"
+        }
+      ]
+    },
+    {
+      "original": "1d8",
+      "translation": "1к8",
+      "context": "число дней действия смены облика",
+      "notes": "По обозначению костей в проекте, восьмигранная кость · RL-075",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 544,
+          "match": "1d8",
+          "excerpt": "…<a href=\"/default.asp?x=dnd/er/20040125a\">recent errata</a> that lasts for 1d8 days. Beings who sample mere drops immediately feel stiff and numb, taking…"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "id": "RL-074",
+  "slug": "realmslore-borders-and-land-law",
+  "hashes": {
+    "draft": "6fe993d38e4a172e9720831359255f9d56ae0bbf7290d320cee888d31628b0b5",
+    "snapshot": "06c19e3e31a04c123d25c875a18aaf4b77f4ac8575dd8d842d21bebfcc7156d7",
+    "glossary": "c48e34a482df859315dc52f6114f59547cf1f134d2c3459bfd6465254386771c"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realmslore: Borders and Land-Law",
+      "proposed": "Предания Королевств. Границы и земельное право",
+      "current": [
+        "Предания Королевств. Границы и земельное право"
+      ]
+    },
+    {
+      "name": "Borders and Land-Law",
+      "proposed": "Границы и земельное право",
+      "current": [
+        "Границы и земельное право"
+      ]
+    },
+    {
+      "name": "land-law",
+      "proposed": "земельное право",
+      "current": [
+        "земельное право"
+      ]
+    },
+    {
+      "name": "Lord husband mine",
+      "proposed": "«Государь мой и супруг»",
+      "current": [
+        "«Государь мой и супруг»"
+      ]
+    },
+    {
+      "name": "Az",
+      "proposed": "Аз",
+      "current": [
+        "Аз"
+      ]
+    },
+    {
+      "name": "King Azoun of Cormyr",
+      "proposed": "король Кормира Азун",
+      "current": [
+        "король Кормира Азун"
+      ]
+    },
+    {
+      "name": "Purple Dragon helm",
+      "proposed": "шлем Пурпурного Дракона",
+      "current": [
+        "шлем Пурпурного Дракона"
+      ]
+    },
+    {
+      "name": "helm",
+      "proposed": "шлем",
+      "current": [
+        "Хельм",
+        "Шлем",
+        "шлем"
+      ]
+    },
+    {
+      "name": "Tun border marker",
+      "proposed": "пограничный знак Тана",
+      "current": [
+        "пограничный знак Тана"
+      ]
+    },
+    {
+      "name": "Tun",
+      "proposed": "Тан",
+      "current": [
+        "Тан"
+      ]
+    },
+    {
+      "name": "border marker",
+      "proposed": "пограничный знак",
+      "current": [
+        "пограничный знак"
+      ]
+    },
+    {
+      "name": "savage wilderlands",
+      "proposed": "«дикие дебри»",
+      "current": [
+        "«дикие дебри»"
+      ]
+    },
+    {
+      "name": "written code",
+      "proposed": "писаный свод законов",
+      "current": [
+        "писаный свод законов"
+      ]
+    },
+    {
+      "name": "unwritten rules",
+      "proposed": "неписаные правила",
+      "current": [
+        "неписаные правила"
+      ]
+    },
+    {
+      "name": "NPC rulers",
+      "proposed": "правители из числа неигровых персонажей",
+      "current": [
+        "правители из числа неигровых персонажей"
+      ]
+    },
+    {
+      "name": "just plain inhabitants",
+      "proposed": "«самые обычные жители»",
+      "current": [
+        "«самые обычные жители»"
+      ]
+    },
+    {
+      "name": "PC adventurers",
+      "proposed": "искатели приключений — персонажи игроков",
+      "current": [
+        "искатели приключений — персонажи игроков"
+      ]
+    },
+    {
+      "name": "Arunsun",
+      "proposed": "Арунсун",
+      "current": [
+        "Арунсун"
+      ]
+    },
+    {
+      "name": "Hearken, and gain wisdom. Perhaps.",
+      "proposed": "«Внемлите и наберитесь мудрости. Быть может».",
+      "current": [
+        "«Внемлите и наберитесь мудрости. Быть может»."
+      ]
+    },
+    {
+      "name": "formal land-law",
+      "proposed": "писаное земельное право",
+      "current": [
+        "официально установленное земельное право"
+      ]
+    },
+    {
+      "name": "might makes right",
+      "proposed": "«кто силён, тот и прав»",
+      "current": [
+        "«кто силён, тот и прав»"
+      ]
+    },
+    {
+      "name": "what the local lord or dominant power says, goes",
+      "proposed": "«как скажет местный лорд или тот, в чьих руках власть, так и будет»",
+      "current": [
+        "«как скажет местный лорд или тот, в чьих руках власть, так и будет»"
+      ]
+    },
+    {
+      "name": "my sword is the law",
+      "proposed": "«мой меч — закон»",
+      "current": [
+        "«мой меч — закон»"
+      ]
+    },
+    {
+      "name": "the way things are done",
+      "proposed": "«так у нас заведено»",
+      "current": [
+        "«так у нас заведено»"
+      ]
+    },
+    {
+      "name": "rules of the road",
+      "proposed": "«дорожные правила»",
+      "current": [
+        "«дорожные правила»"
+      ]
+    },
+    {
+      "name": "things all can count on",
+      "proposed": "«то, на что каждый может рассчитывать»",
+      "current": [
+        "«то, на что каждый может рассчитывать»"
+      ]
+    },
+    {
+      "name": "Lord of Murder",
+      "proposed": "Владыка Убийства",
+      "current": [
+        "Владыка Убийства"
+      ]
+    },
+    {
+      "name": "innkeeper",
+      "proposed": "хозяин постоялого двора",
+      "current": [
+        "хозяин постоялого двора"
+      ]
+    },
+    {
+      "name": "stable",
+      "proposed": "конюшня",
+      "current": [
+        "конюшня"
+      ]
+    },
+    {
+      "name": "paddock-space",
+      "proposed": "место в загоне",
+      "current": [
+        "место в загоне"
+      ]
+    },
+    {
+      "name": "room-and-board",
+      "proposed": "жильё и стол",
+      "current": [
+        "жильё и стол"
+      ]
+    },
+    {
+      "name": "written deeds",
+      "proposed": "письменные купчие",
+      "current": [
+        "письменные купчие"
+      ]
+    },
+    {
+      "name": "master map",
+      "proposed": "сводная карта",
+      "current": [
+        "сводная карта"
+      ]
+    },
+    {
+      "name": "land ownership",
+      "proposed": "право собственности на землю",
+      "current": [
+        "право собственности на землю"
+      ]
+    },
+    {
+      "name": "street law",
+      "proposed": "«закон улицы»",
+      "current": [
+        "«закон улицы»"
+      ]
+    },
+    {
+      "name": "squatting",
+      "proposed": "самозахват",
+      "current": [
+        "самозахват"
+      ]
+    },
+    {
+      "name": "solemn agreements",
+      "proposed": "торжественные соглашения",
+      "current": [
+        "торжественные соглашения"
+      ]
+    },
+    {
+      "name": "treaties",
+      "proposed": "договоры",
+      "current": [
+        "договоры"
+      ]
+    },
+    {
+      "name": "border patrols",
+      "proposed": "пограничные дозоры",
+      "current": [
+        "пограничные дозоры"
+      ]
+    },
+    {
+      "name": "garrisons",
+      "proposed": "гарнизоны",
+      "current": [
+        "гарнизоны"
+      ]
+    },
+    {
+      "name": "an undefended border is, over time, a lost border",
+      "proposed": "«граница, которую не защищают, со временем перестаёт быть границей»",
+      "current": [
+        "«граница, которую не защищают, со временем перестаёт быть границей»"
+      ]
+    },
+    {
+      "name": "tenants",
+      "proposed": "держатели земли",
+      "current": [
+        "арендаторы",
+        "держатели земли"
+      ]
+    },
+    {
+      "name": "renters",
+      "proposed": "арендаторы",
+      "current": [
+        "арендаторы"
+      ]
+    },
+    {
+      "name": "hold",
+      "proposed": "«держание»",
+      "current": [
+        "удел",
+        "«держание»"
+      ]
+    },
+    {
+      "name": "Adventurers beware.",
+      "proposed": "«Искатели приключений, будьте начеку!»",
+      "current": [
+        "«Искатели приключений, будьте начеку!»"
+      ]
+    },
+    {
+      "name": "the Lost Ship",
+      "proposed": "«Затерянный корабль»",
+      "current": [
+        "«Затерянный корабль»"
+      ]
+    }
+  ]
+}

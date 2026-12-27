@@ -1,0 +1,414 @@
+{
+  "id": "RL-071",
+  "slug": "realmslore-rural-realms-architecture-part-2",
+  "hashes": {
+    "draft": "74cab6171823a70b1bb5b09f7dfde6397117e6f3dfeb00f1d72ea59daf2d7409",
+    "snapshot": "71f15880c44d06a1ee9ef1f9bc3d33d9d3a7118054a4087c2ed4fab091c49dcd",
+    "glossary": "0102f711def947bf5b33bdd72353d28501dce3ca8994f326cd4332e9467fc356"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Rural Realms Architecture (Part Two)",
+      "proposed": "Сельская архитектура Королевств, часть 2",
+      "current": [
+        "Сельская архитектура Королевств, часть 2"
+      ]
+    },
+    {
+      "name": "Vangey",
+      "proposed": "Ванги",
+      "current": [
+        "Ванги"
+      ]
+    },
+    {
+      "name": "Vangey's little toy",
+      "proposed": "игрушка Ванги",
+      "current": [
+        "игрушка Ванги"
+      ]
+    },
+    {
+      "name": "snow-blades",
+      "proposed": "снегорезы",
+      "current": [
+        "снегорезы"
+      ]
+    },
+    {
+      "name": "slates",
+      "proposed": "сланцевые плитки",
+      "current": [
+        "сланцевые плитки"
+      ]
+    },
+    {
+      "name": "roof-face",
+      "proposed": "скат крыши",
+      "current": [
+        "скат крыши"
+      ]
+    },
+    {
+      "name": "Dragon of my heart",
+      "proposed": "«Дракон сердца моего»",
+      "current": [
+        "«Дракон сердца моего»"
+      ]
+    },
+    {
+      "name": "her lord",
+      "proposed": "её государь",
+      "current": [
+        "её государь"
+      ]
+    },
+    {
+      "name": "hatches",
+      "proposed": "люки",
+      "current": [
+        "лючки",
+        "люки"
+      ]
+    },
+    {
+      "name": "crossbars",
+      "proposed": "засовы",
+      "current": [
+        "засовы"
+      ]
+    },
+    {
+      "name": "sockets",
+      "proposed": "гнёзда",
+      "current": [
+        "гнёзда"
+      ]
+    },
+    {
+      "name": "turn-wheels",
+      "proposed": "маховики",
+      "current": [
+        "маховики"
+      ]
+    },
+    {
+      "name": "screws",
+      "proposed": "винты",
+      "current": [
+        "винты"
+      ]
+    },
+    {
+      "name": "crossbraces",
+      "proposed": "поперечные распорки",
+      "current": [
+        "поперечные распорки"
+      ]
+    },
+    {
+      "name": "attics",
+      "proposed": "чердаки",
+      "current": [
+        "чердаки"
+      ]
+    },
+    {
+      "name": "chimney",
+      "proposed": "дымовая труба",
+      "current": [
+        "дымовая труба"
+      ]
+    },
+    {
+      "name": "rooftop chimney niches",
+      "proposed": "ниши в дымовых трубах на крыше",
+      "current": [
+        "ниши в дымовых трубах на крыше"
+      ]
+    },
+    {
+      "name": "floorboards",
+      "proposed": "половицы",
+      "current": [
+        "половицы"
+      ]
+    },
+    {
+      "name": "pasture",
+      "proposed": "пастбище",
+      "current": [
+        "пастбище"
+      ]
+    },
+    {
+      "name": "fenceline",
+      "proposed": "линия изгороди",
+      "current": [
+        "линия изгороди"
+      ]
+    },
+    {
+      "name": "roof-beams",
+      "proposed": "кровельные балки",
+      "current": [
+        "кровельные балки"
+      ]
+    },
+    {
+      "name": "braces",
+      "proposed": "подкосы",
+      "current": [
+        "подкосы"
+      ]
+    },
+    {
+      "name": "doubled construction",
+      "proposed": "сдвоенные опоры",
+      "current": [
+        "сдвоенные опоры"
+      ]
+    },
+    {
+      "name": "posts",
+      "proposed": "стойки",
+      "current": [
+        "стойки"
+      ]
+    },
+    {
+      "name": "false front",
+      "proposed": "«фальшивая передняя стенка»",
+      "current": [
+        "«фальшивая передняя стенка»"
+      ]
+    },
+    {
+      "name": "wooden trusses",
+      "proposed": "деревянные стропильные фермы",
+      "current": [
+        "деревянные стропильные фермы"
+      ]
+    },
+    {
+      "name": "internal braces",
+      "proposed": "внутренние раскосы",
+      "current": [
+        "внутренние раскосы"
+      ]
+    },
+    {
+      "name": "log sidewalls",
+      "proposed": "боковые стены сруба",
+      "current": [
+        "боковые стены сруба"
+      ]
+    },
+    {
+      "name": "treetrunk posts",
+      "proposed": "стойки из древесных стволов",
+      "current": [
+        "стойки из древесных стволов"
+      ]
+    },
+    {
+      "name": "truss-beam",
+      "proposed": "балка фермы",
+      "current": [
+        "балка фермы"
+      ]
+    },
+    {
+      "name": "moss",
+      "proposed": "мох",
+      "current": [
+        "мох"
+      ]
+    },
+    {
+      "name": "half-round",
+      "proposed": "«полубрёвна»",
+      "current": [
+        "«полубрёвна»"
+      ]
+    },
+    {
+      "name": "wood shingles",
+      "proposed": "пиленый гонт",
+      "current": [
+        "пиленый гонт"
+      ]
+    },
+    {
+      "name": "shakes",
+      "proposed": "колотый гонт",
+      "current": [
+        "колотый гонт"
+      ]
+    },
+    {
+      "name": "threshold-stones",
+      "proposed": "каменные пороги",
+      "current": [
+        "каменные пороги"
+      ]
+    },
+    {
+      "name": "cutting-tables",
+      "proposed": "разделочные столы",
+      "current": [
+        "разделочные столы"
+      ]
+    },
+    {
+      "name": "fiery missiles",
+      "proposed": "зажигательные снаряды",
+      "current": [
+        "зажигательные снаряды"
+      ]
+    },
+    {
+      "name": "slate quarries",
+      "proposed": "сланцевые каменоломни",
+      "current": [
+        "сланцевые каменоломни"
+      ]
+    },
+    {
+      "name": "wooden pegs",
+      "proposed": "деревянные колышки",
+      "current": [
+        "деревянные колышки"
+      ]
+    },
+    {
+      "name": "battle-mages",
+      "proposed": "боевые маги",
+      "current": [
+        "боевые маги"
+      ]
+    },
+    {
+      "name": "explosive spells",
+      "proposed": "взрывные заклинания",
+      "current": [
+        "взрывные заклинания"
+      ]
+    },
+    {
+      "name": "shards of tile",
+      "proposed": "осколки черепицы",
+      "current": [
+        "осколки черепицы"
+      ]
+    },
+    {
+      "name": "Thatch roofs",
+      "proposed": "камышовые крыши",
+      "current": [
+        "камышовые крыши"
+      ]
+    },
+    {
+      "name": "reeds",
+      "proposed": "камыш",
+      "current": [
+        "камыш"
+      ]
+    },
+    {
+      "name": "thatchers",
+      "proposed": "кровельщики",
+      "current": [
+        "кровельщики"
+      ]
+    },
+    {
+      "name": "mud slather",
+      "proposed": "глиняная обмазка",
+      "current": [
+        "глиняная обмазка"
+      ]
+    },
+    {
+      "name": "sod roofs",
+      "proposed": "дерновые крыши",
+      "current": [
+        "дерновые крыши"
+      ]
+    },
+    {
+      "name": "cross-beams",
+      "proposed": "поперечные балки",
+      "current": [
+        "поперечные балки"
+      ]
+    },
+    {
+      "name": "subfloors",
+      "proposed": "подполья",
+      "current": [
+        "подполья"
+      ]
+    },
+    {
+      "name": "aloft",
+      "proposed": "«наверху»",
+      "current": [
+        "«наверху»"
+      ]
+    },
+    {
+      "name": "upstairs",
+      "proposed": "«на втором этаже»",
+      "current": [
+        "«на втором этаже»"
+      ]
+    },
+    {
+      "name": "travel chests",
+      "proposed": "дорожные сундуки",
+      "current": [
+        "дорожные сундуки"
+      ]
+    },
+    {
+      "name": "stable lofts",
+      "proposed": "чердаки конюшен",
+      "current": [
+        "чердаки конюшен"
+      ]
+    },
+    {
+      "name": "within the trusses",
+      "proposed": "«между фермами»",
+      "current": [
+        "«между фермами»"
+      ]
+    },
+    {
+      "name": "drainpipes",
+      "proposed": "водосточные трубы",
+      "current": [
+        "водосточные трубы"
+      ]
+    },
+    {
+      "name": "farm fences",
+      "proposed": "изгороди на фермах",
+      "current": [
+        "изгороди на фермах"
+      ]
+    },
+    {
+      "name": "fences",
+      "proposed": "изгороди",
+      "current": [
+        "изгороди"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4062 @@
+{
+  "canonicalUrl": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rl/20060208a",
+  "title": "Rural Realms Architecture (Part Three)",
+  "terms": [
+    {
+      "original": "Waterdeep",
+      "translation": "Вотердип",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 250,
+          "match": "Waterdeep",
+          "excerpt": "…g enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cisterns can be seen; the long froz…"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast",
+      "translation": "Побережье Мечей",
+      "context": "",
+      "notes": "",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 33,
+          "match": "Sword Coast",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may hav…"
+        }
+      ]
+    },
+    {
+      "original": "Moonsea",
+      "translation": "Лунное море",
+      "context": "Забытые Королевства, озеро и прилегающий регион",
+      "notes": "Forging the Realms · PG-004, PG-010, PG-018, PG-019, PG-022, PG-023, PG-030, RT-002, RT-003, RL-016, RL-028, RL-029, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 21,
+          "match": "Moonsea",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, tho…"
+        }
+      ]
+    },
+    {
+      "original": "Faerûn, Faerun",
+      "translation": "Фаэрун",
+      "context": "Забытые Королевства, материк",
+      "notes": "Forging the Realms · RU-001, RU-006, RU-014, RU-015, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-028, PG-029, PG-030, RT-001, RT-002, RT-003, RT-004, RT-008, RT-011, RT-012, RT-013, RT-014, RT-015, RT-018, RT-020, BK-001, BK-002, BK-003, BK-006, BK-007, BK-008, BK-009, BK-010, BK-012, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-024, BK-026, BK-027, BK-031, RL-003, RL-011, RL-015, RL-016, RL-017, RL-025, RL-026, RL-030, RL-032, RL-033, RL-036, RL-040, RL-052, RL-054, RL-064, RL-068, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 215,
+          "match": "Faerûn",
+          "excerpt": "…out climbing (and, in jungles, slithering) vermin and birds. Most roofs in Faerûn leak, some of them copiously and in many places, so either shedding or gat…"
+        },
+        {
+          "line": 13,
+          "column": 78,
+          "match": "Faerûn",
+          "excerpt": "…align=\"left\">Where hard freezes are rare or unknown, in the warm South of Faerûn, drainpipes tend to be sections of cylindrical tile made with a flaring fl…"
+        },
+        {
+          "line": 14,
+          "column": 39,
+          "match": "Faerûn",
+          "excerpt": "<p align=\"left\">In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, made waterproof with…"
+        }
+      ]
+    },
+    {
+      "original": "Forgotten Realms",
+      "translation": "Забытые Королевства",
+      "context": "сеттинг",
+      "notes": "Гринвуд, мн. ч. · RU-001, RU-003, RU-010, RU-012, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-012, RT-013, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 27,
+          "column": 69,
+          "match": "Forgotten Realms",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "teleportation",
+      "translation": "телепортация",
+      "context": "подшкола вызова",
+      "notes": "По правилам, ж. · RU-001, PG-001, PG-021",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 215,
+          "match": "teleportation",
+          "excerpt": "…to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Climb",
+      "translation": "Лазание",
+      "context": "навык D&D 3.5",
+      "notes": "По проверке на потолке, ср. · RU-001, RU-010, RU-012, RU-014, RU-018, RU-021, RU-022, RU-023, RU-026, RU-027, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-011, PG-014, PG-015, PG-017, PG-019, PG-020, PG-025, PG-026, PG-029, PG-030, RT-021, RL-006",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 151,
+          "match": "climb",
+          "excerpt": "…astles and palaces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Cormyr",
+      "translation": "Кормир",
+      "context": "королевство",
+      "notes": "Гринвуд, м., род. Кормира · RU-002, PG-002, PG-003, PG-006, PG-007, PG-022, PG-027, RT-002, RT-004, RT-005, RT-010, BK-013, RL-001, RL-005, RL-025, RL-027, RL-028, RL-029, RL-053, RL-056, RL-059, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 270,
+          "match": "Cormyr",
+          "excerpt": "…Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Common",
+      "translation": "Общий",
+      "context": "язык",
+      "notes": "Гринвуд, м. · RU-002, RU-004, RU-005, RU-010, RU-012, RU-016, RU-018, RU-021, RU-024, RU-028, PG-001, PG-002, PG-003, PG-011, PG-013, PG-014, PG-024, PG-026, PG-027, RT-018, RL-006, RL-011, RL-015, RL-031",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 361,
+          "match": "common",
+          "excerpt": "…s, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world terms, these are often known as \"split-rail\" fences)…"
+        }
+      ]
+    },
+    {
+      "original": "light",
+      "translation": "свет",
+      "context": "заклинание",
+      "notes": "По терминологии D&D, м. · RU-003, RU-008, RU-017, RU-028, PG-002, PG-005, PG-009, PG-010, PG-011, PG-015, PG-017, PG-019, PG-020, PG-022, PG-023, PG-024, PG-025, PG-027, PG-029, RT-017, RT-018, BK-021, RL-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 676,
+          "match": "light",
+          "excerpt": "…not very susceptible to the \"chimney fires\" (where accumulated soot takes light and burns very hot) that often consume wooden dwellings in the Northlands.…"
+        }
+      ]
+    },
+    {
+      "original": "V, S",
+      "translation": "В, С",
+      "context": "компоненты заклинания",
+      "notes": "Гринвуд, вербальный и соматический · RU-003, PG-029",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 42,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from the worst of the wind…"
+        },
+        {
+          "line": 13,
+          "column": 328,
+          "match": "s",
+          "excerpt": "…eet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal such joints annually.</p>"
+        },
+        {
+          "line": 16,
+          "column": 283,
+          "match": "s",
+          "excerpt": "…ble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes, either of iron or most often of various co…"
+        },
+        {
+          "line": 18,
+          "column": 436,
+          "match": "s",
+          "excerpt": "…temperatures. So the chimney is raised, a fire is built in its hearth that's carefully tended to slowly rise to very high temperatures, and then just a…"
+        },
+        {
+          "line": 24,
+          "column": 209,
+          "match": "s",
+          "excerpt": "…s are to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky f…"
+        }
+      ]
+    },
+    {
+      "original": "Huge",
+      "translation": "Огромный",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-028, PG-002, PG-005, PG-008, PG-010, PG-011, PG-012, PG-014, PG-030",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 383,
+          "match": "huge",
+          "excerpt": "…can be seen; the long frozen months, and the problems they bring of having huge, heavy blocks of ice up on roofs, prevent cisterns being popular farther n…"
+        }
+      ]
+    },
+    {
+      "original": "Large",
+      "translation": "Большой",
+      "context": "категория размера",
+      "notes": "По правилам размеров, согласуется с существом · RU-004, RU-007, RU-009, RU-011, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-012, PG-014, PG-020, PG-022, PG-029, BK-026",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 545,
+          "match": "large",
+          "excerpt": "…t, elaborate stone structures are almost unknown outside cities, except in large, long-established temples and abbeys (or in buildings erected very near qu…"
+        },
+        {
+          "line": 14,
+          "column": 74,
+          "match": "large",
+          "excerpt": "<p align=\"left\">In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, made waterproof with pitch or cement. The large size o…"
+        },
+        {
+          "line": 14,
+          "column": 142,
+          "match": "large",
+          "excerpt": "…e very large stone-lined shafts, made waterproof with pitch or cement. The large size of the shafts prevents ice from blocking them entirely or at least gi…"
+        },
+        {
+          "line": 19,
+          "column": 109,
+          "match": "large",
+          "excerpt": "…\"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        }
+      ]
+    },
+    {
+      "original": "adventurer",
+      "translation": "искатель приключений",
+      "context": "участник похода в подземелье",
+      "notes": "Гринвуд, м., мн. искатели приключений · RU-001, RU-002, RU-003, RU-004, RU-005, RU-006, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-021, PG-022, PG-023, PG-024, PG-027, PG-028, PG-029, PG-030, RT-001, RT-003, RT-004, RT-006, RT-007, RT-009, RT-010, RT-012, RT-013, RT-014, RT-015, RT-017, RT-018, RT-020, RT-021, BK-001, BK-002, BK-005, BK-006, BK-007, BK-009, BK-010, BK-011, BK-012, BK-013, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-013, RL-018, RL-025, RL-053, RL-054, RL-056, RL-061, RL-064, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 34,
+          "match": "adventurers",
+          "excerpt": "<p align=\"left\">Tavern-tales and adventurers' lurid yarns to the contrary, very few external drainpipes are strong enou…"
+        }
+      ]
+    },
+    {
+      "original": "human",
+      "translation": "человек",
+      "context": "народ",
+      "notes": "По серии, м., мн. люди · RU-001, RU-005, RU-008, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-020, RU-023, RU-024, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-004, RT-005, RT-006, RT-007, RT-008, RT-009, RT-010, RT-011, RT-013, RT-014, RT-015, RT-017, RT-018, RT-019, RT-020, RT-021, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-020, BK-021, BK-022, BK-023, BK-025, BK-027, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-006, RL-007, RL-011, RL-015, RL-017, RL-018, RL-020, RL-023, RL-024, RL-025, RL-027, RL-029, RL-030, RL-031, RL-032, RL-035, RL-037, RL-038, RL-039, RL-041, RL-042, RL-043, RL-050, RL-051, RL-052, RL-054, RL-057, RL-060, RL-061, RL-068, RL-069, RL-072",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 142,
+          "match": "human",
+          "excerpt": "…f great castles and palaces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        }
+      ]
+    },
+    {
+      "original": "space",
+      "translation": "пространство существа",
+      "context": "область, которую занимает существо",
+      "notes": "По контексту захвата, ср. · RU-009, RU-028, PG-029, PG-030",
+      "occurrences": [
+        {
+          "line": 27,
+          "column": 378,
+          "match": "space",
+          "excerpt": "…mslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "line",
+      "translation": "линия",
+      "context": "форма области действия молнии",
+      "notes": "По геометрии заклинания, ж. · RU-010, RU-028, PG-010",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 100,
+          "match": "line",
+          "excerpt": "…ces at their crudest are simply stumps and stones gathered and heaped in a line. Often such barriers go wild with neglect (into a hedge of scrub trees and…"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "фигура в комнате и в местных шахматах",
+      "notes": "Гринвуд, ж., Q на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 37,
+          "match": "Queen",
+          "excerpt": "<p align=\"left\"><b>\"Oh?\" The Dragon Queen eyed the feature her husband was grandly pointing to with deep suspicion.…"
+        },
+        {
+          "line": 21,
+          "column": 20,
+          "match": "Queen",
+          "excerpt": "<p align=\"left\"><b>Queen Filfaeril merely stared at him for a moment.</b></p>"
+        },
+        {
+          "line": 24,
+          "column": 261,
+          "match": "Queen",
+          "excerpt": "…us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "фигура в комнате",
+      "notes": "Гринвуд, м., K на плане · RU-011",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 247,
+          "match": "kings",
+          "excerpt": "…loping or fleeing folk, servants bearing secret messages, or eavesdropping kings.</p>"
+        },
+        {
+          "line": 20,
+          "column": 40,
+          "match": "King",
+          "excerpt": "<p align=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an othe…"
+        },
+        {
+          "line": 24,
+          "column": 252,
+          "match": "King",
+          "excerpt": "…lso tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "существо в логове",
+      "notes": "По Гринвуду, м., отдельно от журнала Dragon · RU-013, RU-014, RU-020, RU-024, RU-025, RU-028, PG-002, PG-004, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-015, PG-023, PG-026, RT-003, RT-004, RT-006, RT-007, RT-011, RT-013, BK-012, BK-013, BK-017, BK-021, BK-025, BK-028, BK-030, RL-011, RL-012, RL-014, RL-018, RL-031, RL-033, RL-043, RL-051, RL-072",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 30,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>\"Oh?\" The Dragon Queen eyed the feature her husband was grandly pointing to with deep suspi…"
+        },
+        {
+          "line": 16,
+          "column": 235,
+          "match": "dragons",
+          "excerpt": "…l metal pipes, shaped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes,…"
+        }
+      ]
+    },
+    {
+      "original": "Will",
+      "translation": "Воля",
+      "context": "вид спасброска D&D 3.5",
+      "notes": "По проекту, ж. · RU-015, RU-023, RU-028, PG-002, PG-003, PG-005, PG-007, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-029, PG-030, RT-018, RT-021, BK-024, RL-006, RL-020",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 142,
+          "match": "will",
+          "excerpt": "…band was grandly pointing to with deep suspicion. \"Just how <i>quickly</i> will we descend 'yon downspout'?\"</b></p>"
+        },
+        {
+          "line": 24,
+          "column": 233,
+          "match": "will",
+          "excerpt": "…t villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Giant",
+      "translation": "великаний",
+      "context": "язык великанов",
+      "notes": "Гринвуд, м., на великаньем · RU-016, RU-017, PG-011, PG-014, PG-026",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 212,
+          "match": "giant",
+          "excerpt": "…ornately cast, fanciful metal pipes, shaped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails,…"
+        }
+      ]
+    },
+    {
+      "original": "the North",
+      "translation": "Север",
+      "context": "регион Фаэруна",
+      "notes": "Гринвуд, м., по Северу · RU-018, RU-024, PG-001, PG-004, PG-006, PG-007, PG-020, PG-024, PG-026, PG-030, RT-021, RL-011, RL-012, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 799,
+          "match": "the North",
+          "excerpt": "…den dwellings in the Northlands. Please note that many drafty buildings in the North that have dirt or cobblestone floors (such as most warehouses) lack proper…"
+        }
+      ]
+    },
+    {
+      "original": "Room",
+      "translation": "Комната",
+      "context": "пункты 1–100",
+      "notes": "По именам вариантов, ж. · RU-020, RU-028",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 253,
+          "match": "room",
+          "excerpt": "…e from blocking them entirely or at least gives workers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        },
+        {
+          "line": 27,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Table",
+      "translation": "стол",
+      "context": "круг на плане Мастера",
+      "notes": "По легенде, м. · RU-019, RU-024, RU-028, RL-008, RL-038",
+      "occurrences": [
+        {
+          "line": 4,
+          "column": 2,
+          "match": "table",
+          "excerpt": "<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"590\">"
+        },
+        {
+          "line": 30,
+          "column": 3,
+          "match": "table",
+          "excerpt": "</table>"
+        }
+      ]
+    },
+    {
+      "original": "threaten",
+      "translation": "угрожать",
+      "context": "контролировать клетки в бою по правилам D&D 3.5",
+      "notes": "По тактическому контексту, угрожать кому или чему · RU-025",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 290,
+          "match": "threaten",
+          "excerpt": "…east gives workers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "синий участок карты",
+      "notes": "По легенде, ж. · RU-026, RU-027",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 17,
+          "match": "Water",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs dr…"
+        },
+        {
+          "line": 10,
+          "column": 222,
+          "match": "water",
+          "excerpt": "…buildings can be made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cis…"
+        },
+        {
+          "line": 11,
+          "column": 503,
+          "match": "water",
+          "excerpt": "…ith shallow channels carved down their upper surfaces, that serve to carry water away from buildings, in attempts to prevent flooding inside. Where leaking…"
+        },
+        {
+          "line": 11,
+          "column": 719,
+          "match": "water",
+          "excerpt": "…troughs made of hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        },
+        {
+          "line": 12,
+          "column": 282,
+          "match": "water",
+          "excerpt": "…metal gutters (\"eavestroughs\" to many real-world modern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project wa…"
+        },
+        {
+          "line": 12,
+          "column": 360,
+          "match": "water",
+          "excerpt": "…er to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tongues, or spit water direc…"
+        },
+        {
+          "line": 12,
+          "column": 429,
+          "match": "water",
+          "excerpt": "…oject water out from the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone structures are almos…"
+        },
+        {
+          "line": 24,
+          "column": 23,
+          "match": "water",
+          "excerpt": "<p align=\"left\"><i>So water rushes down, smoke rises up, and thus made wiser, we move on in the next c…"
+        }
+      ]
+    },
+    {
+      "original": "spell",
+      "translation": "заклинание",
+      "context": "магия D&D",
+      "notes": "Гринвуд, ср. · RU-001, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-011, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-020, RU-021, RU-023, RU-024, RU-025, RU-027, RU-028, PG-001, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, RT-003, RT-008, RT-009, RT-010, RT-012, RT-015, RT-018, RT-021, BK-001, BK-002, BK-004, BK-008, BK-009, BK-010, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-021, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-030, BK-031, BK-032, RL-001, RL-007, RL-011, RL-014, RL-018, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-029, RL-030, RL-034, RL-035, RL-037, RL-042, RL-046, RL-051, RL-052, RL-053, RL-054, RL-059, RL-060, RL-068, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 331,
+          "match": "spells",
+          "excerpt": "…). Wooden pipes seldom last more than a single season without preservative spells, no matter how thickly they're tarred.</p>"
+        }
+      ]
+    },
+    {
+      "original": "tail",
+      "translation": "хвост",
+      "context": "A, параметры Блиценакс, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-028, PG-014, BK-016, RL-054",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 285,
+          "match": "tails",
+          "excerpt": "…e giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes, either of iron or most often of various colorful…"
+        }
+      ]
+    },
+    {
+      "original": "cold",
+      "translation": "холод",
+      "context": "B, Ауриовос, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-014, RU-021, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-015, PG-016, PG-017, PG-019, PG-022, BK-021, BK-023, BK-024, RL-041",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 122,
+          "match": "cold",
+          "excerpt": "…er them sheltered from rain, snow, and dew, from the worst of the wind and cold, and to keep out climbing (and, in jungles, slithering) vermin and birds.…"
+        },
+        {
+          "line": 16,
+          "column": 528,
+          "match": "cold",
+          "excerpt": "…ent inside. They tend to rust quickly, and they get very brittle in winter cold, but they can be resealed for some years by means of long daubing-paddles…"
+        }
+      ]
+    },
+    {
+      "original": "message",
+      "translation": "сообщение",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, имущество и книга заклинаний · RU-028, PG-007, PG-010, RL-020, RL-027",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 220,
+          "match": "messages",
+          "excerpt": "…climbing thieves, lovers, eloping or fleeing folk, servants bearing secret messages, or eavesdropping kings.</p>"
+        }
+      ]
+    },
+    {
+      "original": "tongues",
+      "translation": "языки",
+      "context": "заклинание D&D 3.5",
+      "notes": "По действию заклинания, H, имущество и книга заклинаний · RU-028, PG-003, PG-010, PG-017, PG-019, PG-022, PG-023, PG-024, RT-018, RL-020",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 322,
+          "match": "tongues",
+          "excerpt": "…roof, added when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are…"
+        },
+        {
+          "line": 11,
+          "column": 332,
+          "match": "Tongues",
+          "excerpt": "…d when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting…"
+        },
+        {
+          "line": 11,
+          "column": 364,
+          "match": "tongues",
+          "excerpt": "…o sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting wooden logs with shallow channe…"
+        },
+        {
+          "line": 12,
+          "column": 412,
+          "match": "tongues",
+          "excerpt": "…yles\" (spouts) project water out from the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone struc…"
+        }
+      ]
+    },
+    {
+      "original": "fire",
+      "translation": "огонь",
+      "context": "I, сводка и пирогидра, D&D 3.5",
+      "notes": "По роли в описании и параметрах D&D 3.5 · RU-008, RU-014, RU-024, RU-028, PG-002, PG-003, PG-005, PG-011, PG-014, PG-019, PG-025, RT-017, BK-014, BK-023, RL-041, RL-062",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 403,
+          "match": "fire",
+          "excerpt": "…side when subjected to very high temperatures. So the chimney is raised, a fire is built in its hearth that's carefully tended to slowly rise to very high…"
+        },
+        {
+          "line": 18,
+          "column": 639,
+          "match": "fires",
+          "excerpt": "…. The result is a self-sealed chimney not very susceptible to the \"chimney fires\" (where accumulated soot takes light and burns very hot) that often consum…"
+        }
+      ]
+    },
+    {
+      "original": "kings",
+      "translation": "король",
+      "context": "титул правителя",
+      "notes": "По контексту, м., короли. Не шахматная фигура · PG-001, RT-016, BK-001, BK-004, BK-010, BK-013, BK-015, BK-028, BK-029, RL-013, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 247,
+          "match": "kings",
+          "excerpt": "…loping or fleeing folk, servants bearing secret messages, or eavesdropping kings.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Set",
+      "translation": "Сет",
+      "context": "бог в Мулхоранде",
+      "notes": "По Гринвуду, м., Сета · PG-002, PG-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 959,
+          "match": "set",
+          "excerpt": "…chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned, with doors and hatches being open…"
+        }
+      ]
+    },
+    {
+      "original": "Tashalar",
+      "translation": "Ташалар",
+      "context": "страна торговцев",
+      "notes": "По Гринвуду, м., Ташалара · PG-002, PG-003, PG-007, BK-001, BK-008, BK-021, BK-029, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 171,
+          "match": "Tashalar",
+          "excerpt": "…h windows toppling or collapsing them. In some Southern lands (such as the Tashalar), chimneys are built first, before a building is erected around them, and…"
+        }
+      ]
+    },
+    {
+      "original": "In the Realms",
+      "translation": "В Королевствах",
+      "context": "подраздел об истории офидианов",
+      "notes": "По названию сеттинга, предложный падеж · PG-002, PG-005, RL-071",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 26,
+          "match": "in the Realms",
+          "excerpt": "<p align=\"left\">Chimneys in the Realms are almost always of fieldstone, mortared to prevent high windows toppling…"
+        }
+      ]
+    },
+    {
+      "original": "About the Author",
+      "translation": "Об авторе",
+      "context": "заголовок биографии",
+      "notes": "По Гринвуду и предыдущим выпускам · RU-001, RU-002, RU-003, RU-004, RU-005, RU-007, RU-008, RU-009, RU-010, RU-012, RU-013, RU-014, RU-015, RU-016, RU-017, RU-018, RU-019, RU-021, RU-022, RU-023, RU-024, RU-025, RU-026, RU-027, RU-028, PG-002, PG-003, PG-004, PG-005, PG-006, PG-007, PG-008, PG-009, PG-010, PG-011, PG-012, PG-013, PG-014, PG-015, PG-016, PG-017, PG-018, PG-019, PG-020, PG-021, PG-022, PG-023, PG-024, PG-025, PG-026, PG-027, PG-028, PG-029, PG-030, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 26,
+          "column": 23,
+          "match": "About the Author",
+          "excerpt": "<p align=\"left\"><i><b>About the Author</b></i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Keep Out",
+      "translation": "Не пускать",
+      "context": "категория заявителей",
+      "notes": "По решению смотрителей · PG-003",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 135,
+          "match": "keep out",
+          "excerpt": "…ered from rain, snow, and dew, from the worst of the wind and cold, and to keep out climbing (and, in jungles, slithering) vermin and birds. Most roofs in Fae…"
+        }
+      ]
+    },
+    {
+      "original": "Realms",
+      "translation": "Королевства",
+      "context": "сокращённое название мира",
+      "notes": "По Гринвуду, мн., Королевств · PG-005, PG-007, PG-019, PG-020, PG-021, PG-022, PG-024, PG-026, PG-028, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-018, BK-021, BK-025, BK-026, BK-031, BK-032, RL-026, RL-038, RL-043, RL-044, RL-053, RL-055, RL-056, RL-057, RL-063, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 7,
+          "match": "Realms",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 31,
+          "match": "Realms",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 18,
+          "column": 33,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">Chimneys in the Realms are almost always of fieldstone, mortared to prevent high windows toppling…"
+        },
+        {
+          "line": 27,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Door",
+      "translation": "дверь",
+      "context": "обозначение на плане склепа",
+      "notes": "По легенде, ж., двери · PG-005, RT-020",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 1009,
+          "match": "doors",
+          "excerpt": "…eded, metal braziers are set up and charcoal and kindling are burned, with doors and hatches being opened if the smoke gets too bad.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Re",
+      "translation": "Ра",
+      "context": "бог солнца, отец Гора",
+      "notes": "По форме Гор-Ра у Гринвуда, м., не склоняется · PG-005",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 366,
+          "match": "re",
+          "excerpt": "…an a single season without preservative spells, no matter how thickly they're tarred.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Weight",
+      "translation": "Вес",
+      "context": "строка параметров предмета",
+      "notes": "По смыслу, м., веса · RU-015, PG-003, PG-005, PG-017, PG-022, PG-029, RT-017",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 205,
+          "match": "weight",
+          "excerpt": "…an settings where buildings can be made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerl…"
+        },
+        {
+          "line": 17,
+          "column": 135,
+          "match": "weight",
+          "excerpt": "…o the contrary, very few external drainpipes are strong enough to take the weight of climbing thieves, lovers, eloping or fleeing folk, servants bearing sec…"
+        }
+      ]
+    },
+    {
+      "original": "scale mail",
+      "translation": "чешуйчатый доспех",
+      "context": "броня голема и Раматанхура",
+      "notes": "По проекту, м., доспеха · PG-005, PG-009, PG-014, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 153,
+          "match": "scale mail",
+          "excerpt": "…, tar-sealed slate, or even metal-plate-over-log (plates that overlap like scale mail, and are sealed with pitch), descending to metal gutters (\"eavestroughs\" t…"
+        }
+      ]
+    },
+    {
+      "original": "Split",
+      "translation": "деление",
+      "context": "способность слизи",
+      "notes": "По эффекту, ср., деления · PG-005, PG-015",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 423,
+          "match": "split",
+          "excerpt": "…ces are also common (in modern real-world terms, these are often known as \"split-rail\" fences): timbers placed in zig-zag fashion, ends overlapping like in…"
+        }
+      ]
+    },
+    {
+      "original": "teleportation",
+      "translation": "телепортация",
+      "context": "мгновенный перенос вратами, также teleport как глагол",
+      "notes": "По общему термину, ж., телепортации, отдельно от подшколы и заклинания · PG-008, PG-009, PG-013, PG-014, PG-015, PG-021, PG-023, PG-026, PG-029, BK-011, BK-016, BK-024, RL-072",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 215,
+          "match": "teleportation",
+          "excerpt": "…to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "вода",
+      "context": "подтип дракона",
+      "notes": "В блоке существа, ж., воды, не отметка на карте · PG-010, PG-022",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 17,
+          "match": "Water",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs dr…"
+        },
+        {
+          "line": 10,
+          "column": 222,
+          "match": "water",
+          "excerpt": "…buildings can be made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cis…"
+        },
+        {
+          "line": 11,
+          "column": 503,
+          "match": "water",
+          "excerpt": "…ith shallow channels carved down their upper surfaces, that serve to carry water away from buildings, in attempts to prevent flooding inside. Where leaking…"
+        },
+        {
+          "line": 11,
+          "column": 719,
+          "match": "water",
+          "excerpt": "…troughs made of hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        },
+        {
+          "line": 12,
+          "column": 282,
+          "match": "water",
+          "excerpt": "…metal gutters (\"eavestroughs\" to many real-world modern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project wa…"
+        },
+        {
+          "line": 12,
+          "column": 360,
+          "match": "water",
+          "excerpt": "…er to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tongues, or spit water direc…"
+        },
+        {
+          "line": 12,
+          "column": 429,
+          "match": "water",
+          "excerpt": "…oject water out from the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone structures are almos…"
+        },
+        {
+          "line": 24,
+          "column": 23,
+          "match": "water",
+          "excerpt": "<p align=\"left\"><i>So water rushes down, smoke rises up, and thus made wiser, we move on in the next c…"
+        }
+      ]
+    },
+    {
+      "original": "heat",
+      "translation": "жар",
+      "context": "особенность ремораза",
+      "notes": "По раскалённому телу, м., жара · PG-011",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 924,
+          "match": "heat",
+          "excerpt": "…ch as most warehouses) lack proper chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned,…"
+        }
+      ]
+    },
+    {
+      "original": "Cold",
+      "translation": "холод",
+      "context": "подтип пришельца",
+      "notes": "По резистентности джинна, м., холода · PG-011",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 122,
+          "match": "cold",
+          "excerpt": "…er them sheltered from rain, snow, and dew, from the worst of the wind and cold, and to keep out climbing (and, in jungles, slithering) vermin and birds.…"
+        },
+        {
+          "line": 16,
+          "column": 528,
+          "match": "cold",
+          "excerpt": "…ent inside. They tend to rust quickly, and they get very brittle in winter cold, but they can be resealed for some years by means of long daubing-paddles…"
+        }
+      ]
+    },
+    {
+      "original": "choke",
+      "translation": "удушье",
+      "context": "заклинание из «Фолианта и крови»",
+      "notes": "По эффекту, ср., удушья · PG-017",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 302,
+          "match": "choke",
+          "excerpt": "…orkers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Northlands",
+      "translation": "северные земли",
+      "context": "края, где прячется Оролет",
+      "notes": "По контексту, мн., земель · PG-020, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 745,
+          "match": "Northlands",
+          "excerpt": "…takes light and burns very hot) that often consume wooden dwellings in the Northlands. Please note that many drafty buildings in the North that have dirt or cob…"
+        }
+      ]
+    },
+    {
+      "original": "V, S, M",
+      "translation": "В, С, М",
+      "context": "компоненты",
+      "notes": "По Гринвуду, вербальный, соматический и материальный · PG-021, PG-023, PG-028, PG-029",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 42,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from the worst of the wind…"
+        },
+        {
+          "line": 13,
+          "column": 328,
+          "match": "s",
+          "excerpt": "…eet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal such joints annually.</p>"
+        },
+        {
+          "line": 16,
+          "column": 283,
+          "match": "s",
+          "excerpt": "…ble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes, either of iron or most often of various co…"
+        },
+        {
+          "line": 18,
+          "column": 436,
+          "match": "s",
+          "excerpt": "…temperatures. So the chimney is raised, a fire is built in its hearth that's carefully tended to slowly rise to very high temperatures, and then just a…"
+        },
+        {
+          "line": 24,
+          "column": 209,
+          "match": "s",
+          "excerpt": "…s are to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky f…"
+        }
+      ]
+    },
+    {
+      "original": "The Moonsea",
+      "translation": "Лунное море",
+      "context": "книга о регионе",
+      "notes": "По названию региона, ср., название в кавычках · PG-022",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 17,
+          "match": "The Moonsea",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, tho…"
+        }
+      ]
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "покойный король Кормира",
+      "notes": "По Гринвуду, м., Азуна · PG-022, BK-013, RL-002, RL-027, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 27,
+          "match": "Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Aha!\" Azoun exclaimed, in sudden triumph. \"We'll descend yon downspout!\"</b></p>"
+        },
+        {
+          "line": 20,
+          "column": 45,
+          "match": "Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an otherwise…"
+        }
+      ]
+    },
+    {
+      "original": "Long",
+      "translation": "дальняя",
+      "context": "дистанция заклинания",
+      "notes": "По числовой формуле D&D, прил. к дистанции · PG-023",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 325,
+          "match": "long",
+          "excerpt": "…Waterdeep is about the most northerly city where cisterns can be seen; the long frozen months, and the problems they bring of having huge, heavy blocks of…"
+        },
+        {
+          "line": 12,
+          "column": 552,
+          "match": "long",
+          "excerpt": "…orate stone structures are almost unknown outside cities, except in large, long-established temples and abbeys (or in buildings erected very near quarries…"
+        },
+        {
+          "line": 16,
+          "column": 586,
+          "match": "long",
+          "excerpt": "…rittle in winter cold, but they can be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Up",
+      "translation": "вверх",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению подъёма, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 409,
+          "match": "up",
+          "excerpt": "…en months, and the problems they bring of having huge, heavy blocks of ice up on roofs, prevent cisterns being popular farther north. Collected rainwate…"
+        },
+        {
+          "line": 11,
+          "column": 695,
+          "match": "up",
+          "excerpt": "…se such dampness, crude troughs made of hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        },
+        {
+          "line": 16,
+          "column": 615,
+          "match": "up",
+          "excerpt": "…ey can be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        },
+        {
+          "line": 18,
+          "column": 963,
+          "match": "up",
+          "excerpt": "…neys entirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned, with doors and hatches being opened…"
+        },
+        {
+          "line": 24,
+          "column": 54,
+          "match": "up",
+          "excerpt": "<p align=\"left\"><i>So water rushes down, smoke rises up, and thus made wiser, we move on in the next column to glance at what feat…"
+        },
+        {
+          "line": 27,
+          "column": 397,
+          "match": "up",
+          "excerpt": "…almslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "Down",
+      "translation": "вниз",
+      "context": "направление лестниц на плане",
+      "notes": "По направлению спуска, наречие · PG-025",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 456,
+          "match": "down",
+          "excerpt": "…of their location) are projecting wooden logs with shallow channels carved down their upper surfaces, that serve to carry water away from buildings, in at…"
+        },
+        {
+          "line": 16,
+          "column": 621,
+          "match": "down",
+          "excerpt": "…be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        },
+        {
+          "line": 18,
+          "column": 534,
+          "match": "down",
+          "excerpt": "…lowly rise to very high temperatures, and then just as slowly brought back down again (to avoid cracking). The result is a self-sealed chimney not very su…"
+        },
+        {
+          "line": 19,
+          "column": 165,
+          "match": "down",
+          "excerpt": "…aces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        },
+        {
+          "line": 24,
+          "column": 36,
+          "match": "down",
+          "excerpt": "<p align=\"left\"><i>So water rushes down, smoke rises up, and thus made wiser, we move on in the next column to gla…"
+        }
+      ]
+    },
+    {
+      "original": "Roof",
+      "translation": "крыша",
+      "context": "храм, зона без номера",
+      "notes": "По названию, ж., крыши · PG-025, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 17,
+          "match": "Roofs",
+          "excerpt": "<p align=\"left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from t…"
+        },
+        {
+          "line": 9,
+          "column": 206,
+          "match": "roofs",
+          "excerpt": "…to keep out climbing (and, in jungles, slithering) vermin and birds. Most roofs in Faerûn leak, some of them copiously and in many places, so either shedd…"
+        },
+        {
+          "line": 10,
+          "column": 89,
+          "match": "roofs",
+          "excerpt": "…t\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs drain off to), or even (in many urban settings where buildings can be made…"
+        },
+        {
+          "line": 10,
+          "column": 415,
+          "match": "roofs",
+          "excerpt": "…ths, and the problems they bring of having huge, heavy blocks of ice up on roofs, prevent cisterns being popular farther north. Collected rainwater is used…"
+        },
+        {
+          "line": 11,
+          "column": 182,
+          "match": "roofs",
+          "excerpt": "…they may have either barrels or plungepours. At the lowest points of their roofs (the \"downward\" corners, plus sometimes in the middle of a roof, added whe…"
+        },
+        {
+          "line": 11,
+          "column": 247,
+          "match": "roof",
+          "excerpt": "…of their roofs (the \"downward\" corners, plus sometimes in the middle of a roof, added when age has caused the roof to sag in the middle), they have \"tong…"
+        },
+        {
+          "line": 11,
+          "column": 283,
+          "match": "roof",
+          "excerpt": "…ers, plus sometimes in the middle of a roof, added when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corne…"
+        },
+        {
+          "line": 12,
+          "column": 65,
+          "match": "roofs",
+          "excerpt": "<p align=\"left\">In cities, grander stone buildings usually have roofs of tile, tar-sealed slate, or even metal-plate-over-log (plates that overl…"
+        },
+        {
+          "line": 12,
+          "column": 297,
+          "match": "roof",
+          "excerpt": "…\"eavestroughs\" to many real-world modern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from t…"
+        }
+      ]
+    },
+    {
+      "original": "S",
+      "translation": "потайная дверь",
+      "context": "условный знак плана храма",
+      "notes": "По secret door и описанию крыши, ж., двери · PG-025",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 42,
+          "match": "s",
+          "excerpt": "<p align=\"left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from the worst of the wind…"
+        },
+        {
+          "line": 13,
+          "column": 328,
+          "match": "s",
+          "excerpt": "…eet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal such joints annually.</p>"
+        },
+        {
+          "line": 16,
+          "column": 283,
+          "match": "s",
+          "excerpt": "…ble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes, either of iron or most often of various co…"
+        },
+        {
+          "line": 18,
+          "column": 436,
+          "match": "s",
+          "excerpt": "…temperatures. So the chimney is raised, a fire is built in its hearth that's carefully tended to slowly rise to very high temperatures, and then just a…"
+        },
+        {
+          "line": 24,
+          "column": 209,
+          "match": "s",
+          "excerpt": "…s are to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky f…"
+        }
+      ]
+    },
+    {
+      "original": "age",
+      "translation": "возраст",
+      "context": "параметр персонажа",
+      "notes": "По смыслу графы, м., возраста · PG-029",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 264,
+          "match": "age",
+          "excerpt": "…the \"downward\" corners, plus sometimes in the middle of a roof, added when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (u…"
+        }
+      ]
+    },
+    {
+      "original": "rod",
+      "translation": "жезл",
+      "context": "магический предмет бэйнлара",
+      "notes": "По Craft Rod, м., жезла · PG-030, RT-015, RT-018, BK-024, BK-030, RL-060",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 248,
+          "match": "rods",
+          "excerpt": "…ts ice from blocking them entirely or at least gives workers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Water",
+      "translation": "Вода",
+      "context": "домен клерика",
+      "notes": "По названию, ж., Воды, отдельно от подтипа · PG-030",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 17,
+          "match": "Water",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs dr…"
+        },
+        {
+          "line": 10,
+          "column": 222,
+          "match": "water",
+          "excerpt": "…buildings can be made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cis…"
+        },
+        {
+          "line": 11,
+          "column": 503,
+          "match": "water",
+          "excerpt": "…ith shallow channels carved down their upper surfaces, that serve to carry water away from buildings, in attempts to prevent flooding inside. Where leaking…"
+        },
+        {
+          "line": 11,
+          "column": 719,
+          "match": "water",
+          "excerpt": "…troughs made of hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        },
+        {
+          "line": 12,
+          "column": 282,
+          "match": "water",
+          "excerpt": "…metal gutters (\"eavestroughs\" to many real-world modern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project wa…"
+        },
+        {
+          "line": 12,
+          "column": 360,
+          "match": "water",
+          "excerpt": "…er to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tongues, or spit water direc…"
+        },
+        {
+          "line": 12,
+          "column": 429,
+          "match": "water",
+          "excerpt": "…oject water out from the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone structures are almos…"
+        },
+        {
+          "line": 24,
+          "column": 23,
+          "match": "water",
+          "excerpt": "<p align=\"left\"><i>So water rushes down, smoke rises up, and thus made wiser, we move on in the next c…"
+        }
+      ]
+    },
+    {
+      "original": "Village",
+      "translation": "деревня",
+      "context": "категория поселения",
+      "notes": "По размеру Элмвуда, ж., деревни · RT-003, RT-006, RT-009, BK-001, BK-004, BK-006, BK-007, BK-015, BK-016, BK-017, BK-018, BK-020, BK-021, BK-022, BK-023, BK-024, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-072",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 160,
+          "match": "villages",
+          "excerpt": "…e on in the next column to glance at what features are to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be ta…"
+        }
+      ]
+    },
+    {
+      "original": "gargoyles",
+      "translation": "горгулья",
+      "context": "слуга Ксулкорта",
+      "notes": "По FTR-101, ж., горгульи · RT-003, BK-008, RL-061, RL-067",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 332,
+          "match": "gargoyles",
+          "excerpt": "…odern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tong…"
+        }
+      ]
+    },
+    {
+      "original": "Keep",
+      "translation": "твердыня",
+      "context": "сокращение Зентильской твердыни",
+      "notes": "По полному названию, ж., твердыни · RT-003",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 32,
+          "match": "keep",
+          "excerpt": "<p align=\"left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from the worst of th…"
+        },
+        {
+          "line": 9,
+          "column": 135,
+          "match": "keep",
+          "excerpt": "…ered from rain, snow, and dew, from the worst of the wind and cold, and to keep out climbing (and, in jungles, slithering) vermin and birds. Most roofs in…"
+        },
+        {
+          "line": 13,
+          "column": 303,
+          "match": "keep",
+          "excerpt": "…where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal such joints annually.…"
+        }
+      ]
+    },
+    {
+      "original": "Tar",
+      "translation": "тар",
+      "context": "наследственный титул правителя Приапурла",
+      "notes": "По Forgotten Realms Campaign Setting, у женщины не склоняется · RT-005",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 80,
+          "match": "tar",
+          "excerpt": "…lign=\"left\">In cities, grander stone buildings usually have roofs of tile, tar-sealed slate, or even metal-plate-over-log (plates that overlap like scale…"
+        }
+      ]
+    },
+    {
+      "original": "king",
+      "translation": "король",
+      "context": "титул правителя",
+      "notes": "По титулу, м., короля, отдельно от шахмат · RU-016, RU-018, PG-004, PG-007, PG-013, PG-030, RT-007, RT-012, RT-016, RT-020, RT-021, BK-001, BK-027, BK-028, BK-029, RL-021, RL-029, RL-056, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 247,
+          "match": "kings",
+          "excerpt": "…loping or fleeing folk, servants bearing secret messages, or eavesdropping kings.</p>"
+        },
+        {
+          "line": 20,
+          "column": 40,
+          "match": "King",
+          "excerpt": "<p align=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an othe…"
+        },
+        {
+          "line": 24,
+          "column": 252,
+          "match": "King",
+          "excerpt": "…lso tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "iron",
+      "translation": "железо",
+      "context": "металл в сравнении с магнитом, торговле и горном деле",
+      "notes": "По названию металла, ср., железа · PG-003, PG-007, PG-010, RT-009, RT-010, RT-017, BK-005, BK-015, BK-016, BK-021, RL-062, RL-067, RL-072",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 85,
+          "match": "iron",
+          "excerpt": "…\"left\">Buildings in cities have drainpipes and gutters made of either cast iron, hollowed-out stone sections sealed with cement, or (on the most cheaply m…"
+        },
+        {
+          "line": 16,
+          "column": 327,
+          "match": "iron",
+          "excerpt": "…dolphins swallowing each other's tails, and the like. The pipes, either of iron or most often of various colorfully hued alloys, are actually lengths that…"
+        }
+      ]
+    },
+    {
+      "original": "Ed Greenwood",
+      "translation": "Эд Гринвуд",
+      "context": "соавтор спецвыпуска",
+      "notes": "По статьям проекта, м., Эда Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 74,
+          "match": "Ed Greenwood",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 27,
+          "column": 20,
+          "match": "Ed Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "Kitchens",
+      "translation": "Кухни",
+      "context": "план, 6",
+      "notes": "По функции, мн., кухонь · RT-020, RL-064, RL-067, RL-069, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 57,
+          "match": "kitchens",
+          "excerpt": "<p align=\"left\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adul…"
+        }
+      ]
+    },
+    {
+      "original": "Window",
+      "translation": "окно",
+      "context": "знак на плане",
+      "notes": "По изображению, ср., окна · RT-020, RL-070",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 98,
+          "match": "windows",
+          "excerpt": "…ys in the Realms are almost always of fieldstone, mortared to prevent high windows toppling or collapsing them. In some Southern lands (such as the Tashalar)…"
+        }
+      ]
+    },
+    {
+      "original": "Ed",
+      "translation": "Эд",
+      "context": "имя Гринвуда",
+      "notes": "По полному имени, м., Эда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 74,
+          "match": "Ed",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 27,
+          "column": 20,
+          "match": "Ed",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an u…"
+        }
+      ]
+    },
+    {
+      "original": "Greenwood",
+      "translation": "Гринвуд",
+      "context": "фамилия автора",
+      "notes": "По полному имени, м., Гринвуда · RT-014, RT-015, RT-016, RT-017, RT-018, RT-019, RT-020, RT-021, BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 77,
+          "match": "Greenwood",
+          "excerpt": "…p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 27,
+          "column": 23,
+          "match": "Greenwood",
+          "excerpt": "<p align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspectin…"
+        }
+      ]
+    },
+    {
+      "original": "merchant",
+      "translation": "купец",
+      "context": "торговец, знающий Пограничье",
+      "notes": "По контексту и Merchant’s League, м., купца · RU-001, RU-024, PG-001, PG-002, PG-007, PG-009, PG-010, PG-014, PG-017, PG-019, PG-021, PG-022, PG-024, PG-026, PG-027, PG-028, PG-029, RT-001, RT-002, RT-007, RT-009, RT-010, RT-011, RT-016, RT-020, BK-001, BK-002, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-013, BK-015, BK-016, BK-017, BK-019, BK-021, BK-022, BK-023, BK-025, BK-029, BK-031, RL-009, RL-010, RL-017, RL-022, RL-028, RL-040, RL-041, RL-043, RL-044, RL-045, RL-047, RL-048, RL-049, RL-050, RL-053, RL-055, RL-056, RL-060, RL-061, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 68,
+          "match": "merchants",
+          "excerpt": "<p align=\"left\">The grand dwellings of nobility and the wealthiest merchants have drainpipes either of sculpted stone, or more often, of ornately cast,…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "предания Королевств",
+      "context": "рассказы Гринвуда о мире",
+      "notes": "По Гринвуду, мн., преданий · BK-001, BK-002, BK-003, BK-004, BK-005, BK-006, BK-007, BK-008, BK-009, BK-010, BK-011, BK-012, BK-013, BK-014, BK-015, BK-016, BK-017, BK-018, BK-019, BK-020, BK-021, BK-022, BK-023, BK-024, BK-025, BK-026, BK-027, BK-028, BK-029, BK-030, BK-031, BK-032, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></…"
+        },
+        {
+          "line": 27,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 27,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 27,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "castle",
+      "translation": "замок",
+      "context": "укреплённая резиденция",
+      "notes": "По контексту, м., замка · RU-001, RU-011, RU-020, PG-001, PG-005, PG-007, PG-008, PG-012, PG-024, RT-012, RT-013, BK-001, BK-002, BK-003, BK-006, BK-010, BK-012, BK-013, BK-016, BK-029, RL-013, RL-014, RL-032, RL-054, RL-064, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 20,
+          "match": "castles",
+          "excerpt": "<p align=\"left\">In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, ma…"
+        },
+        {
+          "line": 19,
+          "column": 75,
+          "match": "castles",
+          "excerpt": "<p align=\"left\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb…"
+        }
+      ]
+    },
+    {
+      "original": "keep",
+      "translation": "цитадель",
+      "context": "укреплённое жилище магов",
+      "notes": "По keeps в BK-001, ж., цитадели · PG-013, PG-014, PG-024, RT-005, BK-002, BK-006, BK-007, BK-009, BK-012, BK-017, BK-019",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 32,
+          "match": "keep",
+          "excerpt": "<p align=\"left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from the worst of th…"
+        },
+        {
+          "line": 9,
+          "column": 135,
+          "match": "keep",
+          "excerpt": "…ered from rain, snow, and dew, from the worst of the wind and cold, and to keep out climbing (and, in jungles, slithering) vermin and birds. Most roofs in…"
+        },
+        {
+          "line": 13,
+          "column": 303,
+          "match": "keep",
+          "excerpt": "…where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal such joints annually.…"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "храм",
+      "context": "место поклонения божеству",
+      "notes": "По контексту, м., храма · RU-001, RU-012, RU-015, RU-019, RU-024, RU-026, PG-002, PG-010, PG-012, PG-013, PG-014, PG-015, PG-017, PG-020, PG-023, PG-024, PG-025, PG-027, PG-028, PG-030, RT-003, RT-004, RT-012, RT-020, BK-002, BK-003, BK-005, BK-019, RL-040, RL-041, RL-046, RL-054, RL-055, RL-057, RL-063, RL-064, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 569,
+          "match": "temples",
+          "excerpt": "…tures are almost unknown outside cities, except in large, long-established temples and abbeys (or in buildings erected very near quarries).</p>"
+        }
+      ]
+    },
+    {
+      "original": "tavern",
+      "translation": "таверна",
+      "context": "место выпивки в городе",
+      "notes": "По функции, ж., таверны · RU-018, PG-001, PG-002, PG-007, PG-017, PG-022, RT-004, RT-005, RT-010, RT-017, RT-021, BK-009, BK-010, BK-011, BK-013, BK-014, BK-015, BK-016, BK-019, BK-021, BK-022, BK-023, BK-026, BK-027, BK-028, BK-029, BK-031, BK-032, RL-001, RL-005, RL-009, RL-011, RL-012, RL-013, RL-014, RL-016, RL-036, RL-038, RL-039, RL-043, RL-047, RL-049, RL-057, RL-059, RL-061, RL-063, RL-064, RL-066, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 17,
+          "match": "Tavern",
+          "excerpt": "<p align=\"left\">Tavern-tales and adventurers' lurid yarns to the contrary, very few external drai…"
+        }
+      ]
+    },
+    {
+      "original": "architecture",
+      "translation": "архитектура",
+      "context": "область знаний Турбальда",
+      "notes": "По сокращённой записи, ж., архитектуры, без дополнения про инженерное дело · PG-001, PG-004, PG-007, RT-010, BK-011, RL-065, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 14,
+          "match": "Architecture",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 38,
+          "match": "Architecture",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "fieldstone",
+      "translation": "валунный камень",
+      "context": "материал стен «Лощины Шута»",
+      "notes": "По Гринвуду, м., камня · BK-013, BK-019, BK-025, RL-062, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 61,
+          "match": "fieldstone",
+          "excerpt": "<p align=\"left\">Chimneys in the Realms are almost always of fieldstone, mortared to prevent high windows toppling or collapsing them. In some Sou…"
+        }
+      ]
+    },
+    {
+      "original": "warehouses",
+      "translation": "склад",
+      "context": "недвижимость Тарналара",
+      "notes": "По Гринвуду, м., склада · PG-001, PG-003, PG-019, PG-030, BK-015, BK-016, RL-004, RL-031, RL-033, RL-050, RL-060, RL-061, RL-066, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 860,
+          "match": "warehouses",
+          "excerpt": "…buildings in the North that have dirt or cobblestone floors (such as most warehouses) lack proper chimneys entirely; if warmth or cooking-heat is needed, metal…"
+        }
+      ]
+    },
+    {
+      "original": "palace",
+      "translation": "дворец",
+      "context": "новое здание двора",
+      "notes": "По Гринвуду, м., дворца · PG-008, PG-011, PG-012, PG-025, RT-011, BK-008, BK-010, BK-013, BK-016, BK-022, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 87,
+          "match": "palaces",
+          "excerpt": "…eft\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb or fall down…"
+        }
+      ]
+    },
+    {
+      "original": "thieves",
+      "translation": "вор",
+      "context": "преступник, которого ловит стража",
+      "notes": "По Гринвуду, м., вора · RU-026, PG-002, PG-007, PG-011, PG-029, RT-015, BK-009, BK-010, BK-011, BK-016, BK-019, BK-023, BK-024, BK-027, RL-002, RL-004, RL-023, RL-024, RL-045, RL-050, RL-055, RL-059, RL-060, RL-064, RL-066, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 154,
+          "match": "thieves",
+          "excerpt": "…y few external drainpipes are strong enough to take the weight of climbing thieves, lovers, eloping or fleeing folk, servants bearing secret messages, or eav…"
+        }
+      ]
+    },
+    {
+      "original": "blocks, pulleys",
+      "translation": "блоки и шкивы",
+      "context": "подъёмные приспособления",
+      "notes": "По устройству снастей, мн., блоков и шкивов · BK-017",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 395,
+          "match": "blocks",
+          "excerpt": "…the long frozen months, and the problems they bring of having huge, heavy blocks of ice up on roofs, prevent cisterns being popular farther north. Collecte…"
+        }
+      ]
+    },
+    {
+      "original": "preservative spell",
+      "translation": "сохраняющее заклинание",
+      "context": "сохраняет голову иллитида",
+      "notes": "По эффекту, ср., заклинания, конкретное название не дано · BK-017, RL-072",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 318,
+          "match": "preservative spells",
+          "excerpt": "…ment or pitch). Wooden pipes seldom last more than a single season without preservative spells, no matter how thickly they're tarred.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Tashalar",
+      "translation": "ташаланец",
+      "context": "происхождение Лоудена",
+      "notes": "По Tashalan в № 7, м., ташаланца, отдельно от региона · BK-021",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 171,
+          "match": "Tashalar",
+          "excerpt": "…h windows toppling or collapsing them. In some Southern lands (such as the Tashalar), chimneys are built first, before a building is erected around them, and…"
+        }
+      ]
+    },
+    {
+      "original": "gargoyle",
+      "translation": "гаргулья",
+      "context": "существо из баллады",
+      "notes": "По принятому названию, ж., гаргульи · BK-021, BK-026",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 332,
+          "match": "gargoyles",
+          "excerpt": "…odern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tong…"
+        }
+      ]
+    },
+    {
+      "original": "tongue",
+      "translation": "рог",
+      "context": "выступ наковальни",
+      "notes": "По устройству инструмента, м., рога · BK-022",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 322,
+          "match": "tongues",
+          "excerpt": "…roof, added when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are…"
+        },
+        {
+          "line": 11,
+          "column": 332,
+          "match": "Tongues",
+          "excerpt": "…d when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting…"
+        },
+        {
+          "line": 11,
+          "column": 364,
+          "match": "tongues",
+          "excerpt": "…o sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting wooden logs with shallow channe…"
+        },
+        {
+          "line": 12,
+          "column": 412,
+          "match": "tongues",
+          "excerpt": "…yles\" (spouts) project water out from the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone struc…"
+        }
+      ]
+    },
+    {
+      "original": "barrel",
+      "translation": "бочка",
+      "context": "третья мера пива",
+      "notes": "По названию тары, ж., бочки · RU-019, RU-020, BK-016, BK-023, RL-061, RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 49,
+          "match": "barrels",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs drain off to), or even (in many urba…"
+        },
+        {
+          "line": 11,
+          "column": 128,
+          "match": "barrels",
+          "excerpt": "…g steadings and holds usually lack downspouts, though they may have either barrels or plungepours. At the lowest points of their roofs (the \"downward\" corner…"
+        },
+        {
+          "line": 11,
+          "column": 734,
+          "match": "barrels",
+          "excerpt": "…hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        }
+      ]
+    },
+    {
+      "original": "queen",
+      "translation": "королева",
+      "context": "женщина в пророчестве",
+      "notes": "По контексту, ж., королевы, отдельно от шахматной фигуры · PG-004, PG-013, RT-011, BK-011, BK-025, RL-002, RL-029, RL-051",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 37,
+          "match": "Queen",
+          "excerpt": "<p align=\"left\"><b>\"Oh?\" The Dragon Queen eyed the feature her husband was grandly pointing to with deep suspicion.…"
+        },
+        {
+          "line": 21,
+          "column": 20,
+          "match": "Queen",
+          "excerpt": "<p align=\"left\"><b>Queen Filfaeril merely stared at him for a moment.</b></p>"
+        },
+        {
+          "line": 24,
+          "column": 261,
+          "match": "Queen",
+          "excerpt": "…us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "quarries",
+      "translation": "каменоломня",
+      "context": "добыча камня",
+      "notes": "По ремеслу, ж., каменоломни · BK-029, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 623,
+          "match": "quarries",
+          "excerpt": "…ge, long-established temples and abbeys (or in buildings erected very near quarries).</p>"
+        }
+      ]
+    },
+    {
+      "original": "pitch",
+      "translation": "смола",
+      "context": "состав для поджигания",
+      "notes": "По назначению, ж., смолы · BK-032, RL-064, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 185,
+          "match": "pitch",
+          "excerpt": "…l-plate-over-log (plates that overlap like scale mail, and are sealed with pitch), descending to metal gutters (\"eavestroughs\" to many real-world modern fo…"
+        },
+        {
+          "line": 14,
+          "column": 121,
+          "match": "pitch",
+          "excerpt": "…drainpipes tend to be very large stone-lined shafts, made waterproof with pitch or cement. The large size of the shafts prevents ice from blocking them en…"
+        },
+        {
+          "line": 15,
+          "column": 251,
+          "match": "pitch",
+          "excerpt": "…s) hollowed-out logs or bound-together log sections (sealed with cement or pitch). Wooden pipes seldom last more than a single season without preservative…"
+        },
+        {
+          "line": 16,
+          "column": 441,
+          "match": "pitch",
+          "excerpt": "…y hued alloys, are actually lengths that bolt together and are sealed with pitch or cement inside. They tend to rust quickly, and they get very brittle in…"
+        }
+      ]
+    },
+    {
+      "original": "Realmslore",
+      "translation": "Предания Королевств",
+      "context": "рубрика Wizards, серия Гринвуда",
+      "notes": "По названию в биографиях серии BK, мн., Преданий, с прописной в заголовке · RL-001, RL-002, RL-003, RL-004, RL-005, RL-006, RL-007, RL-008, RL-009, RL-010, RL-011, RL-012, RL-013, RL-014, RL-015, RL-016, RL-017, RL-018, RL-019, RL-020, RL-021, RL-022, RL-023, RL-024, RL-025, RL-026, RL-027, RL-028, RL-029, RL-030, RL-031, RL-032, RL-033, RL-034, RL-035, RL-036, RL-037, RL-038, RL-039, RL-040, RL-041, RL-042, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 3,
+          "column": 7,
+          "match": "Realmslore",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></…"
+        },
+        {
+          "line": 27,
+          "column": 287,
+          "match": "Realmslore",
+          "excerpt": "…s (sometimes all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house…"
+        },
+        {
+          "line": 27,
+          "column": 299,
+          "match": "Realmslore",
+          "excerpt": "…all in the same novel), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space…"
+        },
+        {
+          "line": 27,
+          "column": 320,
+          "match": "Realmslore",
+          "excerpt": "…l), but he is still happiest churning out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up paper…"
+        }
+      ]
+    },
+    {
+      "original": "Queen Filfaeril",
+      "translation": "королева Филфаэрил",
+      "context": "правительница Кормира",
+      "notes": "По Гринвуду, ж., королевы Филфаэрил · RL-002, RL-072",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 20,
+          "match": "Queen Filfaeril",
+          "excerpt": "<p align=\"left\"><b>Queen Filfaeril merely stared at him for a moment.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "Filfaeril",
+      "translation": "Филфаэрил",
+      "context": "имя королевы",
+      "notes": "По Гринвуду, ж., не склоняется · RL-002, RL-029, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 21,
+          "column": 26,
+          "match": "Filfaeril",
+          "excerpt": "<p align=\"left\"><b>Queen Filfaeril merely stared at him for a moment.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "nobility",
+      "translation": "знать",
+      "context": "общественный слой",
+      "notes": "По смыслу, ж., знати · RL-003, RL-005, RL-010, RL-027, RL-058, RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 40,
+          "match": "nobility",
+          "excerpt": "<p align=\"left\">The grand dwellings of nobility and the wealthiest merchants have drainpipes either of sculpted stone, or…"
+        }
+      ]
+    },
+    {
+      "original": "servants",
+      "translation": "слуга",
+      "context": "прислуга дворянской семьи",
+      "notes": "По функции в доме, м., слуги · RL-003, RL-004, RL-005, RL-006, RL-011, RL-043, RL-044, RL-067, RL-068, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 196,
+          "match": "servants",
+          "excerpt": "…h to take the weight of climbing thieves, lovers, eloping or fleeing folk, servants bearing secret messages, or eavesdropping kings.</p>"
+        }
+      ]
+    },
+    {
+      "original": "dragon",
+      "translation": "дракон",
+      "context": "золотая монета Вотердипа",
+      "notes": "По surviving-in-waterdeep, м., дракона, отдельно от существа · RL-007, RL-008, RL-010",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 30,
+          "match": "Dragon",
+          "excerpt": "<p align=\"left\"><b>\"Oh?\" The Dragon Queen eyed the feature her husband was grandly pointing to with deep suspi…"
+        },
+        {
+          "line": 16,
+          "column": 235,
+          "match": "dragons",
+          "excerpt": "…l metal pipes, shaped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes,…"
+        }
+      ]
+    },
+    {
+      "original": "cast",
+      "translation": "«форма»",
+      "context": "местное название набора для оттиска",
+      "notes": "По печатной форме, ж., формы · RL-008",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 80,
+          "match": "cast",
+          "excerpt": "…lign=\"left\">Buildings in cities have drainpipes and gutters made of either cast iron, hollowed-out stone sections sealed with cement, or (on the most chea…"
+        },
+        {
+          "line": 16,
+          "column": 147,
+          "match": "cast",
+          "excerpt": "…hants have drainpipes either of sculpted stone, or more often, of ornately cast, fanciful metal pipes, shaped on their outsides to resemble giant scaled s…"
+        }
+      ]
+    },
+    {
+      "original": "paddles",
+      "translation": "лопатка",
+      "context": "плоская основа для листа",
+      "notes": "По описанию крепления, ж., лопатки · RL-008",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 599,
+          "match": "paddles",
+          "excerpt": "…ter cold, but they can be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Castle",
+      "translation": "Замок",
+      "context": "сокращение названия замка Вотердип",
+      "notes": "По Castle Waterdeep из RU-020, м., Замка · RL-008, RL-014",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 20,
+          "match": "castles",
+          "excerpt": "<p align=\"left\">In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, ma…"
+        },
+        {
+          "line": 19,
+          "column": 75,
+          "match": "castles",
+          "excerpt": "<p align=\"left\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb…"
+        }
+      ]
+    },
+    {
+      "original": "Palace",
+      "translation": "Дворец",
+      "context": "резиденция городских властей",
+      "notes": "По контексту Вотердипа, м., Дворца, отдельно от Сюзейла · RL-010, RL-058",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 87,
+          "match": "palaces",
+          "excerpt": "…eft\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb or fall down…"
+        }
+      ]
+    },
+    {
+      "original": "Sword Coast North",
+      "translation": "северное Побережье Мечей",
+      "context": "северная область",
+      "notes": "По Гринвуду, ср., северного Побережья Мечей · RL-012, RL-018, RL-019, RL-051, RL-052, RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 33,
+          "match": "Sword Coast North",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may have eith…"
+        }
+      ]
+    },
+    {
+      "original": "Small Presses of Waterdeep, Part Three",
+      "translation": "Малые печатни Вотердипа, часть 3",
+      "context": "третий выпуск",
+      "notes": "По RL-011, мн., печатен · RL-013",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "serpent",
+      "translation": "змея",
+      "context": "сравнение с быстротой Рамата",
+      "notes": "По образу, ж., змеи · RL-013, RL-038, RL-039, RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 225,
+          "match": "serpents",
+          "excerpt": "…t, fanciful metal pipes, shaped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. Th…"
+        }
+      ]
+    },
+    {
+      "original": "Serpent",
+      "translation": "Змей",
+      "context": "прозвище Элайта",
+      "notes": "По Гринвуду, м., Змея, отдельно от змеи из сравнения в RL-013 · RL-015",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 225,
+          "match": "serpents",
+          "excerpt": "…t, fanciful metal pipes, shaped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. Th…"
+        }
+      ]
+    },
+    {
+      "original": "Dawntree, Part Three",
+      "translation": "Рассветное Древо, часть 3",
+      "context": "третий выпуск о друзьях Тасара",
+      "notes": "По RL-015, ср., Рассветного Древа · RL-017",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "оружие под плащом Ормсиира",
+      "notes": "По Гринвуду, м., меча · RL-018, RL-020, RL-025, RL-064",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 33,
+          "match": "Sword",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they m…"
+        },
+        {
+          "line": 23,
+          "column": 334,
+          "match": "Sword",
+          "excerpt": "…dges by planting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world terms, these are often k…"
+        }
+      ]
+    },
+    {
+      "original": "Sword",
+      "translation": "Меч",
+      "context": "часть прозвища Ларлейка",
+      "notes": "Метафора остроты ума, м., Меча · RL-019",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 33,
+          "match": "Sword",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they m…"
+        },
+        {
+          "line": 23,
+          "column": 334,
+          "match": "Sword",
+          "excerpt": "…dges by planting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world terms, these are often k…"
+        }
+      ]
+    },
+    {
+      "original": "Alustriel's Latest Consort, Part Three",
+      "translation": "Новый возлюбленный Алустриэль, часть 3",
+      "context": "третий выпуск о Ларлейке",
+      "notes": "По заголовку цикла и номеру в HTML, м., нового возлюбленного · RL-021",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "hatches",
+      "translation": "лючки",
+      "context": "маленькие проёмы в дверях или стенах",
+      "notes": "По форме и размеру, мн., лючков · RL-023, RL-025",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 1019,
+          "match": "hatches",
+          "excerpt": "…l braziers are set up and charcoal and kindling are burned, with doors and hatches being opened if the smoke gets too bad.</p>"
+        }
+      ]
+    },
+    {
+      "original": "farm",
+      "translation": "ферма",
+      "context": "хозяйство Шторм",
+      "notes": "По ed-greenwood-elminsters-mysterious-drow-apprentice, ж., фермы · RL-026, RL-029, RL-031, RL-032, RL-043, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 17,
+          "match": "Farm",
+          "excerpt": "<p align=\"left\">Farm fences at their crudest are simply stumps and stones gathered and heaped i…"
+        }
+      ]
+    },
+    {
+      "original": "used",
+      "translation": "те, кем воспользовались",
+      "context": "о людях, которым полагается ответная помощь",
+      "notes": "По ироническим кавычкам автора, передано глаголом · RL-027",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 491,
+          "match": "used",
+          "excerpt": "…oofs, prevent cisterns being popular farther north. Collected rainwater is used for washing, cooking, or even drinking.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Storm Silverhand's Quieter Days, Part Three",
+      "translation": "Тихие дни Шторм Сильверхэнд, часть 3",
+      "context": "название третьей части цикла",
+      "notes": "По title HTML и двум первым частям, мн., Тихих дней · RL-028",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Azoun",
+      "translation": "Азун",
+      "context": "здесь младенец Азун V",
+      "notes": "По полному имени, м., Азуна, отдельно от покойного короля Азуна IV · RL-029",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 27,
+          "match": "Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Aha!\" Azoun exclaimed, in sudden triumph. \"We'll descend yon downspout!\"</b></p>"
+        },
+        {
+          "line": 20,
+          "column": 45,
+          "match": "Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an otherwise…"
+        }
+      ]
+    },
+    {
+      "original": "rod",
+      "translation": "жезл",
+      "context": "знак власти герольда",
+      "notes": "По форме и назначению, м., жезла, отдельно от магического предмета бэйнлара · RL-031",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 248,
+          "match": "rods",
+          "excerpt": "…ts ice from blocking them entirely or at least gives workers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Realm of Nimbral, Part Three",
+      "translation": "Островное государство Нимбрал, часть 3",
+      "context": "заглавие третьей части цикла",
+      "notes": "По заглавию HTML и двум первым частям, ср., Островного государства Нимбрал · RL-032",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "slate",
+      "translation": "сланец",
+      "context": "кровельный камень",
+      "notes": "По материалу крыши, м., сланца · RL-032, RL-062, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 91,
+          "match": "slate",
+          "excerpt": "…>In cities, grander stone buildings usually have roofs of tile, tar-sealed slate, or even metal-plate-over-log (plates that overlap like scale mail, and ar…"
+        }
+      ]
+    },
+    {
+      "original": "shafts",
+      "translation": "шахтные стволы",
+      "context": "вертикальные выработки",
+      "notes": "По устройству рудника, мн., стволов · RL-034",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 92,
+          "match": "shafts",
+          "excerpt": "…In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, made waterproof with pitch or cement. The large size of the shafts preven…"
+        },
+        {
+          "line": 14,
+          "column": 160,
+          "match": "shafts",
+          "excerpt": "…-lined shafts, made waterproof with pitch or cement. The large size of the shafts prevents ice from blocking them entirely or at least gives workers with sc…"
+        }
+      ]
+    },
+    {
+      "original": "rooms",
+      "translation": "комнаты",
+      "context": "ночлег Ралдемарров",
+      "notes": "По расходам в дороге, мн., комнат · RL-039, RL-043, RL-044, RL-045, RL-046, RL-047, RL-048, RL-049, RL-050, RL-051, RL-052, RL-053, RL-054, RL-055, RL-056, RL-057, RL-058, RL-059, RL-060, RL-061, RL-062, RL-063, RL-064, RL-065, RL-066, RL-067, RL-068, RL-069, RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 27,
+          "column": 354,
+          "match": "rooms",
+          "excerpt": "…ing out Realmslore, Realmslore, and more Realmslore. There are still a few rooms in his house with space left to pile up papers in . . .</p>"
+        }
+      ]
+    },
+    {
+      "original": "heat",
+      "translation": "жар",
+      "context": "воздействие на высохшую тэйбру",
+      "notes": "По условиям воспламенения, м., жара, отдельно от особенности ремораза · RL-041",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 924,
+          "match": "heat",
+          "excerpt": "…ch as most warehouses) lack proper chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned,…"
+        }
+      ]
+    },
+    {
+      "original": "braziers",
+      "translation": "жаровни",
+      "context": "источник огня в храмах и на балконах жилых домов",
+      "notes": "По месту разведения огня, мн., жаровен · RL-041, RL-044",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 946,
+          "match": "braziers",
+          "excerpt": "…lack proper chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned, with doors and hatches be…"
+        }
+      ]
+    },
+    {
+      "original": "doors",
+      "translation": "двери",
+      "context": "поверхность для нанесения знаков",
+      "notes": "По месту нанесения, мн., дверей · RL-041, RL-051, RL-064, RL-065, RL-067, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 1009,
+          "match": "doors",
+          "excerpt": "…eded, metal braziers are set up and charcoal and kindling are burned, with doors and hatches being opened if the smoke gets too bad.</p>"
+        }
+      ]
+    },
+    {
+      "original": "The Black Mysteries, Part Three",
+      "translation": "Чёрные тайны, часть 3",
+      "context": "заглавие третьей части цикла",
+      "notes": "По шапке HTML и предыдущим частям, мн., Чёрных тайн · RL-042",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "down",
+      "translation": "усадьба",
+      "context": "богатое сельское подворье",
+      "notes": "По описанию владений купца в обеих первых частях, ж., усадьбы, отдельно от направления Down · RL-043, RL-044, RL-045",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 456,
+          "match": "down",
+          "excerpt": "…of their location) are projecting wooden logs with shallow channels carved down their upper surfaces, that serve to carry water away from buildings, in at…"
+        },
+        {
+          "line": 16,
+          "column": 621,
+          "match": "down",
+          "excerpt": "…be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        },
+        {
+          "line": 18,
+          "column": 534,
+          "match": "down",
+          "excerpt": "…lowly rise to very high temperatures, and then just as slowly brought back down again (to avoid cracking). The result is a self-sealed chimney not very su…"
+        },
+        {
+          "line": 19,
+          "column": 165,
+          "match": "down",
+          "excerpt": "…aces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        },
+        {
+          "line": 24,
+          "column": 36,
+          "match": "down",
+          "excerpt": "<p align=\"left\"><i>So water rushes down, smoke rises up, and thus made wiser, we move on in the next column to gla…"
+        }
+      ]
+    },
+    {
+      "original": "dwelling",
+      "translation": "жилой дом",
+      "context": "основная постройка подворья",
+      "notes": "По назначению, м., дома · RL-043, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 27,
+          "match": "dwellings",
+          "excerpt": "<p align=\"left\">The grand dwellings of nobility and the wealthiest merchants have drainpipes either of sculpte…"
+        },
+        {
+          "line": 18,
+          "column": 728,
+          "match": "dwellings",
+          "excerpt": "…accumulated soot takes light and burns very hot) that often consume wooden dwellings in the Northlands. Please note that many drafty buildings in the North tha…"
+        }
+      ]
+    },
+    {
+      "original": "thornbushes",
+      "translation": "колючий кустарник",
+      "context": "часть живых изгородей",
+      "notes": "По свойству кустов, м., кустарника · RL-043, RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 276,
+          "match": "thornbushes",
+          "excerpt": "…hey are encouraged to grow into tall, nigh-impenetrable hedges by planting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also c…"
+        }
+      ]
+    },
+    {
+      "original": "Melvos Hammerstars, Part Three",
+      "translation": "Мелвос Хаммерстарс, часть 3",
+      "context": "заглавие третьей части цикла о сембийском купце",
+      "notes": "По шапке и очереди, м., Мелвоса Хаммерстарса, ж., части · RL-045",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "The Flourishing Career of Melvos Hammerstars, Part Three",
+      "translation": "Блестящая карьера Мелвоса Хаммерстарса, часть 3",
+      "context": "вариант заглавия третьей части в HTML title",
+      "notes": "По полному заглавию всех восьми выпусков, ж., карьеры · RL-045",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 28,
+          "match": "Part Three",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 52,
+          "match": "Part Three",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "rods",
+      "translation": "стержни",
+      "context": "укрепляют набор стёкол",
+      "notes": "По назначению детали и сравнению с прутьями, мн., стержней · RL-049",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 248,
+          "match": "rods",
+          "excerpt": "…ts ice from blocking them entirely or at least gives workers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        }
+      ]
+    },
+    {
+      "original": "hold",
+      "translation": "удел",
+      "context": "людское владение на северном Побережье Мечей",
+      "notes": "По неопределённому статусу в кавычках, владение людей в отличие от крепости и трюма, м., удела · RL-052",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 69,
+          "match": "holds",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may have either barrels or plungepour…"
+        }
+      ]
+    },
+    {
+      "original": "realms",
+      "translation": "королевства",
+      "context": "малые государства, известные по случайным упоминаниям",
+      "notes": "По кавычкам и малому сроку существования, мн., королевств, отдельно от названия мира · RL-052",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 7,
+          "match": "Realms",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 31,
+          "match": "Realms",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        },
+        {
+          "line": 18,
+          "column": 33,
+          "match": "Realms",
+          "excerpt": "<p align=\"left\">Chimneys in the Realms are almost always of fieldstone, mortared to prevent high windows toppling…"
+        },
+        {
+          "line": 27,
+          "column": 79,
+          "match": "Realms",
+          "excerpt": "…align=\"left\"><b>Ed Greenwood</b> is the man who unleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, scien…"
+        }
+      ]
+    },
+    {
+      "original": "Lucky",
+      "translation": "Счастливчик",
+      "context": "прозвище Морлила",
+      "notes": "По значению, м., Счастливчика · RL-052",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 278,
+          "match": "Lucky",
+          "excerpt": "…ahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "holds",
+      "translation": "трюмы",
+      "context": "помещения для грузов в корпусе корабля",
+      "notes": "По подборке Forging the Realms и морскому контексту, мн., трюмов · RL-053, RL-054",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 69,
+          "match": "holds",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may have either barrels or plungepour…"
+        }
+      ]
+    },
+    {
+      "original": "library",
+      "translation": "библиотека",
+      "context": "сравнение с размерами Вотердипа",
+      "notes": "По Гринвуду, ж., библиотеки · RL-055",
+      "occurrences": [
+        {
+          "line": 27,
+          "column": 128,
+          "match": "libraries",
+          "excerpt": "…nleashed the <b>Forgotten Realms</b> on an unsuspecting world. He works in libraries, writes fantasy, science fiction, horror, mystery, and even romance storie…"
+        }
+      ]
+    },
+    {
+      "original": "hot",
+      "translation": "«горячий»",
+      "context": "краденый предмет, который опасно сбывать",
+      "notes": "По воровскому жаргону, прил., в кавычках · RL-055",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 697,
+          "match": "hot",
+          "excerpt": "…to the \"chimney fires\" (where accumulated soot takes light and burns very hot) that often consume wooden dwellings in the Northlands. Please note that m…"
+        }
+      ]
+    },
+    {
+      "original": "sword",
+      "translation": "меч",
+      "context": "второе звание Стражи",
+      "notes": "По образу оружия и паре с армаром, м., меча, не оружие · RL-057",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 33,
+          "match": "Sword",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they m…"
+        },
+        {
+          "line": 23,
+          "column": 334,
+          "match": "Sword",
+          "excerpt": "…dges by planting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world terms, these are often k…"
+        }
+      ]
+    },
+    {
+      "original": "temple",
+      "translation": "висок",
+      "context": "место, по которому стражник стучит пальцем",
+      "notes": "По анатомии жеста, м., виска, отдельно от храма · RL-058",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 569,
+          "match": "temples",
+          "excerpt": "…tures are almost unknown outside cities, except in large, long-established temples and abbeys (or in buildings erected very near quarries).</p>"
+        }
+      ]
+    },
+    {
+      "original": "messages",
+      "translation": "послания",
+      "context": "то, что купец передавал за плату",
+      "notes": "По способу доставки, мн., посланий, не заклинание message · RL-060, RL-072",
+      "occurrences": [
+        {
+          "line": 17,
+          "column": 220,
+          "match": "messages",
+          "excerpt": "…climbing thieves, lovers, eloping or fleeing folk, servants bearing secret messages, or eavesdropping kings.</p>"
+        }
+      ]
+    },
+    {
+      "original": "rooftop",
+      "translation": "крыша",
+      "context": "выход первого перехода в Арабеле",
+      "notes": "По положению над зданием, ж., крыши · RL-060, RL-064, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 232,
+          "match": "rooftop",
+          "excerpt": "…can be made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cisterns can be…"
+        }
+      ]
+    },
+    {
+      "original": "tile",
+      "translation": "черепица",
+      "context": "кровельный материал",
+      "notes": "По описанию крыш и примечанию 1, ж., черепицы, одна плитка — черепица · RL-062, RL-065, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 74,
+          "match": "tile",
+          "excerpt": "<p align=\"left\">In cities, grander stone buildings usually have roofs of tile, tar-sealed slate, or even metal-plate-over-log (plates that overlap like…"
+        },
+        {
+          "line": 13,
+          "column": 132,
+          "match": "tile",
+          "excerpt": "…in the warm South of Faerûn, drainpipes tend to be sections of cylindrical tile made with a flaring flange at one end so the section \"above\" can slide int…"
+        },
+        {
+          "line": 13,
+          "column": 246,
+          "match": "tiles",
+          "excerpt": "…end so the section \"above\" can slide into it. Each joint where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; i…"
+        }
+      ]
+    },
+    {
+      "original": "channels",
+      "translation": "пазы",
+      "context": "направляющие для оконных решёток внутри дома",
+      "notes": "По способу установки, мн., пазов, отдельно от водостоков · RL-062",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 440,
+          "match": "channels",
+          "excerpt": "…ongues\" because of their location) are projecting wooden logs with shallow channels carved down their upper surfaces, that serve to carry water away from buil…"
+        }
+      ]
+    },
+    {
+      "original": "channels",
+      "translation": "канавки",
+      "context": "водостоки вдоль улиц",
+      "notes": "По направлению дождевой воды, мн., канавок, отдельно от пазов для решёток · RL-062",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 440,
+          "match": "channels",
+          "excerpt": "…ongues\" because of their location) are projecting wooden logs with shallow channels carved down their upper surfaces, that serve to carry water away from buil…"
+        }
+      ]
+    },
+    {
+      "original": "braziers",
+      "translation": "жаровни",
+      "context": "переносные обогреватели и открытые чаши для масла или свечей в Утмире",
+      "notes": "По функции и устройству, мн., жаровен, отдельно от храмовых и балконных · RL-062, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 946,
+          "match": "braziers",
+          "excerpt": "…lack proper chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned, with doors and hatches be…"
+        }
+      ]
+    },
+    {
+      "original": "kindling",
+      "translation": "растопка",
+      "context": "добавка к углю в турлах",
+      "notes": "По назначению при разжигании, ж., растопки · RL-062, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 983,
+          "match": "kindling",
+          "excerpt": "…rmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned, with doors and hatches being opened if the smoke gets too bad.…"
+        }
+      ]
+    },
+    {
+      "original": "paddles",
+      "translation": "лопатки",
+      "context": "скребки при мытье",
+      "notes": "По форме и назначению, мн., лопаток, отдельно от основы газетного листка · RL-063",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 599,
+          "match": "paddles",
+          "excerpt": "…ter cold, but they can be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        }
+      ]
+    },
+    {
+      "original": "fence",
+      "translation": "скупщик краденого",
+      "context": "посредник Повелителей Теней",
+      "notes": "По воровскому смыслу слова, м., скупщика · RL-065",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 32,
+          "match": "fence",
+          "excerpt": "<p align=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through…"
+        },
+        {
+          "line": 20,
+          "column": 87,
+          "match": "fence",
+          "excerpt": "…eft\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an otherwise featureless field.</b></p>"
+        },
+        {
+          "line": 23,
+          "column": 22,
+          "match": "fences",
+          "excerpt": "<p align=\"left\">Farm fences at their crudest are simply stumps and stones gathered and heaped in a lin…"
+        },
+        {
+          "line": 23,
+          "column": 345,
+          "match": "fences",
+          "excerpt": "…nting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world terms, these are often known as \"spl…"
+        },
+        {
+          "line": 23,
+          "column": 435,
+          "match": "fences",
+          "excerpt": "…common (in modern real-world terms, these are often known as \"split-rail\" fences): timbers placed in zig-zag fashion, ends overlapping like interwoven fing…"
+        }
+      ]
+    },
+    {
+      "original": "chimneys",
+      "translation": "дымоходы",
+      "context": "принадлежность комнат в доме Мрельды",
+      "notes": "По условию самостоятельного обогрева, мн., дымоходов · RL-066",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 17,
+          "match": "Chimneys",
+          "excerpt": "<p align=\"left\">Chimneys in the Realms are almost always of fieldstone, mortared to prevent high wi…"
+        },
+        {
+          "line": 18,
+          "column": 182,
+          "match": "chimneys",
+          "excerpt": "…oppling or collapsing them. In some Southern lands (such as the Tashalar), chimneys are built first, before a building is erected around them, and made of sto…"
+        },
+        {
+          "line": 18,
+          "column": 884,
+          "match": "chimneys",
+          "excerpt": "…that have dirt or cobblestone floors (such as most warehouses) lack proper chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up a…"
+        },
+        {
+          "line": 19,
+          "column": 100,
+          "match": "chimneys",
+          "excerpt": "…largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Rural Realms Architecture",
+      "translation": "Сельская архитектура Королевств",
+      "context": "название цикла RL-070–073",
+      "notes": "По предмету и словарному названию мира, ж., архитектуры · RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Rural Realms Architecture",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Rural Realms Architecture",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "Dragon Queen",
+      "translation": "Королева Дракона",
+      "context": "прозвание Филфаэрил, жены короля Кормира",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, ж., Королевы Дракона, отдельно от WN-027 и Тиамат · RL-070, RL-072",
+      "occurrences": [
+        {
+          "line": 8,
+          "column": 30,
+          "match": "Dragon Queen",
+          "excerpt": "<p align=\"left\"><b>\"Oh?\" The Dragon Queen eyed the feature her husband was grandly pointing to with deep suspicion.…"
+        }
+      ]
+    },
+    {
+      "original": "steading",
+      "translation": "«хутор»",
+      "context": "местное название отдельно стоящего дома на ферме",
+      "notes": "По подборке Гринвуда и объяснению автора, м., хутора · RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 55,
+          "match": "steadings",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may have either barrels or…"
+        }
+      ]
+    },
+    {
+      "original": "mud",
+      "translation": "глина",
+      "context": "влажная земля для заделки стыков",
+      "notes": "По употреблению в качестве штукатурки, ж., глины · RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 274,
+          "match": "mud",
+          "excerpt": "…an slide into it. Each joint where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have t…"
+        }
+      ]
+    },
+    {
+      "original": "logs",
+      "translation": "брёвна",
+      "context": "стеновой материал на севере",
+      "notes": "По конструкции сруба, мн., брёвен · RL-070, RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 422,
+          "match": "logs",
+          "excerpt": "…y called \"corner tongues\" because of their location) are projecting wooden logs with shallow channels carved down their upper surfaces, that serve to carr…"
+        },
+        {
+          "line": 11,
+          "column": 673,
+          "match": "logs",
+          "excerpt": "…rainbarrels would cause such dampness, crude troughs made of hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        },
+        {
+          "line": 15,
+          "column": 192,
+          "match": "logs",
+          "excerpt": "…s sealed with cement, or (on the most cheaply made buildings) hollowed-out logs or bound-together log sections (sealed with cement or pitch). Wooden pipes…"
+        }
+      ]
+    },
+    {
+      "original": "hatches",
+      "translation": "люки",
+      "context": "запираемые изнутри выходы с чердака на крышу",
+      "notes": "По проходу для человека, мн., люков, отдельно от дверных лючков в RL-023 · RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 1019,
+          "match": "hatches",
+          "excerpt": "…l braziers are set up and charcoal and kindling are burned, with doors and hatches being opened if the smoke gets too bad.</p>"
+        }
+      ]
+    },
+    {
+      "original": "chimney",
+      "translation": "дымовая труба",
+      "context": "возвышается над крышей и требует ремонта",
+      "notes": "По месту на крыше и RL-072, ж., трубы, отдельно от дымохода в комнате · RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 17,
+          "match": "Chimneys",
+          "excerpt": "<p align=\"left\">Chimneys in the Realms are almost always of fieldstone, mortared to prevent high wi…"
+        },
+        {
+          "line": 18,
+          "column": 182,
+          "match": "chimneys",
+          "excerpt": "…oppling or collapsing them. In some Southern lands (such as the Tashalar), chimneys are built first, before a building is erected around them, and made of sto…"
+        },
+        {
+          "line": 18,
+          "column": 382,
+          "match": "chimney",
+          "excerpt": "…led surface on the inside when subjected to very high temperatures. So the chimney is raised, a fire is built in its hearth that's carefully tended to slowly…"
+        },
+        {
+          "line": 18,
+          "column": 594,
+          "match": "chimney",
+          "excerpt": "…y brought back down again (to avoid cracking). The result is a self-sealed chimney not very susceptible to the \"chimney fires\" (where accumulated soot takes…"
+        },
+        {
+          "line": 18,
+          "column": 631,
+          "match": "chimney",
+          "excerpt": "…racking). The result is a self-sealed chimney not very susceptible to the \"chimney fires\" (where accumulated soot takes light and burns very hot) that often…"
+        },
+        {
+          "line": 18,
+          "column": 884,
+          "match": "chimneys",
+          "excerpt": "…that have dirt or cobblestone floors (such as most warehouses) lack proper chimneys entirely; if warmth or cooking-heat is needed, metal braziers are set up a…"
+        },
+        {
+          "line": 19,
+          "column": 100,
+          "match": "chimneys",
+          "excerpt": "…largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough inside for an adult human to climb or fall down.</p>"
+        }
+      ]
+    },
+    {
+      "original": "posts",
+      "translation": "стойки",
+      "context": "вертикальные опоры крыши",
+      "notes": "По конструкции каркаса, мн., стоек · RL-071",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 524,
+          "match": "posts",
+          "excerpt": "…rs placed in zig-zag fashion, ends overlapping like interwoven fingers, so posts aren't necessary.</p>"
+        }
+      ]
+    },
+    {
+      "original": "drainpipes",
+      "translation": "водосточные трубы",
+      "context": "предмет следующего выпуска",
+      "notes": "По RL-072, мн., труб · RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 449,
+          "match": "drainpipes",
+          "excerpt": "…the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone structures are almost unknown outside cities,…"
+        },
+        {
+          "line": 13,
+          "column": 86,
+          "match": "drainpipes",
+          "excerpt": "…left\">Where hard freezes are rare or unknown, in the warm South of Faerûn, drainpipes tend to be sections of cylindrical tile made with a flaring flange at one…"
+        },
+        {
+          "line": 14,
+          "column": 47,
+          "match": "drainpipes",
+          "excerpt": "<p align=\"left\">In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, made waterproof with pitch or ce…"
+        },
+        {
+          "line": 15,
+          "column": 42,
+          "match": "drainpipes",
+          "excerpt": "<p align=\"left\">Buildings in cities have drainpipes and gutters made of either cast iron, hollowed-out stone sections sealed w…"
+        },
+        {
+          "line": 16,
+          "column": 83,
+          "match": "drainpipes",
+          "excerpt": "…n=\"left\">The grand dwellings of nobility and the wealthiest merchants have drainpipes either of sculpted stone, or more often, of ornately cast, fanciful metal…"
+        },
+        {
+          "line": 17,
+          "column": 94,
+          "match": "drainpipes",
+          "excerpt": "…vern-tales and adventurers' lurid yarns to the contrary, very few external drainpipes are strong enough to take the weight of climbing thieves, lovers, eloping…"
+        }
+      ]
+    },
+    {
+      "original": "farm fences",
+      "translation": "изгороди на фермах",
+      "context": "место возможных затруднений для искателей приключений",
+      "notes": "По анонсу и RL-072, мн., изгородей · RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 17,
+          "match": "Farm fences",
+          "excerpt": "<p align=\"left\">Farm fences at their crudest are simply stumps and stones gathered and heaped in a lin…"
+        }
+      ]
+    },
+    {
+      "original": "fences",
+      "translation": "изгороди",
+      "context": "сельские ограждения",
+      "notes": "По описанию в RL-072, мн., изгородей, отдельно от скупщиков краденого · RL-071, RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 22,
+          "match": "fences",
+          "excerpt": "<p align=\"left\">Farm fences at their crudest are simply stumps and stones gathered and heaped in a lin…"
+        },
+        {
+          "line": 23,
+          "column": 345,
+          "match": "fences",
+          "excerpt": "…nting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world terms, these are often known as \"spl…"
+        },
+        {
+          "line": 23,
+          "column": 435,
+          "match": "fences",
+          "excerpt": "…common (in modern real-world terms, these are often known as \"split-rail\" fences): timbers placed in zig-zag fashion, ends overlapping like interwoven fing…"
+        }
+      ]
+    },
+    {
+      "original": "Rural Realms Architecture (Part Three)",
+      "translation": "Сельская архитектура Королевств, часть 3",
+      "context": "третья из четырёх статей о сельских постройках",
+      "notes": "По RL-070 и авторской нумерации, ж., части · RL-072",
+      "occurrences": [
+        {
+          "line": 1,
+          "column": 1,
+          "match": "Rural Realms Architecture (Part Three)",
+          "excerpt": "Rural Realms Architecture (Part Three)"
+        },
+        {
+          "line": 3,
+          "column": 25,
+          "match": "Rural Realms Architecture (Part Three)",
+          "excerpt": "<p><b>Realmslore</b> <b>Rural Realms Architecture (Part Three)</b> <i>By Ed Greenwood</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "downspout",
+      "translation": "водосточная труба",
+      "context": "по ней Азун предлагает спуститься с крыши",
+      "notes": "По corner downspouts из RL-062 и drainpipes из RL-071, ж., трубы · RL-072",
+      "occurrences": [
+        {
+          "line": 7,
+          "column": 82,
+          "match": "downspout",
+          "excerpt": "…gn=\"left\"><b>\"Aha!\" Azoun exclaimed, in sudden triumph. \"We'll descend yon downspout!\"</b></p>"
+        },
+        {
+          "line": 8,
+          "column": 163,
+          "match": "downspout",
+          "excerpt": "…ting to with deep suspicion. \"Just how <i>quickly</i> will we descend 'yon downspout'?\"</b></p>"
+        },
+        {
+          "line": 10,
+          "column": 39,
+          "match": "downspout",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs drain off to), or even (in m…"
+        },
+        {
+          "line": 11,
+          "column": 88,
+          "match": "downspouts",
+          "excerpt": "…ft\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may have either barrels or plungepours. At the lowest points…"
+        }
+      ]
+    },
+    {
+      "original": "dew",
+      "translation": "роса",
+      "context": "влага, от которой укрывает крыша",
+      "notes": "По подборке Гринвуда, ж., росы · RL-072",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 86,
+          "match": "dew",
+          "excerpt": "…left\">Roofs exist to keep what's under them sheltered from rain, snow, and dew, from the worst of the wind and cold, and to keep out climbing (and, in ju…"
+        }
+      ]
+    },
+    {
+      "original": "vermin",
+      "translation": "вредная живность",
+      "context": "лазящие и ползающие животные",
+      "notes": "По упоминанию непрошеных гостей в доме, ж., вредной живности, отдельно от типа существ · RL-072",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 183,
+          "match": "vermin",
+          "excerpt": "…the wind and cold, and to keep out climbing (and, in jungles, slithering) vermin and birds. Most roofs in Faerûn leak, some of them copiously and in many p…"
+        }
+      ]
+    },
+    {
+      "original": "rainwater",
+      "translation": "дождевая вода",
+      "context": "осадки, которые отводят или собирают с крыш",
+      "notes": "По функциям водостоков, ж., воды · RL-072",
+      "occurrences": [
+        {
+          "line": 9,
+          "column": 303,
+          "match": "rainwater",
+          "excerpt": "…some of them copiously and in many places, so either shedding or gathering rainwater is a very real concern.</p>"
+        },
+        {
+          "line": 10,
+          "column": 478,
+          "match": "rainwater",
+          "excerpt": "…f ice up on roofs, prevent cisterns being popular farther north. Collected rainwater is used for washing, cooking, or even drinking.</p>"
+        }
+      ]
+    },
+    {
+      "original": "downspout barrels",
+      "translation": "бочки под водосточными трубами",
+      "context": "ёмкости для дождевой воды",
+      "notes": "По месту установки, мн., бочек · RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 39,
+          "match": "downspout barrels",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs drain off to), or even (in many urba…"
+        }
+      ]
+    },
+    {
+      "original": "plungepours",
+      "translation": "«водосборники»",
+      "context": "пруды для сбора воды с крыш",
+      "notes": "По пояснению Гринвуда и функции, мн., водосборников · RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 59,
+          "match": "plungepours",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs drain off to), or even (in many urban settings whe…"
+        },
+        {
+          "line": 11,
+          "column": 139,
+          "match": "plungepours",
+          "excerpt": "…and holds usually lack downspouts, though they may have either barrels or plungepours. At the lowest points of their roofs (the \"downward\" corners, plus sometim…"
+        }
+      ]
+    },
+    {
+      "original": "ponds",
+      "translation": "пруды",
+      "context": "вырытые водосборники",
+      "notes": "По форме и способу устройства, мн., прудов · RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 73,
+          "match": "ponds",
+          "excerpt": "<p align=\"left\">Water is collected in downspout barrels, \"plungepours\" (ponds dug where roofs drain off to), or even (in many urban settings where build…"
+        }
+      ]
+    },
+    {
+      "original": "rooftop cisterns",
+      "translation": "цистерны на крышах",
+      "context": "городские ёмкости для сбора дождевой воды",
+      "notes": "По расположению и массе воды, мн., цистерн · RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 232,
+          "match": "rooftop cisterns",
+          "excerpt": "…can be made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cisterns can be seen; th…"
+        }
+      ]
+    },
+    {
+      "original": "cisterns",
+      "translation": "цистерны",
+      "context": "резервуары для сбора воды",
+      "notes": "По контексту хранения дождевой воды, мн., цистерн · RL-072",
+      "occurrences": [
+        {
+          "line": 10,
+          "column": 240,
+          "match": "cisterns",
+          "excerpt": "…made strong enough to support the great weight of stored water) in rooftop cisterns. Waterdeep is about the most northerly city where cisterns can be seen; th…"
+        },
+        {
+          "line": 10,
+          "column": 299,
+          "match": "cisterns",
+          "excerpt": "…ter) in rooftop cisterns. Waterdeep is about the most northerly city where cisterns can be seen; the long frozen months, and the problems they bring of having…"
+        },
+        {
+          "line": 10,
+          "column": 430,
+          "match": "cisterns",
+          "excerpt": "…oblems they bring of having huge, heavy blocks of ice up on roofs, prevent cisterns being popular farther north. Collected rainwater is used for washing, cook…"
+        }
+      ]
+    },
+    {
+      "original": "holds",
+      "translation": "скотоводческие усадьбы",
+      "context": "хозяйства, где выращивают скот и сеют для собственных нужд",
+      "notes": "По пояснению в RL-073, мн., усадеб, отдельно от трюмов · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 69,
+          "match": "holds",
+          "excerpt": "<p align=\"left\">The Moonsea and Sword Coast North log steadings and holds usually lack downspouts, though they may have either barrels or plungepour…"
+        }
+      ]
+    },
+    {
+      "original": "downward",
+      "translation": "«нижние»",
+      "context": "об углах крыши, где собирается вода",
+      "notes": "По расположению в низких точках ската, мн., прил. · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 194,
+          "match": "downward",
+          "excerpt": "…e either barrels or plungepours. At the lowest points of their roofs (the \"downward\" corners, plus sometimes in the middle of a roof, added when age has cause…"
+        }
+      ]
+    },
+    {
+      "original": "tongues",
+      "translation": "«языки»",
+      "context": "выступающие брёвна с желобком для отвода воды",
+      "notes": "По форме и авторскому образу, мн., языков, отдельно от заклинания · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 322,
+          "match": "tongues",
+          "excerpt": "…roof, added when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are…"
+        },
+        {
+          "line": 11,
+          "column": 332,
+          "match": "Tongues",
+          "excerpt": "…d when age has caused the roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting…"
+        },
+        {
+          "line": 11,
+          "column": 364,
+          "match": "tongues",
+          "excerpt": "…o sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting wooden logs with shallow channe…"
+        },
+        {
+          "line": 12,
+          "column": 412,
+          "match": "tongues",
+          "excerpt": "…yles\" (spouts) project water out from the building like the aforementioned tongues, or spit water directly into drainpipes. Such stout, elaborate stone struc…"
+        }
+      ]
+    },
+    {
+      "original": "corner tongues",
+      "translation": "«угловые языки»",
+      "context": "обычное название водосливов на углах кровли",
+      "notes": "По месту крепления, мн., языков · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 357,
+          "match": "corner tongues",
+          "excerpt": "…roof to sag in the middle), they have \"tongues.\" Tongues (usually called \"corner tongues\" because of their location) are projecting wooden logs with shallow channe…"
+        }
+      ]
+    },
+    {
+      "original": "shallow channels",
+      "translation": "неглубокие желобки",
+      "context": "выемки в брёвнах для стока воды",
+      "notes": "По устройству языка, мн., желобков · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 432,
+          "match": "shallow channels",
+          "excerpt": "…corner tongues\" because of their location) are projecting wooden logs with shallow channels carved down their upper surfaces, that serve to carry water away from buil…"
+        }
+      ]
+    },
+    {
+      "original": "rainbarrels",
+      "translation": "бочки для дождевой воды",
+      "context": "ёмкости у домов",
+      "notes": "По назначению, мн., бочек · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 599,
+          "match": "rainbarrels",
+          "excerpt": "…ings, in attempts to prevent flooding inside. Where leaking or overflowing rainbarrels would cause such dampness, crude troughs made of hollowed-out logs are oft…"
+        }
+      ]
+    },
+    {
+      "original": "troughs",
+      "translation": "корыта",
+      "context": "долблёные отводы для перелива из бочек",
+      "notes": "По форме и способу изготовления из бревна, мн., корыт · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 644,
+          "match": "troughs",
+          "excerpt": "…Where leaking or overflowing rainbarrels would cause such dampness, crude troughs made of hollowed-out logs are often rigged up to drain away excess water f…"
+        }
+      ]
+    },
+    {
+      "original": "hollowed-out logs",
+      "translation": "выдолбленные брёвна",
+      "context": "материал для желобов и труб",
+      "notes": "По ручной обработке, мн., брёвен · RL-072",
+      "occurrences": [
+        {
+          "line": 11,
+          "column": 660,
+          "match": "hollowed-out logs",
+          "excerpt": "…r overflowing rainbarrels would cause such dampness, crude troughs made of hollowed-out logs are often rigged up to drain away excess water from the barrels.</p>"
+        },
+        {
+          "line": 15,
+          "column": 179,
+          "match": "hollowed-out logs",
+          "excerpt": "…stone sections sealed with cement, or (on the most cheaply made buildings) hollowed-out logs or bound-together log sections (sealed with cement or pitch). Wooden pipes…"
+        }
+      ]
+    },
+    {
+      "original": "tar-sealed slate",
+      "translation": "просмолённый сланец",
+      "context": "кровельный материал городских домов",
+      "notes": "По гидроизоляции, м., сланца · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 80,
+          "match": "tar-sealed slate",
+          "excerpt": "…lign=\"left\">In cities, grander stone buildings usually have roofs of tile, tar-sealed slate, or even metal-plate-over-log (plates that overlap like scale mail, and ar…"
+        }
+      ]
+    },
+    {
+      "original": "metal-plate-over-log",
+      "translation": "брёвна под металлическими пластинами",
+      "context": "тип городских крыш",
+      "notes": "По расположению перекрывающихся пластин, мн., брёвен · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 106,
+          "match": "metal-plate-over-log",
+          "excerpt": "…nder stone buildings usually have roofs of tile, tar-sealed slate, or even metal-plate-over-log (plates that overlap like scale mail, and are sealed with pitch), descendi…"
+        }
+      ]
+    },
+    {
+      "original": "gutters",
+      "translation": "желоба",
+      "context": "отводы для воды по краю крыши",
+      "notes": "По пути воды к углам и трубам, мн., желобов · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 213,
+          "match": "gutters",
+          "excerpt": "…t overlap like scale mail, and are sealed with pitch), descending to metal gutters (\"eavestroughs\" to many real-world modern folk) that channel water to lowe…"
+        },
+        {
+          "line": 15,
+          "column": 57,
+          "match": "gutters",
+          "excerpt": "<p align=\"left\">Buildings in cities have drainpipes and gutters made of either cast iron, hollowed-out stone sections sealed with cement,…"
+        }
+      ]
+    },
+    {
+      "original": "eavestroughs",
+      "translation": "«карнизные желоба»",
+      "context": "название желобов в современном мире",
+      "notes": "По упоминанию свеса кровли и противопоставлению обычному названию, мн., желобов · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 223,
+          "match": "eavestroughs",
+          "excerpt": "…like scale mail, and are sealed with pitch), descending to metal gutters (\"eavestroughs\" to many real-world modern folk) that channel water to lower roof corners.…"
+        }
+      ]
+    },
+    {
+      "original": "gargoyles",
+      "translation": "«горгульи»",
+      "context": "украшенные каменные водосливы",
+      "notes": "По архитектурному назначению и форме «горгульи» из подборки Гринвуда, мн., горгулий, отдельно от существ · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 332,
+          "match": "gargoyles",
+          "excerpt": "…odern folk) that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tong…"
+        }
+      ]
+    },
+    {
+      "original": "spouts",
+      "translation": "водосливы",
+      "context": "пояснение к «горгульям»",
+      "notes": "По назначению выбрасывать поток воды, мн., водосливов · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 344,
+          "match": "spouts",
+          "excerpt": "…that channel water to lower roof corners. There, ornate stone \"gargoyles\" (spouts) project water out from the building like the aforementioned tongues, or s…"
+        }
+      ]
+    },
+    {
+      "original": "abbeys",
+      "translation": "аббатства",
+      "context": "религиозные обители с каменными постройками",
+      "notes": "По соседству с храмами, мн., аббатств · RL-072",
+      "occurrences": [
+        {
+          "line": 12,
+          "column": 581,
+          "match": "abbeys",
+          "excerpt": "…most unknown outside cities, except in large, long-established temples and abbeys (or in buildings erected very near quarries).</p>"
+        }
+      ]
+    },
+    {
+      "original": "cylindrical tile",
+      "translation": "керамические цилиндры",
+      "context": "звенья южных водосточных труб",
+      "notes": "По форме полой трубы из обожжённой глины, мн., цилиндров, отдельно от черепицы · RL-072",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 120,
+          "match": "cylindrical tile",
+          "excerpt": "…or unknown, in the warm South of Faerûn, drainpipes tend to be sections of cylindrical tile made with a flaring flange at one end so the section \"above\" can slide int…"
+        }
+      ]
+    },
+    {
+      "original": "flaring flange",
+      "translation": "раструб",
+      "context": "расширение на конце звена трубы",
+      "notes": "По способу соединения звеньев, м., раструба · RL-072",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 149,
+          "match": "flaring flange",
+          "excerpt": "…of Faerûn, drainpipes tend to be sections of cylindrical tile made with a flaring flange at one end so the section \"above\" can slide into it. Each joint where thes…"
+        }
+      ]
+    },
+    {
+      "original": "drain-tiles",
+      "translation": "керамические звенья водостока",
+      "context": "части керамической водосточной трубы",
+      "notes": "По назначению и устройству, мн., звеньев · RL-072",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 240,
+          "match": "drain-tiles",
+          "excerpt": "…t one end so the section \"above\" can slide into it. Each joint where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; i…"
+        }
+      ]
+    },
+    {
+      "original": "lime",
+      "translation": "известь",
+      "context": "составляющая цемента",
+      "notes": "По способу заделки стыков, ж., извести · RL-072",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 282,
+          "match": "lime",
+          "excerpt": "…into it. Each joint where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal…"
+        }
+      ]
+    },
+    {
+      "original": "cement",
+      "translation": "цемент",
+      "context": "смесь глины и извести",
+      "notes": "По авторскому пояснению, м., цемента · RL-072",
+      "occurrences": [
+        {
+          "line": 13,
+          "column": 292,
+          "match": "cement",
+          "excerpt": "…Each joint where these drain-tiles meet is sealed with a mud and lime mix (cement) to keep it from leaking; it's not uncommon to have to reseal such joints…"
+        },
+        {
+          "line": 14,
+          "column": 130,
+          "match": "cement",
+          "excerpt": "…es tend to be very large stone-lined shafts, made waterproof with pitch or cement. The large size of the shafts prevents ice from blocking them entirely or…"
+        },
+        {
+          "line": 15,
+          "column": 131,
+          "match": "cement",
+          "excerpt": "…gutters made of either cast iron, hollowed-out stone sections sealed with cement, or (on the most cheaply made buildings) hollowed-out logs or bound-togeth…"
+        },
+        {
+          "line": 15,
+          "column": 241,
+          "match": "cement",
+          "excerpt": "…e buildings) hollowed-out logs or bound-together log sections (sealed with cement or pitch). Wooden pipes seldom last more than a single season without pres…"
+        },
+        {
+          "line": 16,
+          "column": 450,
+          "match": "cement",
+          "excerpt": "…loys, are actually lengths that bolt together and are sealed with pitch or cement inside. They tend to rust quickly, and they get very brittle in winter col…"
+        }
+      ]
+    },
+    {
+      "original": "stone-lined shafts",
+      "translation": "облицованные камнем шахты",
+      "context": "замковые водостоки",
+      "notes": "По размерам и функции, мн., шахт, отдельно от горных выработок · RL-072",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 80,
+          "match": "stone-lined shafts",
+          "excerpt": "…lign=\"left\">In castles all across Faerûn, drainpipes tend to be very large stone-lined shafts, made waterproof with pitch or cement. The large size of the shafts preven…"
+        }
+      ]
+    },
+    {
+      "original": "scraping-rods",
+      "translation": "шесты со скребками",
+      "context": "приспособление для скалывания льда",
+      "notes": "По работе внутри шахты, мн., шестов · RL-072",
+      "occurrences": [
+        {
+          "line": 14,
+          "column": 239,
+          "match": "scraping-rods",
+          "excerpt": "…ts prevents ice from blocking them entirely or at least gives workers with scraping-rods room to chip at ice that <i>does</i> threaten to choke off a pipe.</p>"
+        }
+      ]
+    },
+    {
+      "original": "cast iron",
+      "translation": "чугун",
+      "context": "материал городских труб и желобов",
+      "notes": "По виду металла, м., чугуна · RL-072",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 80,
+          "match": "cast iron",
+          "excerpt": "…lign=\"left\">Buildings in cities have drainpipes and gutters made of either cast iron, hollowed-out stone sections sealed with cement, or (on the most cheaply m…"
+        }
+      ]
+    },
+    {
+      "original": "stone sections",
+      "translation": "каменные звенья",
+      "context": "звенья водостоков с выдолбленной серединой",
+      "notes": "По устройству трубы, мн., звеньев · RL-072",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 104,
+          "match": "stone sections",
+          "excerpt": "…cities have drainpipes and gutters made of either cast iron, hollowed-out stone sections sealed with cement, or (on the most cheaply made buildings) hollowed-out l…"
+        }
+      ]
+    },
+    {
+      "original": "bound-together log sections",
+      "translation": "связанные вместе отрезки брёвен",
+      "context": "материал дешёвых труб",
+      "notes": "По описанию сборки и заделки стыков, мн., отрезков · RL-072",
+      "occurrences": [
+        {
+          "line": 15,
+          "column": 200,
+          "match": "bound-together log sections",
+          "excerpt": "…with cement, or (on the most cheaply made buildings) hollowed-out logs or bound-together log sections (sealed with cement or pitch). Wooden pipes seldom last more than a single…"
+        }
+      ]
+    },
+    {
+      "original": "sculpted stone",
+      "translation": "резной камень",
+      "context": "материал водосточных труб знати",
+      "notes": "По украшениям на поверхности, м., камня · RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 104,
+          "match": "sculpted stone",
+          "excerpt": "…ellings of nobility and the wealthiest merchants have drainpipes either of sculpted stone, or more often, of ornately cast, fanciful metal pipes, shaped on their ou…"
+        }
+      ]
+    },
+    {
+      "original": "scaled serpents",
+      "translation": "чешуйчатые змеи",
+      "context": "украшение наружной стороны труб",
+      "notes": "По виду животных, мн., змей · RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 218,
+          "match": "scaled serpents",
+          "excerpt": "…ely cast, fanciful metal pipes, shaped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. Th…"
+        }
+      ]
+    },
+    {
+      "original": "dolphins",
+      "translation": "дельфины",
+      "context": "украшение труб цепочкой из животных",
+      "notes": "По описанию хвостов, мн., дельфинов · RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 252,
+          "match": "dolphins",
+          "excerpt": "…aped on their outsides to resemble giant scaled serpents, dragons, rows of dolphins swallowing each other's tails, and the like. The pipes, either of iron or…"
+        }
+      ]
+    },
+    {
+      "original": "alloys",
+      "translation": "сплавы",
+      "context": "разноцветные металлы для труб",
+      "notes": "По материалу, мн., сплавов · RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 373,
+          "match": "alloys",
+          "excerpt": "…e like. The pipes, either of iron or most often of various colorfully hued alloys, are actually lengths that bolt together and are sealed with pitch or ceme…"
+        }
+      ]
+    },
+    {
+      "original": "daubing-paddles",
+      "translation": "лопатки для обмазки",
+      "context": "длинные приспособления для заделки труб изнутри",
+      "notes": "По способу обработки стыков, мн., лопаток · RL-072",
+      "occurrences": [
+        {
+          "line": 16,
+          "column": 591,
+          "match": "daubing-paddles",
+          "excerpt": "…e in winter cold, but they can be resealed for some years by means of long daubing-paddles reached up or down them from a removed section.</p>"
+        }
+      ]
+    },
+    {
+      "original": "hearth",
+      "translation": "очаг",
+      "context": "где разводят огонь при строительстве трубы",
+      "notes": "По обжигу дымовой трубы снизу, м., очага · RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 424,
+          "match": "hearth",
+          "excerpt": "…o very high temperatures. So the chimney is raised, a fire is built in its hearth that's carefully tended to slowly rise to very high temperatures, and then…"
+        },
+        {
+          "line": 19,
+          "column": 41,
+          "match": "hearths",
+          "excerpt": "<p align=\"left\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough i…"
+        }
+      ]
+    },
+    {
+      "original": "glassy, sealed surface",
+      "translation": "непроницаемая стекловидная поверхность",
+      "context": "внутреннее покрытие дымовой трубы",
+      "notes": "По плавлению камня при обжиге, ж., поверхности · RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 296,
+          "match": "glassy",
+          "excerpt": "…ding is erected around them, and made of stones that partially melt into a glassy, sealed surface on the inside when subjected to very high temperatures. So…"
+        },
+        {
+          "line": 18,
+          "column": 304,
+          "match": "sealed surface",
+          "excerpt": "…erected around them, and made of stones that partially melt into a glassy, sealed surface on the inside when subjected to very high temperatures. So the chimney is…"
+        }
+      ]
+    },
+    {
+      "original": "chimney fires",
+      "translation": "«пожары в трубах»",
+      "context": "возгорание сажи в дымоходе",
+      "notes": "По авторскому пояснению, мн., пожаров · RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 631,
+          "match": "chimney fires",
+          "excerpt": "…racking). The result is a self-sealed chimney not very susceptible to the \"chimney fires\" (where accumulated soot takes light and burns very hot) that often consum…"
+        }
+      ]
+    },
+    {
+      "original": "soot",
+      "translation": "сажа",
+      "context": "горючие отложения в дымовой трубе",
+      "notes": "По описанию пожаров, ж., сажи · RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 665,
+          "match": "soot",
+          "excerpt": "…led chimney not very susceptible to the \"chimney fires\" (where accumulated soot takes light and burns very hot) that often consume wooden dwellings in the…"
+        }
+      ]
+    },
+    {
+      "original": "cobblestone floors",
+      "translation": "булыжные полы",
+      "context": "полы северных построек без дымовых труб",
+      "notes": "По материалу, мн., полов · RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 827,
+          "match": "cobblestone floors",
+          "excerpt": "…nds. Please note that many drafty buildings in the North that have dirt or cobblestone floors (such as most warehouses) lack proper chimneys entirely; if warmth or cook…"
+        }
+      ]
+    },
+    {
+      "original": "charcoal",
+      "translation": "древесный уголь",
+      "context": "топливо жаровен",
+      "notes": "По perfumed charcoal из RL-062, м., угля · RL-072",
+      "occurrences": [
+        {
+          "line": 18,
+          "column": 970,
+          "match": "charcoal",
+          "excerpt": "…tirely; if warmth or cooking-heat is needed, metal braziers are set up and charcoal and kindling are burned, with doors and hatches being opened if the smoke…"
+        }
+      ]
+    },
+    {
+      "original": "grand hearths",
+      "translation": "«большие очаги»",
+      "context": "кухонные очаги с особо просторными дымоходами",
+      "notes": "По размерам и месту в дворцовой кухне, мн., очагов · RL-072",
+      "occurrences": [
+        {
+          "line": 19,
+          "column": 35,
+          "match": "grand hearths",
+          "excerpt": "<p align=\"left\">Only the largest \"grand hearths\" in the kitchens of great castles and palaces have chimneys large enough i…"
+        }
+      ]
+    },
+    {
+      "original": "King Azoun",
+      "translation": "король Азун",
+      "context": "король Кормира, муж Филфаэрил",
+      "notes": "По Azoun в словаре и RL-071, м., короля Азуна · RL-072",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 40,
+          "match": "King Azoun",
+          "excerpt": "<p align=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an otherwise…"
+        }
+      ]
+    },
+    {
+      "original": "hedge fence",
+      "translation": "живая изгородь",
+      "context": "изгородь посреди поля",
+      "notes": "По растительной преграде, ж., изгороди · RL-072",
+      "occurrences": [
+        {
+          "line": 20,
+          "column": 81,
+          "match": "hedge fence",
+          "excerpt": "…ign=\"left\"><b>\"Ah, yes, a fence,\" King Azoun pointed out, gesturing to the hedge fence, which ran through an otherwise featureless field.</b></p>"
+        }
+      ]
+    },
+    {
+      "original": "stumps",
+      "translation": "пни",
+      "context": "материал простой изгороди",
+      "notes": "По ряду камней и пней, мн., пней · RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 57,
+          "match": "stumps",
+          "excerpt": "<p align=\"left\">Farm fences at their crudest are simply stumps and stones gathered and heaped in a line. Often such barriers go wild with…"
+        }
+      ]
+    },
+    {
+      "original": "scrub trees",
+      "translation": "низкорослые деревца",
+      "context": "поросль у запущенных изгородей",
+      "notes": "По зарастанию кустарником, мн., деревцев · RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 164,
+          "match": "scrub trees",
+          "excerpt": "…eaped in a line. Often such barriers go wild with neglect (into a hedge of scrub trees and tangled shrubs), or they are encouraged to grow into tall, nigh-impene…"
+        }
+      ]
+    },
+    {
+      "original": "edible berry-bushes",
+      "translation": "кусты со съедобными ягодами",
+      "context": "растения для живой изгороди",
+      "notes": "По свойству ягод и описанию посадок, мн., кустов · RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 300,
+          "match": "edible berry-bushes",
+          "excerpt": "…ow into tall, nigh-impenetrable hedges by planting thornbushes, especially edible berry-bushes, along them. \"Sword-sag\" fences are also common (in modern real-world term…"
+        }
+      ]
+    },
+    {
+      "original": "posts",
+      "translation": "столбы",
+      "context": "опоры, не нужные зигзагообразным изгородям",
+      "notes": "По способу укладки концов жердей, мн., столбов · RL-072",
+      "occurrences": [
+        {
+          "line": 23,
+          "column": 524,
+          "match": "posts",
+          "excerpt": "…rs placed in zig-zag fashion, ends overlapping like interwoven fingers, so posts aren't necessary.</p>"
+        }
+      ]
+    },
+    {
+      "original": "Vangerdahast",
+      "translation": "Вангердагаст",
+      "context": "маг, чья сфера переносит королевскую чету",
+      "notes": "По подборке Гринвуда и ed-greenwood-filfaeril-selazair-obarskyr-queen-fee, м., Вангердагаста · RL-072",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 196,
+          "match": "Vangerdahast",
+          "excerpt": "…what features are to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky…"
+        }
+      ]
+    },
+    {
+      "original": "teleportation orb",
+      "translation": "сфера телепортации",
+      "context": "волшебный предмет Вангердагаста",
+      "notes": "По форме и функции, ж., сферы телепортации · RL-072",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 215,
+          "match": "teleportation orb",
+          "excerpt": "…to be found in most villages. Which also tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    },
+    {
+      "original": "King and Queen of Cormyr",
+      "translation": "король и королева Кормира",
+      "context": "Азун и Филфаэрил",
+      "notes": "По парному упоминанию титулов, род. короля и королевы Кормира · RL-072",
+      "occurrences": [
+        {
+          "line": 24,
+          "column": 252,
+          "match": "King and Queen of Cormyr",
+          "excerpt": "…lso tells us where Vangerdahast's new teleportation orb will be taking the King and Queen of Cormyr. Lucky folk.</i></p>"
+        }
+      ]
+    }
+  ]
+}
