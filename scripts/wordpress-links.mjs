@@ -4,6 +4,9 @@ const archive = "https://cyborgsandmages.wordpress.com";
 const destinations = new Map([
 	["/category/articles/our-materials/cored20rpg", "/core-d20/1/"],
 	["/feed", "/rss.xml"],
+	["/2018/04/bratstvo-plashhej-pravila-dlya-ligi-avan", "/posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd/"],
+	["/2020/03/avtomaticheskij-master-podzemelij", "/posts/translations/technicshistory-the-automated-dungeon-master/"],
+	["/2022/07/клерики-дварфов", "/posts/forgotten-realms/dwarven-priesthood/"],
 	["/2020/06/глава-3-политика-и-власть", "/posts/articles/cityscape-politika-i-vlast/"],
 	["/2020/06/глава-5-играем-в-городе", "/posts/articles/cityscape-igraem-v-gorode/"],
 	["/2022/07/dnd-economy-part-1", "/posts/articles/economy-dnd-model-1/"],

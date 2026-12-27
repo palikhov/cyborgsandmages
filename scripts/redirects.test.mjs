@@ -49,12 +49,32 @@ test("archive shortcuts and generated links agree, keeping query and fragment", 
 });
 
 test("legacy tag links match Astro targets and the retired tool stays temporary", () => {
-	for (const [old, current] of Object.entries(legacyTags)) {
-		const source = "/tags/" + old.replace(" ", "(%20| )") + "{/}?";
-		const rule = local.find(r => r.source === source);
-		assert.equal(rule?.destination, tagPath(current));
-		assert.equal(rule.permanent, true);
+	const rules = local.filter(rule => rule.source.startsWith("/tags/"));
+	const matching = path => rules.filter(rule => new RegExp("^" + rule.source.replace("{/}?", "/?") + "$").test(path));
+	for (const [old, current] of Object.entries({
+		...legacyTags,
+		"D&amp;D 5e 2024": "D&D 2024",
+		"D&amp;D Adventurers League": "D&D Adventurers League"
+	})) {
+		const target = tagPath(current);
+		assert.deepEqual(matching(target), []);
+		for (const segment of new Set([old, encodeURI(old), encodeURIComponent(old)])) {
+			for (const slash of ["", "/"]) {
+				const path = "/tags/" + segment + slash;
+				const matches = matching(path);
+				assert.equal(matches.length, 1, path);
+				assert.equal(matches[0].destination, target);
+				assert.equal(matches[0].permanent, true);
+				assert.equal(pageHref(path), target);
+				assert.equal(pageHref(origin + path + "?ref=1#p"), origin + target + "?ref=1#p");
+			}
+		}
 	}
+	for (const path of ["/tags/Cypher/", "/tags/Basheer/2/", "/tags/D&amp;D/", "/tags/%ZZ/"]) {
+		assert.deepEqual(matching(path), []);
+		assert.equal(pageHref(path), path);
+	}
+	assert.equal(pageHref("https://example.com/tags/Basheer/"), "https://example.com/tags/Basheer/");
 	const tool = local.find(rule => rule.source === "/seven-hexes{/}?");
 	assert.equal(tool.destination, "/posts/articles/index-hexcrawl/");
 	assert.equal(tool.permanent, false);

@@ -75,6 +75,24 @@
 			"permanent": true
 		},
 		{
+			"source": "/2018/04/bratstvo-plashhej-pravila-dlya-ligi-avan{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd/",
+			"permanent": true
+		},
+		{
+			"source": "/2020/03/avtomaticheskij-master-podzemelij{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/translations/technicshistory-the-automated-dungeon-master/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/07/(%D0%BA%D0%BB%D0%B5%D1%80%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B2%D0%B0%D1%80%D1%84%D0%BE%D0%B2|клерики-дварфов){/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/posts/forgotten-realms/dwarven-priesthood/",
+			"permanent": true
+		},
+		{
 			"source": "/2022/07/dnd-economy-part-1{/}?",
 			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
 			"destination": "https://cyborgsandmages.com/posts/articles/economy-dnd-model-1/",
@@ -103,6 +121,30 @@
 			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
 			"destination": "https://cyborgsandmages.com/posts/articles/index-hexcrawl/",
 			"permanent": false
+		},
+		{
+			"source": "/tags/Basheer{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/Basheer%20Ghouse/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/(%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%8B|Переводы){/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/D(&|%26|&amp;|%26amp;|%26amp%3B|&amp%3B)D(%20| )5e(%20| )2024{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/D&D%202024/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/D(&amp;|%26amp;|%26amp%3B|&amp%3B)D(%20| )Adventurers(%20| )League{/}?",
+			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
+			"destination": "https://cyborgsandmages.com/tags/D&D%20Adventurers%20League/",
+			"permanent": true
 		},
 		{
 			"source": "/tags/Cormyr{/}?",
@@ -139,6 +181,21 @@
 			"permanent": true
 		},
 		{
+			"source": "/2018/04/bratstvo-plashhej-pravila-dlya-ligi-avan{/}?",
+			"destination": "/posts/forgotten-realms/bratstvo-plashej-pravila-dlya-ligi-avantyuristov-dandd/",
+			"permanent": true
+		},
+		{
+			"source": "/2020/03/avtomaticheskij-master-podzemelij{/}?",
+			"destination": "/posts/translations/technicshistory-the-automated-dungeon-master/",
+			"permanent": true
+		},
+		{
+			"source": "/2022/07/(%D0%BA%D0%BB%D0%B5%D1%80%D0%B8%D0%BA%D0%B8-%D0%B4%D0%B2%D0%B0%D1%80%D1%84%D0%BE%D0%B2|клерики-дварфов){/}?",
+			"destination": "/posts/forgotten-realms/dwarven-priesthood/",
+			"permanent": true
+		},
+		{
 			"source": "/2022/07/dnd-economy-part-1{/}?",
 			"destination": "/posts/articles/economy-dnd-model-1/",
 			"permanent": true
@@ -162,6 +219,26 @@
 			"source": "/seven-hexes{/}?",
 			"destination": "/posts/articles/index-hexcrawl/",
 			"permanent": false
+		},
+		{
+			"source": "/tags/Basheer{/}?",
+			"destination": "/tags/Basheer%20Ghouse/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/(%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%8B|Переводы){/}?",
+			"destination": "/tags/%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/D(&|%26|&amp;|%26amp;|%26amp%3B|&amp%3B)D(%20| )5e(%20| )2024{/}?",
+			"destination": "/tags/D&D%202024/",
+			"permanent": true
+		},
+		{
+			"source": "/tags/D(&amp;|%26amp;|%26amp%3B|&amp%3B)D(%20| )Adventurers(%20| )League{/}?",
+			"destination": "/tags/D&D%20Adventurers%20League/",
+			"permanent": true
 		},
 		{
 			"source": "/tags/Cormyr{/}?",

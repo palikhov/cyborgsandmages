@@ -41,11 +41,14 @@ test("exclude only the legacy tag redirects from the tag sitemap", () => {
 	assert.equal(isIndexablePath("/posts/articles/about-cr-20/"), true);
 });
 
-test("robots excludes Meta-WebIndexer and Baiduspider while keeping pages and previews open to other crawlers", () => {
+test("robots excludes only the specified crawlers and keeps other crawlers and previews open", () => {
 	const lines = readFileSync(new URL("../public/robots.txt", import.meta.url), "utf8")
 		.split(/\r?\n/).map(line => line.trim()).filter(line => line && !line.startsWith("#"));
 	assert.deepEqual(lines, [
 		"User-agent: Meta-WebIndexer", "User-agent: Baiduspider", "User-agent: Baiduspider-render",
+		"User-agent: ShapBot", "User-agent: GPTBot",
+		"User-agent: AhrefsBot", "User-agent: seranking-backlinks", "User-agent: SERankingBacklinksBot",
+		"User-agent: ClaudeBot", "User-agent: Meta-ExternalAgent",
 		"Disallow: /",
 		"User-agent: *", "Disallow: /_vercel/insights/", "Allow: /",
 		"Sitemap: https://cyborgsandmages.com/sitemap-index.xml"

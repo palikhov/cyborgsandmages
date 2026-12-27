@@ -1,6 +1,13 @@
 User-agent: Meta-WebIndexer
 User-agent: Baiduspider
 User-agent: Baiduspider-render
+User-agent: ShapBot
+User-agent: GPTBot
+User-agent: AhrefsBot
+User-agent: seranking-backlinks
+User-agent: SERankingBacklinksBot
+User-agent: ClaudeBot
+User-agent: Meta-ExternalAgent
 Disallow: /
 
 User-agent: *

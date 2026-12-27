@@ -10,11 +10,11 @@ import { wordpressHref } from "./wordpress-links.mjs";
 const { redirects } = JSON.parse(readFileSync(new URL("../vercel.json", import.meta.url), "utf8"));
 
 test("internal links skip the verified WordPress redirects, preserving queries and fragments", () => {
-	const routes = redirects.filter(rule => !rule.has && /^\/(2022\/|category\/|feed\{)/.test(rule.source));
-	assert.equal(routes.length, 5);
+	const routes = redirects.filter(rule => !rule.has && /^\/(20\d\d\/|category\/|feed\{)/.test(rule.source));
+	assert.equal(routes.length, 8);
 	for (const { source, destination, permanent } of routes) {
 		assert.equal(permanent, true);
-		const path = source.replace("{/}?", "");
+		const path = source.replace("{/}?", "").replace(/\((%[^|]+)\|[^)]+\)/, "$1");
 		for (const prefix of ["", "https://cyborgsandmages.com"]) {
 			assert.equal(wordpressHref(prefix + path + "/?ref=a#p"), destination + "?ref=a#p");
 			assert.equal(wordpressHref(prefix + path), destination);
@@ -30,6 +30,7 @@ test("match Cyrillic permalinks in either encoding and keep separate chapters", 
 		assert.equal(wordpressHref(url), "/posts/articles/cityscape-politika-i-vlast/");
 	}
 	assert.equal(wordpressHref("/2020/06/глава-5-играем-в-городе/"), "/posts/articles/cityscape-igraem-v-gorode/");
+	assert.equal(wordpressHref("/2022/07/клерики-дварфов/"), "/posts/forgotten-realms/dwarven-priesthood/");
 	assert.equal(wordpressHref("/2019/10/broadsheets/"), "https://cyborgsandmages.wordpress.com/2019/10/06/broadsheets/");
 });
 

@@ -15,10 +15,13 @@ export function isPlaceholder(slug: string) {
 export const legacyTags = {
 	"Forgotten Realms": "Забытые Королевства",
 	Cormyr: "Кормир",
-	Waterdeep: "Глубоководье"
+	Waterdeep: "Глубоководье",
+	Basheer: "Basheer Ghouse",
+	Переводы: "Перевод",
+	"D&D 5e 2024": "D&D 2024"
 };
 
-const redirectPaths = new Set(Object.keys(legacyTags).map(tag => "/tags/" + encodeURIComponent(tag)));
+const redirectPaths = new Set(Object.keys(legacyTags).map(tag => "/tags/" + encodeURI(tag)));
 
 export function isIndexablePath(pathname: string) {
 	const path = pathname.replace(/\/$/, "");
