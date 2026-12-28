@@ -1,0 +1,50 @@
+name: Publish to Contabo
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: contabo-production
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    if: github.repository == 'palikhov/cyborgsandmages' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      # The VPS reads GitHub's public run metadata and fetches main itself.
+      # No server credentials, repository code or third-party actions run here.
+      - name: Wait for the exact release and check public HTTPS
+        shell: bash
+        run: |
+          set -euo pipefail
+          url=https://cyborgsandmages.com
+          run="$GITHUB_RUN_ID.$GITHUB_RUN_ATTEMPT"
+          last=""
+          for i in {1..270}; do
+            status=$(curl -fsS --max-time 10 --retry 1 "$url/.well-known/cnm-deploy.json?run=$run" || :)
+            phase=$(jq -er --arg run "$run" --arg sha "$GITHUB_SHA" \
+              'select(.run == $run and .sha == $sha) | .phase' <<<"$status" 2>/dev/null || :)
+            if [[ -n "$phase" && "$phase" != "$last" ]]; then
+              printf '%s: %s\n' "$(date -u)" "$phase"
+              last=$phase
+            fi
+            case "$phase" in
+              live)
+                curl -fsS --retry 3 --max-time 20 "$url/" -o homepage
+                grep -Fq 'Киборги и Чародеи' homepage
+                curl -fsS --retry 3 --max-time 20 "$url/random-article?preview=1" | jq -e '.href | startswith("/posts/")'
+                echo "Published $GITHUB_SHA to $url" >> "$GITHUB_STEP_SUMMARY"
+                exit 0 ;;
+              failed|rolled-back|superseded|rollback-error)
+                echo "::error::Contabo deployment ended in state $phase. See the VPS deployment journal."
+                exit 1 ;;
+            esac
+            sleep 15
+          done
+          echo "::error::No matching deployment confirmation from Contabo"
+          exit 1

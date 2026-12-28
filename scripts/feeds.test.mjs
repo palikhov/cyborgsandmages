@@ -36,6 +36,15 @@ test("one sitemap removes one discovery request and keeps the old index availabl
 	assert.equal(await readFile(join(source, "robots.txt"), "utf8"), robots);
 });
 
+test("standalone publishes robots in place and preserves both sitemaps", async t => {
+	const { source, index } = await fixture(t, ["sitemap-0.xml"]);
+	await writeFile(join(source, "sitemap-0.xml"), "<urlset/>");
+	await publishSitemaps(source);
+	assert.equal(await readFile(join(source, "robots.txt"), "utf8"), robots.replace(indexName, "sitemap-0.xml"));
+	assert.equal(await readFile(join(source, indexName), "utf8"), index);
+	assert.equal(await readFile(join(source, "sitemap-0.xml"), "utf8"), "<urlset/>");
+});
+
 test("a split sitemap restores index discovery and publishes every part", async t => {
 	const parts = ["sitemap-0.xml", "sitemap-1.xml"];
 	const { source, output, index } = await fixture(t, parts);

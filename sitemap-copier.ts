@@ -5,7 +5,7 @@ import * as path from "node:path";
 
 // Keep the public index for existing submissions. Only skip the intermediate
 // request in robots.txt when Astro lists exactly one published sitemap.
-export async function publishSitemaps(source: string, destination: string) {
+export async function publishSitemaps(source: string, destination = source) {
 	const files = (await readdir(source)).filter(file => /^sitemap-(?:index|\d+)\.xml$/.test(file));
 	const index = await readFile(path.join(source, "sitemap-index.xml"), "utf8");
 	const locations = Array.from(index.matchAll(/<loc>([^<]+)<\/loc>/g), match => match[1]);
@@ -14,8 +14,10 @@ export async function publishSitemaps(source: string, destination: string) {
 		const name = path.basename(new URL(url).pathname);
 		if (!files.includes(name)) throw new Error(`Missing sitemap: ${name}`);
 	}
-	for (const file of files) {
-		await copyFile(path.join(source, file), path.join(destination, file));
+	if (path.resolve(source) !== path.resolve(destination)) {
+		for (const file of files) {
+			await copyFile(path.join(source, file), path.join(destination, file));
+		}
 	}
 
 	const robots = await readFile(path.join(source, "robots.txt"), "utf8");
@@ -26,12 +28,12 @@ export async function publishSitemaps(source: string, destination: string) {
 	await writeFile(path.join(destination, "robots.txt"), result);
 }
 
-export function sitemapCopier(): AstroIntegration {
+export function sitemapCopier(destination?: string): AstroIntegration {
 	return {
 		name: "sitemap-copier",
 		hooks: {
 			"astro:build:done": async ({ dir }) => {
-				await publishSitemaps(fileURLToPath(dir), "./.vercel/output/static");
+				await publishSitemaps(fileURLToPath(dir), destination);
 			}
 		}
 	};

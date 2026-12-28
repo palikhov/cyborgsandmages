@@ -1,0 +1,19 @@
+[Unit]
+Description=Publish an active GitHub Actions run for cyborgsandmages.com
+After=network-online.target cnm-web.service
+Wants=network-online.target
+ConditionPathExists=!/etc/cnm/deploy-paused
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/cnm-deploy
+ExecStopPost=/usr/local/sbin/cnm-deploy --recover
+TimeoutStartSec=70min
+TimeoutStopSec=90s
+UMask=0022
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+RuntimeDirectory=cnm-canary
+ReadWritePaths=/srv/cnm /run/lock
+NoNewPrivileges=true

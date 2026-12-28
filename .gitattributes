@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+.github/workflows/*.yml text eol=lf
+deploy/contabo/auto/* text eol=lf
+deploy/contabo/*.inc text eol=lf

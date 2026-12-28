@@ -8,6 +8,7 @@ import rehypeSlug from "rehype-slug";
 import sitemap from "@astrojs/sitemap";
 import svelte from "@astrojs/svelte";
 import tailwind from "@astrojs/tailwind";
+import node from "@astrojs/node";
 import vercel from "@astrojs/vercel";
 
 import { isIndexablePath } from "./src/utils/indexing.ts";
@@ -18,6 +19,7 @@ import { articleImages } from "./scripts/article-images.mjs";
 import { wordpressHref } from "./scripts/wordpress-links.mjs";
 import { sitemapCopier } from "./sitemap-copier.ts";
 
+const contabo = process.env.CNM_TARGET === "contabo";
 const illustrations = articleImages();
 const singlePages = new Set(
 	readdirSync(new URL("./src/content/singles/", import.meta.url))
@@ -52,7 +54,7 @@ export default defineConfig({
 	output: "static",
 	// Preload on a mouse press in BaseLayout. Hover prefetch causes a second HTML request on click.
 	prefetch: false,
-	adapter: vercel({
+	adapter: contabo ? node({ mode: "standalone" }) : vercel({
 		// Analytics.astro owns both the script and pageviews, including client navigation.
 		includeFiles: Array.from({ length: partCount }, (_, part) => `dist/client${previewPath(part)}`)
 	}),
@@ -113,8 +115,8 @@ export default defineConfig({
 			}
 		},
 		sitemap({ filter: (page) => isIndexablePath(new URL(page).pathname) }),
-		sitemapCopier(),
-		{
+		sitemapCopier(contabo ? undefined : "./.vercel/output/static"),
+		!contabo && {
 			name: "render-size",
 			hooks: {
 				"astro:build:done": ({ logger }) => reportRenderSize(logger, partCount)

@@ -19,7 +19,7 @@ export const POST: APIRoute = async ({ request }) => {
 	const { title, author } = article.data;
 
 	const result = await streamText({
-		model: groq("llama-3.3-70b-versatile"),
+		model: groq(process.env.GROQ_MODEL || "llama-3.3-70b-versatile"),
 		temperature: 0.5,
 		maxTokens: 6000,
 		system: `You are an expert assistant specializing in summarizing articles. Follow these guidelines:

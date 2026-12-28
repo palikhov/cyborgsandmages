@@ -1,10 +1,11 @@
 ---
+const useInsights = process.env.CNM_TARGET !== "contabo";
 const insights = import.meta.env.DEV
 	? "https://cdn.vercel-insights.com/v1/script.debug.js"
 	: "/_vercel/insights/script.js";
 ---
 
-<script is:inline>
+<script is:inline data-insights={useInsights ? "on" : "off"}>
 	(() => {
 		if (window.siteAnalyticsStarted) return;
 		window.siteAnalyticsStarted = true;
@@ -14,11 +15,12 @@ const insights = import.meta.env.DEV
 		window.gtag("js", new Date());
 		window.gtag("config", "G-ND6YW3GY5W", { send_page_view: false });
 
-		window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+		const trackVercel = document.currentScript.dataset.insights === "on";
+		if (trackVercel) window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 		// The SDK reads location when it drains its queue. Keep each original URL,
 		// including the query string, even if several swaps happened before it loaded.
 		const urls = [];
-		window.va("beforeSend", event => {
+		if (trackVercel) window.va("beforeSend", event => {
 			if (event.type !== "pageview" || !urls.length) return event;
 			return { ...event, url: urls.shift() };
 		});
@@ -28,8 +30,10 @@ const insights = import.meta.env.DEV
 		function pageView() {
 			if (location.pathname === lastPath) return;
 			lastPath = location.pathname;
-			urls.push(location.href);
-			window.va("pageview", {});
+			if (trackVercel) {
+				urls.push(location.href);
+				window.va("pageview", {});
+			}
 
 			// Match GA's default page_location, which excludes the fragment.
 			const url = location.href.split("#", 1)[0];
@@ -47,5 +51,5 @@ const insights = import.meta.env.DEV
 		document.addEventListener("astro:after-swap", pageView);
 	})();
 </script>
-<script is:inline async data-disable-auto-track="true" src={insights}></script>
+{useInsights && <script is:inline async data-disable-auto-track="true" src={insights}></script>}
 <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-ND6YW3GY5W"></script>

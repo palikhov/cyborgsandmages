@@ -46,6 +46,6 @@ export async function bundlePagefind(directory) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-	const bundled = await bundlePagefind(".vercel/output/static/pagefind");
+	const bundled = await bundlePagefind(process.argv[2] ?? ".vercel/output/static/pagefind");
 	console.log(bundled ? "Bundled Pagefind startup resources" : "Keeping original Pagefind worker");
 }

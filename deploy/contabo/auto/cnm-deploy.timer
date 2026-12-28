@@ -1,0 +1,10 @@
+[Unit]
+Description=Look for an active GitHub Actions deployment
+
+[Timer]
+OnBootSec=75s
+OnUnitInactiveSec=125s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

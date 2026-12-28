@@ -6,7 +6,19 @@ import { runInNewContext } from "node:vm";
 
 const read = path => readFileSync(new URL(path, import.meta.url), "utf8");
 const component = read("../src/components/Analytics.astro");
-const source = component.split("<script is:inline>")[1].split("</script>")[0];
+const source = component.match(/<script is:inline data-insights=[^>]+>([\s\S]+?)<\/script>/)[1];
+
+test("Contabo records Google pageviews without queuing Vercel events", () => {
+	const window = {};
+	const document = Object.assign(new EventTarget(), { currentScript: { dataset: { insights: "off" } } });
+	const location = new URL("https://site.test/");
+	runInNewContext(source, { window, document, location });
+	location.pathname = "/search/";
+	document.dispatchEvent(new Event("astro:after-swap"));
+	assert.equal(window.va, undefined);
+	assert.equal(window.vaq, undefined);
+	assert.equal(window.dataLayer.filter(([, name]) => name === "page_view").length, 2);
+});
 
 test("only the shared head loads the counters and automatic pageviews are disabled", () => {
 	const layout = read("../src/layouts/BaseLayout.astro");
@@ -20,6 +32,7 @@ test("only the shared head loads the counters and automatic pageviews are disabl
 for (const delayed of [false, true]) {
 	test(`one view per committed path with ${delayed ? "queued" : "ready"} Vercel analytics`, () => {
 		const document = Object.assign(new EventTarget(), { title: "Start", referrer: "https://example.org/" });
+		document.currentScript = { dataset: { insights: "on" } };
 		const location = new URL("https://site.test/?utm_source=test#intro");
 		const views = [];
 		let beforeSend;
