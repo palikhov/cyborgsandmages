@@ -116,6 +116,7 @@
 - `DragnaCarta`
 - `Dump Stat`
 - `Dwiz`
+- `Echohawk`
 - `elmcat`
 - `Eric Diaz`
 - `Erik Scott de Bie`
@@ -368,6 +369,7 @@
 | `DragnaCarta` | `DragnaCarta` |
 | `Dump Stat` | `Dump Stat` |
 | `Dwiz` | `Dwiz` |
+| `Echohawk` | `Echohawk` |
 | `elmcat` | `elmcat` |
 | `Ed Greenwood` | `Эд Гринвуд` |
 | `Eric Diaz` | `Eric Diaz` |

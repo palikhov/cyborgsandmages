@@ -3512,6 +3512,10 @@
 - `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
 - `src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx`
 
+## <http://www.dndlead.com/Grenadier/100s.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <http://www.dragonsfoot.org>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
@@ -5301,6 +5305,10 @@
 ## <https://bearded-devil.com/2018/05/10/hex-session-xxii-5th-edition-actual-play-chateau-de-la-marche-pt-1>
 
 - `src/content/posts/translations/bearded-devil-how-i-run-a-citycrawl-campaign.mdx`
+
+## <https://bg3.wiki/wiki/Xorn_Scales>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://blackarmada.com/lovecraftesque>
 
@@ -7283,6 +7291,10 @@
 
 - `src/content/posts/translations/tabletopbuilds-locate-object.mdx`
 
+## <https://en.wikipedia.org/wiki/Trilobozoa>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://en.wikipedia.org/wiki/Trolley_problem>
 
 - `src/content/posts/translations/alexandrian-ptolus-moral-dilemmas-of-magic.mdx`
@@ -7478,6 +7490,10 @@
 ## <https://forgottenrealms.fandom.com/wiki/Evermoors>
 
 - `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki/Faerzress>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Far_Realm>
 
@@ -8127,6 +8143,10 @@
 
 - `src/content/posts/translations/delta-ghouls-through-literature.mdx`
 
+## <https://lparchive.org/Eye-of-the-Beholder-Trilogy/Update%2011>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://ludusludorum.com/2014/10/21/dice-unloaded-making-mr-grip-wight-2>
 
 - `src/content/posts/translations/ludusludorum-exemplary-elves-1.mdx`
@@ -8439,6 +8459,10 @@
 ## <https://oldschoolessentials.necroticgnome.com/srd/index.php/Designing_a_Dungeon>
 
 - `src/content/posts/translations/d4caltrops-dungeon-stocking-expanded.mdx`
+
+## <https://omniversal-battlefield.fandom.com/wiki/The_Enfield_Horror>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://one-shot.fandom.com/wiki/Campaign:Leenik_Geelo>
 
@@ -9858,9 +9882,21 @@
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://store.steampowered.com/app/1086940>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://store.steampowered.com/app/1434950/HighFleet>
 
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
+
+## <https://store.steampowered.com/app/1882260/Eye_of_the_Beholder>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://store.steampowered.com/app/1904600/Dark_Sun_Shattered_Lands>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://store.steampowered.com/app/377520/Pike_and_Shot__Campaigns>
 
@@ -14484,6 +14520,10 @@
 
 - `src/content/posts/forgotten-realms/portals-of-thay.mdx`
 
+## <https://web.archive.org/web/20021202012942/http://www.wizards.com/dnd/files/OA_Start_End.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://web.archive.org/web/20030417192803/http://www.wizards.com:80/catalog/product.asp?wtc11989>
 
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
@@ -14491,6 +14531,14 @@
 ## <https://web.archive.org/web/20030421231844/http://www.wizards.com:80/default.asp?x=books/fr/conflict>
 
 - `src/content/posts/forgotten-realms/personalities-of-the-silver-marches.mdx`
+
+## <https://web.archive.org/web/20030802232016/http://www.wizards.com/default.asp?x=dnd/mm/20030516a>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://web.archive.org/web/20030814051414/http://www.wizards.com/dnd/files/Dos_Donts.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://web.archive.org/web/20030823060503/http://www.wizards.com/dnd/article.asp?x=dnd/dx20020121x7>
 
@@ -14505,6 +14553,10 @@
 - `src/content/posts/forgotten-realms/border-kingdoms-adaerglast-the-land-of-mages.mdx`
 - `src/content/posts/forgotten-realms/border-kingdoms-alamontyr.mdx`
 - `src/content/posts/forgotten-realms/border-kingdoms-introduction.mdx`
+
+## <https://web.archive.org/web/20060409202900/http://www.wizards.com/dnd/files/DnD35_update_booklet.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://web.archive.org/web/20060724133603/http:/shadow.wizards.com/default.asp?x=dnd/dd/20060707a>
 
@@ -14565,6 +14617,14 @@
 ## <https://web.archive.org/web/20130405150054/http:/www.wizards.com/DnD/Article.aspx?x=dnd/4ll/20120409>
 
 - `src/content/posts/translations/dmdavid-dd-2024-lost-speed-of-play.mdx`
+
+## <https://web.archive.org/web/20130706113049/http://www.wizards.com/default.asp?x=dnd/mm/20001001a>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://web.archive.org/web/20130729123936/http://wizards.com/dnd/Article.aspx?x=dnd/4wand/20130723>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://web.archive.org/web/20140715051206/http:/www.wizards.com/dnd/article.aspx?x=dnd/4ll/20120604>
 
@@ -15776,13 +15836,73 @@
 - `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
 - `src/content/posts/translations/mokeiev-random-encounters.mdx`
 
+## <https://www.dmsguild.com/en/product/123270/ghosts-of-dragonspear-castle-d-d-next>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/153640/dungeon-199-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/161664/dragon-420-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/16865/monstrous-manual-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/en/product/16865/monstrous-manual-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-rpgnet-review-legions-of-hell.mdx`
 
+## <https://www.dmsguild.com/en/product/17002/monster-manual-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/17003/players-handbook-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/17004/dungeon-master-s-guide-1e?src=hottest_filtered>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/170096/unearthed-arcana-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/17043/d3-vault-of-the-drow-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/170491/ddex2-16-boltsmelter-s-book-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/en/product/17390/guide-to-hell-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-rpgnet-review-legions-of-hell.mdx`
+
+## <https://www.dmsguild.com/en/product/17431/wgr4-the-marklands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/277526/ccc-pretz-pla02-a-mine-of-their-own>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/299061/ccc-tts-1-three-moles-for-father-octavius>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/3738/d20-future-d20m>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/561865/official-advanced-dungeons-dragons-coloring-album>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/110212/H1-Keep-on-the-Shadowfell--QuickStart-Rules-4e>
 
@@ -15791,6 +15911,10 @@
 ## <https://www.dmsguild.com/product/120836/Dark-Sun-Fury-of-the-Wastewalker-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/121102/Monster-Manual-2-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/121710/Players-Option-Heroes-of-the-Feywild-4e>
 
@@ -15804,6 +15928,10 @@
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://www.dmsguild.com/product/130333/Deities-and-Demigods-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/133464/Dark-Sun-Creature-Catalog-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
@@ -15816,9 +15944,18 @@
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://www.dmsguild.com/product/148765/Monster-Manual-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/149132/Dungeon-Masters-Guide-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/149853/The-Plane-Below-Secrets-of-the-Elemental-Chaos-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/150473/Eberron-Campaign-Guide-4e>
 
@@ -15839,15 +15976,21 @@
 ## <https://www.dmsguild.com/product/163174/Neverwinter-Campaign-Setting-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/164603/Underdark-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/166079/Legacy-of-the-Crystal-Shard-Next?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-legacy-crystal-shard.mdx`
 - `src/content/posts/translations/alexandrian-spectrum-of-prep.mdx`
+
+## <https://www.dmsguild.com/product/16782/Forgotten-Realms-Campaign-Set-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16782/Forgotten-Realms-Campaign-Set-1e?affiliate_id=81207>
 
@@ -15856,6 +15999,10 @@
 ## <https://www.dmsguild.com/product/16783/City-System-1e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
+
+## <https://www.dmsguild.com/product/16785/The-Ruins-of-Undermountain-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16785/The-Ruins-of-Undermountain-2e?affiliate_id=81207>
 
@@ -15873,25 +16020,161 @@
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16797/Forgotten-Realms-Adventures-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16800/H1-Bloodstone-Pass-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/16802/FR1-Waterdeep-and-the-North-1e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
+
+## <https://www.dmsguild.com/product/16806/FR4-The-Magister-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16807/FR6-Dreams-of-the-Red-Wizards-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16809/FRC2-Curse-of-the-Azure-Bonds-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16813/FRE3-Waterdeep-1e-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16816/FR9-The-Bloodstone-Lands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16820/FRA2-Black-Courser-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16822/FR11-Dwarves-Deep-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16823/FA1-Halls-of-the-High-King-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16827/FR13-Anauroch-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16835/FRQ2-Hordes-of-Dragonspear-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/16836/Volos-Guide-to-Waterdeep-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
+
+## <https://www.dmsguild.com/product/16839/FOR4-The-Code-of-the-Harpers-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/168539/Menzoberranzan-City-of-Intrigue-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://www.dmsguild.com/product/16864/Players-Option--Spells--Magic-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16869/AlQadim-Land-of-Fate-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16871/AlQadim-Arabian-Adventures-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16872/Monstrous-Compendium--AlQadim-Appendix>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16877/ALQ4-Secrets-of-the-Lamp-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16879/Cities-of-Bone-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16887/DMGR1-Campaign-Sourcebook-and-Catacomb-Guide-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16895/DMGR4-Monster-Mythology-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16911/Monstrous-Compendium--Mystara-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16919/Warlock-of-the-Stonecrowns-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16920/HR6-Age-of-Heroes-Campaign-Sourcebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16939/MC14-Monstrous-Compendium-Fiend-Folio-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16944/Monstrous-Compendium-Annual--Volume-1-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16963/MC4-Monstrous-Compendium-Dragonlance-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16996/MC2-Monstrous-Compendium-Volume-Two-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/17002/Monster-Manual-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
+
+## <https://www.dmsguild.com/product/17005/Monster-Manual-II-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17006/Dungeoneers-Survival-Guide-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17009/Manual-of-the-Planes-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17020/REF4-The-Book-of-Lairs-II-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17022/1e-C6--The-Official-RPGA-Tournament-Handbook>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17042/D2-Shrine-of-the-KuoToa-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17046/I1-Dwellers-of-the-Forbidden-City-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/170480/DDEX206-Breath-of-the-Yellow-Rose-5e>
 
@@ -15905,13 +16188,29 @@
 
 - `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
 
+## <https://www.dmsguild.com/product/17051/I5-Lost-Tomb-of-Martek-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17055/OP1-Tales-of-the-Outer-Planes-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/17065/S3-Expedition-to-the-Barrier-Peaks-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-dungeon-pacing-room-by-room.mdx`
 
+## <https://www.dmsguild.com/product/17066/S4-The-Lost-Caverns-of-Tsojcanth-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/17067/T1-The-Village-of-Hommlet-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/17068/T14-Temple-of-Elemental-Evil-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17068/T14-Temple-of-Elemental-Evil-1e?it=1>
 
@@ -15920,6 +16219,14 @@
 ## <https://www.dmsguild.com/product/17081/B1-In-Search-of-the-Unknown-Basic?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/17087/Night-Below-An-Underdark-Campaign-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17103/R4Docs-Island-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17119/B10-Nights-Dark-Terror-Basic?affiliate_id=8278>
 
@@ -15945,21 +16252,165 @@
 
 - `src/content/posts/translations/ship-movement-rates.mdx`
 
+## <https://www.dmsguild.com/product/17199/The-Will-and-the-Way-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17208/Psionic-Artifacts-of-Athas-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17241/The-Legend-of-Spelljammer-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17242/War-Captains-Companion-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17246/SJA2-Skull--Crossbows-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17248/SJA4-Under-the-Dark-Fist-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17252/SJR1-Lost-Ships-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17257/CGR1-The-Complete-Spacefarers-Handbook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17263/Spelljammer-Adventures-in-Space-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17267/Planescape-Campaign-Setting-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17280/The-Planewalkers-Handbook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17283/Axe-of-the-Dwarvish-Lords-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17286/Reverse-Dungeon-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17294/Monstrous-Compendium-Planescape-Appendix-III>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17296/The-Inner-Planes-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17298/Planes-of-Chaos-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17327/S6-Labyrinth-of-Madness-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17336/Eye-to-Eye-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17357/Council-Of-Wyrms-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17398/WG7-Castle-Greyhawk-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17399/From-the-Ashes-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17407/Greyhawk-Adventures-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17409/MC5-Monstrous-Compendium-Greyhawk-Adventures-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/17424/WGA4-Vecna-Lives-2e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/17432/WGR5-Iuz-the-Evil-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/174389/The-Temple-of-Shattered-Minds>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
 
+## <https://www.dmsguild.com/product/17450/Encyclopedia-Magica-Vol-1-AD-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/17473/Return-to-the-Tomb-of-Horrors-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
+## <https://www.dmsguild.com/product/17482/The-Shadow-Rift-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/1751/Fiend-Folio-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17519/The-Forgotten-Terror-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/1752/Lords-of-Madness-The-Book-of-Aberrations-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17533/Empires-of-the-Shining-Sea-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17539/MC3-Monstrous-Compendium-Forgotten-Realms-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17547/Drizzt-DoUrdens-Guide-to-the-Underdark-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17554/FR5-The-Savage-Frontier-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/17554/FR5-The-Savage-Frontier-1e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
+
+## <https://www.dmsguild.com/product/17569/Faiths--Avatars-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17573/Volos-Guide-to-the-Dalelands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17578/Volos-Guide-to-All-Things-Magical-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/180846/Eye-of-the-Wyvern-2e>
 
@@ -15982,6 +16433,14 @@
 - `src/content/posts/forgotten-realms/mulmaster-personalities-and-adventures.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 
+## <https://www.dmsguild.com/product/21077/Price-of-Courage-Age-of-Mortals-Campaign-III-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/216643/Spellbound-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/225307/Jungle-Treks>
 
 - `src/content/posts/translations/alphastream-downtime-5.mdx`
@@ -15989,6 +16448,10 @@
 ## <https://www.dmsguild.com/product/230030/DDAL0003-Those-That-Came-Before>
 
 - `src/content/posts/translations/dmdavid-challenging-high-level-characters.mdx`
+
+## <https://www.dmsguild.com/product/23333/Bestiary-of-Krynn-Revised-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/240322/Rats-of-Waterdeep?affiliate_id=301495>
 
@@ -16010,6 +16473,11 @@
 ## <https://www.dmsguild.com/product/25107/Stronghold-Builders-Guidebook-3e>
 
 - `src/content/posts/translations/alphastream-downtime-4.mdx`
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/25109/Manual-of-the-Planes-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/251792/Unseen-Waterdeep?affiliate_id=301495>
 
@@ -16035,6 +16503,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://www.dmsguild.com/product/25831/Draconomicon-The-Book-of-Dragons-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/264021/First-Blush?affiliate_id=1869853>
 
 - `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
@@ -16044,13 +16516,46 @@
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
 
+## <https://www.dmsguild.com/product/27893/Races-of-Stone-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/27954/Races-of-Eberron-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/28306/ODD-Dungeons--Dragons-Original-Edition-0e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-rpg-essential-reading-list.mdx`
 
+## <https://www.dmsguild.com/product/28308/Complete-Divine-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28314/Spell-Compendium-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/28447/Return-to-the-Temple-of-Elemental-Evil-3e>
 
 - `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28474/Eberron-Campaign-Setting-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28621/Underdark-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28711/EBERRON-Explorers-Handbook-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28745/Mysteries-of-the-Moonsea-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/28797/Red-Hand-of-Doom-3e?affiliate_id=81207>
 
@@ -16076,6 +16581,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://www.dmsguild.com/product/3216/Spectre-of-Sorrows-Age-of-Mortals-Campaign-II-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/323607/A-Guide-to-Waterdeep-Dragon-Heist?affiliate_id=301495>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -16096,6 +16605,14 @@
 
 - `src/content/posts/translations/alexandrian-textual-history-zariel-part-2.mdx`
 
+## <https://www.dmsguild.com/product/3734/Unearthed-Arcana-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/3741/Shining-South-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/403674/Minsc-and-Boos-Journal-of-Villainy-5e-Fantasy-Grounds?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
@@ -16104,9 +16621,33 @@
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
 
+## <https://www.dmsguild.com/product/50012/Fiend-Folio-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/50044/Expedition-to-Undermountain-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/54290/Complete-Scoundrel-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/54308/Drow-of-the-Underdark-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/54342/Expedition-to-the-Ruins-of-Castle-Greyhawk-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dmsguild.com/product/57376/Forgotten-Realms-Campaign-Guide-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+
+## <https://www.dmsguild.com/product/58527/EBERRON-Secrets-of-Sarlona-35>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/58822/Manual-of-the-Planes-4e>
 
@@ -16720,6 +17261,66 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/sources/dnd/dmg-2014>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/ftod>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/gotg>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/gsb2>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/llok>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/mffv1/monsters-malevolent-and-benign>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/mm-2014>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/mm-2024>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/oota>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/paitm>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/pbtso>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/pota>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/qftis>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/vgtm>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/wdotmm>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.dndbeyond.com/sources/gos>
 
 - `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
@@ -16831,6 +17432,10 @@
 ## <https://www.dndbeyond.com/spells/whirlwind>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
+
+## <https://www.dndlead.com/Ral-Partha/RP-Monsters400.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dragonsfoot.org/forums/viewtopic.php?f=11&hilit=rust&p=774183&t=37952>
 
@@ -17412,6 +18017,18 @@
 
 - `src/content/posts/translations/angrygm-magical-item-analysis-pregame.mdx`
 
+## <https://www.enworld.org/threads/monster-encyclopedia-galeb-duhr.663348>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.enworld.org/threads/monster-encyclopedia-hook-horror.663416>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.enworld.org/wiki/monster_encyclopedia>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
 ## <https://www.etsy.com/listing/1338987569/updated-20-clear-acrylic-one-inch-dry>
 
 - `src/content/posts/translations/dmdavid-multi-level-battles-extraordinary.mdx`
@@ -17427,6 +18044,10 @@
 ## <https://www.exaltedfuneral.com/collections/luka-rejec/products/the-ultraviolet-grasslands>
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
+
+## <https://www.extra-life.org>
+
+- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.facebook.com/arany.janos.1/videos/2171409979558430/UzpfSTI0MjMwODY5NTc4NzAwMjoyODgwMDYwNDE4Njc4NDcw>
 
