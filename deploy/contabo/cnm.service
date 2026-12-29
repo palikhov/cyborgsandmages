@@ -1,0 +1,21 @@
+[Unit]
+Description=Cyborgs and Mages Astro API
+After=network.target
+
+[Service]
+User=cnm
+Group=cnm
+WorkingDirectory=/srv/cnm/current
+EnvironmentFile=/etc/cnm/runtime.env
+Environment=NODE_ENV=production HOST=127.0.0.1 PORT=4321
+Environment=GROQ_MODEL=openai/gpt-oss-20b
+ExecStart=/usr/bin/node dist/server/entry.mjs
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

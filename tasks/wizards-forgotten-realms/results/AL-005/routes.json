@@ -1,0 +1,28 @@
+{
+  "id": "AL-005",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20041006a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/AL/AdventureLocals-Silent Manse.html",
+      "title": "Adventure Locales: The Silent Manse",
+      "printId": "dnd/al/20041006a",
+      "encoding": "utf-8",
+      "sha256": "ca53654256c231c7acc2e9e8965fe528516331bae38b609a0d41f7bc0356ecff",
+      "type": "html"
+    }
+  ],
+  "images": [],
+  "linkedImages": [
+    {
+      "url": "http://www.wizards.com/dnd/images/mapofweek/HauntedHouse.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161031223923id_/http://archive.wizards.com/dnd/images/mapofweek/HauntedHouse.jpg",
+      "sha256": "0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9",
+      "width": 625,
+      "height": 779,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "issues": []
+}

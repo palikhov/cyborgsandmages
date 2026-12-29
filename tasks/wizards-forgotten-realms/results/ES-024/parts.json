@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-24-Inn for Adventures.html",
+      "title": "Elminster Speaks (Part #24) - An Inn For Adventurers",
+      "printId": "fr/fx20010919c",
+      "encoding": "utf-8",
+      "sha256": "6fd21f4d2f3bab53c903b849e1e8225ea950c63763b58b4af7c28b464b5709ee",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #24)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010919c",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010919c,0",
+      "subtitle": "An Inn For Adventurers",
+      "date": "2001-09-19",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having outlet",
+      "last": " spheres of fireflies as nightlights when the steady spellglow of a baton is deemed too bright.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c\">Part 24: An Inn For Adventurers</a> (2001-09-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c\">Elminster Speaks (Part 24)</a> (2001-09-19)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "85"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-023",
+      "date": "2001-09-05",
+      "x": "fr/fx20010905c",
+      "printId": "fr/fx20010905c",
+      "printed": [
+        "article.asp?x=fr/fx20010905c,0",
+        "article.asp?x=fr/fx20010905c,0"
+      ],
+      "html": "Elminster Speaks (Part #23) - Cheap and Cheerful at the Three Elves",
+      "headline": "Elminster Speaks (Part #23)",
+      "subtitle": "Cheap and Cheerful at the Three Elves",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905c\">Part 23: Cheap and Cheerful at the Three Elves</a> (2001-09-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905c\">Elminster Speaks (Part 23)</a> (2001-09-05)</li>"
+      ],
+      "sha256": "fdab8954f7c8c93237f7e9f8a463cdf9a6383f27bc8a961347b345f052b6d8f2",
+      "blocks": 12,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010829b",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010829b",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010905c,0",
+        "article.asp?x=fr/fx20010905c,0"
+      ]
+    },
+    {
+      "id": "ES-024",
+      "date": "2001-09-19",
+      "x": "fr/fx20010919c",
+      "printId": "fr/fx20010919c",
+      "printed": [
+        "article.asp?x=fr/fx20010919c,0",
+        "article.asp?x=fr/fx20010919c,0"
+      ],
+      "html": "Elminster Speaks (Part #24) - An Inn For Adventurers",
+      "headline": "Elminster Speaks (Part #24)",
+      "subtitle": "An Inn For Adventurers",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c\">Part 24: An Inn For Adventurers</a> (2001-09-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c\">Elminster Speaks (Part 24)</a> (2001-09-19)</li>"
+      ],
+      "sha256": "6fd21f4d2f3bab53c903b849e1e8225ea950c63763b58b4af7c28b464b5709ee",
+      "blocks": 12,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010905c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010905c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010919c,0",
+        "article.asp?x=fr/fx20010919c,0"
+      ]
+    },
+    {
+      "id": "ES-025",
+      "date": "2001-10-03",
+      "x": "fr/fx20011003c",
+      "printId": "fr/fx20011003c",
+      "printed": [
+        "article.asp?x=fr/fx20011003c,0",
+        "article.asp?x=fr/fx20011003c,0"
+      ],
+      "html": "Elminster Speaks (Part #25) - A Tour of the Wizard",
+      "headline": "Elminster Speaks (Part #25)",
+      "subtitle": "A Tour of the Wizard",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Part 25: A Tour of the Wizard</a> (2001-10-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Elminster Speaks (Part 25)</a> (2001-10-03)</li>"
+      ],
+      "sha256": "a2cfd92c75af48ae51fadc7f4007b638db7ac5b68712e33fd3168397eb696516",
+      "blocks": 14,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010919c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010919c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011003c,0",
+        "article.asp?x=fr/fx20011003c,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20010919c",
+    "fr/fx20010919c",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c",
+    "elminster-speaks-part-24-an-inn-for-adventurers",
+    "Elminster Speaks (Part #24) - An Inn For Adventurers",
+    "Elminster Speaks (Part #24) - An Inn For Adventurers",
+    "Part 24: An Inn For Adventurers",
+    "Elminster Speaks (Part #24)",
+    "Perhaps the most intriguing inn in Voonlar is one avoided by many resp",
+    "The Wizard is a place of old, creaking floors, dark wood paneling, and",
+    "Эльминстер говорит. Часть 24. Постоялый двор для искателей приключений"
+  ],
+  "hits": [],
+  "snapshot": "c510e62f19d78c34bf3049d30eb883f2158fe010256f992645efb8d9e2cc3c5f",
+  "draft": "a03c4d32bffa0da1ea5cf46d0889c8187c222333316f4df1e7bb609413a29114",
+  "elements": {
+    "p": 16,
+    "b": 9,
+    "font": 19,
+    "br": 3,
+    "img": 4,
+    "i": 8
+  },
+  "articleBlocks": 11
+}

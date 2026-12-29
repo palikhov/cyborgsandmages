@@ -1,0 +1,38 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101223618id_/http://archive.wizards.com/dnd/images/Elminster_sm.jpg",
+      "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+      "width": 87,
+      "height": 89,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+      "width": 87,
+      "height": 89,
+      "matches": [],
+      "format": "jpeg",
+      "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "path": "public/images/elminster-speaks-part-1-voonlar-1.jpg",
+      "url": "/images/elminster-speaks-part-1-voonlar-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 89
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "items": [
+    {
+      "id": "RP-028",
+      "state": "done",
+      "title": "Личности Королевств. Гиз’кит, приверженец истинного Ссета",
+      "originalTitle": "Ghiz’kith, Devotee of the True Sseth",
+      "author": "Christopher Lindsay",
+      "listedDate": "2004-07-14",
+      "date": "2026-12-28T23:43:47+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040714a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040714a",
+          "dnd/rp/20040714a",
+          "Realms Personalities: Ghiz'kith, Devotee of the True Sseth"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b5e05d86e60c859c01fbd685ab32ff9f32453604d1f5f2d9b41d755dd6b355f7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/965660000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 355,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 350,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/14/2004 Ghiz'kith, Devotee of the True Sseth By Christopher Lindsay",
+      "subtitle": null,
+      "x": "dnd/rp/20040714a",
+      "printId": "dnd/rp/20040714a",
+      "mdxSha256": "72d77404486e1c43825bb8682a7105dff8dfd8041d6373da23df5f7a81a8df79",
+      "draftSha256": "67ac7a698083831aaa2cfd43d297a1a89d56c7eb8de1f351b9c49034619ca2eb",
+      "snapshotSha256": "ccad0e95c46043effbcdc6912a67395a441f604a7b096f265fc447786b5d98f8",
+      "new": 46,
+      "changedLines": 8
+    },
+    {
+      "id": "RP-029",
+      "state": "done",
+      "title": "Личности Королевств. Филдрин Одиннадцати Стульев",
+      "originalTitle": "Fyldrin of the Eleven Chairs",
+      "author": "Robert Wiese",
+      "listedDate": "2004-09-01",
+      "date": "2026-12-28T23:48:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040901a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040901a",
+          "dnd/rp/20040901a",
+          "Realms Personalities: Fyldrin of the Eleven Chairs"
+        ]
+      ],
+      "local": 1,
+      "checksum": "38ca440ce32a8d658b711486fb267fd024c4366c8be6e1e8f53d51f577c97436",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-fyldrin-of-the-eleven-chairs-1.jpg": {
+          "sha": "cc90a64f435f300225ba66bfcd1920cb671acd712c2323fe7ee7941af2085421",
+          "width": 169,
+          "height": 205,
+          "alt": "Бритоголовый Филдрин смотрит вправо. За плечом видна рукоять меча."
+        }
+      },
+      "terms": 249,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 244,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 09/01/2004 Fyldrin of the Eleven Chairs By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20040901a",
+      "printId": "dnd/rp/20040901a",
+      "mdxSha256": "71fa7a8656af316c1da2a596c0d5616b35659152102dceee17166b3d0eef3142",
+      "draftSha256": "674023fe1a6b3aaf848dc37ddbe160098698658dc7e43dcbb87d62f825d02942",
+      "snapshotSha256": "8bc7df4c277666ad513af84848d989e28c30214c73d4b1df7500ea16b87d7c3d",
+      "new": 55,
+      "changedLines": 11
+    },
+    {
+      "id": "RP-030",
+      "state": "done",
+      "title": "Личности Королевств. Дауфал, Опасный Бык",
+      "originalTitle": "Dauphal, the Dangerous Bull",
+      "author": "Robert Wiese",
+      "listedDate": "2004-12-01",
+      "date": "2026-12-28T23:52:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20041201a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20041201a",
+          "dnd/rp/20041201a",
+          "Realms Personalities: Dauphal, the Dangerous Bull"
+        ]
+      ],
+      "local": 1,
+      "checksum": "914debb6e75733e5e7b3760dcc3b111a469ffd50322404426593639e7810ce07",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-dauphal-1.jpg": {
+          "sha": "6e1430f6a3e87ff1aff15d952ae7d1410eff359e9a962d492725828ce08df02d",
+          "width": 248,
+          "height": 236,
+          "alt": "Дауфал, локсо с двумя хоботами и длинными изогнутыми бивнями"
+        }
+      },
+      "terms": 350,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "черты-из-дополнительных-книг",
+        "об-авторе"
+      ],
+      "references": 344,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 12/01/2004 Dauphal, the Dangerous Bull By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20041201a",
+      "printId": "dnd/rp/20041201a",
+      "mdxSha256": "33a8f1096f816228d8d25f1dcd642bbe5b78e5a1474e8607ebad9739afb4c85e",
+      "draftSha256": "d0e9f224298d9e6738444aecfc59c06a304280769a9aae7c3938bb956eacd7f4",
+      "snapshotSha256": "3fc350494558718f23a9f8bda2bf5f8af28da537cb445bc6d40c26c779e3ef5f",
+      "new": 58,
+      "changedLines": 15
+    },
+    {
+      "id": "RB-001",
+      "state": "done",
+      "title": "Королевства ночью. Введение. Прогулка по Вотердипу с привидениями",
+      "originalTitle": "Intro: A Ghost Walk in Waterdeep",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-01-07",
+      "date": "2026-12-29T00:00:43+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_Intro.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_Intro.asp",
+          null,
+          "A Ghost Walk in Waterdeep"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b107146485f9c5b45634c857d924d8704605e9e6e21d0205246a11ed3c6806e3",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 67,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 66,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: (Intro) A Ghost Walk in Waterdeep",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_Intro.asp",
+      "printId": null,
+      "mdxSha256": "3db303b1d764255e0203f6ef17f4a44fd0ba9a9f47cbeb87b58f86f2fd3b977c",
+      "draftSha256": "cca86ba0747d613fba9a2fbb58ac918d97a9e30ce8e22880657784dfc2e09575",
+      "snapshotSha256": "baa9f1c10fdbac890a1fd76692a95cc6e67c92a7605372c939bf0ed875d166a2",
+      "new": 32,
+      "changedLines": 3
+    },
+    {
+      "id": "RB-002",
+      "state": "done",
+      "title": "Королевства ночью. Часть 1. Дама под вуалью с Парусной улицы",
+      "originalTitle": "Part 1: The Veiled Lady of Sail Street",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-01-07",
+      "date": "2026-12-29T00:03:34+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_001.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_001.asp",
+          null,
+          "The Veiled Lady of Sail Street"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7cabced381c7e02356ce4fcf07a5ed3e9b7831ea3a7da29547c7a2b3c84f0330",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-by-night-part-1-the-veiled-lady-of-sail-street-1.jpg": {
+          "sha": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+          "width": 87,
+          "height": 83,
+          "alt": "Заставка серии «Королевства ночью». Двое воинов с оружием в руках"
+        }
+      },
+      "terms": 67,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "другие-истории"
+      ],
+      "references": 66,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: Part One The Veiled Lady of Sail Street",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_001.asp",
+      "printId": null,
+      "mdxSha256": "edb6348b5e37e82748e6649778ea9259299b04268cc5bed1e53a9cd6c22fcdbb",
+      "draftSha256": "0c481343378673def18f951808b68e3ecc602a55209af9e3390810ca6691eac7",
+      "snapshotSha256": "9870cce00ddcc751ec9c0b490acb62cf1c49b798363bd7ad397f0fd50b095e31",
+      "new": 34,
+      "changedLines": 4
+    },
+    {
+      "id": "RB-003",
+      "state": "done",
+      "title": "Королевства ночью. Часть 2. Призрачная молочница",
+      "originalTitle": "Part 2: The Phantom Milkmaid",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-01-14",
+      "date": "2026-12-29T00:06:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_002.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_002.asp",
+          null,
+          "The Phantom Milkmaid"
+        ]
+      ],
+      "local": 1,
+      "checksum": "86a31bcae97aaa9b9d713374cbcdce0c04e86076b6a68d2d183e378294393b65",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-by-night-part-1-the-veiled-lady-of-sail-street-1.jpg": {
+          "sha": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+          "width": 87,
+          "height": 83,
+          "alt": "Заставка серии «Королевства ночью». Двое воинов с оружием в руках"
+        }
+      },
+      "terms": 64,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "другие-истории"
+      ],
+      "references": 63,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: Part Two The Phantom Milkmaid",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_002.asp",
+      "printId": null,
+      "mdxSha256": "04e53f0d90046fcbb8710cbad0f67f3bf21bcda84f6125b604cb8c00b51c3643",
+      "draftSha256": "0aa50c2b38e1c93a3448e7d34803fb3de1aa0ff3281a34e6e42fc1219f18626f",
+      "snapshotSha256": "f301fe3d5d37574de0e1576486598326b85794908c2af9a3fdd7edf83dc8644c",
+      "new": 26,
+      "changedLines": 5
+    },
+    {
+      "id": "RB-004",
+      "state": "done",
+      "title": "Королевства ночью. Часть 3. Магистродрево, или Дерево-виселица на Вороньем дворе",
+      "originalTitle": "Part 3: The Magistree, or the Hanging Tree of Ravencourt",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-01-21",
+      "date": "2026-12-29T00:10:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_003.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_003.asp",
+          null,
+          "The Magistree, or the Hanging Tree of Ravencourt"
+        ]
+      ],
+      "local": 1,
+      "checksum": "99f762b288fdae3b3cf98f33b8f4459c926b3535fac6df0545c1b2f084097b23",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-by-night-part-1-the-veiled-lady-of-sail-street-1.jpg": {
+          "sha": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+          "width": 87,
+          "height": 83,
+          "alt": "Заставка серии «Королевства ночью». Двое воинов с оружием в руках"
+        }
+      },
+      "terms": 71,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "другие-истории"
+      ],
+      "references": 70,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: Part Three The Magistree, or the Hanging Tree of Ravencourt",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_003.asp",
+      "printId": null,
+      "mdxSha256": "7e4588e7f85e9af867819ad6784904fb3b787f98bb771d5b6c307145ae8e79ae",
+      "draftSha256": "bb44472feeda09ca68be4ea95d9927caa9ed525517c96483d2b9d45ec3cf79b7",
+      "snapshotSha256": "2aacbc175764aca7c1c9a56f61f340f953d2dbe36c7b41c392e61ebc95cf8ce3",
+      "new": 32,
+      "changedLines": 4
+    },
+    {
+      "id": "RB-005",
+      "state": "done",
+      "title": "Королевства ночью. Часть 4. Двор Лестин",
+      "originalTitle": "Part 4: Lhestyn’s Court",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-02-10",
+      "date": "2026-12-29T00:13:30+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_004.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_004.asp",
+          null,
+          "Lhestyn's Court"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a1184530a0b0527d18dc5f8986cf62026b3e433f09b17e45c0864e2b016dc989",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-by-night-part-1-the-veiled-lady-of-sail-street-1.jpg": {
+          "sha": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+          "width": 87,
+          "height": 83,
+          "alt": "Заставка серии «Королевства ночью». Двое воинов с оружием в руках"
+        }
+      },
+      "terms": 78,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 77,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: Part Four Lhestyn's Court",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_004.asp",
+      "printId": null,
+      "mdxSha256": "c6c4e28bbb3c30041cd842be732454f660a754593285afd1446120bdcb158111",
+      "draftSha256": "6c3efe243d721b6bc9ede5758a2615254ea409c71989290d905944853e74d9d7",
+      "snapshotSha256": "302a90e349c893b3978ce8a4573db18a18841422f0fbb36bdef03e9d21cce9f6",
+      "new": 28,
+      "changedLines": 5
+    },
+    {
+      "id": "RB-006",
+      "state": "done",
+      "title": "Королевства ночью. Часть 5. Плачущая девушка",
+      "originalTitle": "Part 5: The Crying Girl",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-02-24",
+      "date": "2026-12-29T00:16:58+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_005.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_005.asp",
+          null,
+          "The Crying Girl"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c94b19aa6eb05ea5aecd9b1c5befbf830ce16dcc300d7bbfaa4e1a8fb14fda07",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-by-night-part-1-the-veiled-lady-of-sail-street-1.jpg": {
+          "sha": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+          "width": 87,
+          "height": 83,
+          "alt": "Заставка серии «Королевства ночью». Двое воинов с оружием в руках"
+        }
+      },
+      "terms": 72,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "другие-истории"
+      ],
+      "references": 71,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: Part Five The Crying Girl",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_005.asp",
+      "printId": null,
+      "mdxSha256": "114c3efe69446e4c1e8bb9244259c53c54a6f13260064e05aab3afd65d57327e",
+      "draftSha256": "0ad8c4fe2011c2ba980f64e16a3d7c63ce818d8396f3cc7b1808c91605e86a73",
+      "snapshotSha256": "3cd5fe0be13f1172166fbdd35114e17b2c54171be66aaf136cfafe6210d24e21",
+      "new": 39,
+      "changedLines": 4
+    },
+    {
+      "id": "RB-007",
+      "state": "done",
+      "title": "Королевства ночью. Часть 6. Монахи Трёх Свечей",
+      "originalTitle": "Part 6: The Monks of the Three Candles",
+      "author": "Steven E. Schend",
+      "listedDate": "2000-05-17",
+      "date": "2026-12-29T00:19:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_006.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_RBN_006.asp",
+          null,
+          "The Monks of the Three Candles"
+        ]
+      ],
+      "local": 1,
+      "checksum": "721764846d287ee8a5a3d57e5d418823d7505073715937ca45aa3b1afdbe555d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-by-night-part-1-the-veiled-lady-of-sail-street-1.jpg": {
+          "sha": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+          "width": 87,
+          "height": 83,
+          "alt": "Заставка серии «Королевства ночью». Двое воинов с оружием в руках"
+        }
+      },
+      "terms": 58,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "другие-истории"
+      ],
+      "references": 56,
+      "incoming": [],
+      "sourceHeading": "Realms by Night: Part Six The Monks of the Three Candles",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_RBN_006.asp",
+      "printId": null,
+      "mdxSha256": "ee1f8a66999e87c3105393cb6f6ef92aef18230737eadcee837ddb2f3ce42b07",
+      "draftSha256": "df080e7cf5b1d3ae5cf3847258d803e453c601ec591bbe892c83ea77529d29cd",
+      "snapshotSha256": "e30c72602e3800167950418f13fccac5d5425f51bbaae928f26ad1f6ded83d8a",
+      "new": 22,
+      "changedLines": 2
+    }
+  ],
+  "pairs": 1431,
+  "uniqueImages": 3,
+  "new": 372,
+  "changedLines": 61
+}

@@ -1,0 +1,584 @@
+{
+  "id": "RB-008",
+  "slug": "realms-by-night-part-7-kahla-the-ghost-of-heroes-garden",
+  "hashes": {
+    "draft": "7a28a9be0aecb5d5560a57a24314dc4b468abf767ee82da43a11fe3c68a2d639",
+    "snapshot": "fe22bde71a47b8ed7b29bb8581dd0d39a6383339b633be2c1397153470840816",
+    "glossary": "484c846a2f665592b57b3cf1c6922a63a9deded1ecad0dd2bde0b5de57644ba6"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms by Night: Part Seven",
+      "proposed": "Королевства ночью. Часть 7",
+      "current": [
+        "Королевства ночью. Часть 7"
+      ]
+    },
+    {
+      "name": "Realms by Night: Part Seven Kahla the Ghost of Heroes' Garden",
+      "proposed": "Королевства ночью. Часть 7. Кала, призрак Сада Героев",
+      "current": [
+        "Королевства ночью. Часть 7. Кала, призрак Сада Героев"
+      ]
+    },
+    {
+      "name": "Part 7: Kahla the Ghost of Heroes’ Garden",
+      "proposed": "Часть 7. Кала, призрак Сада Героев",
+      "current": [
+        "Часть 7. Кала, призрак Сада Героев"
+      ]
+    },
+    {
+      "name": "Kahla the Ghost of Heroes' Garden",
+      "proposed": "Кала, призрак Сада Героев",
+      "current": [
+        "Кала, призрак Сада Героев"
+      ]
+    },
+    {
+      "name": "Kahla the Ghost of Heroes’ Garden",
+      "proposed": "Кала, призрак Сада Героев",
+      "current": [
+        "Кала, призрак Сада Героев"
+      ]
+    },
+    {
+      "name": "Kahla",
+      "proposed": "Кала",
+      "current": [
+        "Кала"
+      ]
+    },
+    {
+      "name": "the Ghost of Heroes' Garden",
+      "proposed": "призрак Сада Героев",
+      "current": [
+        "призрак Сада Героев"
+      ]
+    },
+    {
+      "name": "the Deepwinter Ghost",
+      "proposed": "Призрак Дипвинтеров",
+      "current": [
+        "Призрак Дипвинтеров"
+      ]
+    },
+    {
+      "name": "Deepwinter",
+      "proposed": "Дипвинтер",
+      "current": [
+        "Дипвинтер"
+      ]
+    },
+    {
+      "name": "the Child in the Bushes",
+      "proposed": "Дитя в кустах",
+      "current": [
+        "Дитя в кустах"
+      ]
+    },
+    {
+      "name": "the Hostage of Heroes’ Garden",
+      "proposed": "Заложница Сада Героев",
+      "current": [
+        "Заложница Сада Героев"
+      ]
+    },
+    {
+      "name": "Year of the Vigilant Fist",
+      "proposed": "Год Бдительного Кулака",
+      "current": [
+        "Год Бдительного Кулака"
+      ]
+    },
+    {
+      "name": "paces",
+      "proposed": "шаги",
+      "current": [
+        "шаги"
+      ]
+    },
+    {
+      "name": "south-southwest",
+      "proposed": "юго-юго-запад",
+      "current": [
+        "юго-юго-запад"
+      ]
+    },
+    {
+      "name": "Lhestyn’s statue",
+      "proposed": "статуя Лестин",
+      "current": [
+        "статуя Лестин"
+      ]
+    },
+    {
+      "name": "Rann the Archer",
+      "proposed": "Ранн Лучник",
+      "current": [
+        "Ранн Лучник"
+      ]
+    },
+    {
+      "name": "Rann",
+      "proposed": "Ранн",
+      "current": [
+        "Ранн"
+      ]
+    },
+    {
+      "name": "the Archer",
+      "proposed": "Лучник",
+      "current": [
+        "Лучник"
+      ]
+    },
+    {
+      "name": "crest",
+      "proposed": "герб",
+      "current": [
+        "герб"
+      ]
+    },
+    {
+      "name": "Marpenoth",
+      "proposed": "марпенот",
+      "current": [
+        "марпенот"
+      ]
+    },
+    {
+      "name": "Kahla Deepwinter",
+      "proposed": "Кала Дипвинтер",
+      "current": [
+        "Кала Дипвинтер"
+      ]
+    },
+    {
+      "name": "Guildwars",
+      "proposed": "Войны Гильдий",
+      "current": [
+        "Войны Гильдий"
+      ]
+    },
+    {
+      "name": "Deepwinter clan",
+      "proposed": "род Дипвинтеров",
+      "current": [
+        "род Дипвинтеров"
+      ]
+    },
+    {
+      "name": "Guild of Silversmiths and Gilders",
+      "proposed": "Гильдия серебряных дел мастеров и позолотчиков",
+      "current": [
+        "Гильдия серебряных дел мастеров и позолотчиков"
+      ]
+    },
+    {
+      "name": "Silversmiths",
+      "proposed": "серебряных дел мастера",
+      "current": [
+        "серебряных дел мастера"
+      ]
+    },
+    {
+      "name": "Gilders",
+      "proposed": "позолотчики",
+      "current": [
+        "позолотчики"
+      ]
+    },
+    {
+      "name": "Guildmaster Yivvik Chourm",
+      "proposed": "глава гильдии Иввик Чорм",
+      "current": [
+        "глава гильдии Иввик Чорм"
+      ]
+    },
+    {
+      "name": "Yivvik Chourm",
+      "proposed": "Иввик Чорм",
+      "current": [
+        "Иввик Чорм"
+      ]
+    },
+    {
+      "name": "Yivvik",
+      "proposed": "Иввик",
+      "current": [
+        "Иввик"
+      ]
+    },
+    {
+      "name": "Chourm",
+      "proposed": "Чорм",
+      "current": [
+        "Чорм"
+      ]
+    },
+    {
+      "name": "Guild of Jewelers",
+      "proposed": "Гильдия ювелиров",
+      "current": [
+        "Гильдия ювелиров"
+      ]
+    },
+    {
+      "name": "House Deepwinter",
+      "proposed": "дом Дипвинтеров",
+      "current": [
+        "дом Дипвинтеров"
+      ]
+    },
+    {
+      "name": "lordship",
+      "proposed": "титул лорда",
+      "current": [
+        "владение",
+        "титул лорда"
+      ]
+    },
+    {
+      "name": "Deepwinters",
+      "proposed": "Дипвинтеры",
+      "current": [
+        "Дипвинтеры"
+      ]
+    },
+    {
+      "name": "Parnak Deepwinter",
+      "proposed": "Парнак Дипвинтер",
+      "current": [
+        "Парнак Дипвинтер"
+      ]
+    },
+    {
+      "name": "Parnak",
+      "proposed": "Парнак",
+      "current": [
+        "Парнак"
+      ]
+    },
+    {
+      "name": "Tasima",
+      "proposed": "Тасима",
+      "current": [
+        "Тасима"
+      ]
+    },
+    {
+      "name": "Selchoun’s Sundries",
+      "proposed": "«Всякая всячина Селчоуна»",
+      "current": [
+        "«Всякая всячина Селчоуна»"
+      ]
+    },
+    {
+      "name": "Selchoun",
+      "proposed": "Селчоун",
+      "current": [
+        "Селчоун"
+      ]
+    },
+    {
+      "name": "Selchoun’s",
+      "proposed": "лавка Селчоуна",
+      "current": [
+        "лавка Селчоуна"
+      ]
+    },
+    {
+      "name": "Diamond Street",
+      "proposed": "Алмазная улица",
+      "current": [
+        "Алмазная улица"
+      ]
+    },
+    {
+      "name": "Staghunter’s Way",
+      "proposed": "проезд Охотника на оленей",
+      "current": [
+        "проезд Охотника на оленей"
+      ]
+    },
+    {
+      "name": "Deepwinter estate compound",
+      "proposed": "усадьба Дипвинтеров",
+      "current": [
+        "усадьба Дипвинтеров"
+      ]
+    },
+    {
+      "name": "Guildmaster Chourm",
+      "proposed": "глава гильдии Чорм",
+      "current": [
+        "глава гильдии Чорм"
+      ]
+    },
+    {
+      "name": "Lord Parnak Deepwinter",
+      "proposed": "лорд Парнак Дипвинтер",
+      "current": [
+        "лорд Парнак Дипвинтер"
+      ]
+    },
+    {
+      "name": "Guildmaster Zoar",
+      "proposed": "глава гильдии Зоар",
+      "current": [
+        "глава гильдии Зоар"
+      ]
+    },
+    {
+      "name": "Zoar",
+      "proposed": "Зоар",
+      "current": [
+        "Зоар"
+      ]
+    },
+    {
+      "name": "Lords-Magister",
+      "proposed": "Лорды-Магистры",
+      "current": [
+        "Лорды-Магистры"
+      ]
+    },
+    {
+      "name": "Deepwinter villa",
+      "proposed": "вилла Дипвинтеров",
+      "current": [
+        "вилла Дипвинтеров"
+      ]
+    },
+    {
+      "name": "henchmen",
+      "proposed": "приспешники",
+      "current": [
+        "приспешники"
+      ]
+    },
+    {
+      "name": "pilloried",
+      "proposed": "прикованный к позорному столбу",
+      "current": [
+        "прикованный к позорному столбу"
+      ]
+    },
+    {
+      "name": "Leiruin",
+      "proposed": "Лейруин",
+      "current": [
+        "Лейруин"
+      ]
+    },
+    {
+      "name": "mud",
+      "proposed": "ил",
+      "current": [
+        "глина",
+        "грязь",
+        "ил"
+      ]
+    },
+    {
+      "name": "Wotav the Curious",
+      "proposed": "Вотав Любопытный",
+      "current": [
+        "Вотав Любопытный"
+      ]
+    },
+    {
+      "name": "Wotav",
+      "proposed": "Вотав",
+      "current": [
+        "Вотав"
+      ]
+    },
+    {
+      "name": "the Curious",
+      "proposed": "Любопытный",
+      "current": [
+        "Любопытный"
+      ]
+    },
+    {
+      "name": "magical items",
+      "proposed": "магические предметы",
+      "current": [
+        "магические предметы"
+      ]
+    },
+    {
+      "name": "Tamaera’s Bracelet",
+      "proposed": "Браслет Тамаэры",
+      "current": [
+        "Браслет Тамаэры"
+      ]
+    },
+    {
+      "name": "Tamaera",
+      "proposed": "Тамаэра",
+      "current": [
+        "Тамаэра"
+      ]
+    },
+    {
+      "name": "golden bracelet",
+      "proposed": "золотой браслет",
+      "current": [
+        "золотой браслет"
+      ]
+    },
+    {
+      "name": "heirloom",
+      "proposed": "фамильная реликвия",
+      "current": [
+        "фамильная реликвия"
+      ]
+    },
+    {
+      "name": "Jamar al Kivars",
+      "proposed": "Джамар аль Киварс",
+      "current": [
+        "Джамар аль Киварс"
+      ]
+    },
+    {
+      "name": "Jamar",
+      "proposed": "Джамар",
+      "current": [
+        "Джамар"
+      ]
+    },
+    {
+      "name": "al Kivars",
+      "proposed": "аль Киварс",
+      "current": [
+        "аль Киварс"
+      ]
+    },
+    {
+      "name": "jasina",
+      "proposed": "джасина",
+      "current": [
+        "джасина"
+      ]
+    },
+    {
+      "name": "courtesan",
+      "proposed": "куртизанка",
+      "current": [
+        "куртизанка"
+      ]
+    },
+    {
+      "name": "Erlkazar",
+      "proposed": "Эрлказар",
+      "current": [
+        "Эрлказар"
+      ]
+    },
+    {
+      "name": "Parak the Red",
+      "proposed": "Парак Рыжий",
+      "current": [
+        "Парак Рыжий"
+      ]
+    },
+    {
+      "name": "Parak",
+      "proposed": "Парак",
+      "current": [
+        "Парак"
+      ]
+    },
+    {
+      "name": "the Red",
+      "proposed": "Рыжий",
+      "current": [
+        "Рыжий"
+      ]
+    },
+    {
+      "name": "L. Frank Baum",
+      "proposed": "Л. Фрэнк Баум",
+      "current": [
+        "Л. Фрэнк Баум"
+      ]
+    },
+    {
+      "name": "Oz",
+      "proposed": "страна Оз",
+      "current": [
+        "страна Оз"
+      ]
+    },
+    {
+      "name": "Edgar Rice Burroughs",
+      "proposed": "Эдгар Райс Берроуз",
+      "current": [
+        "Эдгар Райс Берроуз"
+      ]
+    },
+    {
+      "name": "Tarzan",
+      "proposed": "Тарзан",
+      "current": [
+        "Тарзан"
+      ]
+    },
+    {
+      "name": "Barsoom",
+      "proposed": "Барсум",
+      "current": [
+        "Барсум"
+      ]
+    },
+    {
+      "name": "Steven",
+      "proposed": "Стивен",
+      "current": [
+        "Стивен"
+      ]
+    },
+    {
+      "name": "TSR/Wizards of the Coast",
+      "proposed": "TSR/Wizards of the Coast",
+      "current": [
+        "TSR/Wizards of the Coast"
+      ]
+    },
+    {
+      "name": "editor",
+      "proposed": "редактор",
+      "current": [
+        "редактор"
+      ]
+    },
+    {
+      "name": "D&D Cyclopedia",
+      "proposed": "D&D Cyclopedia",
+      "current": [
+        "D&D Cyclopedia"
+      ]
+    },
+    {
+      "name": "Alternity",
+      "proposed": "Alternity",
+      "current": [
+        "Alternity"
+      ]
+    },
+    {
+      "name": "Marvel Comics",
+      "proposed": "Marvel Comics",
+      "current": [
+        "Marvel Comics"
+      ]
+    }
+  ]
+}

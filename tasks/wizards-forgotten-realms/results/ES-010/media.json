@@ -1,0 +1,71 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101223618id_/http://archive.wizards.com/dnd/images/Elminster_sm.jpg",
+      "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+      "width": 87,
+      "height": 89,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/FR_Cyric_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604101909id_/http://www.wizards.com/dnd/images/FR_Cyric_med.jpg",
+      "sha256": "2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f",
+      "width": 249,
+      "height": 259,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+      "width": 87,
+      "height": 89,
+      "match": "public/images/elminster-speaks-part-1-voonlar-1.jpg",
+      "matches": [
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg"
+      ],
+      "format": "jpeg",
+      "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/FR_Cyric_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f.jpg",
+      "width": 249,
+      "height": 259,
+      "matches": [],
+      "format": "jpeg",
+      "sha256": "2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "path": "public/images/elminster-speaks-part-1-voonlar-1.jpg",
+      "url": "/images/elminster-speaks-part-1-voonlar-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 89
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/FR_Cyric_med.jpg",
+      "path": "public/images/elminster-speaks-part-10-the-dark-god-reformed-1.jpg",
+      "url": "/images/elminster-speaks-part-10-the-dark-god-reformed-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 249,
+      "height": 259
+    }
+  ]
+}

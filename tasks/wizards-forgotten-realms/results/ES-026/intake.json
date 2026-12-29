@@ -1,0 +1,364 @@
+{
+  "id": "ES-026",
+  "slug": "elminster-speaks-part-26-why-stay-at-the-wizard",
+  "hashes": {
+    "draft": "fb138b1a95bc4d1089574f82b9971d5181bd56e7c67ca5ce0c92d1032d0268b4",
+    "snapshot": "14a1b7838208e9b61b6750bda5a80f7a4be7969fa312e5d3aecc59a4a876a2be",
+    "glossary": "eaa7b5a3be9591a1d4ad87a9c42f1053cdd6c8e3ef0dd96a8aa759854a309cbd"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #26) - Why Stay at the Wizard?",
+      "proposed": "Эльминстер говорит. Часть 26. Зачем останавливаться в «Волшебнике»?",
+      "current": [
+        "Эльминстер говорит. Часть 26. Зачем останавливаться в «Волшебнике»?"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #26)",
+      "proposed": "Эльминстер говорит. Часть 26",
+      "current": [
+        "Эльминстер говорит. Часть 26"
+      ]
+    },
+    {
+      "name": "Part 26: Why Stay at the Wizard?",
+      "proposed": "Часть 26. Зачем останавливаться в «Волшебнике»?",
+      "current": [
+        "Часть 26. Зачем останавливаться в «Волшебнике»?"
+      ]
+    },
+    {
+      "name": "Part #26",
+      "proposed": "Часть 26",
+      "current": [
+        "Часть 26"
+      ]
+    },
+    {
+      "name": "Why Stay at the Wizard?",
+      "proposed": "Зачем останавливаться в «Волшебнике»?",
+      "current": [
+        "Зачем останавливаться в «Волшебнике»?"
+      ]
+    },
+    {
+      "name": "the Wizard",
+      "proposed": "«Волшебник»",
+      "current": [
+        "«Волшебник»"
+      ]
+    },
+    {
+      "name": "The Whistling Wizard, Continued (Fair/Cheap)",
+      "proposed": "«Свистящий волшебник». Продолжение (сносное качество, низкие цены)",
+      "current": [
+        "«Свистящий волшебник». Продолжение (сносное качество, низкие цены)"
+      ]
+    },
+    {
+      "name": "The Whistling Wizard, Continued",
+      "proposed": "«Свистящий волшебник». Продолжение",
+      "current": [
+        "«Свистящий волшебник». Продолжение"
+      ]
+    },
+    {
+      "name": "The Whistling Wizard",
+      "proposed": "«Свистящий волшебник»",
+      "current": [
+        "«Свистящий волшебник»"
+      ]
+    },
+    {
+      "name": "hoof-tongue-ox-tripes-and-diced vegetables",
+      "proposed": "суп из копыт, языка, бычьей требухи и нарезанных кубиками овощей",
+      "current": [
+        "суп из копыт, языка, бычьей требухи и нарезанных кубиками овощей"
+      ]
+    },
+    {
+      "name": "cold leek-and-potato",
+      "proposed": "холодный суп из лука-порея и картофеля",
+      "current": [
+        "холодный суп из лука-порея и картофеля"
+      ]
+    },
+    {
+      "name": "garlic butter",
+      "proposed": "чесночное масло",
+      "current": [
+        "чесночное масло"
+      ]
+    },
+    {
+      "name": "fruit pies",
+      "proposed": "фруктовые пироги",
+      "current": [
+        "фруктовые пироги"
+      ]
+    },
+    {
+      "name": "cookhouse",
+      "proposed": "кухня",
+      "current": [
+        "кухня"
+      ]
+    },
+    {
+      "name": "serving wenches",
+      "proposed": "девушки, разносящие еду",
+      "current": [
+        "девушки, разносящие еду"
+      ]
+    },
+    {
+      "name": "Bezoldur Thornhand",
+      "proposed": "Безолдур Торнхэнд",
+      "current": [
+        "Безолдур Торнхэнд"
+      ]
+    },
+    {
+      "name": "Bezoldur",
+      "proposed": "Безолдур",
+      "current": [
+        "Безолдур"
+      ]
+    },
+    {
+      "name": "Thornhand",
+      "proposed": "Торнхэнд",
+      "current": [
+        "Торнхэнд"
+      ]
+    },
+    {
+      "name": "LN male dwarven War7",
+      "proposed": "дварф, мужчина, законно-нейтральный, ратник 7-го уровня",
+      "current": [
+        "дварф, мужчина, законно-нейтральный, ратник 7-го уровня"
+      ]
+    },
+    {
+      "name": "male dwarven",
+      "proposed": "дварф, мужчина",
+      "current": [
+        "дварф, мужчина"
+      ]
+    },
+    {
+      "name": "War7",
+      "proposed": "ратник 7-го уровня",
+      "current": [
+        "ратник 7-го уровня"
+      ]
+    },
+    {
+      "name": "Thaunder Gallowglaive",
+      "proposed": "Таундер Гэллоуглейв",
+      "current": [
+        "Таундер Гэллоуглейв"
+      ]
+    },
+    {
+      "name": "Thaunder",
+      "proposed": "Таундер",
+      "current": [
+        "Таундер"
+      ]
+    },
+    {
+      "name": "Gallowglaive",
+      "proposed": "Гэллоуглейв",
+      "current": [
+        "Гэллоуглейв"
+      ]
+    },
+    {
+      "name": "NG male dwarven War6",
+      "proposed": "дварф, мужчина, нейтрально-добрый, ратник 6-го уровня",
+      "current": [
+        "дварф, мужчина, нейтрально-добрый, ратник 6-го уровня"
+      ]
+    },
+    {
+      "name": "stokers-and-fetchers",
+      "proposed": "истопники на подхвате",
+      "current": [
+        "истопники на подхвате"
+      ]
+    },
+    {
+      "name": "Thamphrol Sarlar",
+      "proposed": "Тамфрол Сарлар",
+      "current": [
+        "Тамфрол Сарлар"
+      ]
+    },
+    {
+      "name": "Thamphrol",
+      "proposed": "Тамфрол",
+      "current": [
+        "Тамфрол"
+      ]
+    },
+    {
+      "name": "Sarlar",
+      "proposed": "Сарлар",
+      "current": [
+        "Сарлар"
+      ]
+    },
+    {
+      "name": "Rauntil Balarr",
+      "proposed": "Раунтил Баларр",
+      "current": [
+        "Раунтил Баларр"
+      ]
+    },
+    {
+      "name": "Rauntil",
+      "proposed": "Раунтил",
+      "current": [
+        "Раунтил"
+      ]
+    },
+    {
+      "name": "Balarr",
+      "proposed": "Баларр",
+      "current": [
+        "Баларр"
+      ]
+    },
+    {
+      "name": "Nivlin Goskull",
+      "proposed": "Нивлин Госкалл",
+      "current": [
+        "Нивлин Госкалл"
+      ]
+    },
+    {
+      "name": "Nivlin",
+      "proposed": "Нивлин",
+      "current": [
+        "Нивлин"
+      ]
+    },
+    {
+      "name": "Goskull",
+      "proposed": "Госкалл",
+      "current": [
+        "Госкалл"
+      ]
+    },
+    {
+      "name": "NG male human Com1s",
+      "proposed": "люди, мужчины, нейтрально-добрые, простолюдины 1-го уровня",
+      "current": [
+        "люди, мужчины, нейтрально-добрые, простолюдины 1-го уровня"
+      ]
+    },
+    {
+      "name": "Com1s",
+      "proposed": "простолюдины 1-го уровня",
+      "current": [
+        "простолюдины 1-го уровня"
+      ]
+    },
+    {
+      "name": "Harauna Beltzund",
+      "proposed": "Харауна Бельтзунд",
+      "current": [
+        "Харауна Бельтзунд"
+      ]
+    },
+    {
+      "name": "Harauna",
+      "proposed": "Харауна",
+      "current": [
+        "Харауна"
+      ]
+    },
+    {
+      "name": "Beltzund",
+      "proposed": "Бельтзунд",
+      "current": [
+        "Бельтзунд"
+      ]
+    },
+    {
+      "name": "Anthalus Droon",
+      "proposed": "Анталус Друн",
+      "current": [
+        "Анталус Друн"
+      ]
+    },
+    {
+      "name": "Anthalus",
+      "proposed": "Анталус",
+      "current": [
+        "Анталус"
+      ]
+    },
+    {
+      "name": "Zhentarim spy",
+      "proposed": "шпион Зентарима",
+      "current": [
+        "шпион Зентарима"
+      ]
+    },
+    {
+      "name": "drinking jacks",
+      "proposed": "кожаные кружки",
+      "current": [
+        "кожаные кружки"
+      ]
+    },
+    {
+      "name": "undercells",
+      "proposed": "подземные камеры",
+      "current": [
+        "подземные камеры"
+      ]
+    },
+    {
+      "name": "back pantry",
+      "proposed": "задняя кладовая",
+      "current": [
+        "задняя кладовая"
+      ]
+    },
+    {
+      "name": "stableyard",
+      "proposed": "конюшенный двор",
+      "current": [
+        "конюшенный двор"
+      ]
+    },
+    {
+      "name": "Mhzentul",
+      "proposed": "Мзентул",
+      "current": [
+        "Мзентул"
+      ]
+    },
+    {
+      "name": "spell battles",
+      "proposed": "поединки на заклинаниях",
+      "current": [
+        "поединки на заклинаниях"
+      ]
+    },
+    {
+      "name": "colossus",
+      "proposed": "колосс",
+      "current": [
+        "колосс"
+      ]
+    }
+  ]
+}

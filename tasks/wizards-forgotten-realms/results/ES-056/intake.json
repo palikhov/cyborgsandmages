@@ -1,0 +1,338 @@
+{
+  "id": "ES-056",
+  "slug": "elminster-speaks-part-56-kholtar-part-7",
+  "hashes": {
+    "draft": "823fefd9da917d73debed2a781e1ef154bf30e418d4ce573a9d0103408e8e851",
+    "snapshot": "6ba407bcace1c0067f38595a45fce0dc353eaa287b0146367d1f90fb66de38b7",
+    "glossary": "406a4a3b9ea8b5b8b2f1462a047b7537c9bb6aebaa47eb3a812a8f1e888d4430"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #56) - Kholtar, Part 7",
+      "proposed": "Эльминстер говорит. Часть 56. Кхолтар. Часть 7",
+      "current": [
+        "Эльминстер говорит. Часть 56. Кхолтар. Часть 7"
+      ]
+    },
+    {
+      "name": "Elminster Speaks Khôltar, Part 7 (Part #56)",
+      "proposed": "Эльминстер говорит. Часть 56. Кхолтар. Часть 7",
+      "current": [
+        "Эльминстер говорит. Часть 56. Кхолтар. Часть 7"
+      ]
+    },
+    {
+      "name": "Part 56: Kholtar, Part 7",
+      "proposed": "Часть 56. Кхолтар. Часть 7",
+      "current": [
+        "Часть 56. Кхолтар. Часть 7"
+      ]
+    },
+    {
+      "name": "Elminster Speaks: Kholtar, Part 7",
+      "proposed": "Эльминстер говорит. Кхолтар. Часть 7",
+      "current": [
+        "Эльминстер говорит. Кхолтар. Часть 7"
+      ]
+    },
+    {
+      "name": "Part #56",
+      "proposed": "Часть 56",
+      "current": [
+        "Часть 56"
+      ]
+    },
+    {
+      "name": "Kholtar, Part 7",
+      "proposed": "Кхолтар. Часть 7",
+      "current": [
+        "Кхолтар. Часть 7"
+      ]
+    },
+    {
+      "name": "Kholtar",
+      "proposed": "Кхолтар",
+      "current": [
+        "Кхолтар"
+      ]
+    },
+    {
+      "name": "Part 7",
+      "proposed": "Часть 7",
+      "current": [
+        "Часть 7"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 7",
+      "proposed": "Кхолтар. Часть 7",
+      "current": [
+        "Кхолтар. Часть 7"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 7: Leaving the Farrgaunlar",
+      "proposed": "Кхолтар. Часть 7. Покидаем Фарргаунлар",
+      "current": [
+        "Кхолтар. Часть 7. Покидаем Фарргаунлар"
+      ]
+    },
+    {
+      "name": "Leaving the Farrgaunlar",
+      "proposed": "Покидаем Фарргаунлар",
+      "current": [
+        "Покидаем Фарргаунлар"
+      ]
+    },
+    {
+      "name": "Farrgaunlar",
+      "proposed": "Фарргаунлар",
+      "current": [
+        "Фарргаунлар"
+      ]
+    },
+    {
+      "name": "the Iron City",
+      "proposed": "Железный город",
+      "current": [
+        "Железный город"
+      ]
+    },
+    {
+      "name": "Traders' Way",
+      "proposed": "Путь Торговцев",
+      "current": [
+        "Путь Торговцев"
+      ]
+    },
+    {
+      "name": "entry tax",
+      "proposed": "въездная пошлина",
+      "current": [
+        "въездная пошлина"
+      ]
+    },
+    {
+      "name": "guard detail",
+      "proposed": "караул",
+      "current": [
+        "караул"
+      ]
+    },
+    {
+      "name": "mule",
+      "proposed": "мул",
+      "current": [
+        "мул"
+      ]
+    },
+    {
+      "name": "packframes",
+      "proposed": "вьючные рамы",
+      "current": [
+        "вьючные рамы"
+      ]
+    },
+    {
+      "name": "duty house",
+      "proposed": "караульня",
+      "current": [
+        "караульня"
+      ]
+    },
+    {
+      "name": "garthraun",
+      "proposed": "гартраун",
+      "current": [
+        "гартраун"
+      ]
+    },
+    {
+      "name": "the Farrgaunlar",
+      "proposed": "Фарргаунлар",
+      "current": [
+        "Фарргаунлар"
+      ]
+    },
+    {
+      "name": "North Way",
+      "proposed": "Северный Путь",
+      "current": [
+        "Северный Путь"
+      ]
+    },
+    {
+      "name": "Handrornlar",
+      "proposed": "Хандрорнлар",
+      "current": [
+        "Хандрорнлар"
+      ]
+    },
+    {
+      "name": "greatfists",
+      "proposed": "большие кулаки",
+      "current": [
+        "большие кулаки"
+      ]
+    },
+    {
+      "name": "Pauntraal",
+      "proposed": "Паунтраал",
+      "current": [
+        "Паунтраал"
+      ]
+    },
+    {
+      "name": "Onsruur",
+      "proposed": "Онсруур",
+      "current": [
+        "онсруур",
+        "Онсруур"
+      ]
+    },
+    {
+      "name": "Anthormbrur",
+      "proposed": "Антормбрур",
+      "current": [
+        "Антормбрур"
+      ]
+    },
+    {
+      "name": "Baharrokhbrur",
+      "proposed": "Бахаррокхбрур",
+      "current": [
+        "Бахаррокхбрур"
+      ]
+    },
+    {
+      "name": "plumphaers",
+      "proposed": "пламферы",
+      "current": [
+        "пламферы"
+      ]
+    },
+    {
+      "name": "block-and-tackle winches",
+      "proposed": "лебёдки с полиспастами",
+      "current": [
+        "лебёдки с полиспастами"
+      ]
+    },
+    {
+      "name": "Khôltan",
+      "proposed": "кхолтарский",
+      "current": [
+        "кхолтарский",
+        "кхолтарец"
+      ]
+    },
+    {
+      "name": "Saravho's",
+      "proposed": "товарищество Саравхо",
+      "current": [
+        "товарищество Саравхо"
+      ]
+    },
+    {
+      "name": "Saravho",
+      "proposed": "Саравхо",
+      "current": [
+        "Саравхо"
+      ]
+    },
+    {
+      "name": "the Torch and Shield",
+      "proposed": "«Факел и щит»",
+      "current": [
+        "«Факел и щит»"
+      ]
+    },
+    {
+      "name": "Thalmuth Hulden",
+      "proposed": "Талмут Халден",
+      "current": [
+        "Талмут Халден"
+      ]
+    },
+    {
+      "name": "Thalmuth",
+      "proposed": "Талмут",
+      "current": [
+        "Талмут"
+      ]
+    },
+    {
+      "name": "Hulden",
+      "proposed": "Халден",
+      "current": [
+        "Халден"
+      ]
+    },
+    {
+      "name": "Undro \"Old Master\" Mhalanklar",
+      "proposed": "Ундро «Старый Мастер» Мхаланклар",
+      "current": [
+        "Ундро «Старый Мастер» Мхаланклар"
+      ]
+    },
+    {
+      "name": "Undro",
+      "proposed": "Ундро",
+      "current": [
+        "Ундро"
+      ]
+    },
+    {
+      "name": "Old Master",
+      "proposed": "Старый Мастер",
+      "current": [
+        "Старый Мастер"
+      ]
+    },
+    {
+      "name": "Mhalanklar",
+      "proposed": "Мхаланклар",
+      "current": [
+        "Мхаланклар"
+      ]
+    },
+    {
+      "name": "the Way",
+      "proposed": "Путь",
+      "current": [
+        "Путь"
+      ]
+    },
+    {
+      "name": "Erethorn's Ride",
+      "proposed": "тракт Эреторна",
+      "current": [
+        "тракт Эреторна"
+      ]
+    },
+    {
+      "name": "Erethorn",
+      "proposed": "Эреторн",
+      "current": [
+        "Эреторн"
+      ]
+    },
+    {
+      "name": "Suldroon Street",
+      "proposed": "улица Сулдрун",
+      "current": [
+        "улица Сулдрун"
+      ]
+    },
+    {
+      "name": "Suldroon",
+      "proposed": "Сулдрун",
+      "current": [
+        "Сулдрун"
+      ]
+    }
+  ]
+}

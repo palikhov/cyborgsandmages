@@ -1,0 +1,21 @@
+[Unit]
+Description=Encrypted site snapshot and integrity check
+RequiresMountsFor=/var/backups/cnm-restic /srv/cnm
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/cnm-backup
+TimeoutStartSec=3h
+UMask=0077
+Nice=15
+IOSchedulingClass=idle
+CPUQuota=120%
+MemoryMax=1600M
+CacheDirectory=cnm-backup
+CacheDirectoryMode=0700
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateNetwork=true
+ReadWritePaths=/var/backups/cnm-restic /var/lib/cnm-backup /run/lock

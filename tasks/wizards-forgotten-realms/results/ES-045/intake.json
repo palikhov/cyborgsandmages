@@ -1,0 +1,338 @@
+{
+  "id": "ES-045",
+  "slug": "elminster-speaks-part-45-doings-in-delzimmer-part-4",
+  "hashes": {
+    "draft": "0d03e44ef0eb9ad8383b7ce4886ffef709e90e6ec9a68fe040ca57ed3e24c196",
+    "snapshot": "48265711ab23255a170ef95218d6c7e67cb67fa9fe0b3c147662a8aef2a38239",
+    "glossary": "bd1b3dfc1d382519d4f44c4d4a13098295e3f91529b12e182c083efdae7d4c58"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #45) - Doings in Delzimmer, Part 4",
+      "proposed": "Эльминстер говорит. Часть 45. Дела в Делзиммере. Часть 4",
+      "current": [
+        "Эльминстер говорит. Часть 45. Дела в Делзиммере. Часть 4"
+      ]
+    },
+    {
+      "name": "Elminster Speaks Doings in Delzimmer, Part 4 (Part #45)",
+      "proposed": "Эльминстер говорит. Часть 45. Дела в Делзиммере. Часть 4",
+      "current": [
+        "Эльминстер говорит. Часть 45. Дела в Делзиммере. Часть 4"
+      ]
+    },
+    {
+      "name": "Part 45: Doings in Delzimmer, Part 4",
+      "proposed": "Часть 45. Дела в Делзиммере. Часть 4",
+      "current": [
+        "Часть 45. Дела в Делзиммере. Часть 4"
+      ]
+    },
+    {
+      "name": "Elminster Speaks: Doings in Delzimmer, Part 4",
+      "proposed": "Эльминстер говорит. Дела в Делзиммере. Часть 4",
+      "current": [
+        "Эльминстер говорит. Дела в Делзиммере. Часть 4"
+      ]
+    },
+    {
+      "name": "Part #45",
+      "proposed": "Часть 45",
+      "current": [
+        "Часть 45"
+      ]
+    },
+    {
+      "name": "Doings in Delzimmer, Part 4",
+      "proposed": "Дела в Делзиммере. Часть 4",
+      "current": [
+        "Дела в Делзиммере. Часть 4"
+      ]
+    },
+    {
+      "name": "Doings in Delzimmer",
+      "proposed": "Дела в Делзиммере",
+      "current": [
+        "Дела в Делзиммере"
+      ]
+    },
+    {
+      "name": "Part 4",
+      "proposed": "Часть 4",
+      "current": [
+        "Часть 4"
+      ]
+    },
+    {
+      "name": "Delzmaeran",
+      "proposed": "делзиммерский",
+      "current": [
+        "делзиммерский"
+      ]
+    },
+    {
+      "name": "ethrael",
+      "proposed": "этраэль",
+      "current": [
+        "этраэль",
+        "Этраэль"
+      ]
+    },
+    {
+      "name": "ethrael fraud",
+      "proposed": "мошенничество с этраэль",
+      "current": [
+        "мошенничество с этраэль"
+      ]
+    },
+    {
+      "name": "deeds",
+      "proposed": "грамоты",
+      "current": [
+        "купчие"
+      ]
+    },
+    {
+      "name": "Eloem Elchantragar",
+      "proposed": "Элоэм Элчантрагар",
+      "current": [
+        "Элоэм Элчантрагар"
+      ]
+    },
+    {
+      "name": "Eloem",
+      "proposed": "Элоэм",
+      "current": [
+        "Элоэм"
+      ]
+    },
+    {
+      "name": "Elchantragar",
+      "proposed": "Элчантрагар",
+      "current": [
+        "Элчантрагар"
+      ]
+    },
+    {
+      "name": "stonecarver",
+      "proposed": "резчик по камню",
+      "current": [
+        "резчик по камню"
+      ]
+    },
+    {
+      "name": "Ildel Morusk",
+      "proposed": "Илдел Моруск",
+      "current": [
+        "Илдел Моруск"
+      ]
+    },
+    {
+      "name": "Ildel",
+      "proposed": "Илдел",
+      "current": [
+        "Илдел"
+      ]
+    },
+    {
+      "name": "Morusk",
+      "proposed": "Моруск",
+      "current": [
+        "Моруск"
+      ]
+    },
+    {
+      "name": "Delzmaer",
+      "proposed": "жители Делзиммера",
+      "current": [
+        "жители Делзиммера"
+      ]
+    },
+    {
+      "name": "nagra",
+      "proposed": "награ",
+      "current": [
+        "награ"
+      ]
+    },
+    {
+      "name": "kala",
+      "proposed": "кала",
+      "current": [
+        "кала"
+      ]
+    },
+    {
+      "name": "Lapaliiyan",
+      "proposed": "уроженец Лапалийи",
+      "current": [
+        "уроженец Лапалийи"
+      ]
+    },
+    {
+      "name": "Imriskril Melsamber",
+      "proposed": "Имрискрил Мелсамбер",
+      "current": [
+        "Имрискрил Мелсамбер"
+      ]
+    },
+    {
+      "name": "Imriskril",
+      "proposed": "Имрискрил",
+      "current": [
+        "Имрискрил"
+      ]
+    },
+    {
+      "name": "Melsamber",
+      "proposed": "Мелсамбер",
+      "current": [
+        "Мелсамбер"
+      ]
+    },
+    {
+      "name": "maevor",
+      "proposed": "мэвор",
+      "current": [
+        "мэвор"
+      ]
+    },
+    {
+      "name": "daeasaunce",
+      "proposed": "дэсонс",
+      "current": [
+        "дэсонс"
+      ]
+    },
+    {
+      "name": "maevor for many",
+      "proposed": "«мэвор для многих»",
+      "current": [
+        "«мэвор для многих»"
+      ]
+    },
+    {
+      "name": "meavor",
+      "proposed": "мэвор",
+      "current": [
+        "мэвор"
+      ]
+    },
+    {
+      "name": "Thorongh Davarragar",
+      "proposed": "Торонг Даваррагар",
+      "current": [
+        "Торонг Даваррагар"
+      ]
+    },
+    {
+      "name": "Thorongh",
+      "proposed": "Торонг",
+      "current": [
+        "Торонг"
+      ]
+    },
+    {
+      "name": "Davarragar",
+      "proposed": "Даваррагар",
+      "current": [
+        "Даваррагар"
+      ]
+    },
+    {
+      "name": "Shonsarra Tel",
+      "proposed": "Шонсарра Тел",
+      "current": [
+        "Шонсарра Тел"
+      ]
+    },
+    {
+      "name": "Shonsarra",
+      "proposed": "Шонсарра",
+      "current": [
+        "Шонсарра"
+      ]
+    },
+    {
+      "name": "Tel",
+      "proposed": "Тел",
+      "current": [
+        "Тел"
+      ]
+    },
+    {
+      "name": "Oslin",
+      "proposed": "Ослин",
+      "current": [
+        "Ослин"
+      ]
+    },
+    {
+      "name": "Marlyar Nilthrul",
+      "proposed": "Марлиар Нилтрул",
+      "current": [
+        "Марлиар Нилтрул"
+      ]
+    },
+    {
+      "name": "Marlyar",
+      "proposed": "Марлиар",
+      "current": [
+        "Марлиар"
+      ]
+    },
+    {
+      "name": "Nilthrul",
+      "proposed": "Нилтрул",
+      "current": [
+        "Нилтрул"
+      ]
+    },
+    {
+      "name": "Mighty Malryar",
+      "proposed": "«Могучий Марлиар»",
+      "current": [
+        "«Могучий Марлиар»"
+      ]
+    },
+    {
+      "name": "Malryar",
+      "proposed": "Марлиар",
+      "current": [
+        "Марлиар"
+      ]
+    },
+    {
+      "name": "scents",
+      "proposed": "благовония",
+      "current": [
+        "духи",
+        "благовония"
+      ]
+    },
+    {
+      "name": "herbal baths",
+      "proposed": "травяные сборы для ванн",
+      "current": [
+        "травяные сборы для ванн"
+      ]
+    },
+    {
+      "name": "Night Scourges",
+      "proposed": "Ночные Бичи",
+      "current": [
+        "Ночные Бичи"
+      ]
+    },
+    {
+      "name": "Keep thy ear to the doorposts for more.",
+      "proposed": "«Хочешь узнать больше — держи ухо у дверного косяка».",
+      "current": [
+        "«Хочешь узнать больше — держи ухо у дверного косяка»."
+      ]
+    }
+  ]
+}

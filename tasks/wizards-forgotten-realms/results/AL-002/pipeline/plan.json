@@ -1,0 +1,23 @@
+{
+  "id": "AL-002",
+  "digest": "05cff04e6edd4bfedba7cf2669cea0463a39cf27b94dddb7863f64812b4a5306",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/adventure-locales-despair-on-tap.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/adventure-locales-despair-on-tap",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

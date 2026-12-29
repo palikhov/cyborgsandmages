@@ -1,0 +1,15 @@
+[Unit]
+Description=Check public CNM endpoints, services, TLS and backup age
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/cnm-monitor
+TimeoutStartSec=2min
+UMask=0077
+ProtectSystem=strict
+ReadWritePaths=/var/lib/cnm-backup
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+InaccessiblePaths=/etc/cnm /etc/cnm-backup /var/backups/cnm-restic

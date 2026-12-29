@@ -1,0 +1,42 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/SMiller_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/aa39c2f1e2de173ec2e3f99d9fe701d4f971d5118f49a0abd005fa30696b2894.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604101843id_/http://www.wizards.com/forgottenrealms/images/SMiller_sm.jpg",
+      "sha256": "aa39c2f1e2de173ec2e3f99d9fe701d4f971d5118f49a0abd005fa30696b2894",
+      "width": 87,
+      "height": 89,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/SMiller_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\aa39c2f1e2de173ec2e3f99d9fe701d4f971d5118f49a0abd005fa30696b2894.jpg",
+      "width": 87,
+      "height": 89,
+      "match": "public/images/circle-of-vehlarr-part-1-1.jpg",
+      "matches": [
+        "public/images/circle-of-vehlarr-part-1-1.jpg"
+      ],
+      "format": "jpeg",
+      "sha256": "aa39c2f1e2de173ec2e3f99d9fe701d4f971d5118f49a0abd005fa30696b2894"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/forgottenrealms/images/SMiller_sm.jpg",
+      "path": "public/images/circle-of-vehlarr-part-1-1.jpg",
+      "url": "/images/circle-of-vehlarr-part-1-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 89
+    }
+  ]
+}

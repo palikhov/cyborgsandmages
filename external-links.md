@@ -327,6 +327,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=products/fracc/965660000>
 
+- `src/content/posts/forgotten-realms/realms-personalities-ghizkith.mdx`
 - `src/content/posts/forgotten-realms/undermountain-room-10-the-winding-way.mdx`
 
 ## <http://archive.wizards.com/dnd/Article.aspx?x=dnd/4art/elminster>
@@ -4466,6 +4467,10 @@
 ## <http://www.wizards.com/catalog/product.asp?88268>
 
 - `src/content/posts/forgotten-realms/wyrms-of-the-north-gaulauntyr.mdx`
+
+## <http://www.wizards.com/catalog/product.asp?TSR11551>
+
+- `src/content/posts/forgotten-realms/realms-by-night-part-9-the-spirit-of-ahghairon.mdx`
 
 ## <http://www.wizards.com/catalog/product.asp?wtc11832>
 
@@ -14608,6 +14613,91 @@
 ## <https://web.archive.org/web/20150926064945/http:/www.enworld.org/forum/showthread.php?168563-Dungeon-layout-map-flow-and-old-school-game-design>
 
 - `src/content/posts/translations/alexandrian-how-to-use-melan-diagram.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/880360000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-the-floating-island.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-yew-tree.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/882680000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-the-shrine-along-the-way.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/886680000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-despair-on-tap.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-ship-from-the-past.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-bog.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-dragons-skeleton.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-floating-island.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-ruined-village-square.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-sea-cave.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-shrine-along-the-way.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-silent-manse.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-yew-tree.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-despair-on-tap.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-ship-from-the-past.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-bog.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-dragons-skeleton.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-floating-island.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-ruined-village-square.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-sea-cave.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-shrine-along-the-way.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-silent-manse.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-yew-tree.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-despair-on-tap.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-ship-from-the-past.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-bog.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-dragons-skeleton.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-floating-island.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-ruined-village-square.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-sea-cave.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-shrine-along-the-way.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-silent-manse.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-yew-tree.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-despair-on-tap.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-ship-from-the-past.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-bog.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-dragons-skeleton.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-floating-island.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-ruined-village-square.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-sea-cave.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-shrine-along-the-way.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-silent-manse.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx`
+- `src/content/posts/forgotten-realms/adventure-locales-the-yew-tree.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882410000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/886470000>
+
+- `src/content/posts/forgotten-realms/adventure-locales-the-dragons-skeleton.mdx`
+
+## <https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20020112a>
+
+- `src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx`
 
 ## <https://web.archive.org/web/20160511175527/http://dndadventurersleague.org/rage-of-demons-pregens>
 

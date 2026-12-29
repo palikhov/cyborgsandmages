@@ -1,0 +1,254 @@
+{
+  "id": "AL-012",
+  "slug": "adventure-locales-the-dragons-skeleton",
+  "hashes": {
+    "draft": "0687af113211a10eb0a2af98d2dbd9babfe2dca0e3285bf662531be77301a636",
+    "snapshot": "5cc136b876d381c69aee4675afd1763d67053f544150cb621c3585b21c4cc649",
+    "glossary": "fd36a28b776a7b56ca8e54024b12661ad788c2a8eb9e8404383627244f37c0ee"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Adventure Locales: The Dragon's Skeleton",
+      "proposed": "Места для приключений. Скелет дракона",
+      "current": [
+        "Места для приключений. Скелет дракона"
+      ]
+    },
+    {
+      "name": "The Dragon's Skeleton",
+      "proposed": "Скелет дракона",
+      "current": [
+        "Скелет дракона"
+      ]
+    },
+    {
+      "name": "The Dragon’s Skeleton",
+      "proposed": "Скелет дракона",
+      "current": [
+        "Скелет дракона"
+      ]
+    },
+    {
+      "name": "player characters",
+      "proposed": "персонажи игроков",
+      "current": [
+        "персонажи игроков"
+      ]
+    },
+    {
+      "name": "Getting to the Skeleton",
+      "proposed": "Как добраться до скелета",
+      "current": [
+        "Как добраться до скелета"
+      ]
+    },
+    {
+      "name": "The Worn Remains",
+      "proposed": "Что уцелело от скелета",
+      "current": [
+        "Что уцелело от скелета"
+      ]
+    },
+    {
+      "name": "New Residents",
+      "proposed": "Новые обитатели",
+      "current": [
+        "Новые обитатели"
+      ]
+    },
+    {
+      "name": "Kaflaa",
+      "proposed": "Кафлаа",
+      "current": [
+        "Кафлаа"
+      ]
+    },
+    {
+      "name": "deep dragon",
+      "proposed": "глубинный дракон",
+      "current": [
+        "глубинный дракон"
+      ]
+    },
+    {
+      "name": "half-dragon (deep) half-troglodyte",
+      "proposed": "наполовину глубинный дракон, наполовину троглодит",
+      "current": [
+        "наполовину глубинный дракон, наполовину троглодит"
+      ]
+    },
+    {
+      "name": "level",
+      "proposed": "ярус",
+      "current": [
+        "уровень",
+        "ярус"
+      ]
+    },
+    {
+      "name": "half-deep-dragon/half-troglodyte",
+      "proposed": "наполовину глубинный дракон, наполовину троглодит",
+      "current": [
+        "наполовину глубинный дракон, наполовину троглодит"
+      ]
+    },
+    {
+      "name": "1d63/19-20",
+      "proposed": "1к63/19–20",
+      "current": [
+        "1к63/19–20"
+      ]
+    },
+    {
+      "name": "flesh-corrosive gas",
+      "proposed": "разъедающий плоть газ",
+      "current": [
+        "разъедающий плоть газ"
+      ]
+    },
+    {
+      "name": "command undead",
+      "proposed": "подчинение нежити",
+      "current": [
+        "подчинение нежити"
+      ]
+    },
+    {
+      "name": "aura of despair",
+      "proposed": "аура отчаяния",
+      "current": [
+        "аура отчаяния"
+      ]
+    },
+    {
+      "name": "aura of evil",
+      "proposed": "аура зла",
+      "current": [
+        "аура зла"
+      ]
+    },
+    {
+      "name": "dark blessing",
+      "proposed": "тёмное благословение",
+      "current": [
+        "тёмное благословение"
+      ]
+    },
+    {
+      "name": "darkvision",
+      "proposed": "темнозрение",
+      "current": [
+        "Темнозрение",
+        "темнозрение"
+      ]
+    },
+    {
+      "name": "Improved Sunder",
+      "proposed": "Улучшенное разрушение оружия",
+      "current": [
+        "Улучшенное разрушение оружия"
+      ]
+    },
+    {
+      "name": "Command Undead",
+      "proposed": "подчинение нежити",
+      "current": [
+        "подчинение нежити"
+      ]
+    },
+    {
+      "name": "Aura of Despair",
+      "proposed": "аура отчаяния",
+      "current": [
+        "аура отчаяния"
+      ]
+    },
+    {
+      "name": "Aura of Evil",
+      "proposed": "аура зла",
+      "current": [
+        "аура зла"
+      ]
+    },
+    {
+      "name": "Dark Blessing",
+      "proposed": "тёмное благословение",
+      "current": [
+        "тёмное благословение"
+      ]
+    },
+    {
+      "name": "Blackguard Spells Prepared",
+      "proposed": "подготовленные заклинания чёрного стража",
+      "current": [
+        "подготовленные заклинания чёрного стража"
+      ]
+    },
+    {
+      "name": "+2 chain shirt of silent moves",
+      "proposed": "кольчужная рубаха бесшумности +2",
+      "current": [
+        "кольчужная рубаха бесшумности +2"
+      ]
+    },
+    {
+      "name": "Troglodyte Rangers",
+      "proposed": "троглодиты-рейнджеры",
+      "current": [
+        "троглодиты-рейнджеры"
+      ]
+    },
+    {
+      "name": "share spell",
+      "proposed": "общее заклинание",
+      "current": [
+        "общее заклинание"
+      ]
+    },
+    {
+      "name": "Viper Companion",
+      "proposed": "гадюка-спутник",
+      "current": [
+        "гадюка-спутник"
+      ]
+    },
+    {
+      "name": "Troglodyte Wizard",
+      "proposed": "троглодит-волшебница",
+      "current": [
+        "троглодит-волшебница"
+      ]
+    },
+    {
+      "name": "Troglodyte Cleric",
+      "proposed": "троглодит-клерик",
+      "current": [
+        "троглодит-клерик"
+      ]
+    },
+    {
+      "name": "Laogzed",
+      "proposed": "Лаогзед",
+      "current": [
+        "Лаогзед"
+      ]
+    },
+    {
+      "name": "[D]",
+      "proposed": "[D]",
+      "current": [
+        "[D]"
+      ]
+    },
+    {
+      "name": "Biochemistry Department",
+      "proposed": "кафедра биохимии",
+      "current": [
+        "кафедра биохимии"
+      ]
+    }
+  ]
+}

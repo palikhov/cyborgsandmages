@@ -1,0 +1,1080 @@
+{
+  "pdfSha256": "d67ad4724bee37355fa37514e97f8405e6d2caa9a18656b8f460a04c1293fef1",
+  "pages": 89,
+  "method": "Отдельные HTML по хешам, без шапок колонок и меню, против основного текста с. 1–88 в порядке pypdf. Без повторяемого вступления, номеров страниц и выходных данных. NFKD, латинские буквы и цифры без учёта регистра, пробелов и пунктуации. Координаты в нормализованных текстах, не побайтовое сравнение. При общих буквах начало разницы может сдвигаться на соседнее слово.",
+  "visual": "Страницы 1 и 89 просмотрены через Poppler, предупреждения о системных Symbol и ArialUnicode. Проверены подводка перед Вунларом и авторство Эда Гринвуда. Выходные данные на с. 89.",
+  "html": 221035,
+  "pdf": 220504,
+  "equal": 220434,
+  "parts": [
+    {
+      "id": "ES-001",
+      "sourceSha256": "fbd90190eb554334e76eaf9ba8521668735fdf290cf4feebe1f39764d86b6b0a",
+      "start": 1,
+      "end": 2,
+      "htmlNormalized": 3065,
+      "equal": 3065
+    },
+    {
+      "id": "ES-002",
+      "sourceSha256": "e3ec50f0e18240fef294a1092bccccdad091121daefabf4c24b524bcbb28175a",
+      "start": 2,
+      "end": 3,
+      "htmlNormalized": 2560,
+      "equal": 2560
+    },
+    {
+      "id": "ES-003",
+      "sourceSha256": "00ea4dc5f4fdbbf21062e5e2f5393a97e8ae16acf5f70cff5cb34b18f62e3a3f",
+      "start": 3,
+      "end": 5,
+      "htmlNormalized": 4120,
+      "equal": 4120
+    },
+    {
+      "id": "ES-004",
+      "sourceSha256": "9327d8d68057228234cb409c2c6e9288cd04db4c276fb4af5ac7669312dbc6a2",
+      "start": 5,
+      "end": 6,
+      "htmlNormalized": 3450,
+      "equal": 3450
+    },
+    {
+      "id": "ES-005",
+      "sourceSha256": "f6ec78daf4c11d9f5cfe722212e1717f87996f86f6a500356c044c982316691a",
+      "start": 6,
+      "end": 7,
+      "htmlNormalized": 3222,
+      "equal": 3221
+    },
+    {
+      "id": "ES-006",
+      "sourceSha256": "9b9cc0ac06718f0baa433b27060b72598c9e574084a8097cbfe8a3a132171f55",
+      "start": 7,
+      "end": 8,
+      "htmlNormalized": 2391,
+      "equal": 2388
+    },
+    {
+      "id": "ES-007",
+      "sourceSha256": "f4eeb579bf310e0956613e83a99a38aaca3db605f2e40b7b48d3d6d3c9197a36",
+      "start": 8,
+      "end": 9,
+      "htmlNormalized": 2453,
+      "equal": 2453
+    },
+    {
+      "id": "ES-008",
+      "sourceSha256": "7b9951e464954094addfd8325c46fd238bcf5e0bbae36697b2cd45f9fc32d709",
+      "start": 9,
+      "end": 10,
+      "htmlNormalized": 2450,
+      "equal": 2450
+    },
+    {
+      "id": "ES-009",
+      "sourceSha256": "81656bfd9a85451b5c73bcb2d8c69fec4275d531c0b678e39738b13aa5446bc0",
+      "start": 10,
+      "end": 11,
+      "htmlNormalized": 2530,
+      "equal": 2530
+    },
+    {
+      "id": "ES-010",
+      "sourceSha256": "f7fd22b3bc6e828e1c95e9c955d9672ddc53f2b37be8dcf1052dd762f0f0d709",
+      "start": 12,
+      "end": 13,
+      "htmlNormalized": 2970,
+      "equal": 2970
+    },
+    {
+      "id": "ES-011",
+      "sourceSha256": "69fb8269bf7bdcb90faf605f3c5afe8982aee62c3c6d2be7c8bd98dc74d0e57a",
+      "start": 13,
+      "end": 14,
+      "htmlNormalized": 2642,
+      "equal": 2642
+    },
+    {
+      "id": "ES-012",
+      "sourceSha256": "4b8d891b1822c349beae64a0eebce10755bbb3b837a4fec2ba3d4d3c4d94e02e",
+      "start": 14,
+      "end": 16,
+      "htmlNormalized": 3705,
+      "equal": 3705
+    },
+    {
+      "id": "ES-013",
+      "sourceSha256": "1145245f40aed58fce06754b6a566d39285e1c6e5ad02ce00dbe7f28796218d7",
+      "start": 16,
+      "end": 17,
+      "htmlNormalized": 3552,
+      "equal": 3549
+    },
+    {
+      "id": "ES-014",
+      "sourceSha256": "bc2ea7fb8e254ee6bf1710531521c96c5c623b8b8eefd0d9e6a1904b501baed0",
+      "start": 17,
+      "end": 18,
+      "htmlNormalized": 3204,
+      "equal": 3204
+    },
+    {
+      "id": "ES-015",
+      "sourceSha256": "4c59380640d1bb97ee8d57749bd0311b56bba3036814b35f89153ecaa99b4672",
+      "start": 19,
+      "end": 19,
+      "htmlNormalized": 2657,
+      "equal": 2657
+    },
+    {
+      "id": "ES-016",
+      "sourceSha256": "74c8c1cc6186e791dc964c6b744f2c8417432d06070506f55b28bc8a920d08c3",
+      "start": 20,
+      "end": 21,
+      "htmlNormalized": 3167,
+      "equal": 3167
+    },
+    {
+      "id": "ES-017",
+      "sourceSha256": "4b1546023982c7b4ba6bff21abde99727bd0112e27a4e79919f9e8477398b2e1",
+      "start": 22,
+      "end": 23,
+      "htmlNormalized": 4011,
+      "equal": 3985
+    },
+    {
+      "id": "ES-018",
+      "sourceSha256": "a1eea50d98e5ed593f72cc3c39bb49282d7ebd41ab2b61c64c4a729135aeeb47",
+      "start": 23,
+      "end": 24,
+      "htmlNormalized": 2470,
+      "equal": 2470
+    },
+    {
+      "id": "ES-019",
+      "sourceSha256": "bc77dfa76f0c33ec3c966f031f4a2deea5dd3bf107d7499227ca493b8676fe19",
+      "start": 24,
+      "end": 25,
+      "htmlNormalized": 2486,
+      "equal": 2441
+    },
+    {
+      "id": "ES-020",
+      "sourceSha256": "cc5270f7c8efdea0618fef2a65ca4f6962a50be6aa401c615d4352f19a7771bb",
+      "start": 25,
+      "end": 26,
+      "htmlNormalized": 2695,
+      "equal": 2650
+    },
+    {
+      "id": "ES-021",
+      "sourceSha256": "be4182f9701b94a23623be21c5950525b8b3828bc03e9ea6d91b364fec6a5194",
+      "start": 26,
+      "end": 27,
+      "htmlNormalized": 2399,
+      "equal": 2399
+    },
+    {
+      "id": "ES-022",
+      "sourceSha256": "6751f598524286e5e5fa4602d9f207a4d9303fa1f6e603d9da3cb998b5dded3b",
+      "start": 27,
+      "end": 28,
+      "htmlNormalized": 2657,
+      "equal": 2617
+    },
+    {
+      "id": "ES-023",
+      "sourceSha256": "fdab8954f7c8c93237f7e9f8a463cdf9a6383f27bc8a961347b345f052b6d8f2",
+      "start": 28,
+      "end": 29,
+      "htmlNormalized": 2609,
+      "equal": 2609
+    },
+    {
+      "id": "ES-024",
+      "sourceSha256": "6fd21f4d2f3bab53c903b849e1e8225ea950c63763b58b4af7c28b464b5709ee",
+      "start": 29,
+      "end": 30,
+      "htmlNormalized": 2699,
+      "equal": 2699
+    },
+    {
+      "id": "ES-025",
+      "sourceSha256": "a2cfd92c75af48ae51fadc7f4007b638db7ac5b68712e33fd3168397eb696516",
+      "start": 30,
+      "end": 31,
+      "htmlNormalized": 2708,
+      "equal": 2672
+    },
+    {
+      "id": "ES-026",
+      "sourceSha256": "fd6bc7e49b728ceb5f06099bf8b03e498a02bda02768012d4f2f31535c918014",
+      "start": 31,
+      "end": 32,
+      "htmlNormalized": 3033,
+      "equal": 2997
+    },
+    {
+      "id": "ES-027",
+      "sourceSha256": "83bbdb25c0dea1e54191a01d4a50f51835c6b9f63b5e14be1c1ac415c86ef146",
+      "start": 32,
+      "end": 33,
+      "htmlNormalized": 2695,
+      "equal": 2659
+    },
+    {
+      "id": "ES-028",
+      "sourceSha256": "49cd67dc54445b4c7ac209ef14af1958aadf349f2acf67a3046d6a4ec396ca96",
+      "start": 33,
+      "end": 34,
+      "htmlNormalized": 2871,
+      "equal": 2835
+    },
+    {
+      "id": "ES-029",
+      "sourceSha256": "0afe48dd1b1f2f18327fc0db26493378b0196cdd22be7c27c8367451ea92a4b4",
+      "start": 34,
+      "end": 35,
+      "htmlNormalized": 2699,
+      "equal": 2663
+    },
+    {
+      "id": "ES-030",
+      "sourceSha256": "38a28427251c8fc4bf82d724fc7aff93d35cdba9af72b8f3b7a0eac2ea6346ee",
+      "start": 35,
+      "end": 36,
+      "htmlNormalized": 2664,
+      "equal": 2628
+    },
+    {
+      "id": "ES-031",
+      "sourceSha256": "9b1958b037ad16a7fe7f866c758eba1f49e5cf1e3a2dd653baf58bd70a110016",
+      "start": 36,
+      "end": 37,
+      "htmlNormalized": 2792,
+      "equal": 2756
+    },
+    {
+      "id": "ES-032",
+      "sourceSha256": "a8aa2c323b7a1456b2f15f0269f63655329930db729d5fab0d3bcd42e1187584",
+      "start": 38,
+      "end": 38,
+      "htmlNormalized": 2540,
+      "equal": 2540
+    },
+    {
+      "id": "ES-033",
+      "sourceSha256": "22a38afdde89472f102ed11f5872cbd0d5fbf22e1b96ce3d4424315b6c06e22b",
+      "start": 39,
+      "end": 40,
+      "htmlNormalized": 3209,
+      "equal": 3209
+    },
+    {
+      "id": "ES-034",
+      "sourceSha256": "d77281bb4948171e90032a1c8bbac54ddec7d7518c7df25e26db045d42fe0239",
+      "start": 40,
+      "end": 41,
+      "htmlNormalized": 3350,
+      "equal": 3350
+    },
+    {
+      "id": "ES-035",
+      "sourceSha256": "039870b2658f4991bf2c7407a8160a5d953b11e5412103670ad505ec1b344cf4",
+      "start": 42,
+      "end": 43,
+      "htmlNormalized": 3015,
+      "equal": 3015
+    },
+    {
+      "id": "ES-036",
+      "sourceSha256": "1c673806ddd7c0409641adcb03fdfbf90ab787cad5772d19f536c6f3cef1fc36",
+      "start": 43,
+      "end": 44,
+      "htmlNormalized": 3741,
+      "equal": 3736
+    },
+    {
+      "id": "ES-037",
+      "sourceSha256": "448da4c44566c54d19386a6a48d4a5609260fd6eccdda582ee5a96db0ae5fb2d",
+      "start": 44,
+      "end": 46,
+      "htmlNormalized": 4203,
+      "equal": 4177
+    },
+    {
+      "id": "ES-038",
+      "sourceSha256": "0e9f59f9a9a4ac7ac9eb97f6462e052bb3bba1d92ac435c4a703aeec5b2ab0f9",
+      "start": 46,
+      "end": 47,
+      "htmlNormalized": 2553,
+      "equal": 2553
+    },
+    {
+      "id": "ES-039",
+      "sourceSha256": "95d2c26f256554d86d30f4595ec3771a6931af4fe49f24099f9e1cbf52f7a62b",
+      "start": 47,
+      "end": 48,
+      "htmlNormalized": 2392,
+      "equal": 2392
+    },
+    {
+      "id": "ES-040",
+      "sourceSha256": "d5b22cc86d1c41e59f17edb8da9a97ad1c2e5952dc54ab7540e9277d9b875454",
+      "start": 48,
+      "end": 49,
+      "htmlNormalized": 2646,
+      "equal": 2646
+    },
+    {
+      "id": "ES-041",
+      "sourceSha256": "2a18741bab6a3043dcbd751c8c16f812b8c24eb8579cf9321f683b5ec006a163",
+      "start": 49,
+      "end": 50,
+      "htmlNormalized": 2436,
+      "equal": 2436
+    },
+    {
+      "id": "ES-042",
+      "sourceSha256": "6bda6c859ffb40132ad4b42906397672199db076c318a7dc6404372e3133ebfc",
+      "start": 50,
+      "end": 51,
+      "htmlNormalized": 2665,
+      "equal": 2665
+    },
+    {
+      "id": "ES-043",
+      "sourceSha256": "349bea2de07872a8e18cf05eab07efd86540c47120cff17b0069313e782dd875",
+      "start": 51,
+      "end": 52,
+      "htmlNormalized": 3478,
+      "equal": 3478
+    },
+    {
+      "id": "ES-044",
+      "sourceSha256": "5202f7f6a44fe324dab46cb21133e58345495ff8f811f04ed2bc54d870e713c2",
+      "start": 52,
+      "end": 53,
+      "htmlNormalized": 3018,
+      "equal": 3018
+    },
+    {
+      "id": "ES-045",
+      "sourceSha256": "26468458f5830fb71dc32390ed863c8b0bc01093685b4aa3fa69bfef85562195",
+      "start": 53,
+      "end": 54,
+      "htmlNormalized": 3273,
+      "equal": 3273
+    },
+    {
+      "id": "ES-046",
+      "sourceSha256": "c658d8e6a21edce47ee287a9b714363fad97dfd99666db55047fcb8202fa6583",
+      "start": 54,
+      "end": 55,
+      "htmlNormalized": 2844,
+      "equal": 2844
+    },
+    {
+      "id": "ES-047",
+      "sourceSha256": "4ee589d8c751693b65b7c883a2bb3a6cf1f251a365972596514718b45be67852",
+      "start": 55,
+      "end": 57,
+      "htmlNormalized": 3968,
+      "equal": 3968
+    },
+    {
+      "id": "ES-048",
+      "sourceSha256": "a19b866b3531a05531f04f85ff093a72257a4bd31c1edfebf6dc61b3aa707643",
+      "start": 58,
+      "end": 59,
+      "htmlNormalized": 3831,
+      "equal": 3828
+    },
+    {
+      "id": "ES-049",
+      "sourceSha256": "95f091e9631e8986814308c8677b9c2477613b61307ff7bd84aae4946deec88c",
+      "start": 59,
+      "end": 61,
+      "htmlNormalized": 4126,
+      "equal": 4126
+    },
+    {
+      "id": "ES-050",
+      "sourceSha256": "ca007a6d181d149b1be3f9ad9e816cdc703f5ffa64d2b1ab768f6e8291d2ab76",
+      "start": 62,
+      "end": 63,
+      "htmlNormalized": 3472,
+      "equal": 3472
+    },
+    {
+      "id": "ES-051",
+      "sourceSha256": "1b7bf4f05b7b5c59b8936b5bc88a4304b1fcc8a6f328fadf4955ca98c8a17c0a",
+      "start": 63,
+      "end": 64,
+      "htmlNormalized": 4026,
+      "equal": 4026
+    },
+    {
+      "id": "ES-052",
+      "sourceSha256": "211e213af1a3d79df62de9f496f146348d0915cf10cfa1ee929bc164119499bf",
+      "start": 64,
+      "end": 66,
+      "htmlNormalized": 5420,
+      "equal": 5408
+    },
+    {
+      "id": "ES-053",
+      "sourceSha256": "bb162164cd0d0195ce2ed6eccf51fe44ef5f013136132bbf2589b4953d80de3e",
+      "start": 66,
+      "end": 68,
+      "htmlNormalized": 4132,
+      "equal": 4132
+    },
+    {
+      "id": "ES-054",
+      "sourceSha256": "3516fd1f5ee2d8e89c2e8d8b99970c5697806063999e23b4e3a982483621f27d",
+      "start": 68,
+      "end": 69,
+      "htmlNormalized": 4125,
+      "equal": 4125
+    },
+    {
+      "id": "ES-055",
+      "sourceSha256": "13faa26e1fe3443a2ce54d53ec1e733fbacf1e34a38d68404ff985ca7ae92af2",
+      "start": 69,
+      "end": 71,
+      "htmlNormalized": 3966,
+      "equal": 3966
+    },
+    {
+      "id": "ES-056",
+      "sourceSha256": "6658f7e316a8e2b27720f6af6907432ff0fab1334a4a9ff52769b71e564a7c53",
+      "start": 71,
+      "end": 72,
+      "htmlNormalized": 3515,
+      "equal": 3503
+    },
+    {
+      "id": "ES-057",
+      "sourceSha256": "3a575921cbe4941333a68046a12b3512285a48a88fa16f97fe2ecf0e2f815b60",
+      "start": 72,
+      "end": 74,
+      "htmlNormalized": 4946,
+      "equal": 4934
+    },
+    {
+      "id": "ES-058",
+      "sourceSha256": "1bd9061fbea269ad4c11c50fdf391ab4d31e14ee1d163ed1db185b99b4a80efe",
+      "start": 74,
+      "end": 76,
+      "htmlNormalized": 5052,
+      "equal": 5040
+    },
+    {
+      "id": "ES-059",
+      "sourceSha256": "f59f92f5e61d7ed95587a9b72d0af72cd08f351934a4d2653a03c0b4b1302c9c",
+      "start": 76,
+      "end": 77,
+      "htmlNormalized": 3939,
+      "equal": 3926
+    },
+    {
+      "id": "ES-060",
+      "sourceSha256": "4a5f2dee2c85eaa1c80e2f04fa8146a4d9efa00d9d638b2c9caa205bf6867443",
+      "start": 77,
+      "end": 79,
+      "htmlNormalized": 4200,
+      "equal": 4187
+    },
+    {
+      "id": "ES-061",
+      "sourceSha256": "2680855b5f5c77eccf2006d1cb7c46721a5f27ca7d1f07d40fdcc358b6424431",
+      "start": 79,
+      "end": 80,
+      "htmlNormalized": 4840,
+      "equal": 4827
+    },
+    {
+      "id": "ES-062",
+      "sourceSha256": "7b1136fbaaed64f6c1af7315259d7daf7e080acf421117a42a33c8972bfc5516",
+      "start": 80,
+      "end": 82,
+      "htmlNormalized": 4601,
+      "equal": 4588
+    },
+    {
+      "id": "ES-063",
+      "sourceSha256": "c3bf3b5fa5fcfc1e22a8054164fa357f7c2d2b1b9bbd1d307a2ca96af79f42ea",
+      "start": 82,
+      "end": 84,
+      "htmlNormalized": 4403,
+      "equal": 4390
+    },
+    {
+      "id": "ES-064",
+      "sourceSha256": "01ff3d1f8a5d1cac332401c79ae56cfec1553583c5c88993d2088c16282819b7",
+      "start": 84,
+      "end": 85,
+      "htmlNormalized": 3993,
+      "equal": 3980
+    },
+    {
+      "id": "ES-065",
+      "sourceSha256": "a3602ee9ecf182014cc881743b3edfaa463dbff45ac674d2e6d42579dcd8beec",
+      "start": 85,
+      "end": 87,
+      "htmlNormalized": 4279,
+      "equal": 4266
+    },
+    {
+      "id": "ES-066",
+      "sourceSha256": "c2aa63669627d60883985f40d744221bb28128559b9bd29c0edae677b8badcce",
+      "start": 87,
+      "end": 88,
+      "htmlNormalized": 5212,
+      "equal": 5199
+    }
+  ],
+  "edits": [
+    {
+      "part": 5,
+      "page": 7,
+      "html": "x",
+      "pdf": "",
+      "atHTML": 16275,
+      "atPDF": 16275,
+      "comment": "Множитель x2 в HTML и ×2 в PDF."
+    },
+    {
+      "part": 6,
+      "page": 8,
+      "html": "ugh",
+      "pdf": "f",
+      "atHTML": 18205,
+      "atPDF": 18204,
+      "comment": "Вместо draughts в сборнике drafts."
+    },
+    {
+      "part": 13,
+      "page": 17,
+      "html": "ei",
+      "pdf": "ie",
+      "atHTML": 38248,
+      "atPDF": 38245,
+      "comment": "Вместо Sheild в PDF исправлено на shield."
+    },
+    {
+      "part": 13,
+      "page": 17,
+      "html": "x",
+      "pdf": "",
+      "atHTML": 38887,
+      "atPDF": 38884,
+      "comment": "Множитель x2 в HTML и ×2 в PDF."
+    },
+    {
+      "part": 13,
+      "page": 17,
+      "html": "",
+      "pdf": "level",
+      "atHTML": 39077,
+      "atPDF": 39073,
+      "comment": "В сборнике дописано level у 5th."
+    },
+    {
+      "part": 17,
+      "page": 22,
+      "html": "flyingstaggoodexpensivethe",
+      "pdf": "",
+      "atHTML": 49167,
+      "atPDF": 49168,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 19,
+      "page": 24,
+      "html": "ignoftheshieldcontinuedexcellentexpensivethes",
+      "pdf": "",
+      "atHTML": 54637,
+      "atPDF": 54612,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 20,
+      "page": 25,
+      "html": "thesignoftheshieldcontinuedexcellentexpensive",
+      "pdf": "",
+      "atHTML": 57123,
+      "atPDF": 57053,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 22,
+      "page": 27,
+      "html": "theswordsmeetcontinuedexcellentexpensive",
+      "pdf": "",
+      "atHTML": 62216,
+      "atPDF": 62101,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 25,
+      "page": 30,
+      "html": "continuedfaircheapthewhistlingwizard",
+      "pdf": "",
+      "atHTML": 70198,
+      "atPDF": 70043,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 26,
+      "page": 31,
+      "html": "thewhistlingwizardcontinuedfaircheap",
+      "pdf": "",
+      "atHTML": 72890,
+      "atPDF": 72699,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 27,
+      "page": 32,
+      "html": "histlingwizardcontinuedfaircheapthew",
+      "pdf": "",
+      "atHTML": 75940,
+      "atPDF": 75713,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 28,
+      "page": 33,
+      "html": "thewhistlingwizardcontinuedfaircheap",
+      "pdf": "",
+      "atHTML": 78638,
+      "atPDF": 78375,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 29,
+      "page": 34,
+      "html": "whistlingwizardcontinuedfaircheapthe",
+      "pdf": "",
+      "atHTML": 81491,
+      "atPDF": 81192,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 30,
+      "page": 35,
+      "html": "thewhistlingwizardcontinuedfaircheap",
+      "pdf": "",
+      "atHTML": 84188,
+      "atPDF": 83853,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 31,
+      "page": 36,
+      "html": "whistlingwizardcontinuedfaircheapthe",
+      "pdf": "",
+      "atHTML": 86855,
+      "atPDF": 86484,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 36,
+      "page": 43,
+      "html": "part1",
+      "pdf": "",
+      "atHTML": 101761,
+      "atPDF": 101354,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 37,
+      "page": 44,
+      "html": "thesatrapsofdelzimmerpart2",
+      "pdf": "",
+      "atHTML": 105481,
+      "atPDF": 105069,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 39,
+      "page": 47,
+      "html": "",
+      "pdf": "delzemaerandelicacies",
+      "atHTML": 112237,
+      "atPDF": 111799,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 42,
+      "page": 50,
+      "html": "",
+      "pdf": "doingsindelzimmer",
+      "atHTML": 119711,
+      "atPDF": 119294,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 48,
+      "page": 58,
+      "html": "",
+      "pdf": "roadtokholtarthe",
+      "atHTML": 138960,
+      "atPDF": 138560,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 48,
+      "page": 59,
+      "html": "251",
+      "pdf": "u",
+      "atHTML": 142040,
+      "atPDF": 141656,
+      "comment": "В HTML двойное экранирование Faer&amp;#251;n, в сборнике Faerûn."
+    },
+    {
+      "part": 50,
+      "page": 62,
+      "html": "",
+      "pdf": "kholtar",
+      "atHTML": 146914,
+      "atPDF": 146528,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 52,
+      "page": 64,
+      "html": "kholtarpart3",
+      "pdf": "",
+      "atHTML": 154412,
+      "atPDF": 154033,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 56,
+      "page": 71,
+      "html": "kholtarpart7",
+      "pdf": "",
+      "atHTML": 172055,
+      "atPDF": 171664,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 57,
+      "page": 72,
+      "html": "kholtarpart8",
+      "pdf": "",
+      "atHTML": 175570,
+      "atPDF": 175167,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 58,
+      "page": 74,
+      "html": "kholtarpart9",
+      "pdf": "",
+      "atHTML": 180516,
+      "atPDF": 180101,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 59,
+      "page": 76,
+      "html": "kholtarpart10",
+      "pdf": "",
+      "atHTML": 185568,
+      "atPDF": 185141,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 60,
+      "page": 77,
+      "html": "kholtarpart11",
+      "pdf": "",
+      "atHTML": 189507,
+      "atPDF": 189067,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 61,
+      "page": 79,
+      "html": "kholtarpart12",
+      "pdf": "",
+      "atHTML": 193707,
+      "atPDF": 193254,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 62,
+      "page": 80,
+      "html": "kholtarpart13",
+      "pdf": "",
+      "atHTML": 198547,
+      "atPDF": 198081,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 63,
+      "page": 82,
+      "html": "kholtarpart14",
+      "pdf": "",
+      "atHTML": 203148,
+      "atPDF": 202669,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 64,
+      "page": 84,
+      "html": "kholtarpart15",
+      "pdf": "",
+      "atHTML": 207551,
+      "atPDF": 207059,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 65,
+      "page": 85,
+      "html": "kholtarpart16",
+      "pdf": "",
+      "atHTML": 211544,
+      "atPDF": 211039,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    },
+    {
+      "part": 66,
+      "page": 87,
+      "html": "kholtarpart17",
+      "pdf": "",
+      "atHTML": 215823,
+      "atPDF": 215305,
+      "comment": "Вариант или повтор заголовка и нумерации."
+    }
+  ],
+  "anchors": [
+    [
+      0,
+      0,
+      16275,
+      16275
+    ],
+    [
+      16276,
+      16275,
+      18205,
+      18204
+    ],
+    [
+      18208,
+      18205,
+      38248,
+      38245
+    ],
+    [
+      38250,
+      38247,
+      38887,
+      38884
+    ],
+    [
+      38888,
+      38884,
+      39077,
+      39073
+    ],
+    [
+      39077,
+      39078,
+      49167,
+      49168
+    ],
+    [
+      49193,
+      49168,
+      54637,
+      54612
+    ],
+    [
+      54682,
+      54612,
+      57123,
+      57053
+    ],
+    [
+      57168,
+      57053,
+      62216,
+      62101
+    ],
+    [
+      62256,
+      62101,
+      70198,
+      70043
+    ],
+    [
+      70234,
+      70043,
+      72890,
+      72699
+    ],
+    [
+      72926,
+      72699,
+      75940,
+      75713
+    ],
+    [
+      75976,
+      75713,
+      78638,
+      78375
+    ],
+    [
+      78674,
+      78375,
+      81491,
+      81192
+    ],
+    [
+      81527,
+      81192,
+      84188,
+      83853
+    ],
+    [
+      84224,
+      83853,
+      86855,
+      86484
+    ],
+    [
+      86891,
+      86484,
+      101761,
+      101354
+    ],
+    [
+      101766,
+      101354,
+      105481,
+      105069
+    ],
+    [
+      105507,
+      105069,
+      112237,
+      111799
+    ],
+    [
+      112237,
+      111820,
+      119711,
+      119294
+    ],
+    [
+      119711,
+      119311,
+      138960,
+      138560
+    ],
+    [
+      138960,
+      138576,
+      142040,
+      141656
+    ],
+    [
+      142043,
+      141657,
+      146914,
+      146528
+    ],
+    [
+      146914,
+      146535,
+      154412,
+      154033
+    ],
+    [
+      154424,
+      154033,
+      172055,
+      171664
+    ],
+    [
+      172067,
+      171664,
+      175570,
+      175167
+    ],
+    [
+      175582,
+      175167,
+      180516,
+      180101
+    ],
+    [
+      180528,
+      180101,
+      185568,
+      185141
+    ],
+    [
+      185581,
+      185141,
+      189507,
+      189067
+    ],
+    [
+      189520,
+      189067,
+      193707,
+      193254
+    ],
+    [
+      193720,
+      193254,
+      198547,
+      198081
+    ],
+    [
+      198560,
+      198081,
+      203148,
+      202669
+    ],
+    [
+      203161,
+      202669,
+      207551,
+      207059
+    ],
+    [
+      207564,
+      207059,
+      211544,
+      211039
+    ],
+    [
+      211557,
+      211039,
+      215823,
+      215305
+    ],
+    [
+      215836,
+      215305,
+      221035,
+      220504
+    ],
+    [
+      221035,
+      220504,
+      221035,
+      220504
+    ]
+  ]
+}

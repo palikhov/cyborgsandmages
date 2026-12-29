@@ -1,0 +1,38 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/fral_yewtree.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101202051id_/http://archive.wizards.com/dnd/images/fral_yewtree.jpg",
+      "sha256": "ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48",
+      "width": 200,
+      "height": 172,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/fral_yewtree.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48.jpg",
+      "width": 200,
+      "height": 172,
+      "matches": [],
+      "format": "jpeg",
+      "sha256": "ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/fral_yewtree.jpg",
+      "path": "public/images/adventure-locales-the-yew-tree-1.jpg",
+      "url": "/images/adventure-locales-the-yew-tree-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 200,
+      "height": 172
+    }
+  ]
+}

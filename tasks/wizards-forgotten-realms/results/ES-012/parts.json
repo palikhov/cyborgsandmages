@@ -1,0 +1,183 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-12-House of Darkness.html",
+      "title": "Elminster Speaks (Part #12) - In The House of Darkness",
+      "printId": "fr/fx20010403l",
+      "encoding": "utf-8",
+      "sha256": "4b8d891b1822c349beae64a0eebce10755bbb3b837a4fec2ba3d4d3c4d94e02e",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #12)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010403l",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403l",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010403l,0",
+      "subtitle": "In The House of Darkness",
+      "date": "2001-04-04",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having pages ",
+      "last": "nds; Fortitude save (DC 17), initial damage 1d4 temporary Constitution, secondary damage death.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403l\">Part 12: In The House of Darkness</a> (2001-04-04)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101223618id_/http://archive.wizards.com/dnd/images/Elminster_sm.jpg",
+          "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "89"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-011",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403k",
+      "printId": "fr/fx20010403k",
+      "printed": [
+        "article.asp?x=fr/fx20010403k,0",
+        "article.asp?x=fr/fx20010403k,0"
+      ],
+      "html": "Elminster Speaks (Part #11) - Into the Dark Sun's Embrace",
+      "headline": "Elminster Speaks (Part #11)",
+      "subtitle": "Into the Dark Sun's Embrace",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403k\">Part 11: Into the Dark Sun’s Embrace</a> (2001-04-04)</li>"
+      ],
+      "sha256": "69fb8269bf7bdcb90faf605f3c5afe8982aee62c3c6d2be7c8bd98dc74d0e57a",
+      "blocks": 9,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403k,0",
+        "article.asp?x=fr/fx20010403k,0"
+      ]
+    },
+    {
+      "id": "ES-012",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403l",
+      "printId": "fr/fx20010403l",
+      "printed": [
+        "article.asp?x=fr/fx20010403l,0",
+        "article.asp?x=fr/fx20010403l,0"
+      ],
+      "html": "Elminster Speaks (Part #12) - In The House of Darkness",
+      "headline": "Elminster Speaks (Part #12)",
+      "subtitle": "In The House of Darkness",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403l\">Part 12: In The House of Darkness</a> (2001-04-04)</li>"
+      ],
+      "sha256": "4b8d891b1822c349beae64a0eebce10755bbb3b837a4fec2ba3d4d3c4d94e02e",
+      "blocks": 14,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403l,0",
+        "article.asp?x=fr/fx20010403l,0"
+      ]
+    },
+    {
+      "id": "ES-013",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403m",
+      "printId": "fr/fx20010403m",
+      "printed": [
+        "article.asp?x=fr/fx20010403m,0",
+        "article.asp?x=fr/fx20010403m,0"
+      ],
+      "html": "Elminster Speaks (Part #13) - A Dark Heart to Lead Voonlar",
+      "headline": "Elminster Speaks (Part #13)",
+      "subtitle": "A Dark Heart to Lead Voonlar",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403m\">Part 13: A Dark Heart to Lead Voonlar</a> (2001-04-04)</li>"
+      ],
+      "sha256": "1145245f40aed58fce06754b6a566d39285e1c6e5ad02ce00dbe7f28796218d7",
+      "blocks": 16,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403m,0",
+        "article.asp?x=fr/fx20010403m,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20010403l",
+    "fr/fx20010403l",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403l",
+    "elminster-speaks-part-12-in-the-house-of-darkness",
+    "Elminster Speaks (Part #12) - In The House of Darkness",
+    "Elminster Speaks (Part #12) - In The House of Darkness",
+    "Part 12: In The House of Darkness",
+    "Elminster Speaks (Part #12)",
+    "Some Harpers warn that the temple itself has other powers to reveal in",
+    "Breath Weapon: First or second round of combat—cloud of poisonous gas,",
+    "Эльминстер говорит. Часть 12. В Доме Тьмы"
+  ],
+  "hits": [],
+  "snapshot": "f9704b0c662cafd0a13852e7079e6c5fe0eced67a61ccb847b4bec16e9cbac8c",
+  "draft": "ee254c01713590c6d9ed47667239c66bdbbaeb642ae6998c7734156865b3b0e6",
+  "elements": {
+    "p": 16,
+    "b": 5,
+    "font": 33,
+    "br": 15,
+    "img": 2,
+    "i": 2
+  },
+  "articleBlocks": 14
+}

@@ -1,0 +1,622 @@
+{
+  "items": [
+    {
+      "id": "ES-030",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 30. Развязка в «Волшебнике»",
+      "originalTitle": "Part 30: Endgame at the Wizard",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-12-12",
+      "date": "2026-12-29T02:34:22+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011212es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011212es",
+          "fr/fx20011212es",
+          "Elminster Speaks (Part #30) - Endgame at the Wizard"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ee4aa246aa8a5b1fa0cf412b0bd1997090c9e0cb174185ce6ccfbf0a86f4cd07",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 80,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "развязка-в-волшебнике",
+        "свистящий-волшебник-продолжение-сносное-качество-низкие-цены"
+      ],
+      "references": 79,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #30)",
+      "subtitle": "Endgame at the Wizard",
+      "x": "fr/fx20011212es",
+      "printId": "fr/fx20011212es",
+      "mdxSha256": "53e1b0434faac387b023a1f14ac19550f146850b61192e0f8bfaab1ff8f8c34d",
+      "draftSha256": "f55d038e533b9839f18f1ff701756d16bd692abf7348ca74ef3789cbce804c58",
+      "snapshotSha256": "e1d57f54c19bf53ae82df9608fc285d40310a251794ab2b90c76c0f1bf0504da",
+      "new": 17,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-031",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 31. «Волшебник» тогда и теперь",
+      "originalTitle": "Part 31: The Wizard Then to Now",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-12-26",
+      "date": "2026-12-29T02:37:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es",
+          "fr/fx20011226es",
+          "Elminster Speaks (Part #31) - The Wizard Then to Now"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1cdae2efe974933a9530f60ec75b5091ff7a0ac773d6b309417a38ad5d25abd7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 96,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "волшебник-тогда-и-теперь",
+        "свистящий-волшебник-продолжение-сносное-качество-низкие-цены"
+      ],
+      "references": 96,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #31)",
+      "subtitle": "The Wizard Then to Now",
+      "x": "fr/fx20011226es",
+      "printId": "fr/fx20011226es",
+      "mdxSha256": "1a64a01bc85bf363a07de898d25138a4c5fe83f114abad746f5d9a58f15b9e91",
+      "draftSha256": "f829ddfcd7d188e3a74c0b8aa84e92e40602418e8d8db23c97070c088b5baadc",
+      "snapshotSha256": "dd2ef879a731eb4a2fca96b27fab03b0787ccea152ea565c94d591c5cdf1898a",
+      "new": 19,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-032",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 32. Маленькая тайна Перендры",
+      "originalTitle": "Part 32: Perendra’s Little Secret",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-01-09",
+      "date": "2026-12-29T02:39:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020109es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020109es",
+          "fr/fx20020109es",
+          "Elminster Speaks (Part #32) - Perendra's Little Secret"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a54e02055de37e9ffc8ad262b6e952ab966a146684fb127fe8d46cb468291dac",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 38,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "маленькая-тайна-перендры"
+      ],
+      "references": 38,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #32)",
+      "subtitle": "Perendra's Little Secret",
+      "x": "fr/fx20020109es",
+      "printId": "fr/fx20020109es",
+      "mdxSha256": "b1621fbf405972bf13d36e492bc2acace0d8274ab91cf820c842d040974b27f8",
+      "draftSha256": "86d2b0d730f52ec6c41c9eb723d697f2eff0b384240f7730297712f2bb071558",
+      "snapshotSha256": "c0f77e892f40d505a3a86f4b78c5d6741efe4163132fb18038088572303c6703",
+      "new": 9,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-033",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 33. Прощание с Вунларом",
+      "originalTitle": "Part 33: A Farewell to Voonlar",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-01-23",
+      "date": "2026-12-29T02:43:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020123es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020123es",
+          "fr/fx20020123es",
+          "Elminster Speaks (Part #33) - A Farewell to Voonlar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b06e0f3c7a86f2ad15f0489908db430e0d05424bc6ba6ccfc0d11be7ce2f8e4b",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 77,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "прощание-с-вунларом"
+      ],
+      "references": 77,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #33)",
+      "subtitle": "A Farewell to Voonlar",
+      "x": "fr/fx20020123es",
+      "printId": "fr/fx20020123es",
+      "mdxSha256": "ee94490628a9b21b9a74f783510bef3668638fd36d55594c227b31ee2adc41fd",
+      "draftSha256": "22726f28fb70590bd58e8a46a717dc169507e0232b67e1ec3b9989aef674a871",
+      "snapshotSha256": "8d3656bf6c3a52a7f0e07a85cb822a22b3c42c3ac3a08a9ebf858ad552274f07",
+      "new": 26,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-034",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 34. Башня Мальтука",
+      "originalTitle": "Part 34: Malthuk’s Tower",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-02-06",
+      "date": "2026-12-29T02:45:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020206es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020206es",
+          "fr/fx20020206es",
+          "Elminster Speaks (Part #34) - Malthuk's Tower"
+        ]
+      ],
+      "local": 1,
+      "checksum": "059930f20a2b5a282734a4f6e5be0c62ac069eccd5916be2aeed41da5dba7cf2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 63,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "башня-мальтука"
+      ],
+      "references": 62,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #34)",
+      "subtitle": "Malthuk's Tower",
+      "x": "fr/fx20020206es",
+      "printId": "fr/fx20020206es",
+      "mdxSha256": "565e3a5b7a524b1513204bc889f72be680c121174aed7b4a9308bce8a4368295",
+      "draftSha256": "9e99aec9a2bbe13ae88c63ba1357a0406bb7b106207b667e7600ebe469df7dd1",
+      "snapshotSha256": "3dd31a68e4cd32f49862e862fd51453eafe0cb0c5205812edff582fc193ca669",
+      "new": 18,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-035",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 35. Первый взгляд на Делзиммер",
+      "originalTitle": "Part 35: A First Glance at Delzimmer",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-02-20",
+      "date": "2026-12-29T02:47:41+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020220es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020220es",
+          "fr/fx20020220es",
+          "Elminster Speaks (Part #35) - A First Glance at Delzimmer"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1bdf458c0e2f314d965279c463bb6828a1fe5ac7ce79eafa139599566db9900c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 99,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "первый-взгляд-на-делзиммер"
+      ],
+      "references": 98,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #35)",
+      "subtitle": "A First Glance at Delzimmer",
+      "x": "fr/fx20020220es",
+      "printId": "fr/fx20020220es",
+      "mdxSha256": "7da867dd2655281d55a3ca38e3b3967982366cd1d32fa2e0e28546160956bfe0",
+      "draftSha256": "cb41036a03381b00c51048cda3603502d9f7bc21eeb07183ee0ef5fbaa473474",
+      "snapshotSha256": "d1dde40dbffc9587695573b8bbad5d3a949b3f5963ba8c12631d631907fc8469",
+      "new": 39,
+      "changedLines": 5
+    },
+    {
+      "id": "ES-036",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 36. Сатрапы Делзиммера. Часть 1",
+      "originalTitle": "Part 36: The Satraps of Delzimmer, Part 1",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-03-06",
+      "date": "2026-12-29T02:50:44+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020306es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020306es",
+          "fr/fx20020306es",
+          "Elminster Speaks (Part #36) - The Satraps of Delzimmer, Part 1"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1b242f9aded0cee91dca2761674a8150316fd9511df4d7079ee5017cf9331afa",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 123,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "сатрапы-делзиммера-часть-1",
+        "беларки",
+        "харлхоны"
+      ],
+      "references": 123,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #36)",
+      "subtitle": "The Satraps of Delzimmer, Part 1",
+      "x": "fr/fx20020306es",
+      "printId": "fr/fx20020306es",
+      "mdxSha256": "2c89742a7959eb65bc02c62acb4fff4a04d911bfe8897a21ee50831a724ff96a",
+      "draftSha256": "5e3549b3bce2e85c8675c32c65b59607e2665a014ad68116b1e0064b5ae7500d",
+      "snapshotSha256": "5fb2d3836174f1c01aa0d94f8689427e9bb5df1d46941054e7e0fc3a5dd3edb0",
+      "new": 63,
+      "changedLines": 7
+    },
+    {
+      "id": "ES-037",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 37. Сатрапы Делзиммера. Часть 2",
+      "originalTitle": "Part 37: The Satraps of Delzimmer, Part 2",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-03-20",
+      "date": "2026-12-29T02:54:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020320es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020320es",
+          "fr/fx20020320es",
+          "Elminster Speaks (Part #37) - The Satraps of Delzimmer, Part 2"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2c512cd76c89a374e9240c6d2ffdc5163c1cdb91d334a690b8599829e6bbb038",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 134,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "сатрапы-делзиммера-часть-2",
+        "джатлеты",
+        "олондраны"
+      ],
+      "references": 133,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #37)",
+      "subtitle": "The Satraps of Delzimmer, Part 2",
+      "x": "fr/fx20020320es",
+      "printId": "fr/fx20020320es",
+      "mdxSha256": "34c181bfa70b94c19231c61448b1baddd461db851e418d68152f2ee4c79b8ad4",
+      "draftSha256": "13ae0487cbb1000fb0a339fde6ce54bf678a6c4fb20a85a945594087027fa6e8",
+      "snapshotSha256": "5f2affee50d21b1da278742fa84306ac82696c03315cf9396b66e0c13cae8c30",
+      "new": 71,
+      "changedLines": 6
+    },
+    {
+      "id": "ES-038",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 38. Жизнь в Делзиммере",
+      "originalTitle": "Part 38: Life in Delzimmer",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-04-03",
+      "date": "2026-12-29T02:56:19+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020403es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020403es",
+          "fr/fx20020403es",
+          "Elminster Speaks (Part #38) - Life in Delzimmer"
+        ]
+      ],
+      "local": 1,
+      "checksum": "58078f5138de1428442cd0dafb8a60af31cc33d2112b9be15f02f0f10e0f01d6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 60,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "жизнь-в-делзиммере"
+      ],
+      "references": 59,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #38)",
+      "subtitle": "Life in Delzimmer",
+      "x": "fr/fx20020403es",
+      "printId": "fr/fx20020403es",
+      "mdxSha256": "116f27255dae755ac61eec24352351542629d08cda5934d0dba09c8d4ad03b9f",
+      "draftSha256": "064f32957a9ba713acc02b3f2945f4b64b112721f17898ac0fa98819ec6c95cd",
+      "snapshotSha256": "1c615e5aaf740f77c75d2464ea919dfe40e3f204975d03eb716c6d821936ce43",
+      "new": 21,
+      "changedLines": 5
+    },
+    {
+      "id": "ES-039",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 39. Делзиммерские деликатесы. Часть 1",
+      "originalTitle": "Part 39: Delzemaeran Delicacies, Part 1",
+      "author": "Ed Greenwood",
+      "listedDate": "2002-04-17",
+      "date": "2026-12-29T03:01:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020417es",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020417es",
+          "fr/fx20020417es",
+          "Elminster Speaks (Part #39) - Delzemaeran Delicacies, Part 1"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7881ae18672cfbc01c4f7ca9165a72449b9173eca52f6ff2c1d223bc76a8eb93",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 38,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 38,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks Delzemaeran Delicacies, Part 1 (Part #39)",
+      "subtitle": "Delzemaeran Delicacies, Part 1",
+      "x": "fr/fx20020417es",
+      "printId": "fr/fx20020417es",
+      "mdxSha256": "9f3c58616e6d07495468bea4bdee6be05d0bb1ec7f04b022c28fd388cb19a103",
+      "draftSha256": "c1ae8d66f4eab7e2e6ba54696da52ce3e238aa642bd3536afb1fdc5394ef448a",
+      "snapshotSha256": "b475782fc5d2e7f96e59c2a8efe13930c9e69d27fe7c2fee55510b01e4dbe358",
+      "new": 17,
+      "changedLines": 4
+    }
+  ],
+  "pairs": 808,
+  "uniqueImages": 1,
+  "new": 300,
+  "changedLines": 44
+}

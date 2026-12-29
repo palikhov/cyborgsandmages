@@ -1,0 +1,493 @@
+{
+  "id": "ES-036",
+  "slug": "elminster-speaks-part-36-the-satraps-of-delzimmer-part-1",
+  "hashes": {
+    "draft": "5e3549b3bce2e85c8675c32c65b59607e2665a014ad68116b1e0064b5ae7500d",
+    "snapshot": "5fb2d3836174f1c01aa0d94f8689427e9bb5df1d46941054e7e0fc3a5dd3edb0",
+    "glossary": "c58249486a14f9b1c0910d0044b0e611ae0a7f154f0c4b13da61261e4ba9fc7f"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #36) - The Satraps of Delzimmer, Part 1",
+      "proposed": "Эльминстер говорит. Часть 36. Сатрапы Делзиммера. Часть 1",
+      "current": [
+        "Эльминстер говорит. Часть 36. Сатрапы Делзиммера. Часть 1"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #36)",
+      "proposed": "Эльминстер говорит. Часть 36",
+      "current": [
+        "Эльминстер говорит. Часть 36"
+      ]
+    },
+    {
+      "name": "Part 36: The Satraps of Delzimmer, Part 1",
+      "proposed": "Часть 36. Сатрапы Делзиммера. Часть 1",
+      "current": [
+        "Часть 36. Сатрапы Делзиммера. Часть 1"
+      ]
+    },
+    {
+      "name": "Part #36",
+      "proposed": "Часть 36",
+      "current": [
+        "Часть 36"
+      ]
+    },
+    {
+      "name": "The Satraps of Delzimmer, Part 1",
+      "proposed": "Сатрапы Делзиммера. Часть 1",
+      "current": [
+        "Сатрапы Делзиммера. Часть 1"
+      ]
+    },
+    {
+      "name": "The Satraps of Delzimmer",
+      "proposed": "Сатрапы Делзиммера",
+      "current": [
+        "Сатрапы Делзиммера"
+      ]
+    },
+    {
+      "name": "satraps",
+      "proposed": "сатрапы",
+      "current": [
+        "сатрапы"
+      ]
+    },
+    {
+      "name": "Part 1",
+      "proposed": "Часть 1",
+      "current": [
+        "Часть 1"
+      ]
+    },
+    {
+      "name": "personal bodyservants",
+      "proposed": "личные слуги",
+      "current": [
+        "личные слуги"
+      ]
+    },
+    {
+      "name": "Byzantine",
+      "proposed": "«византийские»",
+      "current": [
+        "«византийские»"
+      ]
+    },
+    {
+      "name": "know thy potential foes",
+      "proposed": "знай своих возможных врагов",
+      "current": [
+        "знай своих возможных врагов"
+      ]
+    },
+    {
+      "name": "Belark",
+      "proposed": "Беларки",
+      "current": [
+        "Беларки"
+      ]
+    },
+    {
+      "name": "outlanders",
+      "proposed": "чужеземцы",
+      "current": [
+        "чужеземец",
+        "чужеземцы"
+      ]
+    },
+    {
+      "name": "Delzemaer",
+      "proposed": "жители Делзиммера",
+      "current": [
+        "жители Делзиммера",
+        "делзиммерский"
+      ]
+    },
+    {
+      "name": "Belarks",
+      "proposed": "Беларки",
+      "current": [
+        "Беларки"
+      ]
+    },
+    {
+      "name": "Belarkhuruin",
+      "proposed": "Беларкхуруин",
+      "current": [
+        "Беларкхуруин"
+      ]
+    },
+    {
+      "name": "haroon",
+      "proposed": "харун",
+      "current": [
+        "харун"
+      ]
+    },
+    {
+      "name": "grand house",
+      "proposed": "большой дом",
+      "current": [
+        "большой дом"
+      ]
+    },
+    {
+      "name": "the Wide Way",
+      "proposed": "Широкая улица",
+      "current": [
+        "Широкая улица"
+      ]
+    },
+    {
+      "name": "Gaunthan Street",
+      "proposed": "улица Гонтэн",
+      "current": [
+        "улица Гонтэн"
+      ]
+    },
+    {
+      "name": "Gaunthan",
+      "proposed": "Гонтэн",
+      "current": [
+        "Гонтэн"
+      ]
+    },
+    {
+      "name": "companies of stonemasons",
+      "proposed": "артели каменщиков",
+      "current": [
+        "артели каменщиков"
+      ]
+    },
+    {
+      "name": "banking",
+      "proposed": "банковское дело",
+      "current": [
+        "банковское дело"
+      ]
+    },
+    {
+      "name": "warehousing",
+      "proposed": "хранение товаров на складах",
+      "current": [
+        "хранение товаров на складах"
+      ]
+    },
+    {
+      "name": "caravan outfitting",
+      "proposed": "снаряжение караванов",
+      "current": [
+        "снаряжение караванов"
+      ]
+    },
+    {
+      "name": "Delzemaer",
+      "proposed": "делзиммерский",
+      "current": [
+        "жители Делзиммера",
+        "делзиммерский"
+      ]
+    },
+    {
+      "name": "crimson",
+      "proposed": "багряный",
+      "current": [
+        "багряный"
+      ]
+    },
+    {
+      "name": "Belark Hawk",
+      "proposed": "ястреб Беларков",
+      "current": [
+        "ястреб Беларков"
+      ]
+    },
+    {
+      "name": "Oldyle",
+      "proposed": "Олдайл",
+      "current": [
+        "Олдайл"
+      ]
+    },
+    {
+      "name": "NE male human Ftr8/Rog5",
+      "proposed": "человек, мужчина, нейтрально-злой, воин 8-го уровня и плут 5-го уровня",
+      "current": [
+        "человек, мужчина, нейтрально-злой, воин 8-го уровня и плут 5-го уровня"
+      ]
+    },
+    {
+      "name": "Ftr8",
+      "proposed": "воин 8-го уровня",
+      "current": [
+        "воин 8-го уровня"
+      ]
+    },
+    {
+      "name": "Rog5",
+      "proposed": "плут 5-го уровня",
+      "current": [
+        "плут 5-го уровня"
+      ]
+    },
+    {
+      "name": "Hlonsker",
+      "proposed": "Хлонскер",
+      "current": [
+        "Хлонскер"
+      ]
+    },
+    {
+      "name": "LE male human Ari3/Ftr6",
+      "proposed": "человек, мужчина, законопослушно-злой, аристократ 3-го уровня и воин 6-го уровня",
+      "current": [
+        "человек, мужчина, законопослушно-злой, аристократ 3-го уровня и воин 6-го уровня"
+      ]
+    },
+    {
+      "name": "Ari3",
+      "proposed": "аристократ 3-го уровня",
+      "current": [
+        "аристократ 3-го уровня"
+      ]
+    },
+    {
+      "name": "Ftr6",
+      "proposed": "воин 6-го уровня",
+      "current": [
+        "воин 6-го уровня"
+      ]
+    },
+    {
+      "name": "Corauth",
+      "proposed": "Кораут",
+      "current": [
+        "Кораут"
+      ]
+    },
+    {
+      "name": "CE male human Rog6",
+      "proposed": "человек, мужчина, хаотично-злой, плут 6-го уровня",
+      "current": [
+        "человек, мужчина, хаотично-злой, плут 6-го уровня"
+      ]
+    },
+    {
+      "name": "Rog6",
+      "proposed": "плут 6-го уровня",
+      "current": [
+        "плут 6-го уровня"
+      ]
+    },
+    {
+      "name": "Aslyn",
+      "proposed": "Аслин",
+      "current": [
+        "Аслин"
+      ]
+    },
+    {
+      "name": "CE male human Rog5",
+      "proposed": "человек, мужчина, хаотично-злой, плут 5-го уровня",
+      "current": [
+        "человек, мужчина, хаотично-злой, плут 5-го уровня"
+      ]
+    },
+    {
+      "name": "Harlhaun",
+      "proposed": "Харлхоны",
+      "current": [
+        "Харлхоны"
+      ]
+    },
+    {
+      "name": "take the long view",
+      "proposed": "на много лет вперёд",
+      "current": [
+        "на много лет вперёд"
+      ]
+    },
+    {
+      "name": "Harlhaungreat sea green",
+      "proposed": "насыщенный цвет морской волны",
+      "current": [
+        "насыщенный цвет морской волны"
+      ]
+    },
+    {
+      "name": "Harlhaun sword of honor",
+      "proposed": "меч чести Харлхонов",
+      "current": [
+        "меч чести Харлхонов"
+      ]
+    },
+    {
+      "name": "sword of honor",
+      "proposed": "меч чести",
+      "current": [
+        "меч чести"
+      ]
+    },
+    {
+      "name": "High House",
+      "proposed": "Высокий Дом",
+      "current": [
+        "Высокий Дом"
+      ]
+    },
+    {
+      "name": "wooden gardens",
+      "proposed": "деревянные сады",
+      "current": [
+        "деревянные сады"
+      ]
+    },
+    {
+      "name": "Alonthan",
+      "proposed": "Алонтан",
+      "current": [
+        "Алонтан"
+      ]
+    },
+    {
+      "name": "Baerkezel",
+      "proposed": "Баэркезел",
+      "current": [
+        "Баэркезел"
+      ]
+    },
+    {
+      "name": "Taloth",
+      "proposed": "Талот",
+      "current": [
+        "Талот"
+      ]
+    },
+    {
+      "name": "herbal and alchemical products",
+      "proposed": "снадобья из трав и изделия алхимиков",
+      "current": [
+        "снадобья из трав и изделия алхимиков"
+      ]
+    },
+    {
+      "name": "Maraunt",
+      "proposed": "Мараунт",
+      "current": [
+        "Мараунт"
+      ]
+    },
+    {
+      "name": "LN male human Ari16/Exp4",
+      "proposed": "человек, мужчина, законно-нейтральный, аристократ 16-го уровня и эксперт 4-го уровня",
+      "current": [
+        "человек, мужчина, законно-нейтральный, аристократ 16-го уровня и эксперт 4-го уровня"
+      ]
+    },
+    {
+      "name": "Ari16",
+      "proposed": "аристократ 16-го уровня",
+      "current": [
+        "аристократ 16-го уровня"
+      ]
+    },
+    {
+      "name": "Exp4",
+      "proposed": "эксперт 4-го уровня",
+      "current": [
+        "эксперт 4-го уровня"
+      ]
+    },
+    {
+      "name": "Arleithe",
+      "proposed": "Арлейт",
+      "current": [
+        "Арлейт"
+      ]
+    },
+    {
+      "name": "CN female human Ari4/Wiz2/Exp1",
+      "proposed": "человек, женщина, хаотично-нейтральная, аристократка 4-го уровня, волшебница 2-го уровня и эксперт 1-го уровня",
+      "current": [
+        "человек, женщина, хаотично-нейтральная, аристократка 4-го уровня, волшебница 2-го уровня и эксперт 1-го уровня"
+      ]
+    },
+    {
+      "name": "Wiz2",
+      "proposed": "волшебница 2-го уровня",
+      "current": [
+        "волшебница 2-го уровня"
+      ]
+    },
+    {
+      "name": "Exp1",
+      "proposed": "эксперт 1-го уровня",
+      "current": [
+        "эксперт 1-го уровня"
+      ]
+    },
+    {
+      "name": "Maulauke",
+      "proposed": "Молаук",
+      "current": [
+        "Молаук"
+      ]
+    },
+    {
+      "name": "Lariond",
+      "proposed": "Ларионд",
+      "current": [
+        "Ларионд"
+      ]
+    },
+    {
+      "name": "LE male human Ari3/Ftr9",
+      "proposed": "человек, мужчина, законопослушно-злой, аристократ 3-го уровня и воин 9-го уровня",
+      "current": [
+        "человек, мужчина, законопослушно-злой, аристократ 3-го уровня и воин 9-го уровня"
+      ]
+    },
+    {
+      "name": "Ftr9",
+      "proposed": "воин 9-го уровня",
+      "current": [
+        "воин 9-го уровня"
+      ]
+    },
+    {
+      "name": "Narthel",
+      "proposed": "Нартел",
+      "current": [
+        "Нартел"
+      ]
+    },
+    {
+      "name": "LE male human Ari2/Ftr6",
+      "proposed": "человек, мужчина, законопослушно-злой, аристократ 2-го уровня и воин 6-го уровня",
+      "current": [
+        "человек, мужчина, законопослушно-злой, аристократ 2-го уровня и воин 6-го уровня"
+      ]
+    },
+    {
+      "name": "Ari2",
+      "proposed": "аристократ 2-го уровня",
+      "current": [
+        "аристократ 2-го уровня"
+      ]
+    },
+    {
+      "name": "mother of the house",
+      "proposed": "мать семейства",
+      "current": [
+        "мать семейства"
+      ]
+    }
+  ]
+}

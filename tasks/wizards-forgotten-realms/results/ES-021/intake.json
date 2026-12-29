@@ -1,0 +1,267 @@
+{
+  "id": "ES-021",
+  "slug": "elminster-speaks-part-21-where-zhents-feel-at-home",
+  "hashes": {
+    "draft": "9d329e68bcdeed26a2d58b7532ab7fc9fdc199a4c01e379bed223aadc7cb8f74",
+    "snapshot": "48cf4e957f478431473aabf5aba8fa68664ce122a525b4bb97513532fcb56e9c",
+    "glossary": "d3d739e044fbdcdedd01e643218e9c8a3d5abf4c91de94296fc1a6f8592b41f3"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #21) - Where Zhents Feel At Home",
+      "proposed": "Эльминстер говорит. Часть 21. Где зенты чувствуют себя как дома",
+      "current": [
+        "Эльминстер говорит. Часть 21. Где зенты чувствуют себя как дома"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #21)",
+      "proposed": "Эльминстер говорит. Часть 21",
+      "current": [
+        "Эльминстер говорит. Часть 21"
+      ]
+    },
+    {
+      "name": "Part 21: Where Zhents Feel At Home",
+      "proposed": "Часть 21. Где зенты чувствуют себя как дома",
+      "current": [
+        "Часть 21. Где зенты чувствуют себя как дома"
+      ]
+    },
+    {
+      "name": "Part #21",
+      "proposed": "Часть 21",
+      "current": [
+        "Часть 21"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part 21)",
+      "proposed": "Эльминстер говорит. Часть 21",
+      "current": [
+        "Эльминстер говорит. Часть 21"
+      ]
+    },
+    {
+      "name": "Where Zhents Feel At Home",
+      "proposed": "Где зенты чувствуют себя как дома",
+      "current": [
+        "Где зенты чувствуют себя как дома"
+      ]
+    },
+    {
+      "name": "The Swords Meet (Excellent/Expensive)",
+      "proposed": "«Встреча мечей» (превосходное качество, высокие цены)",
+      "current": [
+        "«Встреча мечей» (превосходное качество, высокие цены)"
+      ]
+    },
+    {
+      "name": "The Swords Meet",
+      "proposed": "«Встреча мечей»",
+      "current": [
+        "«Встреча мечей»"
+      ]
+    },
+    {
+      "name": "the Pride of the North",
+      "proposed": "Гордость Севера",
+      "current": [
+        "Гордость Севера"
+      ]
+    },
+    {
+      "name": "Pride of the North",
+      "proposed": "Гордость Севера",
+      "current": [
+        "Гордость Севера"
+      ]
+    },
+    {
+      "name": "the Meet",
+      "proposed": "«Встреча»",
+      "current": [
+        "«Встреча»"
+      ]
+    },
+    {
+      "name": "gargoyle downspouts",
+      "proposed": "водостоки в виде горгулий",
+      "current": [
+        "водостоки в виде горгулий"
+      ]
+    },
+    {
+      "name": "mock crenellations",
+      "proposed": "ложные крепостные зубцы",
+      "current": [
+        "ложные крепостные зубцы"
+      ]
+    },
+    {
+      "name": "Helauther Windelgrym",
+      "proposed": "Хелаутер Винделгрим",
+      "current": [
+        "Хелаутер Винделгрим"
+      ]
+    },
+    {
+      "name": "Helauther",
+      "proposed": "Хелаутер",
+      "current": [
+        "Хелаутер"
+      ]
+    },
+    {
+      "name": "Windelgrym",
+      "proposed": "Винделгрим",
+      "current": [
+        "Винделгрим"
+      ]
+    },
+    {
+      "name": "War5",
+      "proposed": "ратник 5-го уровня",
+      "current": [
+        "ратник 5-го уровня"
+      ]
+    },
+    {
+      "name": "NE male human War5",
+      "proposed": "человек, мужчина, нейтрально-злой, ратник 5-го уровня",
+      "current": [
+        "человек, мужчина, нейтрально-злой, ратник 5-го уровня"
+      ]
+    },
+    {
+      "name": "Zhentil warrior",
+      "proposed": "воин из Зентильской твердыни",
+      "current": [
+        "воин из Зентильской твердыни"
+      ]
+    },
+    {
+      "name": "Naskaler Ormith",
+      "proposed": "Наскалер Ормит",
+      "current": [
+        "Наскалер Ормит"
+      ]
+    },
+    {
+      "name": "Naskaler",
+      "proposed": "Наскалер",
+      "current": [
+        "Наскалер"
+      ]
+    },
+    {
+      "name": "Ormith",
+      "proposed": "Ормит",
+      "current": [
+        "Ормит"
+      ]
+    },
+    {
+      "name": "wood furnaces",
+      "proposed": "дровяные печи",
+      "current": [
+        "дровяные печи"
+      ]
+    },
+    {
+      "name": "barn",
+      "proposed": "сарай",
+      "current": [
+        "амбар",
+        "сарай"
+      ]
+    },
+    {
+      "name": "paddock",
+      "proposed": "загон",
+      "current": [
+        "загон"
+      ]
+    },
+    {
+      "name": "hanging lamps",
+      "proposed": "подвесные лампы",
+      "current": [
+        "подвесные лампы"
+      ]
+    },
+    {
+      "name": "Aerel Hassammar",
+      "proposed": "Аэрел Хассаммар",
+      "current": [
+        "Аэрел Хассаммар"
+      ]
+    },
+    {
+      "name": "Aerel",
+      "proposed": "Аэрел",
+      "current": [
+        "Аэрел"
+      ]
+    },
+    {
+      "name": "Hassammar",
+      "proposed": "Хассаммар",
+      "current": [
+        "Хассаммар"
+      ]
+    },
+    {
+      "name": "War4",
+      "proposed": "ратник 4-го уровня",
+      "current": [
+        "ратник 4-го уровня"
+      ]
+    },
+    {
+      "name": "LN male human War4",
+      "proposed": "человек, мужчина, законно-нейтральный, ратник 4-го уровня",
+      "current": [
+        "человек, мужчина, законно-нейтральный, ратник 4-го уровня"
+      ]
+    },
+    {
+      "name": "chamberservants",
+      "proposed": "комнатная прислуга",
+      "current": [
+        "комнатная прислуга"
+      ]
+    },
+    {
+      "name": "passkeys",
+      "proposed": "универсальные ключи",
+      "current": [
+        "универсальные ключи"
+      ]
+    },
+    {
+      "name": "hip bath",
+      "proposed": "сидячая ванна",
+      "current": [
+        "сидячая ванна"
+      ]
+    },
+    {
+      "name": "scented washing water",
+      "proposed": "душистая вода для умывания",
+      "current": [
+        "душистая вода для умывания"
+      ]
+    },
+    {
+      "name": "water-sluice jakes",
+      "proposed": "нужник с водяным смывом",
+      "current": [
+        "нужник с водяным смывом"
+      ]
+    }
+  ]
+}

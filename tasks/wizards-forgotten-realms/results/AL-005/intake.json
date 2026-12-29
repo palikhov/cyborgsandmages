@@ -1,0 +1,869 @@
+{
+  "id": "AL-005",
+  "slug": "adventure-locales-the-silent-manse",
+  "hashes": {
+    "draft": "ab7838cc2f1085f9f18aa725485df9aa05c7c52d861c7d9e81fa8f1b735ff828",
+    "snapshot": "8b255b026375d09d4413849c4248bf73ff06b807acb711321fe40647c5cb71bc",
+    "glossary": "229a1498b97bc55a9b285f5e22083195adbc3ba157065bd9f3b1b1a9ecb10092"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Adventure Locales",
+      "proposed": "Места для приключений",
+      "current": [
+        "Места для приключений"
+      ]
+    },
+    {
+      "name": "Adventure Locales: The Silent Manse",
+      "proposed": "Места для приключений. Безмолвный особняк",
+      "current": [
+        "Места для приключений. Безмолвный особняк"
+      ]
+    },
+    {
+      "name": "The Silent Manse",
+      "proposed": "Безмолвный особняк",
+      "current": [
+        "Безмолвный особняк"
+      ]
+    },
+    {
+      "name": "Haunted House",
+      "proposed": "Дом с привидениями",
+      "current": [
+        "Дом с привидениями"
+      ]
+    },
+    {
+      "name": "Map-A-Week",
+      "proposed": "«Карта недели»",
+      "current": [
+        "«Карта недели»"
+      ]
+    },
+    {
+      "name": "adventure locale",
+      "proposed": "место для приключения",
+      "current": [
+        "место для приключения"
+      ]
+    },
+    {
+      "name": "characters",
+      "proposed": "персонажи",
+      "current": [
+        "персонажи"
+      ]
+    },
+    {
+      "name": "Sharp Glass Trap",
+      "proposed": "Ловушка с острым стеклом",
+      "current": [
+        "Ловушка с острым стеклом"
+      ]
+    },
+    {
+      "name": "glass shard",
+      "proposed": "осколок стекла",
+      "current": [
+        "осколок стекла"
+      ]
+    },
+    {
+      "name": "Gate",
+      "proposed": "Ворота",
+      "current": [
+        "врата",
+        "Ворота"
+      ]
+    },
+    {
+      "name": "break",
+      "proposed": "выломать",
+      "current": [
+        "выломать"
+      ]
+    },
+    {
+      "name": "open lock",
+      "proposed": "Вскрытие замков",
+      "current": [
+        "Вскрытие замков"
+      ]
+    },
+    {
+      "name": "Good Wooden Door",
+      "proposed": "Добротная деревянная дверь",
+      "current": [
+        "Добротная деревянная дверь"
+      ]
+    },
+    {
+      "name": "Collapsing Stair Trap",
+      "proposed": "Ловушка с обрушивающейся лестницей",
+      "current": [
+        "Ловушка с обрушивающейся лестницей"
+      ]
+    },
+    {
+      "name": "fall",
+      "proposed": "падение",
+      "current": [
+        "падение"
+      ]
+    },
+    {
+      "name": "Disable",
+      "proposed": "Обезвреживание",
+      "current": [
+        "Обезвреживание"
+      ]
+    },
+    {
+      "name": "Broken Boards",
+      "proposed": "Сломанные доски",
+      "current": [
+        "Сломанные доски"
+      ]
+    },
+    {
+      "name": "Attack",
+      "proposed": "атака",
+      "current": [
+        "атака",
+        "нападай"
+      ]
+    },
+    {
+      "name": "fey creatures",
+      "proposed": "феи",
+      "current": [
+        "феи"
+      ]
+    },
+    {
+      "name": "brownie",
+      "proposed": "брауни",
+      "current": [
+        "брауни"
+      ]
+    },
+    {
+      "name": "boggart",
+      "proposed": "боггарт",
+      "current": [
+        "боггарт"
+      ]
+    },
+    {
+      "name": "Brownie",
+      "proposed": "Брауни",
+      "current": [
+        "брауни"
+      ]
+    },
+    {
+      "name": "Tiny Fey",
+      "proposed": "фея Крошечного размера",
+      "current": [
+        "фея Крошечного размера"
+      ]
+    },
+    {
+      "name": "Fey",
+      "proposed": "фея",
+      "current": [
+        "фея",
+        "волшебный"
+      ]
+    },
+    {
+      "name": "Initiative",
+      "proposed": "инициатива",
+      "current": [
+        "инициатива"
+      ]
+    },
+    {
+      "name": "Speed",
+      "proposed": "скорость",
+      "current": [
+        "скорость"
+      ]
+    },
+    {
+      "name": "squares",
+      "proposed": "клетки",
+      "current": [
+        "клетки"
+      ]
+    },
+    {
+      "name": "Base Attack/Grapple",
+      "proposed": "базовый бонус атаки/захват",
+      "current": [
+        "базовый бонус атаки/захват"
+      ]
+    },
+    {
+      "name": "Grapple",
+      "proposed": "захват",
+      "current": [
+        "захват"
+      ]
+    },
+    {
+      "name": "Masterwork short sword",
+      "proposed": "короткий меч мастерской работы",
+      "current": [
+        "короткий меч мастерской работы"
+      ]
+    },
+    {
+      "name": "Full Attack",
+      "proposed": "полная атака",
+      "current": [
+        "полная атака"
+      ]
+    },
+    {
+      "name": "Space/Reach",
+      "proposed": "пространство существа/досягаемость",
+      "current": [
+        "пространство существа/досягаемость"
+      ]
+    },
+    {
+      "name": "Space",
+      "proposed": "пространство существа",
+      "current": [
+        "пространство существа"
+      ]
+    },
+    {
+      "name": "Reach",
+      "proposed": "досягаемость",
+      "current": [
+        "досягаемость"
+      ]
+    },
+    {
+      "name": "Calm animal",
+      "proposed": "успокоение животного",
+      "current": [
+        "успокоение животного"
+      ]
+    },
+    {
+      "name": "hide in plain sight",
+      "proposed": "скрыться у всех на виду",
+      "current": [
+        "скрыться у всех на виду"
+      ]
+    },
+    {
+      "name": "wild empathy",
+      "proposed": "дикая эмпатия",
+      "current": [
+        "дикая эмпатия"
+      ]
+    },
+    {
+      "name": "Craft (any one)",
+      "proposed": "Ремесло (любое одно)",
+      "current": [
+        "Ремесло (любое одно)"
+      ]
+    },
+    {
+      "name": "Agile",
+      "proposed": "Проворство",
+      "current": [
+        "Проворство"
+      ]
+    },
+    {
+      "name": "Temperate and warm forests and plains",
+      "proposed": "леса и равнины умеренного и тёплого климата",
+      "current": [
+        "леса и равнины умеренного и тёплого климата"
+      ]
+    },
+    {
+      "name": "pair",
+      "proposed": "пара",
+      "current": [
+        "пара"
+      ]
+    },
+    {
+      "name": "band",
+      "proposed": "отряд",
+      "current": [
+        "отряд"
+      ]
+    },
+    {
+      "name": "company",
+      "proposed": "компания",
+      "current": [
+        "компания"
+      ]
+    },
+    {
+      "name": "Treasure",
+      "proposed": "сокровища",
+      "current": [
+        "сокровища"
+      ]
+    },
+    {
+      "name": "coins",
+      "proposed": "монеты",
+      "current": [
+        "монеты"
+      ]
+    },
+    {
+      "name": "standard items",
+      "proposed": "стандартное количество предметов",
+      "current": [
+        "стандартное количество предметов"
+      ]
+    },
+    {
+      "name": "Alignment",
+      "proposed": "мировоззрение",
+      "current": [
+        "мировоззрение"
+      ]
+    },
+    {
+      "name": "Usually lawful good",
+      "proposed": "обычно законно-доброе",
+      "current": [
+        "обычно законно-доброе"
+      ]
+    },
+    {
+      "name": "By character class",
+      "proposed": "по классу персонажа",
+      "current": [
+        "по классу персонажа"
+      ]
+    },
+    {
+      "name": "elf",
+      "proposed": "эльф",
+      "current": [
+        "эльф"
+      ]
+    },
+    {
+      "name": "artisan's tools",
+      "proposed": "инструменты ремесленника",
+      "current": [
+        "инструменты ремесленника"
+      ]
+    },
+    {
+      "name": "Brownies",
+      "proposed": "брауни",
+      "current": [
+        "брауни"
+      ]
+    },
+    {
+      "name": "Tumble skill",
+      "proposed": "навык Акробатики",
+      "current": [
+        "навык Акробатики"
+      ]
+    },
+    {
+      "name": "Calm Animal",
+      "proposed": "Успокоение животного",
+      "current": [
+        "успокоение животного"
+      ]
+    },
+    {
+      "name": "saving throw",
+      "proposed": "спасбросок",
+      "current": [
+        "спасбросок"
+      ]
+    },
+    {
+      "name": "racial adjustment",
+      "proposed": "расовая поправка",
+      "current": [
+        "расовая поправка"
+      ]
+    },
+    {
+      "name": "Spell-Like Abilities",
+      "proposed": "Способности, подобные заклинаниям",
+      "current": [
+        "способности, подобные заклинаниям",
+        "Способности, подобные заклинаниям"
+      ]
+    },
+    {
+      "name": "Evasion",
+      "proposed": "Уклончивость",
+      "current": [
+        "уклончивость"
+      ]
+    },
+    {
+      "name": "Hide skill",
+      "proposed": "навык Скрытности",
+      "current": [
+        "навык Скрытности"
+      ]
+    },
+    {
+      "name": "Uncanny Dodge",
+      "proposed": "Невероятное уклонение",
+      "current": [
+        "невероятное уклонение",
+        "Невероятное уклонение"
+      ]
+    },
+    {
+      "name": "Craft checks",
+      "proposed": "проверки Ремесла",
+      "current": [
+        "проверки Ремесла"
+      ]
+    },
+    {
+      "name": "Craft skill",
+      "proposed": "навык Ремесла",
+      "current": [
+        "навык Ремесла"
+      ]
+    },
+    {
+      "name": "Climb checks",
+      "proposed": "проверки Лазания",
+      "current": [
+        "проверки Лазания"
+      ]
+    },
+    {
+      "name": "Brownie Society",
+      "proposed": "Общество брауни",
+      "current": [
+        "Общество брауни"
+      ]
+    },
+    {
+      "name": "humans",
+      "proposed": "люди",
+      "current": [
+        "люди"
+      ]
+    },
+    {
+      "name": "house brownies",
+      "proposed": "домашние брауни",
+      "current": [
+        "домашние брауни"
+      ]
+    },
+    {
+      "name": "evil monsters",
+      "proposed": "злые чудовища",
+      "current": [
+        "злые чудовища"
+      ]
+    },
+    {
+      "name": "Brownies as Characters",
+      "proposed": "Брауни как персонажи",
+      "current": [
+        "Брауни как персонажи"
+      ]
+    },
+    {
+      "name": "racial traits",
+      "proposed": "расовые особенности",
+      "current": [
+        "расовые особенности"
+      ]
+    },
+    {
+      "name": "Tiny size",
+      "proposed": "Крошечный размер",
+      "current": [
+        "Крошечный размер"
+      ]
+    },
+    {
+      "name": "Armor class",
+      "proposed": "Класс Защиты",
+      "current": [
+        "Класс Защиты"
+      ]
+    },
+    {
+      "name": "base land speed",
+      "proposed": "базовая скорость по земле",
+      "current": [
+        "базовая скорость по земле"
+      ]
+    },
+    {
+      "name": "Saving throws",
+      "proposed": "спасброски",
+      "current": [
+        "спасброски"
+      ]
+    },
+    {
+      "name": "class feature",
+      "proposed": "классовая способность",
+      "current": [
+        "классовая способность"
+      ]
+    },
+    {
+      "name": "stack",
+      "proposed": "складываться",
+      "current": [
+        "складываться"
+      ]
+    },
+    {
+      "name": "wild empathy checks",
+      "proposed": "проверки дикой эмпатии",
+      "current": [
+        "проверки дикой эмпатии"
+      ]
+    },
+    {
+      "name": "Automatic Languages",
+      "proposed": "автоматические языки",
+      "current": [
+        "автоматические языки"
+      ]
+    },
+    {
+      "name": "Bonus Languages",
+      "proposed": "дополнительные языки",
+      "current": [
+        "дополнительные языки"
+      ]
+    },
+    {
+      "name": "Favored Class",
+      "proposed": "предпочитаемый класс",
+      "current": [
+        "предпочитаемый класс"
+      ]
+    },
+    {
+      "name": "Expert",
+      "proposed": "эксперт",
+      "current": [
+        "эксперт"
+      ]
+    },
+    {
+      "name": "Boggart",
+      "proposed": "Боггарт",
+      "current": [
+        "боггарт"
+      ]
+    },
+    {
+      "name": "Small Fey (Shapechanger)",
+      "proposed": "фея Маленького размера (перевёртыш)",
+      "current": [
+        "фея Маленького размера (перевёртыш)"
+      ]
+    },
+    {
+      "name": "Shapechanger",
+      "proposed": "перевёртыш",
+      "current": [
+        "перевёртыш"
+      ]
+    },
+    {
+      "name": "Shock",
+      "proposed": "удар током",
+      "current": [
+        "электрический",
+        "удар током"
+      ]
+    },
+    {
+      "name": "Confusion",
+      "proposed": "Смятение",
+      "current": [
+        "смятение",
+        "Смятение"
+      ]
+    },
+    {
+      "name": "electrical bolt",
+      "proposed": "электрический разряд",
+      "current": [
+        "электрический разряд"
+      ]
+    },
+    {
+      "name": "Deflection",
+      "proposed": "Отражение",
+      "current": [
+        "отражение",
+        "Отражение"
+      ]
+    },
+    {
+      "name": "magic immunity",
+      "proposed": "иммунитет к магии",
+      "current": [
+        "иммунитет к магии"
+      ]
+    },
+    {
+      "name": "unstable form",
+      "proposed": "неустойчивый облик",
+      "current": [
+        "неустойчивый облик"
+      ]
+    },
+    {
+      "name": "Temperate forests and marsh",
+      "proposed": "леса и болота умеренного климата",
+      "current": [
+        "леса и болота умеренного климата"
+      ]
+    },
+    {
+      "name": "items",
+      "proposed": "предметы",
+      "current": [
+        "предметы"
+      ]
+    },
+    {
+      "name": "Usually chaotic evil",
+      "proposed": "обычно хаотично-злое",
+      "current": [
+        "обычно хаотично-злое"
+      ]
+    },
+    {
+      "name": "will-o'-wisp",
+      "proposed": "блуждающий огонёк",
+      "current": [
+        "блуждающий огонёк"
+      ]
+    },
+    {
+      "name": "hooded lantern",
+      "proposed": "фонарь с заслонкой",
+      "current": [
+        "фонарь с заслонкой"
+      ]
+    },
+    {
+      "name": "Boggarts",
+      "proposed": "боггарты",
+      "current": [
+        "боггарты"
+      ]
+    },
+    {
+      "name": "rounds",
+      "proposed": "раунды",
+      "current": [
+        "раунды"
+      ]
+    },
+    {
+      "name": "full-round actions",
+      "proposed": "полнораундовые действия",
+      "current": [
+        "полнораундовые действия"
+      ]
+    },
+    {
+      "name": "Electrical Bolt",
+      "proposed": "Электрический разряд",
+      "current": [
+        "электрический разряд"
+      ]
+    },
+    {
+      "name": "defection bonus",
+      "proposed": "бонус отражения",
+      "current": [
+        "бонус отражения"
+      ]
+    },
+    {
+      "name": "Invisibility",
+      "proposed": "Невидимость",
+      "current": [
+        "невидимость",
+        "Невидимость"
+      ]
+    },
+    {
+      "name": "Tongues",
+      "proposed": "Языки",
+      "current": [
+        "языки",
+        "«языки»",
+        "Языки"
+      ]
+    },
+    {
+      "name": "Unstable Form",
+      "proposed": "Неустойчивый облик",
+      "current": [
+        "неустойчивый облик"
+      ]
+    },
+    {
+      "name": "monstrous humanoid",
+      "proposed": "чудовищный гуманоид",
+      "current": [
+        "чудовищный гуманоид"
+      ]
+    },
+    {
+      "name": "perfect maneuverability",
+      "proposed": "совершенная манёвренность",
+      "current": [
+        "совершенная манёвренность"
+      ]
+    },
+    {
+      "name": "damage reduction 10/magic",
+      "proposed": "снижение урона 10/магия",
+      "current": [
+        "снижение урона 10/магия"
+      ]
+    },
+    {
+      "name": "shock",
+      "proposed": "удар током",
+      "current": [
+        "электрический",
+        "удар током"
+      ]
+    },
+    {
+      "name": "shapechanger subtype",
+      "proposed": "подтип «перевёртыш»",
+      "current": [
+        "подтип «перевёртыш»"
+      ]
+    },
+    {
+      "name": "natural weapons",
+      "proposed": "природное оружие",
+      "current": [
+        "природное оружие"
+      ]
+    },
+    {
+      "name": "movement modes",
+      "proposed": "способы передвижения",
+      "current": [
+        "способы передвижения"
+      ]
+    },
+    {
+      "name": "extraordinary special attacks",
+      "proposed": "необычные особые атаки",
+      "current": [
+        "необычные особые атаки"
+      ]
+    },
+    {
+      "name": "special qualities",
+      "proposed": "особые качества",
+      "current": [
+        "особые качества"
+      ]
+    },
+    {
+      "name": "special attacks",
+      "proposed": "особые атаки",
+      "current": [
+        "особые атаки"
+      ]
+    },
+    {
+      "name": "Disguise checks",
+      "proposed": "проверки Маскировки",
+      "current": [
+        "проверки Маскировки"
+      ]
+    },
+    {
+      "name": "About the Author",
+      "proposed": "Об авторах",
+      "current": [
+        "Об авторе",
+        "Об авторах"
+      ]
+    },
+    {
+      "name": "Dragon",
+      "proposed": "Dragon",
+      "current": [
+        "дракон",
+        "Dragon"
+      ]
+    },
+    {
+      "name": "Sage",
+      "proposed": "Мудрец",
+      "current": [
+        "мудрец",
+        "Мудрец"
+      ]
+    },
+    {
+      "name": "3rd Edition",
+      "proposed": "3-я редакция",
+      "current": [
+        "3-я редакция"
+      ]
+    },
+    {
+      "name": "D&D 3rd Edition",
+      "proposed": "3-я редакция D&D",
+      "current": [
+        "3-я редакция D&D"
+      ]
+    },
+    {
+      "name": "Penny",
+      "proposed": "Пенни",
+      "current": [
+        "Пенни"
+      ]
+    },
+    {
+      "name": "player characters",
+      "proposed": "персонажи игроков",
+      "current": [
+        "персонажи игроков"
+      ]
+    }
+  ]
+}

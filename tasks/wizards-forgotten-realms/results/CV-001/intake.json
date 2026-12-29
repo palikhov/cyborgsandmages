@@ -1,0 +1,574 @@
+{
+  "id": "CV-001",
+  "slug": "circle-of-vehlarr-part-1",
+  "hashes": {
+    "draft": "1f320c030c8511d391023675f6795d239eeda9479ea07729a299ab12cd106a1d",
+    "snapshot": "e0c849f4e5bc5a8d7235dd5d3e2733ec7eeed7efd9164d108c2986100d585953",
+    "glossary": "52f9d795302c3ee8a301a1d68b95b6f3b7e01a2158f865a58957e0f2f680617b"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "The Search for the Circle of Vehlarr: Part One",
+      "proposed": "В поисках Круга Веларра. Часть 1",
+      "current": [
+        "В поисках Круга Веларра. Часть 1"
+      ]
+    },
+    {
+      "name": "Circle of Vehlarr - Part 1",
+      "proposed": "Круг Веларра. Часть 1",
+      "current": [
+        "Круг Веларра. Часть 1"
+      ]
+    },
+    {
+      "name": "The Search for the Circle of Vehlarr",
+      "proposed": "В поисках Круга Веларра",
+      "current": [
+        "В поисках Круга Веларра"
+      ]
+    },
+    {
+      "name": "Circle of Vehlarr",
+      "proposed": "Круг Веларра",
+      "current": [
+        "Круг Веларра"
+      ]
+    },
+    {
+      "name": "Vehlarr",
+      "proposed": "Веларр",
+      "current": [
+        "Веларр"
+      ]
+    },
+    {
+      "name": "Part One",
+      "proposed": "Часть 1",
+      "current": [
+        "Часть 1"
+      ]
+    },
+    {
+      "name": "werewolf",
+      "proposed": "вервольф",
+      "current": [
+        "вервольф"
+      ]
+    },
+    {
+      "name": "Steve Miller",
+      "proposed": "Стив Миллер",
+      "current": [
+        "Стив Миллер"
+      ]
+    },
+    {
+      "name": "Steve",
+      "proposed": "Стив",
+      "current": [
+        "Стив"
+      ]
+    },
+    {
+      "name": "Miller",
+      "proposed": "Миллер",
+      "current": [
+        "мельник",
+        "Миллер"
+      ]
+    },
+    {
+      "name": "K. Steven Miller",
+      "proposed": "К. Стивен Миллер",
+      "current": [
+        "К. Стивен Миллер"
+      ]
+    },
+    {
+      "name": "fish market",
+      "proposed": "рыбный рынок",
+      "current": [
+        "рыбный рынок"
+      ]
+    },
+    {
+      "name": "caravan animals",
+      "proposed": "караванные животные",
+      "current": [
+        "караванные животные"
+      ]
+    },
+    {
+      "name": "partner",
+      "proposed": "напарница",
+      "current": [
+        "напарница"
+      ]
+    },
+    {
+      "name": "Arahnar",
+      "proposed": "Аранар",
+      "current": [
+        "Аранар"
+      ]
+    },
+    {
+      "name": "rogue",
+      "proposed": "плут",
+      "current": [
+        "плут",
+        "отщепенец"
+      ]
+    },
+    {
+      "name": "Angah Lalla",
+      "proposed": "Анга Лалла",
+      "current": [
+        "Анга Лалла"
+      ]
+    },
+    {
+      "name": "Angah",
+      "proposed": "Анга",
+      "current": [
+        "Анга"
+      ]
+    },
+    {
+      "name": "Lalla",
+      "proposed": "Лалла",
+      "current": [
+        "Лалла"
+      ]
+    },
+    {
+      "name": "map",
+      "proposed": "карта",
+      "current": [
+        "карта"
+      ]
+    },
+    {
+      "name": "pack",
+      "proposed": "стая",
+      "current": [
+        "стая"
+      ]
+    },
+    {
+      "name": "quest",
+      "proposed": "поиски",
+      "current": [
+        "задание",
+        "поиски"
+      ]
+    },
+    {
+      "name": "To Be Continued",
+      "proposed": "Продолжение следует…",
+      "current": [
+        "Продолжение следует…"
+      ]
+    },
+    {
+      "name": "AD&D Game Information",
+      "proposed": "Игровые сведения для AD&D",
+      "current": [
+        "Игровые сведения для AD&D"
+      ]
+    },
+    {
+      "name": "About Scornubel",
+      "proposed": "О Скорнубеле",
+      "current": [
+        "О Скорнубеле"
+      ]
+    },
+    {
+      "name": "Caravan City",
+      "proposed": "Город Караванов",
+      "current": [
+        "Город Караванов"
+      ]
+    },
+    {
+      "name": "tradestop",
+      "proposed": "торговый перевалочный пункт",
+      "current": [
+        "торговый перевалочный пункт"
+      ]
+    },
+    {
+      "name": "Local History",
+      "proposed": "Местная история",
+      "current": [
+        "Местная история"
+      ]
+    },
+    {
+      "name": "proficiency",
+      "proposed": "навык",
+      "current": [
+        "навык"
+      ]
+    },
+    {
+      "name": "About Arahnar (companion of Kharran Fel)",
+      "proposed": "Об Аранар, спутнице Харрана Фела",
+      "current": [
+        "Об Аранар, спутнице Харрана Фела"
+      ]
+    },
+    {
+      "name": "Kharran Fel",
+      "proposed": "Харран Фел",
+      "current": [
+        "Харран Фел"
+      ]
+    },
+    {
+      "name": "Kharran",
+      "proposed": "Харран",
+      "current": [
+        "Харран"
+      ]
+    },
+    {
+      "name": "Fel",
+      "proposed": "Фел",
+      "current": [
+        "Фел"
+      ]
+    },
+    {
+      "name": "female werewolf",
+      "proposed": "волчица-оборотень",
+      "current": [
+        "волчица-оборотень"
+      ]
+    },
+    {
+      "name": "woodsman",
+      "proposed": "лесной житель",
+      "current": [
+        "лесной житель"
+      ]
+    },
+    {
+      "name": "human/wolf hybrid form",
+      "proposed": "гибридный облик человека и волка",
+      "current": [
+        "гибридный облик человека и волка"
+      ]
+    },
+    {
+      "name": "T3",
+      "proposed": "вор 3-го уровня",
+      "current": [
+        "вор 3-го уровня"
+      ]
+    },
+    {
+      "name": "T",
+      "proposed": "вор",
+      "current": [
+        "вор"
+      ]
+    },
+    {
+      "name": "thief",
+      "proposed": "вор",
+      "current": [
+        "вор"
+      ]
+    },
+    {
+      "name": "dual classed",
+      "proposed": "с двойным классом",
+      "current": [
+        "с двойным классом"
+      ]
+    },
+    {
+      "name": "Dex bonus",
+      "proposed": "бонус Ловкости",
+      "current": [
+        "бонус Ловкости"
+      ]
+    },
+    {
+      "name": "MV",
+      "proposed": "Передвижение",
+      "current": [
+        "Передвижение"
+      ]
+    },
+    {
+      "name": "#AT",
+      "proposed": "Число атак",
+      "current": [
+        "Число атак"
+      ]
+    },
+    {
+      "name": "Dmg",
+      "proposed": "Урон",
+      "current": [
+        "Урон"
+      ]
+    },
+    {
+      "name": "backstab",
+      "proposed": "удар в спину",
+      "current": [
+        "удар в спину"
+      ]
+    },
+    {
+      "name": "surprise",
+      "proposed": "внезапность",
+      "current": [
+        "внезапность"
+      ]
+    },
+    {
+      "name": "SD",
+      "proposed": "особая защита",
+      "current": [
+        "особая защита"
+      ]
+    },
+    {
+      "name": "nil",
+      "proposed": "нет",
+      "current": [
+        "нет"
+      ]
+    },
+    {
+      "name": "silver weapon",
+      "proposed": "серебряное оружие",
+      "current": [
+        "серебряное оружие"
+      ]
+    },
+    {
+      "name": "SZ",
+      "proposed": "Размер",
+      "current": [
+        "Размер"
+      ]
+    },
+    {
+      "name": "M",
+      "proposed": "Средний",
+      "current": [
+        "маг",
+        "Средний"
+      ]
+    },
+    {
+      "name": "ML",
+      "proposed": "Боевой дух",
+      "current": [
+        "Боевой дух"
+      ]
+    },
+    {
+      "name": "steady",
+      "proposed": "стойкий",
+      "current": [
+        "стойкий"
+      ]
+    },
+    {
+      "name": "Thieving abilities",
+      "proposed": "Воровские способности",
+      "current": [
+        "Воровские способности"
+      ]
+    },
+    {
+      "name": "PP",
+      "proposed": "Карманные кражи",
+      "current": [
+        "пм",
+        "Карманные кражи"
+      ]
+    },
+    {
+      "name": "OL",
+      "proposed": "Вскрытие замков",
+      "current": [
+        "Вскрытие замков"
+      ]
+    },
+    {
+      "name": "F/RT",
+      "proposed": "Поиск и обезвреживание ловушек",
+      "current": [
+        "Поиск и обезвреживание ловушек"
+      ]
+    },
+    {
+      "name": "MS",
+      "proposed": "Бесшумное передвижение",
+      "current": [
+        "Бесшумное передвижение"
+      ]
+    },
+    {
+      "name": "HS",
+      "proposed": "Укрытие в тенях",
+      "current": [
+        "Укрытие в тенях"
+      ]
+    },
+    {
+      "name": "DN",
+      "proposed": "Обнаружение шума",
+      "current": [
+        "Обнаружение шума"
+      ]
+    },
+    {
+      "name": "CW",
+      "proposed": "Лазание по стенам",
+      "current": [
+        "Лазание по стенам"
+      ]
+    },
+    {
+      "name": "RL",
+      "proposed": "Чтение языков",
+      "current": [
+        "Чтение языков"
+      ]
+    },
+    {
+      "name": "Special Abilities",
+      "proposed": "Особые способности",
+      "current": [
+        "особая способность",
+        "Особые способности"
+      ]
+    },
+    {
+      "name": "natural lycanthrope",
+      "proposed": "прирождённый ликантроп",
+      "current": [
+        "прирождённый ликантроп"
+      ]
+    },
+    {
+      "name": "wolf form",
+      "proposed": "облик волка",
+      "current": [
+        "облик волка"
+      ]
+    },
+    {
+      "name": "dire wolf",
+      "proposed": "лютый волк",
+      "current": [
+        "лютый волк"
+      ]
+    },
+    {
+      "name": "About Kharran Fel (our narrator)",
+      "proposed": "О Харране Феле, нашем рассказчике",
+      "current": [
+        "О Харране Феле, нашем рассказчике"
+      ]
+    },
+    {
+      "name": "highwaymen",
+      "proposed": "дорожные разбойники",
+      "current": [
+        "дорожные разбойники"
+      ]
+    },
+    {
+      "name": "hand axes",
+      "proposed": "ручные топоры",
+      "current": [
+        "ручные топоры"
+      ]
+    },
+    {
+      "name": "battle axe",
+      "proposed": "боевой топор",
+      "current": [
+        "боевой топор"
+      ]
+    },
+    {
+      "name": "male human",
+      "proposed": "человек, мужчина",
+      "current": [
+        "человек, мужчина"
+      ]
+    },
+    {
+      "name": "F5",
+      "proposed": "воин 5-го уровня",
+      "current": [
+        "воин 5-го уровня"
+      ]
+    },
+    {
+      "name": "offhand",
+      "proposed": "неосновная рука",
+      "current": [
+        "неосновная рука"
+      ]
+    },
+    {
+      "name": "hand-axes",
+      "proposed": "ручные топоры",
+      "current": [
+        "ручные топоры"
+      ]
+    },
+    {
+      "name": "healing",
+      "proposed": "Лечение",
+      "current": [
+        "исцеление",
+        "Лечение"
+      ]
+    },
+    {
+      "name": "herbalism",
+      "proposed": "Травничество",
+      "current": [
+        "Травничество"
+      ]
+    },
+    {
+      "name": "proficiencies",
+      "proposed": "навыки",
+      "current": [
+        "навыки"
+      ]
+    },
+    {
+      "name": "Special Equipment",
+      "proposed": "Особое снаряжение",
+      "current": [
+        "Особое снаряжение"
+      ]
+    },
+    {
+      "name": "ring of protection +2, 5-foot radius protection",
+      "proposed": "кольцо защиты +2 с радиусом защиты 5 футов",
+      "current": [
+        "кольцо защиты +2 с радиусом защиты 5 футов"
+      ]
+    }
+  ]
+}

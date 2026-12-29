@@ -1,0 +1,473 @@
+{
+  "id": "RP-030",
+  "slug": "realms-personalities-dauphal",
+  "hashes": {
+    "draft": "d0e9f224298d9e6738444aecfc59c06a304280769a9aae7c3938bb956eacd7f4",
+    "snapshot": "3fc350494558718f23a9f8bda2bf5f8af28da537cb445bc6d40c26c779e3ef5f",
+    "glossary": "c32fe1a677a1838dc6bc07c5ad0d997d13e8a2b6b3861a574feac6a5741cbda4"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms Personalities: Dauphal, the Dangerous Bull",
+      "proposed": "Личности Королевств. Дауфал, Опасный Бык",
+      "current": [
+        "Личности Королевств. Дауфал, Опасный Бык"
+      ]
+    },
+    {
+      "name": "Realms Personality: Dauphal, the Dangerous Bull",
+      "proposed": "Личности Королевств. Дауфал, Опасный Бык",
+      "current": [
+        "Личности Королевств. Дауфал, Опасный Бык"
+      ]
+    },
+    {
+      "name": "Dauphal, the Dangerous Bull",
+      "proposed": "Дауфал, Опасный Бык",
+      "current": [
+        "Дауфал, Опасный Бык"
+      ]
+    },
+    {
+      "name": "Dauphal",
+      "proposed": "Дауфал",
+      "current": [
+        "Дауфал"
+      ]
+    },
+    {
+      "name": "the Dangerous Bull",
+      "proposed": "Опасный Бык",
+      "current": [
+        "Опасный Бык"
+      ]
+    },
+    {
+      "name": "Golden Water region",
+      "proposed": "край Золотой Воды",
+      "current": [
+        "край Золотой Воды"
+      ]
+    },
+    {
+      "name": "loxo",
+      "proposed": "локсо",
+      "current": [
+        "локсо"
+      ]
+    },
+    {
+      "name": "Halagard",
+      "proposed": "Халагард",
+      "current": [
+        "Халагард"
+      ]
+    },
+    {
+      "name": "Chavyondat",
+      "proposed": "Чавьондат",
+      "current": [
+        "Чавьондат"
+      ]
+    },
+    {
+      "name": "Yaulazna",
+      "proposed": "Яулазна",
+      "current": [
+        "Яулазна"
+      ]
+    },
+    {
+      "name": "the Wyrm Master",
+      "proposed": "Повелитель Драконов",
+      "current": [
+        "Повелитель Драконов"
+      ]
+    },
+    {
+      "name": "Wyrm Master",
+      "proposed": "Повелитель Драконов",
+      "current": [
+        "Повелитель Драконов"
+      ]
+    },
+    {
+      "name": "wilderness survival",
+      "proposed": "выживание в дикой местности",
+      "current": [
+        "выживание в дикой местности"
+      ]
+    },
+    {
+      "name": "tracking",
+      "proposed": "выслеживание",
+      "current": [
+        "выслеживание"
+      ]
+    },
+    {
+      "name": "Alaurim",
+      "proposed": "Алаурим",
+      "current": [
+        "Алаурим"
+      ]
+    },
+    {
+      "name": "wizardess",
+      "proposed": "волшебница",
+      "current": [
+        "волшебница"
+      ]
+    },
+    {
+      "name": "Rhodea Firehair",
+      "proposed": "Родея Огневолосая",
+      "current": [
+        "Родея Огневолосая"
+      ]
+    },
+    {
+      "name": "Rhodea",
+      "proposed": "Родея",
+      "current": [
+        "Родея"
+      ]
+    },
+    {
+      "name": "Firehair",
+      "proposed": "Огневолосая",
+      "current": [
+        "Огневолосая"
+      ]
+    },
+    {
+      "name": "mint",
+      "proposed": "монетный двор",
+      "current": [
+        "мята",
+        "монетный двор"
+      ]
+    },
+    {
+      "name": "10d8+40",
+      "proposed": "10к8+40",
+      "current": [
+        "10к8+40"
+      ]
+    },
+    {
+      "name": "2d6+7",
+      "proposed": "2к6+7",
+      "current": [
+        "2к6+7"
+      ]
+    },
+    {
+      "name": "2d8+7",
+      "proposed": "2к8+7",
+      "current": [
+        "2к8+7"
+      ]
+    },
+    {
+      "name": "+1 flaming glaive",
+      "proposed": "пылающая глефа +1",
+      "current": [
+        "пылающая глефа +1"
+      ]
+    },
+    {
+      "name": "2d6+6",
+      "proposed": "2к6+6",
+      "current": [
+        "2к6+6"
+      ]
+    },
+    {
+      "name": "+2 composite longbow",
+      "proposed": "составной длинный лук +2",
+      "current": [
+        "составной длинный лук +2"
+      ]
+    },
+    {
+      "name": "berserk rage",
+      "proposed": "ярость берсерка",
+      "current": [
+        "ярость берсерка"
+      ]
+    },
+    {
+      "name": "lizard",
+      "proposed": "ящерица",
+      "current": [
+        "ящерица"
+      ]
+    },
+    {
+      "name": "favored enemy monstrous humanoids",
+      "proposed": "Избранный враг (чудовищные гуманоиды)",
+      "current": [
+        "Избранный враг — чудовищные гуманоиды"
+      ]
+    },
+    {
+      "name": "Furious Charge",
+      "proposed": "Яростная атака с разбега",
+      "current": [
+        "Яростная атака с разбега"
+      ]
+    },
+    {
+      "name": "Hold the Line",
+      "proposed": "Держать строй",
+      "current": [
+        "Держать строй"
+      ]
+    },
+    {
+      "name": "Practiced Spellcaster",
+      "proposed": "Опытный заклинатель",
+      "current": [
+        "Опытный заклинатель"
+      ]
+    },
+    {
+      "name": "Loxo",
+      "proposed": "локсо",
+      "current": [
+        "локсо"
+      ]
+    },
+    {
+      "name": "Shaaran",
+      "proposed": "шаарский",
+      "current": [
+        "шаарский"
+      ]
+    },
+    {
+      "name": "incapacitated",
+      "proposed": "выведенный из строя",
+      "current": [
+        "выведенный из строя"
+      ]
+    },
+    {
+      "name": "1d6+8",
+      "proposed": "1к6+8",
+      "current": [
+        "1к6+8"
+      ]
+    },
+    {
+      "name": "2d6+9",
+      "proposed": "2к6+9",
+      "current": [
+        "2к6+9"
+      ]
+    },
+    {
+      "name": "1d8+5",
+      "proposed": "1к8+5",
+      "current": [
+        "1к8+5"
+      ]
+    },
+    {
+      "name": "2d8+9",
+      "proposed": "2к8+9",
+      "current": [
+        "2к8+9"
+      ]
+    },
+    {
+      "name": "1d8+11",
+      "proposed": "1к8+11",
+      "current": [
+        "1к8+11"
+      ]
+    },
+    {
+      "name": "Slithe",
+      "proposed": "Слит",
+      "current": [
+        "Слит"
+      ]
+    },
+    {
+      "name": "1d2-2",
+      "proposed": "1к2−2",
+      "current": [
+        "1к2−2"
+      ]
+    },
+    {
+      "name": "tricks",
+      "proposed": "трюки",
+      "current": [
+        "трюки"
+      ]
+    },
+    {
+      "name": "attack",
+      "proposed": "«Атакуй»",
+      "current": [
+        "атака",
+        "нападай"
+      ]
+    },
+    {
+      "name": "come",
+      "proposed": "«Ко мне»",
+      "current": [
+        "ко мне"
+      ]
+    },
+    {
+      "name": "guard",
+      "proposed": "«Охраняй»",
+      "current": [
+        "стражник",
+        "Гвардия",
+        "охраняй"
+      ]
+    },
+    {
+      "name": "stay",
+      "proposed": "«Место»",
+      "current": [
+        "место"
+      ]
+    },
+    {
+      "name": "Animal Companion Benefits",
+      "proposed": "преимущества животного-спутника",
+      "current": [
+        "Преимущества животного-спутника"
+      ]
+    },
+    {
+      "name": "Mopeke",
+      "proposed": "Мопеке",
+      "current": [
+        "Мопеке"
+      ]
+    },
+    {
+      "name": "base save bonuses",
+      "proposed": "базовые бонусы спасбросков",
+      "current": [
+        "базовые бонусы спасбросков"
+      ]
+    },
+    {
+      "name": "1/2 d8",
+      "proposed": "1/2 к8",
+      "current": [
+        "1/2 к8"
+      ]
+    },
+    {
+      "name": "12d8",
+      "proposed": "12к8",
+      "current": [
+        "12к8"
+      ]
+    },
+    {
+      "name": "1d4-4",
+      "proposed": "1к4−4",
+      "current": [
+        "1к4−4"
+      ]
+    },
+    {
+      "name": "weapon damage",
+      "proposed": "урон оружием",
+      "current": [
+        "урон оружием"
+      ]
+    },
+    {
+      "name": "+1 large flaming glaive",
+      "proposed": "большая пылающая глефа +1",
+      "current": [
+        "большая пылающая глефа +1"
+      ]
+    },
+    {
+      "name": "+1 large longsword",
+      "proposed": "большой длинный меч +1",
+      "current": [
+        "большой длинный меч +1"
+      ]
+    },
+    {
+      "name": "+1 large short sword",
+      "proposed": "большой короткий меч +1",
+      "current": [
+        "большой короткий меч +1"
+      ]
+    },
+    {
+      "name": "+2 large composite longbow",
+      "proposed": "большой составной длинный лук +2",
+      "current": [
+        "большой составной длинный лук +2"
+      ]
+    },
+    {
+      "name": "cold iron arrows",
+      "proposed": "стрелы из холодного железа",
+      "current": [
+        "стрелы из холодного железа"
+      ]
+    },
+    {
+      "name": "bag of tricks (tan)",
+      "proposed": "светло-коричневый мешок фокусов",
+      "current": [
+        "светло-коричневый мешок фокусов"
+      ]
+    },
+    {
+      "name": "bag of tricks",
+      "proposed": "мешок фокусов",
+      "current": [
+        "мешок фокусов"
+      ]
+    },
+    {
+      "name": "Feats from Non-Core Sources",
+      "proposed": "Черты из дополнительных книг",
+      "current": [
+        "Черты из дополнительных книг"
+      ]
+    },
+    {
+      "name": "Complete Divine",
+      "proposed": "Complete Divine",
+      "current": [
+        "Complete Divine"
+      ]
+    },
+    {
+      "name": "spellcasting classes",
+      "proposed": "классы заклинателей",
+      "current": [
+        "классы заклинателей"
+      ]
+    },
+    {
+      "name": "nonspellcasting class levels",
+      "proposed": "уровни в классах, не дающих заклинаний",
+      "current": [
+        "уровни в классах, не дающих заклинаний"
+      ]
+    }
+  ]
+}

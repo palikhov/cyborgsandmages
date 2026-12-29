@@ -1,0 +1,351 @@
+{
+  "id": "ES-019",
+  "slug": "elminster-speaks-part-19-the-shield-staff",
+  "hashes": {
+    "draft": "0a3ffa87b1a057c1a8bc5df9863587f56de5ae85c0ef6b66691148e2194057fc",
+    "snapshot": "5aa399edcd18532af8ff7ca62ec1ecce06699679745f58086034b51b03ad2dea",
+    "glossary": "274394944d52f6cf27fbf79c6a865be5a234dd08ce8eefc30078e7c639e4822a"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #19) - The Finest Beds in Town - Sign of the Shield, Continued",
+      "proposed": "Эльминстер говорит. Часть 19. Лучшие постели в городе. «Под знаком Щита», продолжение",
+      "current": [
+        "Эльминстер говорит. Часть 19. Лучшие постели в городе. «Под знаком Щита», продолжение"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #19)",
+      "proposed": "Эльминстер говорит. Часть 19",
+      "current": [
+        "Эльминстер говорит. Часть 19"
+      ]
+    },
+    {
+      "name": "Part 19: The Shield Staff",
+      "proposed": "Часть 19. Кто служит в «Щите»",
+      "current": [
+        "Часть 19. Кто служит в «Щите»"
+      ]
+    },
+    {
+      "name": "Part #19",
+      "proposed": "Часть 19",
+      "current": [
+        "Часть 19"
+      ]
+    },
+    {
+      "name": "Listen well, young one . . .",
+      "proposed": "Слушай внимательно, юнец…",
+      "current": [
+        "Слушай внимательно, юнец…"
+      ]
+    },
+    {
+      "name": "The Shield Staff",
+      "proposed": "Кто служит в «Щите»",
+      "current": [
+        "Кто служит в «Щите»"
+      ]
+    },
+    {
+      "name": "the Shield",
+      "proposed": "«Щит»",
+      "current": [
+        "«Щит»"
+      ]
+    },
+    {
+      "name": "The Sign of the Shield, Continued (Excellent/Expensive)",
+      "proposed": "«Под знаком Щита». Продолжение (превосходное качество, высокие цены)",
+      "current": [
+        "«Под знаком Щита». Продолжение (превосходное качество, высокие цены)"
+      ]
+    },
+    {
+      "name": "The Sign of the Shield, Continued",
+      "proposed": "«Под знаком Щита». Продолжение",
+      "current": [
+        "«Под знаком Щита». Продолжение"
+      ]
+    },
+    {
+      "name": "The Sign of the Shield",
+      "proposed": "«Под знаком Щита»",
+      "current": [
+        "«Под знаком Щита»"
+      ]
+    },
+    {
+      "name": "Sign of the Shield",
+      "proposed": "«Под знаком Щита»",
+      "current": [
+        "«Под знаком Щита»"
+      ]
+    },
+    {
+      "name": "Continued",
+      "proposed": "Продолжение",
+      "current": [
+        "Продолжение"
+      ]
+    },
+    {
+      "name": "Mester Rauvaraudo",
+      "proposed": "Местер Раувараудо",
+      "current": [
+        "Местер Раувараудо"
+      ]
+    },
+    {
+      "name": "Mester",
+      "proposed": "Местер",
+      "current": [
+        "Местер"
+      ]
+    },
+    {
+      "name": "Rauvaraudo",
+      "proposed": "Раувараудо",
+      "current": [
+        "Раувараудо"
+      ]
+    },
+    {
+      "name": "Sor4",
+      "proposed": "чародей 4-го уровня",
+      "current": [
+        "чародей 4-го уровня"
+      ]
+    },
+    {
+      "name": "LN male human Sor4",
+      "proposed": "человек, мужчина, законно-нейтральный, чародей 4-го уровня",
+      "current": [
+        "человек, мужчина, законно-нейтральный, чародей 4-го уровня"
+      ]
+    },
+    {
+      "name": "Master Mester",
+      "proposed": "Мастер Местер",
+      "current": [
+        "Мастер Местер"
+      ]
+    },
+    {
+      "name": "cooks",
+      "proposed": "повара",
+      "current": [
+        "повара"
+      ]
+    },
+    {
+      "name": "footmen",
+      "proposed": "лакеи",
+      "current": [
+        "лакеи"
+      ]
+    },
+    {
+      "name": "ostlers",
+      "proposed": "конюхи",
+      "current": [
+        "конюхи"
+      ]
+    },
+    {
+      "name": "groundskeepers",
+      "proposed": "дворники",
+      "current": [
+        "дворники"
+      ]
+    },
+    {
+      "name": "Amratha Shuldeiroun",
+      "proposed": "Амрата Шулдейрун",
+      "current": [
+        "Амрата Шулдейрун"
+      ]
+    },
+    {
+      "name": "Amratha",
+      "proposed": "Амрата",
+      "current": [
+        "Амрата"
+      ]
+    },
+    {
+      "name": "Shuldeiroun",
+      "proposed": "Шулдейрун",
+      "current": [
+        "Шулдейрун"
+      ]
+    },
+    {
+      "name": "Ftr1",
+      "proposed": "воин 1-го уровня",
+      "current": [
+        "воин 1-го уровня"
+      ]
+    },
+    {
+      "name": "CG female human Ftr1",
+      "proposed": "человек, женщина, хаотично-добрая, воин 1-го уровня",
+      "current": [
+        "человек, женщина, хаотично-добрая, воин 1-го уровня"
+      ]
+    },
+    {
+      "name": "Maeragra Duskwinter",
+      "proposed": "Маэрагра Дасквинтер",
+      "current": [
+        "Маэрагра Дасквинтер"
+      ]
+    },
+    {
+      "name": "Maeragra",
+      "proposed": "Маэрагра",
+      "current": [
+        "Маэрагра"
+      ]
+    },
+    {
+      "name": "Duskwinter",
+      "proposed": "Дасквинтер",
+      "current": [
+        "Дасквинтер"
+      ]
+    },
+    {
+      "name": "Rog2",
+      "proposed": "плут 2-го уровня",
+      "current": [
+        "плут 2-го уровня"
+      ]
+    },
+    {
+      "name": "CG female human Rog2",
+      "proposed": "человек, женщина, хаотично-добрая, плут 2-го уровня",
+      "current": [
+        "человек, женщина, хаотично-добрая, плут 2-го уровня"
+      ]
+    },
+    {
+      "name": "senior chatelaine",
+      "proposed": "старшая кастелянша",
+      "current": [
+        "старшая кастелянша"
+      ]
+    },
+    {
+      "name": "gem thief",
+      "proposed": "воровка драгоценностей",
+      "current": [
+        "воровка драгоценностей"
+      ]
+    },
+    {
+      "name": "divine manifestation",
+      "proposed": "божественное явление",
+      "current": [
+        "божественное явление"
+      ]
+    },
+    {
+      "name": "crossbeams",
+      "proposed": "поперечные балки",
+      "current": [
+        "поперечные балки"
+      ]
+    },
+    {
+      "name": "balcony rails",
+      "proposed": "перила балконов",
+      "current": [
+        "перила балконов"
+      ]
+    },
+    {
+      "name": "window sills",
+      "proposed": "подоконники",
+      "current": [
+        "подоконники"
+      ]
+    },
+    {
+      "name": "head ostler",
+      "proposed": "старший конюх",
+      "current": [
+        "старший конюх"
+      ]
+    },
+    {
+      "name": "riders",
+      "proposed": "всадники",
+      "current": [
+        "Всадники",
+        "всадники"
+      ]
+    },
+    {
+      "name": "Smokethroat",
+      "proposed": "Дымоглот",
+      "current": [
+        "Дымоглот"
+      ]
+    },
+    {
+      "name": "Lanther Maerown",
+      "proposed": "Лантер Маэроун",
+      "current": [
+        "Лантер Маэроун"
+      ]
+    },
+    {
+      "name": "Lanther",
+      "proposed": "Лантер",
+      "current": [
+        "Лантер"
+      ]
+    },
+    {
+      "name": "Maerown",
+      "proposed": "Маэроун",
+      "current": [
+        "Маэроун"
+      ]
+    },
+    {
+      "name": "War6",
+      "proposed": "ратник 6-го уровня",
+      "current": [
+        "ратник 6-го уровня"
+      ]
+    },
+    {
+      "name": "LN male human War6",
+      "proposed": "человек, мужчина, законно-нейтральный, ратник 6-го уровня",
+      "current": [
+        "человек, мужчина, законно-нейтральный, ратник 6-го уровня"
+      ]
+    },
+    {
+      "name": "Zhent sword lord",
+      "proposed": "зентский лорд меча",
+      "current": [
+        "зентский лорд меча"
+      ]
+    },
+    {
+      "name": "sword lord",
+      "proposed": "лорд меча",
+      "current": [
+        "лорд меча"
+      ]
+    }
+  ]
+}

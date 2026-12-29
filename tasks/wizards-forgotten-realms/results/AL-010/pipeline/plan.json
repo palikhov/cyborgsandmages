@@ -1,0 +1,23 @@
+{
+  "id": "AL-010",
+  "digest": "38e4d1916fefde703b8091fdf53528a1ca848e5f54a0d4316ed541dee45daba6",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/adventure-locales-the-steaming-demon.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 2,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/adventure-locales-the-steaming-demon",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

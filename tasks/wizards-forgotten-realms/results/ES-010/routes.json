@@ -1,0 +1,38 @@
+{
+  "id": "ES-010",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403j",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-10-Dark God Reformed.html",
+      "title": "Elminster Speaks (Part #10) - The Dark God Reformed",
+      "printId": "fr/fx20010403j",
+      "encoding": "utf-8",
+      "sha256": "f7fd22b3bc6e828e1c95e9c955d9672ddc53f2b37be8dcf1052dd762f0f0d709",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101223618id_/http://archive.wizards.com/dnd/images/Elminster_sm.jpg",
+      "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+      "width": 87,
+      "height": 89,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/FR_Cyric_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604101909id_/http://www.wizards.com/dnd/images/FR_Cyric_med.jpg",
+      "sha256": "2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f",
+      "width": 249,
+      "height": 259,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

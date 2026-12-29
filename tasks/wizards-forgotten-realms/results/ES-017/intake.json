@@ -1,0 +1,421 @@
+{
+  "id": "ES-017",
+  "slug": "elminster-speaks-part-17-a-place-to-stay",
+  "hashes": {
+    "draft": "62b25bdb92d16e8dcd81c19b62dbf5d826120de6dfb7a9fcad9821ca0fa2cf60",
+    "snapshot": "bb1804b03896b760e579d610d7d2be75c83048b10b6b445c67788cbcbfe9c164",
+    "glossary": "8e25eb58e79f508a6a89f57d940a4e4e7388a8c26964afe31a033218760f12fb"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #17) - A Place to Stay - The Flying Stag (Good/Expensive)",
+      "proposed": "Эльминстер говорит. Часть 17. Где остановиться. «Летящий Олень» (хорошее качество, высокие цены)",
+      "current": [
+        "Эльминстер говорит. Часть 17. Где остановиться. «Летящий Олень» (хорошее качество, высокие цены)"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #17)",
+      "proposed": "Эльминстер говорит. Часть 17",
+      "current": [
+        "Эльминстер говорит. Часть 17"
+      ]
+    },
+    {
+      "name": "Part 17: A Place to Stay",
+      "proposed": "Часть 17. Где остановиться",
+      "current": [
+        "Часть 17. Где остановиться"
+      ]
+    },
+    {
+      "name": "Part #17",
+      "proposed": "Часть 17",
+      "current": [
+        "Часть 17"
+      ]
+    },
+    {
+      "name": "A Place to Stay",
+      "proposed": "Где остановиться",
+      "current": [
+        "Где остановиться"
+      ]
+    },
+    {
+      "name": "The Flying Stag (Good/Expensive)",
+      "proposed": "«Летящий Олень» (хорошее качество, высокие цены)",
+      "current": [
+        "«Летящий Олень» (хорошее качество, высокие цены)"
+      ]
+    },
+    {
+      "name": "The Flying Stag",
+      "proposed": "«Летящий Олень»",
+      "current": [
+        "«Летящий Олень»"
+      ]
+    },
+    {
+      "name": "Flying Stag",
+      "proposed": "«Летящий Олень»",
+      "current": [
+        "«Летящий Олень»"
+      ]
+    },
+    {
+      "name": "mines",
+      "proposed": "рудники",
+      "current": [
+        "рудники"
+      ]
+    },
+    {
+      "name": "small holds",
+      "proposed": "мелкие укреплённые владения",
+      "current": [
+        "мелкие укреплённые владения"
+      ]
+    },
+    {
+      "name": "boardinghouses",
+      "proposed": "пансионы",
+      "current": [
+        "пансионы"
+      ]
+    },
+    {
+      "name": "Rhingallo's",
+      "proposed": "пансион Рингалло",
+      "current": [
+        "пансион Рингалло"
+      ]
+    },
+    {
+      "name": "Rhingallo",
+      "proposed": "Рингалло",
+      "current": [
+        "Рингалло"
+      ]
+    },
+    {
+      "name": "Mother Tarset's",
+      "proposed": "пансион матушки Тарсет",
+      "current": [
+        "пансион матушки Тарсет"
+      ]
+    },
+    {
+      "name": "Mother Tarset",
+      "proposed": "матушка Тарсет",
+      "current": [
+        "матушка Тарсет"
+      ]
+    },
+    {
+      "name": "Tarset",
+      "proposed": "Тарсет",
+      "current": [
+        "Тарсет"
+      ]
+    },
+    {
+      "name": "traveling harvesters",
+      "proposed": "пришлые жнецы",
+      "current": [
+        "пришлые жнецы"
+      ]
+    },
+    {
+      "name": "farm laborers",
+      "proposed": "батраки",
+      "current": [
+        "батраки"
+      ]
+    },
+    {
+      "name": "firequench",
+      "proposed": "гашение огня",
+      "current": [
+        "гашение огня"
+      ]
+    },
+    {
+      "name": "Blarun's Lane",
+      "proposed": "переулок Бларуна",
+      "current": [
+        "переулок Бларуна"
+      ]
+    },
+    {
+      "name": "Blarun",
+      "proposed": "Бларун",
+      "current": [
+        "Бларун"
+      ]
+    },
+    {
+      "name": "Hlarvo Dluthree",
+      "proposed": "Хларво Длутри",
+      "current": [
+        "Хларво Длутри"
+      ]
+    },
+    {
+      "name": "Hlarvo",
+      "proposed": "Хларво",
+      "current": [
+        "Хларво"
+      ]
+    },
+    {
+      "name": "Dluthree",
+      "proposed": "Длутри",
+      "current": [
+        "Длутри"
+      ]
+    },
+    {
+      "name": "stag with wings, swooping",
+      "proposed": "крылатый олень, летящий вниз",
+      "current": [
+        "крылатый олень, летящий вниз"
+      ]
+    },
+    {
+      "name": "storm-lanterns",
+      "proposed": "штормовые фонари",
+      "current": [
+        "штормовые фонари"
+      ]
+    },
+    {
+      "name": "Valladonra",
+      "proposed": "Валладонра",
+      "current": [
+        "Валладонра"
+      ]
+    },
+    {
+      "name": "the Stag",
+      "proposed": "«Олень»",
+      "current": [
+        "«Олень»"
+      ]
+    },
+    {
+      "name": "common dining area",
+      "proposed": "общая столовая",
+      "current": [
+        "общая столовая"
+      ]
+    },
+    {
+      "name": "linen cupboards",
+      "proposed": "бельевые шкафы",
+      "current": [
+        "бельевые шкафы"
+      ]
+    },
+    {
+      "name": "serving-stairs",
+      "proposed": "служебные лестницы",
+      "current": [
+        "служебные лестницы"
+      ]
+    },
+    {
+      "name": "couches",
+      "proposed": "ложа",
+      "current": [
+        "«ложе»",
+        "ложа"
+      ]
+    },
+    {
+      "name": "Taglinder of Selgaunt",
+      "proposed": "Таглиндер из Селгаунта",
+      "current": [
+        "Таглиндер из Селгаунта"
+      ]
+    },
+    {
+      "name": "Taglinder",
+      "proposed": "Таглиндер",
+      "current": [
+        "Таглиндер"
+      ]
+    },
+    {
+      "name": "tub",
+      "proposed": "ванна",
+      "current": [
+        "ванна"
+      ]
+    },
+    {
+      "name": "scented-water flushbucket jakes",
+      "proposed": "нужник с ведром душистой воды для смыва",
+      "current": [
+        "нужник с ведром душистой воды для смыва"
+      ]
+    },
+    {
+      "name": "5 sp/beast/night",
+      "proposed": "5 см за ночь с каждого животного",
+      "current": [
+        "5 см за ночь с каждого животного"
+      ]
+    },
+    {
+      "name": "1 gp/half-day",
+      "proposed": "1 зм за полдня",
+      "current": [
+        "1 зм за полдня"
+      ]
+    },
+    {
+      "name": "4 sp/quarter-day",
+      "proposed": "4 см за четверть дня",
+      "current": [
+        "4 см за четверть дня"
+      ]
+    },
+    {
+      "name": "herbed butter",
+      "proposed": "масло с зеленью",
+      "current": [
+        "масло с зеленью"
+      ]
+    },
+    {
+      "name": "fiery pickle-spread",
+      "proposed": "огненно-острая паста из солений",
+      "current": [
+        "огненно-острая паста из солений"
+      ]
+    },
+    {
+      "name": "fresh greens",
+      "proposed": "свежая зелень",
+      "current": [
+        "свежая зелень"
+      ]
+    },
+    {
+      "name": "potato mash",
+      "proposed": "картофельное пюре",
+      "current": [
+        "картофельное пюре"
+      ]
+    },
+    {
+      "name": "bulls'-tongues savander",
+      "proposed": "савандер «Бычьи языки»",
+      "current": [
+        "савандер «Бычьи языки»"
+      ]
+    },
+    {
+      "name": "savander",
+      "proposed": "савандер",
+      "current": [
+        "савандер"
+      ]
+    },
+    {
+      "name": "lime chutneys",
+      "proposed": "чатни из лайма",
+      "current": [
+        "чатни из лайма"
+      ]
+    },
+    {
+      "name": "pickled eels",
+      "proposed": "маринованные угри",
+      "current": [
+        "маринованные угри"
+      ]
+    },
+    {
+      "name": "mussels",
+      "proposed": "мидии",
+      "current": [
+        "мидии"
+      ]
+    },
+    {
+      "name": "smallfish",
+      "proposed": "мелкая рыбёшка",
+      "current": [
+        "мелкая рыбёшка"
+      ]
+    },
+    {
+      "name": "Moonsea silverfin",
+      "proposed": "серебропёрка Лунного моря",
+      "current": [
+        "серебропёрка Лунного моря"
+      ]
+    },
+    {
+      "name": "silverfin",
+      "proposed": "серебропёрка",
+      "current": [
+        "серебропёрка"
+      ]
+    },
+    {
+      "name": "breek",
+      "proposed": "брик",
+      "current": [
+        "брик"
+      ]
+    },
+    {
+      "name": "forest leaf",
+      "proposed": "«лесной лист»",
+      "current": [
+        "«лесной лист»"
+      ]
+    },
+    {
+      "name": "wildfowl stew",
+      "proposed": "похлёбка из дичи",
+      "current": [
+        "похлёбка из дичи"
+      ]
+    },
+    {
+      "name": "second cook",
+      "proposed": "вторая кухарка",
+      "current": [
+        "вторая кухарка"
+      ]
+    },
+    {
+      "name": "Mareeka",
+      "proposed": "Марика",
+      "current": [
+        "Марика"
+      ]
+    },
+    {
+      "name": "wooden trays",
+      "proposed": "деревянные подносы",
+      "current": [
+        "деревянные подносы"
+      ]
+    },
+    {
+      "name": "metal domes",
+      "proposed": "металлические колпаки",
+      "current": [
+        "металлические колпаки"
+      ]
+    }
+  ]
+}

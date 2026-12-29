@@ -1,0 +1,183 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-04-Justice & Law.html",
+      "title": "Elminster Speaks (Part #4) - Justice and the Law",
+      "printId": "fr/fx20010403d",
+      "encoding": "utf-8",
+      "sha256": "9327d8d68057228234cb409c2c6e9288cd04db4c276fb4af5ac7669312dbc6a2",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #4)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010403d",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403d",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010403d,0",
+      "subtitle": "Justice and the Law",
+      "date": "2001-04-04",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having pages ",
+      "last": "rsara so soundly trounced the farmhand that no one has ever broached the issue in public again.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403d\">Part 4: Justice and the Law</a> (2001-04-04)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101223618id_/http://archive.wizards.com/dnd/images/Elminster_sm.jpg",
+          "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "89"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-003",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403c",
+      "printId": "fr/fx20010403c",
+      "printed": [
+        "article.asp?x=fr/fx20010403c,0",
+        "article.asp?x=fr/fx20010403c,0"
+      ],
+      "html": "Elminster Speaks (Part #3) - The Bron's Deputies",
+      "headline": "Elminster Speaks (Part #3)",
+      "subtitle": "The Bron's Deputies",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403c\">Part 3: The Bron’s Deputies</a> (2001-04-04)</li>"
+      ],
+      "sha256": "00ea4dc5f4fdbbf21062e5e2f5393a97e8ae16acf5f70cff5cb34b18f62e3a3f",
+      "blocks": 17,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403c,0",
+        "article.asp?x=fr/fx20010403c,0"
+      ]
+    },
+    {
+      "id": "ES-004",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403d",
+      "printId": "fr/fx20010403d",
+      "printed": [
+        "article.asp?x=fr/fx20010403d,0",
+        "article.asp?x=fr/fx20010403d,0"
+      ],
+      "html": "Elminster Speaks (Part #4) - Justice and the Law",
+      "headline": "Elminster Speaks (Part #4)",
+      "subtitle": "Justice and the Law",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403d\">Part 4: Justice and the Law</a> (2001-04-04)</li>"
+      ],
+      "sha256": "9327d8d68057228234cb409c2c6e9288cd04db4c276fb4af5ac7669312dbc6a2",
+      "blocks": 14,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403d,0",
+        "article.asp?x=fr/fx20010403d,0"
+      ]
+    },
+    {
+      "id": "ES-005",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403e",
+      "printId": "fr/fx20010403e",
+      "printed": [
+        "article.asp?x=fr/fx20010403e,0",
+        "article.asp?x=fr/fx20010403e,0"
+      ],
+      "html": "Elminster Speaks (Part #5) - The Moods of Voonlar",
+      "headline": "Elminster Speaks (Part #5)",
+      "subtitle": "The Moods of Voonlar",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403e\">Part 5: The Moods of Voonlar</a> (2001-04-04)</li>"
+      ],
+      "sha256": "f6ec78daf4c11d9f5cfe722212e1717f87996f86f6a500356c044c982316691a",
+      "blocks": 15,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403e,0",
+        "article.asp?x=fr/fx20010403e,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20010403d",
+    "fr/fx20010403d",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403d",
+    "elminster-speaks-part-4-justice-and-the-law",
+    "Elminster Speaks (Part #4) - Justice and the Law",
+    "Elminster Speaks (Part #4) - Justice and the Law",
+    "Part 4: Justice and the Law",
+    "Elminster Speaks (Part #4)",
+    "Once openly hated for his heavy-handed extortion of property and money",
+    "Love Strikes: The dating habits of Marsara Storntil, one of the Bron's",
+    "Эльминстер говорит. Часть 4. Правосудие и закон"
+  ],
+  "hits": [],
+  "snapshot": "f413e411f27458c84922d30b7f593177a00298cd0248f48df48245470dfb1bc3",
+  "draft": "17ffaa3ab90d19ab5c4e5aa20efa64c4fb1f8d57827c89740a8a925aa23f3ead",
+  "elements": {
+    "p": 16,
+    "b": 7,
+    "font": 19,
+    "br": 2,
+    "img": 2,
+    "i": 1
+  },
+  "articleBlocks": 14
+}

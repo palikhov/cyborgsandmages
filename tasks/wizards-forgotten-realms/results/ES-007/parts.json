@@ -1,0 +1,183 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-07-House of the Helm.html",
+      "title": "Elminster Speaks (Part #7) - The House of the Helm",
+      "printId": "fr/fx20010403g",
+      "encoding": "utf-8",
+      "sha256": "f4eeb579bf310e0956613e83a99a38aaca3db605f2e40b7b48d3d6d3c9197a36",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #7)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010403g",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403g",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010403g,0",
+      "subtitle": "The House of the Helm",
+      "date": "2001-04-04",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having pages ",
+      "last": "e are made of living wood underlain with stout iron bars rumored to be of ancient dwarven-make.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403g\">Part 7: The House of the Helm</a> (2001-04-04)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101223618id_/http://archive.wizards.com/dnd/images/Elminster_sm.jpg",
+          "sha256": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/Elminster_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "89"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-006",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403f",
+      "printId": "fr/fx20010403f",
+      "printed": [
+        "article.asp?x=fr/fx20010403f,0",
+        "article.asp?x=fr/fx20010403f,0"
+      ],
+      "html": "Elminster Speaks (Part #6) - Local Faith",
+      "headline": "Elminster Speaks (Part #6)",
+      "subtitle": "Local Faith",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403f\">Part 6: Local Faith</a> (2001-04-04)</li>"
+      ],
+      "sha256": "9b9cc0ac06718f0baa433b27060b72598c9e574084a8097cbfe8a3a132171f55",
+      "blocks": 12,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403f,0",
+        "article.asp?x=fr/fx20010403f,0"
+      ]
+    },
+    {
+      "id": "ES-007",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403g",
+      "printId": "fr/fx20010403g",
+      "printed": [
+        "article.asp?x=fr/fx20010403g,0",
+        "article.asp?x=fr/fx20010403g,0"
+      ],
+      "html": "Elminster Speaks (Part #7) - The House of the Helm",
+      "headline": "Elminster Speaks (Part #7)",
+      "subtitle": "The House of the Helm",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403g\">Part 7: The House of the Helm</a> (2001-04-04)</li>"
+      ],
+      "sha256": "f4eeb579bf310e0956613e83a99a38aaca3db605f2e40b7b48d3d6d3c9197a36",
+      "blocks": 11,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403g,0",
+        "article.asp?x=fr/fx20010403g,0"
+      ]
+    },
+    {
+      "id": "ES-008",
+      "date": "2001-04-04",
+      "x": "fr/fx20010403h",
+      "printId": "fr/fx20010403h",
+      "printed": [
+        "article.asp?x=fr/fx20010403h,0",
+        "article.asp?x=fr/fx20010403h,0"
+      ],
+      "html": "Elminster Speaks (Part #8) - To Venerate The Great Mother",
+      "headline": "Elminster Speaks (Part #8)",
+      "subtitle": "To Venerate The Great Mother",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403h\">Part 8: To Venerate The Great Mother</a> (2001-04-04)</li>"
+      ],
+      "sha256": "7b9951e464954094addfd8325c46fd238bcf5e0bbae36697b2cd45f9fc32d709",
+      "blocks": 8,
+      "links": [],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010403h,0",
+        "article.asp?x=fr/fx20010403h,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20010403g",
+    "fr/fx20010403g",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403g",
+    "elminster-speaks-part-7-the-house-of-the-helm",
+    "Elminster Speaks (Part #7) - The House of the Helm",
+    "Elminster Speaks (Part #7) - The House of the Helm",
+    "Part 7: The House of the Helm",
+    "Elminster Speaks (Part #7)",
+    "The Voonlarren shrine to Tempus is an open pavilion standing on the we",
+    "Visitors can readily identify the gates of the Bounty Gardens by their",
+    "Эльминстер говорит. Часть 7. Дом Шлема"
+  ],
+  "hits": [],
+  "snapshot": "a1462e61697a7939426efbf53dcb38c620ec58ce0058950d5387d2dc0234be01",
+  "draft": "571f8d4e87c3f5e2a14ef175779e6d5faf92a12c75ce672b5d6f52ebcaa4518b",
+  "elements": {
+    "p": 13,
+    "b": 4,
+    "font": 16,
+    "br": 1,
+    "img": 2,
+    "i": 2
+  },
+  "articleBlocks": 11
+}

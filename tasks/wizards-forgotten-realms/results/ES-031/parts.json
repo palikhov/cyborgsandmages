@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-31-Wizard Then to Now.html",
+      "title": "Elminster Speaks (Part #31) - The Wizard Then to Now",
+      "printId": "fr/fx20011226es",
+      "encoding": "utf-8",
+      "sha256": "9b1958b037ad16a7fe7f866c758eba1f49e5cf1e3a2dd653baf58bd70a110016",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #31)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011226es",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011226es,0",
+      "subtitle": "The Wizard Then to Now",
+      "date": "2001-12-26",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having outlet",
+      "last": "at reason, Harauna treats anyone she finds skulking around the inn late at night very frostily.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es\">Part 31: The Wizard Then to Now</a> (2001-12-26)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es\">Elminster Speaks (Part 31: The Wizard Then to Now)</a> (2001-12-26)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "85"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-030",
+      "date": "2001-12-12",
+      "x": "fr/fx20011212es",
+      "printId": "fr/fx20011212es",
+      "printed": [
+        "article.asp?x=fr/fx20011212es,0",
+        "article.asp?x=fr/fx20011212es,0"
+      ],
+      "html": "Elminster Speaks (Part #30) - Endgame at the Wizard",
+      "headline": "Elminster Speaks (Part #30)",
+      "subtitle": "Endgame at the Wizard",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011212es\">Part 30: Endgame at the Wizard</a> (2001-12-12)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011212es\">Elminster Speaks (Part 30: Endgame at the Wizard)</a> (2001-12-12)</li>"
+      ],
+      "sha256": "38a28427251c8fc4bf82d724fc7aff93d35cdba9af72b8f3b7a0eac2ea6346ee",
+      "blocks": 11,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20011128es",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20011128es",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011212es,0",
+        "article.asp?x=fr/fx20011212es,0"
+      ]
+    },
+    {
+      "id": "ES-031",
+      "date": "2001-12-26",
+      "x": "fr/fx20011226es",
+      "printId": "fr/fx20011226es",
+      "printed": [
+        "article.asp?x=fr/fx20011226es,0",
+        "article.asp?x=fr/fx20011226es,0"
+      ],
+      "html": "Elminster Speaks (Part #31) - The Wizard Then to Now",
+      "headline": "Elminster Speaks (Part #31)",
+      "subtitle": "The Wizard Then to Now",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es\">Part 31: The Wizard Then to Now</a> (2001-12-26)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es\">Elminster Speaks (Part 31: The Wizard Then to Now)</a> (2001-12-26)</li>"
+      ],
+      "sha256": "9b1958b037ad16a7fe7f866c758eba1f49e5cf1e3a2dd653baf58bd70a110016",
+      "blocks": 12,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20011212es",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20011212es",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011226es,0",
+        "article.asp?x=fr/fx20011226es,0"
+      ]
+    },
+    {
+      "id": "ES-032",
+      "date": "2002-01-09",
+      "x": "fr/fx20020109es",
+      "printId": "fr/fx20020109es",
+      "printed": [
+        "article.asp?x=fr/fx20020109es,0",
+        "article.asp?x=fr/fx20020109es,0"
+      ],
+      "html": "Elminster Speaks (Part #32) - Perendra's Little Secret",
+      "headline": "Elminster Speaks (Part #32)",
+      "subtitle": "Perendra's Little Secret",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020109es\">Part 32: Perendra’s Little Secret</a> (2002-01-09)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020109es\">Elminster Speaks (Part 32: Perendra’s Little Secret)</a> (2002-01-09)</li>"
+      ],
+      "sha256": "a8aa2c323b7a1456b2f15f0269f63655329930db729d5fab0d3bcd42e1187584",
+      "blocks": 13,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20011226es",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20011226es",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20020109es,0",
+        "article.asp?x=fr/fx20020109es,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20011226es",
+    "fr/fx20011226es",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011226es",
+    "elminster-speaks-part-31-the-wizard-then-to-now",
+    "Elminster Speaks (Part #31) - The Wizard Then to Now",
+    "Elminster Speaks (Part #31) - The Wizard Then to Now",
+    "Part 31: The Wizard Then to Now",
+    "Elminster Speaks (Part #31)",
+    "The Whistling Wizard, Continued (Fair/Cheap)",
+    "Despite Harper vigilance and such precautions, local rumor insists var",
+    "Эльминстер говорит. Часть 31. «Волшебник» тогда и теперь"
+  ],
+  "hits": [],
+  "snapshot": "dd2ef879a731eb4a2fca96b27fab03b0787ccea152ea565c94d591c5cdf1898a",
+  "draft": "f829ddfcd7d188e3a74c0b8aa84e92e40602418e8d8db23c97070c088b5baadc",
+  "elements": {
+    "p": 16,
+    "b": 9,
+    "font": 17,
+    "br": 3,
+    "img": 4,
+    "i": 5
+  },
+  "articleBlocks": 11
+}

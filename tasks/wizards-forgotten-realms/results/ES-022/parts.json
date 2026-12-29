@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-22-Night Ale at Meet.html",
+      "title": "Elminster Speaks (Part #22) - Night Ale at the Meet",
+      "printId": "fr/fx20010829b",
+      "encoding": "utf-8",
+      "sha256": "6751f598524286e5e5fa4602d9f207a4d9303fa1f6e603d9da3cb998b5dded3b",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #22)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010829b",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010829b,0",
+      "subtitle": "Night Ale at the Meet",
+      "date": "2001-08-29",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having outlet",
+      "last": "and served on a bed of mushrooms and field apples, with a side of sweet, moist, dark applecake.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b\">Part 22: Night Ale at the Meet</a> (2001-08-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b\">Elminster Speaks (Part 22)</a> (2001-08-29)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "85"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-021",
+      "date": "2001-08-15",
+      "x": "fr/fx20010815b",
+      "printId": "fr/fx20010815b",
+      "printed": [
+        "article.asp?x=fr/fx20010815b,0",
+        "article.asp?x=fr/fx20010815b,0"
+      ],
+      "html": "Elminster Speaks (Part #21) - Where Zhents Feel At Home",
+      "headline": "Elminster Speaks (Part #21)",
+      "subtitle": "Where Zhents Feel At Home",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b\">Part 21: Where Zhents Feel At Home</a> (2001-08-15)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b\">Elminster Speaks (Part 21)</a> (2001-08-15)</li>"
+      ],
+      "sha256": "be4182f9701b94a23623be21c5950525b8b3828bc03e9ea6d91b364fec6a5194",
+      "blocks": 11,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010801c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010801c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010815b,0",
+        "article.asp?x=fr/fx20010815b,0"
+      ]
+    },
+    {
+      "id": "ES-022",
+      "date": "2001-08-29",
+      "x": "fr/fx20010829b",
+      "printId": "fr/fx20010829b",
+      "printed": [
+        "article.asp?x=fr/fx20010829b,0",
+        "article.asp?x=fr/fx20010829b,0"
+      ],
+      "html": "Elminster Speaks (Part #22) - Night Ale at the Meet",
+      "headline": "Elminster Speaks (Part #22)",
+      "subtitle": "Night Ale at the Meet",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b\">Part 22: Night Ale at the Meet</a> (2001-08-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b\">Elminster Speaks (Part 22)</a> (2001-08-29)</li>"
+      ],
+      "sha256": "6751f598524286e5e5fa4602d9f207a4d9303fa1f6e603d9da3cb998b5dded3b",
+      "blocks": 13,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010815b",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010815b",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010829b,0",
+        "article.asp?x=fr/fx20010829b,0"
+      ]
+    },
+    {
+      "id": "ES-023",
+      "date": "2001-09-05",
+      "x": "fr/fx20010905c",
+      "printId": "fr/fx20010905c",
+      "printed": [
+        "article.asp?x=fr/fx20010905c,0",
+        "article.asp?x=fr/fx20010905c,0"
+      ],
+      "html": "Elminster Speaks (Part #23) - Cheap and Cheerful at the Three Elves",
+      "headline": "Elminster Speaks (Part #23)",
+      "subtitle": "Cheap and Cheerful at the Three Elves",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905c\">Part 23: Cheap and Cheerful at the Three Elves</a> (2001-09-05)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010905c\">Elminster Speaks (Part 23)</a> (2001-09-05)</li>"
+      ],
+      "sha256": "fdab8954f7c8c93237f7e9f8a463cdf9a6383f27bc8a961347b345f052b6d8f2",
+      "blocks": 12,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010829b",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010829b",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010905c,0",
+        "article.asp?x=fr/fx20010905c,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20010829b",
+    "fr/fx20010829b",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b",
+    "elminster-speaks-part-22-night-ale-at-the-meet",
+    "Elminster Speaks (Part #22) - Night Ale at the Meet",
+    "Elminster Speaks (Part #22) - Night Ale at the Meet",
+    "Part 22: Night Ale at the Meet",
+    "Elminster Speaks (Part #22)",
+    "The Swords Meet, Continued (Excellent/Expensive)",
+    "The Meet serves heavy, gut-filling fare, and does it well. Hot buttere",
+    "Эльминстер говорит. Часть 22. Ночной эль во «Встрече»"
+  ],
+  "hits": [],
+  "snapshot": "128184355cd1ba217554caf1bfe6f284687d70becfa19a7f22235b6f907eabc0",
+  "draft": "1b76a73bee78e34d3dc52f333860e50a579ee3ba023d08506eb94fb228261622",
+  "elements": {
+    "p": 16,
+    "b": 8,
+    "font": 19,
+    "br": 3,
+    "img": 4,
+    "i": 4
+  },
+  "articleBlocks": 12
+}

@@ -1,0 +1,1033 @@
+{
+  "id": "RP-023",
+  "slug": "realms-personalities-nadul-daroni",
+  "hashes": {
+    "draft": "d4eec23274a8632e6c1b9850464d75c5cddb064be275a03526df33cbeeabdcd6",
+    "snapshot": "86b47491d7c3cfa0241d71bcea8e8efe2b0e0c3d8fcf8677fd5d4668abca61b2",
+    "glossary": "2802c10cff8f6c833746f699f61a6ba8a705a449bb2e75add7feed37da801eca"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [
+    {
+      "severity": "warning",
+      "line": 3,
+      "excerpt": "ПЕРЕВОД - Гном-изобретатель Надул ДаРони уговорил Аврору поместить несколько его творений в каталог. Н…",
+      "message": "Сверьте «изобретатель». Для класса Artificer словарь задаёт «Искусник».",
+      "source": "…ere his natural curiosity and technical ability endeared him to one master artificer after another. Soon bored of the company, DaRoni took his adventurer's ear…"
+    },
+    {
+      "severity": "warning",
+      "line": 3,
+      "excerpt": "…астерской отшельника выросла целая деревня. Томас М. Коста рассказывает об изобретателе и его фамильяре и объясняет, как устроен кожаный доспех гномьего мастера с…",
+      "message": "Сверьте «изобретателе». Для класса Artificer словарь задаёт «Искусник».",
+      "source": "…ere his natural curiosity and technical ability endeared him to one master artificer after another. Soon bored of the company, DaRoni took his adventurer's ear…"
+    },
+    {
+      "severity": "warning",
+      "line": 29,
+      "excerpt": "…ерской ДаРони выросла целая деревушка, где все поклонялись Небелуну, а сам изобретатель волей-неволей оказался старостой. Недавняя война Кормира с ордами гоблинов…",
+      "message": "Сверьте «изобретатель». Для класса Artificer словарь задаёт «Искусник».",
+      "source": "…ere his natural curiosity and technical ability endeared him to one master artificer after another. Soon bored of the company, DaRoni took his adventurer's ear…"
+    },
+    {
+      "severity": "warning",
+      "line": 31,
+      "excerpt": "…иллюзионист 1-го уровня (illusionist 1), гном-искусник 10-го уровня (gnome artificer 10). ПО 15. Гуманоид (humanoid) Маленького размера (Small).\nКости хитов (H…",
+      "message": "Проверьте английское «artificer». Название класса в переводе — «Искусник».",
+      "source": "…ere his natural curiosity and technical ability endeared him to one master artificer after another. Soon bored of the company, DaRoni took his adventurer's ear…"
+    },
+    {
+      "severity": "warning",
+      "line": 39,
+      "excerpt": "…аниям (spell-like abilities).\nОсобые качества (SQ) — устройство искусника (artificer item), преимущества фамильяра (familiar benefits), уклончивость (evasion),…",
+      "message": "Проверьте английское «artificer». Название класса в переводе — «Искусник».",
+      "source": "…ere his natural curiosity and technical ability endeared him to one master artificer after another. Soon bored of the company, DaRoni took his adventurer's ear…"
+    },
+    {
+      "severity": "error",
+      "line": 64,
+      "excerpt": "…е заклинания волшебника (Wizard Spells Prepared, 4/4). КС спасброска (save DC) равен 15 + уровень заклинания (spell level), а для иллюзий — 16 + уровень…",
+      "message": "Проверьте «DC». Словарное сокращение для Difficulty Class — КС.",
+      "source": "…><b>Spell-Like Abilities:</b> 1/day -- <i>dancing lights, ghost sound</i> (DC 10), <i>prestidigitation</i> (DC 10), <i>speak with animals</i> (burrowing ma…"
+    },
+    {
+      "severity": "warning",
+      "line": 76,
+      "excerpt": "Известные силы устройств гнома-искусника (Gnome Artificer Device Powers Known).\n0 (КС 10) — брызги кислоты, обнаружение яда, электри…",
+      "message": "Проверьте английское «Artificer». Название класса в переводе — «Искусник».",
+      "source": "…ere his natural curiosity and technical ability endeared him to one master artificer after another. Soon bored of the company, DaRoni took his adventurer's ear…"
+    }
+  ],
+  "overlaps": [
+    {
+      "name": "Realms Personalities: Nadul DaRoni",
+      "proposed": "Личности Королевств. Надул ДаРони",
+      "current": [
+        "Личности Королевств. Надул ДаРони"
+      ]
+    },
+    {
+      "name": "Realms Personality: Nadul DaRoni",
+      "proposed": "Личности Королевств. Надул ДаРони",
+      "current": [
+        "Личности Королевств. Надул ДаРони"
+      ]
+    },
+    {
+      "name": "Nadul DaRoni",
+      "proposed": "Надул ДаРони",
+      "current": [
+        "Надул ДаРони"
+      ]
+    },
+    {
+      "name": "Nadul",
+      "proposed": "Надул",
+      "current": [
+        "Надул"
+      ]
+    },
+    {
+      "name": "DaRoni",
+      "proposed": "ДаРони",
+      "current": [
+        "ДаРони"
+      ]
+    },
+    {
+      "name": "Thomas M. Costa",
+      "proposed": "Томас М. Коста",
+      "current": [
+        "Томас М. Коста"
+      ]
+    },
+    {
+      "name": "Hills Edge",
+      "proposed": "Хиллс-Эдж",
+      "current": [
+        "Хиллс-Эдж"
+      ]
+    },
+    {
+      "name": "Nebelun",
+      "proposed": "Небелун",
+      "current": [
+        "Небелун"
+      ]
+    },
+    {
+      "name": "master artificer",
+      "proposed": "мастер-искусник",
+      "current": [
+        "мастер-искусник"
+      ]
+    },
+    {
+      "name": "High Horn",
+      "proposed": "Высокий Рог",
+      "current": [
+        "Высокий Рог"
+      ]
+    },
+    {
+      "name": "Aurora's Whole Realms Catalogue",
+      "proposed": "Каталог Авроры для всех Королевств",
+      "current": [
+        "Каталог Авроры для всех Королевств"
+      ]
+    },
+    {
+      "name": "Aurora",
+      "proposed": "Аврора",
+      "current": [
+        "Аврора"
+      ]
+    },
+    {
+      "name": "Nalavara",
+      "proposed": "Налавара",
+      "current": [
+        "Налавара"
+      ]
+    },
+    {
+      "name": "worshipers of Gond",
+      "proposed": "почитатели Гонда",
+      "current": [
+        "почитатели Гонда"
+      ]
+    },
+    {
+      "name": "Steel Regent of Cormyr",
+      "proposed": "Стальная Регентша Кормира",
+      "current": [
+        "Стальная Регентша Кормира"
+      ]
+    },
+    {
+      "name": "Princess Alusair Obarskyr",
+      "proposed": "принцесса Алусейр Обарскир",
+      "current": [
+        "принцесса Алусейр Обарскир"
+      ]
+    },
+    {
+      "name": "Alusair Obarskyr",
+      "proposed": "Алусейр Обарскир",
+      "current": [
+        "Алусейр Обарскир"
+      ]
+    },
+    {
+      "name": "gnome artificer",
+      "proposed": "гном-искусник",
+      "current": [
+        "гном-искусник"
+      ]
+    },
+    {
+      "name": "10d6+20",
+      "proposed": "10к6+20",
+      "current": [
+        "10к6+20"
+      ]
+    },
+    {
+      "name": "+1 alchemical silver rapier",
+      "proposed": "рапира из алхимического серебра +1",
+      "current": [
+        "рапира из алхимического серебра +1"
+      ]
+    },
+    {
+      "name": "alchemical silver",
+      "proposed": "алхимическое серебро",
+      "current": [
+        "алхимическое серебро"
+      ]
+    },
+    {
+      "name": "masterwork cold iron short sword",
+      "proposed": "короткий меч мастерской работы из холодного железа",
+      "current": [
+        "короткий меч мастерской работы из холодного железа"
+      ]
+    },
+    {
+      "name": "nonlethal",
+      "proposed": "несмертельный урон",
+      "current": [
+        "несмертельный урон"
+      ]
+    },
+    {
+      "name": "1d8-1",
+      "proposed": "1к8−1",
+      "current": [
+        "1к8−1"
+      ]
+    },
+    {
+      "name": "masterwork pistol with alchemical silver bullets",
+      "proposed": "пистолет мастерской работы с пулями из алхимического серебра",
+      "current": [
+        "пистолет мастерской работы с пулями из алхимического серебра"
+      ]
+    },
+    {
+      "name": "masterwork pistol",
+      "proposed": "пистолет мастерской работы",
+      "current": [
+        "пистолет мастерской работы"
+      ]
+    },
+    {
+      "name": "alchemical silver bullets",
+      "proposed": "пули из алхимического серебра",
+      "current": [
+        "пули из алхимического серебра"
+      ]
+    },
+    {
+      "name": "bullets",
+      "proposed": "пули",
+      "current": [
+        "пули"
+      ]
+    },
+    {
+      "name": "1d10-1",
+      "proposed": "1к10−1",
+      "current": [
+        "1к10−1"
+      ]
+    },
+    {
+      "name": "masterwork musket with alchemical silver bullets",
+      "proposed": "мушкет мастерской работы с пулями из алхимического серебра",
+      "current": [
+        "мушкет мастерской работы с пулями из алхимического серебра"
+      ]
+    },
+    {
+      "name": "masterwork musket",
+      "proposed": "мушкет мастерской работы",
+      "current": [
+        "мушкет мастерской работы"
+      ]
+    },
+    {
+      "name": "musket",
+      "proposed": "мушкет",
+      "current": [
+        "мушкет"
+      ]
+    },
+    {
+      "name": "artificer item",
+      "proposed": "устройство искусника",
+      "current": [
+        "устройство искусника"
+      ]
+    },
+    {
+      "name": "Craft (armorsmithing)",
+      "proposed": "Ремесло (изготовление доспехов)",
+      "current": [
+        "Ремесло (изготовление доспехов)"
+      ]
+    },
+    {
+      "name": "Craft (blacksmithing)",
+      "proposed": "Ремесло (кузнечное дело)",
+      "current": [
+        "Ремесло (кузнечное дело)"
+      ]
+    },
+    {
+      "name": "Craft (carpentry)",
+      "proposed": "Ремесло (плотницкое дело)",
+      "current": [
+        "Ремесло (плотницкое дело)"
+      ]
+    },
+    {
+      "name": "Craft (glassblowing)",
+      "proposed": "Ремесло (стеклодувное дело)",
+      "current": [
+        "Ремесло (стеклодувное дело)"
+      ]
+    },
+    {
+      "name": "Craft (musical instruments)",
+      "proposed": "Ремесло (изготовление музыкальных инструментов)",
+      "current": [
+        "Ремесло (изготовление музыкальных инструментов)"
+      ]
+    },
+    {
+      "name": "Perform (string instruments)",
+      "proposed": "Выступление (струнные инструменты)",
+      "current": [
+        "Выступление (струнные инструменты)"
+      ]
+    },
+    {
+      "name": "Profession (apothecary)",
+      "proposed": "Профессия (аптекарь)",
+      "current": [
+        "Профессия (аптекарь)"
+      ]
+    },
+    {
+      "name": "Profession (engineer)",
+      "proposed": "Профессия (инженер)",
+      "current": [
+        "Профессия (инженер)"
+      ]
+    },
+    {
+      "name": "Profession (siege engineer)",
+      "proposed": "Профессия (осадный инженер)",
+      "current": [
+        "Профессия (осадный инженер)"
+      ]
+    },
+    {
+      "name": "Artist",
+      "proposed": "Артист",
+      "current": [
+        "Артист"
+      ]
+    },
+    {
+      "name": "Deft Hands",
+      "proposed": "Ловкие руки",
+      "current": [
+        "Ловкие руки"
+      ]
+    },
+    {
+      "name": "Exotic Weapon Proficiency (firearms)",
+      "proposed": "Владение экзотическим оружием (огнестрельное оружие)",
+      "current": [
+        "Владение экзотическим оружием (огнестрельное оружие)"
+      ]
+    },
+    {
+      "name": "Skill Focus (Craft [blacksmithing])",
+      "proposed": "Фокус на навыке (Ремесло [кузнечное дело])",
+      "current": [
+        "Фокус на навыке (Ремесло [кузнечное дело])"
+      ]
+    },
+    {
+      "name": "Skill Focus (Disable Device)",
+      "proposed": "Фокус на навыке (Обезвреживание устройств)",
+      "current": [
+        "Фокус на навыке (Обезвреживание устройств)"
+      ]
+    },
+    {
+      "name": "Artificer Items",
+      "proposed": "Устройства искусника",
+      "current": [
+        "Устройства искусника"
+      ]
+    },
+    {
+      "name": "shadow effects",
+      "proposed": "теневые эффекты",
+      "current": [
+        "теневые эффекты"
+      ]
+    },
+    {
+      "name": "base price",
+      "proposed": "базовая цена",
+      "current": [
+        "базовая цена"
+      ]
+    },
+    {
+      "name": "device",
+      "proposed": "устройство",
+      "current": [
+        "гербовая фигура",
+        "устройство"
+      ]
+    },
+    {
+      "name": "Contraption",
+      "proposed": "Агрегат",
+      "current": [
+        "Агрегат"
+      ]
+    },
+    {
+      "name": "mouse",
+      "proposed": "мышь",
+      "current": [
+        "мышь"
+      ]
+    },
+    {
+      "name": "gnome hooked hammer",
+      "proposed": "гномий клевец",
+      "current": [
+        "гномий клевец"
+      ]
+    },
+    {
+      "name": "martial weapon",
+      "proposed": "воинское оружие",
+      "current": [
+        "воинское оружие"
+      ]
+    },
+    {
+      "name": "launch bolt",
+      "proposed": "запуск болта",
+      "current": [
+        "запуск болта"
+      ]
+    },
+    {
+      "name": "net of shadows",
+      "proposed": "сеть теней",
+      "current": [
+        "сеть теней"
+      ]
+    },
+    {
+      "name": "illusion school",
+      "proposed": "школа иллюзий",
+      "current": [
+        "школа иллюзий"
+      ]
+    },
+    {
+      "name": "Gnome Artificer Device Powers Known",
+      "proposed": "Известные силы устройств гнома-искусника",
+      "current": [
+        "Известные силы устройств гнома-искусника"
+      ]
+    },
+    {
+      "name": "device powers",
+      "proposed": "силы устройств",
+      "current": [
+        "силы устройств"
+      ]
+    },
+    {
+      "name": "flame dagger",
+      "proposed": "огненный кинжал",
+      "current": [
+        "огненный кинжал"
+      ]
+    },
+    {
+      "name": "speed swim",
+      "proposed": "быстрое плавание",
+      "current": [
+        "быстрое плавание"
+      ]
+    },
+    {
+      "name": "rusting grasp",
+      "proposed": "ржавая хватка",
+      "current": [
+        "ржавая хватка"
+      ]
+    },
+    {
+      "name": "Armor, Arms, & Magic",
+      "proposed": "Доспехи, оружие и магические предметы",
+      "current": [
+        "Доспехи, оружие и магические предметы"
+      ]
+    },
+    {
+      "name": "+1 Small gnome workman's leather of magical pouches",
+      "proposed": "кожаный доспех гномьего мастера с волшебными подсумками +1 Маленького размера",
+      "current": [
+        "кожаный доспех гномьего мастера с волшебными подсумками +1 Маленького размера"
+      ]
+    },
+    {
+      "name": "gnome workman's leather of magical pouches",
+      "proposed": "кожаный доспех гномьего мастера с волшебными подсумками",
+      "current": [
+        "кожаный доспех гномьего мастера с волшебными подсумками"
+      ]
+    },
+    {
+      "name": "+1 Small alchemical silver rapier",
+      "proposed": "рапира из алхимического серебра +1 Маленького размера",
+      "current": [
+        "рапира из алхимического серебра +1 Маленького размера"
+      ]
+    },
+    {
+      "name": "Small masterwork cold iron short sword",
+      "proposed": "короткий меч мастерской работы из холодного железа Маленького размера",
+      "current": [
+        "короткий меч мастерской работы из холодного железа Маленького размера"
+      ]
+    },
+    {
+      "name": "cold iron bullets",
+      "proposed": "пули из холодного железа",
+      "current": [
+        "пули из холодного железа"
+      ]
+    },
+    {
+      "name": "adamantine bullets",
+      "proposed": "адамантиновые пули",
+      "current": [
+        "адамантиновые пули"
+      ]
+    },
+    {
+      "name": "smokebombs",
+      "proposed": "дымовые бомбы",
+      "current": [
+        "дымовые бомбы"
+      ]
+    },
+    {
+      "name": "powder horns",
+      "proposed": "пороховые рога",
+      "current": [
+        "пороховые рога"
+      ]
+    },
+    {
+      "name": "scroll of minor image",
+      "proposed": "свиток малого образа",
+      "current": [
+        "свиток малого образа"
+      ]
+    },
+    {
+      "name": "water breathing apparatus",
+      "proposed": "аппарат дыхания под водой",
+      "current": [
+        "аппарат дыхания под водой"
+      ]
+    },
+    {
+      "name": "level",
+      "proposed": "уровень",
+      "current": [
+        "уровень",
+        "ярус"
+      ]
+    },
+    {
+      "name": "helmet and cloak slots",
+      "proposed": "ячейки шлема и плаща",
+      "current": [
+        "ячейки шлема и плаща"
+      ]
+    },
+    {
+      "name": "shout megaphone",
+      "proposed": "мегафон крика",
+      "current": [
+        "мегафон крика"
+      ]
+    },
+    {
+      "name": "see invisibility goggles",
+      "proposed": "очки видения невидимого",
+      "current": [
+        "очки видения невидимого"
+      ]
+    },
+    {
+      "name": "goggle slot",
+      "proposed": "ячейка очков",
+      "current": [
+        "ячейка очков"
+      ]
+    },
+    {
+      "name": "feather fall chute",
+      "proposed": "парашют падения пёрышком",
+      "current": [
+        "парашют падения пёрышком"
+      ]
+    },
+    {
+      "name": "amulet and cloak slots",
+      "proposed": "ячейки амулета и плаща",
+      "current": [
+        "ячейки амулета и плаща"
+      ]
+    },
+    {
+      "name": "quench backpack and nozzle",
+      "proposed": "рюкзак с соплом тушения",
+      "current": [
+        "рюкзак с соплом тушения"
+      ]
+    },
+    {
+      "name": "bull's strength bracers",
+      "proposed": "наручи бычьей силы",
+      "current": [
+        "наручи бычьей силы"
+      ]
+    },
+    {
+      "name": "bracers and belt slots",
+      "proposed": "ячейки наручей и пояса",
+      "current": [
+        "ячейки наручей и пояса"
+      ]
+    },
+    {
+      "name": "lightning bolt bracers",
+      "proposed": "наручи молнии",
+      "current": [
+        "наручи молнии"
+      ]
+    },
+    {
+      "name": "spider climb gloves",
+      "proposed": "перчатки паучьего лазания",
+      "current": [
+        "перчатки паучьего лазания"
+      ]
+    },
+    {
+      "name": "gloves slot",
+      "proposed": "ячейка перчаток",
+      "current": [
+        "ячейка перчаток"
+      ]
+    },
+    {
+      "name": "wall of ice gloves",
+      "proposed": "перчатки ледяной стены",
+      "current": [
+        "перчатки ледяной стены"
+      ]
+    },
+    {
+      "name": "light projector",
+      "proposed": "проектор света",
+      "current": [
+        "проектор света"
+      ]
+    },
+    {
+      "name": "ring slot",
+      "proposed": "ячейка кольца",
+      "current": [
+        "ячейка кольца"
+      ]
+    },
+    {
+      "name": "burning hands projector",
+      "proposed": "проектор огненных ладоней",
+      "current": [
+        "проектор огненных ладоней"
+      ]
+    },
+    {
+      "name": "launch item projector",
+      "proposed": "проектор запуска предмета",
+      "current": [
+        "проектор запуска предмета"
+      ]
+    },
+    {
+      "name": "obscuring mist projector",
+      "proposed": "проектор скрывающего тумана",
+      "current": [
+        "проектор скрывающего тумана"
+      ]
+    },
+    {
+      "name": "stinking cloud projector",
+      "proposed": "проектор зловонного облака",
+      "current": [
+        "проектор зловонного облака"
+      ]
+    },
+    {
+      "name": "jump boots",
+      "proposed": "сапоги прыжка",
+      "current": [
+        "сапоги прыжка"
+      ]
+    },
+    {
+      "name": "boots slot",
+      "proposed": "ячейка сапог",
+      "current": [
+        "ячейка сапог"
+      ]
+    },
+    {
+      "name": "equipment slot",
+      "proposed": "ячейка снаряжения",
+      "current": [
+        "ячейка снаряжения"
+      ]
+    },
+    {
+      "name": "Adventuring Gear and Class Tools of Note",
+      "proposed": "Снаряжение искателя приключений и классовые инструменты, заслуживающие упоминания",
+      "current": [
+        "Снаряжение искателя приключений и классовые инструменты, заслуживающие упоминания"
+      ]
+    },
+    {
+      "name": "amazing locks",
+      "proposed": "превосходные замки",
+      "current": [
+        "превосходные замки"
+      ]
+    },
+    {
+      "name": "masterwork manacles",
+      "proposed": "оковы мастерской работы",
+      "current": [
+        "оковы мастерской работы"
+      ]
+    },
+    {
+      "name": "marbles",
+      "proposed": "шарики",
+      "current": [
+        "шарики"
+      ]
+    },
+    {
+      "name": "small steel mirror",
+      "proposed": "маленькое стальное зеркало",
+      "current": [
+        "маленькое стальное зеркало"
+      ]
+    },
+    {
+      "name": "alchemist's lab",
+      "proposed": "лаборатория алхимика",
+      "current": [
+        "лаборатория алхимика"
+      ]
+    },
+    {
+      "name": "steel holy symbol",
+      "proposed": "стальной священный символ",
+      "current": [
+        "стальной священный символ"
+      ]
+    },
+    {
+      "name": "toothed cog",
+      "proposed": "зубчатое колесо",
+      "current": [
+        "зубчатое колесо"
+      ]
+    },
+    {
+      "name": "hourglass",
+      "proposed": "песочные часы",
+      "current": [
+        "песочные часы"
+      ]
+    },
+    {
+      "name": "magnifying glass",
+      "proposed": "увеличительное стекло",
+      "current": [
+        "увеличительное стекло"
+      ]
+    },
+    {
+      "name": "merchant's scale",
+      "proposed": "торговые весы",
+      "current": [
+        "торговые весы"
+      ]
+    },
+    {
+      "name": "masterwork lute",
+      "proposed": "лютня мастерской работы",
+      "current": [
+        "лютня мастерской работы"
+      ]
+    },
+    {
+      "name": "Alchemical and Extraordinary Natural Items",
+      "proposed": "Алхимические и необычные природные средства",
+      "current": [
+        "Алхимические и необычные природные средства"
+      ]
+    },
+    {
+      "name": "antitoxin",
+      "proposed": "противоядие",
+      "current": [
+        "противоядие"
+      ]
+    },
+    {
+      "name": "thunderstones",
+      "proposed": "камни-громовики",
+      "current": [
+        "камни-громовики"
+      ]
+    },
+    {
+      "name": "alchemical sleep gas",
+      "proposed": "алхимический усыпляющий газ",
+      "current": [
+        "алхимический усыпляющий газ"
+      ]
+    },
+    {
+      "name": "scentbreaker",
+      "proposed": "средство, отбивающее запах",
+      "current": [
+        "средство, отбивающее запах"
+      ]
+    },
+    {
+      "name": "shadowtop torches",
+      "proposed": "факелы из тенистого дерева",
+      "current": [
+        "факелы из тенистого дерева"
+      ]
+    },
+    {
+      "name": "sleepweed pods",
+      "proposed": "стручки сон-травы",
+      "current": [
+        "стручки сон-травы"
+      ]
+    },
+    {
+      "name": "sleepweed",
+      "proposed": "сон-трава",
+      "current": [
+        "сон-трава"
+      ]
+    },
+    {
+      "name": "Other",
+      "proposed": "Прочее",
+      "current": [
+        "Прочее"
+      ]
+    },
+    {
+      "name": "pearls",
+      "proposed": "жемчужины",
+      "current": [
+        "жемчужины"
+      ]
+    },
+    {
+      "name": "adventuring gear",
+      "proposed": "снаряжение для приключений",
+      "current": [
+        "снаряжение для приключений"
+      ]
+    },
+    {
+      "name": "alchemical lab",
+      "proposed": "алхимическая лаборатория",
+      "current": [
+        "алхимическая лаборатория"
+      ]
+    },
+    {
+      "name": "encumbrance penalties",
+      "proposed": "штрафы за нагрузку",
+      "current": [
+        "штрафы за нагрузку"
+      ]
+    },
+    {
+      "name": "encumbrance",
+      "proposed": "нагрузка",
+      "current": [
+        "нагрузка"
+      ]
+    },
+    {
+      "name": "15d8",
+      "proposed": "15к8",
+      "current": [
+        "15к8"
+      ]
+    },
+    {
+      "name": "Craftg (painting)",
+      "proposed": "Ремесло (живопись)",
+      "current": [
+        "Ремесло (живопись)"
+      ]
+    },
+    {
+      "name": "Gnome Workman's Leather",
+      "proposed": "кожаный доспех гномьего мастера",
+      "current": [
+        "кожаный доспех гномьего мастера"
+      ]
+    },
+    {
+      "name": "masterwork leather armor",
+      "proposed": "кожаный доспех мастерской работы",
+      "current": [
+        "кожаный доспех мастерской работы"
+      ]
+    },
+    {
+      "name": "spell component pouches",
+      "proposed": "сумки для компонентов заклинаний",
+      "current": [
+        "сумки для компонентов заклинаний"
+      ]
+    },
+    {
+      "name": "secret component pockets",
+      "proposed": "потайные карманы для компонентов",
+      "current": [
+        "потайные карманы для компонентов"
+      ]
+    },
+    {
+      "name": "stowage capacity",
+      "proposed": "вместимость",
+      "current": [
+        "вместимость"
+      ]
+    },
+    {
+      "name": "armor and a vest equipment slot",
+      "proposed": "ячейки доспеха и жилета",
+      "current": [
+        "ячейки доспеха и жилета"
+      ]
+    },
+    {
+      "name": "Cost",
+      "proposed": "цена",
+      "current": [
+        "затраты",
+        "цена"
+      ]
+    },
+    {
+      "name": "Maximum Dex Bonus",
+      "proposed": "максимальный бонус Ловкости",
+      "current": [
+        "максимальный бонус Ловкости"
+      ]
+    },
+    {
+      "name": "Armor Check Penalty",
+      "proposed": "штраф доспеха к проверкам",
+      "current": [
+        "штраф доспеха к проверкам"
+      ]
+    },
+    {
+      "name": "cubic foot",
+      "proposed": "кубический фут",
+      "current": [
+        "кубический фут"
+      ]
+    },
+    {
+      "name": "moderate conjuration",
+      "proposed": "умеренная аура вызова",
+      "current": [
+        "умеренная аура вызова"
+      ]
+    },
+    {
+      "name": "familiar pocket",
+      "proposed": "карман для фамильяра",
+      "current": [
+        "карман для фамильяра"
+      ]
+    },
+    {
+      "name": "U.S. House of Representatives",
+      "proposed": "Палата представителей США",
+      "current": [
+        "Палата представителей США"
+      ]
+    }
+  ]
+}

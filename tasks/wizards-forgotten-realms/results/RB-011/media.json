@@ -1,0 +1,38 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/ForgottenRealms/images/author_schend_1.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/d97047e8395f6567a56d28f1e76f79d3b90b488aca95611095dfad7f8e8eccad.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604094845id_/http://www.wizards.com/forgottenrealms/images/author_schend_1.jpg",
+      "sha256": "d97047e8395f6567a56d28f1e76f79d3b90b488aca95611095dfad7f8e8eccad",
+      "width": 87,
+      "height": 88,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/ForgottenRealms/images/author_schend_1.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\d97047e8395f6567a56d28f1e76f79d3b90b488aca95611095dfad7f8e8eccad.jpg",
+      "width": 87,
+      "height": 88,
+      "matches": [],
+      "format": "jpeg",
+      "sha256": "d97047e8395f6567a56d28f1e76f79d3b90b488aca95611095dfad7f8e8eccad"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/ForgottenRealms/images/author_schend_1.jpg",
+      "path": "public/images/realms-by-night-part-10-the-cache-dwellers-1.jpg",
+      "url": "/images/realms-by-night-part-10-the-cache-dwellers-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 88
+    }
+  ]
+}

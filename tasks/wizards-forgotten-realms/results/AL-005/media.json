@@ -1,0 +1,38 @@
+{
+  "original": [],
+  "linked": [
+    {
+      "url": "http://www.wizards.com/dnd/images/mapofweek/HauntedHouse.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161031223923id_/http://archive.wizards.com/dnd/images/mapofweek/HauntedHouse.jpg",
+      "sha256": "0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9",
+      "width": 625,
+      "height": 779,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/mapofweek/HauntedHouse.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9.jpg",
+      "width": 625,
+      "height": 779,
+      "matches": [],
+      "format": "jpeg",
+      "sha256": "0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/mapofweek/HauntedHouse.jpg",
+      "path": "public/images/adventure-locales-the-silent-manse-1.jpg",
+      "url": "/images/adventure-locales-the-silent-manse-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 625,
+      "height": 779
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "AL-007",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20041208a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/AL/AdventureLocals-Yew Tree.html",
+      "title": "Adventure Locales: The Yew Tree",
+      "printId": "dnd/al/20041208a",
+      "encoding": "utf-8",
+      "sha256": "cecd3018612a177cb286c6c712ec8bcdce7a3551391c6d9d5fa4b128fccfe0ab",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/fral_yewtree.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101202051id_/http://archive.wizards.com/dnd/images/fral_yewtree.jpg",
+      "sha256": "ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48",
+      "width": 200,
+      "height": 172,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

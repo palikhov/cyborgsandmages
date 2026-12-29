@@ -1,0 +1,287 @@
+{
+  "id": "ES-063",
+  "slug": "elminster-speaks-part-63-kholtar-part-14",
+  "hashes": {
+    "draft": "6eb43d0aa5e95e87534b3804e33e94b46a5784ccc9328afb438f44d2e7c63f17",
+    "snapshot": "4b548e844068cc19bd7f3eee7ef000d49bc5721bcfe7fb53b220575c51d8025a",
+    "glossary": "b297355fcf546dbdf838b824c0f55744c14afbe61b211f267a6e87a243f311e0"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks: A Brief History of Khôltar, Part 1",
+      "proposed": "Эльминстер говорит. Краткая история Кхолтара. Часть 1",
+      "current": [
+        "Эльминстер говорит. Краткая история Кхолтара. Часть 1"
+      ]
+    },
+    {
+      "name": "Elminster Speaks Khôltar, Part 14 (Part #63)",
+      "proposed": "Эльминстер говорит. Часть 63. Кхолтар. Часть 14",
+      "current": [
+        "Эльминстер говорит. Часть 63. Кхолтар. Часть 14"
+      ]
+    },
+    {
+      "name": "Part 63: Kholtar, Part 14",
+      "proposed": "Часть 63. Кхолтар. Часть 14",
+      "current": [
+        "Часть 63. Кхолтар. Часть 14"
+      ]
+    },
+    {
+      "name": "Elminster Speaks: A Brief History of Kholtar, Part 1",
+      "proposed": "Эльминстер говорит. Краткая история Кхолтара. Часть 1",
+      "current": [
+        "Эльминстер говорит. Краткая история Кхолтара. Часть 1"
+      ]
+    },
+    {
+      "name": "Part #63",
+      "proposed": "Часть 63",
+      "current": [
+        "Часть 63"
+      ]
+    },
+    {
+      "name": "Kholtar, Part 14",
+      "proposed": "Кхолтар. Часть 14",
+      "current": [
+        "Кхолтар. Часть 14"
+      ]
+    },
+    {
+      "name": "Part 14",
+      "proposed": "Часть 14",
+      "current": [
+        "Часть 14"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 14",
+      "proposed": "Кхолтар. Часть 14",
+      "current": [
+        "Кхолтар. Часть 14"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 14: A Brief History of Khôltar, Part 1",
+      "proposed": "Кхолтар. Часть 14. Краткая история Кхолтара. Часть 1",
+      "current": [
+        "Кхолтар. Часть 14. Краткая история Кхолтара. Часть 1"
+      ]
+    },
+    {
+      "name": "A Brief History of Khôltar, Part 1",
+      "proposed": "Краткая история Кхолтара. Часть 1",
+      "current": [
+        "Краткая история Кхолтара. Часть 1"
+      ]
+    },
+    {
+      "name": "A Brief History of Kholtar, Part 1",
+      "proposed": "Краткая история Кхолтара. Часть 1",
+      "current": [
+        "Краткая история Кхолтара. Часть 1"
+      ]
+    },
+    {
+      "name": "A Brief History of Khôltar",
+      "proposed": "Краткая история Кхолтара",
+      "current": [
+        "Краткая история Кхолтара"
+      ]
+    },
+    {
+      "name": "A Brief History of Kholtar",
+      "proposed": "Краткая история Кхолтара",
+      "current": [
+        "Краткая история Кхолтара"
+      ]
+    },
+    {
+      "name": "camp-moot",
+      "proposed": "стоянка для встреч",
+      "current": [
+        "стоянка для встреч"
+      ]
+    },
+    {
+      "name": "Great Coast",
+      "proposed": "Великое побережье",
+      "current": [
+        "Великое побережье"
+      ]
+    },
+    {
+      "name": "rubble wall",
+      "proposed": "стена из бутового камня",
+      "current": [
+        "стена из бутового камня"
+      ]
+    },
+    {
+      "name": "rampart",
+      "proposed": "вал",
+      "current": [
+        "вал"
+      ]
+    },
+    {
+      "name": "guard-towers",
+      "proposed": "сторожевые башни",
+      "current": [
+        "сторожевые башни"
+      ]
+    },
+    {
+      "name": "Amberu Khôltar",
+      "proposed": "Амберу Кхолтар",
+      "current": [
+        "Амберу Кхолтар"
+      ]
+    },
+    {
+      "name": "Amberu",
+      "proposed": "Амберу",
+      "current": [
+        "Амберу"
+      ]
+    },
+    {
+      "name": "Khôltar",
+      "proposed": "Кхолтар",
+      "current": [
+        "Кхолтар"
+      ]
+    },
+    {
+      "name": "Rift dwarf",
+      "proposed": "дварф Разлома",
+      "current": [
+        "дварф Разлома"
+      ]
+    },
+    {
+      "name": "mercenary bands",
+      "proposed": "отряды наёмников",
+      "current": [
+        "отряды наёмников"
+      ]
+    },
+    {
+      "name": "Durthkhôltar",
+      "proposed": "Дурткхолтар",
+      "current": [
+        "Дурткхолтар"
+      ]
+    },
+    {
+      "name": "Fort Khôltar",
+      "proposed": "форт Кхолтар",
+      "current": [
+        "форт Кхолтар"
+      ]
+    },
+    {
+      "name": "axemasters",
+      "proposed": "«мастера топора»",
+      "current": [
+        "«мастера топора»"
+      ]
+    },
+    {
+      "name": "Lord Blackbeard",
+      "proposed": "лорд Чернобородый",
+      "current": [
+        "лорд Чернобородый"
+      ]
+    },
+    {
+      "name": "Blackbeard",
+      "proposed": "Чернобородый",
+      "current": [
+        "Чернобородый"
+      ]
+    },
+    {
+      "name": "the Blackbeard",
+      "proposed": "Чернобородый",
+      "current": [
+        "Чернобородый"
+      ]
+    },
+    {
+      "name": "Dunsel",
+      "proposed": "Дансэл",
+      "current": [
+        "Дансэл"
+      ]
+    },
+    {
+      "name": "Dunsel's Dream",
+      "proposed": "«Мечта Дансэла»",
+      "current": [
+        "«Мечта Дансэла»"
+      ]
+    },
+    {
+      "name": "Shieldlord of his city",
+      "proposed": "Лорд Щита своего города",
+      "current": [
+        "Лорд Щита своего города"
+      ]
+    },
+    {
+      "name": "Ulbrask Hael",
+      "proposed": "Улбраск Хаэл",
+      "current": [
+        "Улбраск Хаэл"
+      ]
+    },
+    {
+      "name": "Ulbrask",
+      "proposed": "Улбраск",
+      "current": [
+        "Улбраск"
+      ]
+    },
+    {
+      "name": "heavy wagon",
+      "proposed": "тяжёлая повозка",
+      "current": [
+        "тяжёлая повозка"
+      ]
+    },
+    {
+      "name": "Handrorn",
+      "proposed": "Хандрорн",
+      "current": [
+        "Хандрорн"
+      ]
+    },
+    {
+      "name": "the Iron Blade",
+      "proposed": "Железный Клинок",
+      "current": [
+        "Железный Клинок"
+      ]
+    },
+    {
+      "name": "Handrorn, the Iron Blade",
+      "proposed": "Хандрорн Железный Клинок",
+      "current": [
+        "Хандрорн Железный Клинок"
+      ]
+    },
+    {
+      "name": "Lhaeo",
+      "proposed": "Лхаэо",
+      "current": [
+        "Лхаэо"
+      ]
+    }
+  ]
+}

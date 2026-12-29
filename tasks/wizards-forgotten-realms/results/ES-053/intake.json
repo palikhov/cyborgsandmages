@@ -1,0 +1,337 @@
+{
+  "id": "ES-053",
+  "slug": "elminster-speaks-part-53-kholtar-part-4",
+  "hashes": {
+    "draft": "6d24e7459c836bc8a0df3553163e82a365e8ab9deb726cbbde2592c8297a0831",
+    "snapshot": "121c0a3f1672293370bf99e3332fa0d3ef76355fc631331afdfea38f11793df0",
+    "glossary": "569cf8389c76973bb54edc9703bcfede9864d44960dc1ee8c976075cab689104"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #53) - Kholtar, Part 4",
+      "proposed": "Эльминстер говорит. Часть 53. Кхолтар. Часть 4",
+      "current": [
+        "Эльминстер говорит. Часть 53. Кхолтар. Часть 4"
+      ]
+    },
+    {
+      "name": "Elminster Speaks Khôltar, Part 4 (Part #53)",
+      "proposed": "Эльминстер говорит. Часть 53. Кхолтар. Часть 4",
+      "current": [
+        "Эльминстер говорит. Часть 53. Кхолтар. Часть 4"
+      ]
+    },
+    {
+      "name": "Part 53: Kholtar, Part 4",
+      "proposed": "Часть 53. Кхолтар. Часть 4",
+      "current": [
+        "Часть 53. Кхолтар. Часть 4"
+      ]
+    },
+    {
+      "name": "Elminster Speaks: Kholtar, Part 4",
+      "proposed": "Эльминстер говорит. Кхолтар. Часть 4",
+      "current": [
+        "Эльминстер говорит. Кхолтар. Часть 4"
+      ]
+    },
+    {
+      "name": "Part #53",
+      "proposed": "Часть 53",
+      "current": [
+        "Часть 53"
+      ]
+    },
+    {
+      "name": "Kholtar, Part 4",
+      "proposed": "Кхолтар. Часть 4",
+      "current": [
+        "Кхолтар. Часть 4"
+      ]
+    },
+    {
+      "name": "Part 4",
+      "proposed": "Часть 4",
+      "current": [
+        "Часть 4"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 4",
+      "proposed": "Кхолтар. Часть 4",
+      "current": [
+        "Кхолтар. Часть 4"
+      ]
+    },
+    {
+      "name": "Kholtar",
+      "proposed": "Кхолтар",
+      "current": [
+        "Кхолтар"
+      ]
+    },
+    {
+      "name": "Our Tour Begins",
+      "proposed": "Начало прогулки",
+      "current": [
+        "Начало прогулки"
+      ]
+    },
+    {
+      "name": "the Iron City",
+      "proposed": "Железный город",
+      "current": [
+        "Железный город"
+      ]
+    },
+    {
+      "name": "vending wagons",
+      "proposed": "торговые повозки",
+      "current": [
+        "торговые повозки"
+      ]
+    },
+    {
+      "name": "garthraun",
+      "proposed": "гартраун",
+      "current": [
+        "гартраун"
+      ]
+    },
+    {
+      "name": "Farrgaunlar",
+      "proposed": "Фарргаунлар",
+      "current": [
+        "Фарргаунлар"
+      ]
+    },
+    {
+      "name": "Traders' Way",
+      "proposed": "Путь Торговцев",
+      "current": [
+        "Путь Торговцев"
+      ]
+    },
+    {
+      "name": "North Way",
+      "proposed": "Северный Путь",
+      "current": [
+        "Северный Путь"
+      ]
+    },
+    {
+      "name": "Handrornlar",
+      "proposed": "Хандрорнлар",
+      "current": [
+        "Хандрорнлар"
+      ]
+    },
+    {
+      "name": "warleader",
+      "proposed": "военачальник",
+      "current": [
+        "предводительница",
+        "военачальник"
+      ]
+    },
+    {
+      "name": "Shaaryan",
+      "proposed": "шаарский",
+      "current": [
+        "шаарский"
+      ]
+    },
+    {
+      "name": "Dunsel Trail",
+      "proposed": "тропа Дансэл",
+      "current": [
+        "тропа Дансэл"
+      ]
+    },
+    {
+      "name": "Dunsel",
+      "proposed": "Дансэл",
+      "current": [
+        "Дансэл"
+      ]
+    },
+    {
+      "name": "Golden Road",
+      "proposed": "Золотая дорога",
+      "current": [
+        "Золотая дорога"
+      ]
+    },
+    {
+      "name": "Shaarmid",
+      "proposed": "Шаармид",
+      "current": [
+        "Шаармид"
+      ]
+    },
+    {
+      "name": "Dubrinlar",
+      "proposed": "Дубринлар",
+      "current": [
+        "Дубринлар"
+      ]
+    },
+    {
+      "name": "Shieldlord",
+      "proposed": "Лорд Щита",
+      "current": [
+        "Лорд Щита"
+      ]
+    },
+    {
+      "name": "governor",
+      "proposed": "наместник",
+      "current": [
+        "наместник"
+      ]
+    },
+    {
+      "name": "caravan whelming grounds",
+      "proposed": "место сбора караванов",
+      "current": [
+        "место сбора караванов"
+      ]
+    },
+    {
+      "name": "ring road",
+      "proposed": "окружная дорога",
+      "current": [
+        "кольцевая дорога",
+        "окружная дорога"
+      ]
+    },
+    {
+      "name": "Khôltans",
+      "proposed": "кхолтарцы",
+      "current": [
+        "кхолтарцы"
+      ]
+    },
+    {
+      "name": "caravan drovers",
+      "proposed": "караванные возницы",
+      "current": [
+        "караванные возницы"
+      ]
+    },
+    {
+      "name": "Hael Way",
+      "proposed": "Путь Хаэла",
+      "current": [
+        "Путь Хаэла"
+      ]
+    },
+    {
+      "name": "Hael",
+      "proposed": "Хаэл",
+      "current": [
+        "Хаэл"
+      ]
+    },
+    {
+      "name": "Kholtan",
+      "proposed": "кхолтарец",
+      "current": [
+        "кхолтарец"
+      ]
+    },
+    {
+      "name": "moot",
+      "proposed": "перекрёсток",
+      "current": [
+        "сходка",
+        "развилка",
+        "перекрёсток"
+      ]
+    },
+    {
+      "name": "Orntathtar Way",
+      "proposed": "Путь Орнтаттара",
+      "current": [
+        "Путь Орнтаттара"
+      ]
+    },
+    {
+      "name": "Orntathtar",
+      "proposed": "Орнтаттар",
+      "current": [
+        "Орнтаттар"
+      ]
+    },
+    {
+      "name": "Belarkh",
+      "proposed": "Беларкх",
+      "current": [
+        "беларкх",
+        "Беларкх"
+      ]
+    },
+    {
+      "name": "Onsruur",
+      "proposed": "Онсруур",
+      "current": [
+        "онсруур",
+        "Онсруур"
+      ]
+    },
+    {
+      "name": "ring route",
+      "proposed": "окружная дорога",
+      "current": [
+        "окружная дорога"
+      ]
+    },
+    {
+      "name": "Harth Trithketh's House of Welcome",
+      "proposed": "«Гостеприимный дом Харта Триткета»",
+      "current": [
+        "«Гостеприимный дом Харта Триткета»"
+      ]
+    },
+    {
+      "name": "Harth Trithketh",
+      "proposed": "Харт Триткет",
+      "current": [
+        "Харт Триткет"
+      ]
+    },
+    {
+      "name": "Harth",
+      "proposed": "Харт",
+      "current": [
+        "Харт"
+      ]
+    },
+    {
+      "name": "Trithketh",
+      "proposed": "Триткет",
+      "current": [
+        "Триткет"
+      ]
+    },
+    {
+      "name": "House of Welcome",
+      "proposed": "Гостеприимный дом",
+      "current": [
+        "Гостеприимный дом"
+      ]
+    },
+    {
+      "name": "escorts",
+      "proposed": "спутники",
+      "current": [
+        "охрана",
+        "сопровождение",
+        "спутники"
+      ]
+    }
+  ]
+}

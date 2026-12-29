@@ -1,0 +1,23 @@
+{
+  "id": "AL-004",
+  "digest": "44a497a486dafaa1c591d46c0c031270d343b721043b6d939592ac2a74ba0213",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/adventure-locales-the-sea-cave.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 0,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/adventure-locales-the-sea-cave",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

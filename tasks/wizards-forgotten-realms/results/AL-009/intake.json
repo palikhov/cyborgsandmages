@@ -1,0 +1,501 @@
+{
+  "id": "AL-009",
+  "slug": "adventure-locales-the-floating-island",
+  "hashes": {
+    "draft": "1d160bb32800b23d4d60800b2a63265a640745b7835a3f05e92af1241bfd51af",
+    "snapshot": "ff04340edf347fe6ef7e0be0c8f5815a61e2f31e89fd516f2902826a163c31b6",
+    "glossary": "2e49c882dd355aaa8a6cee3da201fd760848f9ee48bba88a061cb55d72dfacb7"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Adventure Locales",
+      "proposed": "Места для приключений",
+      "current": [
+        "Места для приключений"
+      ]
+    },
+    {
+      "name": "Adventure Locales: The Floating Island",
+      "proposed": "Места для приключений. Плавучий остров",
+      "current": [
+        "Места для приключений. Плавучий остров"
+      ]
+    },
+    {
+      "name": "The Floating Island",
+      "proposed": "Плавучий остров",
+      "current": [
+        "Плавучий остров"
+      ]
+    },
+    {
+      "name": "adventure locale",
+      "proposed": "место для приключения",
+      "current": [
+        "место для приключения"
+      ]
+    },
+    {
+      "name": "characters",
+      "proposed": "персонажи",
+      "current": [
+        "персонажи"
+      ]
+    },
+    {
+      "name": "Note",
+      "proposed": "Примечание",
+      "current": [
+        "Примечание"
+      ]
+    },
+    {
+      "name": "Floating Island",
+      "proposed": "Плавучий остров",
+      "current": [
+        "Плавучий остров",
+        "плавучий остров"
+      ]
+    },
+    {
+      "name": "floating island",
+      "proposed": "плавучий остров",
+      "current": [
+        "Плавучий остров",
+        "плавучий остров"
+      ]
+    },
+    {
+      "name": "Istishia",
+      "proposed": "Истишия",
+      "current": [
+        "Истишия"
+      ]
+    },
+    {
+      "name": "divine powers",
+      "proposed": "дарованные богом силы",
+      "current": [
+        "боги",
+        "дарованные богом силы"
+      ]
+    },
+    {
+      "name": "wasting disease",
+      "proposed": "изнурительная болезнь",
+      "current": [
+        "изнурительная болезнь"
+      ]
+    },
+    {
+      "name": "half-dragon deinonychuses",
+      "proposed": "дейнонихи-полудраконы",
+      "current": [
+        "дейнонихи-полудраконы"
+      ]
+    },
+    {
+      "name": "elasmosauruses",
+      "proposed": "эласмозавры",
+      "current": [
+        "эласмозавры"
+      ]
+    },
+    {
+      "name": "hylaeosauruses",
+      "proposed": "гилеозавры",
+      "current": [
+        "гилеозавры"
+      ]
+    },
+    {
+      "name": "half-dragon tyrannosaurus",
+      "proposed": "тираннозавр-полудракон",
+      "current": [
+        "тираннозавр-полудракон"
+      ]
+    },
+    {
+      "name": "lake of the curse",
+      "proposed": "озеро проклятия",
+      "current": [
+        "озеро проклятия"
+      ]
+    },
+    {
+      "name": "Umberlee's Touch",
+      "proposed": "Прикосновение Амберли",
+      "current": [
+        "Прикосновение Амберли"
+      ]
+    },
+    {
+      "name": "Infection by inhalation",
+      "proposed": "заражение при вдыхании",
+      "current": [
+        "заражение при вдыхании"
+      ]
+    },
+    {
+      "name": "drain",
+      "proposed": "вытягивание",
+      "current": [
+        "вытягивать",
+        "вытягивание"
+      ]
+    },
+    {
+      "name": "major cloak of elvenkind",
+      "proposed": "высший эльфийский плащ",
+      "current": [
+        "высший эльфийский плащ"
+      ]
+    },
+    {
+      "name": "hand of glory",
+      "proposed": "рука славы",
+      "current": [
+        "рука славы"
+      ]
+    },
+    {
+      "name": "strand of prayer beads",
+      "proposed": "нитка молитвенных чёток",
+      "current": [
+        "нитка молитвенных чёток"
+      ]
+    },
+    {
+      "name": "campaign",
+      "proposed": "кампания",
+      "current": [
+        "кампания"
+      ]
+    },
+    {
+      "name": "player characters",
+      "proposed": "персонажи игроков",
+      "current": [
+        "персонажи игроков"
+      ]
+    },
+    {
+      "name": "Dinosaurs of the Island",
+      "proposed": "Динозавры острова",
+      "current": [
+        "Динозавры острова"
+      ]
+    },
+    {
+      "name": "Hylaeosaurus",
+      "proposed": "Гилеозавр",
+      "current": [
+        "Гилеозавр"
+      ]
+    },
+    {
+      "name": "bison",
+      "proposed": "бизон",
+      "current": [
+        "бизон"
+      ]
+    },
+    {
+      "name": "hylaeosaurus",
+      "proposed": "гилеозавр",
+      "current": [
+        "Гилеозавр"
+      ]
+    },
+    {
+      "name": "Elasmosaurus",
+      "proposed": "Эласмозавр",
+      "current": [
+        "Эласмозавр"
+      ]
+    },
+    {
+      "name": "Advanced Deinonychus",
+      "proposed": "Развитый дейноних",
+      "current": [
+        "Усиленный дейноних"
+      ]
+    },
+    {
+      "name": "Large animal",
+      "proposed": "животное Большого размера",
+      "current": [
+        "животное Большого размера"
+      ]
+    },
+    {
+      "name": "foreclaws",
+      "proposed": "когти передних лап",
+      "current": [
+        "когти передних лап"
+      ]
+    },
+    {
+      "name": "Space/Reach",
+      "proposed": "пространство существа/досягаемость",
+      "current": [
+        "пространство существа/досягаемость"
+      ]
+    },
+    {
+      "name": "Skills and Feats",
+      "proposed": "Навыки и черты",
+      "current": [
+        "Навыки и черты"
+      ]
+    },
+    {
+      "name": "Pounce",
+      "proposed": "Наскок",
+      "current": [
+        "наскок"
+      ]
+    },
+    {
+      "name": "advanced deinonychus",
+      "proposed": "развитый дейноних",
+      "current": [
+        "Усиленный дейноних"
+      ]
+    },
+    {
+      "name": "checks",
+      "proposed": "проверки",
+      "current": [
+        "проверки"
+      ]
+    },
+    {
+      "name": "Half-Black Dragon/Half-Advanced Deinonychus",
+      "proposed": "Полукровка, наполовину чёрный дракон, наполовину развитый дейноних",
+      "current": [
+        "Полукровка, наполовину чёрный дракон, наполовину усиленный дейноних"
+      ]
+    },
+    {
+      "name": "Large dragon",
+      "proposed": "дракон Большого размера",
+      "current": [
+        "дракон Большого размера"
+      ]
+    },
+    {
+      "name": "claws",
+      "proposed": "когти",
+      "current": [
+        "клешня",
+        "Когти",
+        "когти"
+      ]
+    },
+    {
+      "name": "immunities",
+      "proposed": "иммунитеты",
+      "current": [
+        "иммунитеты"
+      ]
+    },
+    {
+      "name": "Breath Weapon",
+      "proposed": "Дыхательное оружие",
+      "current": [
+        "дыхательное оружие"
+      ]
+    },
+    {
+      "name": "half-black dragon/half-advanced deinonychus",
+      "proposed": "полукровка, наполовину чёрный дракон, наполовину развитый дейноних",
+      "current": [
+        "Полукровка, наполовину чёрный дракон, наполовину усиленный дейноних"
+      ]
+    },
+    {
+      "name": "Half-dragon deinonychuses",
+      "proposed": "дейнонихи-полудраконы",
+      "current": [
+        "дейнонихи-полудраконы"
+      ]
+    },
+    {
+      "name": "deinonychuses",
+      "proposed": "дейнонихи",
+      "current": [
+        "дейнонихи"
+      ]
+    },
+    {
+      "name": "black dragons",
+      "proposed": "чёрные драконы",
+      "current": [
+        "чёрные драконы"
+      ]
+    },
+    {
+      "name": "half-dragons",
+      "proposed": "полудраконы",
+      "current": [
+        "полудраконы"
+      ]
+    },
+    {
+      "name": "Half-Black Dragon/Half-Tyrannosaurus",
+      "proposed": "Полукровка, наполовину чёрный дракон, наполовину тираннозавр",
+      "current": [
+        "Полукровка, наполовину чёрный дракон, наполовину тираннозавр"
+      ]
+    },
+    {
+      "name": "Huge dragon",
+      "proposed": "дракон Огромного размера",
+      "current": [
+        "дракон Огромного размера"
+      ]
+    },
+    {
+      "name": "Improved Natural Attack (bite)",
+      "proposed": "Улучшенная естественная атака (укус)",
+      "current": [
+        "Улучшенная естественная атака (укус)"
+      ]
+    },
+    {
+      "name": "half-black dragon/half-tyrannosaurus",
+      "proposed": "полукровка, наполовину чёрный дракон, наполовину тираннозавр",
+      "current": [
+        "Полукровка, наполовину чёрный дракон, наполовину тираннозавр"
+      ]
+    },
+    {
+      "name": "Improved Grab",
+      "proposed": "Улучшенный захват",
+      "current": [
+        "улучшенный захват"
+      ]
+    },
+    {
+      "name": "bite attack",
+      "proposed": "атака укусом",
+      "current": [
+        "атака укусом"
+      ]
+    },
+    {
+      "name": "hold",
+      "proposed": "удержание",
+      "current": [
+        "удел",
+        "«держание»",
+        "трюм",
+        "твердыня",
+        "удержание"
+      ]
+    },
+    {
+      "name": "Swallow Whole",
+      "proposed": "Проглотить целиком",
+      "current": [
+        "проглотить целиком"
+      ]
+    },
+    {
+      "name": "light slashing or piercing weapon",
+      "proposed": "лёгкое рубящее или колющее оружие",
+      "current": [
+        "лёгкое рубящее или колющее оружие"
+      ]
+    },
+    {
+      "name": "half-black draon/half-tyrannosaurus",
+      "proposed": "полукровка, наполовину чёрный дракон, наполовину тираннозавр",
+      "current": [
+        "полукровка, наполовину чёрный дракон, наполовину тираннозавр"
+      ]
+    },
+    {
+      "name": "Istador",
+      "proposed": "Истадор",
+      "current": [
+        "Истадор"
+      ]
+    },
+    {
+      "name": "Male",
+      "proposed": "мужского пола",
+      "current": [
+        "мужского пола"
+      ]
+    },
+    {
+      "name": "favored soul 6",
+      "proposed": "избранная душа 6-го уровня",
+      "current": [
+        "избранная душа 6-го уровня"
+      ]
+    },
+    {
+      "name": "favored soul",
+      "proposed": "избранная душа",
+      "current": [
+        "избранная душа"
+      ]
+    },
+    {
+      "name": "resistance",
+      "proposed": "сопротивление",
+      "current": [
+        "сопротивление",
+        "сопротивляемость"
+      ]
+    },
+    {
+      "name": "Favored Soul Spells Known",
+      "proposed": "Известные заклинания избранной души",
+      "current": [
+        "Известные заклинания избранной души"
+      ]
+    },
+    {
+      "name": "lesser vigor",
+      "proposed": "малая жизненная сила",
+      "current": [
+        "малая жизненная сила"
+      ]
+    },
+    {
+      "name": "black tyrannosaurus",
+      "proposed": "чёрный тираннозавр",
+      "current": [
+        "чёрный тираннозавр"
+      ]
+    },
+    {
+      "name": "racial memory",
+      "proposed": "расовая память",
+      "current": [
+        "расовая память"
+      ]
+    },
+    {
+      "name": "Spells from Complete Divine",
+      "proposed": "Заклинания из Complete Divine",
+      "current": [
+        "Заклинания из Complete Divine"
+      ]
+    },
+    {
+      "name": "Vigor, lesser",
+      "proposed": "Малая жизненная сила",
+      "current": [
+        "Малая жизненная сила"
+      ]
+    }
+  ]
+}

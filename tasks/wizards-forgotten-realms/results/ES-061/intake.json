@@ -1,0 +1,352 @@
+{
+  "id": "ES-061",
+  "slug": "elminster-speaks-part-61-kholtar-part-12",
+  "hashes": {
+    "draft": "7c0f418cd9e900c0d3a265e52339cf32b2470723f667f29c37ebe42fd72e5920",
+    "snapshot": "6d179f7f4ae18747e403e859404af92a607b060b9bcb5df5fba7b4f16c3b810c",
+    "glossary": "57b1943dbadfd6bc43a5663b3662fd413a329a184a2ede1d7cf54ca51a234f0c"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #61) - Kholtar, Part 12",
+      "proposed": "Эльминстер говорит. Часть 61. Кхолтар. Часть 12",
+      "current": [
+        "Эльминстер говорит. Часть 61. Кхолтар. Часть 12"
+      ]
+    },
+    {
+      "name": "Elminster Speaks Khôltar, Part 12 (Part #61)",
+      "proposed": "Эльминстер говорит. Часть 61. Кхолтар. Часть 12",
+      "current": [
+        "Эльминстер говорит. Часть 61. Кхолтар. Часть 12"
+      ]
+    },
+    {
+      "name": "Part 61: Kholtar, Part 12",
+      "proposed": "Часть 61. Кхолтар. Часть 12",
+      "current": [
+        "Часть 61. Кхолтар. Часть 12"
+      ]
+    },
+    {
+      "name": "Elminster Speaks: Kholtar, Part 12",
+      "proposed": "Эльминстер говорит. Кхолтар. Часть 12",
+      "current": [
+        "Эльминстер говорит. Кхолтар. Часть 12"
+      ]
+    },
+    {
+      "name": "Part #61",
+      "proposed": "Часть 61",
+      "current": [
+        "Часть 61"
+      ]
+    },
+    {
+      "name": "Kholtar, Part 12",
+      "proposed": "Кхолтар. Часть 12",
+      "current": [
+        "Кхолтар. Часть 12"
+      ]
+    },
+    {
+      "name": "Part 12",
+      "proposed": "Часть 12",
+      "current": [
+        "Часть 12"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 12",
+      "proposed": "Кхолтар. Часть 12",
+      "current": [
+        "Кхолтар. Часть 12"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 12: A Tour of Dubrinlar",
+      "proposed": "Кхолтар. Часть 12. Прогулка по Дубринлару",
+      "current": [
+        "Кхолтар. Часть 12. Прогулка по Дубринлару"
+      ]
+    },
+    {
+      "name": "A Tour of Dubrinlar",
+      "proposed": "Прогулка по Дубринлару",
+      "current": [
+        "Прогулка по Дубринлару"
+      ]
+    },
+    {
+      "name": "Darrusktraal",
+      "proposed": "Даррусктраал",
+      "current": [
+        "Даррусктраал"
+      ]
+    },
+    {
+      "name": "duty-house",
+      "proposed": "караульня",
+      "current": [
+        "караульня"
+      ]
+    },
+    {
+      "name": "Elgrol Darrusk",
+      "proposed": "Элгрол Дарруск",
+      "current": [
+        "Элгрол Дарруск"
+      ]
+    },
+    {
+      "name": "Elgrol",
+      "proposed": "Элгрол",
+      "current": [
+        "Элгрол"
+      ]
+    },
+    {
+      "name": "Darrusk",
+      "proposed": "Дарруск",
+      "current": [
+        "Дарруск"
+      ]
+    },
+    {
+      "name": "Pauntraal",
+      "proposed": "Паунтраал",
+      "current": [
+        "Паунтраал"
+      ]
+    },
+    {
+      "name": "triple-bow",
+      "proposed": "тройной лук",
+      "current": [
+        "тройной лук"
+      ]
+    },
+    {
+      "name": "Shaareach",
+      "proposed": "Шаарский Предел",
+      "current": [
+        "Шаарский Предел"
+      ]
+    },
+    {
+      "name": "duty house",
+      "proposed": "караульня",
+      "current": [
+        "караульня"
+      ]
+    },
+    {
+      "name": "hammers",
+      "proposed": "молоты",
+      "current": [
+        "молоты"
+      ]
+    },
+    {
+      "name": "Halamor's Tower",
+      "proposed": "Башня Халамора",
+      "current": [
+        "Башня Халамора"
+      ]
+    },
+    {
+      "name": "Halamor",
+      "proposed": "Халамор",
+      "current": [
+        "Халамор"
+      ]
+    },
+    {
+      "name": "finecrafters",
+      "proposed": "мастера тонкой работы",
+      "current": [
+        "мастера тонкой работы"
+      ]
+    },
+    {
+      "name": "Orntathtar",
+      "proposed": "Путь Орнтаттара",
+      "current": [
+        "Орнтаттар",
+        "Путь Орнтаттара"
+      ]
+    },
+    {
+      "name": "Hindror House",
+      "proposed": "Дом Хиндрора",
+      "current": [
+        "Дом Хиндрора"
+      ]
+    },
+    {
+      "name": "Hindror",
+      "proposed": "Хиндрор",
+      "current": [
+        "Хиндрор"
+      ]
+    },
+    {
+      "name": "Nolvur's Manyworks",
+      "proposed": "«Мастерские Нолвура»",
+      "current": [
+        "«Мастерские Нолвура»"
+      ]
+    },
+    {
+      "name": "Nolvur",
+      "proposed": "Нолвур",
+      "current": [
+        "Нолвур"
+      ]
+    },
+    {
+      "name": "stand and stare",
+      "proposed": "«стой да глазей»",
+      "current": [
+        "«стой да глазей»"
+      ]
+    },
+    {
+      "name": "wrought-iron railings",
+      "proposed": "кованые железные перила",
+      "current": [
+        "кованые железные перила"
+      ]
+    },
+    {
+      "name": "Maerador House of Welcome",
+      "proposed": "«Гостеприимный дом Маэрадор»",
+      "current": [
+        "«Гостеприимный дом Маэрадор»"
+      ]
+    },
+    {
+      "name": "Maerador",
+      "proposed": "Маэрадор",
+      "current": [
+        "Маэрадор"
+      ]
+    },
+    {
+      "name": "common baths",
+      "proposed": "общие купальни",
+      "current": [
+        "общие купальни"
+      ]
+    },
+    {
+      "name": "social purposes",
+      "proposed": "«общение»",
+      "current": [
+        "«общение»"
+      ]
+    },
+    {
+      "name": "low on worries",
+      "proposed": "«никаких хлопот»",
+      "current": [
+        "«никаких хлопот»"
+      ]
+    },
+    {
+      "name": "Vandanamer's",
+      "proposed": "«У Ванданамера»",
+      "current": [
+        "«У Ванданамера»"
+      ]
+    },
+    {
+      "name": "Vandanamer",
+      "proposed": "Ванданамер",
+      "current": [
+        "Ванданамер"
+      ]
+    },
+    {
+      "name": "Galaglavur Street",
+      "proposed": "улица Галаглавур",
+      "current": [
+        "улица Галаглавур"
+      ]
+    },
+    {
+      "name": "Galaglavur",
+      "proposed": "Галаглавур",
+      "current": [
+        "Галаглавур"
+      ]
+    },
+    {
+      "name": "Krostur's Forge",
+      "proposed": "«Кузница Кростура»",
+      "current": [
+        "«Кузница Кростура»"
+      ]
+    },
+    {
+      "name": "Krostur",
+      "proposed": "Кростур",
+      "current": [
+        "Кростур"
+      ]
+    },
+    {
+      "name": "Malgart House",
+      "proposed": "Дом малгарт",
+      "current": [
+        "Дом малгарт"
+      ]
+    },
+    {
+      "name": "guides",
+      "proposed": "«проводники»",
+      "current": [
+        "проводники",
+        "«проводники»"
+      ]
+    },
+    {
+      "name": "lawyers",
+      "proposed": "адвокаты",
+      "current": [
+        "адвокаты"
+      ]
+    },
+    {
+      "name": "Manycoins Hall",
+      "proposed": "Палата множества монет",
+      "current": [
+        "Палата множества монет"
+      ]
+    },
+    {
+      "name": "money exchange",
+      "proposed": "меняльная контора",
+      "current": [
+        "меняльная контора"
+      ]
+    },
+    {
+      "name": "copyists",
+      "proposed": "переписчики",
+      "current": [
+        "переписчики"
+      ]
+    },
+    {
+      "name": "tax codes",
+      "proposed": "налоговые шифры",
+      "current": [
+        "налоговые шифры"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "id": "CV-002",
+  "slug": "circle-of-vehlarr-part-2",
+  "hashes": {
+    "draft": "3eceb989c4104d64b2b84cd639d4626d825b3f1780f5c6c94f731ab89cf6b794",
+    "snapshot": "4191132cbf1a084981ed4b92d29a130d70e44faf6cd8d12612433dfdafb06565",
+    "glossary": "f935ee406213d6f5e0c886ac5c8b340a768d0459ebe6cf6bab283d72cd86dabe"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "The Search for the Circle of Vehlarr: Part Two",
+      "proposed": "В поисках Круга Веларра. Часть 2",
+      "current": [
+        "В поисках Круга Веларра. Часть 2"
+      ]
+    },
+    {
+      "name": "Circle of Vehlarr - Part 2",
+      "proposed": "Круг Веларра. Часть 2",
+      "current": [
+        "Круг Веларра. Часть 2"
+      ]
+    },
+    {
+      "name": "The Search for the Circle of Vehlarr",
+      "proposed": "В поисках Круга Веларра",
+      "current": [
+        "В поисках Круга Веларра"
+      ]
+    },
+    {
+      "name": "Circle of Vehlarr",
+      "proposed": "Круг Веларра",
+      "current": [
+        "Круг Веларра"
+      ]
+    },
+    {
+      "name": "Vehlarr",
+      "proposed": "Веларр",
+      "current": [
+        "Веларр"
+      ]
+    },
+    {
+      "name": "Part Two",
+      "proposed": "Часть 2",
+      "current": [
+        "Часть 2"
+      ]
+    },
+    {
+      "name": "werewolf",
+      "proposed": "вервольф",
+      "current": [
+        "вервольф"
+      ]
+    },
+    {
+      "name": "Steve Miller",
+      "proposed": "Стив Миллер",
+      "current": [
+        "Стив Миллер"
+      ]
+    },
+    {
+      "name": "Steve",
+      "proposed": "Стив",
+      "current": [
+        "Стив"
+      ]
+    },
+    {
+      "name": "Miller",
+      "proposed": "Миллер",
+      "current": [
+        "мельник",
+        "Миллер"
+      ]
+    },
+    {
+      "name": "K. Steven Miller",
+      "proposed": "К. Стивен Миллер",
+      "current": [
+        "К. Стивен Миллер"
+      ]
+    },
+    {
+      "name": "partner",
+      "proposed": "напарница",
+      "current": [
+        "напарница"
+      ]
+    },
+    {
+      "name": "Arahnar",
+      "proposed": "Аранар",
+      "current": [
+        "Аранар"
+      ]
+    },
+    {
+      "name": "Angah Lalla",
+      "proposed": "Анга Лалла",
+      "current": [
+        "Анга Лалла"
+      ]
+    },
+    {
+      "name": "Angah",
+      "proposed": "Анга",
+      "current": [
+        "Анга"
+      ]
+    },
+    {
+      "name": "Lalla",
+      "proposed": "Лалла",
+      "current": [
+        "Лалла"
+      ]
+    },
+    {
+      "name": "shelves",
+      "proposed": "полки",
+      "current": [
+        "полки"
+      ]
+    },
+    {
+      "name": "weapons-racks",
+      "proposed": "стойки для оружия",
+      "current": [
+        "стойки для оружия"
+      ]
+    },
+    {
+      "name": "knick-nacks",
+      "proposed": "безделушки",
+      "current": [
+        "безделушки"
+      ]
+    },
+    {
+      "name": "incense",
+      "proposed": "благовония",
+      "current": [
+        "благовония"
+      ]
+    },
+    {
+      "name": "map",
+      "proposed": "карта",
+      "current": [
+        "карта"
+      ]
+    },
+    {
+      "name": "hidden door",
+      "proposed": "потайная дверь",
+      "current": [
+        "потайная дверь"
+      ]
+    },
+    {
+      "name": "wolf's bane",
+      "proposed": "волчий аконит",
+      "current": [
+        "волчий аконит"
+      ]
+    },
+    {
+      "name": "the Silver Stake",
+      "proposed": "«Серебряный Кол»",
+      "current": [
+        "«Серебряный Кол»"
+      ]
+    },
+    {
+      "name": "Silver Stake",
+      "proposed": "«Серебряный Кол»",
+      "current": [
+        "«Серебряный Кол»"
+      ]
+    },
+    {
+      "name": "werebeast",
+      "proposed": "оборотень",
+      "current": [
+        "оборотень"
+      ]
+    },
+    {
+      "name": "To Be Continued",
+      "proposed": "Продолжение следует…",
+      "current": [
+        "Продолжение следует…"
+      ]
+    },
+    {
+      "name": "AD&D Game Information",
+      "proposed": "Игровые сведения для AD&D",
+      "current": [
+        "Игровые сведения для AD&D"
+      ]
+    },
+    {
+      "name": "About Angah Lalla",
+      "proposed": "Об Анге Лалле",
+      "current": [
+        "Об Анге Лалле"
+      ]
+    },
+    {
+      "name": "fence",
+      "proposed": "сбывать краденое",
+      "current": [
+        "скупщик краденого",
+        "сбывать краденое"
+      ]
+    },
+    {
+      "name": "Zhakar",
+      "proposed": "Жакар",
+      "current": [
+        "Жакар"
+      ]
+    },
+    {
+      "name": "Caravan City",
+      "proposed": "Город Караванов",
+      "current": [
+        "Город Караванов"
+      ]
+    },
+    {
+      "name": "Aareem",
+      "proposed": "Аарим",
+      "current": [
+        "Аарим"
+      ]
+    },
+    {
+      "name": "Leila",
+      "proposed": "Лейла",
+      "current": [
+        "Лейла"
+      ]
+    },
+    {
+      "name": "merchant prince",
+      "proposed": "купеческий князь",
+      "current": [
+        "купеческий князь"
+      ]
+    },
+    {
+      "name": "thief guild master",
+      "proposed": "глава гильдии воров",
+      "current": [
+        "глава гильдии воров"
+      ]
+    },
+    {
+      "name": "information peddler",
+      "proposed": "торговец сведениями",
+      "current": [
+        "торговец сведениями"
+      ]
+    },
+    {
+      "name": "pawnbroker",
+      "proposed": "ростовщик",
+      "current": [
+        "ростовщик"
+      ]
+    },
+    {
+      "name": "Ezther",
+      "proposed": "Эзтер",
+      "current": [
+        "Эзтер"
+      ]
+    },
+    {
+      "name": "+2 ring of protection",
+      "proposed": "кольцо защиты +2",
+      "current": [
+        "кольцо защиты +2"
+      ]
+    },
+    {
+      "name": "male human",
+      "proposed": "человек, мужчина",
+      "current": [
+        "человек, мужчина"
+      ]
+    },
+    {
+      "name": "T13",
+      "proposed": "вор 13-го уровня",
+      "current": [
+        "вор 13-го уровня"
+      ]
+    },
+    {
+      "name": "T",
+      "proposed": "вор",
+      "current": [
+        "вор"
+      ]
+    },
+    {
+      "name": "thief",
+      "proposed": "вор",
+      "current": [
+        "вор"
+      ]
+    },
+    {
+      "name": "Dex bonus",
+      "proposed": "бонус Ловкости",
+      "current": [
+        "бонус Ловкости"
+      ]
+    },
+    {
+      "name": "+2 amulet of protection",
+      "proposed": "амулет защиты +2",
+      "current": [
+        "амулет защиты +2"
+      ]
+    },
+    {
+      "name": "amulet of protection",
+      "proposed": "амулет защиты",
+      "current": [
+        "амулет защиты"
+      ]
+    },
+    {
+      "name": "MV",
+      "proposed": "Передвижение",
+      "current": [
+        "Передвижение"
+      ]
+    },
+    {
+      "name": "#AT",
+      "proposed": "Число атак",
+      "current": [
+        "Число атак"
+      ]
+    },
+    {
+      "name": "Dmg",
+      "proposed": "Урон",
+      "current": [
+        "Урон"
+      ]
+    },
+    {
+      "name": "backstab",
+      "proposed": "удар в спину",
+      "current": [
+        "удар в спину"
+      ]
+    },
+    {
+      "name": "SZ",
+      "proposed": "Размер",
+      "current": [
+        "Размер"
+      ]
+    },
+    {
+      "name": "M",
+      "proposed": "Средний",
+      "current": [
+        "маг",
+        "Средний"
+      ]
+    },
+    {
+      "name": "ML",
+      "proposed": "Боевой дух",
+      "current": [
+        "Боевой дух"
+      ]
+    },
+    {
+      "name": "steady",
+      "proposed": "стойкий",
+      "current": [
+        "стойкий"
+      ]
+    },
+    {
+      "name": "Thieving abilities",
+      "proposed": "Воровские способности",
+      "current": [
+        "Воровские способности"
+      ]
+    },
+    {
+      "name": "PP",
+      "proposed": "Карманные кражи",
+      "current": [
+        "пм",
+        "Карманные кражи"
+      ]
+    },
+    {
+      "name": "OL",
+      "proposed": "Вскрытие замков",
+      "current": [
+        "Вскрытие замков"
+      ]
+    },
+    {
+      "name": "F/RT",
+      "proposed": "Поиск и обезвреживание ловушек",
+      "current": [
+        "Поиск и обезвреживание ловушек"
+      ]
+    },
+    {
+      "name": "MS",
+      "proposed": "Бесшумное передвижение",
+      "current": [
+        "Бесшумное передвижение"
+      ]
+    },
+    {
+      "name": "HS",
+      "proposed": "Укрытие в тенях",
+      "current": [
+        "Укрытие в тенях"
+      ]
+    },
+    {
+      "name": "DN",
+      "proposed": "Обнаружение шума",
+      "current": [
+        "Обнаружение шума"
+      ]
+    },
+    {
+      "name": "CW",
+      "proposed": "Лазание по стенам",
+      "current": [
+        "Лазание по стенам"
+      ]
+    },
+    {
+      "name": "RL",
+      "proposed": "Чтение языков",
+      "current": [
+        "Чтение языков"
+      ]
+    },
+    {
+      "name": "female human",
+      "proposed": "человек, женщина",
+      "current": [
+        "человек, женщина"
+      ]
+    },
+    {
+      "name": "T9",
+      "proposed": "вор 9-го уровня",
+      "current": [
+        "вор 9-го уровня"
+      ]
+    },
+    {
+      "name": "T3",
+      "proposed": "вор 3-го уровня",
+      "current": [
+        "вор 3-го уровня"
+      ]
+    },
+    {
+      "name": "average",
+      "proposed": "средний",
+      "current": [
+        "средняя",
+        "средний"
+      ]
+    },
+    {
+      "name": "About the Silver Stake",
+      "proposed": "Об отряде «Серебряный Кол»",
+      "current": [
+        "Об отряде «Серебряный Кол»"
+      ]
+    },
+    {
+      "name": "adventuring company",
+      "proposed": "отряд искателей приключений",
+      "current": [
+        "отряд искателей приключений"
+      ]
+    },
+    {
+      "name": "natural lycanthrope",
+      "proposed": "прирождённый ликантроп",
+      "current": [
+        "прирождённый ликантроп"
+      ]
+    },
+    {
+      "name": "evilly aligned",
+      "proposed": "злого мировоззрения",
+      "current": [
+        "злого мировоззрения"
+      ]
+    },
+    {
+      "name": "Karel Mahorne",
+      "proposed": "Карел Махорн",
+      "current": [
+        "Карел Махорн"
+      ]
+    },
+    {
+      "name": "Karel",
+      "proposed": "Карел",
+      "current": [
+        "Карел"
+      ]
+    },
+    {
+      "name": "Mahorne",
+      "proposed": "Махорн",
+      "current": [
+        "Махорн"
+      ]
+    },
+    {
+      "name": "C16",
+      "proposed": "клерик 16-го уровня",
+      "current": [
+        "клерик 16-го уровня"
+      ]
+    },
+    {
+      "name": "pack",
+      "proposed": "стая",
+      "current": [
+        "стая"
+      ]
+    },
+    {
+      "name": "acolyte",
+      "proposed": "послушница",
+      "current": [
+        "послушница"
+      ]
+    },
+    {
+      "name": "C2",
+      "proposed": "клерик 2-го уровня",
+      "current": [
+        "клерик 2-го уровня"
+      ]
+    },
+    {
+      "name": "Selune",
+      "proposed": "Селунэ",
+      "current": [
+        "Селунэ"
+      ]
+    },
+    {
+      "name": "C7",
+      "proposed": "клерик 7-го уровня",
+      "current": [
+        "клерик 7-го уровня"
+      ]
+    },
+    {
+      "name": "men-at-arms",
+      "proposed": "солдаты",
+      "current": [
+        "солдаты"
+      ]
+    },
+    {
+      "name": "F4",
+      "proposed": "воин 4-го уровня",
+      "current": [
+        "воин 4-го уровня"
+      ]
+    },
+    {
+      "name": "wereboar",
+      "proposed": "кабан-оборотень",
+      "current": [
+        "кабан-оборотень"
+      ]
+    },
+    {
+      "name": "silver weapon",
+      "proposed": "серебряное оружие",
+      "current": [
+        "серебряное оружие"
+      ]
+    },
+    {
+      "name": "silver spike",
+      "proposed": "серебряный шип",
+      "current": [
+        "серебряный шип"
+      ]
+    }
+  ]
+}

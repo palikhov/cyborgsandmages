@@ -1,0 +1,449 @@
+{
+  "id": "AL-001",
+  "slug": "adventure-locales-the-haunted-glen",
+  "hashes": {
+    "draft": "aebb58da508efa658327f8a27f1d9d05659c65d5239012d5ebf529d171347427",
+    "snapshot": "85f7e0e7568e6270e2c24e02c69dc701b32088902c9ae81e6ef0a1074485d158",
+    "glossary": "8d499872dfa32cffa077b81535466ad2912633d7195f88fa5a443d65e2275b28"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Adventure Locales",
+      "proposed": "Места для приключений",
+      "current": [
+        "Места для приключений"
+      ]
+    },
+    {
+      "name": "Adventure Locales: The Haunted Glen",
+      "proposed": "Места для приключений. Поляна с привидением",
+      "current": [
+        "Места для приключений. Поляна с привидением"
+      ]
+    },
+    {
+      "name": "The Haunted Glen",
+      "proposed": "Поляна с привидением",
+      "current": [
+        "Поляна с привидением"
+      ]
+    },
+    {
+      "name": "haunted glen",
+      "proposed": "поляна с привидением",
+      "current": [
+        "поляна с привидением"
+      ]
+    },
+    {
+      "name": "sidetrek",
+      "proposed": "побочное приключение",
+      "current": [
+        "побочное приключение"
+      ]
+    },
+    {
+      "name": "player characters",
+      "proposed": "персонажи игроков",
+      "current": [
+        "персонажи игроков"
+      ]
+    },
+    {
+      "name": "trestle table",
+      "proposed": "стол на козлах",
+      "current": [
+        "стол на козлах"
+      ]
+    },
+    {
+      "name": "lumberer",
+      "proposed": "дровосек",
+      "current": [
+        "дровосек"
+      ]
+    },
+    {
+      "name": "woodcrafter",
+      "proposed": "мастер по дереву",
+      "current": [
+        "мастер по дереву"
+      ]
+    },
+    {
+      "name": "scout",
+      "proposed": "разведчик",
+      "current": [
+        "разведывать",
+        "разведчик"
+      ]
+    },
+    {
+      "name": "fey woman",
+      "proposed": "фея",
+      "current": [
+        "фея"
+      ]
+    },
+    {
+      "name": "wolf companion",
+      "proposed": "волк-спутник",
+      "current": [
+        "волк-спутник"
+      ]
+    },
+    {
+      "name": "average lock",
+      "proposed": "обычный замок",
+      "current": [
+        "обычный замок"
+      ]
+    },
+    {
+      "name": "handaxe",
+      "proposed": "ручной топор",
+      "current": [
+        "ручной топор"
+      ]
+    },
+    {
+      "name": "lean-to shelter",
+      "proposed": "односкатный навес",
+      "current": [
+        "односкатный навес"
+      ]
+    },
+    {
+      "name": "The Story Behind the Location",
+      "proposed": "История этого места",
+      "current": [
+        "История этого места"
+      ]
+    },
+    {
+      "name": "fey nymph",
+      "proposed": "фея, нимфа",
+      "current": [
+        "нимфа, одна из фей"
+      ]
+    },
+    {
+      "name": "Unseelie Court",
+      "proposed": "Неблагой Двор",
+      "current": [
+        "Неблагой Двор"
+      ]
+    },
+    {
+      "name": "Unseelie",
+      "proposed": "Неблагие",
+      "current": [
+        "Неблагие"
+      ]
+    },
+    {
+      "name": "soul",
+      "proposed": "душа",
+      "current": [
+        "душа"
+      ]
+    },
+    {
+      "name": "Glynara",
+      "proposed": "Глинара",
+      "current": [
+        "Глинара"
+      ]
+    },
+    {
+      "name": "Female",
+      "proposed": "женского пола",
+      "current": [
+        "женского пола"
+      ]
+    },
+    {
+      "name": "sorcerer 4",
+      "proposed": "чародейка 4-го уровня",
+      "current": [
+        "чародейка 4-го уровня"
+      ]
+    },
+    {
+      "name": "Medium fey",
+      "proposed": "фея Среднего размера",
+      "current": [
+        "фея Среднего размера"
+      ]
+    },
+    {
+      "name": "corruption of beauty",
+      "proposed": "осквернение красоты",
+      "current": [
+        "осквернение красоты",
+        "Осквернение красоты"
+      ]
+    },
+    {
+      "name": "corruption of nature",
+      "proposed": "осквернение природы",
+      "current": [
+        "осквернение природы",
+        "Осквернение природы"
+      ]
+    },
+    {
+      "name": "Skills and Feats",
+      "proposed": "Навыки и черты",
+      "current": [
+        "Навыки и черты"
+      ]
+    },
+    {
+      "name": "Knowledge (nature)",
+      "proposed": "Знание (природа)",
+      "current": [
+        "Знание (природа)"
+      ]
+    },
+    {
+      "name": "Ability Focus (charm)",
+      "proposed": "Фокус на способности (очарование)",
+      "current": [
+        "Фокус на способности (очарование)"
+      ]
+    },
+    {
+      "name": "Ability Focus (corruption of beauty)",
+      "proposed": "Фокус на способности (осквернение красоты)",
+      "current": [
+        "Фокус на способности (осквернение красоты)"
+      ]
+    },
+    {
+      "name": "Charm",
+      "proposed": "очарование",
+      "current": [
+        "очаровать",
+        "очарование",
+        "Чары"
+      ]
+    },
+    {
+      "name": "Corruption of Beauty",
+      "proposed": "Осквернение красоты",
+      "current": [
+        "осквернение красоты",
+        "Осквернение красоты"
+      ]
+    },
+    {
+      "name": "drain",
+      "proposed": "вытягивать",
+      "current": [
+        "вытягивать"
+      ]
+    },
+    {
+      "name": "point",
+      "proposed": "пункт",
+      "current": [
+        "пункт"
+      ]
+    },
+    {
+      "name": "saving throw",
+      "proposed": "спасбросок",
+      "current": [
+        "спасбросок"
+      ]
+    },
+    {
+      "name": "Corruption of Nature",
+      "proposed": "Осквернение природы",
+      "current": [
+        "осквернение природы",
+        "Осквернение природы"
+      ]
+    },
+    {
+      "name": "Spell-Like Abilities",
+      "proposed": "Способности, подобные заклинаниям",
+      "current": [
+        "способности, подобные заклинаниям",
+        "Способности, подобные заклинаниям"
+      ]
+    },
+    {
+      "name": "1/day",
+      "proposed": "1 раз в день",
+      "current": [
+        "1 раз в день"
+      ]
+    },
+    {
+      "name": "Terrain-Dependent Skill",
+      "proposed": "Навык, зависящий от местности",
+      "current": [
+        "Навык, зависящий от местности"
+      ]
+    },
+    {
+      "name": "Climb skill",
+      "proposed": "навык Лазания",
+      "current": [
+        "навык Лазания"
+      ]
+    },
+    {
+      "name": "skill",
+      "proposed": "навык",
+      "current": [
+        "навык"
+      ]
+    },
+    {
+      "name": "amulet of natural armor +1",
+      "proposed": "амулет естественной брони +1",
+      "current": [
+        "амулет естественной брони +1"
+      ]
+    },
+    {
+      "name": "potions of cure moderate wounds",
+      "proposed": "зелья лечения средних ран",
+      "current": [
+        "зелья лечения средних ран"
+      ]
+    },
+    {
+      "name": "Glynara's Satyrs",
+      "proposed": "Сатиры Глинары",
+      "current": [
+        "Сатиры Глинары"
+      ]
+    },
+    {
+      "name": "Male",
+      "proposed": "мужского пола",
+      "current": [
+        "мужского пола"
+      ]
+    },
+    {
+      "name": "barbarian 3",
+      "proposed": "варвар 3-го уровня",
+      "current": [
+        "варвар 3-го уровня"
+      ]
+    },
+    {
+      "name": "head butt",
+      "proposed": "удар головой",
+      "current": [
+        "удар головой"
+      ]
+    },
+    {
+      "name": "pipes",
+      "proposed": "свирель",
+      "current": [
+        "трубки",
+        "свирель",
+        "Свирель"
+      ]
+    },
+    {
+      "name": "damage reduction 5/cold iron",
+      "proposed": "снижение урона 5/холодное железо",
+      "current": [
+        "снижение урона 5/холодное железо"
+      ]
+    },
+    {
+      "name": "fast movement",
+      "proposed": "быстрое передвижение",
+      "current": [
+        "быстрое передвижение"
+      ]
+    },
+    {
+      "name": "Perform (wind instruments)",
+      "proposed": "Выступление (духовые инструменты)",
+      "current": [
+        "Выступление (духовые инструменты)"
+      ]
+    },
+    {
+      "name": "Pipes",
+      "proposed": "Свирель",
+      "current": [
+        "трубки",
+        "свирель",
+        "Свирель"
+      ]
+    },
+    {
+      "name": "pan pipes",
+      "proposed": "флейта Пана",
+      "current": [
+        "флейта Пана"
+      ]
+    },
+    {
+      "name": "party of adventurers",
+      "proposed": "группа искателей приключений",
+      "current": [
+        "группа искателей приключений"
+      ]
+    },
+    {
+      "name": "Rage",
+      "proposed": "Ярость",
+      "current": [
+        "ярость",
+        "Ярость"
+      ]
+    },
+    {
+      "name": "Trap Sense",
+      "proposed": "Чутьё на ловушки",
+      "current": [
+        "чутьё на ловушки",
+        "Чутьё на ловушки"
+      ]
+    },
+    {
+      "name": "Reflex saves",
+      "proposed": "спасброски Реакции",
+      "current": [
+        "спасброски Реакции"
+      ]
+    },
+    {
+      "name": "Uncanny Dodge",
+      "proposed": "Невероятное уклонение",
+      "current": [
+        "невероятное уклонение",
+        "Невероятное уклонение"
+      ]
+    },
+    {
+      "name": "arrows",
+      "proposed": "стрелы",
+      "current": [
+        "стрелы"
+      ]
+    },
+    {
+      "name": "The Unseelie Nymph",
+      "proposed": "Неблагая нимфа",
+      "current": [
+        "Неблагая нимфа"
+      ]
+    }
+  ]
+}

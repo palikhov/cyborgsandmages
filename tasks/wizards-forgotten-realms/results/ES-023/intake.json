@@ -1,0 +1,336 @@
+{
+  "id": "ES-023",
+  "slug": "elminster-speaks-part-23-cheap-and-cheerful-at-the-three-elves",
+  "hashes": {
+    "draft": "13e8094b2ca5a94eea5132359fdaf825eabf1e3322100356c5c3e8b4ff274ff8",
+    "snapshot": "c47e7d5638c7f169dd7ae3ac7749007481f26f55dc62de32dcbc4f281a6ed86f",
+    "glossary": "927b641fbc16f8941da8e27262402245e2ceaaf1fdb6896dd623dbaa49aa9530"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #23) - Cheap and Cheerful at the Three Elves",
+      "proposed": "Эльминстер говорит. Часть 23. Дёшево и весело в «Трёх эльфах»",
+      "current": [
+        "Эльминстер говорит. Часть 23. Дёшево и весело в «Трёх эльфах»"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #23)",
+      "proposed": "Эльминстер говорит. Часть 23",
+      "current": [
+        "Эльминстер говорит. Часть 23"
+      ]
+    },
+    {
+      "name": "Part 23: Cheap and Cheerful at the Three Elves",
+      "proposed": "Часть 23. Дёшево и весело в «Трёх эльфах»",
+      "current": [
+        "Часть 23. Дёшево и весело в «Трёх эльфах»"
+      ]
+    },
+    {
+      "name": "Part #23",
+      "proposed": "Часть 23",
+      "current": [
+        "Часть 23"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part 23)",
+      "proposed": "Эльминстер говорит. Часть 23",
+      "current": [
+        "Эльминстер говорит. Часть 23"
+      ]
+    },
+    {
+      "name": "Cheap and Cheerful at the Three Elves",
+      "proposed": "Дёшево и весело в «Трёх эльфах»",
+      "current": [
+        "Дёшево и весело в «Трёх эльфах»"
+      ]
+    },
+    {
+      "name": "The Three Elves (Good/Cheap)",
+      "proposed": "«Три эльфа» (хорошее качество, низкие цены)",
+      "current": [
+        "«Три эльфа» (хорошее качество, низкие цены)"
+      ]
+    },
+    {
+      "name": "The Three Elves",
+      "proposed": "«Три эльфа»",
+      "current": [
+        "«Три эльфа»"
+      ]
+    },
+    {
+      "name": "elven warriors",
+      "proposed": "эльфы-воины",
+      "current": [
+        "эльфы-воины"
+      ]
+    },
+    {
+      "name": "the Elves",
+      "proposed": "«Эльфы»",
+      "current": [
+        "«Эльфы»"
+      ]
+    },
+    {
+      "name": "dormers",
+      "proposed": "слуховые окна",
+      "current": [
+        "слуховые окна"
+      ]
+    },
+    {
+      "name": "thatch",
+      "proposed": "солома",
+      "current": [
+        "солома"
+      ]
+    },
+    {
+      "name": "signboard",
+      "proposed": "вывеска",
+      "current": [
+        "вывеска"
+      ]
+    },
+    {
+      "name": "silver arrows",
+      "proposed": "серебряные стрелы",
+      "current": [
+        "серебряные стрелы"
+      ]
+    },
+    {
+      "name": "roaches",
+      "proposed": "тараканы",
+      "current": [
+        "тараканы"
+      ]
+    },
+    {
+      "name": "Jaylee Clammath",
+      "proposed": "Джейли Кламмат",
+      "current": [
+        "Джейли Кламмат"
+      ]
+    },
+    {
+      "name": "Jaylee",
+      "proposed": "Джейли",
+      "current": [
+        "Джейли"
+      ]
+    },
+    {
+      "name": "Clammath",
+      "proposed": "Кламмат",
+      "current": [
+        "Кламмат"
+      ]
+    },
+    {
+      "name": "Ammatha and Baralea Braceryn",
+      "proposed": "Аммата и Баралея Брейсерин",
+      "current": [
+        "Аммата и Баралея Брейсерин"
+      ]
+    },
+    {
+      "name": "Ammatha",
+      "proposed": "Аммата",
+      "current": [
+        "Аммата"
+      ]
+    },
+    {
+      "name": "Baralea",
+      "proposed": "Баралея",
+      "current": [
+        "Баралея"
+      ]
+    },
+    {
+      "name": "Braceryn",
+      "proposed": "Брейсерин",
+      "current": [
+        "Брейсерин"
+      ]
+    },
+    {
+      "name": "Haundrae Duir",
+      "proposed": "Хондрей Дуир",
+      "current": [
+        "Хондрей Дуир"
+      ]
+    },
+    {
+      "name": "Haundrae",
+      "proposed": "Хондрей",
+      "current": [
+        "Хондрей"
+      ]
+    },
+    {
+      "name": "Duir",
+      "proposed": "Дуир",
+      "current": [
+        "Дуир"
+      ]
+    },
+    {
+      "name": "Exp6",
+      "proposed": "эксперт 6-го уровня",
+      "current": [
+        "эксперт 6-го уровня"
+      ]
+    },
+    {
+      "name": "NG female human Exp6",
+      "proposed": "человек, женщина, нейтрально-добрая, эксперт 6-го уровня",
+      "current": [
+        "человек, женщина, нейтрально-добрая, эксперт 6-го уровня"
+      ]
+    },
+    {
+      "name": "Exp3",
+      "proposed": "эксперт 3-го уровня",
+      "current": [
+        "эксперт 3-го уровня"
+      ]
+    },
+    {
+      "name": "CG female human Exp3",
+      "proposed": "человек, женщина, хаотично-добрая, эксперт 3-го уровня",
+      "current": [
+        "человек, женщина, хаотично-добрая, эксперт 3-го уровня"
+      ]
+    },
+    {
+      "name": "War5",
+      "proposed": "ратник 5-го уровня",
+      "current": [
+        "ратник 5-го уровня"
+      ]
+    },
+    {
+      "name": "Str 17",
+      "proposed": "Сила 17",
+      "current": [
+        "Сила 17"
+      ]
+    },
+    {
+      "name": "NG male human War5",
+      "proposed": "человек, мужчина, нейтрально-добрый, ратник 5-го уровня",
+      "current": [
+        "человек, мужчина, нейтрально-добрый, ратник 5-го уровня"
+      ]
+    },
+    {
+      "name": "5 sp",
+      "proposed": "5 см",
+      "current": [
+        "5 см"
+      ]
+    },
+    {
+      "name": "nut ale",
+      "proposed": "ореховый эль",
+      "current": [
+        "ореховый эль"
+      ]
+    },
+    {
+      "name": "berry beer",
+      "proposed": "ягодное пиво",
+      "current": [
+        "ягодное пиво"
+      ]
+    },
+    {
+      "name": "8 sp",
+      "proposed": "8 см",
+      "current": [
+        "8 см"
+      ]
+    },
+    {
+      "name": "2-sp surcharge",
+      "proposed": "доплата в 2 см",
+      "current": [
+        "доплата в 2 см"
+      ]
+    },
+    {
+      "name": "old ox'",
+      "proposed": "«старый вол»",
+      "current": [
+        "«старый вол»"
+      ]
+    },
+    {
+      "name": "mess",
+      "proposed": "«стряпня»",
+      "current": [
+        "«стряпня»"
+      ]
+    },
+    {
+      "name": "partridge",
+      "proposed": "куропатка",
+      "current": [
+        "куропатка"
+      ]
+    },
+    {
+      "name": "wild turkey",
+      "proposed": "дикая индейка",
+      "current": [
+        "дикая индейка"
+      ]
+    },
+    {
+      "name": "dumpling-and-greens soup",
+      "proposed": "суп с клёцками и зеленью",
+      "current": [
+        "суп с клёцками и зеленью"
+      ]
+    },
+    {
+      "name": "spiced cheese soup",
+      "proposed": "сырный суп с пряностями",
+      "current": [
+        "сырный суп с пряностями"
+      ]
+    },
+    {
+      "name": "salt fish",
+      "proposed": "солёная рыба",
+      "current": [
+        "солёная рыба"
+      ]
+    },
+    {
+      "name": "strong cheeses",
+      "proposed": "острые сыры",
+      "current": [
+        "острые сыры"
+      ]
+    },
+    {
+      "name": "dried fruit tarts",
+      "proposed": "пирожки с сухофруктами",
+      "current": [
+        "пирожки с сухофруктами"
+      ]
+    }
+  ]
+}

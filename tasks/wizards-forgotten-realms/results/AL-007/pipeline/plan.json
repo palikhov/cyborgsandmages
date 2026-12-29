@@ -1,0 +1,23 @@
+{
+  "id": "AL-007",
+  "digest": "2ae8771148d2ebff880e0c4489ef96e5951873e5d58ab26365383b833626e88f",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/adventure-locales-the-yew-tree.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 1,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/adventure-locales-the-yew-tree",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

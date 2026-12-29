@@ -1,0 +1,16 @@
+{
+  "ok": false,
+  "errors": [
+    "JSX, imports and MDX expressions require manual handling except static File downloads",
+    "JSX, imports and MDX expressions require manual handling except static File downloads",
+    "JSX, imports and MDX expressions require manual handling except static File downloads"
+  ],
+  "warnings": [],
+  "images": 1,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}
+[ELIFECYCLE] Command failed with exit code 1.

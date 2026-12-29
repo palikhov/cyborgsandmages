@@ -1,0 +1,329 @@
+{
+  "id": "ES-022",
+  "slug": "elminster-speaks-part-22-night-ale-at-the-meet",
+  "hashes": {
+    "draft": "1b76a73bee78e34d3dc52f333860e50a579ee3ba023d08506eb94fb228261622",
+    "snapshot": "128184355cd1ba217554caf1bfe6f284687d70becfa19a7f22235b6f907eabc0",
+    "glossary": "4ec9368b9aa02512862a7e932637585e1a84d65ccf3cee0a1cf8d07c8a888a0e"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #22) - Night Ale at the Meet",
+      "proposed": "Эльминстер говорит. Часть 22. Ночной эль во «Встрече»",
+      "current": [
+        "Эльминстер говорит. Часть 22. Ночной эль во «Встрече»"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #22)",
+      "proposed": "Эльминстер говорит. Часть 22",
+      "current": [
+        "Эльминстер говорит. Часть 22"
+      ]
+    },
+    {
+      "name": "Part 22: Night Ale at the Meet",
+      "proposed": "Часть 22. Ночной эль во «Встрече»",
+      "current": [
+        "Часть 22. Ночной эль во «Встрече»"
+      ]
+    },
+    {
+      "name": "Part #22",
+      "proposed": "Часть 22",
+      "current": [
+        "Часть 22"
+      ]
+    },
+    {
+      "name": "Night Ale at the Meet",
+      "proposed": "Ночной эль во «Встрече»",
+      "current": [
+        "Ночной эль во «Встрече»"
+      ]
+    },
+    {
+      "name": "Night Ale",
+      "proposed": "ночной эль",
+      "current": [
+        "ночной эль"
+      ]
+    },
+    {
+      "name": "the Meet",
+      "proposed": "«Встреча»",
+      "current": [
+        "«Встреча»"
+      ]
+    },
+    {
+      "name": "The Swords Meet, Continued (Excellent/Expensive)",
+      "proposed": "«Встреча мечей». Продолжение (превосходное качество, высокие цены)",
+      "current": [
+        "«Встреча мечей». Продолжение (превосходное качество, высокие цены)"
+      ]
+    },
+    {
+      "name": "The Swords Meet, Continued",
+      "proposed": "«Встреча мечей». Продолжение",
+      "current": [
+        "«Встреча мечей». Продолжение"
+      ]
+    },
+    {
+      "name": "The Swords Meet",
+      "proposed": "«Встреча мечей»",
+      "current": [
+        "«Встреча мечей»"
+      ]
+    },
+    {
+      "name": "gp/night",
+      "proposed": "зм за ночь",
+      "current": [
+        "зм за ночь"
+      ]
+    },
+    {
+      "name": "Helauther",
+      "proposed": "Хелаутер",
+      "current": [
+        "Хелаутер"
+      ]
+    },
+    {
+      "name": "lobby",
+      "proposed": "вестибюль",
+      "current": [
+        "вестибюль"
+      ]
+    },
+    {
+      "name": "Arabellan dry",
+      "proposed": "арабельское сухое",
+      "current": [
+        "арабельское сухое"
+      ]
+    },
+    {
+      "name": "Arabellan",
+      "proposed": "арабельский",
+      "current": [
+        "арабельский"
+      ]
+    },
+    {
+      "name": "clarry",
+      "proposed": "кларри",
+      "current": [
+        "кларри"
+      ]
+    },
+    {
+      "name": "mead",
+      "proposed": "медовуха",
+      "current": [
+        "медовуха"
+      ]
+    },
+    {
+      "name": "Saerloonian glowfire",
+      "proposed": "саэрлунское «Сияющее пламя»",
+      "current": [
+        "саэрлунское «Сияющее пламя»"
+      ]
+    },
+    {
+      "name": "glowfire",
+      "proposed": "«Сияющее пламя»",
+      "current": [
+        "«Сияющее пламя»"
+      ]
+    },
+    {
+      "name": "special vat",
+      "proposed": "«Особый чан»",
+      "current": [
+        "«Особый чан»"
+      ]
+    },
+    {
+      "name": "topaz",
+      "proposed": "«Топаз»",
+      "current": [
+        "«Топаз»"
+      ]
+    },
+    {
+      "name": "swordsfolk",
+      "proposed": "бойцы",
+      "current": [
+        "бойцы"
+      ]
+    },
+    {
+      "name": "Zhent warriors",
+      "proposed": "зентские воины",
+      "current": [
+        "зентские воины"
+      ]
+    },
+    {
+      "name": "waywagons",
+      "proposed": "дорожные фургоны",
+      "current": [
+        "дорожные фургоны"
+      ]
+    },
+    {
+      "name": "Gormstadd of Cyric",
+      "proposed": "Гормстадд, жрец Цирика",
+      "current": [
+        "Гормстадд, жрец Цирика"
+      ]
+    },
+    {
+      "name": "lesser clergy",
+      "proposed": "младшие священнослужители",
+      "current": [
+        "младшие священнослужители"
+      ]
+    },
+    {
+      "name": "crow",
+      "proposed": "ворон",
+      "current": [
+        "ворон"
+      ]
+    },
+    {
+      "name": "Lord of Lies",
+      "proposed": "Владыка Лжи",
+      "current": [
+        "Владыка Лжи"
+      ]
+    },
+    {
+      "name": "home-brewed ale",
+      "proposed": "эль собственной варки",
+      "current": [
+        "эль собственной варки"
+      ]
+    },
+    {
+      "name": "night Aale",
+      "proposed": "ночной эль",
+      "current": [
+        "ночной эль"
+      ]
+    },
+    {
+      "name": "hot buttered rolls",
+      "proposed": "горячие булочки с маслом",
+      "current": [
+        "горячие булочки с маслом"
+      ]
+    },
+    {
+      "name": "skewers of sausage and fried mushrooms",
+      "proposed": "шпажки с кусочками колбасы и жареными грибами",
+      "current": [
+        "шпажки с кусочками колбасы и жареными грибами"
+      ]
+    },
+    {
+      "name": "remove",
+      "proposed": "перемена",
+      "current": [
+        "перемена"
+      ]
+    },
+    {
+      "name": "main dish",
+      "proposed": "главное блюдо",
+      "current": [
+        "главное блюдо"
+      ]
+    },
+    {
+      "name": "seared venison",
+      "proposed": "подрумяненная на сильном огне оленина",
+      "current": [
+        "подрумяненная на сильном огне оленина"
+      ]
+    },
+    {
+      "name": "Askata cheese",
+      "proposed": "сыр аската",
+      "current": [
+        "сыр аската"
+      ]
+    },
+    {
+      "name": "Askata",
+      "proposed": "аската",
+      "current": [
+        "аската"
+      ]
+    },
+    {
+      "name": "sugared biscuits",
+      "proposed": "сахарное печенье",
+      "current": [
+        "сахарное печенье"
+      ]
+    },
+    {
+      "name": "blackberry jelly",
+      "proposed": "ежевичное желе",
+      "current": [
+        "ежевичное желе"
+      ]
+    },
+    {
+      "name": "roast goat",
+      "proposed": "жаркое из козлятины",
+      "current": [
+        "жаркое из козлятины"
+      ]
+    },
+    {
+      "name": "mint-and-hot-pepper sauce",
+      "proposed": "соус из мяты и жгучего перца",
+      "current": [
+        "соус из мяты и жгучего перца"
+      ]
+    },
+    {
+      "name": "baked goat cheese crusted with almonds",
+      "proposed": "запечённый козий сыр под миндальной корочкой",
+      "current": [
+        "запечённый козий сыр под миндальной корочкой"
+      ]
+    },
+    {
+      "name": "fruit mash",
+      "proposed": "фруктовое пюре",
+      "current": [
+        "фруктовое пюре"
+      ]
+    },
+    {
+      "name": "field apples",
+      "proposed": "полевые яблоки",
+      "current": [
+        "полевые яблоки"
+      ]
+    },
+    {
+      "name": "applecake",
+      "proposed": "яблочный пирог",
+      "current": [
+        "яблочный пирог"
+      ]
+    }
+  ]
+}

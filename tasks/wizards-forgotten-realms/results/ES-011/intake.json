@@ -1,0 +1,289 @@
+{
+  "id": "ES-011",
+  "slug": "elminster-speaks-part-11-into-the-dark-suns-embrace",
+  "hashes": {
+    "draft": "e6bec42cc8d6262715c4b5e3c643631b6d7d4df5829cef2c5572ec01e235c94e",
+    "snapshot": "bcbc1d5386991846e0f1b86c17148a8d8bf835ec879ccccc16120981d90d09a1",
+    "glossary": "34a2cebd6d402b02f37f513fc13193f2d8fafe6825101e71b489a9bcd2719135"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #11) - Into the Dark Sun's Embrace",
+      "proposed": "Эльминстер говорит. Часть 11. В объятия Тёмного Солнца",
+      "current": [
+        "Эльминстер говорит. Часть 11. В объятия Тёмного Солнца"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #11)",
+      "proposed": "Эльминстер говорит. Часть 11",
+      "current": [
+        "Эльминстер говорит. Часть 11"
+      ]
+    },
+    {
+      "name": "Part 11: Into the Dark Sun’s Embrace",
+      "proposed": "Часть 11. В объятия Тёмного Солнца",
+      "current": [
+        "Часть 11. В объятия Тёмного Солнца"
+      ]
+    },
+    {
+      "name": "Part #11",
+      "proposed": "Часть 11",
+      "current": [
+        "Часть 11"
+      ]
+    },
+    {
+      "name": "Into the Dark Sun’s Embrace",
+      "proposed": "В объятия Тёмного Солнца",
+      "current": [
+        "В объятия Тёмного Солнца"
+      ]
+    },
+    {
+      "name": "the Hand of the Dark One",
+      "proposed": "Длань Тёмного",
+      "current": [
+        "Длань Тёмного"
+      ]
+    },
+    {
+      "name": "the Dark One",
+      "proposed": "Тёмный",
+      "current": [
+        "Тёмный"
+      ]
+    },
+    {
+      "name": "altar",
+      "proposed": "алтарь",
+      "current": [
+        "алтарь"
+      ]
+    },
+    {
+      "name": "black stone",
+      "proposed": "чёрный камень",
+      "current": [
+        "чёрный камень"
+      ]
+    },
+    {
+      "name": "approach aisle",
+      "proposed": "проход к алтарю",
+      "current": [
+        "проход к алтарю"
+      ]
+    },
+    {
+      "name": "sanctum",
+      "proposed": "святилище",
+      "current": [
+        "священный круг",
+        "святилище"
+      ]
+    },
+    {
+      "name": "the faithful",
+      "proposed": "верующие",
+      "current": [
+        "верующие"
+      ]
+    },
+    {
+      "name": "services",
+      "proposed": "богослужения",
+      "current": [
+        "услуги",
+        "богослужения"
+      ]
+    },
+    {
+      "name": "sacrifices",
+      "proposed": "жертвы",
+      "current": [
+        "жертвы"
+      ]
+    },
+    {
+      "name": "girdle of chains",
+      "proposed": "пояс из цепей",
+      "current": [
+        "пояс из цепей"
+      ]
+    },
+    {
+      "name": "supplicant",
+      "proposed": "молящийся",
+      "current": [
+        "молящийся"
+      ]
+    },
+    {
+      "name": "defilement",
+      "proposed": "осквернение",
+      "current": [
+        "осквернение"
+      ]
+    },
+    {
+      "name": "shrieking fires",
+      "proposed": "визжащие языки пламени",
+      "current": [
+        "визжащие языки пламени"
+      ]
+    },
+    {
+      "name": "treasure-pit",
+      "proposed": "яма с сокровищами",
+      "current": [
+        "яма с сокровищами"
+      ]
+    },
+    {
+      "name": "undead guardians",
+      "proposed": "стражи из числа нежити",
+      "current": [
+        "стражи из числа нежити"
+      ]
+    },
+    {
+      "name": "yokes",
+      "proposed": "ярма",
+      "current": [
+        "ярма"
+      ]
+    },
+    {
+      "name": "pry-beams",
+      "proposed": "брёвна-рычаги",
+      "current": [
+        "брёвна-рычаги"
+      ]
+    },
+    {
+      "name": "the carved Sun",
+      "proposed": "резное Солнце",
+      "current": [
+        "резное Солнце"
+      ]
+    },
+    {
+      "name": "Sun",
+      "proposed": "Солнце",
+      "current": [
+        "Солнце"
+      ]
+    },
+    {
+      "name": "magical power",
+      "proposed": "магическая мощь",
+      "current": [
+        "магическая мощь"
+      ]
+    },
+    {
+      "name": "Hastaltun of Athkatla",
+      "proposed": "Хасталтун из Аткатлы",
+      "current": [
+        "Хасталтун из Аткатлы"
+      ]
+    },
+    {
+      "name": "Hastaltun",
+      "proposed": "Хасталтун",
+      "current": [
+        "Хасталтун"
+      ]
+    },
+    {
+      "name": "Kalamdaer’s Hands",
+      "proposed": "«Длани Каламдаэра»",
+      "current": [
+        "«Длани Каламдаэра»"
+      ]
+    },
+    {
+      "name": "Kalamdaer",
+      "proposed": "Каламдаэр",
+      "current": [
+        "Каламдаэр"
+      ]
+    },
+    {
+      "name": "control devices",
+      "proposed": "приспособления для управления",
+      "current": [
+        "приспособления для управления"
+      ]
+    },
+    {
+      "name": "enspelled armbands",
+      "proposed": "зачарованные повязки на руку",
+      "current": [
+        "зачарованные повязки на руку"
+      ]
+    },
+    {
+      "name": "Halver Durstread",
+      "proposed": "Халвер Дёрстред",
+      "current": [
+        "Халвер Дёрстред"
+      ]
+    },
+    {
+      "name": "Halver",
+      "proposed": "Халвер",
+      "current": [
+        "Халвер"
+      ]
+    },
+    {
+      "name": "Durstread",
+      "proposed": "Дёрстред",
+      "current": [
+        "Дёрстред"
+      ]
+    },
+    {
+      "name": "the Dark Blessed",
+      "proposed": "Благословлённые Тьмой",
+      "current": [
+        "Благословлённые Тьмой"
+      ]
+    },
+    {
+      "name": "Dark Blessed",
+      "proposed": "Благословлённые Тьмой",
+      "current": [
+        "Благословлённые Тьмой"
+      ]
+    },
+    {
+      "name": "beams of magical force",
+      "proposed": "лучи магической силы",
+      "current": [
+        "лучи магической силы"
+      ]
+    },
+    {
+      "name": "Hallowed Hall",
+      "proposed": "Освящённый зал",
+      "current": [
+        "Освящённый зал"
+      ]
+    },
+    {
+      "name": "temple magics",
+      "proposed": "храмовая магия",
+      "current": [
+        "храмовая магия"
+      ]
+    }
+  ]
+}

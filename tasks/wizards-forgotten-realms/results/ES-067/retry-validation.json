@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "id": "ES-067",
+      "state": "working",
+      "title": "Эльминстер говорит. Итоговый сборник",
+      "originalTitle": "Wrapup Compilation",
+      "author": "Ed Greenwood",
+      "listedDate": "2003-05-14",
+      "date": "2026-12-29T04:24:00+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/es/20030514a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/es/20030514a",
+          "dnd/es/20030514a",
+          "Elminster Speaks Wrapup Compilation"
+        ]
+      ],
+      "local": 1,
+      "checksum": "6d07afaad2b947de58d4f7adcc0f2d891b016600121c1061488fa58065b6a2a6",
+      "checks": [],
+      "tests": {
+        "ok": false,
+        "errors": [
+          "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\ES_ARCHIVE.zip'"
+        ],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        },
+        "public/images/elminster-speaks-wrapup-compilation-1.jpg": {
+          "sha": "ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818",
+          "width": 269,
+          "height": 228,
+          "alt": "«Архив „Эльминстер говорит“». На обложке стопки книг, очки, перо и чернильница"
+        }
+      },
+      "terms": 25,
+      "absent": [],
+      "unused": [],
+      "headings": []
+    }
+  ]
+}

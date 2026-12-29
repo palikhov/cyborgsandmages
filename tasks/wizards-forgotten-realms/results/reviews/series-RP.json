@@ -1,0 +1,1844 @@
+{
+  "items": [
+    {
+      "id": "RP-001",
+      "state": "done",
+      "title": "Личности Королевств. Хемед",
+      "originalTitle": "Khemed",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-07-08",
+      "date": "2026-12-27T08:28:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010708b",
+          "dnd/rp/20010708b",
+          "Realms Personalities - Khemed"
+        ]
+      ],
+      "local": 1,
+      "checksum": "1923b53bd87b50452866291767d1fbee51156fe6886787b5f21c1021e9457832",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-khemed-1.jpg": {
+          "sha": "af47be4d37e23213e14f8cd2c7a52513e5828557a9833aac5ba31aa759c57f70",
+          "width": 197,
+          "height": 202,
+          "alt": "Хемед со шрамом на лице, в доспехе с шипами"
+        }
+      },
+      "terms": 104,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 101,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx",
+        "src/content/posts\\forgotten-realms\\realms-personalities-rornar-gordrinn.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 07/08/2001 Bhaelros' Blade By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20010708b",
+      "printId": "dnd/rp/20010708b",
+      "mdxSha256": "5da6fe90ca1e66910dc197bbd6827e4b898e509b57a7e1abd1f1a90d939da727",
+      "draftSha256": "de9dca8e232f408ddfa64517b5a917b9ceae93919b4f7fa1802190aa35bf1d9c",
+      "snapshotSha256": "67efaee229632f92b89d3c4b7281d398c07bc5027abd96bbbbc6437695b2847e",
+      "new": 24,
+      "changedLines": 5
+    },
+    {
+      "id": "RP-002",
+      "state": "done",
+      "title": "Личности Королевств. Рорнар Гордринн",
+      "originalTitle": "Rornar Gordrinn",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-07-18",
+      "date": "2026-12-27T08:31:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010718c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010718c",
+          "dnd/rp/20010718c",
+          "Realms Personalities - Rornar Gordrinn"
+        ]
+      ],
+      "local": 1,
+      "checksum": "de9fd1f33dac09e96044e48147d056c20a05a7604c1c7cdb743dd365d3fdd4e2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-khemed"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-rornar-gordrinn-1.jpg": {
+          "sha": "7f7fdbc185008cb386fedc893a4096bb64954beff53e336b91677a7add306849",
+          "width": 188,
+          "height": 213,
+          "alt": "Бородатый дварф Рорнар Гордринн с боевым молотом"
+        }
+      },
+      "terms": 145,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 140,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/08/2001 Orcs Beware! By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20010718c",
+      "printId": "dnd/rp/20010718c",
+      "mdxSha256": "455becfc39b046a7780bf4f1d0bfa807169d8af9f207f1c485f2e5c2e8e7e595",
+      "draftSha256": "f0d7cdabc666f2c8c729f7ac296a108a395ef4be64eb83c6264317e8fb753a47",
+      "snapshotSha256": "d782676bc1a7879d66e622836faede6001a53a1d0a884a7ad40245034574832c",
+      "new": 26,
+      "changedLines": 5
+    },
+    {
+      "id": "RP-003",
+      "state": "done",
+      "title": "Личности Королевств. Ириливар Селевессин",
+      "originalTitle": "Irilivar Celevessin",
+      "author": "Roger E. Moore",
+      "listedDate": "2001-07-25",
+      "date": "2026-12-27T08:34:18+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010725a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010725a",
+          "dnd/rp/20010725a",
+          "Realms Personalities - Irilivar Celevessin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cb804074401dd09f53143de96d345433506ee92e5c2be8f07e74606ac6f2b4a0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-irilivar-celevessin-1.jpg": {
+          "sha": "844d25aa40073f22cdcf1b7d8ede60807c0eaa914ce2017b70415dbb86285168",
+          "width": 239,
+          "height": 190,
+          "alt": "Ириливар в плаще и шапке с длинным пером скрестил руки на груди"
+        }
+      },
+      "terms": 143,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "внешность",
+        "предыстория",
+        "встреча-с-ириливаром"
+      ],
+      "references": 140,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/25/2001 Irilivar Celevessin by Roger E. Moore",
+      "subtitle": null,
+      "x": "fr/fx20010725a",
+      "printId": "dnd/rp/20010725a",
+      "mdxSha256": "4c593553efeb6fd295cca03bcbb5393ed5bdb8e197912254dc96b9aac2ce04fc",
+      "draftSha256": "77f3c4821325756d6f294fc3b8f375230172b745ea2f69e7a8daaebe097575cc",
+      "snapshotSha256": "707c022019ff3026931b55acf16c50d6f8f691aaf43798eb00160482edf11aa6",
+      "new": 25,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-004",
+      "state": "done",
+      "title": "Личности Королевств. Кала Грейкасл",
+      "originalTitle": "Cala Graycastle",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-08-22",
+      "date": "2026-12-27T08:37:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010822a",
+          "dnd/rp/20010822a",
+          "Realms Personalities - Cala Graycastle"
+        ]
+      ],
+      "local": 1,
+      "checksum": "7412a3a994ad3a24d22e7de652583742dceea6ee76d3c788d8d9817b82100f05",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-cala-graycastle-1.jpg": {
+          "sha": "94e4ec19108e112bb5ac781e72996d3f2338c34a8c46002a1afdd597c30a0783",
+          "width": 183,
+          "height": 223,
+          "alt": "Кала Грейкасл с тёмными полосами под глазами и луком в руке"
+        }
+      },
+      "terms": 113,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 110,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 08/22/2001 Cala Graycastle By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20010822a",
+      "printId": "dnd/rp/20010822a",
+      "mdxSha256": "45f7ff16d5acc83e6b72da00a8fe7df888745f8ff555e5d2854a5f08d51ece78",
+      "draftSha256": "c5cd4cb7520a2af9e648c3ab3bcc3e6fcb42b63f438f20b5dc59f2f84c91ab15",
+      "snapshotSha256": "fca91afeafcf9ba8baef836dc732dddf59e8f4fddc5b48141280c824289b0809",
+      "new": 23,
+      "changedLines": 4
+    },
+    {
+      "id": "RP-005",
+      "state": "done",
+      "title": "Личности Королевств. Рамас Фезим-Рет",
+      "originalTitle": "Ramas Fezim-Ret",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-10-24",
+      "date": "2026-12-27T08:39:27+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011024a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011024a",
+          "dnd/rp/20011024a",
+          "Realms Personalities - Ramas Fezim-Ret"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2738b3fbde7e20fb48ac7c6626dc2046efaffdda20330a75c444e8656d1780f4",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-ramas-fezim-ret-1.jpg": {
+          "sha": "c241ef2640d8b72721cc07cbea0d9a7dec09fe71aabdb0369d79864dbcb67e6f",
+          "width": 183,
+          "height": 223,
+          "alt": "Рамас Фезим-Рет в головной повязке, с короткой бородой и косичками по обе стороны лица"
+        }
+      },
+      "terms": 103,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 101,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 10/24/2001 Ramas Fezim-Ret By Sean K Reynolds",
+      "subtitle": null,
+      "x": "fr/fx20011024a",
+      "printId": "dnd/rp/20011024a",
+      "mdxSha256": "3421c0da0a7c2a6758e396b6b96c638603fabddade3a491a918f5c6adc166646",
+      "draftSha256": "42942398679a035c086d51dadeeb7d99beb095975129c970870e6cb9e3e4666e",
+      "snapshotSha256": "2b5ccfab867ab3d8a6bf86a00ccf9c18c0417c94f4e2d476dea541abb3c6d3ef",
+      "new": 17,
+      "changedLines": 4
+    },
+    {
+      "id": "RP-006",
+      "state": "done",
+      "title": "Личности Королевств. Маларк",
+      "originalTitle": "Malark",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-11-04",
+      "date": "2026-12-27T08:41:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104c",
+          "dnd/we/20011104c",
+          "Realms Personality: Malark - A Web Enhancement for Lords of Darkness"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8e862de095300678afd8bd9ca58cac476aa5b3a6c9177b6aff76efb519ad9c9e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-ashemmi"
+      ],
+      "outside": [
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-malark-1.jpg": {
+          "sha": "fad196dc49b3e79f01e93da65dca1794a121c44f08f99425cc55ff2a4f13b6db",
+          "width": 87,
+          "height": 84,
+          "alt": "Эмблема «Веб-дополнение» с восьмилучевой звездой на синем фоне"
+        }
+      },
+      "terms": 220,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 215,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realms-personalities-ashemmi.mdx"
+      ],
+      "sourceHeading": "Web Enhancements 11/04/2001 Realms Personality: Malark A Web Enhancement for Lords of Darkness By Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/we/we20011104c",
+      "printId": "dnd/we/20011104c",
+      "prior": "d3cba64689efb42781f4428be060db35316ced87f2879d597e3a335c4fbd1ea6",
+      "mdxSha256": "5b93a34d368b9fe9043488349531deed773dfc6f2dddd5319c1bd309341a8788",
+      "draftSha256": "7157b34dd96f3126bdd3a44e603143f4843cf592198edefc02f27842f453c9b4",
+      "snapshotSha256": "fa5de3b73a6d183b69c58f4253043894f5ebed7561e5a06a6d9139be3b1b7863",
+      "new": 37,
+      "changedLines": 7
+    },
+    {
+      "id": "RP-007",
+      "state": "done",
+      "title": "Личности Королевств. Ашемми",
+      "originalTitle": "Ashemmi",
+      "author": "Sean K Reynolds",
+      "listedDate": "2001-11-04",
+      "date": "2026-12-27T08:46:53+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104b",
+          "dnd/we/20011104b",
+          "Realms Personality: Ashemmi - A Web Enhancement for Lords of Darkness"
+        ]
+      ],
+      "local": 1,
+      "checksum": "fc3720acc776885e3d45819213f90542fd667d9fc90b77ff82bfffe77955a0f0",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-malark"
+      ],
+      "outside": [
+        "http://archive.wizards.com/forgottenrealms/FR_Bios_SeanR.asp",
+        "http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-malark-1.jpg": {
+          "sha": "fad196dc49b3e79f01e93da65dca1794a121c44f08f99425cc55ff2a4f13b6db",
+          "width": 87,
+          "height": 84,
+          "alt": "Эмблема «Веб-дополнение» с восьмилучевой звездой на синем фоне"
+        }
+      },
+      "terms": 159,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 155,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx",
+        "src/content/posts\\forgotten-realms\\realms-personalities-malark.mdx"
+      ],
+      "sourceHeading": "Web Enhancements 11/04/2001 Realms Personality: Ashemmi A Web Enhancement for Lords of Darkness By Sean K Reynolds",
+      "subtitle": null,
+      "x": "dnd/we/we20011104b",
+      "printId": "dnd/we/20011104b",
+      "mdxSha256": "8e325af9226f44e87fce71611bf596e5ffc158e1efff4aa2b3be59c5a6bf283b",
+      "draftSha256": "d7e8a576b42742178aba01dcd3fdfc8fdd91030d8c0c6aa6e10547a0ba1beb4c",
+      "snapshotSha256": "82b68428fc060c169545e5d04199defd13e162fd51e54fa131b8a135f5126899",
+      "new": 17,
+      "changedLines": 7
+    },
+    {
+      "id": "RP-008",
+      "state": "done",
+      "title": "Личности Королевств. Телиэн Колоара, истребительница иллитидов",
+      "originalTitle": "Teliene Coloara",
+      "author": "Ramon Arjona",
+      "listedDate": "2002-06-19",
+      "date": "2026-12-27T08:52:20+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020619rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020619rp",
+          "dnd/rp/20020619a",
+          "Realms Personalities - Teliene Coloara, the Illithid Slayer"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ec941e9622856a27f85fa2283a760b50e9f4901762100f295e57c50b9bef5b47",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.absinthe-literary-review.com",
+        "http://www.strangehorizons.com"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-teliene-coloara-1.jpg": {
+          "sha": "cf328f57a477c3ad29d5e13c8fb744c7adcc54dd8cfc0470c53899de2d903aaf",
+          "width": 166,
+          "height": 196,
+          "alt": "Телиэн Колоара с тёмной отметиной на лице и оружием в руках"
+        }
+      },
+      "terms": 186,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 182,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 06/19/2002 Teliene Coloara, the Illithid Slayer By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20020619rp",
+      "printId": "dnd/rp/20020619a",
+      "mdxSha256": "0161d7ec0f3e870af256ffdddcf8013f28ec8f64559abea4cf8326e68fe146f0",
+      "draftSha256": "89eea93ee0c064f0b70bd4dc045ec8a36b8a87f7132db494ac9fef88a131b16e",
+      "snapshotSha256": "d313054ec823854100a397bc83e4853e1f442e4da6048458d1f05155876da091",
+      "new": 55,
+      "changedLines": 8
+    },
+    {
+      "id": "RP-009",
+      "state": "done",
+      "title": "Личности Королевств. Джаурмаэль Речной Берег, мастер порталов",
+      "originalTitle": "Jhaurmael Riversedge",
+      "author": "Jeff Quick",
+      "listedDate": "2002-07-17",
+      "date": "2026-12-27T08:55:39+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020717rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020717rp",
+          "dnd/rp/20020717a",
+          "Realms Personalities - Jhaurmael Riversedge, Master of Portals"
+        ]
+      ],
+      "local": 1,
+      "checksum": "aaf8a2c783ac9c128ca5aafcd30f95688ac543a3327cf7ccd8d1964e23a4bc97",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-jhaurmael-riversedge-1.jpg": {
+          "sha": "6f5cacc92171d9f0554ad2883880994a46ae78da953ac9e82574c1907a6bfc1e",
+          "width": 154,
+          "height": 191,
+          "alt": "Джаурмаэль Речной Берег в обруче с камнем и длинных серьгах, с тёмными полосами под глазами"
+        }
+      },
+      "terms": 190,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 185,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portal-master-portals.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 07/17/2002 Jhaurmael Riversedge, Master of Portals By Jeff Quick",
+      "subtitle": null,
+      "x": "fr/fx20020717rp",
+      "printId": "dnd/rp/20020717a",
+      "mdxSha256": "142047e331833062120517e7453925a76106e11bc03e5dd68456b4f6de8722db",
+      "draftSha256": "ef881dbda60b8a43f81a17d890d1c88bae98d9be3bd902b2fa03290ed8b98767",
+      "snapshotSha256": "44ce001e13742ec6236f68dadff3ac70c689b889c033adc87d0232c1bbeb0909",
+      "new": 21,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-010",
+      "state": "done",
+      "title": "Личности Королевств. Акордия Фарн, мать Эклавадры Фарн",
+      "originalTitle": "Akordia Pharn",
+      "author": "Ramon Arjona",
+      "listedDate": "2002-08-14",
+      "date": "2026-12-27T09:02:36+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020814rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020814rp",
+          "dnd/rp/20020814a",
+          "Realms Personalities - Akordia Pharn, Mother of Eclavdra Pharn"
+        ]
+      ],
+      "local": 1,
+      "checksum": "f9c220369f4298429261ba8a534ade2d7437c1c402a53fd0b314a06f0434ffbf",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://www.absinthe-literary-review.com",
+        "http://www.strangehorizons.com"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-akordia-pharn-1.jpg": {
+          "sha": "a02064f86d99e5428d387815fae72b02dd83a1e6a4aad4c4313b947e684c703f",
+          "width": 154,
+          "height": 184,
+          "alt": "Акордия Фарн в капюшоне"
+        }
+      },
+      "terms": 248,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 243,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 08/14/2002 Akordia Pharn, Mother of Eclavdra Pharn By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20020814rp",
+      "printId": "dnd/rp/20020814a",
+      "mdxSha256": "c48143d77a7343be32496b55445a5ff1194d6d6fe005fe7c6ba0d6b3fb60beb8",
+      "draftSha256": "15d543e7db1da6824979e5bbe3f7d3958536c8cf8368aaff4c52f4a4f1b1ac12",
+      "snapshotSha256": "f1effb327473d55c60858bdaf23dfe7ed2e5b98acac0d8cd198dd42615859fc4",
+      "new": 46,
+      "changedLines": 11
+    },
+    {
+      "id": "RP-011",
+      "state": "done",
+      "title": "Личности Королевств. Тордек Камнелом, дуэргар-клерик Морадина",
+      "originalTitle": "Thordek Stonebreaker",
+      "author": "Ramon Arjona",
+      "listedDate": "2002-09-11",
+      "date": "2026-12-27T09:06:19+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20020911rp",
+          "dnd/rp/20020911a",
+          "Realms Personalities - Thordek Stonebreaker, Duergar Cleric of Moradin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0c69c1a687d87a6833aaeeb20d457a6b92675cfea770afdf065f161fa1e79139",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?88686",
+        "http://archive.wizards.com/catalog/product.asp?WTC11964",
+        "http://www.absinthe-literary-review.com",
+        "http://www.strangehorizons.com"
+      ],
+      "count": 4,
+      "files": {
+        "public/images/realms-personalities-thordek-stonebreaker-1.jpg": {
+          "sha": "eb4a9fc61de17a7f331afca55df9fc4970d5fde81671f4fc47f89a6e439fa023",
+          "width": 178,
+          "height": 224,
+          "alt": "Тордек Камнелом с густыми бровями и длинной бородой, с молотом у плеча"
+        }
+      },
+      "terms": 171,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 166,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 09/11/2002 Thordek Stonebreaker, Duergar Cleric of Moradin By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20020911rp",
+      "printId": "dnd/rp/20020911a",
+      "mdxSha256": "5e8b25ed33ed20d92240bb879c66dda6ab4f607f6b212ec9ad089bed5b7746db",
+      "draftSha256": "a2c83dab133b93de1d74fd10f2526cd06500162b58800d638192183638caff6a",
+      "snapshotSha256": "ecd526cc0d6cf8adc8a82a0a5219edb772efc86f75c249ae645ac4ed62a1189f",
+      "new": 25,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-012",
+      "state": "done",
+      "title": "Личности Королевств. Метраммар Аэрасуме",
+      "originalTitle": "Methrammar Aerasume",
+      "author": "Gwendolyn F.M. Kestrel",
+      "listedDate": "2002-10-09",
+      "date": "2026-12-27T09:10:48+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021009rp",
+          "dnd/rp/20021009a",
+          "Realms Personalities - Methrammar Aerasumé"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8fceed4a1e5c92d9c0a97932ad1243ed09469a72563bc1856b77487cab0d9587",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/catalog/product.asp?wtc11836",
+        "http://www.andycollins.net"
+      ],
+      "count": 2,
+      "files": {
+        "public/images/realms-personalities-methrammar-aerasume-1.jpg": {
+          "sha": "a0bc5fc2f4779cccabb86432d8839c7dc4f95a9f47b406c0e565afc1724bc188",
+          "width": 182,
+          "height": 178,
+          "alt": "Метраммар Аэрасуме с колчаном стрел за плечом"
+        }
+      },
+      "terms": 268,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 262,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 10/09/2002 Methrammar Aerasumé By Gwendolyn F.M. Kestrel",
+      "subtitle": null,
+      "x": "fr/fx20021009rp",
+      "printId": "dnd/rp/20021009a",
+      "mdxSha256": "9f06278f657d397b8562ee4d4c2e618cb7c7fd75df3a7d24f96f699c45baf666",
+      "draftSha256": "5f5ea39e83c1bd1d2e405a36dd56672a006fc189df4cc9ece9ef29da13608834",
+      "snapshotSha256": "a401798c7a40aca48a06b418592a16b5308242f6744b0f27c2022eed94b3b1d7",
+      "new": 40,
+      "changedLines": 7
+    },
+    {
+      "id": "RP-013",
+      "state": "done",
+      "title": "Личности Королевств. Синдониш, монах Жёлтой Розы",
+      "originalTitle": "Sindonish",
+      "author": "Robert Wiese",
+      "listedDate": "2002-11-06",
+      "date": "2026-12-27T09:15:50+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021106rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021106rp",
+          "dnd/rp/20021106a",
+          "Realms Personalities - Sindonish, Monk of the Yellow Rose"
+        ]
+      ],
+      "local": 1,
+      "checksum": "363bbf698fd22e5717aa2f0ebee548279b432b7b77b50e8f7d89a6a77f020184",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-sindonish-1.jpg": {
+          "sha": "6182fe911d129b96d3d0b2ab1ae30c8134c34d5979fbe452b5f9bf0eb2a116be",
+          "width": 151,
+          "height": 179,
+          "alt": "Синдониш в чёрной маске, открывающей только глаза"
+        }
+      },
+      "terms": 192,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 189,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 11/06/2002 Sindonish, Monk of the Yellow Rose By Robert Wiese",
+      "subtitle": null,
+      "x": "fr/fx20021106rp",
+      "printId": "dnd/rp/20021106a",
+      "mdxSha256": "144513abfc7f7929eb16ab999bac53a60753cb85146e7c5db6cd66901e9f3bba",
+      "draftSha256": "47aa053f657016eefb8c8ba068b587b46abc7d9c5dd4aff669aaa4f626b9ee45",
+      "snapshotSha256": "bbfef6be969e573f747187717b040f6fdb1f613d602be7abc32a23a3c773d811",
+      "new": 55,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-014",
+      "state": "done",
+      "title": "Личности Королевств. Селина Вархаст, убийца-псионик",
+      "originalTitle": "Selinah Varhast",
+      "author": "Robert Wiese",
+      "listedDate": "2002-12-04",
+      "date": "2026-12-27T09:23:07+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20021204rp",
+          "dnd/rp/20021204a",
+          "Realms Personalities - Selinah Varhast, Psychic Assassin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9344b96b0d32ee4e628f3c3ac9448b536602b64622054398d86988e8af0324ec",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/dnd/main.asp?x=dnd/psi/welcome,3"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/realms-personalities-selinah-varhast-1.jpg": {
+          "sha": "732a4fd277fbab1db113c9d576c23b5488aebc2187c610ecdcef39e605e6d56a",
+          "width": 155,
+          "height": 186,
+          "alt": "Селина Вархаст с длинными чёрными волосами оглядывается через плечо"
+        }
+      },
+      "terms": 264,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "псионический-вариант",
+        "вариант-с-чародейкой",
+        "-нестандартные-правила",
+        "навыки-которых-нет-в-книге-игрока",
+        "черты-которых-нет-ни-в-книге-игрока-ни-в-руководстве-по-псионике",
+        "заклинания-которых-нет-в-книге-игрока"
+      ],
+      "references": 260,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\portals-in-time.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 12/04/2002 Selinah Varhast, Psychic Assassin By Robert Wiese",
+      "subtitle": null,
+      "x": "fr/fx20021204rp",
+      "printId": "dnd/rp/20021204a",
+      "mdxSha256": "5eebee856e69ca3b63e808d7f63ae09b53b941d22f35ccdfd8e76cf2afc8d440",
+      "draftSha256": "95546ede29e1d535731d9612fd75d04aba54ca477a397da071e500bdf19ca1d1",
+      "snapshotSha256": "a2d40ab27903dfe2258d43e65f4cb64956400edbe98cfd304b810eb88792f944",
+      "new": 63,
+      "changedLines": 11
+    },
+    {
+      "id": "RP-015",
+      "state": "done",
+      "title": "Личности Королевств. Алак Абаэйр, дроу-убийца",
+      "originalTitle": "Alak Abaeir",
+      "author": "Ramon Arjona",
+      "listedDate": "2003-01-01",
+      "date": "2026-12-27T09:27:43+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20030101rp",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20030101rp",
+          "dnd/rp/20030101a",
+          "Realms Personalities - Alak Abaeir, Drow Assassin"
+        ]
+      ],
+      "local": 1,
+      "checksum": "27d624addd1879a4805aec8ea3c5daafb750aab5deb39442b683422e9cae2a5d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-alak-abaeir-1.jpg": {
+          "sha": "156436932c65298092bea2f6aadd89fff7b61586174e50278455c59c4900af1d",
+          "width": 177,
+          "height": 279,
+          "alt": "Алак Абаэйр, остроухий дроу с двумя длинными прядями по бокам лица"
+        }
+      },
+      "terms": 195,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 188,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 01/01/2003 Alak Abaeir, Drow Assassin By Ramon Arjona",
+      "subtitle": null,
+      "x": "fr/fx20030101rp",
+      "printId": "dnd/rp/20030101a",
+      "mdxSha256": "0d699a30e0c4e3bd59929d4cec18dc5d0b7341dacfd44b254f35d0370bb5f4c6",
+      "draftSha256": "beeeebe99ccefff2d75a9707df645df1f382288ac349f7f372a0b2968b8a0da3",
+      "snapshotSha256": "2876ebb0dc66f77c1f18b087c38ddf1ab4c007d9b69fd5609cf1bffb5d1e1277",
+      "new": 28,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-016",
+      "state": "done",
+      "title": "Личности Королевств. Джесанта Берил, нарская укротительница демонов",
+      "originalTitle": "Jesanta Beril",
+      "author": "Morrie Mullins",
+      "listedDate": "2003-05-28",
+      "date": "2026-12-27T09:31:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20030528a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20030528a",
+          "dnd/rp/20030528a",
+          "Realms Personalities: Jesanta Beril, Nar Demonbinder"
+        ]
+      ],
+      "local": 1,
+      "checksum": "eb4f863ce3c0562e008d0395b19033abf0e6971d3ded9d5f91f2c64d1bb843e1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-jesanta-beril-1.jpg": {
+          "sha": "cfc0502a577fc2928ad3bfe9c0cb293effd431a51e6862d11af7fc9d08f7b6c5",
+          "width": 181,
+          "height": 217,
+          "alt": "Джесанта Берил с чёрным узором в виде солнца вокруг правого глаза"
+        }
+      },
+      "terms": 319,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "межпространственное-заклинание-метамагия-metamagic",
+        "об-авторе"
+      ],
+      "references": 314,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 05/28/2003 Jesanta Beril, Nar Demonbinder By Morrie Mullins",
+      "subtitle": null,
+      "x": "dnd/rp/20030528a",
+      "printId": "dnd/rp/20030528a",
+      "mdxSha256": "07c53842123062b23df41a6fd1503593c2007c04880276e8ab19c0ba3f38717b",
+      "draftSha256": "9d8edc79cb4aade602509322914310a020bc35bad301769e91bb4d6c6f73e0ff",
+      "snapshotSha256": "9ea90481f7dec97d4ab6a5c51b25d4a3241ec8852b7c3fe0890afedd110df006",
+      "new": 67,
+      "changedLines": 12
+    },
+    {
+      "id": "RP-017",
+      "state": "done",
+      "title": "Личности Королевств. Лирела Драмсингер, мастер Арфистов",
+      "originalTitle": "Lirela Drumsinger",
+      "author": "Skip Williams and Ed Greenwood",
+      "listedDate": "2003-07-02",
+      "date": "2026-12-27T09:35:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20030702a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20030702a",
+          "dnd/rp/20030702a",
+          "Realms Personalities: Lirela Drumsinger, Master Harper"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e069263c20c3b239bc63542f9689bd7d800092118315eb40febb372fddf57264",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-lirela-drumsinger-1.jpg": {
+          "sha": "98f149d33ec44cf2342cd5c095d8c4355684b1883370d6b1ae9dbaab7b0a5923",
+          "width": 187,
+          "height": 221,
+          "alt": "Лирела Драмсингер с прямой чёлкой и узорчатым воротником"
+        }
+      },
+      "terms": 240,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 237,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/02/2003 Lirela Drumsinger, Master Harper By Skip Williams and Ed Greenwood",
+      "subtitle": null,
+      "x": "dnd/rp/20030702a",
+      "printId": "dnd/rp/20030702a",
+      "mdxSha256": "950fa6318a2f20b1cbdb78c2bb7f4c6869e42c5d52317472c4dc9d14cd5fcdbb",
+      "draftSha256": "e5a4466a8738e370d525470edb478de6014a50d2b59fc62d7fe1d0f3d166eab6",
+      "snapshotSha256": "7543b87f78659b3b71aa3dd5b0c92cbba3c247efbd5aef753be03966e5f032e2",
+      "new": 43,
+      "changedLines": 13
+    },
+    {
+      "id": "RP-018",
+      "state": "done",
+      "title": "Личности Королевств. Перинса Фалмарья по прозвищу Странница",
+      "originalTitle": "Perinsa Falmarya the Wanderer",
+      "author": "Robert Wiese",
+      "listedDate": "2003-08-13",
+      "date": "2026-12-27T09:40:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20030813a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20030813a",
+          "dnd/rp/20030813a",
+          "Realms Personalities: Perinsa Falmarya the Wanderer"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ff19fa0b7d0005d8a68ec23c73b887506bfc5f4ff5b9e4b79b0f6abeeb60098e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-perinsa-falmarya-the-wanderer-1.jpg": {
+          "sha": "c61712eaf3734fc5b71aad95aa9c354d4f576ae52bb6e5dda61900543c799503",
+          "width": 194,
+          "height": 268,
+          "alt": "Перинса Фалмарья с длинными тёмными волосами и повязкой на шее"
+        }
+      },
+      "terms": 202,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 196,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 08/13/2003 Perinsa Falmarya the Wanderer By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20030813a",
+      "printId": "dnd/rp/20030813a",
+      "mdxSha256": "f5151717d9ed3963c0726d88e91992377f0a7f83e8b6ed5043557f930094ad86",
+      "draftSha256": "55ebf95b789b951344d58aecfe5a130228e6a07886dfd9e0517a3469b114251a",
+      "snapshotSha256": "8d28d1bc1077e45a5f3ead3b62ca5f9153ff965266ca1df994a69bccf036754e",
+      "new": 36,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-019",
+      "state": "done",
+      "title": "Личности Королевств. Диэдора, Дитя Тени",
+      "originalTitle": "Diedora Shadow’s Child",
+      "author": "Robert Wiese",
+      "listedDate": "2003-09-24",
+      "date": "2026-12-27T09:44:10+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20030924a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20030924a",
+          "dnd/rp/20030924a",
+          "Realms Personalities: Diedora Shadow's Child"
+        ]
+      ],
+      "local": 1,
+      "checksum": "f56ebf7729bafd7ce88720ac6a70189035bd0679a0b5551815dc12f4d41b35cd",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-diedora-shadows-child-1.jpg": {
+          "sha": "1aa68b125c15a382dfdfc3faa2be4c662159250f20a0abd6cc93116478c077cd",
+          "width": 177,
+          "height": 219,
+          "alt": "Диэдора, Дитя Тени, с длинными тёмными волосами, оглядывается через плечо"
+        }
+      },
+      "terms": 252,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 247,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 09/24/2003 Diedora Shadow's Child By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20030924a",
+      "printId": "dnd/rp/20030924a",
+      "mdxSha256": "5a347399f4ed624ba438b0642674c9cd544946525e1df8040de6efb974ec5d55",
+      "draftSha256": "79898ac80ffc29b6cdb05f3349fe463d83d7fa9a0bf2bb3b6d508c636bbfe45c",
+      "snapshotSha256": "553074f0ec34612315dc138a1693036aebae3428816d2ebb219da4307a9959ba",
+      "new": 33,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-020",
+      "state": "done",
+      "title": "Личности Королевств. Риггилла Тёмная",
+      "originalTitle": "Riggilla the Dark",
+      "author": "Robert Wiese",
+      "listedDate": "2003-10-08",
+      "date": "2026-12-27T09:49:25+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20031008a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20031008a",
+          "dnd/rp/20031008a",
+          "Realms Personalities: Riggilla the Dark"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a533a3687ae277a8025f8aca783e95f89a437582f5640615429af4f7d1ca2809",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-riggilla-the-dark-1.jpg": {
+          "sha": "c11cecd6419e236a675695610ee5c088746fce733dc5c12df704df3424757bd8",
+          "width": 174,
+          "height": 216,
+          "alt": "Риггилла Тёмная с коротко остриженными волосами и заострёнными ушами"
+        }
+      },
+      "terms": 234,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 229,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 10/08/2003 Riggilla the Dark By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20031008a",
+      "printId": "dnd/rp/20031008a",
+      "mdxSha256": "610f2581892a8be4d31f4789128acb9d37060c7d83ccbf3b739d140943816dc1",
+      "draftSha256": "ea5c8de42e75127a6b2d08b33f057ca3a6e280725932337c37917c5681a62554",
+      "snapshotSha256": "d38ef03979d1e6acf866f95ef8a88fa7ba952bdc61b88a0b216367ef1fab9edf",
+      "new": 40,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-021",
+      "state": "done",
+      "title": "Личности Королевств. Нашим из Опустошённого леса",
+      "originalTitle": "Nashyim of the Desolated Wood",
+      "author": "Robert Wiese",
+      "listedDate": "2003-11-05",
+      "date": "2026-12-27T09:54:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20031105a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20031105a",
+          "dnd/rp/20031105a",
+          "Realms Personalities: Nashyim of the Desolated Wood"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2a9c9517d199049d7779f8513632e9f6de26fe051c8763e5e189cb1f8380f970",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/176650000"
+      ],
+      "count": 1,
+      "files": {
+        "public/images/realms-personalities-nashyim-of-the-desolated-wood-1.jpg": {
+          "sha": "207f7c2cb3e8a3732f2bb6f129b04c7dc39302a94ee11dad59ad75af737450eb",
+          "width": 200,
+          "height": 218,
+          "alt": "Фигура с деревянным посохом на фоне трёх прозрачных сфер"
+        },
+        "public/images/realms-personalities-nashyim-of-the-desolated-wood-2.jpg": {
+          "sha": "2b06c47912ff9bb48633d97dc26d7c4586395a7ff15c29c8d6f6df90163cdf1a",
+          "width": 200,
+          "height": 300,
+          "alt": "Нашим с ветвистыми рогами и глефой, у его ног два зверя"
+        }
+      },
+      "terms": 239,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 234,
+      "incoming": [
+        "src/content/posts\\forgotten-realms\\realms-personalities-vishara.mdx"
+      ],
+      "sourceHeading": "Realms Personalities 11/05/2003 Nashyim of the Desolated Wood By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20031105a",
+      "printId": "dnd/rp/20031105a",
+      "mdxSha256": "9c8932cf6330c24efc38524e1efc77b6d1f6e1b4714b84dc31f13ebff7f01bc5",
+      "draftSha256": "e7a1adef9dba644953f2f42a1f567c18977978b6e14c9e040dd75fa1e101f76b",
+      "snapshotSha256": "c1c05cded20970e0a30f52f9f106d387cce2bfbe2782ab476c595e2ead60ec0f",
+      "new": 57,
+      "changedLines": 9
+    },
+    {
+      "id": "RP-022",
+      "state": "done",
+      "title": "Личности Королевств. Вишара «Длань Миликки»",
+      "originalTitle": "Vishara “The Arm of Mielikki”",
+      "author": "Robert Wiese",
+      "listedDate": "2003-12-03",
+      "date": "2026-12-27T09:58:55+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20031203a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20031203a",
+          "dnd/rp/20031203a",
+          "Realms Personalities: Vishara \"The Arm of Mielikki\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "bee33771859309dbc2f6b1891121f62c9fc7071252b367f3295c0a07b85cee0e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [
+        "/posts/forgotten-realms/realms-personalities-nashyim-of-the-desolated-wood"
+      ],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-vishara-1.jpg": {
+          "sha": "f116d6825bd3add055929c53809e15ae4183d47b281a7b0804255e30da88ad86",
+          "width": 205,
+          "height": 247,
+          "alt": "Вишара «Длань Миликки» с собранными в хвост волосами и шипами на наруче"
+        }
+      },
+      "terms": 226,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 220,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 12/03/2003 Vishara \"The Arm of Mielikki\" By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20031203a",
+      "printId": "dnd/rp/20031203a",
+      "mdxSha256": "9c2ab76dcd001e18b92b97274984891dedfd41da2b955e4392dad8e8623ac809",
+      "draftSha256": "da1f55a068655ed28e480b6a91a91cb05011370e5e6f4cf3a21d443f3a3deaff",
+      "snapshotSha256": "c2392c653822a985b74872473aea257f87f6e34edde4889c6c662bb6df87fe48",
+      "new": 38,
+      "changedLines": 8
+    },
+    {
+      "id": "RP-023",
+      "state": "done",
+      "title": "Личности Королевств. Надул ДаРони",
+      "originalTitle": "Nadul DaRoni",
+      "author": "Thomas M. Costa",
+      "listedDate": "2004-01-14",
+      "date": "2026-12-28T23:20:09+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040114a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040114a",
+          "dnd/rp/20040114a",
+          "Realms Personalities: Nadul DaRoni"
+        ]
+      ],
+      "local": 1,
+      "checksum": "69b97ec7049a01aa796e08e7f0a7ba39d43a3c9c41ff78bd3ac02d3ae733dda3",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-nadul-daroni-1.jpg": {
+          "sha": "8eaa31e6c0a862970bbce6fc92af756854476047d0f7037e9d5d0f6c61fa4564",
+          "width": 202,
+          "height": 244,
+          "alt": "Бородатый гном Надул ДаРони с навесным замком в руках и мышью на плече"
+        }
+      },
+      "terms": 463,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 457,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 01/14/2004 Nadul DaRoni By Thomas M. Costa",
+      "subtitle": null,
+      "x": "dnd/rp/20040114a",
+      "printId": "dnd/rp/20040114a",
+      "mdxSha256": "559c9645c312fc5f744ebb00e89148463bcbf32c395b32604a674011d5684eb5",
+      "draftSha256": "d4eec23274a8632e6c1b9850464d75c5cddb064be275a03526df33cbeeabdcd6",
+      "snapshotSha256": "86b47491d7c3cfa0241d71bcea8e8efe2b0e0c3d8fcf8677fd5d4668abca61b2",
+      "new": 139,
+      "changedLines": 19
+    },
+    {
+      "id": "RP-024",
+      "state": "done",
+      "title": "Личности Королевств. Халмут Бруил, «Лорд Ключей»",
+      "originalTitle": "Halmuth Bruil, “The Lord of Keys”",
+      "author": "Eric Haddock",
+      "listedDate": "2004-02-11",
+      "date": "2026-12-28T23:24:52+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040211a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040211a",
+          "dnd/rp/20040211a",
+          "Realms Personalities: Halmuth Bruil, \"The Lord of Keys\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "4c8a8dda4bc82b2744c13f9cb7bc7fbb6401f4ebe335382b201840d774c43b7d",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 129,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 126,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 02/11/2004 Halmuth Bruil, \"The Lord of Keys\" By Eric Haddock",
+      "subtitle": null,
+      "x": "dnd/rp/20040211a",
+      "printId": "dnd/rp/20040211a",
+      "mdxSha256": "c806f14345c44bd5bc57eb1ace6a28b4f6e57479d1aaa6ba2c48b316ed8de93f",
+      "draftSha256": "297ceea3a8d37f77bac96100efd34718e8f6d775c86be280ea6c4ffe3135dedf",
+      "snapshotSha256": "ef29e41caa24bcce38d4d460093803d4eb362d5092574eac9ec7d78c3f9cbf89",
+      "new": 31,
+      "changedLines": 6
+    },
+    {
+      "id": "RP-025",
+      "state": "done",
+      "title": "Личности Королевств. Морнгрим Амкатра, «Лорд Тенистой Долины»",
+      "originalTitle": "Mourngrym Amcathra, “Lord of Shadowdale”",
+      "author": "Mike Boozer",
+      "listedDate": "2004-04-28",
+      "date": "2026-12-28T23:28:47+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040428a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040428a",
+          "dnd/rp/20040428a",
+          "Realms Personalities: Mourngrym Amcathra, \"Lord of Shadowdale\""
+        ]
+      ],
+      "local": 1,
+      "checksum": "1c4ebfd71ae56df4e7be46b5f9c6e3889e3438016ad884e95544856f96eb00e8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 165,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 162,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 04/28/2004 Mourngrym Amcathra, \"Lord of Shadowdale\" By Mike Boozer",
+      "subtitle": null,
+      "x": "dnd/rp/20040428a",
+      "printId": "dnd/rp/20040428a",
+      "mdxSha256": "f0905f86eb77446f8dc4106b6020eab3e531c1a986c88285b8dbd497fe68c98d",
+      "draftSha256": "40f5af63bb14d64c1495b0342471298845f5d5eb233d572ba45c16efce6e4f38",
+      "snapshotSha256": "a473ace721117905307530f657de40f7dc60f178037a199881fbecc95478cd49",
+      "new": 38,
+      "changedLines": 5
+    },
+    {
+      "id": "RP-026",
+      "state": "done",
+      "title": "Личности Королевств. Канг Ю",
+      "originalTitle": "Kang Yu",
+      "author": "Christopher Lindsay",
+      "listedDate": "2004-05-05",
+      "date": "2026-12-28T23:34:06+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040505a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040505a",
+          "dnd/rp/20040505a",
+          "Realms Personalities: Kang Yu"
+        ]
+      ],
+      "local": 1,
+      "checksum": "145104505ef57ae81e62579632cb73d5dfca3429421db44269454b469ab4ad8c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 179,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "канг-ю-сегодня",
+        "об-авторе"
+      ],
+      "references": 176,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 05/05/2004 Kang Yu By Christopher Lindsay",
+      "subtitle": null,
+      "x": "dnd/rp/20040505a",
+      "printId": "dnd/rp/20040505a",
+      "mdxSha256": "9af68eaf05e1377822415c89a747259a97b2efa2207d0bc1bcc40cfeca2a2a7a",
+      "draftSha256": "1e88bb3a7f03551682f8475855c6f258bbf848915efcb9a6bdfc55f73058be1a",
+      "snapshotSha256": "adc1ba57b007eb438034d0d2ce00bb1df7036fe53a6b3da18ef5741c2310cb1b",
+      "new": 30,
+      "changedLines": 8
+    },
+    {
+      "id": "RP-027",
+      "state": "done",
+      "title": "Личности Королевств. Абаладжар Осерат, охотник на магов",
+      "originalTitle": "Abalajar Ocerat, Magehunter",
+      "author": "Robert Wiese",
+      "listedDate": "2004-06-30",
+      "date": "2026-12-28T23:37:14+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040630a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040630a",
+          "dnd/rp/20040630a",
+          "Realms Personalities: Abalajar Ocerat, Magehunter"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a615b683d2ccfd0a7a541d5387882ec0eb13faf17cbf3f54a8b9f3871818a5d8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {},
+      "terms": 279,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 275,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 06/30/2004 Abalajar Ocerat, Magehunter By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20040630a",
+      "printId": "dnd/rp/20040630a",
+      "mdxSha256": "02fe41b4661c5c67e6f4d3378c9d006d981e225bdc037fbe8b207e0e7eaca829",
+      "draftSha256": "cd9194379ddd6a1657c15e2bea24f0137ccd578a5ff3e8b38ea37ebcc945f4df",
+      "snapshotSha256": "342ddfd4681c3cc6d8a8ba6da70c9f9a1863e22c8127880215d843e783388612",
+      "new": 32,
+      "changedLines": 10
+    },
+    {
+      "id": "RP-028",
+      "state": "done",
+      "title": "Личности Королевств. Гиз’кит, приверженец истинного Ссета",
+      "originalTitle": "Ghiz’kith, Devotee of the True Sseth",
+      "author": "Christopher Lindsay",
+      "listedDate": "2004-07-14",
+      "date": "2026-12-28T23:43:47+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040714a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040714a",
+          "dnd/rp/20040714a",
+          "Realms Personalities: Ghiz'kith, Devotee of the True Sseth"
+        ]
+      ],
+      "local": 1,
+      "checksum": "b5e05d86e60c859c01fbd685ab32ff9f32453604d1f5f2d9b41d755dd6b355f7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "http://archive.wizards.com/default.asp?x=products/fracc/965660000"
+      ],
+      "count": 1,
+      "files": {},
+      "terms": 355,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 350,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 07/14/2004 Ghiz'kith, Devotee of the True Sseth By Christopher Lindsay",
+      "subtitle": null,
+      "x": "dnd/rp/20040714a",
+      "printId": "dnd/rp/20040714a",
+      "mdxSha256": "72d77404486e1c43825bb8682a7105dff8dfd8041d6373da23df5f7a81a8df79",
+      "draftSha256": "67ac7a698083831aaa2cfd43d297a1a89d56c7eb8de1f351b9c49034619ca2eb",
+      "snapshotSha256": "ccad0e95c46043effbcdc6912a67395a441f604a7b096f265fc447786b5d98f8",
+      "new": 46,
+      "changedLines": 8
+    },
+    {
+      "id": "RP-029",
+      "state": "done",
+      "title": "Личности Королевств. Филдрин Одиннадцати Стульев",
+      "originalTitle": "Fyldrin of the Eleven Chairs",
+      "author": "Robert Wiese",
+      "listedDate": "2004-09-01",
+      "date": "2026-12-28T23:48:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20040901a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20040901a",
+          "dnd/rp/20040901a",
+          "Realms Personalities: Fyldrin of the Eleven Chairs"
+        ]
+      ],
+      "local": 1,
+      "checksum": "38ca440ce32a8d658b711486fb267fd024c4366c8be6e1e8f53d51f577c97436",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-fyldrin-of-the-eleven-chairs-1.jpg": {
+          "sha": "cc90a64f435f300225ba66bfcd1920cb671acd712c2323fe7ee7941af2085421",
+          "width": 169,
+          "height": 205,
+          "alt": "Бритоголовый Филдрин смотрит вправо. За плечом видна рукоять меча."
+        }
+      },
+      "terms": 249,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 244,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 09/01/2004 Fyldrin of the Eleven Chairs By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20040901a",
+      "printId": "dnd/rp/20040901a",
+      "mdxSha256": "71fa7a8656af316c1da2a596c0d5616b35659152102dceee17166b3d0eef3142",
+      "draftSha256": "674023fe1a6b3aaf848dc37ddbe160098698658dc7e43dcbb87d62f825d02942",
+      "snapshotSha256": "8bc7df4c277666ad513af84848d989e28c30214c73d4b1df7500ea16b87d7c3d",
+      "new": 55,
+      "changedLines": 11
+    },
+    {
+      "id": "RP-030",
+      "state": "done",
+      "title": "Личности Королевств. Дауфал, Опасный Бык",
+      "originalTitle": "Dauphal, the Dangerous Bull",
+      "author": "Robert Wiese",
+      "listedDate": "2004-12-01",
+      "date": "2026-12-28T23:52:40+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/rp/20041201a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/rp/20041201a",
+          "dnd/rp/20041201a",
+          "Realms Personalities: Dauphal, the Dangerous Bull"
+        ]
+      ],
+      "local": 1,
+      "checksum": "914debb6e75733e5e7b3760dcc3b111a469ffd50322404426593639e7810ce07",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/realms-personalities-dauphal-1.jpg": {
+          "sha": "6e1430f6a3e87ff1aff15d952ae7d1410eff359e9a962d492725828ce08df02d",
+          "width": 248,
+          "height": 236,
+          "alt": "Дауфал, локсо с двумя хоботами и длинными изогнутыми бивнями"
+        }
+      },
+      "terms": 350,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "черты-из-дополнительных-книг",
+        "об-авторе"
+      ],
+      "references": 344,
+      "incoming": [],
+      "sourceHeading": "Realms Personalities 12/01/2004 Dauphal, the Dangerous Bull By Robert Wiese",
+      "subtitle": null,
+      "x": "dnd/rp/20041201a",
+      "printId": "dnd/rp/20041201a",
+      "mdxSha256": "33a8f1096f816228d8d25f1dcd642bbe5b78e5a1474e8607ebad9739afb4c85e",
+      "draftSha256": "d0e9f224298d9e6738444aecfc59c06a304280769a9aae7c3938bb956eacd7f4",
+      "snapshotSha256": "3fc350494558718f23a9f8bda2bf5f8af28da537cb445bc6d40c26c779e3ef5f",
+      "new": 58,
+      "changedLines": 15
+    }
+  ],
+  "pairs": 6582,
+  "uniqueImages": 25,
+  "new": 1245,
+  "changedLines": 269
+}

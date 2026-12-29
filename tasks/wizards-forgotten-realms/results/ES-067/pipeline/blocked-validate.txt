@@ -1,0 +1,15 @@
+$ node scripts/publish-translation.mjs "validate" "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\drafts\\ES-067\\publication.json"
+{
+  "ok": false,
+  "errors": [
+    "File download: ENOENT: no such file or directory, stat 'D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\public\\files\\downloads\\ES_ARCHIVE.zip'"
+  ],
+  "warnings": [],
+  "images": 2,
+  "terminology": {
+    "sourceChecked": true,
+    "diagnostics": []
+  },
+  "mode": "validate"
+}
+[ELIFECYCLE] Command failed with exit code 1.

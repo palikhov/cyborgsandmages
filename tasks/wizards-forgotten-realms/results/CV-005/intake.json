@@ -1,0 +1,399 @@
+{
+  "id": "CV-005",
+  "slug": "circle-of-vehlarr-part-5",
+  "hashes": {
+    "draft": "a67acb3e1605abfad39d4aaba4dd6b0357c4528b39dd50d1115cb1360c1865a3",
+    "snapshot": "01822421ac648f31cc7d31bd74bc5cc1de78664b96e3c95a8ae6a7284ada0e85",
+    "glossary": "b6e7c2d2dcf8b053fcde42ee2cdfc7a0b28e69dec78d844b34aedbb88fa64721"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "The Search for the Circle of Vehlarr: Part Five",
+      "proposed": "В поисках Круга Веларра. Часть 5",
+      "current": [
+        "В поисках Круга Веларра. Часть 5"
+      ]
+    },
+    {
+      "name": "Circle of Vehlarr - Part 5",
+      "proposed": "Круг Веларра. Часть 5",
+      "current": [
+        "Круг Веларра. Часть 5"
+      ]
+    },
+    {
+      "name": "Part Five",
+      "proposed": "Часть 5",
+      "current": [
+        "Часть 5"
+      ]
+    },
+    {
+      "name": "full wolf aspect",
+      "proposed": "облик волчицы",
+      "current": [
+        "облик волчицы"
+      ]
+    },
+    {
+      "name": "waning moon",
+      "proposed": "убывающая луна",
+      "current": [
+        "убывающая луна"
+      ]
+    },
+    {
+      "name": "battle cry",
+      "proposed": "боевой клич",
+      "current": [
+        "боевой клич"
+      ]
+    },
+    {
+      "name": "teleport",
+      "proposed": "телепортировать",
+      "current": [
+        "телепортация",
+        "телепортировать"
+      ]
+    },
+    {
+      "name": "chanting",
+      "proposed": "произнесение нараспев",
+      "current": [
+        "произнесение нараспев"
+      ]
+    },
+    {
+      "name": "workbenches",
+      "proposed": "рабочие столы",
+      "current": [
+        "рабочие столы"
+      ]
+    },
+    {
+      "name": "red wizard’s robe",
+      "proposed": "красная мантия волшебника",
+      "current": [
+        "красная мантия волшебника"
+      ]
+    },
+    {
+      "name": "weapons-belt",
+      "proposed": "оружейный пояс",
+      "current": [
+        "оружейный пояс"
+      ]
+    },
+    {
+      "name": "sheathed dagger",
+      "proposed": "кинжал в ножнах",
+      "current": [
+        "кинжал в ножнах"
+      ]
+    },
+    {
+      "name": "arcane symbol",
+      "proposed": "магический символ",
+      "current": [
+        "магический символ"
+      ]
+    },
+    {
+      "name": "red robe",
+      "proposed": "красная мантия",
+      "current": [
+        "красная мантия"
+      ]
+    },
+    {
+      "name": "Vatsisen",
+      "proposed": "Ватсисен",
+      "current": [
+        "Ватсисен"
+      ]
+    },
+    {
+      "name": "golden ring",
+      "proposed": "золотое кольцо",
+      "current": [
+        "золотое кольцо"
+      ]
+    },
+    {
+      "name": "green stones",
+      "proposed": "зелёные камни",
+      "current": [
+        "зелёные камни"
+      ]
+    },
+    {
+      "name": "blue stones",
+      "proposed": "синие камни",
+      "current": [
+        "синие камни"
+      ]
+    },
+    {
+      "name": "detect lycanthropes",
+      "proposed": "обнаружение ликантропа",
+      "current": [
+        "обнаружение ликантропа"
+      ]
+    },
+    {
+      "name": "activated the ring",
+      "proposed": "привела кольцо в действие",
+      "current": [
+        "привела кольцо в действие"
+      ]
+    },
+    {
+      "name": "Spells Created by Avan Vatsisen",
+      "proposed": "Заклинания, созданные Аваном Ватсисеном",
+      "current": [
+        "Заклинания, созданные Аваном Ватсисеном"
+      ]
+    },
+    {
+      "name": "Avan Vatsisen",
+      "proposed": "Аван Ватсисен",
+      "current": [
+        "Аван Ватсисен"
+      ]
+    },
+    {
+      "name": "Avan",
+      "proposed": "Аван",
+      "current": [
+        "Аван"
+      ]
+    },
+    {
+      "name": "research notes",
+      "proposed": "исследовательские записи",
+      "current": [
+        "исследовательские записи"
+      ]
+    },
+    {
+      "name": "Charm Lycanthrope",
+      "proposed": "очарование ликантропа",
+      "current": [
+        "очарование ликантропа"
+      ]
+    },
+    {
+      "name": "Enchantment/Charm",
+      "proposed": "Очарование/Чары",
+      "current": [
+        "Очарование/Чары"
+      ]
+    },
+    {
+      "name": "Charm",
+      "proposed": "Чары",
+      "current": [
+        "очаровать",
+        "очарование",
+        "Чары"
+      ]
+    },
+    {
+      "name": "M",
+      "proposed": "М",
+      "current": [
+        "маг",
+        "Средний",
+        "М"
+      ]
+    },
+    {
+      "name": "Neg.",
+      "proposed": "отменяет",
+      "current": [
+        "отменяет"
+      ]
+    },
+    {
+      "name": "beast-man",
+      "proposed": "полузверь",
+      "current": [
+        "полузверь"
+      ]
+    },
+    {
+      "name": "full beast",
+      "proposed": "полностью звериный",
+      "current": [
+        "полностью звериный"
+      ]
+    },
+    {
+      "name": "charm lycanthrope",
+      "proposed": "очарование ликантропа",
+      "current": [
+        "очарование ликантропа"
+      ]
+    },
+    {
+      "name": "infected",
+      "proposed": "заражённый",
+      "current": [
+        "заражённый"
+      ]
+    },
+    {
+      "name": "subjects",
+      "proposed": "цели",
+      "current": [
+        "цели"
+      ]
+    },
+    {
+      "name": "saving throws vs. spells",
+      "proposed": "спасброски против заклинаний",
+      "current": [
+        "спасброски против заклинаний"
+      ]
+    },
+    {
+      "name": "blood",
+      "proposed": "кровь",
+      "current": [
+        "кровь"
+      ]
+    },
+    {
+      "name": "charm effect",
+      "proposed": "эффект очарования",
+      "current": [
+        "эффект очарования"
+      ]
+    },
+    {
+      "name": "wizard spell",
+      "proposed": "заклинание волшебника",
+      "current": [
+        "заклинание волшебника"
+      ]
+    },
+    {
+      "name": "weretigers",
+      "proposed": "тигры-оборотни",
+      "current": [
+        "тигры-оборотни"
+      ]
+    },
+    {
+      "name": "werebears",
+      "proposed": "медведи-оборотни",
+      "current": [
+        "медведи-оборотни"
+      ]
+    },
+    {
+      "name": "young",
+      "proposed": "детёныши",
+      "current": [
+        "молодой",
+        "детёныши"
+      ]
+    },
+    {
+      "name": "Intelligence score",
+      "proposed": "значение Интеллекта",
+      "current": [
+        "значение Интеллекта"
+      ]
+    },
+    {
+      "name": "Detect Lycanthrope",
+      "proposed": "обнаружение ликантропа",
+      "current": [
+        "обнаружение ликантропа"
+      ]
+    },
+    {
+      "name": "magical devices",
+      "proposed": "магические устройства",
+      "current": [
+        "магические устройства"
+      ]
+    },
+    {
+      "name": "divination magic",
+      "proposed": "магия прорицания",
+      "current": [
+        "магия прорицания"
+      ]
+    },
+    {
+      "name": "infected lycanthropes",
+      "proposed": "заражённые ликантропы",
+      "current": [
+        "заражённые ликантропы"
+      ]
+    },
+    {
+      "name": "detect lycanthrope",
+      "proposed": "обнаружение ликантропа",
+      "current": [
+        "обнаружение ликантропа"
+      ]
+    },
+    {
+      "name": "Protection from Lycanthropy",
+      "proposed": "защита от ликантропии",
+      "current": [
+        "защита от ликантропии"
+      ]
+    },
+    {
+      "name": "casting level",
+      "proposed": "уровень заклинателя",
+      "current": [
+        "уровень заклинателя"
+      ]
+    },
+    {
+      "name": "person",
+      "proposed": "человек",
+      "current": [
+        "человек"
+      ]
+    },
+    {
+      "name": "resistance",
+      "proposed": "сопротивляемость",
+      "current": [
+        "сопротивление",
+        "сопротивляемость"
+      ]
+    },
+    {
+      "name": "check for infection",
+      "proposed": "проверка на заражение",
+      "current": [
+        "проверка на заражение"
+      ]
+    },
+    {
+      "name": "infection",
+      "proposed": "заражение",
+      "current": [
+        "заражение"
+      ]
+    },
+    {
+      "name": "transformation",
+      "proposed": "превращение",
+      "current": [
+        "превращение"
+      ]
+    }
+  ]
+}

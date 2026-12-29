@@ -1,0 +1,34 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+export RESTIC_REPOSITORY=/var/backups/cnm-restic
+export RESTIC_PASSWORD_FILE=/etc/cnm-backup/password
+export RESTIC_CACHE_DIR=/var/cache/cnm-backup
+export GOMAXPROCS=2
+state=/var/lib/cnm-backup
+exec 9>/run/lock/cnm-backup.lock
+flock -n 9
+release=$(readlink -e /srv/cnm/current)
+[[ $release =~ ^/srv/cnm/releases/[a-zA-Z0-9_-]+$ ]]
+test -s "$release/dist/client/index.html"
+test -s "$release/dist/server/entry.mjs"
+test -s /etc/cnm/runtime.env
+test "$(df -B1 --output=avail "$RESTIC_REPOSITORY" | tail -1)" -gt 16106127360
+restic backup --tag cnm-site --group-by host,tags --one-file-system \
+  --exclude "$release/node_modules/.astro" --exclude "$release/.astro" \
+  "$release" /srv/cnm/current /etc/cnm /etc/nginx/cnm /etc/systemd/system/cnm*.service \
+  /etc/systemd/system/cnm*.timer /usr/local/sbin/cnm-backup /usr/local/sbin/cnm-monitor \
+  /usr/local/sbin/cnm-deploy /usr/local/lib/cnm /srv/cnm/shared /srv/cnm/status /srv/cnm/build/tools \
+  /opt/npm/data/nginx/custom/http.conf /opt/npm/docker-compose.yml \
+  /opt/npm/letsencrypt/{live,archive}/cyborgsandmages.com \
+  /opt/npm/letsencrypt/renewal/cyborgsandmages.com.conf
+test "$release" = "$(readlink -e /srv/cnm/current)"
+restic check
+date +%s > "$state/last-success.tmp"
+mv -f "$state/last-success.tmp" "$state/last-success"
+# Never prune a snapshot that failed verification.
+restic forget --tag cnm-site --group-by host,tags --keep-last 3 --keep-daily 14 --keep-weekly 8 --keep-monthly 6
+if [ "$(date +%u)" = 7 ]; then
+  restic check --read-data
+  restic prune --max-repack-size 4G
+fi

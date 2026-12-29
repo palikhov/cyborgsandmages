@@ -1,0 +1,623 @@
+{
+  "items": [
+    {
+      "id": "CV-007",
+      "state": "done",
+      "title": "В поисках Круга Веларра. Часть 7. Копьё убийцы",
+      "originalTitle": "Circle of Vehlarr - Part 7",
+      "author": "K. Steven Miller",
+      "listedDate": "2000-12-20",
+      "date": "2026-12-29T01:01:49+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_CoV_007.asp",
+      "parts": [
+        [
+          "http://archive.wizards.com/forgottenrealms/DnD_CoV_007.asp",
+          null,
+          "The Search for the Circle of Vehlarr Part Seven: The Assassin’s Spear"
+        ]
+      ],
+      "local": 1,
+      "checksum": "77b8ded0180865d151e7cc28414020591387e04fb0893ede71176932bdf677f2",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/circle-of-vehlarr-part-1-1.jpg": {
+          "sha": "aa39c2f1e2de173ec2e3f99d9fe701d4f971d5118f49a0abd005fa30696b2894",
+          "width": 87,
+          "height": 89,
+          "alt": "К. Стивен Миллер"
+        }
+      },
+      "terms": 125,
+      "absent": [],
+      "unused": [],
+      "headings": [],
+      "references": 123,
+      "incoming": [],
+      "sourceHeading": "The Search for the Circle of Vehlarr Part Seven: The Assassin's Spear",
+      "subtitle": null,
+      "x": "forgottenrealms/DnD_CoV_007.asp",
+      "printId": null,
+      "mdxSha256": "1dd7626efaa9304dfefced486fa9b456412ce37274247e11cf53938eaf138a7c",
+      "draftSha256": "57eac7d1f7a02ce33a40d26e45a3e80fbb8aed25b967d07576991a02ff9b97c9",
+      "snapshotSha256": "b684654bda53c70ea9a1431287f594e8167749723286cc1513943e56e6718eb2",
+      "new": 51,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-001",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 1. Вунлар",
+      "originalTitle": "Part 1: Voonlar",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:06:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403a",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403a",
+          "fr/fx20010403a",
+          "Elminster Speaks (Part #1) - Voonlar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "86c40d45e77cff27ec2c695c9b681d2ad12a21a9c970a4ca5e6cca44955309ba",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 137,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "вунлар",
+        "кто-на-самом-деле-правит-городом"
+      ],
+      "references": 135,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #1)",
+      "subtitle": "Voonlar",
+      "x": "fr/fx20010403a",
+      "printId": "fr/fx20010403a",
+      "mdxSha256": "186ff22ba93ca43f45b1c6d9c544d50a2c71b3873afe20ceb311c17fe2fe4ce2",
+      "draftSha256": "2e72a1afeff1b6f976f8fd0bdef55b96b8df650ce302166fcbe3d52a30867a41",
+      "snapshotSha256": "1deb3a3c1a156226f5897d85a1501f0c9d2d2abdbc7b269d90e99bd45a8e22db",
+      "new": 69,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-002",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 2. Брон Вунлара",
+      "originalTitle": "Part 2: The Bron of Voonlar",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:13:42+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403b",
+          "fr/fx20010403b",
+          "Elminster Speaks (Part #2) - The Bron of Voonlar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4b1db25ea15f5a4ae1bdc86978389495bb2d91902a8582911951c5292d131ae6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 96,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "брон-вунлара"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #2)",
+      "subtitle": "The Bron of Voonlar",
+      "x": "fr/fx20010403b",
+      "printId": "fr/fx20010403b",
+      "mdxSha256": "fad63f06a85a656b4c913f85e5ebbef43ba7370ba8a5ad4b3a224026b50c18d1",
+      "draftSha256": "8ec44aaf1fed46e02fc2b727b7edcab71f143f9ec3b9766d147a2cd651c36fbf",
+      "snapshotSha256": "490970f49a6ac2388b4b1bd59c542c10924666645867b6b1b1fd089d67d67321",
+      "new": 15,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-003",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 3. Помощники брона",
+      "originalTitle": "Part 3: The Bron’s Deputies",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:16:55+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403c",
+          "fr/fx20010403c",
+          "Elminster Speaks (Part #3) - The Bron's Deputies"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a64aa376fbec76348a4c96ad86433b40705ffc8b4dff9f57c39ade40576209b9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 142,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "помощники-брона",
+        "ополчение-вунлара",
+        "помощники-брона-вунлара"
+      ],
+      "references": 141,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #3)",
+      "subtitle": "The Bron's Deputies",
+      "x": "fr/fx20010403c",
+      "printId": "fr/fx20010403c",
+      "mdxSha256": "452cefdb525bdbd1b2bfbb718a469733b51ccde3332aabadf23d3926a2a21959",
+      "draftSha256": "9ba498c2350682bed7cb426bed2fe4b015d306275cb589087a7a31e89d6cf39c",
+      "snapshotSha256": "0d18d53d12f379e024128de4f7fbf61c0098ce21f2904a1aa5b31419cd0af95e",
+      "new": 54,
+      "changedLines": 5
+    },
+    {
+      "id": "ES-004",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 4. Правосудие и закон",
+      "originalTitle": "Part 4: Justice and the Law",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:22:13+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403d",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403d",
+          "fr/fx20010403d",
+          "Elminster Speaks (Part #4) - Justice and the Law"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ca18ef794c609bbbb01712d60622218d2ca4ed4be321eb020043de738a504b48",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 95,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "правосудие-и-закон",
+        "недавние-нарушители-закона"
+      ],
+      "references": 94,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #4)",
+      "subtitle": "Justice and the Law",
+      "x": "fr/fx20010403d",
+      "printId": "fr/fx20010403d",
+      "mdxSha256": "ee3a456fa87e181ea29f83bbdccd80c3ae22568c2de42bd4d02efcd4efeced91",
+      "draftSha256": "17ffaa3ab90d19ab5c4e5aa20efa64c4fb1f8d57827c89740a8a925aa23f3ead",
+      "snapshotSha256": "f413e411f27458c84922d30b7f593177a00298cd0248f48df48245470dfb1bc3",
+      "new": 36,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-005",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 5. Настроения в Вунларе",
+      "originalTitle": "Part 5: The Moods of Voonlar",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:24:13+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403e",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403e",
+          "fr/fx20010403e",
+          "Elminster Speaks (Part #5) - The Moods of Voonlar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ee43bdcd3d834bab6c6cefa670580072a68f9724605dfb6b1aa4d92b8bbab0b6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 144,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "настроения-в-вунларе",
+        "тёмные-замыслы-в-тёмной-башне"
+      ],
+      "references": 140,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #5)",
+      "subtitle": "The Moods of Voonlar",
+      "x": "fr/fx20010403e",
+      "printId": "fr/fx20010403e",
+      "mdxSha256": "0664ce964bdb2b43df3ceba61e1c2393aae0b6295cc4d688f4d6661e5625ac4f",
+      "draftSha256": "1684620708dc1d18bed01c93c36f6da92688a9cd2b191227367a0caf8fe04f0a",
+      "snapshotSha256": "7bdbe315238e498bfe8509d3df10ab21c9fad051fb9896627273d562e9cc2b33",
+      "new": 42,
+      "changedLines": 2
+    },
+    {
+      "id": "ES-006",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 6. Местные верования",
+      "originalTitle": "Part 6: Local Faith",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:27:34+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403f",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403f",
+          "fr/fx20010403f",
+          "Elminster Speaks (Part #6) - Local Faith"
+        ]
+      ],
+      "local": 1,
+      "checksum": "bf3be1f3d16d489e2451619f7c15de8fe38fb3ceb297e01010a3d4e740bc197e",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 88,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "местные-верования",
+        "дом-святого-света"
+      ],
+      "references": 88,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #6)",
+      "subtitle": "Local Faith",
+      "x": "fr/fx20010403f",
+      "printId": "fr/fx20010403f",
+      "mdxSha256": "733930188c70345959501e686a7143c967567b97d10ae064ddee0d06efa22fbe",
+      "draftSha256": "1e2cd0e6c03d6d4461780331b174324aef2c75164ea4d4014d14a75e7910d657",
+      "snapshotSha256": "865266d03f39a9ce2fddedfbd4f28abf859573685b765937442cfce133eb0ad4",
+      "new": 41,
+      "changedLines": 5
+    },
+    {
+      "id": "ES-007",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 7. Дом Шлема",
+      "originalTitle": "Part 7: The House of the Helm",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:30:51+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403g",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403g",
+          "fr/fx20010403g",
+          "Elminster Speaks (Part #7) - The House of the Helm"
+        ]
+      ],
+      "local": 1,
+      "checksum": "50b9beca1d605ede4f470384209aec601d852eb3e3e6094d0b0609efcb88b334",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 109,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "дом-шлема",
+        "щедрость-богини"
+      ],
+      "references": 109,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #7)",
+      "subtitle": "The House of the Helm",
+      "x": "fr/fx20010403g",
+      "printId": "fr/fx20010403g",
+      "mdxSha256": "71ac5ebdc229f74aa0e6a3bfd9b11b6339b02a9f7cfd1be79d6e838f8c1c49b6",
+      "draftSha256": "571f8d4e87c3f5e2a14ef175779e6d5faf92a12c75ce672b5d6f52ebcaa4518b",
+      "snapshotSha256": "a1462e61697a7939426efbf53dcb38c620ec58ce0058950d5387d2dc0234be01",
+      "new": 41,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-008",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 8. Почитание Великой Матери",
+      "originalTitle": "Part 8: To Venerate The Great Mother",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:33:24+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403h",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403h",
+          "fr/fx20010403h",
+          "Elminster Speaks (Part #8) - To Venerate The Great Mother"
+        ]
+      ],
+      "local": 1,
+      "checksum": "256b834bce1840a298ec0d7cdb380a9a98a68e86757177944d7a6edfc5bb4919",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 131,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "почитание-великой-матери"
+      ],
+      "references": 130,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #8)",
+      "subtitle": "To Venerate The Great Mother",
+      "x": "fr/fx20010403h",
+      "printId": "fr/fx20010403h",
+      "mdxSha256": "eaf1c8818fb2ecc1e9c8a7e5dbbfd9781211e513dcf681ae3092afa6a7261116",
+      "draftSha256": "57e9bca3d9aa9c5d155b5b27e601f4d8296f4559fcc36cc5e6fc618540b4cc4a",
+      "snapshotSha256": "fd1a970c9e6a65d33ea091cb5b1c249f57c33cd73bd5279faa942751dbc57841",
+      "new": 76,
+      "changedLines": 2
+    },
+    {
+      "id": "ES-009",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 9. Религиозная политика в Вунларе",
+      "originalTitle": "Part 9: Voonlarran Religious Politics",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:35:17+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403i",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403i",
+          "fr/fx20010403i",
+          "Elminster Speaks (Part #9) - Voonlarran Religious Politics"
+        ]
+      ],
+      "local": 1,
+      "checksum": "21e63224c373cba7560046d99f41d93da996d2ba6ed69d8cbc4ea1aa318489e5",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 113,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "религиозная-политика-в-вунларе"
+      ],
+      "references": 113,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #9)",
+      "subtitle": "Voonlarran Religious Politics",
+      "x": "fr/fx20010403i",
+      "printId": "fr/fx20010403i",
+      "mdxSha256": "b70233d7f03e6237a3cfa9815297ae579e42b4f877e0e4b1442016c9aa898c36",
+      "draftSha256": "7c527b1adadcf4dfe673e5662d170d9e2f9966badde6bfd7cb82d8a47801121e",
+      "snapshotSha256": "fe1fe24f63ca258dacca7d66955da134018f7cce8a497b9384a0a6a84aa03a50",
+      "new": 44,
+      "changedLines": 2
+    }
+  ],
+  "pairs": 1180,
+  "uniqueImages": 2,
+  "new": 469,
+  "changedLines": 34
+}

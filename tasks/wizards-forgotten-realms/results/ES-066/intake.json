@@ -1,0 +1,457 @@
+{
+  "id": "ES-066",
+  "slug": "elminster-speaks-part-66-kholtar-part-17",
+  "hashes": {
+    "draft": "c634035f2b63b4e0c5d1b3419d6c463538c4ec6a95324dd32f5c5c911f9c3771",
+    "snapshot": "724f1f1fb0a6320f81229bdbecea232103df9199fff533906eb28bdc8c05d161",
+    "glossary": "9dc590cbeda09df319d2453656f45c36e817df3898366f21bcc302341bd2da5f"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks: More on the Onsruur",
+      "proposed": "Эльминстер говорит. Ещё об Онсруур",
+      "current": [
+        "Эльминстер говорит. Ещё об Онсруур"
+      ]
+    },
+    {
+      "name": "Elminster Speaks Khôltar, Part 17 (Part #66)",
+      "proposed": "Эльминстер говорит. Часть 66. Кхолтар. Часть 17",
+      "current": [
+        "Эльминстер говорит. Часть 66. Кхолтар. Часть 17"
+      ]
+    },
+    {
+      "name": "Part 66: Kholtar, Part 17",
+      "proposed": "Часть 66. Кхолтар. Часть 17",
+      "current": [
+        "Часть 66. Кхолтар. Часть 17"
+      ]
+    },
+    {
+      "name": "Part #66",
+      "proposed": "Часть 66",
+      "current": [
+        "Часть 66"
+      ]
+    },
+    {
+      "name": "Kholtar, Part 17",
+      "proposed": "Кхолтар. Часть 17",
+      "current": [
+        "Кхолтар. Часть 17"
+      ]
+    },
+    {
+      "name": "Part 17",
+      "proposed": "Часть 17",
+      "current": [
+        "Часть 17"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 17",
+      "proposed": "Кхолтар. Часть 17",
+      "current": [
+        "Кхолтар. Часть 17"
+      ]
+    },
+    {
+      "name": "Khôltar, Part 17: More on the Onsruur",
+      "proposed": "Кхолтар. Часть 17. Ещё об Онсруур",
+      "current": [
+        "Кхолтар. Часть 17. Ещё об Онсруур"
+      ]
+    },
+    {
+      "name": "More on the Onsruur",
+      "proposed": "Ещё об Онсруур",
+      "current": [
+        "Ещё об Онсруур"
+      ]
+    },
+    {
+      "name": "Izimmur",
+      "proposed": "Изиммур",
+      "current": [
+        "Изиммур"
+      ]
+    },
+    {
+      "name": "Izimmurs",
+      "proposed": "Изиммуры",
+      "current": [
+        "Изиммуры"
+      ]
+    },
+    {
+      "name": "lack-haired and -eyed",
+      "proposed": "черноволосы, черноглазы",
+      "current": [
+        "черноволосы, черноглазы"
+      ]
+    },
+    {
+      "name": "poisoners",
+      "proposed": "отравители",
+      "current": [
+        "отравители"
+      ]
+    },
+    {
+      "name": "Jhalahaskur",
+      "proposed": "Джалахаскур",
+      "current": [
+        "Джалахаскур"
+      ]
+    },
+    {
+      "name": "Jhalahaskurs",
+      "proposed": "Джалахаскуры",
+      "current": [
+        "Джалахаскуры"
+      ]
+    },
+    {
+      "name": "mercenary companies",
+      "proposed": "наёмные отряды",
+      "current": [
+        "наёмные отряды"
+      ]
+    },
+    {
+      "name": "Tashlutan",
+      "proposed": "ташлутский",
+      "current": [
+        "из Ташлуты",
+        "ташлутский"
+      ]
+    },
+    {
+      "name": "cheap copy",
+      "proposed": "дешёвая копия",
+      "current": [
+        "дешёвая копия"
+      ]
+    },
+    {
+      "name": "Lhamalask",
+      "proposed": "Лхамаласк",
+      "current": [
+        "Лхамаласк"
+      ]
+    },
+    {
+      "name": "Lhamalasks",
+      "proposed": "Лхамаласки",
+      "current": [
+        "Лхамаласки"
+      ]
+    },
+    {
+      "name": "ointments",
+      "proposed": "мази",
+      "current": [
+        "мази"
+      ]
+    },
+    {
+      "name": "(magic) potions",
+      "proposed": "(волшебные) зелья",
+      "current": [
+        "(волшебные) зелья"
+      ]
+    },
+    {
+      "name": "Lurpryn",
+      "proposed": "Лурприн",
+      "current": [
+        "Лурприн"
+      ]
+    },
+    {
+      "name": "Lurpryns",
+      "proposed": "Лурприны",
+      "current": [
+        "Лурприны"
+      ]
+    },
+    {
+      "name": "lazily cool",
+      "proposed": "ленивая невозмутимость",
+      "current": [
+        "ленивая невозмутимость"
+      ]
+    },
+    {
+      "name": "drug-smugglers",
+      "proposed": "контрабандисты, торгующие наркотиками",
+      "current": [
+        "контрабандисты, торгующие наркотиками"
+      ]
+    },
+    {
+      "name": "slayers-for-hire",
+      "proposed": "наёмные убийцы",
+      "current": [
+        "наёмные убийцы"
+      ]
+    },
+    {
+      "name": "Mieruura",
+      "proposed": "Миерура",
+      "current": [
+        "Миерура"
+      ]
+    },
+    {
+      "name": "Mieruuras",
+      "proposed": "Миеруры",
+      "current": [
+        "Миеруры"
+      ]
+    },
+    {
+      "name": "Mispurr",
+      "proposed": "Миспурр",
+      "current": [
+        "Миспурр"
+      ]
+    },
+    {
+      "name": "Mispurrs",
+      "proposed": "Миспурры",
+      "current": [
+        "Миспурры"
+      ]
+    },
+    {
+      "name": "preferred of the gods",
+      "proposed": "любимцы богов",
+      "current": [
+        "любимцы богов"
+      ]
+    },
+    {
+      "name": "Naganthuur",
+      "proposed": "Нагантур",
+      "current": [
+        "Нагантур"
+      ]
+    },
+    {
+      "name": "Naganthuurs",
+      "proposed": "Нагантуры",
+      "current": [
+        "Нагантуры"
+      ]
+    },
+    {
+      "name": "shapeshifting abilities",
+      "proposed": "способность менять облик",
+      "current": [
+        "способность менять облик"
+      ]
+    },
+    {
+      "name": "beast-blood",
+      "proposed": "звериная кровь",
+      "current": [
+        "звериная кровь"
+      ]
+    },
+    {
+      "name": "Kholtan",
+      "proposed": "кхолтарский",
+      "current": [
+        "кхолтарец",
+        "кхолтарский"
+      ]
+    },
+    {
+      "name": "Olophyn",
+      "proposed": "Олофин",
+      "current": [
+        "Олофин"
+      ]
+    },
+    {
+      "name": "Olophyns",
+      "proposed": "Олофины",
+      "current": [
+        "Олофины"
+      ]
+    },
+    {
+      "name": "true nobility",
+      "proposed": "истинная знать",
+      "current": [
+        "истинная знать"
+      ]
+    },
+    {
+      "name": "money-grubbing pretend-nobles",
+      "proposed": "охочие до денег лжедворяне",
+      "current": [
+        "охочие до денег лжедворяне"
+      ]
+    },
+    {
+      "name": "magic armors",
+      "proposed": "магические доспехи",
+      "current": [
+        "магические доспехи"
+      ]
+    },
+    {
+      "name": "Osstiurr",
+      "proposed": "Осстиурр",
+      "current": [
+        "Осстиурр"
+      ]
+    },
+    {
+      "name": "Osstiurrs",
+      "proposed": "Осстиурры",
+      "current": [
+        "Осстиурры"
+      ]
+    },
+    {
+      "name": "slaves",
+      "proposed": "рабы",
+      "current": [
+        "рабы"
+      ]
+    },
+    {
+      "name": "Pelardh",
+      "proposed": "Пелард",
+      "current": [
+        "Пелард"
+      ]
+    },
+    {
+      "name": "Pelardhs",
+      "proposed": "Пеларды",
+      "current": [
+        "Пеларды"
+      ]
+    },
+    {
+      "name": "Voaphangh",
+      "proposed": "Воафанг",
+      "current": [
+        "Воафанг"
+      ]
+    },
+    {
+      "name": "chasing",
+      "proposed": "чеканка",
+      "current": [
+        "чеканка"
+      ]
+    },
+    {
+      "name": "engraving",
+      "proposed": "гравировка",
+      "current": [
+        "гравировка"
+      ]
+    },
+    {
+      "name": "plating",
+      "proposed": "нанесение металлических покрытий",
+      "current": [
+        "нанесение металлических покрытий"
+      ]
+    },
+    {
+      "name": "Phangarl",
+      "proposed": "Фангарл",
+      "current": [
+        "Фангарл"
+      ]
+    },
+    {
+      "name": "Phangarls",
+      "proposed": "Фангарлы",
+      "current": [
+        "Фангарлы"
+      ]
+    },
+    {
+      "name": "hinge-makers",
+      "proposed": "мастерские по изготовлению петель",
+      "current": [
+        "мастерские по изготовлению петель"
+      ]
+    },
+    {
+      "name": "Surlpar",
+      "proposed": "Сурлпар",
+      "current": [
+        "Сурлпар"
+      ]
+    },
+    {
+      "name": "Surlpars",
+      "proposed": "Сурлпары",
+      "current": [
+        "Сурлпары"
+      ]
+    },
+    {
+      "name": "fallen power",
+      "proposed": "былая сила",
+      "current": [
+        "былое могущество"
+      ]
+    },
+    {
+      "name": "Voaphanghs",
+      "proposed": "Воафанги",
+      "current": [
+        "Воафанги"
+      ]
+    },
+    {
+      "name": "Yulzaunt",
+      "proposed": "Юлзаунт",
+      "current": [
+        "Юлзаунт"
+      ]
+    },
+    {
+      "name": "seekers of supremacy",
+      "proposed": "домогающиеся первенства",
+      "current": [
+        "домогающиеся первенства"
+      ]
+    },
+    {
+      "name": "city-states",
+      "proposed": "города-государства",
+      "current": [
+        "города-государства"
+      ]
+    },
+    {
+      "name": "Vulzaunts",
+      "proposed": "Юлзаунты",
+      "current": [
+        "Юлзаунты"
+      ]
+    },
+    {
+      "name": "beasts for the table",
+      "proposed": "живность к столу",
+      "current": [
+        "живность к столу"
+      ]
+    }
+  ]
+}

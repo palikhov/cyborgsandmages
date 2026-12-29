@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-26-Why Wizard.html",
+      "title": "Elminster Speaks (Part #26) - Why Stay at the Wizard?",
+      "printId": "fr/fx20011017c",
+      "encoding": "utf-8",
+      "sha256": "fd6bc7e49b728ceb5f06099bf8b03e498a02bda02768012d4f2f31535c918014",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #26)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011017c",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011017c,0",
+      "subtitle": "Why Stay at the Wizard?",
+      "date": "2001-10-17",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having outlet",
+      "last": "zards being transformed, limb by limb, into different beasts as they hurl spells at each other.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c\">Part 26: Why Stay at the Wizard?</a> (2001-10-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c\">Elminster Speaks (Part 26)</a> (2001-10-17)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "85"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-025",
+      "date": "2001-10-03",
+      "x": "fr/fx20011003c",
+      "printId": "fr/fx20011003c",
+      "printed": [
+        "article.asp?x=fr/fx20011003c,0",
+        "article.asp?x=fr/fx20011003c,0"
+      ],
+      "html": "Elminster Speaks (Part #25) - A Tour of the Wizard",
+      "headline": "Elminster Speaks (Part #25)",
+      "subtitle": "A Tour of the Wizard",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Part 25: A Tour of the Wizard</a> (2001-10-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Elminster Speaks (Part 25)</a> (2001-10-03)</li>"
+      ],
+      "sha256": "a2cfd92c75af48ae51fadc7f4007b638db7ac5b68712e33fd3168397eb696516",
+      "blocks": 14,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010919c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010919c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011003c,0",
+        "article.asp?x=fr/fx20011003c,0"
+      ]
+    },
+    {
+      "id": "ES-026",
+      "date": "2001-10-17",
+      "x": "fr/fx20011017c",
+      "printId": "fr/fx20011017c",
+      "printed": [
+        "article.asp?x=fr/fx20011017c,0",
+        "article.asp?x=fr/fx20011017c,0"
+      ],
+      "html": "Elminster Speaks (Part #26) - Why Stay at the Wizard?",
+      "headline": "Elminster Speaks (Part #26)",
+      "subtitle": "Why Stay at the Wizard?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c\">Part 26: Why Stay at the Wizard?</a> (2001-10-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c\">Elminster Speaks (Part 26)</a> (2001-10-17)</li>"
+      ],
+      "sha256": "fd6bc7e49b728ceb5f06099bf8b03e498a02bda02768012d4f2f31535c918014",
+      "blocks": 10,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20011003c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20011003c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011017c,0",
+        "article.asp?x=fr/fx20011017c,0"
+      ]
+    },
+    {
+      "id": "ES-027",
+      "date": "2001-10-31",
+      "x": "fr/fx20011031c",
+      "printId": "fr/fx20011031c",
+      "printed": [
+        "article.asp?x=fr/fx20011031c,0",
+        "article.asp?x=fr/fx20011031c,0"
+      ],
+      "html": "Elminster Speaks (Part #27) - The Wizard's Well, and Dove of the Seven",
+      "headline": "Elminster Speaks (Part #27)",
+      "subtitle": "The Wizard's Well, and Dove of the Seven",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011031c\">Part 27: The Wizard’s Well, and Dove of the Seven</a> (2001-10-31)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011031c\">Elminster Speaks (Part 27)</a> (2001-10-31)</li>"
+      ],
+      "sha256": "83bbdb25c0dea1e54191a01d4a50f51835c6b9f63b5e14be1c1ac415c86ef146",
+      "blocks": 11,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20011017c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20011017c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011031c,0",
+        "article.asp?x=fr/fx20011031c,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20011017c",
+    "fr/fx20011017c",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c",
+    "elminster-speaks-part-26-why-stay-at-the-wizard",
+    "Elminster Speaks (Part #26) - Why Stay at the Wizard?",
+    "Elminster Speaks (Part #26) - Why Stay at the Wizard?",
+    "Part 26: Why Stay at the Wizard?",
+    "Elminster Speaks (Part #26)",
+    "The Whistling Wizard, Continued (Fair/Cheap)",
+    "Named for the local belief that the wizard Mhzentul once kept bees on ",
+    "Эльминстер говорит. Часть 26. Зачем останавливаться в «Волшебнике»?"
+  ],
+  "hits": [],
+  "snapshot": "14a1b7838208e9b61b6750bda5a80f7a4be7969fa312e5d3aecc59a4a876a2be",
+  "draft": "fb138b1a95bc4d1089574f82b9971d5181bd56e7c67ca5ce0c92d1032d0268b4",
+  "elements": {
+    "p": 14,
+    "b": 9,
+    "font": 15,
+    "br": 3,
+    "img": 4,
+    "i": 4
+  },
+  "articleBlocks": 9
+}

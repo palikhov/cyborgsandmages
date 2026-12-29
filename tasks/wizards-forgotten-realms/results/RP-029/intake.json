@@ -1,0 +1,351 @@
+{
+  "id": "RP-029",
+  "slug": "realms-personalities-fyldrin-of-the-eleven-chairs",
+  "hashes": {
+    "draft": "674023fe1a6b3aaf848dc37ddbe160098698658dc7e43dcbb87d62f825d02942",
+    "snapshot": "8bc7df4c277666ad513af84848d989e28c30214c73d4b1df7500ea16b87d7c3d",
+    "glossary": "cb76fcd617abbeaa4640dbfabe8ea5f8367f641158c1608164c6dfbe051689a9"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Realms Personalities: Fyldrin of the Eleven Chairs",
+      "proposed": "Личности Королевств. Филдрин Одиннадцати Стульев",
+      "current": [
+        "Личности Королевств. Филдрин Одиннадцати Стульев"
+      ]
+    },
+    {
+      "name": "Realms Personality: Fyldrin of the Eleven Chairs",
+      "proposed": "Личности Королевств. Филдрин Одиннадцати Стульев",
+      "current": [
+        "Личности Королевств. Филдрин Одиннадцати Стульев"
+      ]
+    },
+    {
+      "name": "Fyldrin of the Eleven Chairs",
+      "proposed": "Филдрин Одиннадцати Стульев",
+      "current": [
+        "Филдрин Одиннадцати Стульев"
+      ]
+    },
+    {
+      "name": "Fyldrin",
+      "proposed": "Филдрин",
+      "current": [
+        "Филдрин"
+      ]
+    },
+    {
+      "name": "the Eleven Chairs",
+      "proposed": "Одиннадцать Стульев",
+      "current": [
+        "Одиннадцать Стульев"
+      ]
+    },
+    {
+      "name": "Iron Lord",
+      "proposed": "Железный Владыка",
+      "current": [
+        "Железный Владыка"
+      ]
+    },
+    {
+      "name": "Witches of Rashemen",
+      "proposed": "Ведьмы Рашемена",
+      "current": [
+        "Ведьмы Рашемена"
+      ]
+    },
+    {
+      "name": "River Mulsantir",
+      "proposed": "река Мулсантир",
+      "current": [
+        "река Мулсантир"
+      ]
+    },
+    {
+      "name": "Colrodin",
+      "proposed": "Колродин",
+      "current": [
+        "Колродин"
+      ]
+    },
+    {
+      "name": "barbed chains",
+      "proposed": "цепи с зазубренными шипами",
+      "current": [
+        "цепи с зазубренными шипами"
+      ]
+    },
+    {
+      "name": "9d12+18",
+      "proposed": "9к12+18",
+      "current": [
+        "9к12+18"
+      ]
+    },
+    {
+      "name": "2d6+5",
+      "proposed": "2к6+5",
+      "current": [
+        "2к6+5"
+      ]
+    },
+    {
+      "name": "17-20",
+      "proposed": "17–20",
+      "current": [
+        "17–20"
+      ]
+    },
+    {
+      "name": "+1 flaming greatsword",
+      "proposed": "пылающий двуручный меч +1",
+      "current": [
+        "пылающий двуручный меч +1"
+      ]
+    },
+    {
+      "name": "literate",
+      "proposed": "грамотность",
+      "current": [
+        "грамотность"
+      ]
+    },
+    {
+      "name": "Knowledge (Rashemen local)",
+      "proposed": "Знание (местность, Рашемен)",
+      "current": [
+        "Знание (местность, Рашемен)"
+      ]
+    },
+    {
+      "name": "Knowledge (Thay local)",
+      "proposed": "Знание (местность, Тэй)",
+      "current": [
+        "Знание (местность, Тэй)"
+      ]
+    },
+    {
+      "name": "Speak Language (Mulhorandi)",
+      "proposed": "Владение языком (мулхорандский)",
+      "current": [
+        "Владение языком (мулхорандский)"
+      ]
+    },
+    {
+      "name": "Bullheaded",
+      "proposed": "Упрямство",
+      "current": [
+        "Упрямство"
+      ]
+    },
+    {
+      "name": "Improved Critical (greatsword)",
+      "proposed": "Улучшенный критический удар (двуручный меч)",
+      "current": [
+        "Улучшенный критический удар (двуручный меч)"
+      ]
+    },
+    {
+      "name": "Rashemi",
+      "proposed": "рашеми",
+      "current": [
+        "рашеми"
+      ]
+    },
+    {
+      "name": "2d6+8",
+      "proposed": "2к6+8",
+      "current": [
+        "2к6+8"
+      ]
+    },
+    {
+      "name": "immobile",
+      "proposed": "обездвижен",
+      "current": [
+        "обездвижен"
+      ]
+    },
+    {
+      "name": "+2 studded leather armor",
+      "proposed": "проклёпанный кожаный доспех +2",
+      "current": [
+        "проклёпанный кожаный доспех +2"
+      ]
+    },
+    {
+      "name": "Colrodin, the Stalker of Mulsantir",
+      "proposed": "Колродин, Следопыт Мулсантира",
+      "current": [
+        "Колродин, Следопыт Мулсантира"
+      ]
+    },
+    {
+      "name": "the Stalker of Mulsantir",
+      "proposed": "Следопыт Мулсантира",
+      "current": [
+        "Следопыт Мулсантира"
+      ]
+    },
+    {
+      "name": "eagle",
+      "proposed": "орлица",
+      "current": [
+        "орёл",
+        "орлица"
+      ]
+    },
+    {
+      "name": "favored enemy Red Wizards (organization)",
+      "proposed": "Избранный враг — Красные Волшебники (организация)",
+      "current": [
+        "Избранный враг — Красные Волшебники (организация)"
+      ]
+    },
+    {
+      "name": "favored enemy monstrous humanoids",
+      "proposed": "Избранный враг — чудовищные гуманоиды",
+      "current": [
+        "Избранный враг — чудовищные гуманоиды"
+      ]
+    },
+    {
+      "name": "Far Shot",
+      "proposed": "Дальний выстрел",
+      "current": [
+        "Дальний выстрел"
+      ]
+    },
+    {
+      "name": "Precise Shot",
+      "proposed": "Точный выстрел",
+      "current": [
+        "Точный выстрел"
+      ]
+    },
+    {
+      "name": "Argentin",
+      "proposed": "Аргентин",
+      "current": [
+        "Аргентин"
+      ]
+    },
+    {
+      "name": "talons",
+      "proposed": "когти",
+      "current": [
+        "когти"
+      ]
+    },
+    {
+      "name": "tricks",
+      "proposed": "трюки",
+      "current": [
+        "трюки"
+      ]
+    },
+    {
+      "name": "attack",
+      "proposed": "нападай",
+      "current": [
+        "атака",
+        "нападай"
+      ]
+    },
+    {
+      "name": "come",
+      "proposed": "ко мне",
+      "current": [
+        "ко мне"
+      ]
+    },
+    {
+      "name": "defend",
+      "proposed": "защищай",
+      "current": [
+        "защищай"
+      ]
+    },
+    {
+      "name": "down",
+      "proposed": "отбой",
+      "current": [
+        "вниз",
+        "усадьба",
+        "отбой"
+      ]
+    },
+    {
+      "name": "guard",
+      "proposed": "охраняй",
+      "current": [
+        "стражник",
+        "Гвардия",
+        "охраняй"
+      ]
+    },
+    {
+      "name": "seek",
+      "proposed": "ищи",
+      "current": [
+        "ищи"
+      ]
+    },
+    {
+      "name": "stay",
+      "proposed": "место",
+      "current": [
+        "место"
+      ]
+    },
+    {
+      "name": "track",
+      "proposed": "взять след",
+      "current": [
+        "Выслеживание",
+        "выслеживать",
+        "взять след"
+      ]
+    },
+    {
+      "name": "Reflex saving throw",
+      "proposed": "спасбросок Реакции",
+      "current": [
+        "спасбросок Реакции"
+      ]
+    },
+    {
+      "name": "Animal Companion Benefits",
+      "proposed": "Преимущества животного-спутника",
+      "current": [
+        "Преимущества животного-спутника"
+      ]
+    },
+    {
+      "name": "+1 studded leather armor",
+      "proposed": "проклёпанный кожаный доспех +1",
+      "current": [
+        "проклёпанный кожаный доспех +1"
+      ]
+    },
+    {
+      "name": "University of Nevada at Reno",
+      "proposed": "Невадский университет в Рино",
+      "current": [
+        "Невадский университет в Рино"
+      ]
+    },
+    {
+      "name": "Biochemistry department",
+      "proposed": "кафедра биохимии",
+      "current": [
+        "кафедра биохимии"
+      ]
+    }
+  ]
+}

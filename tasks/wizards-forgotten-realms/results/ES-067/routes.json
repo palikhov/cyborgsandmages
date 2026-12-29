@@ -1,0 +1,44 @@
+{
+  "id": "ES-067",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/es/20030514a",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-67-Wrapup Compilation.html",
+      "title": "Elminster Speaks Wrapup Compilation",
+      "printId": "dnd/es/20030514a",
+      "encoding": "utf-8",
+      "sha256": "b39c2c4ce0e7d62cb1042037b7e67a934f9dd6494a7f01e8394011ebe01e91e6",
+      "attachment": {
+        "file": "originals/wizards-forgotten-realms/ES/Elminster Speaks Compiled.zip",
+        "sourcePath": "/dnd/files/ES_ARCHIVE.zip",
+        "sha256": "251a98c126967d676605cf5931bb94b5d95e9a22ce611399c32353fc3bba6d58",
+        "member": "ELMINSTER ARCHIVE.pdf"
+      },
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+      "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+      "width": 87,
+      "height": 85,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/es_archive_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101195652id_/http://archive.wizards.com/dnd/images/es_archive_med.jpg",
+      "sha256": "ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818",
+      "width": 269,
+      "height": 228,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

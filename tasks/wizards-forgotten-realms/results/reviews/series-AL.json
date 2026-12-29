@@ -1,0 +1,746 @@
+{
+  "items": [
+    {
+      "id": "AL-001",
+      "state": "done",
+      "title": "Места для приключений. Поляна с привидением",
+      "originalTitle": "The Haunted Glen",
+      "author": "Robert Wiese",
+      "listedDate": "2004-06-02",
+      "date": "2026-12-29T04:30:28+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20040602a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20040602a",
+          "dnd/al/20040602a",
+          "Adventure Locales: The Haunted Glen"
+        ]
+      ],
+      "local": 1,
+      "checksum": "ef4c38d94e04655b07e3a81d3b8323e641d20f437e990bfa2d44280b6800c604",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20020112a",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 5,
+      "files": {},
+      "terms": 233,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "история-этого-места",
+        "об-авторе"
+      ],
+      "references": 230,
+      "incoming": [],
+      "sourceHeading": "The Haunted Glen By Robert Wiese",
+      "subtitle": "The Haunted Glen",
+      "x": "dnd/al/20040602a",
+      "mdxSha256": "42d91c810b52973432055d419b58260e1bd8a8aecfb9d8ff43c71ef530d3289a",
+      "draftSha256": "aebb58da508efa658327f8a27f1d9d05659c65d5239012d5ebf529d171347427",
+      "snapshotSha256": "85f7e0e7568e6270e2c24e02c69dc701b32088902c9ae81e6ef0a1074485d158",
+      "new": 55,
+      "changedLines": 6
+    },
+    {
+      "id": "AL-002",
+      "state": "done",
+      "title": "Места для приключений. Отчаяние на розлив",
+      "originalTitle": "Despair on Tap",
+      "author": "Robert Wiese",
+      "listedDate": "2004-07-07",
+      "date": "2026-12-29T04:33:03+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20040707a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20040707a",
+          "dnd/al/20040707a",
+          "Adventure Locales: Despair on Tap"
+        ]
+      ],
+      "local": 1,
+      "checksum": "6d84e1f35d972de088b71eddba39e77b79f9b3e3ec5d06ff78469b0e5290ede7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 4,
+      "files": {},
+      "terms": 260,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 255,
+      "incoming": [],
+      "sourceHeading": "Despair on Tap By Robert Wiese",
+      "subtitle": "Despair on Tap",
+      "x": "dnd/al/20040707a",
+      "mdxSha256": "41c0772192aa9340b883adf6a437c416211bd73749a1f04417e97a57fc1c8c1e",
+      "draftSha256": "be0b24c991e973d846464306981e608137c03fdb77a9e366f92997af4a70ff63",
+      "snapshotSha256": "e7b7027b4cf543cf5d817c20bb676e27b3133a7ee1cbe5dc256ae2501b000fb7",
+      "new": 26,
+      "changedLines": 7
+    },
+    {
+      "id": "AL-003",
+      "state": "done",
+      "title": "Места для приключений. Корабль из прошлого",
+      "originalTitle": "Ship from the Past",
+      "author": "Robert Wiese",
+      "listedDate": "2004-08-04",
+      "date": "2026-12-29T04:36:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20040804a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20040804a",
+          "dnd/al/20040804a",
+          "Adventure Locales: Ship from the Past"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8f9d85232edf70c8d9692c22922aa383c365ddfc70d22fb5b8f4b8adda5ffb0a",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 4,
+      "files": {},
+      "terms": 93,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 91,
+      "incoming": [],
+      "sourceHeading": "Ship from the Past By Robert Wiese",
+      "subtitle": "Ship from the Past",
+      "x": "dnd/al/20040804a",
+      "mdxSha256": "54818085e2420bfb9f4eb6548b33eee80d8e0866fedd6b1eeab8874265e83e41",
+      "draftSha256": "5815d786505c26926aaf7fe4b220c1c2d4c34afb64a9befa60a3d88f735985e0",
+      "snapshotSha256": "5c070fecfa18c547942930a18474f4d53917038ab3d64604fbda0ebc0d34955a",
+      "new": 22,
+      "changedLines": 4
+    },
+    {
+      "id": "AL-004",
+      "state": "done",
+      "title": "Места для приключений. Морская пещера",
+      "originalTitle": "The Sea Cave",
+      "author": "Robert Wiese",
+      "listedDate": "2004-09-29",
+      "date": "2026-12-29T04:38:38+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20040929a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20040929a",
+          "dnd/al/20040929a",
+          "Adventure Locales: The Sea Cave"
+        ]
+      ],
+      "local": 1,
+      "checksum": "e71f12376cde4e2f58ee8ba70212f59671caa9a697595ec1e4d1a10bdce0d869",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 4,
+      "files": {},
+      "terms": 187,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "другой-вариант-предыстории",
+        "об-авторе"
+      ],
+      "references": 182,
+      "incoming": [],
+      "sourceHeading": "The Sea Cave By Robert Wiese",
+      "subtitle": "The Sea Cave",
+      "x": "dnd/al/20040929a",
+      "mdxSha256": "fd82fc861be841b07fcb1ca2b786411a2921e7d91d329449b2b001dd22d29e3c",
+      "draftSha256": "6d3785e8bcb9954e847fc3d81621a93550e40ed83deb68014a741f1c93fd2050",
+      "snapshotSha256": "4ed62816bdf49a97ef1e399a69a6e09b8d100c8447e642fa42331e74eeb9c36a",
+      "new": 27,
+      "changedLines": 7
+    },
+    {
+      "id": "AL-005",
+      "state": "done",
+      "title": "Места для приключений. Безмолвный особняк",
+      "originalTitle": "The Silent Manse",
+      "author": "Robert Wiese and Skip Williams",
+      "listedDate": "2004-10-06",
+      "date": "2026-12-29T04:41:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20041006a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20041006a",
+          "dnd/al/20041006a",
+          "Adventure Locales: The Silent Manse"
+        ]
+      ],
+      "local": 1,
+      "checksum": "cb0a549d35122b2c6780da0ada17b7d69732bad4fb05866e6af7888ee6ca79e8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 4,
+      "files": {
+        "public/images/adventure-locales-the-silent-manse-1.jpg": {
+          "sha": "0d328be3501e0334a6b637487b99576c2c5a0b7e1a26f95f19278e976b5738d9",
+          "width": 625,
+          "height": 779,
+          "alt": "План дома с привидениями. Два этажа и чердак, помещения с 1 по 20"
+        }
+      },
+      "terms": 310,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "брауни",
+        "бой",
+        "общество-брауни",
+        "брауни-как-персонажи",
+        "боггарт",
+        "бой-1",
+        "об-авторах"
+      ],
+      "references": 303,
+      "incoming": [],
+      "sourceHeading": "The Silent Manse By Robert Wiese and Skip Williams",
+      "subtitle": "The Silent Manse",
+      "x": "dnd/al/20041006a",
+      "mdxSha256": "a3e4a293a44fe0cc87a617a47be2e891a3bf80eb963264174fe19bee6c48c332",
+      "draftSha256": "ab7838cc2f1085f9f18aa725485df9aa05c7c52d861c7d9e81fa8f1b735ff828",
+      "snapshotSha256": "8b255b026375d09d4413849c4248bf73ff06b807acb711321fe40647c5cb71bc",
+      "new": 82,
+      "changedLines": 11
+    },
+    {
+      "id": "AL-006",
+      "state": "done",
+      "title": "Места для приключений. Придорожное святилище",
+      "originalTitle": "The Shrine Along the Way",
+      "author": "Robert Wiese",
+      "listedDate": "2004-11-03",
+      "date": "2026-12-29T04:46:28+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20041103a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20041103a",
+          "dnd/al/20041103a",
+          "Adventure Locales: The Shrine Along the Way"
+        ]
+      ],
+      "local": 1,
+      "checksum": "c2a5499bbd67a59ea61ec5813699bfe9c21689f6e61ce8eb211368b2368ca81c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/882680000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 5,
+      "files": {},
+      "terms": 229,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 225,
+      "incoming": [],
+      "sourceHeading": "The Shrine Along the Way By Robert Wiese",
+      "subtitle": "The Shrine Along the Way",
+      "x": "dnd/al/20041103a",
+      "mdxSha256": "31ac92292e756c4842478550349c3c4f6bd14bbc4a2e0f0325b8d545ca116f2c",
+      "draftSha256": "babb75a94cc7347c34e13cbae5e95a1d7a486cc3378ebec65a068909474c4c27",
+      "snapshotSha256": "672f76dea9084a14f673e9262d4a2159ee60a8ed80f29024edfb60eb9fa0dc76",
+      "new": 16,
+      "changedLines": 6
+    },
+    {
+      "id": "AL-007",
+      "state": "done",
+      "title": "Места для приключений. Тис",
+      "originalTitle": "The Yew Tree",
+      "author": "Robert Wiese",
+      "listedDate": "2004-12-08",
+      "date": "2026-12-29T04:48:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20041208a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20041208a",
+          "dnd/al/20041208a",
+          "Adventure Locales: The Yew Tree"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a5347c8b15a0c79829b84de48c3159e67e17f805a6505707082306def3ed9591",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/880360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 5,
+      "files": {
+        "public/images/adventure-locales-the-yew-tree-1.jpg": {
+          "sha": "ac094e8bae2ba99a13932767eb6853ac364772048415ff38f8b97ce1105b5f48",
+          "width": 200,
+          "height": 172,
+          "alt": "Старый тис с раскидистой кроной"
+        }
+      },
+      "terms": 207,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-было-прежде",
+        "и-что-переменилось",
+        "об-авторе"
+      ],
+      "references": 204,
+      "incoming": [],
+      "sourceHeading": "The Yew Tree By Robert Wiese",
+      "subtitle": "The Yew Tree",
+      "x": "dnd/al/20041208a",
+      "mdxSha256": "fa7a275ac404c10672c9713060861c719e6e66a83f5f8ec63a6d7b8f11a6ee07",
+      "draftSha256": "c11015069476e42459cb057126d0e7f98dff4b884b0daf94ed7727970f2ecaac",
+      "snapshotSha256": "b683105af889d21703f915ec2de8508c6184e2534eae74f617a18c2ad3a67cec",
+      "new": 35,
+      "changedLines": 6
+    },
+    {
+      "id": "AL-008",
+      "state": "done",
+      "title": "Места для приключений. Топь",
+      "originalTitle": "The Bog",
+      "author": "Robert Wiese",
+      "listedDate": "2004-12-22",
+      "date": "2026-12-29T04:50:50+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20041222a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20041222a",
+          "dnd/al/20041222a",
+          "The Bog"
+        ]
+      ],
+      "local": 1,
+      "checksum": "9a6cc0fbfd06d9ef8c9a013f8589c4c036cfecdb479b4cc00d784a2ddc1653b9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 4,
+      "files": {},
+      "terms": 163,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "новый-шаблон-насыщенное-магией-существо",
+        "об-авторе"
+      ],
+      "references": 159,
+      "incoming": [],
+      "sourceHeading": "The Bog By Robert Wiese",
+      "subtitle": "The Bog",
+      "x": "dnd/al/20041222a",
+      "mdxSha256": "45759bb525a82849637b7a243c0fc34ad95203ab27b87d281cb3aff807f4be40",
+      "draftSha256": "eede6e93ab106922a41ca3b4c3546374f75d397d13599d564841e4cc23250530",
+      "snapshotSha256": "57202b86500eb5779dbd467d1ce8ac0f94066e808f09f4305f57c2bf58b2fcd0",
+      "new": 24,
+      "changedLines": 8
+    },
+    {
+      "id": "AL-009",
+      "state": "done",
+      "title": "Места для приключений. Плавучий остров",
+      "originalTitle": "The Floating Island",
+      "author": "Robert Wiese",
+      "listedDate": "2005-01-05",
+      "date": "2026-12-29T04:52:37+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20050105a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20050105a",
+          "dnd/al/20050105a",
+          "Adventure Locales: The Floating Island"
+        ]
+      ],
+      "local": 1,
+      "checksum": "4ac914826b4edfde3ee0135314c5da80b35f4234e7d3c42472c5edac0203b1c9",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/880360000"
+      ],
+      "count": 5,
+      "files": {},
+      "terms": 224,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "динозавры-острова",
+        "заклинания-из-complete-divine",
+        "об-авторе"
+      ],
+      "references": 221,
+      "incoming": [],
+      "sourceHeading": "The Floating Island By Robert Wiese",
+      "subtitle": "The Floating Island",
+      "x": "dnd/al/20050105a",
+      "mdxSha256": "71dfd967ea7000af568eea0ebc3f1132c857dcd2915d0480a3343cfbcf53c175",
+      "draftSha256": "1d160bb32800b23d4d60800b2a63265a640745b7835a3f05e92af1241bfd51af",
+      "snapshotSha256": "ff04340edf347fe6ef7e0be0c8f5815a61e2f31e89fd516f2902826a163c31b6",
+      "new": 49,
+      "changedLines": 12
+    },
+    {
+      "id": "AL-010",
+      "state": "done",
+      "title": "Места для приключений. Демон, изрыгающий пар",
+      "originalTitle": "The Steaming Demon",
+      "author": "Robert Wiese",
+      "listedDate": "2005-01-26",
+      "date": "2026-12-29T04:59:01+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20050126a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20050126a",
+          "dnd/al/20050126a",
+          "The Steaming Demon"
+        ]
+      ],
+      "local": 1,
+      "checksum": "87d8babf245bb0b7509b1f3d7c0bac27652828b24a22cefe58b19194aca9ddbc",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882410000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/886680000"
+      ],
+      "count": 6,
+      "files": {},
+      "terms": 166,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "об-авторе"
+      ],
+      "references": 162,
+      "incoming": [],
+      "sourceHeading": "The Steaming Demon By Robert Wiese",
+      "subtitle": "The Steaming Demon",
+      "x": "dnd/al/20050126a",
+      "mdxSha256": "ca6b8fbddcf169f9182c71a773593a99037b43a699159efb7fe0bac2e154f4d3",
+      "draftSha256": "989f7a9cae0dcf78da0ac1acb40a2e1624c48eb2b94f21da427045e6043940cb",
+      "snapshotSha256": "1fa28d579050de510474d35e2d6e148102419ae3cb5711bf9a5c425cd68e2f50",
+      "new": 15,
+      "changedLines": 6
+    },
+    {
+      "id": "AL-011",
+      "state": "done",
+      "title": "Места для приключений. Площадь разрушенной деревни",
+      "originalTitle": "The Ruined Village Square",
+      "author": "Robert Wiese",
+      "listedDate": "2005-02-23",
+      "date": "2026-12-29T05:01:11+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20050223a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20050223a",
+          "dnd/al/20050223a",
+          "Adventure Locales: The Ruined Village Square"
+        ]
+      ],
+      "local": 1,
+      "checksum": "23e2a062db40fde55e2ab8c2b151e145029fa16a9021e256dd1acf1cbde562a1",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000"
+      ],
+      "count": 4,
+      "files": {},
+      "terms": 235,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "руины",
+        "история-руин",
+        "поворот-времени",
+        "неисправный-портал",
+        "единственный-обитатель",
+        "об-авторе"
+      ],
+      "references": 232,
+      "incoming": [],
+      "sourceHeading": "The Ruined Village Square By Robert Wiese",
+      "subtitle": "The Ruined Village Square",
+      "x": "dnd/al/20050223a",
+      "mdxSha256": "5c0b4ef435c53b1ab34f5cb23dc3d1a89ad31f0754a22322e0460e943ae9afca",
+      "draftSha256": "480f0876e87a916f8b31a1651754d476d5755034adc0521990ece5062eebd49f",
+      "snapshotSha256": "5019fb7621c1ee1441017da97e0d7f6732ca94f7005ff86fd521b78bae81d83f",
+      "new": 50,
+      "changedLines": 6
+    },
+    {
+      "id": "AL-012",
+      "state": "done",
+      "title": "Места для приключений. Скелет дракона",
+      "originalTitle": "The Dragon’s Skeleton",
+      "author": "Robert Wiese",
+      "listedDate": "2005-03-23",
+      "date": "2026-12-29T05:03:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20050323a",
+      "parts": [
+        [
+          "http://archive.wizards.com/default.asp?x=dnd/al/20050323a",
+          "dnd/al/20050323a",
+          "Adventure Locales: The Dragon's Skeleton"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0867347b32abb1ab776938c709c262979a09a09dc37e90005eac72461c3aa842",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 0
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/886470000"
+      ],
+      "count": 5,
+      "files": {},
+      "terms": 348,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "как-добраться-до-скелета",
+        "что-уцелело-от-скелета",
+        "новые-обитатели",
+        "об-авторе"
+      ],
+      "references": 342,
+      "incoming": [],
+      "sourceHeading": "The Dragon's Skeleton By Robert Wiese",
+      "subtitle": "The Dragon’s Skeleton",
+      "x": "dnd/al/20050323a",
+      "mdxSha256": "defdbc349285aea542c29233cb46965d8d9b37f84a76cf4d650cddd6c4e28279",
+      "draftSha256": "0687af113211a10eb0a2af98d2dbd9babfe2dca0e3285bf662531be77301a636",
+      "snapshotSha256": "5cc136b876d381c69aee4675afd1763d67053f544150cb621c3585b21c4cc649",
+      "new": 26,
+      "changedLines": 4
+    }
+  ],
+  "pairs": 2655,
+  "uniqueImages": 2,
+  "new": 427,
+  "changedLines": 83
+}

@@ -1,0 +1,28 @@
+{
+  "id": "RB-003",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_002.asp",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/RB/Night-2-Phantom Milkmaid.html",
+      "title": "The Phantom Milkmaid",
+      "listedPath": "forgottenrealms/DnD_RBN_002.asp",
+      "encoding": "windows-1252",
+      "sha256": "9fd117e61419dd6e244268a68d8ca6841e70f201953f21bb2b9fbdd5f3073af5",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/realms_by_night_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604101841id_/http://www.wizards.com/forgottenrealms/images/realms_by_night_sm.jpg",
+      "sha256": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+      "width": 87,
+      "height": 83,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

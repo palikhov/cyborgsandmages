@@ -1,0 +1,23 @@
+{
+  "id": "AL-001",
+  "digest": "c3cd2b3ec0b19206893f4be375d904fc0d187dbce73be91388cf5f1f0a8ee5c0",
+  "plan": {
+    "ok": true,
+    "article": "src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx",
+    "changedFiles": [
+      "external-links.md",
+      "translated-articles.md"
+    ],
+    "internalLinksReplaced": 0,
+    "updatedBacklinks": [],
+    "addedExternalUrls": 5,
+    "fullUrl": "https://cyborgsandmages.com/posts/forgotten-realms/adventure-locales-the-haunted-glen",
+    "warnings": [],
+    "errors": [],
+    "terminology": {
+      "sourceChecked": true,
+      "diagnostics": []
+    },
+    "mode": "preview"
+  }
+}

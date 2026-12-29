@@ -1,0 +1,28 @@
+{
+  "id": "RB-002",
+  "url": "https://web.archive.org/web/2016/http://archive.wizards.com/forgottenrealms/DnD_RBN_001.asp",
+  "sources": [
+    {
+      "file": "originals/wizards-forgotten-realms/RB/Night-1-Veiled Lady of Sail St.html",
+      "title": "The Veiled Lady of Sail Street",
+      "listedPath": "forgottenrealms/DnD_RBN_001.asp",
+      "encoding": "windows-1252",
+      "sha256": "cebb21112b13c7e7d8f23542ac1a1b3c6ae2020e7d5aafdc244baf32d6f5368f",
+      "type": "html"
+    }
+  ],
+  "images": [
+    {
+      "url": "http://www.wizards.com/forgottenrealms/images/realms_by_night_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66.jpg",
+      "sourceUrl": "https://web.archive.org/web/20090604101841id_/http://www.wizards.com/forgottenrealms/images/realms_by_night_sm.jpg",
+      "sha256": "5b962a9b625c637750790425d1d1e0bd5583f260eb8c162014a5f6a7eea5cc66",
+      "width": 87,
+      "height": 83,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linkedImages": [],
+  "issues": []
+}

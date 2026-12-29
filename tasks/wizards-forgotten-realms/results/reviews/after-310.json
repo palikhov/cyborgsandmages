@@ -1,0 +1,630 @@
+{
+  "items": [
+    {
+      "id": "ES-010",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 10. Преображённый Тёмный Бог",
+      "originalTitle": "Part 10: The Dark God Reformed",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:40:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403j",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403j",
+          "fr/fx20010403j",
+          "Elminster Speaks (Part #10) - The Dark God Reformed"
+        ]
+      ],
+      "local": 1,
+      "checksum": "8d3c1f1af26e29b61adf122526a77df6af73544d9f8016fff3048db02d0be97c",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 2
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        },
+        "public/images/elminster-speaks-part-10-the-dark-god-reformed-1.jpg": {
+          "sha": "2b36ad1b0fddcc5a230b79ff0afa3baee302a0f4e2eba606593aa175f3f7822f",
+          "width": 249,
+          "height": 259,
+          "alt": "Символ Цирика — череп на фоне тёмно-фиолетового солнца"
+        }
+      },
+      "terms": 104,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "преображённый-тёмный-бог",
+        "чудовище"
+      ],
+      "references": 103,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #10)",
+      "subtitle": "The Dark God Reformed",
+      "x": "fr/fx20010403j",
+      "printId": "fr/fx20010403j",
+      "mdxSha256": "042fea5e44cdd51e8f6f7865625106c896e2f3ac6ad1ba3d9e392d21ff059e6b",
+      "draftSha256": "0666f58160665b016f8921f3004c6ffc6d711b9d6da578c8e802e9007f2a494f",
+      "snapshotSha256": "4c9c61a1d7926ee70782eb475a390fe45a74f94aec04c4f7cb4bfa0a3e2ae7b7",
+      "new": 34,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-011",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 11. В объятия Тёмного Солнца",
+      "originalTitle": "Part 11: Into the Dark Sun’s Embrace",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:41:41+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403k",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403k",
+          "fr/fx20010403k",
+          "Elminster Speaks (Part #11) - Into the Dark Sun's Embrace"
+        ]
+      ],
+      "local": 1,
+      "checksum": "129d2b8c18f2596430daab7846b34d031d9797cb4d00be07f3d83c74be6a8205",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 92,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "в-объятия-тёмного-солнца"
+      ],
+      "references": 92,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #11)",
+      "subtitle": "Into the Dark Sun's Embrace",
+      "x": "fr/fx20010403k",
+      "printId": "fr/fx20010403k",
+      "mdxSha256": "3927fe1de227e5e1fd9a305ab9bf13c8566f716caec6e7e0f083a29556be87de",
+      "draftSha256": "e6bec42cc8d6262715c4b5e3c643631b6d7d4df5829cef2c5572ec01e235c94e",
+      "snapshotSha256": "bcbc1d5386991846e0f1b86c17148a8d8bf835ec879ccccc16120981d90d09a1",
+      "new": 39,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-012",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 12. В Доме Тьмы",
+      "originalTitle": "Part 12: In The House of Darkness",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:44:05+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403l",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403l",
+          "fr/fx20010403l",
+          "Elminster Speaks (Part #12) - In The House of Darkness"
+        ]
+      ],
+      "local": 1,
+      "checksum": "0ddb9ecd429dc1166498eedef81d1675cf7b6ae0e7d7ac4ce2472693a78fbae7",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 139,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "в-доме-тьмы",
+        "чудовище"
+      ],
+      "references": 137,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #12)",
+      "subtitle": "In The House of Darkness",
+      "x": "fr/fx20010403l",
+      "printId": "fr/fx20010403l",
+      "mdxSha256": "1feb5d79de85d11aeded98cd21ac8259492e60ed354f60019cc35bc4ee0d3420",
+      "draftSha256": "ee254c01713590c6d9ed47667239c66bdbbaeb642ae6998c7734156865b3b0e6",
+      "snapshotSha256": "f9704b0c662cafd0a13852e7079e6c5fe0eced67a61ccb847b4bec16e9cbac8c",
+      "new": 36,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-013",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 13. Тёмное сердце во главе Вунлара",
+      "originalTitle": "Part 13: A Dark Heart to Lead Voonlar",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:46:45+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403m",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010403m",
+          "fr/fx20010403m",
+          "Elminster Speaks (Part #13) - A Dark Heart to Lead Voonlar"
+        ]
+      ],
+      "local": 1,
+      "checksum": "6062e9d5ee9852247be2491ced4f8614fd4f5d64f955c6dc0da1fb03929987f6",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 151,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "тёмное-сердце-во-главе-вунлара",
+        "неигровой-персонаж"
+      ],
+      "references": 149,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #13)",
+      "subtitle": "A Dark Heart to Lead Voonlar",
+      "x": "fr/fx20010403m",
+      "printId": "fr/fx20010403m",
+      "mdxSha256": "c7736808bf59a4c8fe0866734a7c9b376a65e525eb094d1bd6b08e143c254f25",
+      "draftSha256": "d2a5a568850285d0425ce726910802eef3abe6a3660d09d86dba1040686417c4",
+      "snapshotSha256": "111941821f45db728a783a1ded694bfffa2cd774fec6a1bee766f3fc6d24b6b5",
+      "new": 31,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-014",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 14. Темны дела в храме, ещё темнее те, кто их вершит",
+      "originalTitle": "Part 14: Dark Temple Deeds, Darker Doers",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:48:57+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20001207d",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20001207d",
+          "fr/fx20001207d",
+          "Elminster Speaks (Part #14) - Dark Temple Deeds, Darker Doers"
+        ]
+      ],
+      "local": 1,
+      "checksum": "790ffbcd949c1cbc37bd226efe292980e11afb4349aa48f8ff5a9a9f78c136af",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 125,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "темны-дела-в-храме-ещё-темнее-те-кто-их-вершит",
+        "неигровой-персонаж"
+      ],
+      "references": 124,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #14)",
+      "subtitle": "Dark Temple Deeds, Darker Doers",
+      "x": "fr/fx20001207d",
+      "printId": "fr/fx20001207d",
+      "mdxSha256": "54d1fa6b71ca321cc989210bc0cfa1d54dc70ef04c07b6517ce196274d9c12ed",
+      "draftSha256": "dd37de786a11b76e9f64bf4cbf0c5567c8557f175ae85ca038593ab57467eb8b",
+      "snapshotSha256": "72943a48eafb792a1d63535376a6888e0391d9164f7a7a31584cca90895cbf8b",
+      "new": 36,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-015",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 15. На службе у Тёмного Солнца",
+      "originalTitle": "Part 15: Serving the Dark Sun",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:53:02+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010207c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010207c",
+          "fr/fx20010207c",
+          "Elminster Speaks (Part #15) - Serving the Dark Sun"
+        ]
+      ],
+      "local": 1,
+      "checksum": "67638befecc3172a7750e828a50d8c447524a9978a9a3a51db76efe914523790",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 90,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "на-службе-у-тёмного-солнца"
+      ],
+      "references": 90,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #15)",
+      "subtitle": "Serving the Dark Sun",
+      "x": "fr/fx20010207c",
+      "printId": "fr/fx20010207c",
+      "mdxSha256": "007dfa8df447b200a8d6ec57b1ccb6b04bf74f30f948ab04f03c099d0f43ea91",
+      "draftSha256": "a80cfd637b8ea2ca62070ca16d6b84f92a890e30c20227542f867838fd453306",
+      "snapshotSha256": "778c83bc96e20800463f31a95e05f99e4874f5e082eb96e4704efd76ea4a519e",
+      "new": 32,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-016",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 16. Благословлённые Тьмой",
+      "originalTitle": "Part 16: The Dark Blessed",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-04-04",
+      "date": "2026-12-29T01:55:32+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010404c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010404c",
+          "fr/fx20010404c",
+          "Elminster Speaks (Part #16) - The Dark Blessed"
+        ]
+      ],
+      "local": 1,
+      "checksum": "d8a8fd12c95a1dea576cd5ad77c83c50ba6583edf3d1806258820f054c4fcbe8",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 65,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "благословлённые-тьмой"
+      ],
+      "references": 65,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #16)",
+      "subtitle": "The Dark Blessed",
+      "x": "fr/fx20010404c",
+      "printId": "fr/fx20010404c",
+      "mdxSha256": "1d41ef0231ce1eb0129ba7f1c9a4b796b4aa5dddfd53b24ad36df0c95ea9619c",
+      "draftSha256": "3e94973ba82fe17e8ab36ab325baa92343cfd277e3fb3d37c4d02f01504f0002",
+      "snapshotSha256": "a69e7d373a65d071d1db19960fb90c5b7df6599d7c4e58d902dbe1b0e86c4394",
+      "new": 18,
+      "changedLines": 4
+    },
+    {
+      "id": "ES-017",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 17. Где остановиться",
+      "originalTitle": "Part 17: A Place to Stay",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-05-02",
+      "date": "2026-12-29T01:57:21+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010502b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010502b",
+          "fr/fx20010502b",
+          "Elminster Speaks (Part #17) - A Place to Stay - The Flying Stag (Good/Expensive)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "06d24523eb40f3d30d9c02fc9f1b0c0365854eeec0affa62753c6d8eacecf987",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-1-voonlar-1.jpg": {
+          "sha": "65d7f3d0bff7d8cb7ea095963867f25023825ba7c27cca92018ac4fa4eab310e",
+          "width": 87,
+          "height": 89,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 141,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "где-остановиться"
+      ],
+      "references": 141,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #17)",
+      "subtitle": "A Place to Stay",
+      "x": "fr/fx20010502b",
+      "printId": "fr/fx20010502b",
+      "mdxSha256": "8287585d7ee69194e266055bc78231b16d7f6e81b5173f99de70f90529c7107d",
+      "draftSha256": "62b25bdb92d16e8dcd81c19b62dbf5d826120de6dfb7a9fcad9821ca0fa2cf60",
+      "snapshotSha256": "bb1804b03896b760e579d610d7d2be75c83048b10b6b445c67788cbcbfe9c164",
+      "new": 68,
+      "changedLines": 5
+    },
+    {
+      "id": "ES-018",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 18. Лучшие постели в городе",
+      "originalTitle": "Part 18: The Finest Beds in Town",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-06-20",
+      "date": "2026-12-29T02:00:15+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010620c",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010620c",
+          "fr/fx20010620c",
+          "Elminster Speaks (Part #18) - The Finest Beds in Town - Sign of the Shield (Excellent/Expensive)"
+        ]
+      ],
+      "local": 1,
+      "checksum": "2312ba2118f7e83638b0ac36e5d62ae46f6d39abb87dc592e2d8eaef25cd7e87",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 67,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "лучшие-постели-в-городе",
+        "под-знаком-щита-превосходное-качество-высокие-цены"
+      ],
+      "references": 67,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #18)",
+      "subtitle": "The Finest Beds in Town",
+      "x": "fr/fx20010620c",
+      "printId": "fr/fx20010620c",
+      "mdxSha256": "6e13f885c5542ba91fa600c116f0395012f67cc80f94c01b0d3485787666260b",
+      "draftSha256": "9e9fbbcc50438a28ea82d189a85d11ca076fde5d260b1d522cbdc693b6a687f4",
+      "snapshotSha256": "da24d30b5c478c44ce2698ed2e1a55052bfa66c22b7aa615e0633ce05773358b",
+      "new": 26,
+      "changedLines": 3
+    },
+    {
+      "id": "ES-019",
+      "state": "done",
+      "title": "Эльминстер говорит. Часть 19. Кто служит в «Щите»",
+      "originalTitle": "Part 19: The Shield Staff",
+      "author": "Ed Greenwood",
+      "listedDate": "2001-07-04",
+      "date": "2026-12-29T02:02:26+02:00",
+      "url": "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010704b",
+      "parts": [
+        [
+          "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010704b",
+          "fr/fx20010704b",
+          "Elminster Speaks (Part #19) - The Finest Beds in Town - Sign of the Shield, Continued"
+        ]
+      ],
+      "local": 1,
+      "checksum": "a0ef0c8e9f74aa82043d6c53e7fe740e951cb8204fcd0aae424cfc1a46b80b48",
+      "checks": [
+        "validate",
+        "preview",
+        "apply",
+        "check"
+      ],
+      "tests": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "images": 1
+      },
+      "diag": [],
+      "anchors": [],
+      "inside": [],
+      "outside": [],
+      "count": 0,
+      "files": {
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg": {
+          "sha": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "alt": "Эльминстер"
+        }
+      },
+      "terms": 108,
+      "absent": [],
+      "unused": [],
+      "headings": [
+        "кто-служит-в-щите",
+        "под-знаком-щита-продолжение-превосходное-качество-высокие-цены"
+      ],
+      "references": 107,
+      "incoming": [],
+      "sourceHeading": "Elminster Speaks (Part #19)",
+      "subtitle": "The Shield Staff",
+      "x": "fr/fx20010704b",
+      "printId": "fr/fx20010704b",
+      "mdxSha256": "122922e7a12450f03047b9d37256501441da364673312f5849f1aa9a05c7882b",
+      "draftSha256": "0a3ffa87b1a057c1a8bc5df9863587f56de5ae85c0ef6b66691148e2194057fc",
+      "snapshotSha256": "5aa399edcd18532af8ff7ca62ec1ecce06699679745f58086034b51b03ad2dea",
+      "new": 48,
+      "changedLines": 4
+    }
+  ],
+  "pairs": 1082,
+  "uniqueImages": 3,
+  "new": 368,
+  "changedLines": 38
+}

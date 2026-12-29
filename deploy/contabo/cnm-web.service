@@ -1,0 +1,24 @@
+[Unit]
+Description=Cyborgs and Mages static files and API proxy
+After=network.target cnm.service
+Wants=cnm.service
+
+[Service]
+User=www-data
+Group=www-data
+RuntimeDirectory=cnm-web
+UMask=0077
+ExecStartPre=/usr/sbin/nginx -t -c /etc/nginx/cnm/nginx.conf -e stderr
+ExecStart=/usr/sbin/nginx -c /etc/nginx/cnm/nginx.conf -e stderr -g "daemon off;"
+ExecReload=/bin/kill -HUP $MAINPID
+KillSignal=SIGQUIT
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/npm/data/cnm
+
+[Install]
+WantedBy=multi-user.target

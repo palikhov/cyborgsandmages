@@ -1,0 +1,405 @@
+{
+  "id": "AL-007",
+  "slug": "adventure-locales-the-yew-tree",
+  "hashes": {
+    "draft": "c11015069476e42459cb057126d0e7f98dff4b884b0daf94ed7727970f2ecaac",
+    "snapshot": "b683105af889d21703f915ec2de8508c6184e2534eae74f617a18c2ad3a67cec",
+    "glossary": "5cc42fc516383a68374b854d1bc8e848cbde9c4fffcd2180458406ebd0603e80"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Adventure Locales",
+      "proposed": "Места для приключений",
+      "current": [
+        "Места для приключений"
+      ]
+    },
+    {
+      "name": "Adventure Locales: The Yew Tree",
+      "proposed": "Места для приключений. Тис",
+      "current": [
+        "Места для приключений. Тис"
+      ]
+    },
+    {
+      "name": "The Yew Tree",
+      "proposed": "Тис",
+      "current": [
+        "Тис"
+      ]
+    },
+    {
+      "name": "yew",
+      "proposed": "тис",
+      "current": [
+        "тис"
+      ]
+    },
+    {
+      "name": "yew tree",
+      "proposed": "тис",
+      "current": [
+        "тис"
+      ]
+    },
+    {
+      "name": "Lethyr",
+      "proposed": "Летир",
+      "current": [
+        "Летир"
+      ]
+    },
+    {
+      "name": "forest of Lethyr",
+      "proposed": "лес Летир",
+      "current": [
+        "лес Летир"
+      ]
+    },
+    {
+      "name": "sidetrek",
+      "proposed": "побочное приключение",
+      "current": [
+        "побочное приключение"
+      ]
+    },
+    {
+      "name": "characters",
+      "proposed": "персонажи",
+      "current": [
+        "персонажи"
+      ]
+    },
+    {
+      "name": "oak",
+      "proposed": "дуб",
+      "current": [
+        "дуб"
+      ]
+    },
+    {
+      "name": "fey creatures",
+      "proposed": "феи",
+      "current": [
+        "феи"
+      ]
+    },
+    {
+      "name": "Taxine",
+      "proposed": "Таксин",
+      "current": [
+        "Таксин"
+      ]
+    },
+    {
+      "name": "taxine",
+      "proposed": "таксин",
+      "current": [
+        "Таксин"
+      ]
+    },
+    {
+      "name": "yew tree poison",
+      "proposed": "яд тиса",
+      "current": [
+        "яд тиса"
+      ]
+    },
+    {
+      "name": "Ingested",
+      "proposed": "при проглатывании",
+      "current": [
+        "при проглатывании"
+      ]
+    },
+    {
+      "name": "initial damage",
+      "proposed": "первичный урон",
+      "current": [
+        "первичный урон"
+      ]
+    },
+    {
+      "name": "secondary damage",
+      "proposed": "вторичный урон",
+      "current": [
+        "вторичный урон"
+      ]
+    },
+    {
+      "name": "additive effects",
+      "proposed": "накопительные эффекты",
+      "current": [
+        "накопительные эффекты"
+      ]
+    },
+    {
+      "name": "fey gods",
+      "proposed": "боги фей",
+      "current": [
+        "боги фей"
+      ]
+    },
+    {
+      "name": "What Once Was . . .",
+      "proposed": "Как было прежде…",
+      "current": [
+        "Как было прежде…"
+      ]
+    },
+    {
+      "name": "Camoleene",
+      "proposed": "Камолин",
+      "current": [
+        "Камолин"
+      ]
+    },
+    {
+      "name": "Nae saian luume",
+      "proposed": "Nae saian luume",
+      "current": [
+        "Nae saian luume"
+      ]
+    },
+    {
+      "name": "pixie",
+      "proposed": "пикси",
+      "current": [
+        "пикси"
+      ]
+    },
+    {
+      "name": "sorcerer",
+      "proposed": "чародей",
+      "current": [
+        "Чародей",
+        "чародейка",
+        "чародей"
+      ]
+    },
+    {
+      "name": "Piemarchin",
+      "proposed": "Паймарчин",
+      "current": [
+        "Паймарчин"
+      ]
+    },
+    {
+      "name": ". . . Is No Longer the Case",
+      "proposed": "…и что переменилось",
+      "current": [
+        "…и что переменилось"
+      ]
+    },
+    {
+      "name": "Foxlin",
+      "proposed": "Фокслин",
+      "current": [
+        "Фокслин"
+      ]
+    },
+    {
+      "name": "DMs",
+      "proposed": "Мастера",
+      "current": [
+        "Мастера"
+      ]
+    },
+    {
+      "name": "scorching rays",
+      "proposed": "палящие лучи",
+      "current": [
+        "палящие лучи"
+      ]
+    },
+    {
+      "name": "adventurers",
+      "proposed": "искатели приключений",
+      "current": [
+        "искатели приключений"
+      ]
+    },
+    {
+      "name": "Treant",
+      "proposed": "Энт",
+      "current": [
+        "энт"
+      ]
+    },
+    {
+      "name": "Piemarchin or Foxlin",
+      "proposed": "Паймарчин или Фокслин",
+      "current": [
+        "Паймарчин или Фокслин"
+      ]
+    },
+    {
+      "name": "Male",
+      "proposed": "мужского пола",
+      "current": [
+        "мужского пола"
+      ]
+    },
+    {
+      "name": "pixie sorcerer 6",
+      "proposed": "пикси, чародей 6-го уровня",
+      "current": [
+        "пикси, чародей 6-го уровня"
+      ]
+    },
+    {
+      "name": "Small fey",
+      "proposed": "фея Маленького размера",
+      "current": [
+        "фея Маленького размера"
+      ]
+    },
+    {
+      "name": "special arrows",
+      "proposed": "особые стрелы",
+      "current": [
+        "особые стрелы"
+      ]
+    },
+    {
+      "name": "damage reduction 10/cold iron",
+      "proposed": "снижение урона 10/холодное железо",
+      "current": [
+        "снижение урона 10/холодное железо"
+      ]
+    },
+    {
+      "name": "weight",
+      "proposed": "вес",
+      "current": [
+        "Вес"
+      ]
+    },
+    {
+      "name": "Skills and Feats",
+      "proposed": "Навыки и черты",
+      "current": [
+        "Навыки и черты"
+      ]
+    },
+    {
+      "name": "Special Arrows",
+      "proposed": "Особые стрелы",
+      "current": [
+        "особые стрелы"
+      ]
+    },
+    {
+      "name": "arrows",
+      "proposed": "стрелы",
+      "current": [
+        "стрелы"
+      ]
+    },
+    {
+      "name": "Memory Loss",
+      "proposed": "Потеря памяти",
+      "current": [
+        "Потеря памяти"
+      ]
+    },
+    {
+      "name": "skills",
+      "proposed": "навыки",
+      "current": [
+        "навыки"
+      ]
+    },
+    {
+      "name": "languages",
+      "proposed": "языки",
+      "current": [
+        "Языки"
+      ]
+    },
+    {
+      "name": "class abilities",
+      "proposed": "классовые способности",
+      "current": [
+        "классовые способности"
+      ]
+    },
+    {
+      "name": "Sleep",
+      "proposed": "Сон",
+      "current": [
+        "сон",
+        "Сон"
+      ]
+    },
+    {
+      "name": "Spell-Like Abilities",
+      "proposed": "Способности, подобные заклинаниям",
+      "current": [
+        "способности, подобные заклинаниям",
+        "Способности, подобные заклинаниям"
+      ]
+    },
+    {
+      "name": "1/day",
+      "proposed": "1 раз в день",
+      "current": [
+        "1 раз в день"
+      ]
+    },
+    {
+      "name": "lesser confusion",
+      "proposed": "малое смятение",
+      "current": [
+        "малое смятение"
+      ]
+    },
+    {
+      "name": "Caster level",
+      "proposed": "уровень заклинателя",
+      "current": [
+        "уровень заклинателя"
+      ]
+    },
+    {
+      "name": "Greater Invisibility",
+      "proposed": "Высшая невидимость",
+      "current": [
+        "высшая невидимость",
+        "Высшая невидимость"
+      ]
+    },
+    {
+      "name": "Bracers of armor +2",
+      "proposed": "наручи защиты +2",
+      "current": [
+        "наручи защиты +2",
+        "наручи брони +2"
+      ]
+    },
+    {
+      "name": "masterwork small short sword",
+      "proposed": "короткий меч мастерской работы Маленького размера",
+      "current": [
+        "короткий меч мастерской работы Маленького размера"
+      ]
+    },
+    {
+      "name": "masterwork small longbow",
+      "proposed": "длинный лук мастерской работы Маленького размера",
+      "current": [
+        "длинный лук мастерской работы Маленького размера"
+      ]
+    },
+    {
+      "name": "cloak of Charisma +2",
+      "proposed": "плащ Харизмы +2",
+      "current": [
+        "плащ Харизмы +2"
+      ]
+    }
+  ]
+}

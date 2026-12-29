@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily encrypted website backup
+
+[Timer]
+OnCalendar=*-*-* 02:15:00 Europe/Berlin
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

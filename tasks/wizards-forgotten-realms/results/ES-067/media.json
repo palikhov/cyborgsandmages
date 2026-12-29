@@ -1,0 +1,71 @@
+{
+  "original": [
+    {
+      "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+      "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+      "width": 87,
+      "height": 85,
+      "format": "jpeg",
+      "status": "ready"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/es_archive_med.jpg",
+      "file": ".agent-tmp/wizards-fr-job/ahead/ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818.jpg",
+      "sourceUrl": "https://web.archive.org/web/20161101195652id_/http://archive.wizards.com/dnd/images/es_archive_med.jpg",
+      "sha256": "ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818",
+      "width": 269,
+      "height": 228,
+      "format": "jpeg",
+      "status": "ready"
+    }
+  ],
+  "linked": [],
+  "decoded": [
+    {
+      "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+      "width": 87,
+      "height": 85,
+      "match": "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg",
+      "matches": [
+        "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg"
+      ],
+      "format": "jpeg",
+      "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce"
+    },
+    {
+      "url": "http://www.wizards.com/dnd/images/es_archive_med.jpg",
+      "filename": "D:\\Palant\\DOCS\\GITHUB\\cyborgsandmages\\.agent-tmp\\wizards-fr-job\\ahead\\ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818.jpg",
+      "width": 269,
+      "height": 228,
+      "matches": [],
+      "format": "jpeg",
+      "sha256": "ce627b7726fd3be3735330460f4226be516bfdd076dc2a514321359fe37c1818"
+    }
+  ],
+  "local": [
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+      "path": "public/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg",
+      "url": "/images/elminster-speaks-part-18-the-finest-beds-in-town-1.jpg",
+      "cached": true,
+      "reused": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 87,
+      "height": 85
+    },
+    {
+      "sourceUrl": "http://www.wizards.com/dnd/images/es_archive_med.jpg",
+      "path": "public/images/elminster-speaks-wrapup-compilation-1.jpg",
+      "url": "/images/elminster-speaks-wrapup-compilation-1.jpg",
+      "cached": true,
+      "ext": "jpg",
+      "mime": "image/jpeg",
+      "width": 269,
+      "height": 228
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[Unit]
+Description=Renew the Cyborgs and Mages certificate in Nginx Proxy Manager
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/docker exec npm-npm-1 certbot renew --non-interactive --cert-name cyborgsandmages.com
+TimeoutStartSec=30min
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict

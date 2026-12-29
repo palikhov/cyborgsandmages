@@ -1,0 +1,681 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/AL/AdventureLocals-Floating Island.html",
+      "title": "Adventure Locales: The Floating Island",
+      "printId": "dnd/al/20050105a",
+      "encoding": "utf-8",
+      "sha256": "d13ddf4c125236284680ed662b045c577b42e2e2cd9d20bb8d606199c8fc5b72",
+      "type": "html",
+      "headline": "The Floating Island By Robert Wiese",
+      "source": "http://www.wizards.com/default.asp?x=dnd/al/20050105a",
+      "url": "http://archive.wizards.com/default.asp?x=dnd/al/20050105a",
+      "print": "http://www.wizards.com/default.asp?x=dnd/al/20050105a&pf=true",
+      "subtitle": "The Floating Island",
+      "date": "2005-01-05",
+      "by": "Robert Wiese",
+      "first": "Because this is an island, this adventure locale could be encountered along a coast, such as al",
+      "last": "da at Reno in the Biochemistry department, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-008 2005-01-05 The Floating Island 01/05/05",
+        "AL-009 2005-01-05 The Floating Island 01/05/05",
+        "AL-009 2005-01-05 Adventure Locales: The Floating Island 01/05/05",
+        "AL-010 2005-01-05 The Floating Island 01/05/05",
+        "AL-011 2005-01-05 The Floating Island 01/05/05",
+        "AL-012 2005-01-05 The Floating Island 01/05/05"
+      ],
+      "links": [
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/fracc/882360000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/175240000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177550000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndcore/177520000",
+        "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/880360000"
+      ],
+      "art": []
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "AL-001",
+      "html": "Adventure Locales: The Haunted Glen",
+      "headline": "The Haunted Glen By Robert Wiese",
+      "date": "2004-06-02",
+      "shown": "06/02/2004",
+      "actual": "06/02/2004",
+      "x": "dnd/al/20040602a",
+      "printId": "dnd/al/20040602a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20040602a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040707a",
+          "line": "Despair on Tap 07/07/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040602a",
+          "line": "The Haunted Glen 06/02/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "Adventure Locales: The Sea Cave 09/29/04"
+        }
+      ],
+      "sha256": "86767f94caf15528228bcd48dd6d3017fb5a98801d1f2c0ccdafdf2c1af4807e",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-001 2004-06-02 The Haunted Glen 06/02/04",
+        "AL-002 2004-06-02 The Haunted Glen 06/02/04",
+        "AL-003 2004-06-02 The Haunted Glen 06/02/04",
+        "AL-004 2004-06-02 The Haunted Glen 06/02/04"
+      ]
+    },
+    {
+      "id": "AL-002",
+      "html": "Adventure Locales: Despair on Tap",
+      "headline": "Despair on Tap By Robert Wiese",
+      "date": "2004-07-07",
+      "shown": "07/07/2004",
+      "actual": "07/07/2004",
+      "x": "dnd/al/20040707a",
+      "printId": "dnd/al/20040707a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20040707a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040707a",
+          "line": "Despair on Tap 07/07/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040602a",
+          "line": "The Haunted Glen 06/02/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "Adventure Locales: The Sea Cave 09/29/04"
+        }
+      ],
+      "sha256": "e9a4e6723f9f2dde503f7c43a7fb9b1ddc21751e1d46abe47be8b513388c4957",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-001 2004-07-07 Despair on Tap 07/07/04",
+        "AL-002 2004-07-07 Despair on Tap 07/07/04",
+        "AL-003 2004-07-07 Despair on Tap 07/07/04",
+        "AL-004 2004-07-07 Despair on Tap 07/07/04"
+      ]
+    },
+    {
+      "id": "AL-003",
+      "html": "Adventure Locales: Ship from the Past",
+      "headline": "Ship from the Past By Robert Wiese",
+      "date": "2004-08-04",
+      "shown": "08/04/2004",
+      "actual": "08/04/2004",
+      "x": "dnd/al/20040804a",
+      "printId": "dnd/al/20040804a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20040804a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040707a",
+          "line": "Despair on Tap 07/07/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040602a",
+          "line": "The Haunted Glen 06/02/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "Adventure Locales: The Sea Cave 09/29/04"
+        }
+      ],
+      "sha256": "3af7be3b9eb99f2fe19d67a10350f02df51673974a8882378970c6d43ff12ac4",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-001 2004-08-04 Ship from the Past 08/04/04",
+        "AL-002 2004-08-04 Ship from the Past 08/04/04",
+        "AL-003 2004-08-04 Ship from the Past 08/04/04",
+        "AL-004 2004-08-04 Ship from the Past 08/04/04",
+        "AL-005 2004-08-04 Ship from the Past 08/04/04",
+        "AL-006 2004-08-04 Ship from the Past 08/04/04",
+        "AL-007 2004-08-04 Ship from the Past 08/04/04"
+      ]
+    },
+    {
+      "id": "AL-004",
+      "html": "Adventure Locales: The Sea Cave",
+      "headline": "The Sea Cave By Robert Wiese",
+      "date": "2004-09-29",
+      "shown": "09/29/2004",
+      "actual": "09/29/2004",
+      "x": "dnd/al/20040929a",
+      "printId": "dnd/al/20040929a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20040929a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040707a",
+          "line": "Despair on Tap 07/07/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040602a",
+          "line": "The Haunted Glen 06/02/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "Adventure Locales: The Sea Cave 09/29/04"
+        }
+      ],
+      "sha256": "fcf9b5691791ace701da5c5f92b43ca4575a978cabb7a7e889c5adc343b791da",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-001 2004-09-29 The Sea Cave 09/29/04",
+        "AL-001 2004-09-29 Adventure Locales: The Sea Cave 09/29/04",
+        "AL-002 2004-09-29 The Sea Cave 09/29/04",
+        "AL-002 2004-09-29 Adventure Locales: The Sea Cave 09/29/04",
+        "AL-003 2004-09-29 The Sea Cave 09/29/04",
+        "AL-003 2004-09-29 Adventure Locales: The Sea Cave 09/29/04",
+        "AL-004 2004-09-29 The Sea Cave 09/29/04",
+        "AL-004 2004-09-29 Adventure Locales: The Sea Cave 09/29/04",
+        "AL-005 2004-09-29 The Sea Cave 09/29/04",
+        "AL-006 2004-09-29 The Sea Cave 09/29/04",
+        "AL-007 2004-09-29 The Sea Cave 09/29/04"
+      ]
+    },
+    {
+      "id": "AL-005",
+      "html": "Adventure Locales: The Silent Manse",
+      "headline": "The Silent Manse By Robert Wiese and Skip Williams",
+      "date": "2004-10-06",
+      "shown": "10/06/2004",
+      "actual": "10/06/2004",
+      "x": "dnd/al/20041006a",
+      "printId": "dnd/al/20041006a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20041006a&pf=true"
+      ],
+      "by": "Robert Wiese and Skip Williams",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "The Yew Tree 12/08/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041103a",
+          "line": "The Shrine Along the Way 11/03/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041006a",
+          "line": "The Silent Manse 10/06/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "Adventure Locales: The Yew Tree 12/08/04"
+        }
+      ],
+      "sha256": "ca53654256c231c7acc2e9e8965fe528516331bae38b609a0d41f7bc0356ecff",
+      "end": "hares with his wife, Penny, and a growing menagerie of pets.",
+      "matches": [
+        "AL-005 2004-10-06 The Silent Manse 10/06/04",
+        "AL-006 2004-10-06 The Silent Manse 10/06/04",
+        "AL-007 2004-10-06 The Silent Manse 10/06/04",
+        "AL-009 2004-10-06 The Silent Manse 10/06/04"
+      ]
+    },
+    {
+      "id": "AL-006",
+      "html": "Adventure Locales: The Shrine Along the Way",
+      "headline": "The Shrine Along the Way By Robert Wiese",
+      "date": "2004-11-03",
+      "shown": "11/03/2004",
+      "actual": "11/03/2004",
+      "x": "dnd/al/20041103a",
+      "printId": "dnd/al/20041103a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20041103a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "The Yew Tree 12/08/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041103a",
+          "line": "The Shrine Along the Way 11/03/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041006a",
+          "line": "The Silent Manse 10/06/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "Adventure Locales: The Yew Tree 12/08/04"
+        }
+      ],
+      "sha256": "e51410799c2638b8a59ed995f3bb342f6e953164d4e2b67626744ecddd57ae20",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-005 2004-11-03 The Shrine Along the Way 11/03/04",
+        "AL-006 2004-11-03 The Shrine Along the Way 11/03/04",
+        "AL-007 2004-11-03 The Shrine Along the Way 11/03/04",
+        "AL-009 2004-11-03 The Shrine Along the Way 11/03/04"
+      ]
+    },
+    {
+      "id": "AL-007",
+      "html": "Adventure Locales: The Yew Tree",
+      "headline": "The Yew Tree By Robert Wiese",
+      "date": "2004-12-08",
+      "shown": "12/08/2004",
+      "actual": "12/08/2004",
+      "x": "dnd/al/20041208a",
+      "printId": "dnd/al/20041208a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20041208a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "The Yew Tree 12/08/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041103a",
+          "line": "The Shrine Along the Way 11/03/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041006a",
+          "line": "The Silent Manse 10/06/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040929a",
+          "line": "The Sea Cave 09/29/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20040804a",
+          "line": "Ship from the Past 08/04/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "Adventure Locales: The Yew Tree 12/08/04"
+        }
+      ],
+      "sha256": "cecd3018612a177cb286c6c712ec8bcdce7a3551391c6d9d5fa4b128fccfe0ab",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-005 2004-12-08 The Yew Tree 12/08/04",
+        "AL-005 2004-12-08 Adventure Locales: The Yew Tree 12/08/04",
+        "AL-006 2004-12-08 The Yew Tree 12/08/04",
+        "AL-006 2004-12-08 Adventure Locales: The Yew Tree 12/08/04",
+        "AL-007 2004-12-08 The Yew Tree 12/08/04",
+        "AL-007 2004-12-08 Adventure Locales: The Yew Tree 12/08/04",
+        "AL-009 2004-12-08 The Yew Tree 12/08/04",
+        "AL-009 2004-12-08 Adventure Locales: The Yew Tree 12/08/04",
+        "AL-011 2004-12-08 The Yew Tree 12/08/04"
+      ]
+    },
+    {
+      "id": "AL-008",
+      "html": "Adventure Locales: The Bog",
+      "headline": "The Bog By Robert Wiese",
+      "date": "2004-12-22",
+      "shown": "12/22/2004",
+      "actual": "12/22/2004",
+      "x": "dnd/al/20041222a",
+      "printId": "dnd/al/20041222a",
+      "printed": [
+        "http://archive.wizards.com/default.asp?x=dnd/al/20041222a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20050323a",
+          "line": "The Dragon's Skeleton 03/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050223a",
+          "line": "The Ruined Village Square 02/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050126a",
+          "line": "The Steaming Demon 01/26/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "The Bog 12/22/04"
+        }
+      ],
+      "sha256": "f2ec90dd0612faeba1310ab0bedd96eacc619736da4d694c9fc43bf369172b92",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-008 2004-12-22 The Bog 12/22/04",
+        "AL-009 2004-12-22 The Bog 12/22/04",
+        "AL-009 2004-12-22 Adventure Locales: The Bog 12/22/04",
+        "AL-010 2004-12-22 The Bog 12/22/04",
+        "AL-011 2004-12-22 The Bog 12/22/04",
+        "AL-012 2004-12-22 The Bog 12/22/04"
+      ]
+    },
+    {
+      "id": "AL-009",
+      "html": "Adventure Locales: The Floating Island",
+      "headline": "The Floating Island By Robert Wiese",
+      "date": "2005-01-05",
+      "shown": "01/05/2005",
+      "actual": "01/05/2004",
+      "x": "dnd/al/20050105a",
+      "printId": "dnd/al/20050105a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20050105a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "The Bog 12/22/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "The Yew Tree 12/08/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041103a",
+          "line": "The Shrine Along the Way 11/03/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041006a",
+          "line": "The Silent Manse 10/06/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "Adventure Locales: The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "Adventure Locales: The Bog 12/22/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "Adventure Locales: The Yew Tree 12/08/04"
+        }
+      ],
+      "sha256": "d13ddf4c125236284680ed662b045c577b42e2e2cd9d20bb8d606199c8fc5b72",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-008 2005-01-05 The Floating Island 01/05/05",
+        "AL-009 2005-01-05 The Floating Island 01/05/05",
+        "AL-009 2005-01-05 Adventure Locales: The Floating Island 01/05/05",
+        "AL-010 2005-01-05 The Floating Island 01/05/05",
+        "AL-011 2005-01-05 The Floating Island 01/05/05",
+        "AL-012 2005-01-05 The Floating Island 01/05/05"
+      ],
+      "subtitle": "The Floating Island",
+      "navigation": [
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "The Bog 12/22/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "The Yew Tree 12/08/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041103a",
+          "line": "The Shrine Along the Way 11/03/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041006a",
+          "line": "The Silent Manse 10/06/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "Adventure Locales: The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "Adventure Locales: The Bog 12/22/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "Adventure Locales: The Yew Tree 12/08/04"
+        }
+      ]
+    },
+    {
+      "id": "AL-010",
+      "html": "Adventure Locales: The Steaming Demon",
+      "headline": "The Steaming Demon By Robert Wiese",
+      "date": "2005-01-26",
+      "shown": "01/26/2005",
+      "actual": "01/26/2004",
+      "x": "dnd/al/20050126a",
+      "printId": "dnd/al/20050126a",
+      "printed": [
+        "http://archive.wizards.com/default.asp?x=dnd/al/20050126a&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20050323a",
+          "line": "The Dragon's Skeleton 03/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050223a",
+          "line": "The Ruined Village Square 02/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050126a",
+          "line": "The Steaming Demon 01/26/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "The Bog 12/22/04"
+        }
+      ],
+      "sha256": "14e83fca6586707893cee05e603b09677b9f501b1013f01dc9a8e97a522ee489",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-008 2005-01-26 The Steaming Demon 01/26/05",
+        "AL-010 2005-01-26 The Steaming Demon 01/26/05",
+        "AL-011 2005-01-26 The Steaming Demon 01/26/05",
+        "AL-012 2005-01-26 The Steaming Demon 01/26/05"
+      ]
+    },
+    {
+      "id": "AL-011",
+      "html": "Adventure Locales: The Ruined Village Square",
+      "headline": "The Ruined Village Square By Robert Wiese",
+      "date": "2005-02-23",
+      "shown": "02/23/2005",
+      "actual": "02/23/2005",
+      "x": "dnd/al/20050223a",
+      "printId": "dnd/al/20050223a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20050223a&dcmp=ILC-RSSDND&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20050223a",
+          "line": "The Ruined Village Square 02/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050126a",
+          "line": "The Steaming Demon 01/26/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "The Bog 12/22/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041208a",
+          "line": "The Yew Tree 12/08/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050223a",
+          "line": "Adventure Locales: The Ruined Village Square 02/23/05"
+        }
+      ],
+      "sha256": "83e465695543c7caa5f0e4d8d130bf2f07ca52874b1ef2cb9be88e0a91eb0f0a",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-008 2005-02-23 The Ruined Village Square 02/23/05",
+        "AL-010 2005-02-23 The Ruined Village Square 02/23/05",
+        "AL-011 2005-02-23 The Ruined Village Square 02/23/05",
+        "AL-011 2005-02-23 Adventure Locales: The Ruined Village Square 02/23/05",
+        "AL-012 2005-02-23 The Ruined Village Square 02/23/05"
+      ]
+    },
+    {
+      "id": "AL-012",
+      "html": "Adventure Locales: The Dragon's Skeleton",
+      "headline": "The Dragon's Skeleton By Robert Wiese",
+      "date": "2005-03-23",
+      "shown": "03/23/2005",
+      "actual": "03/23/2005",
+      "x": "dnd/al/20050323a",
+      "printId": "dnd/al/20050323a",
+      "printed": [
+        "http://www.wizards.com/default.asp?x=dnd/al/20050323a&dcmp=ILC-RSSDND&pf=true"
+      ],
+      "by": "Robert Wiese",
+      "menu": [
+        {
+          "href": "/default.asp?x=dnd/al/20050323a",
+          "line": "The Dragon's Skeleton 03/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050223a",
+          "line": "The Ruined Village Square 02/23/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050126a",
+          "line": "The Steaming Demon 01/26/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050105a",
+          "line": "The Floating Island 01/05/05"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20041222a",
+          "line": "The Bog 12/22/04"
+        },
+        {
+          "href": "/default.asp?x=dnd/al/20050323a",
+          "line": "Adventure Locales: The Dragon's Skeleton 03/23/05"
+        }
+      ],
+      "sha256": "6d2a343bdbee9a95a6c2ea6ad1e546bdcbff06f73ae9d4e97a3356d85c80a0cd",
+      "end": "rtment, proving that you never can tell where you'll end up.",
+      "matches": [
+        "AL-008 2005-03-23 The Dragon's Skeleton 03/23/05",
+        "AL-010 2005-03-23 The Dragon's Skeleton 03/23/05",
+        "AL-012 2005-03-23 The Dragon's Skeleton 03/23/05",
+        "AL-012 2005-03-23 Adventure Locales: The Dragon's Skeleton 03/23/05"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "dnd/al/20050105a",
+    "dnd/al/20050105a",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=dnd/al/20050105a",
+    "adventure-locales-the-floating-island",
+    "Adventure Locales: The Floating Island",
+    "Adventure Locales: The Floating Island",
+    "The Floating Island",
+    "The Floating Island By Robert Wiese",
+    "The large object is a floating island -- a rock about two miles across",
+    "Robert Wiese is a veteran of the RPGA offices, where he worked for sev",
+    "Места для приключений. Плавучий остров"
+  ],
+  "hits": [],
+  "snapshot": "ff04340edf347fe6ef7e0be0c8f5815a61e2f31e89fd516f2902826a163c31b6",
+  "draft": "1d160bb32800b23d4d60800b2a63265a640745b7835a3f05e92af1241bfd51af",
+  "elements": {
+    "tr": 1,
+    "td": 1,
+    "p": 45,
+    "i": 33,
+    "img": 2,
+    "b": 28,
+    "a": 5
+  },
+  "articleBlocks": 44
+}

@@ -1,0 +1,515 @@
+{
+  "id": "AL-011",
+  "slug": "adventure-locales-the-ruined-village-square",
+  "hashes": {
+    "draft": "480f0876e87a916f8b31a1651754d476d5755034adc0521990ece5062eebd49f",
+    "snapshot": "5019fb7621c1ee1441017da97e0d7f6732ca94f7005ff86fd521b78bae81d83f",
+    "glossary": "e08ae16eb3d3beb1735fe66f4738f33e04d41161dc52d33cc7cea0ebe485b7c5"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Adventure Locales: The Ruined Village Square",
+      "proposed": "Места для приключений. Площадь разрушенной деревни",
+      "current": [
+        "Места для приключений. Площадь разрушенной деревни"
+      ]
+    },
+    {
+      "name": "The Ruined Village Square",
+      "proposed": "Площадь разрушенной деревни",
+      "current": [
+        "Площадь разрушенной деревни"
+      ]
+    },
+    {
+      "name": "adventure locale",
+      "proposed": "место для приключения",
+      "current": [
+        "место для приключения"
+      ]
+    },
+    {
+      "name": "Greenfields",
+      "proposed": "Зелёные Поля",
+      "current": [
+        "Зелёные Поля"
+      ]
+    },
+    {
+      "name": "player characters",
+      "proposed": "персонажи игроков",
+      "current": [
+        "персонажи игроков"
+      ]
+    },
+    {
+      "name": "village square",
+      "proposed": "деревенская площадь",
+      "current": [
+        "деревенская площадь"
+      ]
+    },
+    {
+      "name": "sages",
+      "proposed": "мудрецы",
+      "current": [
+        "мудрецы"
+      ]
+    },
+    {
+      "name": "ranger",
+      "proposed": "рейнджер",
+      "current": [
+        "Рейнджер",
+        "рейнджер"
+      ]
+    },
+    {
+      "name": "The Ruins",
+      "proposed": "Руины",
+      "current": [
+        "Руины"
+      ]
+    },
+    {
+      "name": "adventurers",
+      "proposed": "искатели приключений",
+      "current": [
+        "искатели приключений"
+      ]
+    },
+    {
+      "name": "DMs",
+      "proposed": "Мастера",
+      "current": [
+        "Мастера"
+      ]
+    },
+    {
+      "name": "Search checks",
+      "proposed": "проверки Поиска",
+      "current": [
+        "проверки Поиска"
+      ]
+    },
+    {
+      "name": "dwarves",
+      "proposed": "дварфы",
+      "current": [
+        "дварфы"
+      ]
+    },
+    {
+      "name": "ghostly image",
+      "proposed": "призрачное изображение",
+      "current": [
+        "призрачное изображение"
+      ]
+    },
+    {
+      "name": "The Story Behind the Ruins",
+      "proposed": "История руин",
+      "current": [
+        "История руин"
+      ]
+    },
+    {
+      "name": "A Twist in Time",
+      "proposed": "Поворот времени",
+      "current": [
+        "Поворот времени"
+      ]
+    },
+    {
+      "name": "A Malfunctioning Portal?",
+      "proposed": "Неисправный портал?",
+      "current": [
+        "Неисправный портал?"
+      ]
+    },
+    {
+      "name": "Portal",
+      "proposed": "портал",
+      "current": [
+        "портал"
+      ]
+    },
+    {
+      "name": "mages",
+      "proposed": "маги",
+      "current": [
+        "маги"
+      ]
+    },
+    {
+      "name": "rift in time",
+      "proposed": "разрыв во времени",
+      "current": [
+        "разрыв во времени"
+      ]
+    },
+    {
+      "name": "portal-like effect",
+      "proposed": "эффект, подобный действию портала",
+      "current": [
+        "эффект, подобный действию портала"
+      ]
+    },
+    {
+      "name": "magic-user",
+      "proposed": "маг",
+      "current": [
+        "маг"
+      ]
+    },
+    {
+      "name": "spellcasters",
+      "proposed": "заклинатели",
+      "current": [
+        "заклинатели"
+      ]
+    },
+    {
+      "name": "Table 2-2",
+      "proposed": "таблица 2–2",
+      "current": [
+        "таблица 2–2"
+      ]
+    },
+    {
+      "name": "The Sole Inhabitant",
+      "proposed": "Единственный обитатель",
+      "current": [
+        "Единственный обитатель"
+      ]
+    },
+    {
+      "name": "Fronn",
+      "proposed": "Фронн",
+      "current": [
+        "Фронн"
+      ]
+    },
+    {
+      "name": "Note",
+      "proposed": "Примечание",
+      "current": [
+        "Примечание"
+      ]
+    },
+    {
+      "name": "Fronn (against Material Plane Opponents)",
+      "proposed": "Фронн (против врагов на Материальном плане)",
+      "current": [
+        "Фронн (против врагов на Материальном плане)"
+      ]
+    },
+    {
+      "name": "human ghost ranger 9",
+      "proposed": "призрак человека, рейнджер 9-го уровня",
+      "current": [
+        "призрак человека, рейнджер 9-го уровня"
+      ]
+    },
+    {
+      "name": "Medium undead",
+      "proposed": "нежить Среднего размера",
+      "current": [
+        "нежить Среднего размера"
+      ]
+    },
+    {
+      "name": "gaze",
+      "proposed": "взгляд",
+      "current": [
+        "взгляд"
+      ]
+    },
+    {
+      "name": "frightful moan",
+      "proposed": "жуткий стон",
+      "current": [
+        "жуткий стон"
+      ]
+    },
+    {
+      "name": "favored enemy",
+      "proposed": "Избранный враг",
+      "current": [
+        "Избранный враг"
+      ]
+    },
+    {
+      "name": "incorporeal subtype",
+      "proposed": "подтип «бестелесный»",
+      "current": [
+        "подтип «бестелесный»"
+      ]
+    },
+    {
+      "name": "swift tracker",
+      "proposed": "быстрое выслеживание",
+      "current": [
+        "быстрое выслеживание"
+      ]
+    },
+    {
+      "name": "turn resistance",
+      "proposed": "сопротивление изгнанию",
+      "current": [
+        "сопротивление изгнанию"
+      ]
+    },
+    {
+      "name": "undead traits",
+      "proposed": "свойства нежити",
+      "current": [
+        "свойства нежити"
+      ]
+    },
+    {
+      "name": "wild empathy",
+      "proposed": "дикая эмпатия",
+      "current": [
+        "дикая эмпатия"
+      ]
+    },
+    {
+      "name": "woodland stride",
+      "proposed": "лесной шаг",
+      "current": [
+        "лесной шаг"
+      ]
+    },
+    {
+      "name": "Knowledge (nature)",
+      "proposed": "Знание (природа)",
+      "current": [
+        "Знание (природа)"
+      ]
+    },
+    {
+      "name": "Corrupting Gaze",
+      "proposed": "Тлетворный взгляд",
+      "current": [
+        "тлетворный взгляд",
+        "Тлетворный взгляд"
+      ]
+    },
+    {
+      "name": "permanent Charisma drain",
+      "proposed": "постоянное вытягивание Харизмы",
+      "current": [
+        "постоянное вытягивание Харизмы"
+      ]
+    },
+    {
+      "name": "drain",
+      "proposed": "вытягивание",
+      "current": [
+        "вытягивать",
+        "вытягивание"
+      ]
+    },
+    {
+      "name": "Frightful Moan",
+      "proposed": "Жуткий стон",
+      "current": [
+        "жуткий стон"
+      ]
+    },
+    {
+      "name": "rounds",
+      "proposed": "раунды",
+      "current": [
+        "раунды"
+      ]
+    },
+    {
+      "name": "necromantic",
+      "proposed": "некромантический",
+      "current": [
+        "некромантический"
+      ]
+    },
+    {
+      "name": "Manifestation",
+      "proposed": "Проявление",
+      "current": [
+        "явление",
+        "проявление"
+      ]
+    },
+    {
+      "name": "ethereal creature",
+      "proposed": "эфирное существо",
+      "current": [
+        "эфирное существо"
+      ]
+    },
+    {
+      "name": "ghost touch weapon",
+      "proposed": "оружие с призрачным касанием",
+      "current": [
+        "оружие с призрачным касанием"
+      ]
+    },
+    {
+      "name": "manifested weapon",
+      "proposed": "проявившееся оружие",
+      "current": [
+        "проявившееся оружие"
+      ]
+    },
+    {
+      "name": "incorporeality",
+      "proposed": "бестелесность",
+      "current": [
+        "бестелесность"
+      ]
+    },
+    {
+      "name": "incorporeal creatures",
+      "proposed": "бестелесные существа",
+      "current": [
+        "бестелесные существа"
+      ]
+    },
+    {
+      "name": "supernatural abilities",
+      "proposed": "сверхъестественные способности",
+      "current": [
+        "сверхъестественные способности"
+      ]
+    },
+    {
+      "name": "corporeal source",
+      "proposed": "телесный источник",
+      "current": [
+        "телесный источник"
+      ]
+    },
+    {
+      "name": "magic missiles",
+      "proposed": "волшебные стрелы",
+      "current": [
+        "волшебные стрелы"
+      ]
+    },
+    {
+      "name": "ghost touch weapons",
+      "proposed": "оружие с призрачным касанием",
+      "current": [
+        "оружие с призрачным касанием"
+      ]
+    },
+    {
+      "name": "deflection bonuses",
+      "proposed": "бонусы отражения",
+      "current": [
+        "бонусы отражения"
+      ]
+    },
+    {
+      "name": "Listen checks",
+      "proposed": "проверки Слуха",
+      "current": [
+        "проверки Слуха"
+      ]
+    },
+    {
+      "name": "Animal Companion",
+      "proposed": "Животное-спутник",
+      "current": [
+        "животное-спутник"
+      ]
+    },
+    {
+      "name": "animal companions",
+      "proposed": "животные-спутники",
+      "current": [
+        "животные-спутники"
+      ]
+    },
+    {
+      "name": "Evasion",
+      "proposed": "Уклончивость",
+      "current": [
+        "уклончивость"
+      ]
+    },
+    {
+      "name": "saving throw",
+      "proposed": "спасбросок",
+      "current": [
+        "спасбросок"
+      ]
+    },
+    {
+      "name": "Favored Enemy",
+      "proposed": "Избранный враг",
+      "current": [
+        "Избранный враг"
+      ]
+    },
+    {
+      "name": "Rejuvenation",
+      "proposed": "Восстановление",
+      "current": [
+        "восстановление"
+      ]
+    },
+    {
+      "name": "Swift Tracker",
+      "proposed": "Быстрое выслеживание",
+      "current": [
+        "быстрое выслеживание"
+      ]
+    },
+    {
+      "name": "rebuke",
+      "proposed": "усмирить",
+      "current": [
+        "усмирить"
+      ]
+    },
+    {
+      "name": "Fronn (against Ethereal Plane Opponents)",
+      "proposed": "Фронн (против врагов на Эфирном плане)",
+      "current": [
+        "Фронн (против врагов на Эфирном плане)"
+      ]
+    },
+    {
+      "name": "+2 longsword",
+      "proposed": "длинный меч +2",
+      "current": [
+        "длинный меч +2"
+      ]
+    },
+    {
+      "name": "spell component pouch",
+      "proposed": "мешочек для компонентов заклинаний",
+      "current": [
+        "мешочек для компонентов заклинаний"
+      ]
+    },
+    {
+      "name": "cameo",
+      "proposed": "камея",
+      "current": [
+        "камея"
+      ]
+    },
+    {
+      "name": "Biochemistry Department",
+      "proposed": "кафедра биохимии",
+      "current": [
+        "кафедра биохимии"
+      ]
+    }
+  ]
+}

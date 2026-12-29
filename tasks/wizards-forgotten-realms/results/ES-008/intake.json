@@ -1,0 +1,595 @@
+{
+  "id": "ES-008",
+  "slug": "elminster-speaks-part-8-to-venerate-the-great-mother",
+  "hashes": {
+    "draft": "57e9bca3d9aa9c5d155b5b27e601f4d8296f4559fcc36cc5e6fc618540b4cc4a",
+    "snapshot": "fd1a970c9e6a65d33ea091cb5b1c249f57c33cd73bd5279faa942751dbc57841",
+    "glossary": "bff3e5061b8819887c8c826db4dd9c54f3fc1f5cad99685b7afe6d539475091b"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #8) - To Venerate The Great Mother",
+      "proposed": "Эльминстер говорит. Часть 8. Почитание Великой Матери",
+      "current": [
+        "Эльминстер говорит. Часть 8. Почитание Великой Матери"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #8)",
+      "proposed": "Эльминстер говорит. Часть 8",
+      "current": [
+        "Эльминстер говорит. Часть 8"
+      ]
+    },
+    {
+      "name": "Part 8: To Venerate The Great Mother",
+      "proposed": "Часть 8. Почитание Великой Матери",
+      "current": [
+        "Часть 8. Почитание Великой Матери"
+      ]
+    },
+    {
+      "name": "Part #8",
+      "proposed": "Часть 8",
+      "current": [
+        "Часть 8"
+      ]
+    },
+    {
+      "name": "To Venerate The Great Mother",
+      "proposed": "Почитание Великой Матери",
+      "current": [
+        "Почитание Великой Матери"
+      ]
+    },
+    {
+      "name": "Great Mother",
+      "proposed": "Великая Мать",
+      "current": [
+        "Великая Мать"
+      ]
+    },
+    {
+      "name": "temple of Chauntea",
+      "proposed": "храм Чонти",
+      "current": [
+        "храм Чонти"
+      ]
+    },
+    {
+      "name": "Daerndrean Street",
+      "proposed": "улица Даэрндриан",
+      "current": [
+        "улица Даэрндриан"
+      ]
+    },
+    {
+      "name": "Common Gardens",
+      "proposed": "Общие сады",
+      "current": [
+        "Общие сады"
+      ]
+    },
+    {
+      "name": "The Bounty",
+      "proposed": "Щедрость",
+      "current": [
+        "Щедрость"
+      ]
+    },
+    {
+      "name": "gold-merchant",
+      "proposed": "торговец золотом",
+      "current": [
+        "торговец золотом"
+      ]
+    },
+    {
+      "name": "Ornar Harlathar of Yhaunn",
+      "proposed": "Орнар Харлатар из Яунна",
+      "current": [
+        "Орнар Харлатар из Яунна"
+      ]
+    },
+    {
+      "name": "Ornar Harlathar",
+      "proposed": "Орнар Харлатар",
+      "current": [
+        "Орнар Харлатар"
+      ]
+    },
+    {
+      "name": "Ornar",
+      "proposed": "Орнар",
+      "current": [
+        "Орнар"
+      ]
+    },
+    {
+      "name": "Harlathar",
+      "proposed": "Харлатар",
+      "current": [
+        "Харлатар"
+      ]
+    },
+    {
+      "name": "hunting lodge",
+      "proposed": "охотничий домик",
+      "current": [
+        "охотничий домик"
+      ]
+    },
+    {
+      "name": "dangerous lurking brigands",
+      "proposed": "«опасные разбойники, притаившиеся в засаде»",
+      "current": [
+        "«опасные разбойники, притаившиеся в засаде»"
+      ]
+    },
+    {
+      "name": "raiders",
+      "proposed": "налётчики",
+      "current": [
+        "налётчики"
+      ]
+    },
+    {
+      "name": "Mother of the Harvest",
+      "proposed": "Мать Урожая",
+      "current": [
+        "Мать Урожая"
+      ]
+    },
+    {
+      "name": "Lady Immithra Shrae",
+      "proposed": "леди Иммитра Шрэ",
+      "current": [
+        "леди Иммитра Шрэ"
+      ]
+    },
+    {
+      "name": "Immithra Shrae",
+      "proposed": "Иммитра Шрэ",
+      "current": [
+        "Иммитра Шрэ"
+      ]
+    },
+    {
+      "name": "Immithra",
+      "proposed": "Иммитра",
+      "current": [
+        "Иммитра"
+      ]
+    },
+    {
+      "name": "Shrae",
+      "proposed": "Шрэ",
+      "current": [
+        "Шрэ"
+      ]
+    },
+    {
+      "name": "P",
+      "proposed": "жрец",
+      "current": [
+        "жрец"
+      ]
+    },
+    {
+      "name": "P12",
+      "proposed": "жрица 12-го уровня",
+      "current": [
+        "жрица 12-го уровня"
+      ]
+    },
+    {
+      "name": "CG hf P12",
+      "proposed": "человек, женщина, хаотично-добрая, жрица 12-го уровня",
+      "current": [
+        "человек, женщина, хаотично-добрая, жрица 12-го уровня"
+      ]
+    },
+    {
+      "name": "Lady Matriarch",
+      "proposed": "госпожа матриарх",
+      "current": [
+        "госпожа матриарх"
+      ]
+    },
+    {
+      "name": "Young Matriarch",
+      "proposed": "юная матриарх",
+      "current": [
+        "юная матриарх"
+      ]
+    },
+    {
+      "name": "ordained Chaunteans",
+      "proposed": "почитатели Чонти, принявшие сан",
+      "current": [
+        "почитатели Чонти, принявшие сан"
+      ]
+    },
+    {
+      "name": "Trueseeds",
+      "proposed": "Истинные Семена",
+      "current": [
+        "Истинные Семена"
+      ]
+    },
+    {
+      "name": "Lauratha Delrym",
+      "proposed": "Лората Делрим",
+      "current": [
+        "Лората Делрим"
+      ]
+    },
+    {
+      "name": "Lauratha",
+      "proposed": "Лората",
+      "current": [
+        "Лората"
+      ]
+    },
+    {
+      "name": "Delrym",
+      "proposed": "Делрим",
+      "current": [
+        "Делрим"
+      ]
+    },
+    {
+      "name": "P5",
+      "proposed": "жрец 5-го уровня",
+      "current": [
+        "жрец 5-го уровня"
+      ]
+    },
+    {
+      "name": "NG hf P5",
+      "proposed": "человек, женщина, нейтрально-добрая, жрица 5-го уровня",
+      "current": [
+        "человек, женщина, нейтрально-добрая, жрица 5-го уровня"
+      ]
+    },
+    {
+      "name": "Rolivar Brimbruir",
+      "proposed": "Роливар Бримбруир",
+      "current": [
+        "Роливар Бримбруир"
+      ]
+    },
+    {
+      "name": "Rolivar",
+      "proposed": "Роливар",
+      "current": [
+        "Роливар"
+      ]
+    },
+    {
+      "name": "Brimbruir",
+      "proposed": "Бримбруир",
+      "current": [
+        "Бримбруир"
+      ]
+    },
+    {
+      "name": "CG hm P5",
+      "proposed": "человек, мужчина, хаотично-добрый, жрец 5-го уровня",
+      "current": [
+        "человек, мужчина, хаотично-добрый, жрец 5-го уровня"
+      ]
+    },
+    {
+      "name": "brewmaster",
+      "proposed": "мастер пивоварения",
+      "current": [
+        "мастер пивоварения"
+      ]
+    },
+    {
+      "name": "Cyricist clergy",
+      "proposed": "служители Цирика",
+      "current": [
+        "служители Цирика"
+      ]
+    },
+    {
+      "name": "barley beer",
+      "proposed": "ячменное пиво",
+      "current": [
+        "ячменное пиво"
+      ]
+    },
+    {
+      "name": "Watchfuls",
+      "proposed": "Бдительные",
+      "current": [
+        "Бдительные"
+      ]
+    },
+    {
+      "name": "Watchful Brothers",
+      "proposed": "Бдительные братья",
+      "current": [
+        "Бдительные братья"
+      ]
+    },
+    {
+      "name": "Erlan Faerlnar",
+      "proposed": "Эрлан Фаэрлнар",
+      "current": [
+        "Эрлан Фаэрлнар"
+      ]
+    },
+    {
+      "name": "Erlan",
+      "proposed": "Эрлан",
+      "current": [
+        "Эрлан"
+      ]
+    },
+    {
+      "name": "Faerlnar",
+      "proposed": "Фаэрлнар",
+      "current": [
+        "Фаэрлнар"
+      ]
+    },
+    {
+      "name": "P3",
+      "proposed": "жрец 3-го уровня",
+      "current": [
+        "жрец 3-го уровня"
+      ]
+    },
+    {
+      "name": "NG hm P3",
+      "proposed": "человек, мужчина, нейтрально-добрый, жрец 3-го уровня",
+      "current": [
+        "человек, мужчина, нейтрально-добрый, жрец 3-го уровня"
+      ]
+    },
+    {
+      "name": "Lothan Maergh",
+      "proposed": "Лотан Маэрг",
+      "current": [
+        "Лотан Маэрг"
+      ]
+    },
+    {
+      "name": "Lothan",
+      "proposed": "Лотан",
+      "current": [
+        "Лотан"
+      ]
+    },
+    {
+      "name": "Maergh",
+      "proposed": "Маэрг",
+      "current": [
+        "Маэрг"
+      ]
+    },
+    {
+      "name": "LN hm P3",
+      "proposed": "человек, мужчина, законно-нейтральный, жрец 3-го уровня",
+      "current": [
+        "человек, мужчина, законно-нейтральный, жрец 3-го уровня"
+      ]
+    },
+    {
+      "name": "Watchful Sisters",
+      "proposed": "Бдительные сёстры",
+      "current": [
+        "Бдительные сёстры"
+      ]
+    },
+    {
+      "name": "Ardethra Murmarand",
+      "proposed": "Ардетра Мурмаранд",
+      "current": [
+        "Ардетра Мурмаранд"
+      ]
+    },
+    {
+      "name": "Ardethra",
+      "proposed": "Ардетра",
+      "current": [
+        "Ардетра"
+      ]
+    },
+    {
+      "name": "Murmarand",
+      "proposed": "Мурмаранд",
+      "current": [
+        "Мурмаранд"
+      ]
+    },
+    {
+      "name": "NG hf P3",
+      "proposed": "человек, женщина, нейтрально-добрая, жрица 3-го уровня",
+      "current": [
+        "человек, женщина, нейтрально-добрая, жрица 3-го уровня"
+      ]
+    },
+    {
+      "name": "Jhalanessa Brithlar",
+      "proposed": "Джаланесса Бритлар",
+      "current": [
+        "Джаланесса Бритлар"
+      ]
+    },
+    {
+      "name": "Jhalanessa",
+      "proposed": "Джаланесса",
+      "current": [
+        "Джаланесса"
+      ]
+    },
+    {
+      "name": "Brithlar",
+      "proposed": "Бритлар",
+      "current": [
+        "Бритлар"
+      ]
+    },
+    {
+      "name": "CG hf P3",
+      "proposed": "человек, женщина, хаотично-добрая, жрица 3-го уровня",
+      "current": [
+        "человек, женщина, хаотично-добрая, жрица 3-го уровня"
+      ]
+    },
+    {
+      "name": "wild impishness",
+      "proposed": "«неуёмное озорство»",
+      "current": [
+        "«неуёмное озорство»"
+      ]
+    },
+    {
+      "name": "Close Ones",
+      "proposed": "Близкие",
+      "current": [
+        "Близкие"
+      ]
+    },
+    {
+      "name": "P2s",
+      "proposed": "жрецы 2-го уровня",
+      "current": [
+        "жрецы 2-го уровня"
+      ]
+    },
+    {
+      "name": "NG and CG P2s",
+      "proposed": "нейтрально-добрые и хаотично-добрые жрецы 2-го уровня",
+      "current": [
+        "нейтрально-добрые и хаотично-добрые жрецы 2-го уровня"
+      ]
+    },
+    {
+      "name": "temple carter",
+      "proposed": "храмовый возчик",
+      "current": [
+        "храмовый возчик"
+      ]
+    },
+    {
+      "name": "seed-seller",
+      "proposed": "продавец семян",
+      "current": [
+        "продавец семян"
+      ]
+    },
+    {
+      "name": "Haronstin ‘Leatherjaws’ Garulth",
+      "proposed": "Харонстин «Кожаные Челюсти» Гарулт",
+      "current": [
+        "Харонстин «Кожаные Челюсти» Гарулт"
+      ]
+    },
+    {
+      "name": "Haronstin Garulth",
+      "proposed": "Харонстин Гарулт",
+      "current": [
+        "Харонстин Гарулт"
+      ]
+    },
+    {
+      "name": "Haronstin",
+      "proposed": "Харонстин",
+      "current": [
+        "Харонстин"
+      ]
+    },
+    {
+      "name": "Leatherjaws",
+      "proposed": "Кожаные Челюсти",
+      "current": [
+        "Кожаные Челюсти"
+      ]
+    },
+    {
+      "name": "Garulth",
+      "proposed": "Гарулт",
+      "current": [
+        "Гарулт"
+      ]
+    },
+    {
+      "name": "lay servants",
+      "proposed": "слуги-миряне",
+      "current": [
+        "слуги-миряне"
+      ]
+    },
+    {
+      "name": "Harvestrods",
+      "proposed": "Жезлы Жатвы",
+      "current": [
+        "Жезлы Жатвы"
+      ]
+    },
+    {
+      "name": "temple guards",
+      "proposed": "храмовые стражники",
+      "current": [
+        "храмовая стража"
+      ]
+    },
+    {
+      "name": "F2s",
+      "proposed": "воины 2-го уровня",
+      "current": [
+        "воины 2-го уровня"
+      ]
+    },
+    {
+      "name": "LN hm F2s",
+      "proposed": "люди, мужчины, законно-нейтральные, воины 2-го уровня",
+      "current": [
+        "люди, мужчины, законно-нейтральные, воины 2-го уровня"
+      ]
+    },
+    {
+      "name": "broad swords",
+      "proposed": "палаши",
+      "current": [
+        "палаши"
+      ]
+    },
+    {
+      "name": "daggers",
+      "proposed": "кинжалы",
+      "current": [
+        "кинжалы"
+      ]
+    },
+    {
+      "name": "maces",
+      "proposed": "булавы",
+      "current": [
+        "булавы"
+      ]
+    },
+    {
+      "name": "thefts",
+      "proposed": "кражи",
+      "current": [
+        "кражи"
+      ]
+    },
+    {
+      "name": "arson",
+      "proposed": "поджог",
+      "current": [
+        "поджог"
+      ]
+    }
+  ]
+}

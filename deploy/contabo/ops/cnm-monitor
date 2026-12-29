@@ -1,0 +1,60 @@
+#!/usr/bin/python3
+import json, pathlib, shutil, ssl, subprocess, sys, time
+from http.client import HTTPSConnection
+
+domain = "cyborgsandmages.com"
+state = pathlib.Path("/var/lib/cnm-backup")
+
+def check(path="/", www=False):
+    conn = HTTPSConnection(("www." if www else "") + domain, timeout=10)
+    try:
+        conn.connect()
+        if ssl.cert_time_to_seconds(conn.sock.getpeercert()["notAfter"]) < time.time() + 14*86400:
+            raise RuntimeError("certificate expires in less than 14 days")
+        conn.request("GET", path, headers={"User-Agent":"CNM-Health/1"})
+        res = conn.getresponse()
+        if www:
+            if res.status != 308 or res.getheader("location") != "https://" + domain + "/":
+                raise RuntimeError("wrong www redirect")
+            return
+        if res.status != 200:
+            raise RuntimeError("HTTP " + str(res.status))
+        body = res.read(300000).decode("utf-8")
+        if path == "/" and ("Киборги и Чародеи" not in body or "/articles/1/" not in body):
+            raise RuntimeError("unexpected homepage")
+        if path.startswith("/random-") and not json.loads(body)["href"].startswith("/posts/"):
+            raise RuntimeError("invalid article")
+    finally:
+        conn.close()
+
+def monitor():
+    issues = []
+    for label, path, www in [("home","/",False),("www","/",True),("api","/random-article?preview=1",False)]:
+        for attempt in range(2):
+            try:
+                check(path,www)
+                break
+            except Exception as exc:
+                if attempt: issues.append(label + ": " + str(exc)[:100])
+                else: time.sleep(3)
+    for service in ["cnm", "cnm-web", "cnm-renew.timer", "cnm-backup.timer"]:
+        if subprocess.run(["systemctl","is-active","--quiet",service]).returncode:
+            issues.append(service + " inactive")
+    if subprocess.run(["systemctl","is-failed","--quiet","cnm-backup.service"]).returncode == 0:
+        issues.append("backup failed")
+    try:
+        if time.time() - int((state/"last-success").read_text()) > 36*3600:
+            issues.append("backup older than 36h")
+    except (OSError,ValueError):
+        issues.append("no verified backup")
+    if shutil.disk_usage("/srv").free < 20*1024**3:
+        issues.append("free space below 20 GiB")
+    status = {"checked":int(time.time()), "issues":issues}
+    tmp = state/"health.tmp"
+    tmp.write_text(json.dumps(status)+"\n")
+    tmp.replace(state/"health.json")
+    print(json.dumps(status))
+    return int(bool(issues))
+
+if __name__ == "__main__":
+    sys.exit(monitor())

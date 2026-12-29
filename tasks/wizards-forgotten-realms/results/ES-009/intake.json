@@ -1,0 +1,330 @@
+{
+  "id": "ES-009",
+  "slug": "elminster-speaks-part-9-voonlarran-religious-politics",
+  "hashes": {
+    "draft": "7c527b1adadcf4dfe673e5662d170d9e2f9966badde6bfd7cb82d8a47801121e",
+    "snapshot": "fe1fe24f63ca258dacca7d66955da134018f7cce8a497b9384a0a6a84aa03a50",
+    "glossary": "d49d8a9a4ed704c860737abf0ba6f3102f6ae4568eaf44bff8ebf1f85615a93c"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #9) - Voonlarran Religious Politics",
+      "proposed": "Эльминстер говорит. Часть 9. Религиозная политика в Вунларе",
+      "current": [
+        "Эльминстер говорит. Часть 9. Религиозная политика в Вунларе"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #9)",
+      "proposed": "Эльминстер говорит. Часть 9",
+      "current": [
+        "Эльминстер говорит. Часть 9"
+      ]
+    },
+    {
+      "name": "Part 9: Voonlarran Religious Politics",
+      "proposed": "Часть 9. Религиозная политика в Вунларе",
+      "current": [
+        "Часть 9. Религиозная политика в Вунларе"
+      ]
+    },
+    {
+      "name": "Part #9",
+      "proposed": "Часть 9",
+      "current": [
+        "Часть 9"
+      ]
+    },
+    {
+      "name": "Voonlarran Religious Politics",
+      "proposed": "Религиозная политика в Вунларе",
+      "current": [
+        "Религиозная политика в Вунларе"
+      ]
+    },
+    {
+      "name": "Voonlarran",
+      "proposed": "вунларский",
+      "current": [
+        "вунларец",
+        "вунларский"
+      ]
+    },
+    {
+      "name": "High Harvestmistress Glamerie Windbough",
+      "proposed": "Высокая Госпожа Урожая Гламери Виндбау",
+      "current": [
+        "Высокая Госпожа Урожая Гламери Виндбау"
+      ]
+    },
+    {
+      "name": "High Harvestmistress",
+      "proposed": "Высокая Госпожа Урожая",
+      "current": [
+        "Высокая Госпожа Урожая"
+      ]
+    },
+    {
+      "name": "Harvestmistress",
+      "proposed": "Госпожа Урожая",
+      "current": [
+        "Госпожа Урожая"
+      ]
+    },
+    {
+      "name": "Glamerie Windbough",
+      "proposed": "Гламери Виндбау",
+      "current": [
+        "Гламери Виндбау"
+      ]
+    },
+    {
+      "name": "Glamerie",
+      "proposed": "Гламери",
+      "current": [
+        "Гламери"
+      ]
+    },
+    {
+      "name": "Windbough",
+      "proposed": "Виндбау",
+      "current": [
+        "Виндбау"
+      ]
+    },
+    {
+      "name": "P9",
+      "proposed": "жрица 9-го уровня",
+      "current": [
+        "жрица 9-го уровня"
+      ]
+    },
+    {
+      "name": "NG hf P9",
+      "proposed": "человек, женщина, нейтрально-добрая, жрица 9-го уровня",
+      "current": [
+        "человек, женщина, нейтрально-добрая, жрица 9-го уровня"
+      ]
+    },
+    {
+      "name": "House of Plenty",
+      "proposed": "Дом Изобилия",
+      "current": [
+        "Дом Изобилия"
+      ]
+    },
+    {
+      "name": "Dale raids",
+      "proposed": "набеги из Долин",
+      "current": [
+        "набеги из Долин"
+      ]
+    },
+    {
+      "name": "The Bounty",
+      "proposed": "Щедрость",
+      "current": [
+        "Щедрость"
+      ]
+    },
+    {
+      "name": "Trueseed",
+      "proposed": "Истинное Семя",
+      "current": [
+        "Истинное Семя"
+      ]
+    },
+    {
+      "name": "Trueseed Rolivar of Voonlar",
+      "proposed": "Истинное Семя Роливар из Вунлара",
+      "current": [
+        "Истинное Семя Роливар из Вунлара"
+      ]
+    },
+    {
+      "name": "Rolivar",
+      "proposed": "Роливар",
+      "current": [
+        "Роливар"
+      ]
+    },
+    {
+      "name": "Trueseed Anassra Velomyr of Shadowdale",
+      "proposed": "Истинное Семя Анассра Веломир из Тенистой Долины",
+      "current": [
+        "Истинное Семя Анассра Веломир из Тенистой Долины"
+      ]
+    },
+    {
+      "name": "Anassra Velomyr",
+      "proposed": "Анассра Веломир",
+      "current": [
+        "Анассра Веломир"
+      ]
+    },
+    {
+      "name": "Anassra",
+      "proposed": "Анассра",
+      "current": [
+        "Анассра"
+      ]
+    },
+    {
+      "name": "Velomyr",
+      "proposed": "Веломир",
+      "current": [
+        "Веломир"
+      ]
+    },
+    {
+      "name": "P6",
+      "proposed": "жрица 6-го уровня",
+      "current": [
+        "жрица 6-го уровня"
+      ]
+    },
+    {
+      "name": "NG hf P6",
+      "proposed": "человек, женщина, нейтрально-добрая, жрица 6-го уровня",
+      "current": [
+        "человек, женщина, нейтрально-добрая, жрица 6-го уровня"
+      ]
+    },
+    {
+      "name": "holy agents",
+      "proposed": "святые агенты",
+      "current": [
+        "святые агенты"
+      ]
+    },
+    {
+      "name": "clerical parties",
+      "proposed": "отряды духовенства",
+      "current": [
+        "отряды духовенства"
+      ]
+    },
+    {
+      "name": "right to passage",
+      "proposed": "право на проезд",
+      "current": [
+        "право на проезд"
+      ]
+    },
+    {
+      "name": "skulking profanities",
+      "proposed": "таящиеся по углам святотатцы",
+      "current": [
+        "таящиеся по углам святотатцы"
+      ]
+    },
+    {
+      "name": "Beldryn the Bold",
+      "proposed": "Белдрин Смелый",
+      "current": [
+        "Белдрин Смелый"
+      ]
+    },
+    {
+      "name": "Beldryn",
+      "proposed": "Белдрин",
+      "current": [
+        "Белдрин"
+      ]
+    },
+    {
+      "name": "the Bold",
+      "proposed": "Смелый",
+      "current": [
+        "Смелый"
+      ]
+    },
+    {
+      "name": "warrior priests",
+      "proposed": "жрецы-воины",
+      "current": [
+        "жрецы-воины"
+      ]
+    },
+    {
+      "name": "Moonsea lands",
+      "proposed": "земли Лунного моря",
+      "current": [
+        "земли Лунного моря"
+      ]
+    },
+    {
+      "name": "bugbear",
+      "proposed": "багбир",
+      "current": [
+        "багбир"
+      ]
+    },
+    {
+      "name": "chastisements of Tempus",
+      "proposed": "кары Темпуса",
+      "current": [
+        "кары Темпуса"
+      ]
+    },
+    {
+      "name": "the angry hand of watchful Tempus will fall",
+      "proposed": "обрушится гневная длань неусыпного Темпуса",
+      "current": [
+        "обрушится гневная длань неусыпного Темпуса"
+      ]
+    },
+    {
+      "name": "Wargod",
+      "proposed": "Бог Войны",
+      "current": [
+        "Бог Войны"
+      ]
+    },
+    {
+      "name": "eyestalks",
+      "proposed": "глазные стебельки",
+      "current": [
+        "глазные стебельки"
+      ]
+    },
+    {
+      "name": "Xathcrism",
+      "proposed": "Ксаткрисм",
+      "current": [
+        "Ксаткрисм"
+      ]
+    },
+    {
+      "name": "brigand bands",
+      "proposed": "шайки разбойников",
+      "current": [
+        "шайки разбойников"
+      ]
+    },
+    {
+      "name": "Bane’s Eyes",
+      "proposed": "Очи Бейна",
+      "current": [
+        "Очи Бейна"
+      ]
+    },
+    {
+      "name": "my faithful",
+      "proposed": "мои верные",
+      "current": [
+        "мои верные"
+      ]
+    },
+    {
+      "name": "steel vials",
+      "proposed": "стальные флаконы",
+      "current": [
+        "стальные флаконы"
+      ]
+    }
+  ]
+}

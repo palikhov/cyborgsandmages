@@ -1,0 +1,202 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-25-Whistling Wizard.html",
+      "title": "Elminster Speaks (Part #25) - A Tour of the Wizard",
+      "printId": "fr/fx20011003c",
+      "encoding": "utf-8",
+      "sha256": "a2cfd92c75af48ae51fadc7f4007b638db7ac5b68712e33fd3168397eb696516",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #25)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011003c",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20011003c,0",
+      "subtitle": "A Tour of the Wizard",
+      "date": "2001-10-03",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having outlet",
+      "last": "t the Wizard. (Floor-creakings made in them are heard in rooms below them, but not vice-versa.)",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Part 25: A Tour of the Wizard</a> (2001-10-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Elminster Speaks (Part 25)</a> (2001-10-03)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "85"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-024",
+      "date": "2001-09-19",
+      "x": "fr/fx20010919c",
+      "printId": "fr/fx20010919c",
+      "printed": [
+        "article.asp?x=fr/fx20010919c,0",
+        "article.asp?x=fr/fx20010919c,0"
+      ],
+      "html": "Elminster Speaks (Part #24) - An Inn For Adventurers",
+      "headline": "Elminster Speaks (Part #24)",
+      "subtitle": "An Inn For Adventurers",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c\">Part 24: An Inn For Adventurers</a> (2001-09-19)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010919c\">Elminster Speaks (Part 24)</a> (2001-09-19)</li>"
+      ],
+      "sha256": "6fd21f4d2f3bab53c903b849e1e8225ea950c63763b58b4af7c28b464b5709ee",
+      "blocks": 12,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010905c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010905c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010919c,0",
+        "article.asp?x=fr/fx20010919c,0"
+      ]
+    },
+    {
+      "id": "ES-025",
+      "date": "2001-10-03",
+      "x": "fr/fx20011003c",
+      "printId": "fr/fx20011003c",
+      "printed": [
+        "article.asp?x=fr/fx20011003c,0",
+        "article.asp?x=fr/fx20011003c,0"
+      ],
+      "html": "Elminster Speaks (Part #25) - A Tour of the Wizard",
+      "headline": "Elminster Speaks (Part #25)",
+      "subtitle": "A Tour of the Wizard",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Part 25: A Tour of the Wizard</a> (2001-10-03)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c\">Elminster Speaks (Part 25)</a> (2001-10-03)</li>"
+      ],
+      "sha256": "a2cfd92c75af48ae51fadc7f4007b638db7ac5b68712e33fd3168397eb696516",
+      "blocks": 14,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010919c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010919c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011003c,0",
+        "article.asp?x=fr/fx20011003c,0"
+      ]
+    },
+    {
+      "id": "ES-026",
+      "date": "2001-10-17",
+      "x": "fr/fx20011017c",
+      "printId": "fr/fx20011017c",
+      "printed": [
+        "article.asp?x=fr/fx20011017c,0",
+        "article.asp?x=fr/fx20011017c,0"
+      ],
+      "html": "Elminster Speaks (Part #26) - Why Stay at the Wizard?",
+      "headline": "Elminster Speaks (Part #26)",
+      "subtitle": "Why Stay at the Wizard?",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c\">Part 26: Why Stay at the Wizard?</a> (2001-10-17)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011017c\">Elminster Speaks (Part 26)</a> (2001-10-17)</li>"
+      ],
+      "sha256": "fd6bc7e49b728ceb5f06099bf8b03e498a02bda02768012d4f2f31535c918014",
+      "blocks": 10,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20011003c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20011003c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20011017c,0",
+        "article.asp?x=fr/fx20011017c,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20011003c",
+    "fr/fx20011003c",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20011003c",
+    "elminster-speaks-part-25-a-tour-of-the-wizard",
+    "Elminster Speaks (Part #25) - A Tour of the Wizard",
+    "Elminster Speaks (Part #25) - A Tour of the Wizard",
+    "Part 25: A Tour of the Wizard",
+    "Elminster Speaks (Part #25)",
+    "The Whistling Wizard, Continued (Fair/Cheap)",
+    "Upper floor rooms are long and narrow and are hung with half-curtains ",
+    "Эльминстер говорит. Часть 25. Прогулка по «Волшебнику»"
+  ],
+  "hits": [],
+  "snapshot": "e0fa8a73d78c1b28e55a1a94ea6ee5d3dc6765b16d215b086411c7110fc33743",
+  "draft": "5ed797934d92b3ceda639969b67faace3b552a44daba1ed8ca90f73ab93a4bc4",
+  "elements": {
+    "p": 18,
+    "b": 9,
+    "font": 21,
+    "br": 3,
+    "img": 4,
+    "i": 4
+  },
+  "articleBlocks": 13
+}

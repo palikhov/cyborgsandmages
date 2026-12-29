@@ -1,0 +1,443 @@
+{
+  "id": "ES-001",
+  "slug": "elminster-speaks-part-1-voonlar",
+  "hashes": {
+    "draft": "2e72a1afeff1b6f976f8fd0bdef55b96b8df650ce302166fcbe3d52a30867a41",
+    "snapshot": "1deb3a3c1a156226f5897d85a1501f0c9d2d2abdbc7b269d90e99bd45a8e22db",
+    "glossary": "924dae4e9ef19713c1003c0ba0b014384f08fd3de7b2dadf63abc9177cec5362"
+  },
+  "independent": "same-version",
+  "issues": [],
+  "terms": [],
+  "overlaps": [
+    {
+      "name": "Elminster Speaks (Part #1) - Voonlar",
+      "proposed": "Эльминстер говорит. Часть 1. Вунлар",
+      "current": [
+        "Эльминстер говорит. Часть 1. Вунлар"
+      ]
+    },
+    {
+      "name": "Elminster Speaks (Part #1)",
+      "proposed": "Эльминстер говорит. Часть 1",
+      "current": [
+        "Эльминстер говорит. Часть 1"
+      ]
+    },
+    {
+      "name": "Elminster Speaks",
+      "proposed": "Эльминстер говорит",
+      "current": [
+        "Эльминстер говорит"
+      ]
+    },
+    {
+      "name": "Part 1: Voonlar",
+      "proposed": "Часть 1. Вунлар",
+      "current": [
+        "Часть 1. Вунлар"
+      ]
+    },
+    {
+      "name": "Part #1",
+      "proposed": "Часть 1",
+      "current": [
+        "Часть 1"
+      ]
+    },
+    {
+      "name": "Polyhedron Newszine",
+      "proposed": "Polyhedron Newszine",
+      "current": [
+        "Polyhedron Newszine"
+      ]
+    },
+    {
+      "name": "Listen well, young one...",
+      "proposed": "Слушай внимательно, юнец…",
+      "current": [
+        "Слушай внимательно, юнец…"
+      ]
+    },
+    {
+      "name": "Greentree",
+      "proposed": "Зелёное Древо",
+      "current": [
+        "Гринтри",
+        "Зелёное Древо"
+      ]
+    },
+    {
+      "name": "Voonlarrans",
+      "proposed": "вунларцы",
+      "current": [
+        "вунларцы"
+      ]
+    },
+    {
+      "name": "Voonlarran",
+      "proposed": "вунларец",
+      "current": [
+        "вунларец"
+      ]
+    },
+    {
+      "name": "The Northride",
+      "proposed": "Северный тракт",
+      "current": [
+        "Северный тракт"
+      ]
+    },
+    {
+      "name": "Northride",
+      "proposed": "Северный тракт",
+      "current": [
+        "Северный тракт"
+      ]
+    },
+    {
+      "name": "Shind Road",
+      "proposed": "дорога Шинд",
+      "current": [
+        "дорога Шинд"
+      ]
+    },
+    {
+      "name": "the Throat",
+      "proposed": "Горло",
+      "current": [
+        "Горло"
+      ]
+    },
+    {
+      "name": "the Dusty Throat",
+      "proposed": "«Пыльное Горло»",
+      "current": [
+        "«Пыльное Горло»"
+      ]
+    },
+    {
+      "name": "Dusty Throat",
+      "proposed": "«Пыльное Горло»",
+      "current": [
+        "«Пыльное Горло»"
+      ]
+    },
+    {
+      "name": "stalls",
+      "proposed": "прилавки",
+      "current": [
+        "прилавки"
+      ]
+    },
+    {
+      "name": "farmers' market",
+      "proposed": "крестьянский рынок",
+      "current": [
+        "крестьянский рынок"
+      ]
+    },
+    {
+      "name": "The Bron",
+      "proposed": "брон",
+      "current": [
+        "брон"
+      ]
+    },
+    {
+      "name": "Bron",
+      "proposed": "брон",
+      "current": [
+        "брон"
+      ]
+    },
+    {
+      "name": "sheriff",
+      "proposed": "шериф",
+      "current": [
+        "шериф"
+      ]
+    },
+    {
+      "name": "Buorstag Hlammythyl",
+      "proposed": "Буорстаг Хламмитил",
+      "current": [
+        "Буорстаг Хламмитил"
+      ]
+    },
+    {
+      "name": "Buorstag",
+      "proposed": "Буорстаг",
+      "current": [
+        "Буорстаг"
+      ]
+    },
+    {
+      "name": "Hlammythyl",
+      "proposed": "Хламмитил",
+      "current": [
+        "Хламмитил"
+      ]
+    },
+    {
+      "name": "Zhent agent",
+      "proposed": "агент Зентарима",
+      "current": [
+        "агент Зентарима"
+      ]
+    },
+    {
+      "name": "The True Rulers Of The Town",
+      "proposed": "Кто на самом деле правит городом",
+      "current": [
+        "Кто на самом деле правит городом"
+      ]
+    },
+    {
+      "name": "Zhentarim agents",
+      "proposed": "агенты Зентарима",
+      "current": [
+        "агенты Зентарима"
+      ]
+    },
+    {
+      "name": "Thardregh Droon",
+      "proposed": "Тардрег Друн",
+      "current": [
+        "Тардрег Друн"
+      ]
+    },
+    {
+      "name": "Thardregh",
+      "proposed": "Тардрег",
+      "current": [
+        "Тардрег"
+      ]
+    },
+    {
+      "name": "Droon",
+      "proposed": "Друн",
+      "current": [
+        "Друн"
+      ]
+    },
+    {
+      "name": "finework",
+      "proposed": "тонкая работа",
+      "current": [
+        "тонкая работа"
+      ]
+    },
+    {
+      "name": "lockets",
+      "proposed": "медальоны",
+      "current": [
+        "медальоны"
+      ]
+    },
+    {
+      "name": "bolts",
+      "proposed": "засовы",
+      "current": [
+        "арбалетный болт",
+        "засовы"
+      ]
+    },
+    {
+      "name": "hasps",
+      "proposed": "накладки для навесных замков",
+      "current": [
+        "накладки для навесных замков"
+      ]
+    },
+    {
+      "name": "Mortuth Baldreth",
+      "proposed": "Мортут Балдрет",
+      "current": [
+        "Мортут Балдрет"
+      ]
+    },
+    {
+      "name": "Mortuth",
+      "proposed": "Мортут",
+      "current": [
+        "Мортут"
+      ]
+    },
+    {
+      "name": "Baldreth",
+      "proposed": "Балдрет",
+      "current": [
+        "Балдрет"
+      ]
+    },
+    {
+      "name": "cartwheels",
+      "proposed": "тележные колёса",
+      "current": [
+        "тележные колёса"
+      ]
+    },
+    {
+      "name": "Olmaer Naxrin",
+      "proposed": "Олмэр Наксрин",
+      "current": [
+        "Олмэр Наксрин"
+      ]
+    },
+    {
+      "name": "Olmaer",
+      "proposed": "Олмэр",
+      "current": [
+        "Олмэр"
+      ]
+    },
+    {
+      "name": "Naxrin",
+      "proposed": "Наксрин",
+      "current": [
+        "Наксрин"
+      ]
+    },
+    {
+      "name": "poisoned weapons",
+      "proposed": "отравленное оружие",
+      "current": [
+        "отравленное оружие"
+      ]
+    },
+    {
+      "name": "hand-crossbow",
+      "proposed": "ручной арбалет",
+      "current": [
+        "ручной арбалет"
+      ]
+    },
+    {
+      "name": "dart guns",
+      "proposed": "дротикомёты",
+      "current": [
+        "дротикомёты"
+      ]
+    },
+    {
+      "name": "The Bron, Buorstag Hlammythyl",
+      "proposed": "Брон Буорстаг Хламмитил",
+      "current": [
+        "Брон Буорстаг Хламмитил"
+      ]
+    },
+    {
+      "name": "chain mail +1",
+      "proposed": "кольчуга +1",
+      "current": [
+        "кольчуга +1"
+      ]
+    },
+    {
+      "name": "magical weapon",
+      "proposed": "магическое оружие",
+      "current": [
+        "магическое оружие"
+      ]
+    },
+    {
+      "name": "specialization",
+      "proposed": "специализация",
+      "current": [
+        "специализация"
+      ]
+    },
+    {
+      "name": "long sword +1",
+      "proposed": "длинный меч +1",
+      "current": [
+        "длинный меч +1"
+      ]
+    },
+    {
+      "name": "long sword",
+      "proposed": "длинный меч",
+      "current": [
+        "длинный меч"
+      ]
+    },
+    {
+      "name": "S",
+      "proposed": "Сила",
+      "current": [
+        "потайная дверь",
+        "С",
+        "Сила"
+      ]
+    },
+    {
+      "name": "D",
+      "proposed": "Ловкость",
+      "current": [
+        "друид",
+        "можно прекратить досрочно",
+        "Ловкость"
+      ]
+    },
+    {
+      "name": "C",
+      "proposed": "Телосложение",
+      "current": [
+        "люк в потолке",
+        "клерик",
+        "Телосложение"
+      ]
+    },
+    {
+      "name": "I",
+      "proposed": "Интеллект",
+      "current": [
+        "Интеллект"
+      ]
+    },
+    {
+      "name": "W",
+      "proposed": "Мудрость",
+      "current": [
+        "волшебник",
+        "Мудрость"
+      ]
+    },
+    {
+      "name": "Ch",
+      "proposed": "Харизма",
+      "current": [
+        "Харизма"
+      ]
+    },
+    {
+      "name": "leather armor +2",
+      "proposed": "кожаный доспех +2",
+      "current": [
+        "кожаный доспех +2"
+      ]
+    },
+    {
+      "name": "splint mail",
+      "proposed": "вертикально окаймлённый доспех",
+      "current": [
+        "вертикально окаймлённый доспех"
+      ]
+    },
+    {
+      "name": "bracers of defense AC 4",
+      "proposed": "наручи защиты с КЗ 4",
+      "current": [
+        "наручи защиты с КЗ 4"
+      ]
+    },
+    {
+      "name": "long sword +2",
+      "proposed": "длинный меч +2",
+      "current": [
+        "длинный меч +2"
+      ]
+    }
+  ]
+}

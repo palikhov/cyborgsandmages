@@ -1,0 +1,203 @@
+{
+  "parts": [
+    {
+      "file": "originals/wizards-forgotten-realms/ES/Elminster-21-Zhents Feel Home.html",
+      "title": "Elminster Speaks (Part #21) - Where Zhents Feel At Home",
+      "printId": "fr/fx20010815b",
+      "encoding": "utf-8",
+      "sha256": "be4182f9701b94a23623be21c5950525b8b3828bc03e9ea6d91b364fec6a5194",
+      "type": "html",
+      "headline": "Elminster Speaks (Part #21)",
+      "source": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010815b",
+      "url": "http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b",
+      "print": "http://www.wizards.com/dnd/article.asp?x=fr/fx20010815b,0",
+      "subtitle": "Where Zhents Feel At Home",
+      "date": "2001-08-15",
+      "by": "Ed Greenwood",
+      "first": "The Sage of Shadowdale has something to say about pretty much everything. Despite having outlet",
+      "last": "e are at least two beds, a hip bath or better, scented washing water, and a water-sluice jakes.",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b\">Part 21: Where Zhents Feel At Home</a> (2001-08-15)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b\">Elminster Speaks (Part 21)</a> (2001-08-15)</li>"
+      ],
+      "links": [],
+      "art": [
+        {
+          "url": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "file": ".agent-tmp/wizards-fr-job/ahead/66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce.jpg",
+          "sourceUrl": "https://web.archive.org/web/20161101193245id_/http://archive.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "sha256": "66debec8d0b3bed2f1ae720c2449b0b3f64f26db401c5446527776b907f6b0ce",
+          "width": 87,
+          "height": 85,
+          "format": "jpeg",
+          "status": "ready",
+          "original": "http://www.wizards.com/dnd/images/elminster_new_sm.jpg",
+          "alt": null,
+          "html": [
+            "87",
+            "85"
+          ],
+          "linked": false
+        }
+      ]
+    }
+  ],
+  "adjacent": [
+    {
+      "id": "ES-020",
+      "date": "2001-08-01",
+      "x": "fr/fx20010801c",
+      "printId": "fr/fx20010801c",
+      "printed": [
+        "article.asp?x=fr/fx20010801c,0",
+        "article.asp?x=fr/fx20010801c,0"
+      ],
+      "html": "Elminster Speaks (Part #20) - Staying at the Shield",
+      "headline": "Elminster Speaks (Part #20)",
+      "subtitle": "Staying at the Shield",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010801c\">Part 20: Staying at the Shield</a> (2001-08-01)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010801c\">Elminster Speaks (Part 20)</a> (2001-08-01)</li>"
+      ],
+      "sha256": "cc5270f7c8efdea0618fef2a65ca4f6962a50be6aa401c615d4352f19a7771bb",
+      "blocks": 13,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010704b",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010704b",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010801c,0",
+        "article.asp?x=fr/fx20010801c,0"
+      ]
+    },
+    {
+      "id": "ES-021",
+      "date": "2001-08-15",
+      "x": "fr/fx20010815b",
+      "printId": "fr/fx20010815b",
+      "printed": [
+        "article.asp?x=fr/fx20010815b,0",
+        "article.asp?x=fr/fx20010815b,0"
+      ],
+      "html": "Elminster Speaks (Part #21) - Where Zhents Feel At Home",
+      "headline": "Elminster Speaks (Part #21)",
+      "subtitle": "Where Zhents Feel At Home",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b\">Part 21: Where Zhents Feel At Home</a> (2001-08-15)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b\">Elminster Speaks (Part 21)</a> (2001-08-15)</li>"
+      ],
+      "sha256": "be4182f9701b94a23623be21c5950525b8b3828bc03e9ea6d91b364fec6a5194",
+      "blocks": 11,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010801c",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010801c",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010815b,0",
+        "article.asp?x=fr/fx20010815b,0"
+      ]
+    },
+    {
+      "id": "ES-022",
+      "date": "2001-08-29",
+      "x": "fr/fx20010829b",
+      "printId": "fr/fx20010829b",
+      "printed": [
+        "article.asp?x=fr/fx20010829b,0",
+        "article.asp?x=fr/fx20010829b,0"
+      ],
+      "html": "Elminster Speaks (Part #22) - Night Ale at the Meet",
+      "headline": "Elminster Speaks (Part #22)",
+      "subtitle": "Night Ale at the Meet",
+      "matches": [
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b\">Part 22: Night Ale at the Meet</a> (2001-08-29)</li>",
+        "<li><a href=\"https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010829b\">Elminster Speaks (Part 22)</a> (2001-08-29)</li>"
+      ],
+      "sha256": "6751f598524286e5e5fa4602d9f207a4d9303fa1f6e603d9da3cb998b5dded3b",
+      "blocks": 13,
+      "links": [
+        "/dnd/article.asp?x=fr/fx20010815b",
+        "/dnd/main.asp?x=fr/welcome,3",
+        "/dnd/main.asp?x=fr/welcome,3"
+      ],
+      "navigation": [
+        "/default.asp?x=dnd/es/20030514a",
+        "/default.asp?x=dnd/es/20030430a",
+        "/default.asp?x=dnd/es/20030416a",
+        "/default.asp?x=dnd/es/20030402a",
+        "/default.asp?x=dnd/es/20030319a",
+        "/dnd/article.asp?x=fr/fx20030305es",
+        "/dnd/article.asp?x=fr/fx20030219es",
+        "/dnd/archive.asp?x=fr/es,3",
+        "/dnd/article.asp?x=fr/fx20010815b",
+        "/default.asp?x=welcome/stores",
+        "/default.asp?x=books/articles",
+        "/default.asp?x=events/magic/prereleases",
+        "/default.asp?x=showdown/articles",
+        "/dnd/main.asp?x=fr/features,3",
+        "/dnd/main.asp?x=fr/features,3",
+        "article.asp?x=fr/fx20010829b,0",
+        "article.asp?x=fr/fx20010829b,0"
+      ]
+    }
+  ],
+  "missing": [],
+  "lookup": [
+    "fr/fx20010815b",
+    "fr/fx20010815b",
+    "https://web.archive.org/web/2016/http://archive.wizards.com/dnd/article.asp?x=fr/fx20010815b",
+    "elminster-speaks-part-21-where-zhents-feel-at-home",
+    "Elminster Speaks (Part #21) - Where Zhents Feel At Home",
+    "Elminster Speaks (Part #21) - Where Zhents Feel At Home",
+    "Part 21: Where Zhents Feel At Home",
+    "Elminster Speaks (Part #21)",
+    "The Swords Meet (Excellent/Expensive)",
+    "Hassammar's inn offers guests double sets of lockable doors on all sui",
+    "Эльминстер говорит. Часть 21. Где зенты чувствуют себя как дома"
+  ],
+  "hits": [],
+  "snapshot": "48cf4e957f478431473aabf5aba8fa68664ce122a525b4bb97513532fcb56e9c",
+  "draft": "9d329e68bcdeed26a2d58b7532ab7fc9fdc199a4c01e379bed223aadc7cb8f74",
+  "elements": {
+    "p": 15,
+    "font": 14,
+    "b": 8,
+    "br": 2,
+    "img": 4,
+    "i": 4,
+    "blockquote": 1
+  },
+  "articleBlocks": 10
+}
