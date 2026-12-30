@@ -6,7 +6,7 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { parseArticle } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { saveSource } from '../.agents/skills/translate-publish-article/scripts/source-cache.mjs';
 import { parseGlossary, selectTerms, checkTerms } from './translation-terminology.mjs';
-import { auditCategory, auditLatest, readSourceSnapshot } from './audit-translation-terms.mjs';
+import { auditCategory, auditLatest, auditSpellcasting, readSourceSnapshot } from './audit-translation-terms.mjs';
 import { loadConcordance } from './translation-concordance.mjs';
 
 const glossary = [
@@ -48,6 +48,76 @@ test('term selection retains the project translation, contextual notes and each 
   assert.equal(entries.some(entry => entry.original === 'draft entry'), false);
   const edited = parseGlossary(glossary.replace('| КС |', '| Проверочный вариант |'));
   assert.equal(selectTerms('DC 15', edited)[0].translation, 'Проверочный вариант');
+});
+
+test('spellcasting terms agree in the project glossary and match common source forms', () => {
+  const terms = parseGlossary(readFileSync(new URL('../translation-glossary.md', import.meta.url), 'utf8'))
+    .filter(e => ['casting a spell', 'casting', 'battlefield castings'].includes(e.original));
+  const source = 'Cast a spell. Casts the spell. Casting spells. Cast the spells. Battlefield castings.';
+  const selected = selectTerms(source, terms);
+  assert.deepEqual(Object.fromEntries(selected.map(t => [t.original, t.translation])), {
+    'casting a spell': 'сотворять заклинание',
+    casting: 'сотворение заклинания',
+    'battlefield castings': 'сотворение заклинаний в бою',
+  });
+  assert.equal(selected.find(t => t.original === 'casting a spell').occurrences.length, 4);
+  assert.deepEqual(selectTerms('Cast iron.', terms), []);
+});
+
+test('Russian spellcasting errors are found across inline formatting, metadata and tables without a source', () => {
+  const text = article([
+    '## Наложение заклинания',
+    'Наложить на себя **защитное** [заклинание](/magic).',
+    'Заклинание (*spell*), которое вы наложили.',
+    'Накладывая\nзаклинания, следите за временем.',
+    '![Ранее наложенное заклинание](/img.png)',
+    '| Кто | Что |', '| --- | --- |', '| Маг | накладывает заговор |',
+    'Заклинание накладывается бонусным действием.',
+    'Время наложения — 1 раунд.',
+  ].join('\n'), {title: 'Как накладывать заклинания', description: 'Заклинание можно наложить на цель.'});
+  const hits = diagnostics(text).filter(d => d.kind === 'spellcasting');
+  assert.deepEqual(hits.map(d => d.line).sort((a,b) => a-b),
+    ['title:', 'description:', '##', 'Наложить', 'которое', 'Накладывая', '![', '| Маг', 'бонусным', 'Время']
+      .map(fragment => lineOf(text, fragment)));
+  assert.ok(hits.every(d => d.severity === 'error'));
+});
+
+test('effects, ordinary usage, code and links do not trigger casting corrections', () => {
+  const text = article([
+    'Сотворите заклинание. Заклинание накладывает на врага штраф.',
+    'Наложение рук. Наложение чар. Наложить эффект заклинания.',
+    'Вы накладываете магическую ауру вокруг цели заклинания.',
+    'Вы накладываете на страницу меметическое плетение заклинания.',
+    'Ограничения, налагаемые *атимией*. Наложить на цель Кровавое проклятие (*Blood Curse*).',
+    'Наложить помеху при сотворении заклинания. Наложницы заклинателя.',
+    '`наложить заклинание` и [текст](/наложить-заклинание).',
+  ].join('\n\n'));
+  assert.deepEqual(diagnostics(text).filter(d => d.kind === 'spellcasting'), []);
+});
+
+test('site audit checks every category and reports ambiguous spell titles separately', t => {
+  const root = workspace(t);
+  writeFileSync(join(root, 'translation-glossary.md'), [glossary,
+    '| magic missile | волшебная стрела | заклинание | |',
+    '| shield | щит | заклинание D&D 3.5 | |',
+    '| curse | проклятие | заклинание | |',
+  ].join('\n'));
+  for (const [name, body] of Object.entries({
+    'articles': 'Сотворить заклинание. Наложить проклятие.',
+    'srd': 'Воины, способные накладывать щит.',
+    'translations': 'Наложили заклинание и не заметили.',
+    'eberron': 'Наложить *снятие проклятия*. Наложить на себя «Щит». Наложить полёт (*fly*). Маг наложил волшебную стрелу.',
+  })) {
+    const dir = join(root, 'src/content/posts', name);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, 'test.mdx'), article(body));
+  }
+  const report = auditSpellcasting(root);
+  assert.equal(report.ok, false);
+  assert.equal(report.scanned, 4);
+  assert.equal(report.errors, 1);
+  assert.equal(report.warnings, 5);
+  assert.equal(report.files.length, 3);
 });
 
 test('proper names, code and URLs stay outside source selection and diagnostics', () => {

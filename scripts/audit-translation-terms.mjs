@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { parseTranslations } from '../.agents/skills/translate-publish-article/scripts/lookup-registries.mjs';
 import { articlePath, equivalentUrls, parseArticle, safePath } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { cached, digest } from './translation-cache.mjs';
-import { glossaryIndex, candidates, checkTerms, parseGlossary, selectTerms, historyMatches } from './translation-terminology.mjs';
+import { glossaryIndex, candidates, checkTerms, checkSpellcasting, parseGlossary, selectTerms, historyMatches } from './translation-terminology.mjs';
 import { loadConcordance } from './translation-concordance.mjs';
 import { groupFindings } from './translation-review.mjs';
 
@@ -192,6 +192,24 @@ function failedFile(article, error, date) {
   return { article, date, diagnostics: [{ severity: 'error', message: error.message }] };
 }
 
+export function auditSpellcasting(root) {
+  const dir = 'src/content/posts';
+  const entries = glossary(root);
+  const names = readdirSync(safePath(root, dir), { recursive: true }).filter(name => name.endsWith('.mdx')).sort();
+  const files = [];
+  for (const name of names) {
+    const article = dir + '/' + name.replaceAll('\\', '/');
+    try {
+      const raw = readFileSync(safePath(root, article), 'utf8');
+      const diagnostics = checkSpellcasting(parseArticle(raw), entries);
+      if (diagnostics.length) files.push({ article, diagnostics });
+    } catch (error) { files.push(failedFile(article, error)); }
+  }
+  const findings = files.flatMap(file => file.diagnostics);
+  const errors = findings.filter(item => item.severity === 'error').length;
+  return { ok: !errors && names.length > 0, scanned: names.length, errors, warnings: findings.length - errors, files };
+}
+
 export function auditCategory(root, category, snapshots) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(category)) throw new Error('Недопустимая категория.');
   const dir = 'src/content/posts/' + category;
@@ -251,6 +269,16 @@ async function main(args) {
   const json = args.includes('--json');
   const [mode, input, ...rest] = args.filter(arg => arg !== '--json');
   const root = process.cwd();
+  if (mode === 'casting' && !input) {
+    const result = auditSpellcasting(root);
+    if (json) console.log(JSON.stringify(result, null, 2));
+    else {
+      for (const file of result.files) showFile(file);
+      console.log('Статей', result.scanned, 'ошибок', result.errors, 'предупреждений', result.warnings);
+    }
+    if (!result.ok) process.exitCode = 1;
+    return;
+  }
   if (mode === 'batch' && input && !rest.length) {
     const result = await runReviewBatch(root, JSON.parse(readFileSync(input, 'utf8').replace(/^\uFEFF/, '')));
     if (json) console.log(JSON.stringify(result));
@@ -316,7 +344,7 @@ async function main(args) {
     if (result.diagnostics.some(item => item.severity === 'error')) process.exitCode = 1;
     return;
   }
-  throw new Error('Usage: audit-translation-terms.mjs batch <list.json> | select <snapshot.json> | latest <N> | category <slug> [snapshots.json] | one <relativeArticle.mdx> [snapshot.json] [--json]');
+  throw new Error('Usage: audit-translation-terms.mjs casting | batch <list.json> | select <snapshot.json> | latest <N> | category <slug> [snapshots.json] | one <relativeArticle.mdx> [snapshot.json] [--json]');
 }
 
 if (!workerData?.auditRoot && process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

@@ -17,6 +17,10 @@ export function parseGlossary(markdown) {
 }
 
 function englishSpellings(term) {
+  if (/^casting a spell$/i.test(term)) {
+    return ['cast', 'casts', 'casting'].flatMap(verb =>
+      ['a spell', 'the spell', 'spells', 'the spells'].map(object => verb + ' ' + object));
+  }
   return [term, term.replace(/([a-z]+)$/i, (_, word) => {
     if (/dwarf$/i.test(word)) return 'dwarves';
     if (/[^aeiou]y$/i.test(word)) return word.slice(0, -1) + 'ies';
@@ -218,6 +222,72 @@ function isEnglishLabel(block, match) {
   const after = block.value.slice(match.index + match[0].length);
   return /\(\s*(?:[A-Za-z][A-Za-z’' -]*,?\s+)?$/.test(before) &&
     /^(?:[A-Za-z’' \d-]|\([A-Za-z ]+\))*(?:[;,\)])/u.test(after);
+}
+
+// Check the Russian construction even when the original or an English gloss is absent.
+const imposing = whole('(?:накладыва|налага|налож(?!ниц))[а-яё]*');
+const spell = 'заклинани[а-яё]+|заговор(?:а|у|ом|е|ы|ов|ам|ами|ах)?';
+const spellNoun = whole(spell, 'iu');
+const precedingSpell = whole('(?:' + spell + '),?(?:\\s+(?:котор[а-яё]+|можно|нельзя|был[оаи]?|будет|уже|он[аи]?|вы|не|я|мы|могут|на|себя|нужно|только)){0,5}\\s*$', 'iu');
+const otherObject = whole('(?:штраф|помех|ограничени|состояни|эффект|запрет|проклят[иь]|отпечат|плетени|сотворени)[а-яё]*|бонус' +
+  russianNounEndings + '|чар(?:ы|ам|ами|ах)?|рук|аур[ыуае]', 'iu');
+const glossLabel = /\s*\([A-Za-z][A-Za-z’' -]*\)/gu;
+
+// Reuse the project's inflection handling for spell names without emphasis or a gloss.
+const spellIndexes = new WeakMap();
+function knownSpellName(name, entries) {
+  if (!spellIndexes.has(entries)) {
+    const index = new Map();
+    for (const entry of entries) {
+      if (!/^(?:заклинание|заговор)(?:\s|$)/iu.test(entry.context)) continue;
+      for (const parts of variants(entry.translation)) addGroup(index, parts[0], parts);
+    }
+    spellIndexes.set(entries, index);
+  }
+  const words = stems(name.split(/[.,;:!?…()]/u)[0]);
+  const names = spellIndexes.get(entries).get(words[0]);
+  return names?.some(parts => parts.every((part, i) => part === words[i]));
+}
+
+function possibleSpellName(value, end, italics, entries) {
+  const tail = value.slice(end, end + 100);
+  const lead = /^\s+(?:(?:на|в|со)\s+[а-яё-]+\s+)?/iu.exec(tail)?.[0];
+  if (!lead) return false;
+  const name = tail.slice(lead.length);
+  const italic = italics.find(([start]) => start === end + lead.length);
+  const title = italic ? value.slice(...italic) :
+    /^«([^»]+)»/u.exec(name)?.[1] ?? /^((?:[а-яё-]+\s+){1,4})\([a-z]/iu.exec(name)?.[1];
+  if (!title) return !otherObject.test(name.split(/\s/u)[0]) && knownSpellName(name, entries);
+  if (/^(?:метк|меток|шаблон|отрицательные уровни)/iu.test(title)) return false;
+  return !otherObject.test(title) || /^сняти[ея] /iu.test(title);
+}
+
+export function checkSpellcasting(article, entries, blocks = visibleBlocks(article)) {
+  const findings = [];
+  for (const { value, line, italics } of blocks) {
+    for (const m of value.matchAll(imposing)) {
+      const end = m.index + m[0].length;
+      const before = value.slice(Math.max(0, m.index - 100), m.index).replace(glossLabel, '');
+      const after = value.slice(end, end + 100).replace(glossLabel, '').split(/[.,;:!?…]/u)[0];
+      const noun = spellNoun.exec(after);
+      // The spell may itself impose a penalty. Do not infer casting from that subject.
+      const prior = before.split(/[.;:!?…]/u).at(-1);
+      const passive = /^(?:наложен|накладываем|налагаем)|ся$/iu.test(m[0]);
+      const reverse = precedingSpell.test(prior) && (passive || !otherObject.test(after));
+      const prefix = noun && after.slice(0, noun.index);
+      const direct = noun && !otherObject.test(prefix) && prefix.trim().split(/\s+/u).length <= 5;
+      const castingTime = /врем(?:я|ени|енем)\s+$/iu.test(before) &&
+        /^(?:наложени|накладывани)/iu.test(m[0]) && /^\s*[:—-]?\s*\d+\s*(?:действ|раунд|сегмент|час|минут|секунд)/iu.test(value.slice(end));
+      const severity = direct || reverse || castingTime ? 'error' : 'warning';
+      if (severity === 'warning' && (/^налагаем/iu.test(m[0]) || !possibleSpellName(value, end, italics, entries))) continue;
+      findings.push({ severity, kind: 'spellcasting', term: 'casting a spell', actual: m[0],
+        line: line + value.slice(0, m.index).split('\n').length - 1,
+        excerpt: excerptAt(value, m.index, m[0].length),
+        message: (severity === 'error' ? 'Исправьте «' + m[0] + '».' : 'Проверьте, идёт ли речь о заклинании.') +
+          ' По словарю — «сотворять заклинание», «сотворить заклинание», «сотворение заклинания».' });
+    }
+  }
+  return findings;
 }
 
 function specialistChecks(article, blocks, entries, sourceText, originalTitle) {
@@ -427,7 +497,8 @@ export function checkTerms(article, entries, options = {}) {
     : run();
   if (options.metrics) options.metrics.cached = Boolean(options.cacheRoot && path && options.raw !== undefined && hit);
   Object.assign(coverage, result.coverage, { glossaryEntries: entries.length });
-  return result.diagnostics;
+  // Russian spell names may depend on dictionary rows absent from the English source cache key.
+  return [...result.diagnostics, ...checkSpellcasting(article, entries, blocks)];
 }
 
 function compareTerms({ blocks, pairs, names, selected, history, sourceLength, entries,

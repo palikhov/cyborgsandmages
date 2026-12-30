@@ -88,6 +88,20 @@ test('a wrong translation of DC identifies the affected line and prevents all re
   }
 });
 
+test('all publication modes block Russian spellcasting errors even without a snapshot', async t => {
+  const { root, manifest, registryContents } = fixture(t);
+  delete manifest.sourceSnapshot;
+  const file = join(root, article);
+  writeFileSync(file, readFileSync(file, 'utf8') + '\nМожно накладывать заклинания.\n');
+  const before = registryContents();
+  for (const mode of ['validate', 'preview', 'apply', 'check']) {
+    const report = await publishTranslation(root, manifest, mode);
+    assert.equal(report.ok, false, mode);
+    assert.ok(report.errors.some(error => error.includes('сотворять заклинание')), JSON.stringify(report));
+    assert.deepEqual(registryContents(), before, mode);
+  }
+});
+
 test('apply rejects a changed snapshot or a snapshot saved for another article before writing registries', async t => {
   const { root, manifest, registryContents } = fixture(t);
   const before = registryContents();
