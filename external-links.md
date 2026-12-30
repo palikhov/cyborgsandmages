@@ -2684,6 +2684,10 @@
 
 - `src/content/posts/translations/delta-dnd-next-battlesystem.mdx`
 
+## <http://wizards.com/dnd/Article.aspx?x=dnd/dra/201202eoe>
+
+- `src/content/posts/eberron/dragonmarks-411-religion-and-faith.mdx`
+
 ## <http://wothbora.googlepages.com/constructingpdfs>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
@@ -4180,6 +4184,10 @@
 ## <http://www.giantitp.com/comics/oots0001.html>
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
+
+## <http://www.giantitp.com/comics/oots0006.html>
+
+- `src/content/posts/eberron/drama-and-the-divine.mdx`
 
 ## <http://www.giantitp.com/comics/oots0031.html>
 
@@ -8764,6 +8772,10 @@
 - `src/content/posts/eberron/sidebar-the-yuan-ti.mdx`
 - `src/content/posts/eberron/yuan-ti-2-how-would-i-use-them.mdx`
 
+## <https://keith-baker.com/d6shadow-2>
+
+- `src/content/posts/eberron/dm-krozen-and-zerasha.mdx`
+
 ## <https://keith-baker.com/dm-arcane-arts>
 
 - `src/content/posts/eberron/wizard-circles.mdx`
@@ -8783,10 +8795,6 @@
 ## <https://keith-baker.com/dm-astral>
 
 - `src/content/posts/eberron/dragonmarks-gem-dragons.mdx`
-
-## <https://keith-baker.com/dm-couatls>
-
-- `src/content/posts/eberron/ifaq-the-shulassakar.mdx`
 
 ## <https://keith-baker.com/dm-flight>
 
@@ -8808,6 +8816,10 @@
 
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 
+## <https://keith-baker.com/dm-riedra-3>
+
+- `src/content/posts/eberron/dm-couatls.mdx`
+
 ## <https://keith-baker.com/dm-sphinxes>
 
 - `src/content/posts/eberron/flashback-sphinxes-of-eberron.mdx`
@@ -8827,6 +8839,7 @@
 ## <https://keith-baker.com/dragonmarks-61816-faith-and-wisdom>
 
 - `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+- `src/content/posts/eberron/drama-and-the-divine.mdx`
 - `src/content/posts/eberron/sorcerers.mdx`
 
 ## <https://keith-baker.com/dragonmarks-exotic-races-in-eberron>
@@ -8879,6 +8892,15 @@
 
 - `src/content/posts/eberron/dragonmarks-gem-dragons.mdx`
 
+## <https://keith-baker.com/ifaq-nagpa-marya>
+
+- `src/content/posts/eberron/ifaq-sh2.mdx`
+- `src/content/posts/eberron/sovereign-saints.mdx`
+
+## <https://keith-baker.com/ifaq-rakshasas>
+
+- `src/content/posts/eberron/dm-couatls.mdx`
+
 ## <https://keith-baker.com/ifaq-recorded-music>
 
 - `src/content/posts/eberron/kobold-character-hooks.mdx`
@@ -8895,6 +8917,10 @@
 ## <https://keith-baker.com/lightning-round-2-26-18-languages-elementals-and-pirates>
 
 - `src/content/posts/eberron/elvish.mdx`
+
+## <https://keith-baker.com/lizard-dreams>
+
+- `src/content/posts/eberron/dm-couatls.mdx`
 
 ## <https://keith-baker.com/phoenix-dawn-command-2>
 
@@ -8916,6 +8942,10 @@
 ## <https://keith-baker.com/siberspace-begins>
 
 - `src/content/posts/eberron/new-cyrans.mdx`
+
+## <https://keith-baker.com/upcoming-events>
+
+- `src/content/posts/eberron/drama-and-the-divine.mdx`
 
 ## <https://kenzerco.com/product/kingdoms-of-kalamar-lost-tomb-of-krukmakali-pdf>
 
@@ -15504,6 +15534,10 @@
 ## <https://vimeo.com/13634653>
 
 - `src/content/posts/translations/delta-swimming-in-armor-videos.mdx`
+
+## <https://vimeo.com/613109057>
+
+- `src/content/posts/eberron/dm-couatls.mdx`
 
 ## <https://vk.com/@dnd_for_all-16-samyh-strannyh-drakonov-v-dd>
 
@@ -23903,6 +23937,10 @@
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
+## <https://www.giantitp.com/comics/oots0040.html>
+
+- `src/content/posts/eberron/dm-krozen-and-zerasha.mdx`
+
 ## <https://www.giantitp.com/comics/oots0126.html>
 
 - `src/content/posts/translations/angrygm-magic-is-bulls-in-dd.mdx`
@@ -25022,6 +25060,7 @@
 
 ## <https://www.twitch.tv/twogetherstudios>
 
+- `src/content/posts/eberron/dm-couatls.mdx`
 - `src/content/posts/eberron/dragonmark-night-hags-and-nightmares.mdx`
 
 ## <https://www.twitch.tv/videos/1610553185>
