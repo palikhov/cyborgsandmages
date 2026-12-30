@@ -31,12 +31,13 @@ def integrate(mm):
     v=np.zeros((N,12))
     np.add.at(v,dest,matrix@mm.T*1e-6)
     return v
-def forcing(label):
+def forcing(label,folder=None,deep_factor=None):
     z=[];prec=[];ev=[];tmp=[];extras=[];check=[]
+    share=None
     for m in range(12):
-        key='B' if label=='C' and m not in range(3,7) else label
+        key='B' if label in ('C','D') and m not in range(3,7) else label
         if label.startswith('LC') and m not in range(3,7):key='L'+label[2:]
-        with np.load((work if key.startswith(('E','L')) else cache/'v3')/f'{key}{m}.npz') as f:
+        with np.load((folder or (work if key.startswith(('E','L')) else cache/'v3'))/f'{key}{m}.npz') as f:
             data=f['data'];bud=f['budget']
         t,p,s,e,melt,vap=[data[i].ravel().astype(float) for i in [0,3,4,7,11,12]]
         # V3 stores grid-mean evaporation. Separate land recycling and additional ice vapor.
@@ -44,9 +45,9 @@ def forcing(label):
         ret=np.minimum(p*frac,days[m]*np.minimum(7,.45+4.7*np.exp(.055*(t-26))))
         openE=np.maximum(0,e-land*ret-vap)/np.maximum(.01,1-land)
         prec.append(lakes@p*1e-6)
-        if key.startswith('L'):
-            alpha=float(key[-2:])/100.
-            share=(np.load(cache/'water.npy',mmap_mode='r')==151).reshape(500,10,1000,10).mean((1,3)).ravel()/np.maximum(.01,1-land)
+        if key.startswith('L') or deep_factor is not None:
+            alpha=deep_factor if deep_factor is not None else float(key[-2:])/100.
+            if share is None:share=(np.load(cache/'water.npy',mmap_mode='r')==151).reshape(500,10,1000,10).mean((1,3)).ravel()/np.maximum(.01,1-land)
             raw=openE/(1-(1-alpha)*share)
             ev.append(lakes@raw*1e-6);ev[-1][151]*=alpha
         else:ev.append(lakes@openE*1e-6)
@@ -138,8 +139,9 @@ def lake(x,rate,initial):
                 else:b=mid
             initial=.5*(a+b)
     return advance(initial)[0],initial
-def route(force,pack,speed=40,scale=1,lscale=1,base=None,pulse=0,skip=()):
+def route(force,pack,speed=40,scale=1,lscale=1,base=None,pulse=0,skip=(),aquifer=None):
     river,pairs,stores=local(pack,speed,scale,base,pulse)
+    groundwater=aquifer(river,base) if aquifer is not None else None
     hold=integrate(pack[3])-months(river)
     inlake=daily(force[1]-force[2])
     lakes0={};retained=np.zeros_like(inlake);outflow=river.copy();tau={}
@@ -163,7 +165,7 @@ def route(force,pack,speed=40,scale=1,lscale=1,base=None,pulse=0,skip=()):
         hold[j]+=months(outflow[i]-delivered)
         river[j]+=delivered
     assert np.all(river>=-1e-8)
-    return dict(hold=sumup(hold),river=river,out=outflow,retain=retained,pairs=pairs,stores=stores,lakes0=lakes0,tau=tau)
+    return dict(hold=sumup(hold),river=river,out=outflow,retain=retained,pairs=pairs,stores=stores,lakes0=lakes0,tau=tau,groundwater=groundwater)
 gauges=rows('hydro-v3/gauges')
 ids={(v['id'],v['part']):int(v['node']) for v in gauges}
 mon=[];lake_rows=[];budget=[];sea=[];flood=[];dailyrows=[];bounds=[];experiments=[];tributaries=[];extra=[];node_meta=[]

@@ -8,7 +8,7 @@
 
 Из корня проекта проверь рабочее дерево, прочитай [AGENTS.md](../../AGENTS.md), [правила проекта](../../translation-rules/README.md) и все четыре документа из них. Примени [$translate-publish-article](../../.agents/skills/translate-publish-article/SKILL.md) в пакетном режиме, прочитай [рабочий процесс](../../.agents/skills/translate-publish-article/references/workflow.md), [задание Гринвуда](../greenwood-translation/TASK.md) и [рекомендации редактору](../greenwood-translation/recommendations.md). Действующие правила проекта имеют приоритет перед устаревшими примерами. Сохрани требования к полноте, терминологии, независимой проверке, литературной редактуре, оформлению, навигации и отчётности. Для PDF используй описанные ниже источники, ID, команды и журнал вместо инструкций для Patreon. Не запускай помощник прежнего пакета на новых ID.
 
-Прочитай [основной словарь](../../translation-glossary.md), [теги](../../tag-system.md), [глоссарий предыдущего пакета](../greenwood-translation/glossary.md) и [глоссарий цикла](glossary.md). В этой задаче пополняй только последний. Не смешивай ID разных пакетов. Сохраняй чужие изменения.
+Проверь [словарь JSONL](../../translation-glossary.jsonl) командой `pnpm translation:glossary validate` и прочитай [теги](../../tag-system.md), [глоссарий предыдущего пакета](../greenwood-translation/glossary.md) и [глоссарий цикла](glossary.md). В этой задаче пополняй только последний. Не смешивай ID разных пакетов. Сохраняй чужие изменения.
 
 ## Очередь и продолжение
 

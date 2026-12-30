@@ -6,7 +6,7 @@ import { cached, digest } from './translation-cache.mjs';
 const rules = JSON.parse(readFileSync(new URL('../translation-rules/terminology-decisions.json', import.meta.url), 'utf8'));
 export const decisions = rules;
 const version = digest(process.version, JSON.stringify(rules), ...[
-  'translation-terminology.mjs', 'translation-concordance.mjs', 'translation-review.mjs',
+  'translation-glossary.mjs', '../translation-glossary.schema.json', 'translation-terminology.mjs', 'translation-concordance.mjs', 'translation-review.mjs',
   'audit-translation-terms.mjs', '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs',
 ].map(file => readFileSync(new URL(file, import.meta.url))));
 const dictionaries = new WeakMap();
@@ -82,6 +82,7 @@ export function sourceTypos(lines, entries) {
     for (const entry of entries) {
       const name = entry.original;
       exact.add(keyOf(name));
+      for (const alias of entry.aliases ?? []) exact.add(keyOf(alias));
       if (!/^[A-Z][a-z]{5,29}$/.test(name) || !/^[А-ЯЁ][а-яё]{4,}$/u.test(entry.translation)) continue;
       for (const key of signatures(keyOf(name))) {
         if (!index.has(key)) index.set(key, []);

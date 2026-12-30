@@ -31,6 +31,10 @@ node .agents/skills/translate-publish-article/scripts/download-images.mjs <image
 
 Качество исходника, перевод подписей и alt-текста проверь самостоятельно. Используй `cacheDir` текущей задачи по [инструкции кеша](source-cache.md): повторный вызов получает байты из кеша. `refresh: true` явно обновляет загрузку; без `cacheDir` сохраняется режим без кеша.
 
+## Подбор терминов
+
+До первого перевода проверь весь JSONL командой `pnpm translation:glossary validate`. Для каждого снимка отдельно выполни `pnpm translation:terms select <снимок-оригинала.json>`. Для проверки готового перевода выполни `pnpm translation:terms one <путь-к-MDX> <снимок-оригинала.json> --json`. Сверь отчёт по [правилам терминологии](../../../../translation-rules/terminology.md).
+
 ## Статья, ссылки и реестры
 
 Подготовь MDX и манифест:
@@ -40,6 +44,7 @@ node .agents/skills/translate-publish-article/scripts/download-images.mjs <image
   "article": "src/content/posts/translations/article-slug.mdx",
   "canonicalUrl": "https://example.com/article",
   "originalTitle": "Exact original title",
+  "sourceSnapshot": "путь-к-снимку-из-source-cache-save.json",
   "date": "2026-09-20",
   "category": "translations",
   "verifiedAliases": [],
@@ -52,10 +57,10 @@ node .agents/skills/translate-publish-article/scripts/download-images.mjs <image
 Если оставшаяся внешняя ссылка несодержательна (например, профиль автора), добавь в `excludeExternal` объект `{"url":"https://example.com/author","reason":"Профиль автора"}`. Исключение должно соответствовать ссылке, реально оставшейся в статье, и иметь обоснование. Помощник не определяет содержательность автоматически.
 
 ```text
-node .agents/skills/translate-publish-article/scripts/publish-article.mjs validate <publication.json>
-node .agents/skills/translate-publish-article/scripts/publish-article.mjs preview <publication.json>
-node .agents/skills/translate-publish-article/scripts/publish-article.mjs apply <publication.json>
-node .agents/skills/translate-publish-article/scripts/publish-article.mjs check <publication.json>
+pnpm translation:publish validate <publication.json>
+pnpm translation:publish preview <publication.json>
+pnpm translation:publish apply <publication.json>
+pnpm translation:publish check <publication.json>
 ```
 
 Выполняй эти этапы последовательно:

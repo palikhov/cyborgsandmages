@@ -7,9 +7,9 @@ import { cached, digest } from './translation-cache.mjs';
 import { candidates, glossaryIndex, selectTerms } from './translation-terminology.mjs';
 
 test('index preserves occurrences, variants, punctuation, and ordering', () => {
-  const entries = ['dwarf', 'snowdwarf', 'X / axe; ogre', 'box', 'DC', 'AC', 'rest',
+  const entries = ['dwarf', 'snowdwarf', 'X', 'box', 'DC', 'AC', 'rest',
     'city', 'The King’s Gate', 'King', 'Kelvin', 'bridge passage', 'noise', 'unrelated', 'Ólafr', 'king', 'dwarf',
-    'Drow mage', 'axe+1', 'Gods', 'Dwarf, Dwarves'].map(original => ({ original }));
+    'Drow mage', 'axe+1', 'Gods', 'Dwarf'].map(original => ({ original, aliases: original === 'X' ? ['axe', 'ogre'] : [] }));
   const text = "Dwarves, axes and ogres. Boxes in cities. DC 14. The King's   Gate.\n" +
     "bridge `ignored` passage. Washington, DC. AC/DC. DCs? ſtill reſt, Kelvin. ÓLAFR. Drow\tmages axe+1. Gods\n" +
     "~~~\nnoise\n~~~\n[King](https://example.com/noise) " + String.fromCharCode(96) + "noise" + String.fromCharCode(96);

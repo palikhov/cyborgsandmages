@@ -52,7 +52,7 @@ def inputs(m):
     with np.load(root/'east-v2'/f'm{m}.npz') as f:
         old={k:f[k][sl].astype(float) for k in ('p','temp','w','inner','land')}
     return z,old
-def solve(m,z,old,param,sea_amp=1.50,water_factor=1.):
+def solve(m,z,old,param,sea_amp=1.50,water_factor=1.,coupling=None):
     # offshore warmth, northeastern cooling, eastern mixing, weather control, historical event
     west,chill,mix,magic,event=param[:5]
     win=.5+.5*np.cos(m*np.pi/6)
@@ -163,6 +163,10 @@ def solve(m,z,old,param,sea_amp=1.50,water_factor=1.):
     coef=np.stack([r/A for r in raw]+[k,k,loss],axis=-1)[sub].copy()
     # Columns 1 and 2 tag most recent evaporation from the Inner Sea and all open waters.
     F=np.stack([E+vapor,innerE,E,E+vapor],axis=2)[sub].copy()
+    if coupling is not None:
+        assert full
+        coupling(m,coef,F,cap,loss,pet)
+        k=coef[:,:,5]
     r=old['w'];frac=r/np.maximum(old['p'],1e-10)
     q0=np.stack([r,old['inner']*frac,np.maximum(0,old['p']-old['land'])*frac,r],axis=2)
     if not full:

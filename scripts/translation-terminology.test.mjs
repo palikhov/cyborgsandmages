@@ -10,13 +10,11 @@ import { auditCategory, auditLatest, auditSpellcasting, readSourceSnapshot } fro
 import { loadConcordance } from './translation-concordance.mjs';
 
 const glossary = [
-  '| Оригинал | Перевод | Контекст | Примечания |',
-  '| --- | --- | --- | --- |',
-  '| DC | КС | сокращение для Класса Сложности | |',
-  '| Difficulty Class | Класс Сложности | | |',
-  '| Artificer | Искусник | название класса | |',
-  '| dwarf | дварф | | Женская форма «дварфийка». |',
-  '| draft entry | | | |',
+  '{"id":"DC","original":"DC","translation":"КС","context":"сокращение для Класса Сложности"}',
+  '{"id":"Difficulty-Class","original":"Difficulty Class","translation":"Класс Сложности"}',
+  '{"id":"Artificer","original":"Artificer","translation":"Искусник","context":"название класса"}',
+  '{"id":"dwarf","original":"dwarf","translation":"дварф","notes":"Женская форма «дварфийка»."}',
+  '{"id":"draft-entry","original":"draft entry","translation":"черновик","status":"draft"}',
 ].join('\n');
 const entries = parseGlossary(glossary);
 const originalUrl = 'https://example.org/Artificer';
@@ -46,12 +44,12 @@ test('term selection retains the project translation, contextual notes and each 
   assert.ok(artificer.occurrences.every(hit => hit.excerpt.includes(hit.match)));
   assert.match(found.find(term => term.original === 'dwarf').notes, /дварфийка/);
   assert.equal(entries.some(entry => entry.original === 'draft entry'), false);
-  const edited = parseGlossary(glossary.replace('| КС |', '| Проверочный вариант |'));
+  const edited = parseGlossary(glossary.replace('КС', 'Проверочный вариант'));
   assert.equal(selectTerms('DC 15', edited)[0].translation, 'Проверочный вариант');
 });
 
 test('spellcasting terms agree in the project glossary and match common source forms', () => {
-  const terms = parseGlossary(readFileSync(new URL('../translation-glossary.md', import.meta.url), 'utf8'))
+  const terms = parseGlossary(readFileSync(new URL('../translation-glossary.jsonl', import.meta.url), 'utf8'))
     .filter(e => ['casting a spell', 'casting', 'battlefield castings'].includes(e.original));
   const source = 'Cast a spell. Casts the spell. Casting spells. Cast the spells. Battlefield castings.';
   const selected = selectTerms(source, terms);
@@ -97,10 +95,10 @@ test('effects, ordinary usage, code and links do not trigger casting corrections
 
 test('site audit checks every category and reports ambiguous spell titles separately', t => {
   const root = workspace(t);
-  writeFileSync(join(root, 'translation-glossary.md'), [glossary,
-    '| magic missile | волшебная стрела | заклинание | |',
-    '| shield | щит | заклинание D&D 3.5 | |',
-    '| curse | проклятие | заклинание | |',
+  writeFileSync(join(root, 'translation-glossary.jsonl'), [glossary,
+    '{"id":"magic-missile","original":"magic missile","translation":"волшебная стрела","context":"заклинание"}',
+    '{"id":"shield","original":"shield","translation":"щит","context":"заклинание D&D 3.5"}',
+    '{"id":"curse","original":"curse","translation":"проклятие","context":"заклинание"}',
   ].join('\n'));
   for (const [name, body] of Object.entries({
     'articles': 'Сотворить заклинание. Наложить проклятие.',
@@ -218,7 +216,7 @@ test('archive uses publication dates with stable ties, scans selected bad bodies
   const root = workspace(t);
   const posts = join(root, 'src/content/posts/translations');
   mkdirSync(posts, {recursive: true});
-  writeFileSync(join(root, 'translation-glossary.md'), glossary);
+  writeFileSync(join(root, 'translation-glossary.jsonl'), glossary);
   for (const [file, date, body] of [
     ['new-b', '2026-12-06T09:00:00+02:00', 'Проверка со СЛ 10.'],
     ['old', '2026-12-05', '{unterminated'],
@@ -232,12 +230,12 @@ test('archive uses publication dates with stable ties, scans selected bad bodies
 
 test('all glossary rows, aliases, contextual choices and inflected words participate in review', () => {
   const custom = parseGlossary([
-    '| Xanathar | Занатар | имя | |',
-    '| radiant damage | лучистый урон | вид урона | |',
-    '| cold iron / frost iron | холодное железо | | |',
-    '| party | группа | игра | |',
-    '| party | вечеринка | праздник | |',
-    '| Waystone | путевой камень | | |',
+    '{"id":"Xanathar","original":"Xanathar","translation":"Занатар","context":"имя"}',
+    '{"id":"radiant-damage","original":"radiant damage","translation":"лучистый урон","context":"вид урона"}',
+    '{"id":"cold-iron","original":"cold iron","translation":"холодное железо","aliases":["frost iron"]}',
+    '{"id":"party","original":"party","translation":"группа","context":"игра"}',
+    '{"id":"party-2","original":"party","translation":"вечеринка","context":"праздник"}',
+    '{"id":"Waystone","original":"Waystone","translation":"путевой камень"}',
   ].join('\n'));
   const sourceText = 'Xanathar’s party suffers <em>radiant</em> damage. Frost iron. Waystone.';
   const coverage = {};
@@ -253,7 +251,7 @@ test('all glossary rows, aliases, contextual choices and inflected words partici
 });
 
 test('a second, wrong bilingual pair is flagged even without a snapshot, including image alt', () => {
-  const custom = parseGlossary('| warlock | колдун | класс | |');
+  const custom = parseGlossary('{"id":"warlock","original":"warlock","translation":"колдун","context":"класс"}');
   const text = article('Колдун (*warlock*).\n\n![Чернокнижник (warlock)](/images/a.jpg)\n\n`Ложь (warlock)`');
   const hits = checkTerms(parseArticle(text), custom);
   assert.equal(hits.length, 1);
@@ -278,7 +276,7 @@ test('earlier translations supply attributed examples, including shortened posse
   const hits = checkTerms(content, [], options);
   assert.ok(hits.some(d => d.term === 'Xanathar' && d.reference === previous && d.expected.includes('Занатара')));
   assert.ok(hits.some(d => d.term === 'Lord of Blades' && d.expected.includes('Повелитель Клинков')));
-  const override = parseGlossary('| Xanathar | Ксанатар | | |');
+  const override = parseGlossary('{"id":"Xanathar","original":"Xanathar","translation":"Ксанатар"}');
   assert.ok(!checkTerms(content, override, options).some(d => d.term === 'Xanathar'));
   writeFileSync(join(root, previous), article('Другая книга.', { date: '2026-12-01' }));
   const updated = checkTerms(content, [], { ...options, corpus: loadConcordance(root) });
@@ -290,7 +288,7 @@ test('category includes all its MDX files and fails on an incomplete supplied sn
   const root = workspace(t);
   const dir = 'src/content/posts/eberron';
   mkdirSync(join(root, dir), {recursive: true});
-  writeFileSync(join(root, 'translation-glossary.md'), glossary);
+  writeFileSync(join(root, 'translation-glossary.jsonl'), glossary);
   writeFileSync(join(root, dir, 'a.mdx'), article('Один'));
   writeFileSync(join(root, dir, 'b.mdx'), article('Два'));
   const report = auditCategory(root, 'eberron', {});

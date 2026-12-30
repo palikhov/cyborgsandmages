@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readGlossaryFile } from './translation-glossary.mjs';
 import { safePath } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { readSourceSnapshot } from './audit-translation-terms.mjs';
 import { checkTerms, parseGlossary } from './translation-terminology.mjs';
@@ -6,7 +6,7 @@ import { loadConcordance } from './translation-concordance.mjs';
 
 // Old publication manifests can still be checked offline after their source cache expires.
 export function publicationTerms(root, article, manifest) {
-  const glossary = parseGlossary(readFileSync(safePath(root, 'translation-glossary.md'), 'utf8'));
+  const glossary = parseGlossary(readGlossaryFile(safePath(root, 'translation-glossary.jsonl')));
   const snapshot = manifest.sourceSnapshot
     ? readSourceSnapshot(manifest.sourceSnapshot, manifest.canonicalUrl ?? article.original?.url, manifest.verifiedAliases)
     : undefined;

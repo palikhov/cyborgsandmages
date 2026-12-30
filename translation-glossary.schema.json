@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Одна строка translation-glossary.jsonl",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "original", "translation"],
+  "definitions": {
+    "text": { "type": "string", "pattern": "^\\S(?:[^\\r\\n]*\\S)?$" },
+    "list": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/text" } }
+  },
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*$" },
+    "kind": { "enum": ["term", "title"] },
+    "archive": { "const": "wizards-forgotten-realms" },
+    "series": { "$ref": "#/definitions/text" },
+    "original": { "$ref": "#/definitions/text" },
+    "translation": { "$ref": "#/definitions/text" },
+    "aliases": { "$ref": "#/definitions/list" },
+    "variants": { "$ref": "#/definitions/list" },
+    "forbidden": { "$ref": "#/definitions/list" },
+    "context": { "$ref": "#/definitions/text" },
+    "notes": { "$ref": "#/definitions/text" },
+    "system": { "$ref": "#/definitions/text" },
+    "editions": { "$ref": "#/definitions/list" },
+    "setting": { "anyOf": [{ "$ref": "#/definitions/text" }, { "type": "null" }] },
+    "category": { "$ref": "#/definitions/text" },
+    "gender": { "enum": ["masculine", "feminine", "neuter", "common"] },
+    "number": { "enum": ["singular", "plural"] },
+    "forms": {
+      "type": "object",
+      "propertyNames": { "pattern": "^(?:plural|(?:plural_)?(?:nominative|genitive|dative|accusative|instrumental|prepositional|locative))$" },
+      "additionalProperties": { "$ref": "#/definitions/text" }
+    },
+    "status": { "enum": ["approved", "draft", "review"] },
+    "priority": { "type": "integer" },
+    "sources": { "$ref": "#/definitions/list" }
+  },
+  "if": { "required": ["kind"], "properties": { "kind": { "const": "title" } } },
+  "then": {
+    "required": ["series", "archive"],
+    "properties": { "id": { "type": "string", "pattern": "^[A-Z]{2}-[0-9]{3}$" } }
+  },
+  "else": { "not": { "required": ["series"] } }
+}

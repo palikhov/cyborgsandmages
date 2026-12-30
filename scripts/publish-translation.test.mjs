@@ -17,7 +17,7 @@ function fixture(t, difficulty = 'КС') {
     if (dirname(resolve(root)) !== resolve(tmpdir()) || !basename(root).startsWith('translation-publication-')) throw new Error('Unexpected temporary directory');
     rmSync(root, { recursive: true, force: true });
   });
-  for (const name of ['src/content/config.ts', 'tag-system.md', 'translation-glossary.md']) {
+  for (const name of ['src/content/config.ts', 'tag-system.md', 'translation-glossary.jsonl']) {
     mkdirSync(dirname(join(root, name)), { recursive: true });
     copyFileSync(join(repositoryRoot, name), join(root, name));
   }

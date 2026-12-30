@@ -124,7 +124,7 @@ export async function pipeline(args, spawn = launch) {
     }
     const report = out + '/report.md';
     const parsed = parseArticle(read(article));
-    const files = new Set([article, 'translated-articles.md', 'external-links.md', 'translation-glossary.md', 'tag-system.md']);
+    const files = new Set([article, 'translated-articles.md', 'external-links.md', 'translation-glossary.jsonl', 'translation-glossary.md', 'tag-system.md']);
     for (const { url } of [...parsed.images, ...parsed.links]) {
       if (/^\/(images|files\/downloads)\//.test(url)) files.add('public' + decodeURIComponent(url.split(/[?#]/)[0]));
     }

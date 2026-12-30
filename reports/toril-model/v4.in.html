@@ -1,0 +1,151 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Торил V4 • Атлас 1372 ЛД</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#142f3e;font:15px/1.47 "Segoe UI",sans-serif}main{max-width:1660px;padding:2.2vw;margin:auto}
+h1,h2,p{margin:0 0 .65em}h1,h2{font:normal clamp(30px,3.7vw,57px)/1.13 Georgia,serif;margin:6px 0 10px}h2{font-size:25px}a{color:#0a686b}
+header,nav,.row,.key,.flex{display:flex;flex-wrap:wrap;align-items:center;gap:7px}header,.row{justify-content:space-between}nav{margin:14px 0}.over{color:#166862;font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:bold}
+button,select{border:1px solid #bbccc9;background:#fffefa;border-radius:6px;font:inherit;color:inherit;padding:7px 10px;cursor:pointer;max-width:100%}
+button:hover,button.on{background:#104e5d;color:white}button.on{box-shadow:inset 0 -3px #f0bc68}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,30%);gap:16px}article,aside,section{background:#fffefa;border:1px solid #d9ddd7;border-radius:11px;overflow:hidden}aside,section{padding:16px}.row,.key{padding:10px 13px}.key{font-size:13px;gap:6px 13px}.key i{display:inline-block;width:16px;height:11px;vertical-align:middle;margin-right:5px;border-radius:2px}canvas{display:block;width:100%;aspect-ratio:1.85;cursor:crosshair;background:#17394d}#read{background:#102e41;color:#edf6fa;min-height:37px;padding:8px 12px;font-size:14px}#site{font-weight:600;width:100%;margin:5px 0}#layer{font-weight:600}small,.sub,footer{font-size:13px;color:#496371}.cap{margin:10px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}#metric{font:normal 33px Georgia;color:#135763}.explain{background:#eef4ef;margin-top:10px;padding:10px;border-left:3px solid #207f79;font-size:14px}
+table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:14px;margin:9px 0}td,th{text-align:right;padding:5px;border-bottom:1px solid #dde1d9}td:first-child,th:first-child{text-align:left}tr.on,td.on{background:#def0ea}label,input{accent-color:#116869}svg{display:block;width:100%}.linkrow{margin:18px 0}.linkrow a{margin-right:12px}section{margin-top:14px}#seatable{overflow:auto}#reset{font-size:13px;padding:4px 7px}
+@media(max-width:960px){.layout{grid-template-columns:100%}main{padding:12px}.pair{grid-template-columns:100%}aside svg{max-width:440px}button,select{font-size:14px;padding:6px}.row{padding:8px}} 
+</style><main>
+<header><div><div class="over">Атлас Торила　 /　Климат и гидрология V4</div><h1>Море Упавших Звёзд</h1></div><div class="flex" id="versions"></div></header>
+<div id="mode"></div><nav id="nav"></nav>
+<div class="layout"><div><article>
+<div class="row"><select id="layer" aria-label="Показатель"><option>Речные водосборы</option><option>Таяние снега</option><option>Запас снега</option><option>Формирование стока</option><option>Расход к норме B</option><option>Осадки</option><option>Осадки из влаги Внутреннего моря</option><option>Изменение осадков B · V4 − V3</option><option>Дальний перенос B · отдача и приём</option></select>
+<div class="flex"><button id="prev" aria-label="Предыдущий месяц">‹</button><select id="month" aria-label="Месяц"></select><button id="next" aria-label="Следующий месяц">›</button></div>
+<label><input type="checkbox" id="labels" checked> Подписи</label></div>
+<canvas id="map" width="1400" height="756" aria-label="Речная сеть и водосборы"></canvas>
+<div id="read">Подготовка карты…</div><div id="key" class="key"></div>
+</article><p class="sub cap">На цветных полях показаны месячные суммы. Выберите водосбор на карте или найдите реку по названию и номеру участка. Щелчок по суше выбирает ближайший расчётный створ ниже по течению. У небольших рек границы лучше проверять по исходной сетке D8.</p>
+<div class="linkrow"><a href="README.md">Методика и источники</a> <a href="monthly.csv">Сток по месяцам</a> <a href="levels.csv">Озёра</a> <a href="terminal.csv">Подземный обмен</a> <a href="flood.csv">Проверка паводков</a> <a href="regions.csv">Осадки по регионам</a></div></div>
+<aside><div class="over">Створ или водоприёмник</div><select id="site" aria-label="Створ"></select><div id="loc" class="sub"></div><div class="pair"><div><div id="metric"></div><small id="measure"></small></div><div id="diff"></div></div><div id="title"></div><div id="chart"></div><div id="tab"></div><div class="explain" id="tip"></div></aside></div>
+<div class="pair"><section><h2>Баланс моря за год</h2><div id="seatable"></div>
+<label for="drain">Проверка заданного оттока в Подземье, км³/год</label>
+<div style="display:flex;align-items:center;gap:16px"><input id="drain" type="range" style="width:70%" min="0" max="160" step="1" value="60"><b id="dnum"></b></div><p id="what"></p>
+<small>Ползунок меняет только расходную часть годового баланса. В таблице и на карте действует модель с переменным оттоком. В обычном году он оценён из условия устойчивого уровня.</small></section>
+<section><h2>Паводки 1372 ЛД</h2><p>Расчётные суточные максимумы за выбранный месяц, м³/с. Выберите строку, чтобы открыть гидрограф.</p><div id="events"></div><small>В опытах S7 и S3 меняется распределение воды по дням. Граница выхода из русла неизвестна. Даты пиков зависят от сценария.</small></section></div>
+<footer>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</footer></main>
+<script>
+const data=__DATA__;
+const $=s=>document.getElementById(s),map=$('map'),ctx=map.getContext('2d'),site=$('site'),month=$('month'),layer=$('layer');
+const months='Хаммер Алтуриак Чес Тарсак Миртул Киторн Флеймрул Элеасис Элейнт Марпенот Уктар Найтал'.split(' '),days=[31,30,30,31,30,30,32,30,31,30,31,30];
+const stages=['A','B','C','S7','S3'],labels=['A · Фон','B · Норма','C · 1372 ЛД','S7 · Неделя','S3 · Три дня'],modes=['Климатический фон с ландшафтом эпохи.','Обычный год с устойчивыми магическими воздействиями.','События 1372 ЛД. Вода каждого месяца поступает равномерно до задержки в бассейнах.','Проверка ливней. На западе в Тарсаке и в верховьях Кормира в Миртуле 60% дождевого стока сосредоточено в семи днях.','Крайний сценарий. В тех же районах 85% дождевого стока сосредоточено в трёх днях. Месячный объём до задержки сохранён.'];
+const views=[['Торил',0,0,360,39,4,0],['Фаэрун',-55,36,76,39,4,0],['Внутреннее море',-49.5,34.5,41,39,4,6],['Кормир',-59.35,38,11,484,4,4],['Даггерфорд',-69,48,31,389,3,4],['Лунное море',-50.8,42.5,15,99,3,1],['Тэй и Ашане',-36,39,28,12,4,1],['Высокий Лёд',-58.8,48,22,389,5,2],['Юг',-48,22,33,140,6,3]];
+const pts=new Map(data.places.map(a=>[a[0],a])),focus={151:'Бездонье',39:'Внутреннее море',65:'Виверновая Вода',99:'Лунное море',12:'Ашане',21:'Озеро Умбер',35:'Тайламбар',140:'Наг',149:'Мет',481:'Старуотер',484:'Вивернфлоу',389:'Даггерфорд',425:'Лис',463:'Иммерфлов',449:'Ашаба',513:'Река Умбер',808:'Талар',23:'Разломное озеро',106:'Лхеспен'};
+const fmt=(v,d=0)=>Number(Math.abs(v)<.5*10**(-d)?0:v).toLocaleString('ru',{maximumFractionDigits:d,minimumFractionDigits:d}),add=a=>a.reduce((u,v)=>u+v,0),mm=()=>month.selectedIndex,fld=()=>layer.selectedIndex;
+const code=(k=id,s=stage)=>s+'-'+k,flow=(k=id,s=stage)=>data.m[code(k,s)],water=(k=id,s=stage)=>data.l[code(k,s)],actual=()=>stage[0]==='S'?'C':stage;
+let stage='C',id=39,vi=2,nodes,fields={},bounds,hits=[],loaded=false,up=new Set();
+const rate=k=>flow(k)[mm()][0],rel=k=>(rate(k)+.001)/(flow(k,'B')[mm()][0]+.001);
+const bins=[0,5,15,35,70,120,200],shades=['#b68356','#dec18b','#c9d19f','#7bbb98','#41979c','#316c95','#514b93'],ratioColors=['#b74a31','#e69142','#d6e7dd','#62c9e6','#3274fc'];
+function ratioInk(v){return ratioColors[v<.6?0:v<.9?1:v<=1.1?2:v<1.5?3:4]}
+const rgb=s=>s.match(/\w\w/g).map(x=>parseInt(x,16)),spot=(col,x)=>'<span><i style="background:'+col+'"></i>'+x+'</span>';
+function area(k){
+ while(k>0){if(k===id)return true;k=data.down[k]}return false
+}
+function keyAt(x,y){return (Math.min(2499,Math.max(0,Math.floor((90-y)/.072)))*5000+Math.min(4999,Math.max(0,Math.floor((180+x)/.072))))}
+function source(i){return Math.floor(i/25000)*1000+Math.floor(i%5000/5)}
+const whatfield=f=>(f>=7?'B':actual())+['','melt','swe','runoff','','P','origin','delta','exchange'][f];
+function valueAt(a,f,i){return (a[i]-(f>=7?32000:0))/(f>=5?2:10)}
+function draw(){
+ const [,lon,lat,span]=views[vi],w=map.clientWidth,h=map.clientHeight,hgt=vi===0?180:span*h/w*Math.cos(lat*Math.PI/180),l=lon-span/2,t=lat+hgt/2;
+ const xx=x=>(x-l)*w/span,yy=y=>(t-y)*h/hgt;
+ const z=Math.min(2,devicePixelRatio);map.width=w*z;map.height=h*z;ctx.scale(z,z);bounds=[l,t,span/w,hgt/h];
+ let f=fld(),b=f===2?[0,10,30,70,150,300,600]:bins,a=fields[whatfield(f)];if(f>=7)b=[-Infinity,-30,-10,-1,1,10,30];
+ let width=Math.min(1550,Math.round(w*1.6)),height=Math.round(width*h/w);
+ const tmp=document.createElement('canvas');tmp.width=width;tmp.height=height;
+ const c=tmp.getContext('2d'),im=c.createImageData(width,height),tones=f>=7?['#863d30','#cc7351','#e9ba83','#e1e0d2','#86c9c2','#398da1','#294f80']:shades,inks=tones.map(rgb),offset=mm()*500000;
+ const palette=Array.from({length:1120},(_,k)=>rgb(k===id?'#127c99':up.has(k)?'#178697':'#143e56'));
+ for(let row=0;row<height;row++)for(let col=0;col<width;col++){
+ let i=keyAt(l+(col+.5)*span/width,t-(row+.5)*hgt/height),raw=nodes[i],k=raw%2048,ink;
+ if(raw>=2048&&f<5)ink=palette[k];else if(a){let v=valueAt(a,f,offset+source(i)),n=0;while(n<6&&v>=b[n+1])n++;ink=inks[n]}
+ else ink=up.has(k)?(f===4?[99,119,109]:[215,185,115]):((k*23)%7<3?[70,101,90]:[78,110,96]);
+ const p=(row*width+col)*4;im.data[p]=ink[0];im.data[p+1]=ink[1];im.data[p+2]=ink[2];im.data[p+3]=255
+ }
+ c.putImageData(im,0,0);ctx.imageSmoothingEnabled=false;ctx.drawImage(tmp,0,0,w,h);
+ if(f>=5){
+    ctx.fillStyle='#163444a8';
+    for(let j=0;j<h;j+=1.4)for(let i=0;i<w;i+=1.4){
+        let u=keyAt(l+i*span/w,t-j*hgt/h),k=nodes[u]>=2048;
+        if(k!==(nodes[u+1]>=2048)||k!==(nodes[u+5000]>=2048))ctx.fillRect(i,j,1.25,1.25)
+    }
+ }
+ for(let [k,[min,max,bot,top],line] of data.rivers){
+ if(min>l+span||max<l||bot>t||top<t-hgt)continue;
+ let q=rate(k),sz=.65+Math.min(4,Math.log10(1+q)*.64);
+ if(!vi&&q<1000||f>=5&&k!==id&&q<900)continue;
+ ctx.beginPath();line.forEach(([x,y],i)=>ctx[i?'lineTo':'moveTo'](xx(x),yy(y)));
+ if(k===id||f===4){ctx.strokeStyle='#163444';ctx.lineWidth=sz+1.35;ctx.stroke()}
+ if(f>=5){ctx.strokeStyle='#15385280';ctx.lineWidth=.9;ctx.stroke();continue}ctx.strokeStyle=f===4?ratioInk(rel(k)):k===id?'#ffefad':up.has(k)?'#0b698c':'#a0deea';ctx.lineWidth=sz;ctx.stroke()
+ }
+ hits=[];const taken=[];
+ for(let k of [id,...Object.keys(focus).map(Number).filter(j=>j!==id)]){
+ let p=pts.get(k);if(!p||k!==id&&(!$('labels').checked||!vi))continue;
+ let x=xx(p[2]),y=yy(p[3]);if(x<0||x>w||y<0||y>h)continue;
+ let name=focus[k]||p[1].split(' ·')[0];ctx.font=(k===id?'bold 13':'12')+'px Segoe UI, sans-serif';
+ let len=ctx.measureText(name).width+10,X=x+len+10>w?x-len-8:x+8,Y=Math.max(0,Math.min(h-20,y-10));
+ if(taken.some(([a,b,n])=>X<a+n&&X+len>a&&Y<b+21&&Y+21>b))continue;
+ taken.push([X,Y,len]);hits.push([k,X,Y,len,x,y]);ctx.fillStyle='#102e41ee';ctx.fillRect(X,Y,len,20);ctx.fillStyle=k===id?'#ffdf89':'white';ctx.fillText(name,X+5,Y+14);
+ ctx.beginPath();ctx.arc(x,y,k===id?5:3,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#133447';ctx.lineWidth=1;ctx.stroke()
+ }
+ $('key').innerHTML=f===4?'<b>Расход / B</b>'+ratioColors.map((co,i)=>spot(co,['< 60%','60–90%','90–110%','110–150%','> 150%'][i])).join(''):a?'<b>мм воды</b>'+tones.map((co,i)=>spot(co,i===0&&f>=7?'ниже −30':'от '+b[i])).join(''):spot('#d7b973','Суша водосбора')+spot('#127c99','Выбранный водоём')+spot('#178697','Озёра выше по течению')+'<span>Толщина линий растёт с расходом</span>';
+ $('read').textContent=months[mm()]+'　·　'+pts.get(id)[1]+'　·　'+fmt(rate(id))+' м³/с'
+}
+function panel(){
+ const p=pts.get(id),j=mm(),lake=!!water(),unit=lake?'км³':'м³/с',a=flow()[j],b=flow(id,'B')[j];
+ $('loc').textContent=(p[5]&&p[5]!=='unnamed'?p[5]+'　·　':'')+'Суша '+fmt(p[4])+' км²'+(lake?'　·　Вода '+fmt(p[6])+' км²':'');
+ $('metric').textContent=fmt(a[0],a[0]<100?1:0);$('measure').textContent=(id<256?'Приток':'Расход')+' в м³/с, '+months[j];
+ let x=rel(id);$('diff').innerHTML='<b>'+(!b[0]?'—':(x>=1?'+':'')+fmt((x-1)*100,1)+'%')+'</b><br><small>к месяцу нормы B</small>';
+ let daily=!!data.daily[code()],read=s=>lake?water(id,s).map(r=>r[5]*100):daily?data.daily[code(id,s)]:flow(id,s).map(r=>r[0]);
+ let y=read(stage),r=read('B'),min=Math.min(...y,...r,0),max=Math.max(...y,...r,.001);
+ let X=i=>37+261*i/(r.length-1),Y=v=>130-110*(v-min)/(max-min);
+ let x0=daily?X(add(days.slice(0,j))):X(j)-7,x1=daily?X(add(days.slice(0,j+1))-1):X(j)+7;
+ let svg='<svg viewBox="0 0 310 165" font-size="10" fill="#536672"><rect x="'+x0+'" y="7" width="'+(x1-x0)+'" height="129" fill="#e9ece1"/>';
+ for(let n of new Set([max,min,0]))svg+='<path stroke="#cedad4" d="M35 '+Y(n)+'H300"/><text text-anchor="end" x="33" y="'+(Y(n)+3)+'">'+fmt(n,Math.abs(n)<10?1:0)+'</text>';
+ for(let i=0;i<12;i++)svg+='<text text-anchor="middle" x="'+X(daily?add(days.slice(0,i))+14:i)+'" y="148">'+(i+1)+'</text>';
+ for(let [v,c] of [[r,'#a87332'],[y,'#087680']])svg+='<polyline stroke="'+c+'" stroke-width="2" fill="none" points="'+v.map((n,i)=>X(i)+','+Y(n)).join(' ')+'"/>';
+ $('title').innerHTML='<b>'+(lake?'Относительный уровень, см':(daily?'Суточный':'Среднемесячный')+' расход, м³/с')+'</b>';
+ $('chart').innerHTML=svg+'</svg><span style="color:#a87332">━ B</span>　<span style="color:#087680">━ '+stage+'</span>　<small>Месяцы Харптоса</small>';
+ if(stage==='B'){$('chart').innerHTML=svg+'</svg><span style="color:#087680">━ Норма B</span>　<small>Месяцы Харптоса</small>';$('diff').innerHTML='<small>Обычный год</small>'}
+ let line=(n,fn,d=2)=>'<tr><td>'+n+'</td>'+(stage==='B'?['B']:['B',stage]).map(s=>'<td>'+fmt(fn(s),d)+'</td>').join('')+'</tr>';
+ $('tab').innerHTML='<table><tr><th>'+months[j]+'</th>'+(stage==='B'?'':'<th>B</th>')+'<th>'+stage+'</th></tr>'+line('Приток, км³',s=>flow(id,s)[j][4])+(data.ledger[code()]?line('Из них родники, км³',s=>data.ledger[code(id,s)][j+1][1]):'')+(lake?[['Осадки, км³',0],['Испарение, км³',1],[data.ledger[code()]?'В Подземье, км³':'Отток по связи, км³',2],['Баланс, км³',3],['С начала года¹, см',4]].map(([n,i])=>line(n,s=>water(id,s)[j][i]*(i===4?100:1))).join(''):line('Пик, м³/с',s=>flow(id,s)[j][1],0))+line('Таяние, км³',s=>flow(id,s)[j][2])+line('Снег в запасе, км³',s=>flow(id,s)[j][3])+'</table>';
+ $('tip').textContent=data.ledger[code()]?'¹ Изменение уровня от начала года. Расход в Подземье зависит от модельного запаса. Для Ашане учтён и Мулсантир.':lake?'¹ Изменение запаса при фиксированной площади. На графике вычтен равномерный остаток обычного года. Для A взят его собственный остаток.':'Пики чувствительны к распределению дождей по дням. Для выхода воды из берегов нужны отметки поймы.';
+ const special=[481,484,389,463,425];
+ $('events').innerHTML='<table><tr><th>Река</th><th>B</th><th>C</th><th>S7</th><th>S3</th></tr>'+special.map(k=>'<tr><td><button data-k="'+k+'">'+focus[k]+'</button></td>'+stages.slice(1).map(s=>'<td>'+fmt(flow(k,s)[j][1])+'</td>').join('')+'</tr>').join('')+'</table>';
+ $('events').querySelectorAll('button').forEach(btn=>btn.onclick=()=>{id=+btn.dataset.k;vi=id===389?4:id===425?5:3;render()})
+}
+function render(){
+ if(!loaded)return;site.value=String(id);up=new Set([...pts.keys()].filter(area));$('mode').textContent=modes[stages.indexOf(stage)]+(fld()>=7?' Карта показывает норму B для любого сценария.':'')+(fld()===8?' Красный означает потерю пара, синий — поступление до образования осадков.':fld()===6?' Отмечена вода, которая последний раз испарилась с моря.':'');
+ for(let [name,num] of [['versions',stages.indexOf(stage)],['nav',vi]])[...$(name).children].forEach((b,i)=>b.classList.toggle('on',i===num));
+ draw();panel()
+}
+function point(e){
+ const rect=map.getBoundingClientRect(),a=e.clientX-rect.left,b=e.clientY-rect.top,[l,t,w,h]=bounds,x=l+w*a,y=t-h*b;
+ const hit=hits.find(([k,X,Y,n,m,r])=>(a>=X&&a<X+n&&b>=Y&&b<Y+20)||Math.hypot(m-a,r-b)<6);
+ const idx=keyAt(x,y),k=hit?hit[0]:nodes[idx]%2048;
+ if(!pts.has(k))return;
+ if(e.type==='click'){id=k;render()}
+ let v=fields[whatfield(fld())];
+ $('read').textContent=fmt(y,2)+'° φ　'+fmt(x,2)+'° λ　·　'+pts.get(k)[1]+'　·　'+fmt(rate(k))+' м³/с'+(v&&(fld()>=5||nodes[idx]<2048)?'　·　'+fmt(valueAt(v,fld(),source(idx)+mm()*500000),1)+' мм':'')
+}
+async function unpack(s){let b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new Uint16Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())}
+async function init(){
+ nodes=await unpack(data.nodes);data.nodes=null;
+ for(let [k,v] of Object.entries(data.fields))fields[k]=await unpack(v);
+ data.fields=null;
+ for(let [name,list,fn] of [['versions',labels,i=>stage=stages[i]],['nav',views.map(v=>v[0]),i=>{vi=i;id=views[i][4];month.selectedIndex=views[i][5];layer.selectedIndex=views[i][6]}]]){
+ list.forEach((title,i)=>{let b=document.createElement('button');b.textContent=title;b.onclick=()=>{fn(i);render()};$(name).append(b)})}
+ for(let m of months)month.add(new Option(m));month.selectedIndex=4;layer.selectedIndex=6;
+ for(let [k,title] of data.places.sort((a,b)=>a[1].localeCompare(b[1],'ru')))site.add(new Option(title,String(k)));
+ site.onchange=()=>{id=Number(site.value);const [,,x,y]=pts.get(id),[a,b,s,t]=bounds;if(x<a||y>b||x>a+s*map.clientWidth||y<b-t*map.clientHeight)vi=x> -89&&x< -20&&y>21&&y<51?1:0;render()};
+ month.onchange=layer.onchange=$('labels').onchange=render;
+ for(let [k,n] of [['prev',11],['next',1]])$(k).onclick=()=>{month.selectedIndex=(mm()+n)%12;render()};
+ const ann=s=>data.ledger[s+'-39'][0];
+ $('seatable').innerHTML='<table><tr><th>км³</th><th>A</th><th>B</th><th>C</th></tr>'+['Реки','Береговые родники','Осадки','Испарение','В Подземье','Изменение запаса'].map((k,i)=>'<tr class="'+(i==5?'on':'')+'"><td>'+k+'</td>'+['A','B','C'].map(s=>'<td>'+fmt(ann(s)[i],1)+'</td>').join('')+'</tr>').join('')+'</table>';
+ $('drain').oninput=()=>{let x=+$('drain').value;$('dnum').textContent=fmt(x);$('what').textContent='Изменение запаса при этом оттоке  •  '+['B','C'].map(s=>s+' '+fmt(ann(s)[5]+ann(s)[4]-x,1)+' км³').join('  /  ')};
+ $('drain').oninput();
+ loaded=true;map.onclick=map.onpointermove=point;window.addEventListener('resize',render);render()
+}
+init().catch(e=>{$('read').textContent='Не удалось открыть слои. '+e.message;console.error(e)})
+</script></html>

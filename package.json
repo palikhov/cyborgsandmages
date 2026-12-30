@@ -14,6 +14,7 @@
 		"preview": "astro preview",
 		"astro": "astro",
 		"translation:publish": "node scripts/publish-translation.mjs",
+		"translation:glossary": "node scripts/glossary.mjs",
 		"translation:terms": "node scripts/audit-translation-terms.mjs",
 		"format": "prettier --plugin-search-dir . --write ."
 	},
@@ -34,6 +35,7 @@
 		"@iconify-json/tabler": "^1.2.13",
 		"@tailwindcss/typography": "^0.5.15",
 		"ai": "^4.0.25",
+		"ajv": "8.17.1",
 		"astro": "^5.1.2",
 		"pagefind": "1.5.2",
 		"prettier": "~3.4.2",

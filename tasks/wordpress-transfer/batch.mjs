@@ -137,7 +137,7 @@ else if (cmd === 'gate') {
   const temp = stage + '-initial-' + process.pid;
   if (!existsSync(stage)) {
     mkdirSync(temp, {recursive:true});
-    for (const f of ['src/content/posts','src/content/config.ts','tag-system.md','translation-glossary.md','translated-articles.md','external-links.md'])
+    for (const f of ['src/content/posts','src/content/config.ts','tag-system.md','translation-glossary.jsonl','translated-articles.md','external-links.md'])
       cpSync(f, temp + '/' + f, {recursive:true,force:false,errorOnExist:true});
     renameSync(temp,stage);
   }

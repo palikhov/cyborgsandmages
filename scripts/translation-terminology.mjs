@@ -1,20 +1,10 @@
+import { spellings, translations } from './translation-glossary.mjs';
+export { parseGlossary } from './translation-glossary.mjs';
 import { keyOf, pairsIn, previousTerms } from './translation-concordance.mjs';
 import { decisions, relevantHistory, reviewCache, sourceTypos } from './translation-review.mjs';
 const escape = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const whole = (pattern, flags = 'giu') =>
   new RegExp(`(?<![\\p{L}\\p{N}_])(?:${pattern})(?![\\p{L}_])`, flags);
-
-export function parseGlossary(markdown) {
-  const entries = [];
-  for (const line of markdown.split(/\r?\n/)) {
-    if (!line.trim().startsWith('|')) continue;
-    const [original, translation, context = '', notes = ''] = line.trim()
-      .split(/(?<!\\)\|/).slice(1, -1).map(cell => cell.trim().replace(/\\\|/g, '|'));
-    if (!original || !translation || original === 'Оригинал' || /^[:-]+$/.test(original)) continue;
-    entries.push({ original, translation, context, notes });
-  }
-  return entries;
-}
 
 function englishSpellings(term) {
   if (/^casting a spell$/i.test(term)) {
@@ -39,9 +29,9 @@ function englishPattern(term) {
 export function glossaryIndex(entries) {
   const buckets = Object.create(null);
   const fallback = [];
-  entries.forEach(({ original }, i) => {
+  entries.forEach((entry, i) => {
     const keys = new Set();
-    for (const name of original.split(/\s*[,;/]\s*/).filter(Boolean)) {
+    for (const name of spellings(entry)) {
       for (const variant of englishSpellings(name)) {
         const key = variant.match(/[a-zA-Z]{3}/)?.[0].toLowerCase();
         if (!key) { fallback.push(i); return; }
@@ -66,8 +56,8 @@ export function candidates(text, entries, index) {
   // Verify literal presence before compiling thousands of boundary regexes.
   // Leave non-ASCII spellings to the exact matcher (Unicode case folding).
   const plain = words.replace(/’/g, "'").replace(/\s+/g, ' ');
-  return entries.filter(({ original }, i) => hits.has(i) &&
-    original.split(/\s*[,;/]\s*/).some(name => englishSpellings(name).some(variant => {
+  return entries.filter((entry, i) => hits.has(i) &&
+    spellings(entry).some(name => englishSpellings(name).some(variant => {
       const literal = variant.replace(/’/g, "'").replace(/\s+/g, ' ');
       return /[^\x00-\x7F]/.test(literal) || plain.includes(literal.toLowerCase());
     })));
@@ -119,7 +109,7 @@ export function selectTerms(sourceText, entries) {
   const selected = [];
   for (const entry of entries) {
     const occurrences = [];
-    for (const name of entry.original.split(/\s*[,;/]\s*/).filter(Boolean)) {
+    for (const name of spellings(entry)) {
       if (/^[a-zA-Z]+$/.test(name) && !/^dc$/i.test(name) &&
           !/^[A-Z]{2,}$/.test(name)) {
         const hits = englishSpellings(name).flatMap(word => standalone.get(word.toLowerCase()) ?? []);
@@ -158,9 +148,20 @@ export function selectTerms(sourceText, entries) {
         }
       }
     }
-    if (occurrences.length) selected.push({ ...entry, occurrences });
+    if (occurrences.length) {
+      // A short alias inside a longer spelling of this same entry is one mention.
+      // Independent dictionary entries may still overlap.
+      occurrences.sort((a,b) => a.line - b.line || a.column - b.column || b.match.length - a.match.length);
+      const unique = [];
+      for (const hit of occurrences) {
+        const prior = unique.at(-1);
+        if (prior?.line === hit.line && hit.column + hit.match.length <= prior.column + prior.match.length) continue;
+        unique.push(hit);
+      }
+      selected.push({ ...entry, occurrences: unique });
+    }
   }
-  return selected;
+  return selected.sort((a,b) => (b.priority ?? 0) - (a.priority ?? 0));
 }
 
 // Inspect rendered text. Adjacent inline nodes can make up one phrase,
@@ -239,8 +240,8 @@ function knownSpellName(name, entries) {
   if (!spellIndexes.has(entries)) {
     const index = new Map();
     for (const entry of entries) {
-      if (!/^(?:заклинание|заговор)(?:\s|$)/iu.test(entry.context)) continue;
-      for (const parts of variants(entry.translation)) addGroup(index, parts[0], parts);
+      if (entry.category !== 'spell' && !/^(?:заклинание|заговор)(?:\s|$)/iu.test(entry.context)) continue;
+      for (const parts of translations(entry).map(stems).filter(parts => parts.length)) addGroup(index, parts[0], parts);
     }
     spellIndexes.set(entries, index);
   }
@@ -415,10 +416,6 @@ function stems(text) {
   });
 }
 
-function variants(text) {
-  return text.split(/\s*[,;/]\s*/).map(stems).filter(parts => parts.length);
-}
-
 function contains(tokens, forms) {
   return forms.some(parts => parts.every(part => tokens.has(part)));
 }
@@ -436,6 +433,83 @@ function phraseIndex(blocks) {
     const window = tokens.slice(Math.max(0, index - parts.length - 1), index + parts.length + 2);
     return parts.every(part => window.includes(part));
   }));
+}
+
+// Count real source positions only. English labels appended from MDX for pair
+// checks aren't occurrences. A position with several senses counts just once.
+function occurrenceCoverage(selected, sourceLength, blocks, diagnostics) {
+  const positions = new Map();
+  for (const row of selected) {
+    for (const { line, column, match } of row.occurrences) {
+      if (line > sourceLength) continue;
+      const key = [line, column, match.length].join(':');
+      if (!positions.has(key)) positions.set(key, { line, column, match, rows: [] });
+      positions.get(key).rows.push(row);
+    }
+  }
+  const grouped = new Map();
+  for (const hit of positions.values()) addGroup(grouped, hit.rows.map(row => row.id).join(','), hit);
+  const result = { total: positions.size, candidates: 0, unmatched: 0, review: 0, forbidden: 0, groups: [] };
+  if (!positions.size) return result;
+
+  // Index the visible target once. Repeated uses of one term, including its
+  // aliases and inflections, must not all be credited to one Russian word.
+  const target = new Map();
+  for (const block of blocks) {
+    const text = block.value.replace(/\(\s*[A-Za-z][A-Za-z'’ ,.-]*\)/gu, part => ' '.repeat(part.length));
+    const tokens = stems(text);
+    let index = 0;
+    for (const match of text.matchAll(/[\p{L}\d]+/gu)) {
+      addGroup(target, tokens[index], { block, tokens, index, offset: match.index });
+      index++;
+    }
+  }
+  const used = new Map(), checkedForbidden = new Set();
+  for (const hits of grouped.values()) {
+    const { rows, match } = hits[0];
+    const ids = rows.map(row => row.id);
+    const review = rows.length > 1 || rows.some(row => row.status === 'review');
+    const spots = new Set(), lines = [];
+    for (const row of rows) {
+      for (const value of translations(row)) {
+        const parts = stems(value);
+        for (const spot of target.get(parts[0]) ?? []) {
+          if (parts.every((part, i) => spot.tokens[spot.index + i] === part)) spots.add(spot);
+        }
+      }
+      if (checkedForbidden.has(row.id)) continue;
+      checkedForbidden.add(row.id);
+      for (const bad of row.forbidden ?? []) {
+        const pattern = whole(escape(bad).replace(/\s+/g, '\\s+'));
+        for (const block of blocks) for (const found of block.value.matchAll(pattern)) {
+          diagnostics.push({ kind: 'forbidden', severity: 'warning', term: match, id: row.id,
+            line: block.line + block.value.slice(0, found.index).split('\n').length - 1,
+            actual: found[0], expected: [row.translation], context: row.context,
+            excerpt: excerptAt(block.value, found.index, found[0].length),
+            message: 'Сверьте нежелательный вариант «' + found[0] + '» для ' + row.original +
+              ' с записью ' + row.id + ' («' + row.translation + '»).' });
+          result.forbidden++;
+        }
+      }
+    }
+    for (const spot of spots) {
+      if (lines.length === hits.length) break;
+      const taken = used.get(spot) ?? new Set();
+      if (ids.some(id => taken.has(id))) continue;
+      for (const id of ids) taken.add(id);
+      used.set(spot, taken);
+      lines.push(spot.block.line + spot.block.value.slice(0, spot.offset).split('\n').length - 1);
+    }
+    result.candidates += lines.length;
+    result.unmatched += hits.length - lines.length;
+    if (review || hits.length > lines.length) {
+      result.review += hits.length;
+      result.groups.push({ ids, term: match, ambiguous: review,
+        source: hits.map(({ line, column }) => [line, column]), articleLines: lines,
+        shortfall: hits.length - lines.length });
+    }
+  }
+  return result;
 }
 
 export function historyMatches(text, corpus, path, date) {
@@ -474,7 +548,7 @@ export function checkTerms(article, entries, options = {}) {
       names.push({ block, index: match.index, translation: match[0], stem: stems(match[0])[0] });
     }
   }
-  const source = [originalTitle, sourceText].filter(Boolean).join('\n');
+  const source = [originalTitle, sourceText].filter(Boolean).join('\n\n');
   const sourceLength = source ? source.split('\n').length : 0;
   const text = [source, ...[...pairs.values()].map(list => list[0].original)].join('\n');
   const lines = sourceLines(source);
@@ -530,8 +604,8 @@ function compareTerms({ blocks, pairs, names, selected, history, sourceLength, e
     const hit = dictionary[0]?.occurrences.find(hit => keyOf(hit.match) === key) ?? firstHit.get(key);
     const term = hit.match;
     const sourceHit = hit.line <= sourceLength ? hit : undefined;
-    const expected = [...new Set(values.map(entry => entry.translation))];
-    const forms = expected.flatMap(variants);
+    const expected = [...new Set(values.flatMap(entry => [entry.translation, ...(entry.variants ?? [])]))];
+    const forms = values.flatMap(translations).map(stems).filter(parts => parts.length);
     for (const entry of dictionary) {
       for (const note of entry.notes?.matchAll(/(?:^|[ ,«])([А-ЯЁ]{2,6})(?=[ ,».]|$)/gu) ?? []) forms.push(stems(note[1]));
     }
@@ -595,6 +669,7 @@ function compareTerms({ blocks, pairs, names, selected, history, sourceLength, e
         ...(evidence && { reference: evidence.reference, line: evidence.line }) });
     }
   }
+  coverage.occurrences = occurrenceCoverage(selected, sourceLength, blocks, diagnostics);
   reviewDecisions({ lines, blocks, diagnostics, coverage, typos, entries });
   diagnostics.sort((a, b) => a.line - b.line);
 }
@@ -606,7 +681,7 @@ function reviewDependencies(entries, text, typos) {
     for (const [i, row] of entries.entries()) {
       ids.set(row, i);
       if (/^(dc|difficulty class|artificer)$/i.test(row.original)) fixed.add(i);
-      for (const alias of row.original.split(/\s*[,;/]\s*/)) {
+      for (const alias of spellings(row)) {
         for (const variant of englishSpellings(alias)) {
           const first = /^[A-Za-z]+/.exec(variant)?.[0];
           if (!first || /[ſK]/u.test(variant)) fixed.add(i);
@@ -662,7 +737,7 @@ function reviewDecisions({ lines, blocks, diagnostics, coverage, typos, entries 
       continue;
     }
     if (!rule.reject?.length && !alias) continue;
-    const dictionary = entries.filter(row => keyOf(row.original) === keyOf(term));
+    const dictionary = entries.filter(row => spellings(row).some(name => keyOf(name) === keyOf(term)));
     if (dictionary.length && !dictionary.some(row => keyOf(row.translation) === keyOf(rule.expected))) continue;
     if (alias) coverage.review.push({ term: alias, candidate: term, sourceLine: i+1, expected: [rule.expected],
       kind: 'source-typo', context, reference: evidence });

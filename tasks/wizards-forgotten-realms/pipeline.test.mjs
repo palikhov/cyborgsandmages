@@ -30,6 +30,7 @@ test('Изолированная подготовка и приёмка публ
   put(manifest, m);
   put(article, '---\ntitle: Test\n---\n![example](/images/test.jpg)\n');
   put('public/images/test.jpg', 'image');
+  put('translation-glossary.jsonl', 'test');
   for (const name of ['translated-articles', 'external-links', 'translation-glossary', 'tag-system']) put(name + '.md', name);
   const calls = [];
   let warnings = [], fail;

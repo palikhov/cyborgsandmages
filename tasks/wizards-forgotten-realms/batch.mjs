@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { parseTranslations } from '../../.agents/skills/translate-publish-article/scripts/lookup-registries.mjs';
 import { parseArticle } from '../../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { readSourceSnapshot } from '../../scripts/audit-translation-terms.mjs';
-import { parseGlossary } from '../../scripts/translation-terminology.mjs';
+import { readGlossaryFile, readRecords, spellings } from '../../scripts/translation-glossary.mjs';
 
 const dir = 'tasks/wizards-forgotten-realms';
 const read = path => readFileSync(path, 'utf8').replace(/^\uFEFF/, '');
@@ -42,11 +42,10 @@ function articleInfo(path) {
   });
 }
 
-const glossary = read('translation-glossary.md');
-const section = glossary.split(/^## Забытые Королевства — архив Wizards of the Coast\r?$/m)[1]?.split(/^## /m)[0];
-assert.ok(section, 'Не найден раздел общего глоссария');
-const titles = [...section.matchAll(/^- ([A-Z]{2}-\d{3}) · (.+?) — (.+)$/gm)];
-const terms = parseGlossary(section);
+const section = readGlossaryFile('translation-glossary.jsonl');
+const records = readRecords(section).filter(r => r.archive === 'wizards-forgotten-realms');
+const titles = records.filter(r => r.kind === 'title');
+const terms = records.filter(r => r.kind !== 'title' && r.status !== 'draft');
 const ids = new Set(items.map(item => item.id));
 const counts = { pending: 0, working: 0, done: 0, duplicate: 0, blocked: 0 };
 const fields = ['sourceReview', 'formatReview', 'imageReview', 'glossary', 'termUsage',
@@ -63,7 +62,7 @@ function validate() {
   assert.ok(progress && typeof progress === 'object' && !Array.isArray(progress));
   for (const key of Object.keys(progress)) assert.ok(ids.has(key), 'Неизвестный ID ' + key);
   for (const entry of terms) {
-    for (const ref of entry.notes.match(/\b(?:RU|PG|RT|BK|RL|MC|WN|RP|RB|CV|ES|AL)-\d+\b/g) ?? []) assert.ok(ids.has(ref), ref);
+    for (const ref of entry.sources ?? []) assert.ok(ids.has(ref), ref);
   }
   let i = 0, registry;
   for (const [prefix, series, size] of groups) {
@@ -133,7 +132,8 @@ function validate() {
       } else {
         assert.ok(item.url.startsWith(base) && /^\d{8}[a-z]+$/.test(item.url.slice(base.length)), key);
       }
-      const [, ref, original, russian] = titles[i];
+      const { id: ref, original, translation: russian } = titles[i];
+      assert.equal(titles[i].series, series, key);
       assert.equal(ref, key);
       assert.equal(original, item.title, key);
       const p = progress[key], status = state(item);
@@ -177,7 +177,7 @@ function related(item) {
   const text = normalize([item.title, source.title, source.text].join('\n'));
   const references = ['greenwood-translation', 'forging-the-realms']
     .map(folder => [folder, read('tasks/' + folder + '/glossary.md')]);
-  const key = digest(parserVersion, read('scripts/translation-terminology.mjs'), section,
+  const key = digest(parserVersion, read('scripts/translation-glossary.mjs'), section,
     text, ...references.map(([, raw]) => raw));
   output(cached('related:' + id, key, () => findRelated(text, references)));
 }
@@ -189,7 +189,7 @@ function findRelated(text, references) {
     const escaped = literal.replace(/[.*+?^$()|[\]{}\\]/g, '\\$&');
     return new RegExp('(?<![\\p{L}\\p{N}])' + escaped + '(?![\\p{L}\\p{N}])', 'u').test(text);
   };
-  const result = { id, current: terms.filter(t => t.notes.includes(id) || t.original.split(/[,;/]\s*/).some(matches)) };
+  const result = { id, current: terms.filter(t => t.sources?.includes(id) || spellings(t).some(matches)) };
   for (const [folder, raw] of references) {
     result[folder] = raw.split(/\r?\n/)
       .filter(row => row.startsWith('| ')).map(row => row.split('|').slice(1, -1).map(s => s.trim()))

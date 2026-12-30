@@ -1,3 +1,4 @@
+import { schema, readRecords, readGlossaryFile } from './translation-glossary.mjs';
 import { Worker, parentPort, workerData } from 'node:worker_threads';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -34,7 +35,7 @@ export function readSourceSnapshot(path, canonicalUrl, verifiedAliases = []) {
 }
 
 function glossary(root) {
-  return parseGlossary(readFileSync(safePath(root, 'translation-glossary.md'), 'utf8'));
+  return parseGlossary(readGlossaryFile(safePath(root, 'translation-glossary.jsonl')));
 }
 
 function originalTitles(root) {
@@ -254,7 +255,8 @@ export function auditLatest(root, count) {
 
 function showFile(file) {
   if (file.coverage) {
-    const { selected, glossaryEntries, historicalTerms, review } = file.coverage;
+    const { selected, glossaryEntries, historicalTerms, review, occurrences } = file.coverage;
+    if (occurrences) console.log('Употреблений', occurrences.total, 'без соответствия', occurrences.unmatched, 'на сверку', occurrences.review, 'нежелательных вариантов', occurrences.forbidden);
     console.log(`${file.article} — снимок ${file.sourceChecked ? 'проверен' : 'не предоставлен'}, словарь ${selected}/${glossaryEntries}, прежние переводы ${historicalTerms}, для разбора по контексту ${review.length} (--json).`);
   }
   for (const item of file.diagnostics) {
@@ -293,13 +295,16 @@ async function main(args) {
   if (mode === 'select' && input && !rest.length) {
     const source = readSourceSnapshot(input);
     const text = source.title + '\n\n' + source.text;
-    const raw = readFileSync(safePath(root, 'translation-glossary.md'), 'utf8');
-    const version = digest(process.version, raw, readFileSync(fileURLToPath(import.meta.url)),
+    const raw = readGlossaryFile(safePath(root, 'translation-glossary.jsonl'));
+    const version = digest(process.version, raw, schema, readFileSync(fileURLToPath(import.meta.url)),
+      readFileSync(new URL('./translation-glossary.mjs', import.meta.url)),
       readFileSync(new URL('./translation-terminology.mjs', import.meta.url)));
-    const terms = cached('select:' + source.canonicalUrl, digest(version, text), () => {
-      const entries = parseGlossary(raw);
+    const { terms, titles, glossaryEntries } = cached('select:' + source.canonicalUrl, digest(version, text), () => {
+      const entries = readRecords(raw).filter(row => row.status !== 'draft');
       const index = cached('glossary-index', version, () => glossaryIndex(entries));
-      return selectTerms(text, candidates(text, entries, index));
+      const selected = selectTerms(text, candidates(text, entries, index));
+      return { terms: selected.filter(row => row.kind !== 'title'), titles: selected.filter(row => row.kind === 'title'),
+        glossaryEntries: entries.filter(row => row.kind !== 'title').length };
     });
     const key = equivalentUrls(source.verifiedAliases);
     const canonical = key(source.canonicalUrl);
@@ -309,7 +314,7 @@ async function main(args) {
     const path = registered && 'src/content' + registered.internalPath + '.mdx';
     const date = path && existsSync(safePath(root, path)) ? publicationDate(readFileSync(safePath(root, path), 'utf8')).date : undefined;
     const previous = historyMatches(text, loadConcordance(root), path, date);
-    console.log(JSON.stringify({ canonicalUrl: source.canonicalUrl, title: source.title, terms, previous }, null, 2));
+    console.log(JSON.stringify({ canonicalUrl: source.canonicalUrl, title: source.title, glossaryEntries, terms, titles, previous }, null, 2));
     return;
   }
   if (mode === 'category' && input && rest.length <= 1) {

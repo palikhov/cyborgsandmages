@@ -5,6 +5,7 @@ import { dirname, join, resolve } from 'node:path';
 import { createHash, randomUUID } from 'node:crypto';
 import { parseArticle } from '../../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { readSourceSnapshot } from '../../scripts/audit-translation-terms.mjs';
+import { readGlossaryFile, spellings } from '../../scripts/translation-glossary.mjs';
 import { parseGlossary, checkTerms } from '../../scripts/translation-terminology.mjs';
 
 const task = 'tasks/wizards-forgotten-realms/';
@@ -14,13 +15,13 @@ const json = f => JSON.parse(raw(f));
 const sha = f => createHash('sha256').update(readFileSync(f)).digest('hex');
 const queue = json(task + 'queue.json');
 const journal = json(task + 'progress.json');
-const glossary = 'translation-glossary.md';
+const glossary = 'translation-glossary.jsonl';
 const glossarySha = sha(glossary);
-const entries = parseGlossary(raw(glossary));
+const entries = parseGlossary(readGlossaryFile(glossary));
 const byName = new Map();
 const normalize = s => s.trim().replace(/[’‘]/g, "'").toLowerCase();
-for (const e of entries) {
-  const name = normalize(e.original);
+for (const e of entries) for (const spelling of spellings(e)) {
+  const name = normalize(spelling);
   if (!byName.has(name)) byName.set(name, new Set());
   byName.get(name).add(e.translation);
 }
