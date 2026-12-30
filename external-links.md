@@ -2319,10 +2319,19 @@
 
 - `src/content/posts/translations/dumpstat-running-a-game-in-darkness-gm-tips.mdx`
 
+## <http://tiny.cc/EberronConfidential>
+
+- `src/content/posts/eberron/wounded-werewolves-and-changeling-hair.mdx`
+
 ## <http://tiny.cc/ExploringEberron>
 
 - `src/content/posts/eberron/arcane-photography.mdx`
+- `src/content/posts/eberron/elvish.mdx`
 - `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
+
+## <http://tiny.cc/MSEberron>
+
+- `src/content/posts/eberron/airships-and-arcanix.mdx`
 
 ## <http://todistantlands.blogspot.com>
 
@@ -7038,6 +7047,10 @@
 
 - `src/content/posts/translations/dmdavid-encouraging-role-playing.mdx`
 
+## <https://dragon-above.tumblr.com/tagged/eberrmon>
+
+- `src/content/posts/eberron/bagmon-and-conqueror.mdx`
+
 ## <https://dragonlancenexus.com/tarrasque-interview-dargaard-and-beyond>
 
 - `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
@@ -7288,6 +7301,10 @@
 ## <https://eastern-lands.blogspot.com/2017/08/blog-post_42.html>
 
 - `src/content/posts/translations/matthew-finch-quick-primer-for-old-school-gaming.mdx`
+
+## <https://eberron.fandom.com/wiki/Lost:_The_Shapeshifting_Village>
+
+- `src/content/posts/eberron/what-are-doppelgangers.mdx`
 
 ## <https://edgreenwood.net>
 
@@ -7904,6 +7921,10 @@
 ## <https://failedgamedesigner.blogspot.com/2017/07/the-anatomy-of-balance-in-aaie.html>
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
+
+## <https://fanexpohq.com/megaconorlando>
+
+- `src/content/posts/eberron/adepts-and-divine-artifice.mdx`
 
 ## <https://finalfantasy.fandom.com/wiki/Gau>
 
@@ -8579,6 +8600,22 @@
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
 
+## <https://keith-baker.com/aereni-learning>
+
+- `src/content/posts/eberron/elves-and-pugs.mdx`
+
+## <https://keith-baker.com/dm-arcane-arts>
+
+- `src/content/posts/eberron/wizard-circles.mdx`
+
+## <https://keith-baker.com/dm-arcane-history>
+
+- `src/content/posts/eberron/wizard-circles.mdx`
+
+## <https://keith-baker.com/dm-arcane-science>
+
+- `src/content/posts/eberron/wizard-circles.mdx`
+
 ## <https://keith-baker.com/dm-armor>
 
 - `src/content/posts/eberron/galifar-one-nation-or-five.mdx`
@@ -8587,13 +8624,62 @@
 
 - `src/content/posts/eberron/skycoaches-of-sharn.mdx`
 
+## <https://keith-baker.com/dm-kethelrax>
+
+- `src/content/posts/eberron/kobold-character-hooks.mdx`
+
 ## <https://keith-baker.com/draconic-miscellany>
 
 - `src/content/posts/eberron/buried-treasures.mdx`
 
+## <https://keith-baker.com/dragonmarks-goblins>
+
+- `src/content/posts/eberron/dhakaani-artificers.mdx`
+
+## <https://keith-baker.com/dragonmarks-orcs-and-the-ghaashkala>
+
+- `src/content/posts/eberron/kobold-character-hooks.mdx`
+
+## <https://keith-baker.com/dragonmarks-the-aurum>
+
+- `src/content/posts/eberron/aurum-concordians.mdx`
+
+## <https://keith-baker.com/druids-in-eberron>
+
+- `src/content/posts/eberron/what-are-doppelgangers.mdx`
+
 ## <https://keith-baker.com/faq-exe>
 
+- `src/content/posts/eberron/elvish.mdx`
 - `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
+
+## <https://keith-baker.com/ifaq-cartomancy>
+
+- `src/content/posts/eberron/adepts-and-divine-artifice.mdx`
+
+## <https://keith-baker.com/ifaq-lycanthropes>
+
+- `src/content/posts/eberron/what-are-doppelgangers.mdx`
+
+## <https://keith-baker.com/ifaq-recorded-music>
+
+- `src/content/posts/eberron/kobold-character-hooks.mdx`
+
+## <https://keith-baker.com/ifaq-stories>
+
+- `src/content/posts/eberron/history-in-thelanis.mdx`
+
+## <https://keith-baker.com/lightning-round-2-26-18-languages-elementals-and-pirates>
+
+- `src/content/posts/eberron/elvish.mdx`
+
+## <https://keith-baker.com/potatoes>
+
+- `src/content/posts/eberron/drinks-in-eberron.mdx`
+
+## <https://keith-baker.com/qnadragonmarks>
+
+- `src/content/posts/eberron/dragonmarked-houses-and-politics.mdx`
 
 ## <https://keith-baker.com/siberspace-begins>
 
@@ -8785,6 +8871,10 @@
 ## <https://magic.wizards.com/en/articles/archive/making-magic/ten-things-every-game-needs-part-1-part-2-2011-12-19>
 
 - `src/content/posts/translations/angrygm-the-gms-burden-and-other-stories.mdx`
+
+## <https://manifest.zone>
+
+- `src/content/posts/eberron/bagmon-and-conqueror.mdx`
 
 ## <https://marketplace.dndbeyond.com/adventures/curse-of-strahd>
 
@@ -16033,6 +16123,10 @@
 
 - `src/content/posts/translations/ludus-ludorum-big-three-ability-scores.mdx`
 
+## <https://web.archive.org/web/20161101073654/http://archive.wizards.com/default.asp?x=dnd/ebds/20050321a>
+
+- `src/content/posts/eberron/kobold-character-hooks.mdx`
+
 ## <https://web.archive.org/web/20161101193314/http://archive.wizards.com/dnd/article.asp?x=dnd/cc/cc20020928c>
 
 - `src/content/posts/forgotten-realms/portals-in-time.mdx`
@@ -21130,6 +21224,10 @@
 
 - `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
+## <https://www.dmsguild.com/product/318357/Bag-of-Holding-Monsters-Above-and-Below-Versions>
+
+- `src/content/posts/eberron/bagmon-and-conqueror.mdx`
+
 ## <https://www.dmsguild.com/product/318581/CCCMAG0101-Mischief-at-the-Festival>
 
 - `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
@@ -23004,6 +23102,10 @@
 
 - `src/content/posts/translations/diyanddragons-investigations-in-dcc.mdx`
 
+## <https://www.drivethrurpg.com/product/1926/Complete-Guide-to-Doppelgangers-35-edition>
+
+- `src/content/posts/eberron/what-are-doppelgangers.mdx`
+
 ## <https://www.drivethrurpg.com/product/194344/Apocalypse-World-2nd-Ed?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-standoffs-surprise.mdx`
@@ -23748,6 +23850,10 @@
 
 - `src/content/posts/translations/alexandrian-tales-from-the-table-unexpected-successes.mdx`
 
+## <https://www.magicswordmusic.com>
+
+- `src/content/posts/eberron/airships-and-arcanix.mdx`
+
 ## <https://www.maximumfun.org/sound-young-america/george-r-r-martin-author-song-ice-and-fire-series-interview-sound-young-america>
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
@@ -24107,6 +24213,11 @@
 ## <https://www.playthepast.org?p=2850>
 
 - `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
+
+## <https://www.playwayfinder.com/en>
+
+- `src/content/posts/eberron/adepts-and-divine-artifice.mdx`
+- `src/content/posts/eberron/potions-of-longevity.mdx`
 
 ## <https://www.pmi.org/learning/library/project-managers-code-of-ethics-10343>
 
