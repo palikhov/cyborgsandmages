@@ -1,0 +1,274 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Торил · Водосборы и горные барьеры</title>
+<style>
+*{box-sizing:border-box} body{margin:0;color:#203d41;background:#f5f4ec;font:14px/1.42 system-ui,sans-serif}
+body{display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+header,footer,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+header{padding:12px 19px;border-bottom:1px solid #cdd7cf;justify-content:space-between}
+h1{font: bold 24px Georgia;margin:0 15px 0 0}small,footer{font-size:12px;color:#52696a}a{color:#136966}
+main{display:grid;grid-template-columns:1fr 338px;min-height:0}article{position:relative;min-width:0;background:#143441;overflow:hidden}
+aside{overflow:auto;padding:0 18px 14px}section{padding:14px 0;border-bottom:1px solid #ccd6cb}
+button,select,input{font:inherit;color:inherit;accent-color:#187776}select,input[type=search]{width:100%;padding:7px 10px}
+button,select,input[type=search]{background:#fffef9;border:1px solid #c2cfc6;border-radius:7px}
+button{cursor:pointer;padding:7px 11px}button:hover{border-color:#175b60}button.on{background:#1b5959;color:white}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;position:absolute}
+h2{font:bold 20px Georgia;margin:0 0 9px}p{margin:6px 0}label{display:block;margin:5px 0}
+#zoom,#stamp{position:absolute;bottom:13px;left:14px}#stamp{left:auto;right:13px;background:#112f3cd9;color:white;padding:5px 9px;border-radius:4px;font-size:12px;pointer-events:none}
+#zoom button{font-size:17px;min-width:36px}
+#read{font-variant-numeric:tabular-nums}strong{font-size:19px;font-weight:650;color:#145f62}
+i{display:inline-block;width:14px;height:12px;vertical-align:middle;border-radius:2px;margin:0 3px}
+footer{padding:7px 14px;font-size:11px}#grade{display:flex;height:13px;margin:7px 0 3px}#grade i{margin:0;flex:1;border-radius:0}
+input[type=range]{width:100%}#legend{margin-top:9px;font-size:13px}
+#loading{position:absolute;left:20px;top:20px;color:white}
+@media(max-width:840px){body{height:auto}main{display:block}article{height:57vh}aside{overflow:visible}header{padding:8px}h1{font-size:20px}button{padding:6px;font-size:13px}#stamp{max-width:50%}footer{font-size:11px}}
+</style>
+<header><div><h1>Торил · Вода и рельеф</h1><small>1372 ЛД　 /　 Гидрологическая реконструкция</small></div>
+<nav id="tabs"><button class="on">Бассейны</button><button>Сток</button><button>Ветер</button><button>Проверка</button></nav></header>
+<main><article><canvas id="map"></canvas><div id="loading">Загружаю сетку Торила…</div>
+<div id="zoom"><button id="plus">+</button> <button id="minus">−</button> <button id="reset">Фаэрун</button> <button id="all">Мир</button></div><div id="stamp"></div></article>
+<aside>
+<section><select id="region" aria-label="Район"><option>Фаэрун</option><option>Всё побережье Внутреннего моря</option><option>Лунное море и Лис</option><option>Чионтар и Западное Сердцеземье</option><option>Дессарин и Мечевые горы</option><option>Кормир и Штормовые Рога</option><option>Шаар и Великая Расселина</option><option>Халруаа и Дамбрат</option><option>Тэй и Рашемен</option><option>Йехимал</option><option>Торил</option></select>
+<form id="lookup" style="display:flex;gap:5px;margin-top:7px"><input type="search" style="min-width:0" id="find" placeholder="Река по названию RU / EN" list="rlist" aria-label="Найти реку"><button type="submit">Найти</button></form><datalist id="rlist"></datalist></section>
+<section>
+<div id="bas"><select id="scale" aria-label="Водосбор"><option>До первого водоёма</option><option>С учётом связей озёр</option><option>По речным устьям</option></select></div>
+<div id="air" hidden><label>Откуда дует ветер</label><select id="from" aria-label="Направление ветра"><option>С севера ↓</option><option>С северо-востока ↙</option><option>С востока ←</option><option>С юго-востока ↖</option><option>С юга ↑</option><option>С юго-запада ↗</option><option selected>С запада →</option><option>С северо-запада ↘</option></select>
+<select id="effect" style="margin-top:6px" aria-label="Метрика"><option>Высота преграды до 250 км</option><option>Подъём на последних 50 км</option></select></div>
+<div id="legend"></div>
+<label><input id="gis" type="checkbox"> Русла Toril GIS</label>
+<label><input id="cities" type="checkbox" checked> Ориентиры</label>
+<div id="scenario"><label>Слой стока　<b id="mm"></b> мм/год</label><input id="runoff" aria-label="Слой стока" type="range" min="0" max="1000" value="300" step="10">
+<small>Единый сценарий для всей суши. Это вода, дошедшая до русел после потерь.</small></div>
+</section>
+<section><div id="read"></div><button id="clear">Снять выделение</button></section>
+<p><small>Щелчок по суше выделяет водосбор выше точки, по воде — притоки. Перетаскивайте карту, масштабируйте колёсиком. Шаг сетки 0,036°.</small></p>
+<div class="line"><button id="save">Сохранить PNG</button><a href="hydrology.md">Метод и источники</a></div>
+</aside></main>
+<footer>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</footer>
+<script>
+const data=__PAYLOAD__;
+const $=s=>document.getElementById(s), C=$('map'),g=C.getContext('2d'),W=10000,N=5e7,R=7140,D=Math.PI/180,rad=.036*D
+const fmt=x=>x.toLocaleString('ru-RU',{maximumFractionDigits:0}),nameOf=a=>data.names[a][0],off=[1,10001,10000,9999,-1,-10001,-10000,-9999],next=[0]
+off.forEach((v,i)=>next[1<<i]=v)
+const hex=s=>parseInt(s,16),rgb=s=>s.split(' ').map(hex)
+const palette=rgb('98bc95 ebb672 8ec6bf e9d59b a6accd deb2a3 bed596 8eb4ce c4a7c4 d1bd85 b7d5c9 dda788')
+const heat=rgb('dce3ce b2d0ba 70b9ad 3196a1 336486 503e70 742e57 431433'),warm=rgb('e4e6d5 e5d99f eec471 e59a4d db6741 b73c37 84273c 4b1e38')
+const marks=[['Глубоководье',-73.63,45.2],['Врата Балдура',-70.44,37.6],['Сюзейл',-59.93,36.88],['Миф Драннор',-53.48,41.41],['Сильверимун',-68.82,50.85],['Калимпорт',-68.64,24.13],['Халарах',-56.41,8.9],['Эльтаббар',-36.01,35.26],['Аткатла',-70.29,32.99],['Флан',-52.06,43.05],['Селгаунт',-53.45,37.03],['Скулд',-37.28,27.84],['Порт Ньянзару',-77.29,18.3],['Мулмастер',-49.78,42.23],['Эльтурель',-67.26,38.19],['Телфламм',-43.25,37.64],['Невервинтер',-76.03,49.33],['Лускан',-76.49,51.26],['Кэндлкип',-71,35.46],['Хиллсфар',-52.32,42.15],['Вестгейт',-57.01,35.75],['Шаар',-50.87,16.93,1],['Гнолльвотч',-46,9.6,1],['Штормовые Рога',-60.42,37.9,1],['Громовые Вершины',-56.24,38.9,1],['Мечевые горы',-74.14,47.92,1],['Йехимал',-9.39,11.28,1],['Северная Стена',-52.77,12.26,1],['Море Упавших Звёзд',-49,34,2],['Лунное море',-51.7,42.5,2],['Великое море',-48,5,2],['Море Мечей',-74,35,2]]
+let x,y,s,layer=0,pick=-1,title='',highlight=0,route=[],direct=0,joined=0,ready=false
+const seen=new Uint8Array(N),queue=new Int32Array(10767401),A=Array.from({length:5000},(_,i)=>2*R*R*rad*Math.sin(rad/2)*Math.sin((i+.5)*rad))
+const through=Array.from({length:256},(_,a)=>{while(data.links[a])a=data.links[a][1];return a})
+const lon=x=>x*.036-180,lat=y=>90-y*.036,cell=(u,v)=>Math.floor((90-v)/.036)*W+Math.floor((u+180)/.036)
+let {water,recv,z,mouth,d8,risk,guide,wind,river}=data
+async function unpack(s,T=Uint8Array){
+ const b=Uint8Array.from(atob(s),c=>c.charCodeAt(0))
+ return new T(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())
+}
+const riverMap=new Map()
+for(let [ru,en,p,id] of data.places.sort((a,b)=>a[0].localeCompare(b[0],'ru'))){
+ let key=ru+' · '+en+' · '+id;riverMap.set(key,p)
+}
+for(let k of riverMap.keys())$('rlist').append(new Option(k,k))
+const starts=new Map(Object.entries(data.starts).map(([a,p])=>[p,+a]))
+let count=0,imports=new Uint8Array(256)
+function choose(p,t=''){
+ for(let i=0;i<count;i++)seen[queue[i]]=0
+ imports.fill(0);pick=p;title=t;route=[];direct=joined=count=0;highlight=0
+ if(p>=0&&water[p]){highlight=water[p];direct=data.local[highlight];joined=data.joint[highlight]}
+ else if(p>=0){
+  let q=p
+  while(!water[q]){route.push(q);q+=next[d8[q]]}
+  route.push(q)
+  seen[p]=1;queue[count++]=p
+  for(let i=0;i<count;i++){
+   let u=queue[i];direct+=A[Math.floor(u/W)]
+   if(starts.has(u)){joined+=data.joint[starts.get(u)];imports[starts.get(u)]=1}
+   for(let k=0;k<8;k++){let v=u-off[k];if(d8[v]==(1<<k)){seen[v]=1;queue[count++]=v}}
+  }
+  joined+=direct
+  for(let k of Object.keys(data.links)){let a=+k;while(data.links[a]&&!imports[a])a=data.links[a][1];if(imports[a])imports[k]=1}
+ }
+ refresh()
+}
+function input(){return +$('runoff').value}
+const Q=a=>a*input()*1000/31557600
+const b=i=>'<i style="background:#'+i.toString(16).padStart(6,'0')+'"></i>'
+function refresh(){
+ if(!ready)return
+ $('bas').hidden=layer!=0;$('air').hidden=layer!=2;$('scenario').hidden=layer>1
+ $('mm').textContent=input()
+ let lift=$('effect').selectedIndex,dir=$('from').selectedIndex
+ let legend=[
+ ['Свои цвета у каждого моря и озера.','Связанные озёра объединены по 17 заданным переходам.','Один цвет у ячеек с общим устьем.'][ $('scale').selectedIndex]+' Цвета повторяются.',
+ 'Расход от указанного порога, м³/с<br>'+[10,100,1000,10000].map((a,i)=>b(streamCols[i])+fmt(a)).join(' ')+'<br>На карте показаны расчётные пути стока.',
+ 'Перепад, м <div id="grade">'+(lift?warm:heat).map(b).join('')+'</div><div style="display:flex;font-size:11px;justify-content:space-between">0 <span>100</span><span>250</span><span>500</span><span>1000</span><span>1500</span><span>2500</span><span>4000+</span></div>',
+ b(0xd67449)+'Меняется водоём без русел<br>'+b(0xe9c776)+'Меняется только устье<br>'+b(0x893659)+'Меняется устье при другой калибровке высот<br>'+b(0xbacdb9)+'Оба варианта совпали'
+ ][layer]
+ if($('gis').checked)legend+='<br>'+b(0x182f68)+'Закреплено '+b(0xb74686)+'По рельефу<br>'+b(0xff7b19)+'Подземный участок Шаара'
+ $('legend').innerHTML=legend
+ let h='Выберите реку или точку на карте.'
+ if(pick>=0){
+  let j=pick%W,i=Math.floor(pick/W),a=water[pick]||recv[pick]
+  h='<h2>'+(title||(water[pick]?nameOf(a):layer==2?'Профиль рельефа':'Бассейн · '+nameOf(a)))+'</h2><small>'+lat(i+.5).toFixed(3)+'° φ　'+lon(j+.5).toFixed(3)+'° λ FRIA'+(water[pick]?'':'　'+z[pick]+' м')+'</small>'
+  if(layer==2&&!water[pick]){
+   let [vals,U,L]=profile(pick,dir)
+   h+='<p>Подъём за 50 км　<b>'+fmt(U)+' м</b><br>Преграда за 250 км　<b>'+fmt(L)+' м</b></p>'
+   let low=Math.min(0,...vals),amp=Math.max(...vals)-low||1
+   h+='<svg viewBox="0 0 260 74"><path d="M0 74 '+vals.reverse().map((v,i)=>'L'+(5.2*i)+' '+(69-65*(v-low)/amp)).join(' ')+' L260 74Z" fill="#488581"/></svg><small>250 км против ветра　→　точка<br>Профиль от '+low+' до '+Math.max(...vals)+' м</small>'
+  }else{
+   let seq=[nameOf(a)],m=a;while(data.links[m]){m=data.links[m][1];seq.push(nameOf(m))}
+   h+='<p>Прямой водосбор<br><strong>'+fmt(direct)+' км²</strong></p>'
+   if(joined-direct>.5)h+='<p>С озёрными притоками<br><strong>'+fmt(joined)+' км²</strong></p>'
+   h+='<p>При '+input()+' мм/год　<b>'+fmt(Q(joined))+' м³/с</b></p><small>'+seq.join(' → ')+(water[pick]?'':'<br>Устье № '+mouth[pick])+'</small>'
+  }
+ }
+ $('read').innerHTML=h;draw()
+}
+function profile(p,k){
+ let phi=lat(Math.floor(p/W)+.5)*D,u=lon(p%W+.5)*D,t=k*Math.PI/4,vals=[z[p]]
+ for(let a=1;a<=50;a++){
+  let l=5*a/R,f=Math.asin(Math.sin(phi)*Math.cos(l)+Math.cos(phi)*Math.sin(l)*Math.cos(t))
+  let du=Math.atan2(Math.sin(t)*Math.sin(l)*Math.cos(phi),Math.cos(l)-Math.sin(phi)*Math.sin(f))
+  vals.push(z[cell(((u+du)/D+540)%360-180,f/D)])
+ }
+ return [vals,z[p]-Math.min(...vals.slice(0,11)),Math.max(...vals)-z[p]]
+}
+const streamCols=rgb('73adbd 228dac 00507d 162355')
+let gids=[],streams=[],lastRunoff=-2,channel=Array.from({length:256},()=>[])
+function draw(){
+ if(!ready)return
+ let w=C.width,h=C.height,l=x-w/(2*s),top=y-h/(2*s),img=g.createImageData(w,h),pix=img.data
+ let mode=$('scale').selectedIndex,windMap=wind[$('from').selectedIndex],lift=$('effect').selectedIndex
+ const match=new Uint8Array(256)
+ if(highlight)for(let a=1;a<256;a++){let f=a;while(f!=highlight&&data.links[f])f=data.links[f][1];match[a]=f==highlight}
+ for(let ty=0,ptr=0;ty<h;ty++){
+  let i=Math.floor(ty/s+top)
+  for(let tx=0;tx<w;tx++,ptr+=4){
+   let j=Math.floor(tx/s+l),p=i*W+j,col=0x0e2837,fade=1
+   if(i>=0&&i<5000&&j>=0&&j<W){
+    let a=water[p],r=recv[p]
+    if(a)col=a<=152?0x215670:0x143d51
+    else{
+     if(layer==0){
+      let key=mode==2?mouth[p]:mode==1?through[r]:r
+      col=key===39&&mode!==2?0x93c9b6:key===99&&mode!==2?0xffcf7d:palette[(Math.imul(key,2654435761)>>>8)%palette.length]
+     }else if(layer==1)col=0xe2e4d3
+     else if(layer==2){
+      let a=windMap[(i>>1)*5000+(j>>1)]
+      col=lift?warm[a&7]:heat[a>>3]
+     }else col=risk[p]&10?0x893659:risk[p]&1?0xd67449:risk[p]&4?0xe9c776:0xbacdb9
+     fade=Math.max(.58,Math.min(1.2,1+(z[p+10001]-z[p-10001])*.00018-Math.max(z[p],0)*.000045))
+     if(pick>=0&&layer!=2&&layer!=3){
+      let active=highlight?(mode==1?match[r]:highlight==r):(seen[p]||(mode==1&&imports[r]))
+      if(active)fade*=1.06
+      else if(highlight||count>80)fade*=.74
+     }
+    }
+   }
+   pix[ptr]=(col>>16)*fade;pix[ptr+1]=((col>>8)&255)*fade;pix[ptr+2]=(col&255)*fade;pix[ptr+3]=255
+  }
+ }
+ g.putImageData(img,0,0)
+ if(layer<2 && lastRunoff!==(layer?input():-1)){
+  lastRunoff=layer?input():-1;streams=[[],[],[],[]]
+  let bins=Array.from({length:256},(_,n)=>Math.min(3,Math.floor(Math.log10(100*10**(n/40)*(layer?input()/31557.6:.01)))-1))
+  for(let n=1;n<256;n++)if(bins[n]>=0)streams[bins[n]].push(channel[n])
+ }
+ const dot=(p,sz)=>{let j=((p%W+.5)-l)*s,i=(Math.floor(p/W)+.5-top)*s;if(j>=-sz&&i>=-sz&&j<w+sz&&i<h+sz)g.fillRect(Math.round(j-sz/2),Math.round(i-sz/2),sz,sz)}
+ if(layer<2 && (input()>0||layer==0))for(let a=0;a<4;a++){
+  if(layer==0&&a<1)continue
+  g.fillStyle=layer?('#'+streamCols[a].toString(16).padStart(6,'0')):'#176380'
+  let size=Math.max(1,Math.ceil(s)+(a>1?a-1:0))
+  for(let bucket of streams[a])for(let p of bucket)dot(p,size)
+ }
+ if($('gis').checked)for(let a=1;a<=3;a++){
+  g.fillStyle=['','#182f68','#b74686','#ff7b19'][a];for(let p of gids[a])dot(p,Math.max(2,Math.ceil(s)))
+ }
+ if($('cities').checked){
+  let boxes=[]
+  for(let [t,u,v,kind] of marks){
+   let j=((u+180)/.036-l)*s,i=((90-v)/.036-top)*s
+   if(j<0||i<0||j>w||i>h||s<.23&&kind!=2)continue
+   g.font=kind?'italic 15px Georgia':'600 12px system-ui'
+   let len=g.measureText(t).width,bx=kind?j-len/2:j+6
+   if(bx+len>w||bx<0||boxes.some(([a,b,c])=>Math.abs(i-b)<19&&bx<a+c+8&&bx+len>a-8))continue
+   g.lineJoin='round';g.lineWidth=3;g.strokeStyle='#102f3ad4';g.fillStyle=kind==1?'#ffe9aa':'#fffef4'
+   if(!kind){g.beginPath();g.arc(j,i,3,0,7);g.stroke();g.fill()}
+   g.strokeText(t,bx,i+4);g.fillText(t,bx,i+4);boxes.push([bx,i,len])
+  }
+ }
+ if(pick>=0){
+  let X=((pick%W+.5)-l)*s,Y=(Math.floor(pick/W)+.5-top)*s
+  g.beginPath()
+  if(layer==2){
+   let t=$('from').selectedIndex*Math.PI/4
+   g.moveTo(X,Y)
+   for(let k=1;k<=50;k++){
+    let f=lat(Math.floor(pick/W)+.5)*D,d=k*5/R,phi=Math.asin(Math.sin(f)*Math.cos(d)+Math.cos(f)*Math.sin(d)*Math.cos(t))
+    let dl=Math.atan2(Math.sin(t)*Math.sin(d)*Math.cos(f),Math.cos(d)-Math.sin(f)*Math.sin(phi))
+    g.lineTo(X+dl/rad*s,Y+(f-phi)/rad*s)
+   }
+  }else for(let p of route)g.lineTo((p%W+.5-l)*s,(Math.floor(p/W)+.5-top)*s)
+  g.lineWidth=4;g.strokeStyle='#143447';g.stroke();g.lineWidth=2;g.strokeStyle='#fff07a';g.stroke()
+  g.beginPath();g.arc(X,Y,6,0,7);g.fillStyle='#fa6729';g.fill();g.strokeStyle='white';g.stroke()
+ }
+ $('stamp').textContent='100 px ≈ '+fmt(100*R*rad*Math.cos(lat(y)*D)/s)+' км по горизонтали'
+}
+function preset(k){
+ $('region').selectedIndex=k
+ let [u,v,span,high,dir]=[[-57,34,52,37,6],[-48,35,31,23,2],[-51.4,41.7,10,6,0],[-66,38,17,10,6],[-72,48,13,10,6],[-58,38,10,6,2],[-49,17,23,12,4],[-51,10,21,10,4],[-37,37,13,10,2],[-10,12,38,33,4],[0,0,360,180,6]][k]
+ x=(u+180)/.036;y=(90-v)/.036;s=Math.min(C.width*.036/span,C.height*.036/high)
+ $('from').selectedIndex=dir;$('find').value='';choose(-1)
+}
+function resize(){C.width=C.clientWidth;C.height=C.clientHeight;if(ready)draw()}
+function zoom(k,u=C.width/2,v=C.height/2){
+ let a=Math.max(Math.min(C.width/W,C.height/5000),Math.min(s*k,18))
+ x+=(u-C.width/2)*(1/s-1/a);y+=(v-C.height/2)*(1/s-1/a);s=a;draw()
+}
+function init(){
+ $('loading').hidden=true;resize();ready=true;preset(0)
+ $('scale').selectedIndex=1;choose(cell(-48.5,33.4))
+ $('region').onchange=e=>preset(e.target.selectedIndex)
+ $('reset').onclick=()=>preset(0);$('all').onclick=()=>preset(10)
+ $('clear').onclick=()=>{$('find').value='';choose(-1)}
+ $('plus').onclick=()=>zoom(1.6);$('minus').onclick=()=>zoom(.625)
+ $('save').onclick=()=>{let a=document.createElement('a');a.download='toril-'+['basins','flow','wind','check'][layer]+'.png';a.href=C.toDataURL();a.click()}
+ function search(){
+  let t=$('find').value.trim(),key=riverMap.has(t)?t:[...riverMap.keys()].filter(k=>k.toLowerCase().includes(t.toLowerCase())).sort((a,b)=>a.length-b.length)[0]
+  if(!t||!key){$('find').setCustomValidity('Выберите название из списка');$('find').reportValidity();return}
+  let p=riverMap.get(key);x=p%W;y=Math.floor(p/W);s=Math.min(C.width/410,C.height/260)
+  $('find').value=key;choose(p,key.split(' · ')[0])
+ }
+ $('lookup').onsubmit=e=>{e.preventDefault();search()}
+ $('find').oninput=()=>{$('find').setCustomValidity('');if(riverMap.has($('find').value))search()}
+ for(let id of ['scale','runoff','effect','from','cities','gis'])$(id).oninput=refresh
+ ;[...$('tabs').children].forEach((el,i)=>el.onclick=()=>{
+  $('tabs').children[layer].className='';layer=i;el.className='on';refresh()
+ })
+ let start,frame
+ C.onpointerdown=e=>{C.setPointerCapture(e.pointerId);start=[e.offsetX,e.offsetY,x,y]}
+ C.onpointermove=e=>{
+  if(!start)return
+  x=Math.max(0,Math.min(W,start[2]-(e.offsetX-start[0])/s));y=Math.max(0,Math.min(5000,start[3]-(e.offsetY-start[1])/s))
+  if(!frame)frame=requestAnimationFrame(()=>{draw();frame=0})
+ }
+ C.onpointercancel=()=>start=null
+ C.onpointerup=e=>{
+  if(start&&Math.hypot(start[0]-e.offsetX,start[1]-e.offsetY)<4){
+   let j=Math.floor(x+(e.offsetX-C.width/2)/s),i=Math.floor(y+(e.offsetY-C.height/2)/s)
+   $('find').value='';choose(i<0||j<0||i>=5000||j>=W?-1:i*W+j)
+  }
+  start=null
+ }
+ C.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0016),e.offsetX,e.offsetY)}
+ window.onresize=resize
+}
+async function boot(){
+ water=await unpack(water);recv=await unpack(recv);z=await unpack(z,Int16Array);mouth=await unpack(mouth,Int32Array)
+ d8=await unpack(d8);risk=await unpack(risk);guide=await unpack(guide);river=await unpack(river)
+ wind=await Promise.all(wind.map(v=>unpack(v)))
+ gids=[[],[],[],[]];streams=[[],[],[],[]]
+ for(let i=0;i<N;i++)if(guide[i])gids[guide[i]].push(i)
+ for(let i=0;i<river.length;i++)if(river[i]>=19)channel[river[i]].push(i)
+ init()
+}
+boot().catch(e=>$('loading').textContent='Ошибка открытия. '+e)
+</script></html>
