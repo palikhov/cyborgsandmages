@@ -52,7 +52,7 @@ def inputs(m):
     with np.load(root/'east-v2'/f'm{m}.npz') as f:
         old={k:f[k][sl].astype(float) for k in ('p','temp','w','inner','land')}
     return z,old
-def solve(m,z,old,param,sea_amp=1.50):
+def solve(m,z,old,param,sea_amp=1.50,water_factor=1.):
     # offshore warmth, northeastern cooling, eastern mixing, weather control, historical event
     west,chill,mix,magic,event=param[:5]
     win=.5+.5*np.cos(m*np.pi/6)
@@ -106,6 +106,7 @@ def solve(m,z,old,param,sea_amp=1.50):
     slow=1-.30*np.tanh((U+B)/2100)*land
     u*=slow;v*=slow
     E=(.68+4.55*np.exp(.043*(sst-26)))*(.81+.057*np.hypot(u,v))*np.clip((sst+3)/6,.08,1)*(1-.92*ice)*(1+(sea_amp-1)*sea)
+    E*=water_factor
     innerE=E*sea
     E=E*(1-land)
     rec=np.clip(.49+.12*np.tanh((T-8)/14)+.12*forest+.11*marsh-.25*sand-.3*ice,.04,.80)

@@ -127,10 +127,15 @@
 - `src/content/posts/eberron/barbarians.mdx`
 - `src/content/posts/eberron/dragonmarks-goblins.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20040913a>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20040920a>
 
 - `src/content/posts/eberron/dragonmarks-aasimar.mdx`
 - `src/content/posts/eberron/ifaq-the-shulassakar.mdx`
+- `src/content/posts/eberron/monks.mdx`
 - `src/content/posts/eberron/sidebar-the-yuan-ti.mdx`
 - `src/content/posts/eberron/yuan-ti-2-how-would-i-use-them.mdx`
 
@@ -171,10 +176,24 @@
 
 - `src/content/posts/eberron/dragonmark-night-hags-and-nightmares.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20051017a>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20051024a>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20051107a>
 
 - `src/content/posts/eberron/barbarians.mdx`
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
 - `src/content/posts/eberron/dragonmarks-halflings.mdx`
+- `src/content/posts/eberron/druids-in-eberron.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20051114a>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20060109a>
 
@@ -986,6 +1005,10 @@
 ## <http://dnd.wizards.com/articles/features/basicrules>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://dnd.wizards.com/articles/features/modifying-classes>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
 
 ## <http://dnd.wizards.com/articles/features/out-abyss-walkthrough-poster>
 
@@ -4149,6 +4172,11 @@
 
 - `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
+## <http://www.giantitp.com/articles/gk7uKJeF296jRcx1NJw.html>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+- `src/content/posts/eberron/sorcerers.mdx`
+
 ## <http://www.giantitp.com/comics/oots0001.html>
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
@@ -6008,6 +6036,10 @@
 ## <https://boardgamegeek.com/boardgame/1631/barbarian-prince>
 
 - `src/content/posts/translations/old-school-design-principles.mdx`
+
+## <https://boardgamegeek.com/boardgame/223518/scott-pilgrims-precious-little-card-game>
+
+- `src/content/posts/eberron/sorcerers.mdx`
 
 ## <https://books.google.ca/books/about/Feudal_Society_in_Medieval_France.html?id=Hb8UDJM90-wC&redir_esc=y>
 
@@ -8768,6 +8800,10 @@
 
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 
+## <https://keith-baker.com/dm-mordain>
+
+- `src/content/posts/eberron/dragonmarks-ua-subclasses.mdx`
+
 ## <https://keith-baker.com/dm-pyrial>
 
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
@@ -8784,6 +8820,15 @@
 
 - `src/content/posts/eberron/dragonmarks-lycanthropes.mdx`
 
+## <https://keith-baker.com/dragonmarks-51-the-dragonmarked-houses>
+
+- `src/content/posts/eberron/sorcerers.mdx`
+
+## <https://keith-baker.com/dragonmarks-61816-faith-and-wisdom>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+- `src/content/posts/eberron/sorcerers.mdx`
+
 ## <https://keith-baker.com/dragonmarks-exotic-races-in-eberron>
 
 - `src/content/posts/eberron/dragonmarks-aasimar.mdx`
@@ -8794,18 +8839,18 @@
 
 - `src/content/posts/eberron/faq-changelings.mdx`
 
+## <https://keith-baker.com/dragonmarks-magewrights>
+
+- `src/content/posts/eberron/dragonmarks-the-fighter.mdx`
+
 ## <https://keith-baker.com/dragonmarks-the-aurum>
 
 - `src/content/posts/eberron/aurum-concordians.mdx`
 
-## <https://keith-baker.com/dragonmarks-warlocks>
+## <https://keith-baker.com/dragonmarks-thelanis-and-the-fey>
 
-- `src/content/posts/eberron/ifaq-blood-hunters.mdx`
-
-## <https://keith-baker.com/druids-in-eberron>
-
-- `src/content/posts/eberron/faq-changelings.mdx`
-- `src/content/posts/eberron/what-are-doppelgangers.mdx`
+- `src/content/posts/eberron/dragonmarks-warlocks.mdx`
+- `src/content/posts/eberron/sorcerers.mdx`
 
 ## <https://keith-baker.com/eberron-flashback-aereni-and-tairnadal>
 
@@ -8850,6 +8895,15 @@
 ## <https://keith-baker.com/lightning-round-2-26-18-languages-elementals-and-pirates>
 
 - `src/content/posts/eberron/elvish.mdx`
+
+## <https://keith-baker.com/phoenix-dawn-command-2>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
+
+## <https://keith-baker.com/planes-of-hope-peace-and-order>
+
+- `src/content/posts/eberron/dragonmarks-warlocks.mdx`
+- `src/content/posts/eberron/monks.mdx`
 
 ## <https://keith-baker.com/potatoes>
 
@@ -9126,6 +9180,10 @@
 ## <https://media.wizards.com/2017/dnd/downloads/UAGreyhawkInitiative.pdf>
 
 - `src/content/posts/translations/slyflourish-always-be-learning.mdx`
+
+## <https://media.wizards.com/2020/dnd/downloads/UA2020-Subclasses01.pdf>
+
+- `src/content/posts/eberron/dragonmarks-ua-subclasses.mdx`
 
 ## <https://media.wizards.com/2023/downloads/dnd/SRD_CC_v5.1.pdf>
 
@@ -23836,6 +23894,10 @@
 ## <https://www.geekeratimedia.com/2010/12/d-morale-through-ages.html>
 
 - `src/content/posts/translations/dmdavid-morale-checks-does-wisdom-make-one-courageous-or-wise.mdx`
+
+## <https://www.gencon.com/event_finder?utf8=%E2%9C%93&search=twogether&opt%5B%5D=ta&opt%5B%5D=hh&ag%5B%5D=un&ag%5B%5D=eo&ag%5B%5D=tn&ag%5B%5D=ma&ag%5B%5D=tw&exp%5B%5D=no&exp%5B%5D=so&exp%5B%5D=ep>
+
+- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
 
 ## <https://www.giantitp.com/cgi-bin/GiantITP/ootscript>
 
