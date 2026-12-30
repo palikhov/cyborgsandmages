@@ -122,6 +122,46 @@
 
 - `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20040816a>
+
+- `src/content/posts/eberron/dragonmarks-goblins.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20041004a>
+
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20041011a>
+
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20041101a>
+
+- `src/content/posts/eberron/rising-from-the-last-war-dwarves.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050124a>
+
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050404a>
+
+- `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050530a>
+
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050613a>
+
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20051107a>
+
+- `src/content/posts/eberron/dragonmarks-halflings.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20060109a>
+
+- `src/content/posts/eberron/dragonmarks-goblins.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/eo/20051109a>
 
 - `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
@@ -1384,6 +1424,10 @@
 
 - `src/content/posts/translations/bastionland-the-ici-doctrine-information-choice.mdx`
 
+## <http://goodman-games.com/store/product/complete-guide-to-doppelgangers-pdf>
+
+- `src/content/posts/eberron/dragonmarks-changelings.mdx`
+
 ## <http://gregbilsland.wordpress.com/2010/08/12/my-dungeon-has-empty-rooms>
 
 - `src/content/posts/translations/angrygm-schrodinger-chekhov-samus.mdx`
@@ -1919,6 +1963,10 @@
 ## <http://paizo.com/pathfinderRPG>
 
 - `src/content/posts/translations/creighton-real-cause-15-minute-adventuring-day.mdx`
+
+## <http://paizo.com/products/btpy7ydc?Dragon-Issue-330>
+
+- `src/content/posts/eberron/dragonmarks-drow.mdx`
 
 ## <http://paizo.com/products/btpy8uqr?0ones-Black-White-Adventures-The-Terror-of-Tumbledown>
 
@@ -2660,6 +2708,10 @@
 ## <http://www.aemma.org/misc/medievalprices.html>
 
 - `src/content/posts/translations/delta-armor-costs.mdx`
+
+## <http://www.amazon.com/The-Shard-Axe-Dungeons-Unlimited/dp/0786958596>
+
+- `src/content/posts/eberron/dragonmarks-dwarves.mdx`
 
 ## <http://www.amazon.com/exec/obidos/ASIN/0312862075/digitalcomics>
 
@@ -3860,6 +3912,10 @@
 
 - `src/content/posts/translations/alexandrian-smart-prep-1.mdx`
 
+## <http://www.dungeonmastering.com/tools-resources/question-keith-4-lets-get-this-party-started>
+
+- `src/content/posts/eberron/do-warforged-dream-of-iron-defenders.mdx`
+
 ## <http://www.dungeonworldsrd.com>
 
 - `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
@@ -4824,6 +4880,10 @@
 
 - `src/content/posts/translations/dmdavid-player-obligation.mdx`
 
+## <http://www.wizards.com/DnD/Article.aspx?x=dnd/dun/201108eoe>
+
+- `src/content/posts/eberron/do-warforged-dream-of-iron-defenders.mdx`
+
 ## <http://www.wizards.com/DnD/Article.aspx?x=dnd/ftr/20140528>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-3-ruins-of-thundertree.mdx`
@@ -4859,6 +4919,14 @@
 ## <http://www.wizards.com/default.asp?x=dnd/4ex/20080505a>
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
+
+## <http://www.wizards.com/default.asp?x=dnd/ebds/20041101a>
+
+- `src/content/posts/eberron/dragonmarks-dwarves.mdx`
+
+## <http://www.wizards.com/default.asp?x=dnd/ebds/20041108a>
+
+- `src/content/posts/eberron/dragonmarks-dwarves.mdx`
 
 ## <http://www.wizards.com/default.asp?x=dnd/wn/20020227a>
 
@@ -7530,6 +7598,10 @@
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
 
+## <https://en.wikipedia.org/wiki/Hobgoblin_(Dungeons_%26_Dragons)>
+
+- `src/content/posts/eberron/dragonmarks-goblins.mdx`
+
 ## <https://en.wikipedia.org/wiki/Hugh_V_of_Lusignan>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
@@ -8624,29 +8696,51 @@
 
 - `src/content/posts/eberron/skycoaches-of-sharn.mdx`
 
+## <https://keith-baker.com/dm-gem-dragons>
+
+- `src/content/posts/eberron/fizbans-treasury.mdx`
+
 ## <https://keith-baker.com/dm-kethelrax>
 
 - `src/content/posts/eberron/kobold-character-hooks.mdx`
+
+## <https://keith-baker.com/dm-lorghalen>
+
+- `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
+
+## <https://keith-baker.com/dm-pyrial>
+
+- `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 
 ## <https://keith-baker.com/draconic-miscellany>
 
 - `src/content/posts/eberron/buried-treasures.mdx`
 
-## <https://keith-baker.com/dragonmarks-goblins>
+## <https://keith-baker.com/dragonmarks-exotic-races-in-eberron>
 
-- `src/content/posts/eberron/dhakaani-artificers.mdx`
+- `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 
-## <https://keith-baker.com/dragonmarks-orcs-and-the-ghaashkala>
+## <https://keith-baker.com/dragonmarks-locks-and-wards>
 
-- `src/content/posts/eberron/kobold-character-hooks.mdx`
+- `src/content/posts/eberron/faq-changelings.mdx`
 
 ## <https://keith-baker.com/dragonmarks-the-aurum>
 
 - `src/content/posts/eberron/aurum-concordians.mdx`
 
+## <https://keith-baker.com/dragonmarks-tieflings>
+
+- `src/content/posts/eberron/dragonmarks-drow.mdx`
+
 ## <https://keith-baker.com/druids-in-eberron>
 
+- `src/content/posts/eberron/faq-changelings.mdx`
 - `src/content/posts/eberron/what-are-doppelgangers.mdx`
+
+## <https://keith-baker.com/eberron-flashback-aereni-and-tairnadal>
+
+- `src/content/posts/eberron/ifaq-elven-miscellany.mdx`
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
 
 ## <https://keith-baker.com/faq-exe>
 
@@ -8875,6 +8969,18 @@
 ## <https://manifest.zone>
 
 - `src/content/posts/eberron/bagmon-and-conqueror.mdx`
+
+## <https://manifest.zone/08-changelings-and-shifters>
+
+- `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
+
+## <https://manifest.zone/elves>
+
+- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
+
+## <https://manifest.zone/fifteen-years-of-eberron>
+
+- `src/content/posts/eberron/transformers-of-eberron.mdx`
 
 ## <https://marketplace.dndbeyond.com/adventures/curse-of-strahd>
 
@@ -16341,6 +16447,10 @@
 
 - `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
+## <https://www.amazon.com/Complete-Guide-Wererats-Dungeons-Dragons/dp/0971276781>
+
+- `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
+
 ## <https://www.amazon.com/Dungeon-Masters-Guide-Core-Rulebook/dp/0786965622/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=5UQGH4F76XZIJEU2&creativeASIN=0786965622>
 
 - `src/content/posts/translations/slyflourish-framework-for-one-on-one-dnd.mdx`
@@ -16446,6 +16556,10 @@
 ## <https://www.amazon.com/dp/190898340X>
 
 - `src/content/posts/translations/fate-style-zones-in-5e.mdx`
+
+## <https://www.amazon.com/dp/B00333FGIW/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1>
+
+- `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
 
 ## <https://www.amazon.com/dp/B07VF7NQZJ>
 

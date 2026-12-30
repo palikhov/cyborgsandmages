@@ -1,0 +1,677 @@
+{
+ "type": "FeatureCollection",
+ "name": "Toril FRIA angular grid (fictional)",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -76,
+      44.8
+     ],
+     [
+      -75,
+      42
+     ],
+     [
+      -74.5,
+      39
+     ],
+     [
+      -75.6,
+      35
+     ],
+     [
+      -78,
+      33.8
+     ],
+     [
+      -79.7,
+      30
+     ],
+     [
+      -80.6,
+      27
+     ],
+     [
+      -86,
+      24
+     ],
+     [
+      -95,
+      23
+     ],
+     [
+      -102,
+      23.5
+     ],
+     [
+      -107,
+      26
+     ],
+     [
+      -109,
+      31
+     ],
+     [
+      -110,
+      36
+     ],
+     [
+      -106.8,
+      40
+     ],
+     [
+      -106.8,
+      45
+     ],
+     [
+      -106,
+      48
+     ],
+     [
+      -100,
+      49
+     ],
+     [
+      -92,
+      51
+     ],
+     [
+      -86,
+      51.6
+     ],
+     [
+      -81,
+      51
+     ],
+     [
+      -78.5,
+      49
+     ],
+     [
+      -76,
+      44.8
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Бесследное Море · внешняя петля",
+    "thermal": "обзор",
+    "source": "Candlekeep · Gelcur и THO, 9.12.2008",
+    "url": "https://www.candlekeep.com/forum/topic.asp?TOPIC_ID=10427&whichpage=80",
+    "note": "По часовой стрелке. Подтверждён порядок берегов. Ширина петли и соединения условны.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 11465
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78,
+      49
+     ],
+     [
+      -76.8,
+      47.6
+     ],
+     [
+      -75.5,
+      46
+     ],
+     [
+      -74.9,
+      45.2
+     ],
+     [
+      -74.3,
+      44
+     ],
+     [
+      -73.8,
+      42
+     ],
+     [
+      -73.6,
+      39.8
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Southern Drift · к югу",
+    "thermal": "нейтр.",
+    "source": "FRCS 2001 · The Oceans, с. 80",
+    "url": "https://realmshelps.net/faerun/lore/life/land.shtml",
+    "note": "Моряки называют так направленную к югу ветвь у Глубоководья. Температура всей ветви не задана.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 1228
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -77,
+      7
+     ],
+     [
+      -85,
+      14
+     ],
+     [
+      -91,
+      23
+     ],
+     [
+      -96,
+      31
+     ],
+     [
+      -98,
+      38
+     ],
+     [
+      -98,
+      42
+     ],
+     [
+      -96,
+      46
+     ],
+     [
+      -91,
+      48.7
+     ],
+     [
+      -84,
+      50.3
+     ],
+     [
+      -80.6,
+      51.2
+     ],
+     [
+      -79,
+      51.8
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Великое Море → Эвермит → Север",
+    "thermal": "тёплое",
+    "source": "FRCS 2001 · The Oceans, с. 80",
+    "url": "https://realmshelps.net/faerun/lore/life/land.shtml",
+    "note": "Тёплый поток огибает Эвермит с востока и направляется к Ледяному Пику и Долине Ледяного Ветра.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 7278
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.4,
+      44.7
+     ],
+     [
+      -75.7,
+      46.5
+     ],
+     [
+      -76.6,
+      48.9
+     ],
+     [
+      -77.4,
+      50.7
+     ],
+     [
+      -78.5,
+      51.65
+     ],
+     [
+      -80.7,
+      51.8
+     ],
+     [
+      -83,
+      52.3
+     ],
+     [
+      -86.6,
+      52.8
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Вдоль Севера к Туэрну",
+    "thermal": "тёплое",
+    "source": "The North · The Trackless Sea",
+    "url": "https://doczz.net/doc/2673139/the-north--guide-to-the-savage-frontier",
+    "note": "В версии The North прибрежное течение идёт далее на север и отклоняется на запад. Западный конец линии показывает направление к Туэрну.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 1577
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -77.6,
+      39.9
+     ],
+     [
+      -77.1,
+      41.5
+     ],
+     [
+      -76.8,
+      43
+     ],
+     [
+      -75.7,
+      44.4
+     ],
+     [
+      -74.3,
+      45.05
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Муншае → Глубоководье",
+    "thermal": "тёплое",
+    "source": "FR2 Moonshae · с. 12 и 19",
+    "url": "https://www.reddit.com/r/Forgotten_Realms/comments/1ytouft/fear%C3%BBn_currents_by_source/",
+    "note": "Северный перенос между архипелагом и материком. Северо-восточная часть линии иллюстрирует направление рейса из Каэр Каллидирра.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 743
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -77.5,
+      50.4
+     ],
+     [
+      -77,
+      49.4
+     ],
+     [
+      -76,
+      47.3
+     ],
+     [
+      -75.4,
+      46.2
+     ],
+     [
+      -74.4,
+      45.18
+     ],
+     [
+      -73.8,
+      43.8
+     ],
+     [
+      -72.9,
+      40.6
+     ],
+     [
+      -71.9,
+      38.1
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Ветер и вода с северо-запада",
+    "thermal": "холодное",
+    "source": "Эд Гринвуд · 2017",
+    "url": "https://www.sageadvice.eu/is-there-a-sea-current-by-the-sword-coast/",
+    "note": "Более лёгкий путь из Невервинтера на юг. В 2022 году Гринвуд подтвердил встречу холодной и тёплой воды у города.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 1619
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -84.9,
+      46
+     ],
+     [
+      -85.5,
+      43
+     ],
+     [
+      -84,
+      40
+     ],
+     [
+      -83.7,
+      37
+     ],
+     [
+      -82.4,
+      34
+     ]
+    ]
+   },
+   "properties": {
+    "name": "The Vrail · западнее Муншае",
+    "thermal": "нейтр.",
+    "source": "Эд Гринвуд · 2018",
+    "url": "https://www.sageadvice.eu/the-sea-of-swords-and-the-vrail/",
+    "note": "Гринвуд проводит поток вниз по западной стороне архипелага. Источник 2018 года не задаёт конечный пункт и температуру.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 1548
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -69,
+      22.9
+     ],
+     [
+      -73.5,
+      23.9
+     ],
+     [
+      -73.4,
+      26.6
+     ],
+     [
+      -72.55,
+      28.8
+     ],
+     [
+      -73.3,
+      29.15
+     ],
+     [
+      -74.5,
+      29.8
+     ],
+     [
+      -74.4,
+      31.4
+     ],
+     [
+      -73.4,
+      32.6
+     ],
+     [
+      -72.6,
+      34.6
+     ],
+     [
+      -72.9,
+      36.9
+     ],
+     [
+      -71.9,
+      39.3
+     ],
+     [
+      -72.7,
+      41.7
+     ],
+     [
+      -73.3,
+      43.8
+     ],
+     [
+      -74.15,
+      45.12
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Прибрежная ветвь из Сияющего моря",
+    "thermal": "тёплое",
+    "source": "Эд Гринвуд · 2018",
+    "url": "https://www.sageadvice.eu/the-sea-of-swords-and-the-vrail/",
+    "note": "Тёплая струя у Тетира и далее вдоль берега к Глубоководью. Полезно сравнить с Southern Drift.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 3407
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -74.15,
+      45.12
+     ],
+     [
+      -75.4,
+      45.65
+     ],
+     [
+      -77.8,
+      46.3
+     ],
+     [
+      -79.25,
+      46.28
+     ],
+     [
+      -80.1,
+      45.7
+     ],
+     [
+      -80.4,
+      44.75
+     ],
+     [
+      -80.6,
+      42.7
+     ],
+     [
+      -80.3,
+      41.88
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Разворот у Китовых Костей",
+    "thermal": "тёплое",
+    "source": "Эд Гринвуд · 2018",
+    "url": "https://www.sageadvice.eu/the-sea-of-swords-and-the-vrail/",
+    "note": "На северо-запад вокруг Whalebones и к югу между ними и Руатимом, в сторону моря Муншае. Дальнейшее замыкание не задано.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 1062
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -77,
+      31
+     ],
+     [
+      -85,
+      30
+     ],
+     [
+      -94,
+      30.2
+     ],
+     [
+      -100,
+      31
+     ],
+     [
+      -105,
+      33.4
+     ],
+     [
+      -108,
+      36.7
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Анкором · западный ход",
+    "thermal": "нейтр.",
+    "source": "So Saith Ed · часть 25, Anchorome",
+    "url": "https://www.candlekeep.com/library/articles/sse/so_saith_ed.htm",
+    "note": "Рассказ об островах Анкорома. Поток от Фаэруна идёт на запад, затем на северо-запад. Широта условна.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 3608
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -106,
+      45
+     ],
+     [
+      -100,
+      45.7
+     ],
+     [
+      -94,
+      45.8
+     ],
+     [
+      -88,
+      46.1
+     ],
+     [
+      -83,
+      47
+     ],
+     [
+      -80,
+      48.2
+     ],
+     [
+      -78,
+      49.9
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Севернее Эвермита · обратный ход",
+    "thermal": "нейтр.",
+    "source": "So Saith Ed · часть 25, Anchorome",
+    "url": "https://www.candlekeep.com/library/articles/sse/so_saith_ed.htm",
+    "note": "С запада на восток с изгибом на северо-восток, смягчает погоду северного побережья.",
+    "geometry_status": "hypothesis",
+    "km_R7140": 2579
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Kamar’s Flow",
+    "basin": "Sea of Fallen Stars",
+    "layer": "Hmur Plateau / Tunnels of Iratis",
+    "direction_ru": "В → З",
+    "geometry_status": "unlocated",
+    "distance_with": 1.25,
+    "distance_against": 0.75,
+    "source": "Steven E. Schend, Sea of Fallen Stars (1999), ch. 8, Tunnels of Iratis",
+    "url": "https://trow.cc/board/showtopic%3D52290",
+    "note": "От Ильдеруса к Призрачным равнинам."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "The Faernkarar",
+    "basin": "Sea of Fallen Stars",
+    "layer": "Hmur Plateau / Tunnels of Iratis",
+    "direction_ru": "С → Ю",
+    "geometry_status": "unlocated",
+    "distance_with": 1.25,
+    "distance_against": 0.75,
+    "source": "Steven E. Schend, Sea of Fallen Stars (1999), ch. 8, Tunnels of Iratis",
+    "url": "https://trow.cc/board/showtopic%3D52290",
+    "note": "От входа южнее Пещеры утраченной надежды через плато к Сомуру."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Shelassol Tunnel",
+    "basin": "Sea of Fallen Stars",
+    "layer": "Hmur Plateau / Tunnels of Iratis",
+    "direction_ru": "Ю → С",
+    "geometry_status": "unlocated",
+    "distance_with": 1.25,
+    "distance_against": 0.75,
+    "source": "Steven E. Schend, Sea of Fallen Stars (1999), ch. 8, Tunnels of Iratis",
+    "url": "https://trow.cc/board/showtopic%3D52290",
+    "note": "Ответвляется от Kamar’s Flow севернее Ксиладрена. Выход к северо-востоку от Далнидру."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Iratis’s Gauntlet",
+    "basin": "Sea of Fallen Stars",
+    "layer": "Hmur Plateau / Tunnels of Iratis",
+    "direction_ru": "З → В",
+    "geometry_status": "unlocated",
+    "distance_with": 1.25,
+    "distance_against": 0.75,
+    "source": "Steven E. Schend, Sea of Fallen Stars (1999), ch. 8, Tunnels of Iratis",
+    "url": "https://trow.cc/board/showtopic%3D52290",
+    "note": "От участка западнее Эставара к выходу в 50 милях восточнее Минолха, над Эс’ратом."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "name": "Eadro’s Way",
+    "basin": "Sea of Fallen Stars",
+    "layer": "Hmur Plateau / Tunnels of Iratis",
+    "direction_ru": "В → З",
+    "geometry_status": "unlocated",
+    "distance_with": 1.25,
+    "distance_against": 0.75,
+    "source": "Steven E. Schend, Sea of Fallen Stars (1999), ch. 8, Tunnels of Iratis",
+    "url": "https://trow.cc/board/showtopic%3D52290",
+    "note": "Под лесом Ханалитанар вдоль северного края плато. Лучше других сохранился к эпохе описания."
+   }
+  }
+ ]
+}

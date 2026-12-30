@@ -1,0 +1,197 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Высоты Торила · 1372 ЛД</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f2e9;color:#183c40;font:15px/1.45 "Segoe UI",Arial,sans-serif;margin:0}main{max-width:1740px;margin:auto;padding:22px 3vw}header,.bar,.flex,nav,.measure,.under{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,.bar,.under,.measure{justify-content:space-between}header{margin-bottom:16px}.over,small,footer,.measure{font-size:12px;color:#4d696b}.over{font-size:11px;letter-spacing:1.6px;font-weight:700;text-transform:uppercase}h1,h2,p{margin:0}h1,h2{font:normal 34px/1.2 Georgia,serif}h2{font-size:23px}a{color:#0e706c;text-underline-offset:3px}button,select{border:1px solid #c6cfca;background:#fffef9;border-radius:5px;padding:8px 11px;cursor:pointer;color:inherit;font:inherit;font-size:14px}button:hover,button:focus,select:focus{border-color:#167772}.on{background:#164750;color:white;border-color:#164750}select{max-width:100%}input{accent-color:#107572}.bar{margin-bottom:10px}.bar button{padding:6px 10px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 344px;background:#fffef9;border:1px solid #c2cdc8;border-radius:9px;overflow:hidden}.mapcol{min-width:0;display:flex;flex-direction:column}#pane{position:relative;min-height:462px;height:61vh;flex:1;background:#0e3142;color:white}#map{width:100%;height:100%;position:absolute;cursor:crosshair;touch-action:none}#tools{position:absolute;top:13px;right:13px;display:grid;gap:4px}#tools button{color:#173641;font-size:19px;padding:3px 12px}.under{padding:10px 13px;gap:12px}#legend{flex:1;min-width:220px}.measure{background:#eef1ea;padding:9px 14px;font-variant-numeric:tabular-nums;min-height:35px}.measure strong{color:#164750}aside{min-width:0;padding:16px;border-left:1px solid #cbd4cc}aside select{width:100%;margin:8px 0 12px}aside p{margin-top:7px;font-size:14px}aside h2{margin-top:6px;font-size:22px}#load{position:absolute;inset:43% 0 auto;text-align:center;pointer-events:none}.readout{border-top:1px solid #d3dfd8;margin-top:13px;padding-top:8px}.readout div{display:flex;align-items:baseline;justify-content:space-between;gap:5px;font-size:13px;margin:0 0 3px}.readout b{font:23px Georgia;color:#0b6963}.readout .focus{font-weight:bold}#profile{width:100%;display:block;margin:6px auto;max-width:415px}#profile text{font:11px "Segoe UI",sans-serif;fill:#416268}.tag{border-left:3px solid #ca862e;padding-left:10px;margin:10px 0 6px}.tag b{font-size:12px}#legend .key{display:flex;justify-content:space-between;font-size:11px;margin-top:3px}.strip{height:9px;border-radius:3px}.floater{position:absolute;left:15px;top:15px;background:#0e2838db;color:#f4f2e8;letter-spacing:1.1px;font-size:11px;padding:6px 10px;border-radius:4px;text-transform:uppercase}#slider{max-width:98%;width:155px;vertical-align:middle}footer{line-height:1.7;margin-top:12px}footer a{margin-right:10px}#modeHint{font-size:13px;margin-top:8px}.minor{font-size:13px}.minor button{padding:5px 9px}details{margin-top:12px}summary{cursor:pointer;font-weight:600}details p{max-width:900px;margin:8px 0}.visually{position:absolute;left:-9999px}
+@media(max-width:980px){.layout{grid-template-columns:1fr}#pane{height:52vh;min-height:360px;flex:auto}aside{border-top:1px solid #cbd4cc;border-left:0}.bar{gap:9px}main{padding:14px 2.6vw}h1{font-size:28px}button,.bar button{font-size:13px;padding:6px 8px}#legend{flex-basis:100%}#profile{margin:2px 0}.floater{font-size:10px}}
+</style>
+<main><header><div><div class="over">Физическая география · 1372 ЛД</div><h1>Высоты Торила</h1></div>
+<nav id="views" aria-label="Вид карты"><button>Исходная</button><button class="on">Калибровка</button><button>Разница</button><button>Сравнить</button></nav></header>
+<div class="bar"><nav id="views2" aria-label="Область"><button>Торил</button><button>Фаэрун</button><button>Халруаа</button><button>Внутреннее море</button><button>К точке</button></nav>
+<div class="flex minor"><label><input type="checkbox" checked id="pins"> Отметки</label><label><input type="checkbox" checked id="labels"> Названия</label><label for="scenario" class="visually">Вариант модели</label><select id="scenario"><option>Основная модель</option><option>Расширенная модель</option></select></div></div>
+<div class="layout"><div class="mapcol">
+<div id="pane"><canvas id="map" aria-label="Карта высот. Выберите объект в списке или щёлкните на карте."></canvas><div class="floater" id="badge">Торил</div>
+<div id="tools"><button id="plus" aria-label="Приблизить">+</button><button id="minus" aria-label="Отдалить">−</button></div>
+<div id="load">Читаю полную сетку высот…</div></div>
+<div class="measure" id="coord"></div>
+<div class="under"><div id="legend"></div><label id="split" hidden>Граница <input type="range" min="1" max="99" value="50" id="slider"></label><small id="scale"></small></div>
+</div><aside>
+<div class="measure" style="padding:0;background:none"><span class="over">Высотные отметки</span><div class="flex minor"><button id="prev" aria-label="Назад">←</button><span id="count"></span><button id="next" aria-label="Дальше">→</button></div></div>
+<select id="place" aria-label="Опорная точка"></select><div class="over" id="type"></div><h2 id="name"></h2>
+<small id="loc"></small><div class="readout" id="numbers"></div>
+<svg id="profile" viewBox="0 0 308 126" role="img" aria-label="Сравнение профилей на одной широте"></svg>
+<small>С запада на восток · <b style="color:#ac6929">исходный</b> и <b style="color:#06736c">новый</b> профили. Разрывы обозначают воду или пропуски.</small>
+<div id="desc"></div></aside></div>
+<div id="modeHint"></div>
+<details><summary>Как читать карту</summary><p>Выберите отметку в списке или на карте. Щелчок вне знака строит профиль через выбранную ячейку. Масштаб меняется колесом мыши или кнопками. Сдвигайте карту перетаскиванием. В режиме сравнения двигайте ползунок под картой.</p>
+<p>Жёлтый треугольник отмечает привязанный объект, квадрат — модельный пик или ориентир. Лиловые знаки относятся к дополнительным гипотезам. Серые кольца обозначают проверки без правок. В масштабе мира узкие гребни могут занимать меньше пикселя. Для их проверки используйте «К точке». На мелких масштабах координаты точнее видимой границы цвета.</p>
+<p>Визуализация использует эквидистантную угловую сетку FRIA и условную отмывку склонов. Слой льда получен из Toril GIS и визуально осветляет рельеф. Горизонтальный масштаб рассчитан вдоль центральной параллели при радиусе 7140 км. Абсолютные высоты выражены в метрах.</p></details>
+<footer><a href="calibration.md">Методика и ограничения</a> <a href="atlas.html#heights">Источники в атласе</a> <a href="toril-1372.tif">GeoTIFF</a> <a href="toril-1372-extended.tif">Расширенный GeoTIFF</a> <a href="toril-1372-delta.tif">Поправки</a> <a href="calibration.csv">Опорные ячейки</a> <a href="relief-regions.csv">158 районов</a>
+<br>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire.</a> Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy.</a> Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</footer></main>
+<script>
+'use strict'
+const data=__DATA__, $=id=>document.getElementById(id), C=$('map'), ctx=C.getContext('2d',{alpha:false}), clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), fmt=x=>x.toLocaleString('ru'),sign=v=>(v>0?'+':'')+fmt(v), deg=Math.PI/180,cell=.036
+let raw,mask,delta,z,ready=false,W,H,s,cx,cy,view=1,selected=11,hit=null,drag=null,cut=50
+const sites=data.sites, ext=()=>$('scenario').selectedIndex===1
+const index=(x,y)=>Math.floor((90-y)/cell)*10000+Math.floor((x+180)/cell),X=x=>W/2+(x-cx)*s,Y=y=>H/2+(cy-y)*s, at=(u,v)=>[(u-W/2)/s+cx,cy-(v-H/2)/s]
+const pal=[[-3000,55,93,92],[0,90,148,124],[180,123,168,124],[500,174,184,123],[1000,215,194,133],[1800,201,151,93],[2900,161,107,75],[4200,130,86,76],[5300,186,158,142],[6200,222,208,189],[8000,250,248,246],[11200,255,255,255]]
+const change=[[-350,67,185,245],[0,58,81,85],[1,255,237,137],[800,255,166,63],[2000,235,87,42],[4000,188,44,89],[6500,245,140,213]]
+function colors(ramp){
+ let lut=new Uint8Array(15001*3)
+ for(let t=-3000;t<=12000;t++){
+ let j=ramp.findIndex(p=>p[0]>=t);if(j<0)j=ramp.length-1;if(!j)j=1
+ let a=ramp[j-1],b=ramp[j],u=clamp((t-a[0])/(b[0]-a[0]),0,1)
+ for(let k=0;k<3;k++)lut[(t+3000)*3+k]=Math.round(a[k+1]*(1-u)+b[k+1]*u)
+ }return lut
+}
+const normal=colors(pal),diff=colors(change)
+function paint(){
+ if(!ready)return
+ let im=ctx.createImageData(W,H),px=im.data,half=W*cut/100,mc=view===2,lut=mc?diff:normal
+ let startX=(cx-W/(2*s)+180)/cell,startY=(90-cy-H/(2*s))/cell,inc=1/(s*cell)
+ let cols=Int32Array.from({length:W},(_,u)=>Math.floor(startX+(u+.5)*inc))
+ for(let v=0,b=0;v<H;v++){
+ let row=Math.floor(startY+(v+.5)*inc)
+ for(let u=0;u<W;u++,b+=4){
+ let col=cols[u],p=row*10000+col,inMap=row>=0&&row<5000&&col>=0&&col<10000,f=mask[p]||0,kind=f&3
+ px[b+3]=255
+ if(!inMap||kind!==1||raw[p]===-32768){
+ let ice=inMap&&(f&4);px[b]=ice?158:!inMap?11:kind===2?39:kind===1?103:19;px[b+1]=ice?190:!inMap?36:kind===2?97:kind===1?113:57;px[b+2]=ice?201:!inMap?51:kind===2?128:kind===1?109:76;continue}
+ const a=view===0||(view===3&&u<half)?raw:z,h=a[p],val=mc?h-raw[p]:h
+ let ix=(clamp(val,-3000,12000)+3000)*3
+ let left=a[p-1],top=a[p-10000],shade=left>-32768&&top>-32768?clamp((h-.56*left-.44*top)*.115,-48,49):0
+ if(mc)shade*=val ? .18 : .38
+ for(let k=0;k<3;k++){let val=lut[ix+k];px[b+k]=(f&4)&&!mc?val*.38+151+shade*.78:val+shade}
+ }}
+ ctx.putImageData(im,0,0)
+ ctx.save()
+ ctx.beginPath();ctx.rect(X(-180),Y(90),360*s,180*s);ctx.clip()
+ if(s>=7&&!mc){
+ ctx.strokeStyle='#418ba6aa';ctx.lineWidth=1;ctx.beginPath()
+ for(let l of data.rivers){let first=true;for(let [x,y] of l){if(first)ctx.moveTo(X(x),Y(y));else ctx.lineTo(X(x),Y(y));first=false}}ctx.stroke()}
+ let step=s<4?30:s<11?10:s<30?5:s<60?2:s<170?1:.25
+ ctx.lineWidth=1;ctx.strokeStyle='#d2ece224';ctx.beginPath()
+ for(let x=-180;x<=180;x+=step){let u=X(x);if(u<0||u>W)continue;ctx.moveTo(u,Y(90));ctx.lineTo(u,Y(-90))}
+ for(let y=-90;y<=90;y+=step){let v=Y(y);if(v<0||v>H)continue;ctx.moveTo(X(-180),v);ctx.lineTo(X(180),v)}
+ ctx.stroke()
+ let boxes=[]
+ const label=(text,x,y,bold=false)=>{
+ let u=X(x),v=Y(y);if(u<3||u>W-3||v<15||v>H-6)return
+ ctx.font=(bold?'600 13px':'12px')+' Segoe UI, sans-serif';let w=ctx.measureText(text).width
+ let a=clamp(u+8,4,W-w-5)
+ if(bold)a=clamp(u-w/2,6,W-w-6)
+ if((v<48&&(a<187||a+w>W-50))||boxes.some(([l,r,t])=>a<r&&a+w>l&&Math.abs(t-v)<17))return
+ ctx.strokeStyle='#0e2835db';ctx.lineWidth=3;ctx.strokeText(text,a,v+4);ctx.fillStyle=bold?'#ffebbc':'#fffeec';ctx.fillText(text,a,v+4);boxes.push([a-6,a+w+6,v])
+ }
+ let current=hit||sites[selected]
+ if($('pins').checked){
+ for(let q of sites){
+ let u=X(q.lon),v=Y(q.lat);if(u<0||u>W||v<0||v>H)continue
+ let control=q.kind==='контроль'
+ ctx.beginPath()
+ if(control)ctx.arc(u,v,4,0,Math.PI*2)
+ else if(['пик','остров','перепад'].includes(q.kind)){ctx.moveTo(u,v-6);ctx.lineTo(u+5,v+4);ctx.lineTo(u-5,v+4);ctx.closePath()}
+ else ctx.rect(u-3.7,v-3.7,7.4,7.4)
+ ctx.strokeStyle='#122f36';ctx.lineWidth=3;ctx.stroke()
+ ctx.fillStyle=control?'#c3cec7':q.kind==='гипотеза'?'#e9abff':'#ffd25b';ctx.fill()
+ if(!control)boxes.push([u-5,u+5,v])
+ }}
+ let a=X(current.lon),b=Y(current.lat)
+ if(a>0&&a<W&&b>0&&b<H){
+ ctx.beginPath();ctx.arc(a,b,9,0,2*Math.PI);ctx.strokeStyle='#152c38';ctx.lineWidth=4;ctx.stroke();ctx.strokeStyle='#fff5df';ctx.lineWidth=2;ctx.stroke()
+ if($('labels').checked)label(hit?'Своя точка':short(current),current.lon,current.lat+23/s,true)}
+ if($('labels').checked){
+ for(let t of (s<7?[['Фаэрун',-60,39],['Кара-Тур',31,30],['Захара',-26,-10],['Мазтика',-115,23],['Каташака',-111,-15],['Оссе',119,-14]]:[['Халруаа',-55.9,8.8],['Дамбрат',-46,7.5],['Шаар',-51,18],['Кормир',-58.9,38.7],['Амн',-68.4,32.5],['Дурпар',-26,16],['Море Упавших Звёзд',-48.2,33.85],['Тэй',-36,34],['Анаурох',-60.3,44],['Йехимал',-9,13],['Великий Ледник',-45,49],['Чульт',-76,16]]))label(...t,true)
+ if(s>=7)for(let t of data.cities)label(t[0],t[1],t[2])}
+ ctx.restore()
+ if(view===3){ctx.fillStyle='#f5ead0';ctx.fillRect(half-1,0,2,H);ctx.fillStyle='#123440';ctx.fillRect(half-16,H-49,32,24);ctx.fillStyle='#fff';ctx.font='15px Segoe UI';ctx.fillText('↔',half-7,H-32)}
+ let km=124.62*Math.cos(cy*deg)/s
+ $('scale').textContent='По центру · '+km.toLocaleString('ru',{maximumFractionDigits:2})+' км/пикс.'
+}
+const short=q=>(q.index>1&&q.key==='Dustwall Mountains'?'Пылестенные горы':q.title.split(' · ')[0]+(q.title.startsWith('Халруаа')?' · '+q.title.split(' · ')[1]:''))+(q.count>1?' '+q.index:'')
+function chart(loc){
+ let n=loc.i*10000+loc.j,span=loc.radius>30?25:loc.radius>12?17:11
+ let cols=Array.from({length:2*span+1},(_,i)=>n+i-span)
+ let ok=p=>Math.floor(p/10000)===loc.i&&raw[p]!==-32768&&(mask[p]&3)===1
+ let v=cols.filter(ok).flatMap(p=>[raw[p],z[p]])
+ let low=Math.min(0,...v),high=Math.max(100,...v),y=h=>97-71*(h-low)/(high-low),x=i=>5+298*i/(2*span)
+ let svg='<text x="5" y="12">'+fmt(high)+' м</text><text x="303" y="12" text-anchor="end">Профиль · '+fmt(Math.round(2*span*4.486*Math.cos(loc.lat*deg)))+' км</text>'
+ for(let h of [low,(low+high)/2,high])svg+='<path d="M5 '+y(h)+'h298" stroke="#dce2d8"/>'
+ svg+='<path d="M154 19V103" stroke="#48646b" stroke-dasharray="3 3"/>'
+ for(let field of [z,raw]){
+ let path='',reset=true
+ cols.forEach((p,i)=>{if(!ok(p)){reset=true;return}path+=(reset?'M':'L')+x(i)+' '+y(field[p]);reset=false})
+ svg+='<path d="'+path+'" stroke="'+(field===raw?'#b57436':'#06736c')+'" '+(field===raw?'stroke-dasharray="4 3"':'')+' stroke-width="'+(field===raw?1.6:2.3)+'" fill="none"/>'
+ if(ok(n))svg+='<circle cx="154" cy="'+y(field[n])+'" r="3" fill="'+(field===raw?'#b57436':'#06736c')+'"/>'}
+ $('profile').innerHTML=svg+'<text x="5" y="116">'+low+' м</text><text x="303" y="116" text-anchor="end">В</text>'
+}
+function xy(x,y){return Math.abs(y).toFixed(3)+'° '+(y<0?'ю.':'с.')+' ш. · '+Math.abs(x).toFixed(3)+'° '+(x<0?'з.':'в.')+' д.'}
+function read(x,y){
+ if(!ready||x< -180||x>=180||y<=-90||y>90)return
+ let n=index(x,y),c=mask[n]&3
+ $('coord').innerHTML='<span>'+xy(x,y)+'</span><strong>'+(c===1?raw[n]===-32768?'Нет высоты':fmt(raw[n])+' → '+fmt(z[n])+' м &nbsp; Δ '+sign(z[n]-raw[n])+' м':c===2?'Внутренний водоём':'Океан')+'</strong>'
+}
+function details(){
+ if(!ready)return
+ let q=hit||sites[selected],n=q.i*10000+q.j,ok=(mask[n]&3)===1&&raw[n]!==-32768
+ $('place').value=hit?'':selected;$('count').textContent=hit?'Своя точка':(selected+1)+' / '+sites.length
+ $('type').textContent=hit?'Проверка ячейки':q.kind+' · '+(q.count>1?q.index+' из '+q.count:q.measure)
+ $('name').textContent=hit?'Своя точка':(q.key==='Dustwall Mountains'&&q.index>1?'Пылестенные горы':q.title)
+ $('loc').textContent=xy(q.lon,q.lat)+' · FRIA'
+ $('numbers').innerHTML=ok?[['Toril GIS · DEM v4',fmt(raw[n])],[(ext()?'Расширенная':'Основная')+' модель',fmt(z[n])],['Поправка',sign(z[n]-raw[n])]].map(([l,t],i)=>'<div class="'+(i===1?'focus':'')+'"><span>'+l+'</span><b>'+t+' м</b></div>').join(''):'<p>У точки нет высоты суши.</p>'
+ chart(q);read(q.lon,q.lat)
+ let origin=hit?'':q.kind==='контроль'?'Высота оставлена без изменений. '+q.note:q.reason+(q.kind==='гипотеза'&&!ext()?' В основной модели здесь оставлена исходная высота.':'')
+ if(!hit&&q.kind!=='контроль')origin+=' '+(q.key==='Dustwall Mountains'&&q.index>1?'Положение выбрано по рельефу GIS.':q.key==='Yehimal Mountains'?'Положение Клаудспайра условно.':q.kind==='гребень'?'Место пика реконструировано.':'')
+ $('desc').innerHTML=hit?'<p>Выберите объект из списка для пояснения калибровки.</p>':'<p class="tag">'+origin+'</p><small><a href="'+q.url+'" target="_blank" rel="noopener">'+q.source+'</a></small>'
+ let info=ext()?data.info.alt:data.info.main
+ $('modeHint').textContent=(ext()?'Расширенная модель · более широкие склоны, гипотезы для Амна и Зуба Адамы, 2e для Глубоководья. ':'Основная модель · поправки только там, где есть числовые ориентиры. ')+'Изменено '+fmt(info.changed)+' ячеек, около '+fmt(info.km2)+' км² при R = 7140 км. На остальных участках сохранён Toril GIS.'
+}
+function chooseView(i){
+ view=i;[...$('views').children].forEach((b,j)=>{b.classList.toggle('on',i===j);b.setAttribute('aria-pressed',i===j)})
+ $('split').hidden=view!==3
+ $('badge').textContent=['Toril GIS · v4','Высота · м','Поправка · м','Исходная  |  Новая'][i]
+ let colors=i===2?'#43b9f5,#3a5155,#ffed89,#ffa63f,#eb572a,#bc2c59,#f58cd5':'#5a947c,#7ba87c,#aeb87b,#d7c285,#c9975d,#a16b4b,#82564c,#ba9e8e,#ded0bd,#fff'
+ let labels=i===2?['−350','0','+1','+800','+2000','+4000','+6500']:['0','180','500','1000','1800','2900','4200','5300','6200','8000+']
+ $('legend').innerHTML='<div class="strip" style="background:linear-gradient(to right,'+colors+')"></div><div class="key">'+labels.map(t=>'<span>'+t+'</span>').join('')+'</div>'
+ queue()
+}
+let pending=0
+function queue(){if(!pending)pending=requestAnimationFrame(()=>{pending=0;paint()})}
+function resize(){W=C.width=C.clientWidth;H=C.height=C.clientHeight;queue()}
+function fit(a,b,w,h){cx=a;cy=b;s=Math.min(W/w,H/h);queue()}
+function focus(){let q=hit||sites[selected],size=q.radius>30?2.4:q.radius>12?1.45:q.key==='Yehimal Mountains'?2:1;fit(q.lon,q.lat,size*1.65,size)}
+function setSite(i){selected=(i+sites.length)%sites.length;hit=null;details();focus()}
+function scene(){if(!ready)return;for(let j=0;j<delta.length;j+=3)z[delta[j]]=delta[j+(ext()?2:1)];details();queue()}
+function zoom(f,u=W/2,v=H/2){let [x,y]=at(u,v);s=clamp(s*f,Math.min(W/360,H/180),1300);cx=clamp(x-(u-W/2)/s,-180,180);cy=clamp(y+(v-H/2)/s,-90,90);queue()}
+function cutAt(u){cut=Math.round(clamp(100*u/W,1,99));$('slider').value=cut;queue()}
+async function unpack(d){let a=Uint8Array.from(atob(d),c=>c.charCodeAt(0));return new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer()}
+async function init(){
+ raw=new Int16Array(await unpack(data.raw));delete data.raw
+ mask=new Uint8Array(await unpack(data.mask));delete data.mask
+ delta=new Int32Array(await unpack(data.patch));delete data.patch
+ if(raw.length!==50000000||mask.length!==raw.length)throw Error('Неполная сетка')
+ z=raw.slice();ready=true;resize()
+ $('place').innerHTML='<option value="" disabled>Своя точка</option>'+sites.map((q,i)=>'<option value="'+i+'">'+String(i+1).padStart(2,'0')+' · '+short(q)+'</option>').join('')
+ $('place').onchange=e=>setSite(+e.target.value);$('prev').onclick=()=>setSite(selected-1);$('next').onclick=()=>setSite(selected+1)
+ Array.from($('views').children).forEach((b,i)=>b.onclick=()=>chooseView(i))
+ Array.from($('views2').children).forEach((b,i)=>b.onclick=()=>i===4?focus():fit(...[[0,0,360,180],[-52,32,63,54],[-55.6,10,14,9],[-48,33,28,17]][i]))
+ $('scenario').onchange=scene;$('pins').onchange=$('labels').onchange=queue;$('slider').oninput=e=>{cut=+e.target.value;queue()}
+ $('plus').onclick=()=>zoom(1.55);$('minus').onclick=()=>zoom(1/1.55)
+ C.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.28:1/1.28,e.offsetX,e.offsetY)}
+ C.onpointerdown=e=>{C.setPointerCapture(e.pointerId);drag={x:e.offsetX,y:e.offsetY,a:cx,b:cy,split:view===3&&Math.abs(e.offsetX-W*cut/100)<17}}
+ C.onpointermove=e=>{
+ if(drag){if(drag.split)cutAt(e.offsetX);else{cx=clamp(drag.a-(e.offsetX-drag.x)/s,-180,180);cy=clamp(drag.b+(e.offsetY-drag.y)/s,-90,90);queue()}}
+ read(...at(e.offsetX,e.offsetY))
+ }
+ C.onpointerup=e=>{
+ let q=drag;drag=null;if(!q||q.split||Math.hypot(e.offsetX-q.x,e.offsetY-q.y)>4)return
+ let [x,y]=at(e.offsetX,e.offsetY)
+ if($('pins').checked){let best=12,id=-1;sites.forEach((p,i)=>{let d=s*Math.hypot(x-p.lon,y-p.lat);if(d<best){best=d;id=i}});if(id>=0)return setSite(id)}
+ if(x< -180||x>=180||y<=-90||y>90)return
+ let pos=index(x,y),i=Math.floor(pos/10000),j=pos%10000;hit={i,j,lat:90-(i+.5)*cell,lon:(j+.5)*cell-180,radius:40};details();queue()
+ }
+ C.onpointercancel=()=>drag=null;C.onpointerleave=()=>{if(!drag)read((hit||sites[selected]).lon,(hit||sites[selected]).lat)}
+ new ResizeObserver(()=>{if(C.clientWidth!==W||C.clientHeight!==H)resize()}).observe($('pane'))
+ $('load').hidden=true;scene();chooseView(1);fit(-55.6,10,14,9);if(location.hash==='#world')fit(0,0,360,180)
+}
+init().catch(e=>$('load').textContent='Не удалось загрузить карту · '+e.message)
+</script></html>

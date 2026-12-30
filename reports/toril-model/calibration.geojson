@@ -1,0 +1,1441 @@
+{
+ "type": "FeatureCollection",
+ "name": "Toril GCS FRIA control cells",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Mount Speartop",
+    "title": "Спиртоп",
+    "kind": "пик",
+    "reason": "Цель перенесена на ячейку с меткой горы в GIS.",
+    "i": 1575,
+    "j": 3053,
+    "lon": -70.074,
+    "lat": 33.282,
+    "raw": 1471,
+    "m": 4420,
+    "alt": 4420,
+    "radius": 29,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "В Lands of Intrigue дано округление «почти 15 000 футов». Максимум Облачных Вершин в сетке — 1973 м.",
+    "measure": "вершина",
+    "ft": 14500,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 2949,
+    "delta_alt": 2949
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.074,
+     33.282
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Mount Kahdas",
+    "title": "Кахдас",
+    "kind": "пик",
+    "reason": "Цель перенесена на ячейку с меткой горы в GIS.",
+    "i": 1843,
+    "j": 3270,
+    "lon": -62.262,
+    "lat": 23.634,
+    "raw": 1157,
+    "m": 2377,
+    "alt": 2377,
+    "radius": 19,
+    "source": "Empires of the Shining Sea · Alimir Mountains / Marching Mountains",
+    "url": "https://www.scribd.com/document/635871713/Empires-of-the-Shining-Sea-Advanced-Dungeons-Dragons-Forgotten-Realms-BOX-SET-PDFDrive",
+    "note": "Алимирские горы, над истоками Маридфлоу. Сопоставлять с отдельным пиком.",
+    "measure": "вершина",
+    "ft": 7800,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 1220,
+    "delta_alt": 1220
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.262,
+     23.634
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Mount Phevos",
+    "title": "Февос",
+    "kind": "пик",
+    "reason": "Цель перенесена на ячейку с меткой горы в GIS.",
+    "i": 1857,
+    "j": 3276,
+    "lon": -62.046,
+    "lat": 23.13,
+    "raw": 2035,
+    "m": 2591,
+    "alt": 2591,
+    "radius": 21,
+    "source": "Empires of the Shining Sea · Alimir Mountains / Marching Mountains",
+    "url": "https://www.scribd.com/document/635871713/Empires-of-the-Shining-Sea-Advanced-Dungeons-Dragons-Forgotten-Realms-BOX-SET-PDFDrive",
+    "note": "Выше соседнего Кахдаса на 700 футов, около 213 м.",
+    "measure": "вершина",
+    "ft": 8500,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 556,
+    "delta_alt": 556
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -62.046,
+     23.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Kelvin's Cairn",
+    "title": "Курган Кельвина",
+    "kind": "перепад",
+    "reason": "К медиане суши в кольце 12–24 км добавлено 305 м над тундрой.",
+    "i": 1008,
+    "j": 2874,
+    "lon": -76.518,
+    "lat": 53.694,
+    "raw": 1,
+    "m": 306,
+    "alt": 306,
+    "radius": 8,
+    "source": "Р. А. Сальваторе · Sojourn и Passage to Dawn. Сверка с D&D Beyond",
+    "url": "https://www.dndbeyond.com/posts/861-encounter-of-the-week-jarlaxles-reversal",
+    "note": "Два романа и The North дают местный перепад. Вся окрестность 5 × 5 ячеек плоская. Не задаёт высоту над морем.",
+    "measure": "над тундрой",
+    "ft": 1000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 1,
+    "delta": 305,
+    "delta_alt": 305
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -76.518,
+     53.694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Wayrock",
+    "title": "Уэйрок · Wayrock",
+    "kind": "остров",
+    "reason": "Вершина привязана к центру острова. Окружающая вода сохранена.",
+    "i": 1493,
+    "j": 3696,
+    "lon": -46.926,
+    "lat": 36.234,
+    "raw": -35,
+    "m": 3353,
+    "alt": 3353,
+    "radius": 14,
+    "source": "Sea of Fallen Stars · Pirate Isles",
+    "url": "https://www.scribd.com/document/1056695124/Sea-of-the-Fallen-Stars",
+    "note": "По книге скалы поднимаются прямо из моря. В сетке остров сливается с уровнем акватории.",
+    "measure": "над морем",
+    "ft": 11000,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 3388,
+    "delta_alt": 3388
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -46.926,
+     36.234
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Earthspur",
+    "title": "Эртспур · Драконий остров",
+    "kind": "остров",
+    "reason": "Вершина привязана к знаку горы на Драконьем острове. Окружающая вода сохранена.",
+    "i": 1519,
+    "j": 3589,
+    "lon": -50.778,
+    "lat": 35.298,
+    "raw": -35,
+    "m": 2438,
+    "alt": 2438,
+    "radius": 18,
+    "source": "Sea of Fallen Stars · Pirate Isles",
+    "url": "https://www.scribd.com/document/1056695124/Sea-of-the-Fallen-Stars",
+    "note": "Гора на юге Драконьего острова служит ориентиром морякам. Не путать с одноимённым материковым хребтом.",
+    "measure": "высота горы",
+    "ft": 8000,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 2473,
+    "delta_alt": 2473
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -50.778,
+     35.298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Waterdeep",
+    "title": "Гора Глубоководья",
+    "kind": "ориентир",
+    "reason": "Одна ячейка к западу от города. В основной версии принято описание 3.5e, в альтернативной — 2e.",
+    "i": 1244,
+    "j": 2953,
+    "lon": -73.674,
+    "lat": 45.198,
+    "raw": 90,
+    "m": 457,
+    "alt": 213,
+    "radius": 5,
+    "source": "City of Splendors (2e) и City of Splendors: Waterdeep (3.5e)",
+    "url": "https://www.realmshelps.net/faerun/cities/w_castle_ward.shtml",
+    "note": "2e даёт 700 футов над волнами, 3.5e — около 1500 над морем. Привязка к городу. Обе версии сохранены.",
+    "measure": "две редакции",
+    "ft": 700,
+    "ft2": 1500,
+    "op": "или",
+    "index": 1,
+    "count": 1,
+    "delta": 367,
+    "delta_alt": 123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.674,
+     45.198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Thaymount",
+    "title": "Горы Тэймаунт",
+    "kind": "гребень",
+    "reason": "Самая высокая ячейка хребта принята за вершину. Точное положение неизвестно.",
+    "i": 1506,
+    "j": 3968,
+    "lon": -37.134,
+    "lat": 35.766,
+    "raw": 3039,
+    "m": 5182,
+    "alt": 5182,
+    "radius": 38,
+    "source": "Unapproachable East · Thaymount",
+    "url": "https://www.realmshelps.net/faerun/thay/index.shtml",
+    "note": "Книга описывает цепь вулканов. Одиночный значок вулкана Thaymount в GIS лежит вне её контура.",
+    "measure": "верх хребта",
+    "ft": 17000,
+    "ft2": null,
+    "op": ">",
+    "index": 1,
+    "count": 1,
+    "delta": 2143,
+    "delta_alt": 2143
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -37.134,
+     35.766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Gnollwatch Mountains",
+    "title": "Хазайл · Гнолльвотч",
+    "kind": "гребень",
+    "reason": "Самая высокая ячейка хребта принята за вершину. Точное положение неизвестно.",
+    "i": 2232,
+    "j": 3747,
+    "lon": -45.09,
+    "lat": 9.63,
+    "raw": 2788,
+    "m": 3509,
+    "alt": 3509,
+    "radius": 32,
+    "source": "Shining South · Dambrath, The Gnollwatch Mountains",
+    "url": "https://www.realmshelps.net/faerun/dambrath/index.shtml",
+    "note": "FR16 даёт 11 500 футов. В Shining South есть дополнительный ориентир — лёгкий снег около пяти месяцев.",
+    "measure": "верх хребта",
+    "ft": 11512,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 721,
+    "delta_alt": 721
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -45.09,
+     9.63
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Thesk Mountains",
+    "title": "Тескские горы",
+    "kind": "гребень",
+    "reason": "Самая высокая ячейка хребта принята за вершину. Точное положение неизвестно.",
+    "i": 1478,
+    "j": 3845,
+    "lon": -41.562,
+    "lat": 36.774,
+    "raw": 1910,
+    "m": 2134,
+    "alt": 2134,
+    "radius": 24,
+    "source": "Unapproachable East · Thesk Mountains",
+    "url": "https://www.realmshelps.net/faerun/thesk/index.shtml",
+    "note": "Восток Фаэруна. Несмотря на умеренную высоту, хребет описан как крутой и труднопроходимый.",
+    "measure": "верх хребта",
+    "ft": 7000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 1,
+    "delta": 224,
+    "delta_alt": 224
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -41.562,
+     36.774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Marching Mountains",
+    "title": "Гоммат · Марширующие горы",
+    "kind": "гребень",
+    "reason": "Самая высокая ячейка хребта принята за вершину. Точное положение неизвестно.",
+    "i": 1791,
+    "j": 3162,
+    "lon": -66.15,
+    "lat": 25.506,
+    "raw": 2098,
+    "m": 2591,
+    "alt": 2591,
+    "radius": 28,
+    "source": "Empires of the Shining Sea · Alimir Mountains / Marching Mountains",
+    "url": "https://www.scribd.com/document/635871713/Empires-of-the-Shining-Sea-Advanced-Dungeons-Dragons-Forgotten-Realms-BOX-SET-PDFDrive",
+    "note": "Оголённые склоны выше 7200 футов. Книга даёт местный ориентир для леса.",
+    "measure": "верх хребта",
+    "ft": 8500,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 493,
+    "delta_alt": 493
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.15,
+     25.506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Lhairghual - the West Wall",
+    "title": "Халруаа · Западная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2167,
+    "j": 3398,
+    "lon": -57.654,
+    "lat": 11.97,
+    "raw": 2349,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Сведения относятся к нескольким пикам каждой Стены. Высота перевалов неизвестна.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 1,
+    "count": 3,
+    "delta": 3747,
+    "delta_alt": 3747
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -57.654,
+     11.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Lhairghual - the West Wall",
+    "title": "Халруаа · Западная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2209,
+    "j": 3319,
+    "lon": -60.498,
+    "lat": 10.458,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Сведения относятся к нескольким пикам каждой Стены. Высота перевалов неизвестна.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 2,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.498,
+     10.458
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Lhairghual - the West Wall",
+    "title": "Халруаа · Западная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2278,
+    "j": 3303,
+    "lon": -61.074,
+    "lat": 7.974,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Сведения относятся к нескольким пикам каждой Стены. Высота перевалов неизвестна.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 3,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -61.074,
+     7.974
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Nathaghal - the North Wall",
+    "title": "Халруаа · Северная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2167,
+    "j": 3470,
+    "lon": -55.062,
+    "lat": 11.97,
+    "raw": 2286,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Для оценки осадков важны также разрывы в хребте и высота перевалов.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 1,
+    "count": 3,
+    "delta": 3810,
+    "delta_alt": 3810
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -55.062,
+     11.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Nathaghal - the North Wall",
+    "title": "Халруаа · Северная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2137,
+    "j": 3542,
+    "lon": -52.47,
+    "lat": 13.05,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Для оценки осадков важны также разрывы в хребте и высота перевалов.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 2,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -52.47,
+     13.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Nathaghal - the North Wall",
+    "title": "Халруаа · Северная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2161,
+    "j": 3591,
+    "lon": -50.706,
+    "lat": 12.186,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Для оценки осадков важны также разрывы в хребте и высота перевалов.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 3,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -50.706,
+     12.186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Muaroghal - the East Wall",
+    "title": "Халруаа · Восточная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2190,
+    "j": 3560,
+    "lon": -51.822,
+    "lat": 11.142,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Наибольшая разница из трёх Стен. Не поднимать всю область до этой отметки.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 1,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.822,
+     11.142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Muaroghal - the East Wall",
+    "title": "Халруаа · Восточная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2256,
+    "j": 3557,
+    "lon": -51.93,
+    "lat": 8.766,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Наибольшая разница из трёх Стен. Не поднимать всю область до этой отметки.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 2,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.93,
+     8.766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Muaroghal - the East Wall",
+    "title": "Халруаа · Восточная Стена",
+    "kind": "гребень",
+    "reason": "На каждой Стене выбраны три разнесённых пика с минимальной высотой из книги.",
+    "i": 2315,
+    "j": 3581,
+    "lon": -51.066,
+    "lat": 6.642,
+    "raw": 1973,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 45,
+    "source": "Shining South · Halruaa, The Walls",
+    "url": "https://www.realmshelps.net/faerun/halruaa/index.shtml",
+    "note": "Наибольшая разница из трёх Стен. Не поднимать всю область до этой отметки.",
+    "measure": "несколько пиков",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≥",
+    "index": 3,
+    "count": 3,
+    "delta": 4123,
+    "delta_alt": 4123
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -51.066,
+     6.642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Dustwall Mountains",
+    "title": "Гнев Адамы · Пылестенные горы",
+    "kind": "гребень",
+    "reason": "Самая высокая ячейка хребта принята за вершину. Точное положение неизвестно.",
+    "i": 1954,
+    "j": 4290,
+    "lon": -25.542,
+    "lat": 19.638,
+    "raw": 3364,
+    "m": 6706,
+    "alt": 6706,
+    "radius": 46,
+    "source": "Shining South · The Shining Lands, The Dustwall",
+    "url": "https://anyflip.com/myubd/bcxx/basic/101-150",
+    "note": "Главный водораздел с Раурином. Многие вершины центрального гребня достигают 15 000 футов.",
+    "measure": "верх хребта",
+    "ft": 22000,
+    "ft2": null,
+    "op": ">",
+    "index": 1,
+    "count": 5,
+    "delta": 3342,
+    "delta_alt": 3342
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -25.542,
+     19.638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Dustwall Mountains",
+    "title": "Гнев Адамы · Пылестенные горы",
+    "kind": "гребень",
+    "reason": "Один из четырёх дополнительных пиков центрального гребня в сценарии модели. Принято 15 000 футов.",
+    "i": 1957,
+    "j": 4266,
+    "lon": -26.406,
+    "lat": 19.53,
+    "raw": 2585,
+    "m": 4572,
+    "alt": 4572,
+    "radius": 46,
+    "source": "Shining South · The Shining Lands, The Dustwall",
+    "url": "https://anyflip.com/myubd/bcxx/basic/101-150",
+    "note": "Главный водораздел с Раурином. Многие вершины центрального гребня достигают 15 000 футов.",
+    "measure": "верх хребта",
+    "ft": 22000,
+    "ft2": null,
+    "op": ">",
+    "index": 2,
+    "count": 5,
+    "delta": 1987,
+    "delta_alt": 1987
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -26.406,
+     19.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Dustwall Mountains",
+    "title": "Гнев Адамы · Пылестенные горы",
+    "kind": "гребень",
+    "reason": "Один из четырёх дополнительных пиков центрального гребня в сценарии модели. Принято 15 000 футов.",
+    "i": 1946,
+    "j": 4434,
+    "lon": -20.358,
+    "lat": 19.926,
+    "raw": 2211,
+    "m": 4572,
+    "alt": 4572,
+    "radius": 46,
+    "source": "Shining South · The Shining Lands, The Dustwall",
+    "url": "https://anyflip.com/myubd/bcxx/basic/101-150",
+    "note": "Главный водораздел с Раурином. Многие вершины центрального гребня достигают 15 000 футов.",
+    "measure": "верх хребта",
+    "ft": 22000,
+    "ft2": null,
+    "op": ">",
+    "index": 3,
+    "count": 5,
+    "delta": 2361,
+    "delta_alt": 2361
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -20.358,
+     19.926
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Dustwall Mountains",
+    "title": "Гнев Адамы · Пылестенные горы",
+    "kind": "гребень",
+    "reason": "Один из четырёх дополнительных пиков центрального гребня в сценарии модели. Принято 15 000 футов.",
+    "i": 2003,
+    "j": 4317,
+    "lon": -24.57,
+    "lat": 17.874,
+    "raw": 2236,
+    "m": 4572,
+    "alt": 4572,
+    "radius": 46,
+    "source": "Shining South · The Shining Lands, The Dustwall",
+    "url": "https://anyflip.com/myubd/bcxx/basic/101-150",
+    "note": "Главный водораздел с Раурином. Многие вершины центрального гребня достигают 15 000 футов.",
+    "measure": "верх хребта",
+    "ft": 22000,
+    "ft2": null,
+    "op": ">",
+    "index": 4,
+    "count": 5,
+    "delta": 2336,
+    "delta_alt": 2336
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -24.57,
+     17.874
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Dustwall Mountains",
+    "title": "Гнев Адамы · Пылестенные горы",
+    "kind": "гребень",
+    "reason": "Один из четырёх дополнительных пиков центрального гребня в сценарии модели. Принято 15 000 футов.",
+    "i": 1926,
+    "j": 4384,
+    "lon": -22.158,
+    "lat": 20.646,
+    "raw": 2162,
+    "m": 4572,
+    "alt": 4572,
+    "radius": 46,
+    "source": "Shining South · The Shining Lands, The Dustwall",
+    "url": "https://anyflip.com/myubd/bcxx/basic/101-150",
+    "note": "Главный водораздел с Раурином. Многие вершины центрального гребня достигают 15 000 футов.",
+    "measure": "верх хребта",
+    "ft": 22000,
+    "ft2": null,
+    "op": ">",
+    "index": 5,
+    "count": 5,
+    "delta": 2410,
+    "delta_alt": 2410
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -22.158,
+     20.646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Small Teeth",
+    "title": "Малые Зубья",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1616,
+    "j": 3051,
+    "lon": -70.146,
+    "lat": 31.806,
+    "raw": 1784,
+    "m": 1784,
+    "alt": 2504,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Не определено, какие точки усредняли. Величина больше даже максимума сетки.",
+    "measure": "средняя в книге",
+    "ft": 8000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 4,
+    "delta": 0,
+    "delta_alt": 720
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.146,
+     31.806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Small Teeth",
+    "title": "Малые Зубья",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1627,
+    "j": 3129,
+    "lon": -67.338,
+    "lat": 31.41,
+    "raw": 1784,
+    "m": 1784,
+    "alt": 2504,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Не определено, какие точки усредняли. Величина больше даже максимума сетки.",
+    "measure": "средняя в книге",
+    "ft": 8000,
+    "ft2": null,
+    "op": "≈",
+    "index": 2,
+    "count": 4,
+    "delta": 0,
+    "delta_alt": 720
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.338,
+     31.41
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Small Teeth",
+    "title": "Малые Зубья",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1619,
+    "j": 3072,
+    "lon": -69.39,
+    "lat": 31.698,
+    "raw": 1784,
+    "m": 1784,
+    "alt": 2504,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Не определено, какие точки усредняли. Величина больше даже максимума сетки.",
+    "measure": "средняя в книге",
+    "ft": 8000,
+    "ft2": null,
+    "op": "≈",
+    "index": 3,
+    "count": 4,
+    "delta": 0,
+    "delta_alt": 720
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -69.39,
+     31.698
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Small Teeth",
+    "title": "Малые Зубья",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1622,
+    "j": 3092,
+    "lon": -68.67,
+    "lat": 31.59,
+    "raw": 1596,
+    "m": 1596,
+    "alt": 2240,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Не определено, какие точки усредняли. Величина больше даже максимума сетки.",
+    "measure": "средняя в книге",
+    "ft": 8000,
+    "ft2": null,
+    "op": "≈",
+    "index": 4,
+    "count": 4,
+    "delta": 0,
+    "delta_alt": 644
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.67,
+     31.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Troll Mountains",
+    "title": "Тролльи горы",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1546,
+    "j": 3232,
+    "lon": -63.63,
+    "lat": 34.326,
+    "raw": 1973,
+    "m": 1973,
+    "alt": 4537,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Среднюю высоту гор из FR3 нельзя подменять средним по площади полигона.",
+    "measure": "средняя в книге",
+    "ft": 11000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 5,
+    "delta": 0,
+    "delta_alt": 2564
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.63,
+     34.326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Troll Mountains",
+    "title": "Тролльи горы",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1564,
+    "j": 3238,
+    "lon": -63.414,
+    "lat": 33.678,
+    "raw": 1784,
+    "m": 1784,
+    "alt": 4103,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Среднюю высоту гор из FR3 нельзя подменять средним по площади полигона.",
+    "measure": "средняя в книге",
+    "ft": 11000,
+    "ft2": null,
+    "op": "≈",
+    "index": 2,
+    "count": 5,
+    "delta": 0,
+    "delta_alt": 2319
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.414,
+     33.678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Troll Mountains",
+    "title": "Тролльи горы",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1553,
+    "j": 3249,
+    "lon": -63.018,
+    "lat": 34.074,
+    "raw": 1471,
+    "m": 1471,
+    "alt": 3383,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Среднюю высоту гор из FR3 нельзя подменять средним по площади полигона.",
+    "measure": "средняя в книге",
+    "ft": 11000,
+    "ft2": null,
+    "op": "≈",
+    "index": 3,
+    "count": 5,
+    "delta": 0,
+    "delta_alt": 1912
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.018,
+     34.074
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Troll Mountains",
+    "title": "Тролльи горы",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1583,
+    "j": 3237,
+    "lon": -63.45,
+    "lat": 32.994,
+    "raw": 1031,
+    "m": 1031,
+    "alt": 2371,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Среднюю высоту гор из FR3 нельзя подменять средним по площади полигона.",
+    "measure": "средняя в книге",
+    "ft": 11000,
+    "ft2": null,
+    "op": "≈",
+    "index": 4,
+    "count": 5,
+    "delta": 0,
+    "delta_alt": 1340
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.45,
+     32.994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Troll Mountains",
+    "title": "Тролльи горы",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии средняя высота группы выбранных пиков приравнена к оценке FR3.",
+    "i": 1559,
+    "j": 3223,
+    "lon": -63.954,
+    "lat": 33.858,
+    "raw": 1031,
+    "m": 1031,
+    "alt": 2371,
+    "radius": 28,
+    "source": "FR3 Empires of the Sands · Amn, Geography and Climate",
+    "url": "https://doczz.net/doc/1555201/complete-forgotten-realms--fr--series",
+    "note": "Среднюю высоту гор из FR3 нельзя подменять средним по площади полигона.",
+    "measure": "средняя в книге",
+    "ft": 11000,
+    "ft2": null,
+    "op": "≈",
+    "index": 5,
+    "count": 5,
+    "delta": 0,
+    "delta_alt": 1340
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -63.954,
+     33.858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Adama's Tooth",
+    "title": "Зуб Адамы · у Хуорма",
+    "kind": "гипотеза",
+    "reason": "Только в расширенной версии добавлен перепад FR16 над медианой суши на расстоянии 12–24 км.",
+    "i": 2004,
+    "j": 4237,
+    "lon": -27.45,
+    "lat": 17.838,
+    "raw": 718,
+    "m": 718,
+    "alt": 6961,
+    "radius": 24,
+    "source": "FR16 The Shining South · Huorm",
+    "url": "https://www.scribd.com/document/500590147/Forgotten-Realms-The-Shining-South",
+    "note": "Отдельная гора. В 4e дан нижний предел 2000 футов над берегом. Нулевой уровень иной. Не смешивать с Гневом Адамы.",
+    "measure": "над равниной",
+    "ft": 21000,
+    "ft2": null,
+    "op": "=",
+    "index": 1,
+    "count": 1,
+    "delta": 0,
+    "delta_alt": 6243
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -27.45,
+     17.838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Yehimal Mountains",
+    "title": "Клаудспайр · Йехимал",
+    "kind": "диапазон",
+    "reason": "Вершины выше 10 км понижены. Максимум основной модели взят в середине оценки Гринвуда, расширенной — у верхней границы.",
+    "i": 2076,
+    "j": 4789,
+    "lon": -7.578,
+    "lat": 15.246,
+    "raw": 11124,
+    "m": 10820,
+    "alt": 10972,
+    "radius": 0,
+    "source": "Эд Гринвуд · 27 января 2020",
+    "url": "https://www.sageadvice.eu/whats-the-tallest-mountain-in-the-forgotten-realms/amp/",
+    "note": "Гринвуд указывает район южнее подписи Kun-Yen Shan в атласе Фонстад. Неизвестно, совпадает ли максимум сетки с вершиной.",
+    "measure": "оценка автора",
+    "ft": 35000,
+    "ft2": 36000,
+    "op": "–",
+    "index": 1,
+    "count": 1,
+    "delta": -304,
+    "delta_alt": -152
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.578,
+     15.246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Ice Mountains",
+    "title": "Ледяные горы",
+    "kind": "гребень",
+    "reason": "Ориентир в 20 000 футов для северных хребтов. Повышена только высшая ячейка с окрестностью.",
+    "i": 1005,
+    "j": 3164,
+    "lon": -66.078,
+    "lat": 53.802,
+    "raw": 5863,
+    "m": 6096,
+    "alt": 6096,
+    "radius": 22,
+    "source": "Silver Marches · Ice Mountains",
+    "url": "heights.md",
+    "note": "Ориентир в 20 000 футов для северных хребтов. Повышена только высшая ячейка с окрестностью.",
+    "measure": "пики",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 1,
+    "delta": 233,
+    "delta_alt": 233
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.078,
+     53.802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "High Horn",
+    "title": "Высокий Рог",
+    "kind": "контроль",
+    "reason": "Без вмешательства. Точка крепости. В описаниях фигурируют перевал и высота пика. Нулевой уровень не указан.",
+    "i": 1428,
+    "j": 3310,
+    "lon": -60.822,
+    "lat": 38.574,
+    "raw": 1031,
+    "m": 1031,
+    "alt": 1031,
+    "radius": 0,
+    "source": "Cormyr · High Horn",
+    "url": "https://anyflip.com/heuo/egix/basic/51-100",
+    "note": "Точка крепости. В описаниях фигурируют перевал и высота пика. Нулевой уровень не указан.",
+    "measure": "основание неясно",
+    "ft": 1000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 1,
+    "delta": 0,
+    "delta_alt": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -60.822,
+     38.574
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Nether Mountains",
+    "title": "Башня Фхуары · Нетерские горы",
+    "kind": "контроль",
+    "reason": "Без вмешательства. Candlekeep. Черновой персонаж Шенда, западный склон. Не отметка гребня. Точная позиция башни неизвестна.",
+    "i": 1094,
+    "j": 3110,
+    "lon": -68.022,
+    "lat": 50.598,
+    "raw": 3685,
+    "m": 3685,
+    "alt": 3685,
+    "radius": 0,
+    "source": "Стивен Шенд · Fem liches?, 12 декабря 2004 · ZIP",
+    "url": "https://www.candlekeep.com/downloads/S_Schend_%282004-2016%29.zip",
+    "note": "Candlekeep. Черновой персонаж Шенда, западный склон. Не отметка гребня. Точная позиция башни неизвестна.",
+    "measure": "склон",
+    "ft": 2300,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 1,
+    "delta": 0,
+    "delta_alt": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.022,
+     50.598
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Star Mounts",
+    "title": "Звёздные горы",
+    "kind": "контроль",
+    "reason": "Без вмешательства. Автор любительской карты ориентировался на Нетерские горы. Надёжной числовой отметки из первоисточника не найдено.",
+    "i": 1179,
+    "j": 3080,
+    "lon": -69.102,
+    "lat": 47.538,
+    "raw": 1973,
+    "m": 1973,
+    "alt": 1973,
+    "radius": 0,
+    "source": "Обсуждение карты высот Фаэруна · Reddit",
+    "url": "https://www.reddit.com/r/Forgotten_Realms/comments/1qgfqyv/",
+    "note": "Автор любительской карты ориентировался на Нетерские горы. Надёжной числовой отметки из первоисточника не найдено.",
+    "measure": "реконструкция",
+    "ft": null,
+    "ft2": null,
+    "op": "",
+    "index": 1,
+    "count": 1,
+    "delta": 0,
+    "delta_alt": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -69.102,
+     47.538
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "key": "Spine of the World",
+    "title": "Хребет Мира",
+    "kind": "контроль",
+    "reason": "Без вмешательства. Уже есть пики выше ориентира. В книге нет однозначного верхнего предела.",
+    "i": 1025,
+    "j": 3011,
+    "lon": -71.586,
+    "lat": 53.082,
+    "raw": 6959,
+    "m": 6959,
+    "alt": 6959,
+    "radius": 0,
+    "source": "Silver Marches · Ice Mountains",
+    "url": "heights.md",
+    "note": "Уже есть пики выше ориентира. В книге нет однозначного верхнего предела.",
+    "measure": "пики",
+    "ft": 20000,
+    "ft2": null,
+    "op": "≈",
+    "index": 1,
+    "count": 1,
+    "delta": 0,
+    "delta_alt": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.586,
+     53.082
+    ]
+   }
+  }
+ ]
+}

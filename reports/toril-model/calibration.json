@@ -1,0 +1,30 @@
+{
+  "main": {
+    "changed": 7386,
+    "up": 7353,
+    "down": 33,
+    "max_gain": 4123,
+    "max_loss": -304,
+    "km2": 138832,
+    "summit": 10820,
+    "areas": 20
+  },
+  "alt": {
+    "changed": 13473,
+    "up": 13440,
+    "down": 33,
+    "max_gain": 6243,
+    "max_loss": -152,
+    "km2": 249401,
+    "summit": 10972,
+    "areas": 22
+  },
+  "anchors": 41,
+  "native_land_cells": 10767385,
+  "inputs": "Toril GIS 2026-12-18_2 DEM v4",
+  "sha256": {
+    "toril-1372-delta.tif": "7a1ccb10e88ce809dc5670bd1835504e63695e9cf67e982eb5d2eac06ab40613",
+    "toril-1372-extended.tif": "3001c0fd20c784742d48371d54a826bb796d96ad4b32308dc08eba4916b396f3",
+    "toril-1372.tif": "a2ec9bb6cb40866b71605188c36cd891e5ce6962cab09eac09dfd8530fb2d3fe"
+  }
+}
