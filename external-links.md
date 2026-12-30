@@ -124,6 +124,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20040816a>
 
+- `src/content/posts/eberron/barbarians.mdx`
 - `src/content/posts/eberron/dragonmarks-goblins.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20040920a>
@@ -149,6 +150,10 @@
 
 - `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050207a>
+
+- `src/content/posts/eberron/bards.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050404a>
 
 - `src/content/posts/eberron/dragonmarks-lycanthropes.mdx`
@@ -168,6 +173,7 @@
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20051107a>
 
+- `src/content/posts/eberron/barbarians.mdx`
 - `src/content/posts/eberron/dragonmarks-halflings.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20060109a>
@@ -193,6 +199,10 @@
 ## <http://archive.wizards.com/default.asp?x=dnd/ex/20060802b>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/fict/20060612a>
+
+- `src/content/posts/eberron/barbarians.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/frcc/20070328>
 
@@ -1000,6 +1010,10 @@
 ## <http://dnd.wizards.com/articles/unearthed-arcana/artificer>
 
 - `src/content/posts/translations/tribality-unearthed-arcana-artificer-breakdown.mdx`
+
+## <http://dnd.wizards.com/articles/unearthed-arcana/artificer-revisited>
+
+- `src/content/posts/eberron/dm-artificer.mdx`
 
 ## <http://dnd.wizards.com/dungeons-and-dragons/story>
 
@@ -8783,6 +8797,10 @@
 ## <https://keith-baker.com/dragonmarks-the-aurum>
 
 - `src/content/posts/eberron/aurum-concordians.mdx`
+
+## <https://keith-baker.com/dragonmarks-warlocks>
+
+- `src/content/posts/eberron/ifaq-blood-hunters.mdx`
 
 ## <https://keith-baker.com/druids-in-eberron>
 

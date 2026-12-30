@@ -1,0 +1,48 @@
+[
+  {
+    "term": "Xanathar",
+    "typos": ["Xanthar"],
+    "reject": ["Ксанатар", "Ксантар"],
+    "expected": "Занатар",
+    "context": "Имена в D&D, в том числе сокращённое название книги",
+    "evidence": "translation-rules/terminology.md"
+  },
+  {
+    "term": "Monstrosity",
+    "typos": ["Monstrousity"],
+    "expected": "монстр",
+    "context": "Тип существа, D&D 5e",
+    "evidence": "src/content/posts/translations/srd-51-monsters.mdx"
+  },
+  {
+    "term": "Greyhawk",
+    "source": "Living Greyhawk",
+    "accept": "Living Greyhawk",
+    "context": "Название организованной кампании",
+    "evidence": "src/content/posts/forgotten-realms/adventure-locales-the-ruined-village-square.mdx"
+  },
+  {
+    "term": "Power attack",
+    "source": "make a Power attack",
+    "accept": "атаку силой",
+    "section": "Способности, общие для всех демонов Мистары",
+    "context": "Мистара, правила Бессмертных, расход очков силы",
+    "evidence": "src/content/posts/translations/monster-encyclopedia-vrock.mdx"
+  },
+  {
+    "term": "combat advantage",
+    "reject": ["боевое превосходство"],
+    "expected": "боевое преимущество",
+    "source": "combat advantage",
+    "context": "D&D 4e, боевая механика",
+    "evidence": "src/content/posts/translations/monster-encyclopedia-jackalwere.mdx"
+  },
+  {
+    "term": "line of acid",
+    "source": "line of acid",
+    "reject": ["линия кислоты"],
+    "expected": "струя кислоты",
+    "context": "Линейное дыхательное оружие",
+    "evidence": "translation-glossary.md"
+  }
+]

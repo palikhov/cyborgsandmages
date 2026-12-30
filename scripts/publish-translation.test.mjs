@@ -41,6 +41,23 @@ function fixture(t, difficulty = 'КС') {
   return { root, manifest, registryContents };
 }
 
+test('each publication stage exposes glossary and earlier translation conflicts for review', async t => {
+  const { root, manifest } = fixture(t);
+  const file = join(root, article);
+  const previous = 'src/content/posts/translations/old.mdx';
+  const content = readFileSync(file, 'utf8');
+  writeFileSync(join(root, previous), content.replace('2026-09-17', '2026-09-16') + 'Занатар (*Xanathar*).\n');
+  writeFileSync(file, content + 'Ксанатар (*Xanathar*). Урон светом (*radiant damage*).\n');
+  for (const mode of ['validate', 'preview', 'apply', 'check']) {
+    const report = await publishTranslation(root, manifest, mode);
+    assert.equal(report.ok, true, JSON.stringify(report.errors));
+    assert.ok(report.terminology.coverage.glossaryEntries > 3);
+    assert.ok(report.terminology.diagnostics.some(d => d.reference === previous && d.term === 'Xanathar'));
+    assert.ok(report.warnings.some(message => message.includes('лучистый урон')));
+    assert.ok(readFileSync(file, 'utf8').includes('Ксанатар'));
+  }
+});
+
 test('all four publication modes use the saved source and preserve preview/apply/check semantics', async t => {
   const { root, manifest, registryContents } = fixture(t);
   const before = registryContents();

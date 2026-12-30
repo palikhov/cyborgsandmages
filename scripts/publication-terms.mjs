@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { safePath } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { readSourceSnapshot } from './audit-translation-terms.mjs';
 import { checkTerms, parseGlossary } from './translation-terminology.mjs';
+import { loadConcordance } from './translation-concordance.mjs';
 
 // Old publication manifests can still be checked offline after their source cache expires.
 export function publicationTerms(root, article, manifest) {
@@ -9,11 +10,13 @@ export function publicationTerms(root, article, manifest) {
   const snapshot = manifest.sourceSnapshot
     ? readSourceSnapshot(manifest.sourceSnapshot, manifest.canonicalUrl ?? article.original?.url, manifest.verifiedAliases)
     : undefined;
+  const coverage = {};
   const diagnostics = checkTerms(article, glossary, {
+    coverage, path: manifest.article, corpus: loadConcordance(root), cacheRoot: root, raw: article.text,
     originalTitle: snapshot?.title ?? manifest.originalTitle ?? '',
     sourceText: snapshot?.text ?? '',
   });
-  return { sourceChecked: Boolean(snapshot), diagnostics };
+  return { sourceChecked: Boolean(snapshot), coverage, diagnostics };
 }
 
 export function formatFinding(path, finding) {

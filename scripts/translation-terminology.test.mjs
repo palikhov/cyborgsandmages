@@ -6,7 +6,8 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { parseArticle } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { saveSource } from '../.agents/skills/translate-publish-article/scripts/source-cache.mjs';
 import { parseGlossary, selectTerms, checkTerms } from './translation-terminology.mjs';
-import { auditLatest, readSourceSnapshot } from './audit-translation-terms.mjs';
+import { auditCategory, auditLatest, readSourceSnapshot } from './audit-translation-terms.mjs';
+import { loadConcordance } from './translation-concordance.mjs';
 
 const glossary = [
   '| Оригинал | Перевод | Контекст | Примечания |',
@@ -157,4 +158,81 @@ test('archive uses publication dates with stable ties, scans selected bad bodies
   assert.equal(report.scanned, 2);
   assert.deepEqual(report.files.map(item => basename(item.article)), ['new-a.mdx', 'new-b.mdx']);
   assert.ok(report.files.every(item => item.diagnostics.some(hit => hit.severity === 'error')));
+});
+
+test('all glossary rows, aliases, contextual choices and inflected words participate in review', () => {
+  const custom = parseGlossary([
+    '| Xanathar | Занатар | имя | |',
+    '| radiant damage | лучистый урон | вид урона | |',
+    '| cold iron / frost iron | холодное железо | | |',
+    '| party | группа | игра | |',
+    '| party | вечеринка | праздник | |',
+    '| Waystone | путевой камень | | |',
+  ].join('\n'));
+  const sourceText = 'Xanathar’s party suffers <em>radiant</em> damage. Frost iron. Waystone.';
+  const coverage = {};
+  const correct = article('У Занатара на вечеринке. Пять единиц лучистого урона. Из холодного железа. У путевого камня.');
+  assert.deepEqual(checkTerms(parseArticle(correct), custom, { sourceText, coverage }), []);
+  assert.equal(coverage.selected, 6);
+  const bad = article('Занатар. У Ксанатара на вечеринке. Урон излучением (*radiant damage*).');
+  const findings = checkTerms(parseArticle(bad), custom, { sourceText });
+  for (const term of ['Xanathar', 'radiant damage', 'Frost iron', 'Waystone']) {
+    assert.ok(findings.some(d => d.term === term && d.source && d.severity === 'warning'), term);
+  }
+  assert.ok(findings.some(d => d.line === lineOf(bad, 'Ксанатара') && d.kind === 'spelling'));
+});
+
+test('a second, wrong bilingual pair is flagged even without a snapshot, including image alt', () => {
+  const custom = parseGlossary('| warlock | колдун | класс | |');
+  const text = article('Колдун (*warlock*).\n\n![Чернокнижник (warlock)](/images/a.jpg)\n\n`Ложь (warlock)`');
+  const hits = checkTerms(parseArticle(text), custom);
+  assert.equal(hits.length, 1);
+  assert.equal(hits[0].line, lineOf(text, 'Чернокнижник'));
+  assert.match(hits[0].message, /колдун/);
+});
+
+test('earlier translations supply attributed examples, including shortened possessives, but never override the dictionary', t => {
+  const root = workspace(t);
+  const dir = 'src/content/posts/translations';
+  mkdirSync(join(root, dir), {recursive: true});
+  const previous = dir + '/book.mdx';
+  const body = '«Руководство Занатара обо всём» (*Xanathar’s Guide to Everything*). Повелитель Клинков (*Lord of Blades*).';
+  writeFileSync(join(root, previous), article(body, { date: '2026-12-01' }));
+  for (const [name, date] of [['later', '2026-12-07'], ['self', '2026-11-01'], ['draft', '2026-12-01']]) {
+    const text = article('Ксанатар (*Xanathar*).', { date });
+    writeFileSync(join(root, dir, name + '.mdx'), name === 'draft' ? text.replace('title:', 'draft: true\ntitle:') : text);
+  }
+  const path = dir + '/self.mdx';
+  const content = parseArticle(article('В книге Ксанатара. Властелин Клинков.'));
+  const options = { corpus: loadConcordance(root), path, sourceText: "Xanathar's subclasses. Lord of Blades." };
+  const hits = checkTerms(content, [], options);
+  assert.ok(hits.some(d => d.term === 'Xanathar' && d.reference === previous && d.expected.includes('Занатара')));
+  assert.ok(hits.some(d => d.term === 'Lord of Blades' && d.expected.includes('Повелитель Клинков')));
+  const override = parseGlossary('| Xanathar | Ксанатар | | |');
+  assert.ok(!checkTerms(content, override, options).some(d => d.term === 'Xanathar'));
+  writeFileSync(join(root, previous), article('Другая книга.', { date: '2026-12-01' }));
+  const updated = checkTerms(content, [], { ...options, corpus: loadConcordance(root) });
+  assert.ok(!updated.some(d => d.reference === previous || d.term === 'Lord of Blades'));
+  assert.deepEqual(updated.map(d => [d.term, d.reference]), [['Xanathar', 'translation-rules/terminology.md']]);
+});
+
+test('category includes all its MDX files and fails on an incomplete supplied snapshot index', t => {
+  const root = workspace(t);
+  const dir = 'src/content/posts/eberron';
+  mkdirSync(join(root, dir), {recursive: true});
+  writeFileSync(join(root, 'translation-glossary.md'), glossary);
+  writeFileSync(join(root, dir, 'a.mdx'), article('Один'));
+  writeFileSync(join(root, dir, 'b.mdx'), article('Два'));
+  const report = auditCategory(root, 'eberron', {});
+  assert.equal(report.scanned, 2);
+  assert.equal(report.sourceChecked, 0);
+  assert.equal(report.errors, 2);
+  assert.equal(report.ok, false);
+  assert.throws(() => auditCategory(root, '../'));
+});
+
+test('English labels are allowed, but a Russian instruction in parentheses is checked', () => {
+  const text = article('Класс Сложности (*Difficulty Class*, DC). КС 15 (*DC 15*). КС управления (*Control DC*).\n\nСделайте бросок (проверка DC 15).');
+  const found = diagnostics(text, 'DC 15').filter(d => d.message.includes('DC') && !d.kind);
+  assert.deepEqual(found.map(d => d.line), [lineOf(text, 'Сделайте')]);
 });

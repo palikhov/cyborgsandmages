@@ -1,0 +1,111 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Магия и климат Фаэруна · 1372 ЛД</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#182d36;font:16px/1.48 "Segoe UI",sans-serif}main{max-width:1560px;margin:auto;padding:2.3vw}h1,h2,h3,p{margin:0 0 .6em}h1,h2{font-family:Georgia,serif;line-height:1.1}h1{font-size:clamp(28px,3.4vw,56px);font-weight:500;margin:6px 0 10px}h2{font-size:27px;font-weight:normal}a{color:#086267}small,footer,.key{font-size:13px;color:#435c65}.over{font-size:12px;letter-spacing:.14em;font-weight:700;color:#146c6a;text-transform:uppercase}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(305px,29%);gap:20px;margin:20px 0}.block,aside{background:#fffdf8;border:1px solid #d7d7ca;border-radius:12px;overflow:hidden}aside{padding:18px}select,button{font:inherit;font-size:14px;border:1px solid #c4cdc9;border-radius:6px;padding:8px;background:#fffdf8;color:#163643;cursor:pointer;max-width:100%}select{font-weight:600}button:hover,button.on{background:#125960;color:white}nav,.key,.bar{display:flex;flex-wrap:wrap;gap:7px;align-items:center}nav,.bar,.key{padding:11px 14px}.bar{justify-content:space-between;border-top:1px solid #e4e1d9;font-size:14px}.key{gap:4px 12px;min-height:48px}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;border:1px solid #16364344}canvas{width:100%;display:block;cursor:crosshair;aspect-ratio:1.86;background:#102e41}#here{background:#153849;color:#e6f4f3;font-size:13px;min-height:36px;padding:8px 14px;font-variant-numeric:tabular-nums}#entry{width:100%;margin-bottom:19px}#card{font-size:15px}#card .over{margin-bottom:9px;letter-spacing:.06em}.use{background:#eaf2ed;padding:12px;border-left:3px solid #2c8a78}.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.nums strong{display:block;font:24px Georgia}#study{padding:15px;border-top:1px solid #e4e1d9;overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:6px;border-bottom:1px solid #ddd}td:first-child,th:first-child{text-align:left}tr:first-child td{font-weight:700;color:#156764}footer{margin-top:15px}footer a{display:inline-block}.linkrow{margin-bottom:12px;font-size:15px}label{font-size:14px}#amp:disabled{opacity:.45}#tip{margin:12px 0} @media(max-width:920px){.layout{grid-template-columns:100%;gap:10px}main{padding:14px}canvas{aspect-ratio:1.55}aside{padding:12px}.bar,nav{padding:8px}.key{font-size:12px}}
+</style>
+<main>
+<div class="over">Атлас Торила　/　1372 ЛД　·　Фаэрун и западные моря</div>
+<h1>Магия и климат</h1>
+<p>Где меняется погода, где сохранился след давней магии и где источники описывают только отдельное событие.</p>
+<div class="layout"><div>
+<div class="block"><nav id="nav"></nav>
+<div class="bar"><select id="layer" aria-label="Слой"><option>Аномалии и течения</option><option>Зимняя температура V2</option><option>Годовые осадки V2</option><option>Тэй · изменение осадков</option></select>
+<label>Сила воздействия <select id="amp" disabled><option>0 · V2</option><option selected>0,5</option><option>1</option><option>1,5</option></select></label>
+<label><input id="names" type="checkbox" checked> Подписи</label></div>
+<canvas id="map" width="1500" height="806" aria-label="Выберите объект на карте или в списке"></canvas>
+<div id="here">Загрузка слоёв…</div><div id="key" class="key"></div>
+<div id="study" hidden></div></div>
+<p id="tip"><small>Выберите знак или запись в списке. Белый контур показывает географический ориентир. У Тэя выделена расчётная область. Точки не задают радиус заклинаний. Для объектов без координат показан общий вид региона.</small></p>
+</div><aside><label class="over" for="entry" id="total"></label><select id="entry"></select><div id="card"></div></aside></div>
+<footer><div class="linkrow"><a href="README.md">Методика и источники</a>　 <a href="sites.csv">Реестр CSV</a>　 <a href="sites.geojson">Геометрия</a>　 <a href="thay.csv">Тэй по месяцам</a>　 <a href="../east-v2/compare.html">Сравнение V1 и V2</a></div>
+This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</footer></main>
+<script>
+const data=__DATA__;
+const $=s=>document.getElementById(s),map=$('map'),ctx=map.getContext('2d'),entry=$('entry'),layer=$('layer'),amp=$('amp'),sites=data.sites;
+const views=[['Обзор',-67,40,95,'ward'],['Эвермит',-92,41,36,'island'],['Ледники',-51,48,49,'ice'],['Тэй',-37.9,37,19,'plateau'],['Мифалы',-63,46,33,'evereska'],['Внутреннее море',-49,36,31,'iratis'],['Юг',-57,26,38,'calim'],['Засуха 1372 ЛД',-65,43,50,'cormyr']];
+const groups={'Божественное':'#ffbd59','Управление':'#ff8464','Мифал':'#d1a7fb','Наследие':'#d5df82','Стихии':'#63ded1','Течения':'#62ccff','События':'#fba9c6','Контроль':'#eef1e1'};
+const labels={worm:'Белый Червь',west:'Глубоководье',horns:'Грозовые Рога',cormyr:'Кормир',elver:'Элверсалт',ward:'Эвермит',ice:'Великий Ледник',plateau:'Тэй',rim:'Сурмарш',ash:'Кронт',iratis:'Иратис',wild:'Внутреннее море',high:'Высокий Лёд',legend:'Великая Долина',auril:'Долина Ледяного Ветра',wood:'Карс',thesk:'Теск',moon:'Муншае',talos:'Кормир'};
+const rgb=s=>s.match(/\w\w/g).map(x=>parseInt(x,16)),fmt=(n,d=1)=>Number(n).toLocaleString('ru',{minimumFractionDigits:d,maximumFractionDigits:d});
+const temps=[[-25,'#9779c8'],[-10,'#719ac7'],[0,'#9cdedb'],[5,'#dcdc98'],[15,'#d8a05d'],[25,'#c56149']],rain=[[0,'#a46b45'],[250,'#d8b576'],[500,'#c7d49c'],[800,'#77bda5'],[1300,'#32949d'],[2000,'#3871ad']],diff=[[-400,'#c1523b'],[-100,'#ee9655'],[-20,'#e9c894'],[0,'#b9c3bf'],[20,'#94d4de'],[100,'#51afcf'],[400,'#3775c3'],[1000,'#5b47a1']];
+function ramp(v,r){for(let i=1;i<r.length;i++){let [l,a]=r[i-1],[h,b]=r[i];if(v<=h){let f=Math.max(0,(v-l)/(h-l)),c=rgb(b);return rgb(a).map((x,j)=>x+(c[j]-x)*f)}}return rgb(r.at(-1)[1])}
+let z,delta,vi=0,pins=[],bounds,mode=0;
+const chosen=()=>sites[entry.selectedIndex],selected=()=>amp.selectedIndex/2;
+const metric=(k,a)=>data.metrics.find(x=>x.en==k&&+x.amplitude===a),dot=(s,c)=>'<span><i class="dot" style="background:'+c+'"></i>'+s+'</span>';
+function details(){
+ const r=chosen(),id=['ward','calm'].includes(r.id)?'island':r.id,ds=data.diag.filter(d=>d[0]===id);
+ let all=r.feature=='-'?[]:sites.filter(x=>x.feature===r.feature&&x.id!==r.id);
+ $('card').innerHTML='<div class="over">'+r.type+' · '+r.state+'</div><h2>'+r.title+'</h2><p><small>'+r.field+' · '+r.scope+'</small></p><p>'+r.claim+'</p><p class="use">'+r.use+'</p>'+(ds.length?'<div class="nums">'+['Зима, °C','Лето, °C','За год, мм','Снег зимой, мм воды'].map((x,i)=>'<small>'+x+'<strong>'+fmt([ds[0][3],ds[1][3],ds[2][7],ds[0][8]][i])+'</strong></small>').join('')+'</div><p><small>Фон V2 по площади суши. Снег приведён в водном эквиваленте.</small></p>':'')+'<p><a target="_blank" rel="noopener" href="'+r.link+'">'+r.source+' ↗</a></p>'+all.map(v=>'<button data-to="'+v.id+'">'+v.title+'</button> ').join('');
+ $('card').querySelectorAll('button').forEach(b=>b.onclick=()=>pick(b.dataset.to));
+ $('study').hidden=mode!==3&&vi!==7;
+ if(vi===7){
+ $('study').innerHTML='<p><b>Миртул · фон V2 и событие из романа</b></p><table><tr><th>Место</th><th>Восток, м/с</th><th>Север, м/с</th><th>мм</th><th>Свидетельство</th></tr>'+data.event.filter(x=>x[1]===5).map(([k,m,t,u,v,p])=>'<tr><td>'+({cormyr:'Кормир без хребта',horns:'Север хребта',west:'Глубоководье',high:'Высокий Лёд'})[k]+'</td><td>'+fmt(u)+'</td><td>'+fmt(v)+'</td><td>'+fmt(p)+'</td><td>'+({west:'Прохлада и дожди',high:'Таяние',cormyr:'Засуха',horns:'Ливни и паводки'})[k]+'</td></tr>').join('')+'</table><small>Первые три числа — обычные значения модели. Отрицательный ветер направлен на запад или юг. Жёлтые стрелки в слое аномалий показывают направления из The Siege, точные пути неизвестны. Событие не включено в месячные нормы.</small>'}
+
+ if(mode===3){let a=selected();$('study').innerHTML='<p><b>Опыт с погодой плато</b> · годовые осадки, мм</p><table><thead><tr><th>Район</th><th>V2</th><th>Опыт</th><th>Разница</th><th>Сезон ≥120 дн.</th></tr></thead><tbody>'+[['Test area','Равнины'],['Eltabbar','Элтаббар'],['Surmarsh','Сурмарш'],['Thesk','Теск'],['Great Dale','Великая Долина']].map(([k,l])=>{let b=metric(k,0),t=metric(k,a),d=t.P_mm-b.P_mm;return '<tr><td>'+l+'</td><td>'+fmt(b.P_mm)+'</td><td>'+fmt(t.P_mm)+'</td><td>'+(d>0?'+':'')+fmt(d)+'</td><td>'+fmt(b.rain120_pct,0)+' → '+fmt(t.rain120_pct,0)+'%</td></tr>'}).join('')+'</tbody></table><small>Справа доля площади с непрерывным тёплым и достаточно влажным сезоном. Элтаббар представлен одной ячейкой. Сила воздействия условна. Приток пара на границе фиксирован.</small>'}
+}
+function change(i,j){return i>=102&&i<240&&j>=305&&j<443?delta[(amp.selectedIndex*138+i-102)*138+j-305]:null}
+function draw(){
+ if(!z)return;
+ mode=layer.selectedIndex;amp.disabled=mode!==3;
+ [...$('nav').children].forEach((b,i)=>b.classList.toggle('on',vi===i));
+ const [_,x,y,w]=views[vi],cw=map.clientWidth,ch=map.clientHeight,ratio=Math.max(1,Math.min(3,devicePixelRatio)),h=w*Math.cos(y*Math.PI/180)*ch/cw;
+ map.width=cw*ratio;map.height=ch*ratio;ctx.scale(ratio,ratio);
+ let west=x-w/2,north=y+h/2,xx=a=>(a-west)*cw/w,yy=b=>(north-b)*ch/h;
+ bounds=[west,north,w/cw,h/ch];
+ let left=Math.floor((west+180)/.36),top=Math.floor((90-north)/.36),tmp=document.createElement('canvas');
+ tmp.width=Math.ceil(w/.36)+2;tmp.height=Math.ceil(h/.36)+2;
+ const c=tmp.getContext('2d'),im=c.createImageData(tmp.width,tmp.height),r=[null,temps,rain,diff][mode];
+ for(let a=0;a<tmp.height;a++)for(let b=0;b<tmp.width;b++){
+ let i=a+top,j=b+left,id=i*1000+j,f=z[id]/100,mask=z[id+1500000],d=change(i,j);
+ let land=mask&524?'#bbdce2':mask&48?'#ba9357':mask&3?'#a97454':'#4b7165';
+ let col=mode===0?rgb(land):mode===3&&d===null?rgb('#54646b'):ramp([0,z[id+500000]/10,z[id+1000000],d][mode],r);
+ im.data.set([...col.map((v,m)=>v*f+[17,51,73][m]*(1-f)),255],(a*tmp.width+b)*4)}
+ c.putImageData(im,0,0);ctx.imageSmoothingEnabled=false;ctx.drawImage(tmp,xx(left*.36-180),yy(90-top*.36),tmp.width*.36*cw/w,tmp.height*.36*ch/h);
+ function stroke(p,color,n=1){ctx.beginPath();p.forEach(([x,y],i)=>ctx[i?'lineTo':'moveTo'](xx(x),yy(y)));ctx.strokeStyle=color;ctx.lineWidth=n;ctx.stroke()}
+ if(!mode)for(let [heat,p] of data.currents)stroke(p,heat==='тёплое'?'#ed9270':'#65c5e7',2);
+ if(vi===7&&!mode){
+  function arrow(x,y,X,Y){
+    let a=xx(x),b=yy(y),p=xx(X),q=yy(Y),t=Math.atan2(q-b,p-a);
+    ctx.save();ctx.strokeStyle='#f4e392';ctx.lineWidth=3;ctx.setLineDash([6,4]);ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(p,q);ctx.stroke();ctx.setLineDash([]);
+    ctx.translate(p,q);ctx.rotate(t);ctx.beginPath();ctx.moveTo(-9,-6);ctx.lineTo(0,0);ctx.lineTo(-9,6);ctx.stroke();ctx.restore()
+  }
+  arrow(-61,50,-73,45.6);arrow(-59.35,36,-59.35,39.1)
+ }
+ const item=chosen(),geo=data.shapes.find(q=>q[0]===item.id)?.[1];
+ if(geo&&geo.type!=='Point')for(let poly of geo.type==='Polygon'?[geo.coordinates]:geo.coordinates)for(let ring of poly)stroke(ring,'#fffdf4',1.5);
+ pins=[];let taken=[];
+ let list=[item,...sites.filter(s=>s!==item&&s.id!=='island'&&s.id!=='calm'&&s.id!==(vi===7?'talos':'cormyr'))];
+ for(let s of list){
+ if(s.lon===''||s!==item&&s.feature===item.feature)continue;
+ let a=xx(+s.lon),b=yy(+s.lat);if(a<0||a>cw||b<0||b>ch)continue;
+ let hi=s===item;
+ pins.push([a,b,s.id]);ctx.beginPath();ctx.arc(a,b,hi?7:4,0,2*Math.PI);ctx.fillStyle=groups[s.type];ctx.fill();ctx.strokeStyle='#102735';ctx.lineWidth=1.7;ctx.stroke();
+ if(hi){ctx.beginPath();ctx.arc(a,b,10,0,2*Math.PI);ctx.strokeStyle='white';ctx.stroke()}
+ taken.push([a-6,b-6,12,12])}
+ if($('names').checked)for(let [a,b,k] of pins){
+ let s=sites.find(x=>x.id===k),hi=s===item,txt=labels[k]||s.title.split(' ·')[0];ctx.font=(hi?'bold 14':'12')+'px Segoe UI, sans-serif';
+ let l=ctx.measureText(txt).width;
+ for(let [m,n] of [[a+12,b-9],[a-12-l,b-9],[a-l/2,b-29],[a-l/2,b+11]]){
+ if(m<2||n<2||m+l>cw-3||n+18>ch-2||taken.some(([x,y,u,v])=>m<x+u&&m+l>x&&n<y+v&&n+18>y))continue;
+ taken.push([m-3,n,l+6,18]);ctx.fillStyle='#102735dc';ctx.fillRect(m-3,n,l+6,18);ctx.fillStyle='#fff';ctx.fillText(txt,m,n+13);break}}
+ $('key').innerHTML=mode?'<b>'+['','°C','мм за год','Δ мм за год'][mode]+'</b>'+r.map(([v,c])=>dot(v,c)).join('')+' · только суша':Object.entries(groups).map(e=>dot(...e)).join('')+'<span>Линии течений V2　'+dot('тёплые','#ed9270')+'　'+dot('холодные','#65c5e7')+'</span>';
+ $('here').textContent=item.lon===''?'У записи нет надёжных координат. Показан регион.':'Наведите указатель для значений в ячейке 0,36°.';details()
+}
+function pick(k){entry.value=k;draw()}
+function view(i){vi=i;layer.selectedIndex=vi===3?3:0;pick(views[i][4])}
+function locate(){
+ const s=chosen();vi=({ward:1,calm:1,island:1,moon:1,ice:2,high:2,plateau:3,ash:3,thesk:3,rim:3,evereska:4,glaurach:4,silver:4,wood:4,nantar:5,wild:5,iratis:5,calim:6,stormlight:3,west:7,cormyr:7,horns:7,worm:2,elver:7})[s.id]??0;
+ if((mode===3&&vi!==3)||vi===7)layer.selectedIndex=0;draw()
+}
+function pointer(e){let b=map.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,[l,t,s,h]=bounds,i=Math.floor((90-t+y*h)/.36),j=Math.floor((180+l+x*s)/.36),id=i*1000+j,d=change(i,j);
+ let p=pins.find(([a,b])=>Math.hypot(x-a,y-b)<11);
+ map.style.cursor=p?'pointer':'crosshair';$('here').textContent=(p?sites.find(s=>s.id===p[2]).title+'　':'')+fmt(90-(i+.5)*.36,2)+'° с. ш.　'+fmt(180-(j+.5)*.36,2)+'° з. д.　'+(z[id]?'Зима '+fmt(z[id+500000]/10)+' °C　Год '+fmt(z[id+1000000],0)+' мм'+(mode===3&&d!==null?'　Δ '+d+' мм':''):'Вода');if(e.type==='click'&&p)pick(p[2])}
+async function unpack(s){let b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new Int16Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())}
+async function init(){
+ [z,delta]=await Promise.all([unpack(data.grid),unpack(data.delta)]);
+ $('total').textContent='Реестр · '+sites.length+' записей';
+ sites.forEach(s=>entry.add(new Option(s.title,s.id)));views.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>view(i);$('nav').append(b)});
+ entry.onchange=locate;layer.onchange=()=>layer.selectedIndex===3?view(3):draw();amp.onchange=$('names').onchange=draw;
+ map.onpointermove=map.onclick=pointer;window.addEventListener('resize',draw);view(0)
+}
+init().catch(e=>{$('here').textContent='Откройте карту в современном браузере. '+e.message;console.error(e)})
+</script></html>

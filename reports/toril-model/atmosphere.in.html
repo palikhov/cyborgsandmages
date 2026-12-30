@@ -1,1 +1,222 @@
-__DATA__
+<!DOCTYPE html><html lang="ru"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Торил · Сезонный климат</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ec;color:#1c3f44;font:14px/1.42 system-ui,sans-serif}body{height:100dvh;display:grid;grid-template-rows:auto 1fr auto auto}
+header,nav,footer,.row{display:flex;align-items:center;flex-wrap:wrap;gap:6px}header{justify-content:space-between;padding:12px 18px;border-bottom:1px solid #c6d0c8}
+h1,h2{font: bold 25px/1.17 Georgia,serif;margin:0}h2{font-size:21px}small,footer{font-size:12px;color:#4d696c}footer{padding:5px 15px;font-size:11px;gap:4px}
+button,select{font:inherit;color:inherit;border:1px solid #bdccc5;background:#fffef8;cursor:pointer;border-radius:7px;padding:7px 10px}button:hover,select:hover{border-color:#164d51}
+select{width:100%;min-width:0}button.sel{background:#135853;color:white;border-color:#135853}
+main{display:grid;grid-template-columns:minmax(0,1fr) 342px;min-height:0}article{position:relative;overflow:hidden;background:#122e3a}#map{position:absolute;display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
+aside{padding:0 17px 15px;overflow:auto}section{padding:12px 0;border-bottom:1px solid #c6d0c8}
+#time{padding:8px 15px;display:flex;align-items:center;flex-wrap:wrap;gap:4px;border-block:1px solid #c6d0c8}
+#time button{flex:1;padding:6px 5px;font-size:12px}#time button:nth-child(13){margin-left:10px}
+#ramp{display:flex;height:12px;margin:6px 0 1px}#ramp i{flex:1}#ticks{font-size:11px;display:flex}#ticks span{flex:1}
+#zoom{position:absolute;bottom:16px;left:15px}#zoom button{min-width:36px}#focus,#loading{position:absolute;left:15px;top:14px;background:#102f3ce6;color:white;border-radius:7px;padding:9px 12px;pointer-events:none}
+#credit{position:absolute;right:12px;bottom:16px;background:#122d3acc;color:white;padding:5px 9px;font-size:12px;pointer-events:none}
+#focus small{color:#bddad6}input{accent-color:#136e68}#facts{display:grid;grid-template-columns:1fr 1fr;gap:9px;font-size:12px;margin:10px 0}
+strong{display:block;font-size:17px;line-height:1.3;color:#175b60;font-weight:650}
+label{display:inline-block;margin:5px 4px 0 0;font-size:13px}a{color:#116763}#chart{display:flex;gap:2px;margin:6px 0 3px;align-items:flex-end;height:79px}
+#chart button{flex:1;min-width:0;padding:0;border:none;font-size:10px;border-radius:0;background:transparent}
+#chart i{display:block;background:#6c9998}#chart .now i{background:#ce7733}#chart button:hover i{background:#224b57}
+p{margin:7px 0}#legend{font-weight:600}#where{font-weight:600}
+@media(max-width:860px){body{height:auto;display:flex;flex-direction:column}header{padding:9px}main{display:contents}article{height:55vh}aside{order:3}footer{order:4}#time{order:2;gap:3px;padding:6px}#time button{min-width:65px}#time button:nth-child(13){margin:0}#credit{display:none}nav button{padding:6px;font-size:13px}}
+</style>
+<header><div><h1>Торил · Сезонный климат</h1><small>1372 ЛД　 /　 Модель по календарю Харптоса</small></div>
+<nav id="layers"><button class="sel">Осадки</button><button>Ветер</button><button>Перенос влаги</button><button>Внутреннее море</button><button>Рельеф</button></nav></header>
+<main><article><canvas id="map"></canvas><div id="focus" hidden></div><div id="loading">Загружаю 12 месяцев…</div>
+<div id="zoom"><button id="in">＋</button> <button id="out">−</button> <button id="fae">Фаэрун</button> <button id="world">Мир</button></div><div id="credit"></div></article>
+<aside>
+<section><div class="row" style="flex-wrap:nowrap"><select aria-label="Регион" id="region"><option>Фаэрун</option><option>Побережье Мечей</option><option>Внутреннее море</option><option>Кормир и Долины</option><option>Анаурох</option><option>Юг и Шаар</option><option>Тэй и Рашемен</option><option>Кара-Тур</option><option>Захара</option><option>Мазтика</option><option>Весь Торил</option></select>
+<select id="city" aria-label="Выбрать точку"><option value="">Город или залив</option></select></div>
+<select id="metric" aria-label="Поле" style="margin-top:7px"></select>
+<div style="margin-top:8px" id="legend"></div><div id="ramp"></div><div id="ticks"></div>
+<label><input type="checkbox" checked id="arrows">Стрелки</label><label><input type="checkbox" checked id="names">Подписи</label><label><input type="checkbox" id="dry">Только суша</label>
+</section>
+<section><h2 id="where">Выберите точку</h2><small id="coord"></small>
+<div id="facts"></div><div id="source"></div></section>
+<section><div class="row" style="justify-content:space-between"><b>Осадки по месяцам</b><small id="sum"></small></div>
+<div id="chart"></div><small id="peak"></small></section>
+<p id="note"></p><small>Щёлкните по карте или столбику месяца. Колёсико меняет масштаб. Стрелка показывает, куда движется воздух или влага.</small>
+<p class="row"><button id="save">Сохранить PNG</button><a href="atmosphere.md">Метод и источники</a></p>
+</aside></main><div id="time"></div>
+<footer>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</footer>
+<script>
+const raw=__DATA__;
+const $=s=>document.getElementById(s),map=$('map'),g=map.getContext('2d'),W=1000,H=500,N=W*H,vals={},arr=()=>new Float32Array(N)
+const months=raw.months.concat(['Зима','Весна','Лето','Осень','Год']),indices=raw.months.map((_,i)=>[i]).concat([[11,0,1],[2,3,4],[5,6,7],[8,9,10],Array.from({length:12},(_,i)=>i)])
+const pal=s=>s.split(' ').map(t=>parseInt(t,16)),rain=pal('bd8b60 e5c28a f0e5b7 c4deb8 82c8b2 42a8ac 277ca2 30548a 472d6f'),wet=pal('fff1c3 e1e7ba afd6ae 71bfb0 37a3aa 187f98 1e587d 223557 1d1938'),temp=pal('413973 496297 599dc0 b6d6d7 f1ead2 eac47d da9053 bd5340 862e46'),diff=pal('83411e b97942 e3b579 f6ddb0 eeead9 b9ddce 7cbdb8 3e8ba7 244c79')
+const rate=[0,5,15,30,50,80,120,180,280],frac=[0,1,5,10,20,35,50,65,80]
+const layers=[
+ ['Осадки за период','мм',rate,rain,'Включают жидкие осадки и водный эквивалент снега.'],
+ ['Преобладающий ветер','м/с',[0,1,2,3,4,5,6,7,8],wet,'Скорость результирующего ветра. При смене направления за сезон средний вектор может стать коротким.'],
+ ['Перенос водяного пара','кг/(м·с)',[0,2,5,10,15,25,40,60,90],wet,'Стрелки и цвет показывают перенос влаги средним потоком. Турбулентный обмен учтён в расчёте отдельно.'],
+ ['Доля Внутреннего моря','% осадков',frac,wet,'Доля воды, последний раз испарившейся с Моря Упавших Звёзд. На остальных континентах обычно близка к нулю.'],
+ ['Вклад склонов в осадки','мм',[-999,-80,-40,-12,-3,3,12,40,80],diff,'Разность с опытом без поправки на склоны. Коричневый цвет показывает уменьшение осадков, синий — увеличение.'],
+ ['Снег в водном эквиваленте','мм',rate,wet,'Условное разделение осадков по среднемесячной температуре. Таяние и накопление снега не рассчитывались.'],
+ ['Температура воздуха','°C',[-999,-30,-15,-5,0,10,20,25,30],temp,'Диагностическая температура для испарения и разделения дождя и снега. Над водой используется температура поверхности.'],
+ ['Водяной пар в столбе','мм',[0,4,8,12,20,30,40,50,65],wet,'Запас влаги над единицей площади в пересчёте на слой жидкой воды.'],
+ ['Повторное испарение с суши','% осадков',frac,wet,'Часть осадков, последний раз испарившаяся над сушей, включая растительность.'],
+ ['Остаток воды на суше','мм',rate,rain,'Осадки за вычетом местного повторного испарения до задержки в почве, снеге и водоёмах.'],
+ ['Осадки с Внутреннего моря','мм',rate,wet,'Абсолютный вклад испарения Внутреннего моря в осадки.'],
+ ['Жидкие осадки','мм',rate,rain,'Осадки за вычетом водного эквивалента снега.']]
+let mode=0,period=14,pick=0,loc='',cx=0,cy=0,scale=1,ready=false,mask,z,sea,F={},nd,thresholds
+const id=(x,y)=>Math.floor((90-y)/.36)*1000+Math.floor((x+180)/.36)
+const fmt=(x,n=0)=>x.toLocaleString('ru-RU',{maximumFractionDigits:n})
+const detailed=['p','snow','flat','inner','land','yield_mm'],exp=Array.from({length:65536},(_,i)=>i/10)
+const convert=(k,v)=>k=='temp'?(v-150)/2:['u','v'].includes(k)?(v-128)/10:['uw','vw'].includes(k)?v-128:k=='w'?v/1.5:exp[v]
+async function unpack(s,T=Uint8Array){let b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new T(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())}
+function updateTime(t){
+ period=t;nd=indices[t].reduce((a,i)=>a+raw.days[i],0)
+ for(let [k,b] of Object.entries(vals)){
+  let A=F[k]=arr(),mean=['u','v','temp','uw','vw','w'].includes(k)
+  const lookup=Float32Array.from({length:detailed.includes(k)?65536:256},(_,i)=>convert(k,i))
+  for(let m of indices[t]){
+   let f=mean?raw.days[m]/nd:1
+   for(let p=0,j=m*N;p<N;p++,j++)A[p]+=lookup[b[j]]*f
+  }
+ }
+ ;[...$('time').children].forEach((a,i)=>a.className=i==t?'sel':'')
+ refresh()
+}
+const pct=(x,y)=>y<.1?0:Math.max(0,Math.min(100,x/y*100)),dir=(u,v)=>['С','СВ','В','ЮВ','Ю','ЮЗ','З','СЗ'][Math.round(Math.atan2(-u,-v)*4/Math.PI+8)%8]
+function metric(p){
+ switch(mode){case 0:return F.p[p];case 1:return Math.hypot(F.u[p],F.v[p]);case 2:return Math.hypot(F.uw[p],F.vw[p]);case 3:return pct(F.inner[p],F.p[p]);case 4:return F.p[p]-F.flat[p];case 5:return F.snow[p];case 6:return F.temp[p];case 7:return F.w[p];case 8:return pct(F.land[p],F.p[p]);case 9:return F.yield_mm[p];case 10:return F.inner[p];case 11:return Math.max(0,F.p[p]-F.snow[p])}
+}
+function refresh(){
+ if(!ready)return
+ $('metric').selectedIndex=mode
+ ;[...$('layers').children].forEach((el,i)=>el.className=i==mode?'sel':'')
+ let [title,unit,limits,colors,note]=layers[mode]
+ thresholds=limits.map(v=>unit=='мм'&&mode!=7?v*indices[period].length:v)
+ $('legend').textContent=title+' · '+unit
+ $('ramp').innerHTML=colors.map(c=>'<i style="background:#'+c.toString(16).padStart(6,'0')+'"></i>').join('')
+ $('ticks').innerHTML=thresholds.map((v,i)=>'<span>'+(i==0&&v<0?'−∞':v)+'</span>').join('')
+ $('focus').hidden=false;$('focus').innerHTML='<b>'+months[period]+' · '+nd+' сут.</b><br><small>'+title+' · '+unit+'</small>'
+ $('note').textContent=note
+ if(mode==2)$('note').textContent+=' Единицы — килограммы в секунду на метр ширины.'
+ let p=pick,j=p%W,i=Math.floor(p/W),v=metric(p),mag=Math.hypot(F.u[p],F.v[p]),water=mask[p]===0
+ $('where').textContent=loc|| (water?(sea[p]>0?'Море Упавших Звёзд':'Вода'):'Точка на суше')
+ $('coord').textContent=fmt(90-(i+.5)*.36,2)+'° φ　'+fmt((j+.5)*.36-180,2)+'° λ　'+mask[p]+'% суши'
+ let facts=[[mode===0?'Дождь':'Выбранный слой',water&&mode==9?'—':fmt(mode===0?F.p[p]-F.snow[p]:v,1)+' '+unit],['Ветер откуда',(mag<.1?'Штиль':dir(F.u[p],F.v[p])+' · '+fmt(mag,1)+' м/с')],['Температура',fmt(F.temp[p],1)+' °C'],['Осадки',fmt(F.p[p],1)+' мм'],['Из них снег',fmt(F.snow[p],1)+' мм'],['Поток влаги',fmt(Math.hypot(F.uw[p],F.vw[p]),1)+' кг/(м·с)']]
+ $('facts').innerHTML=facts.map(([a,b])=>'<div>'+a+'<strong>'+b+'</strong></div>').join('')
+ let inner=pct(F.inner[p],F.p[p]),re=Math.min(100-inner,pct(F.land[p],F.p[p]))
+ $('source').innerHTML=F.p[p]<.1?'<small>Почти нет осадков</small>':'<div style="display:flex;height:7px;background:#70a6c2"><i style="background:#574680;width:'+inner+'%"></i><i style="background:#809852;width:'+re+'%"></i></div><small><b style="color:#574680">'+fmt(inner,1)+'% Внутреннее море</b> · <b style="color:#557434">'+fmt(re,1)+'% суша</b><br>'+fmt(Math.max(0,100-re-inner),1)+'% прочие воды</small>'
+ let heights=raw.months.map((_,i)=>exp[vals.p[i*N+p]]),max=Math.max(...heights)
+ $('sum').textContent=fmt(heights.reduce((x,y)=>x+y))+' мм/год'
+ $('peak').textContent='Максимум за месяц · '+months[heights.indexOf(max)]+' · '+fmt(max,1)+' мм'
+ $('chart').replaceChildren(...heights.map((v,i)=>{let el=document.createElement('button');el.title=months[i]+' · '+fmt(v,1)+' мм';el.className=indices[period].includes(i)&&period!=16?'now':'';el.innerHTML='<i style="height:'+Math.max(1,57*v/(max||1))+'px"></i>'+(i+1);el.onclick=()=>updateTime(i);return el}))
+ draw()
+}
+const marks=[['Анаурох',-59,45],['Шаар',-51,17],['Море Упавших Звёзд',-49,34],['Дамбрат',-45,8],['Халруаа',-56,11],['Кара-Тур',12,30],['Йехимал',-9,13],['Захара',-27,-10],['Чульт',-77,15],['Фаэрун',-53,42],['Мазтика',-114,17]]
+const at=(u,v)=>[(u+180)/.36,(90-v)/.36]
+function draw(){
+ if(!ready)return
+ let w=map.width,h=map.height,x0=cx-w/2/scale,y0=cy-h/2/scale,b=g.createImageData(w,h),pix=b.data
+ let dry=$('dry').checked||mode==9,colors=layers[mode][3],flux=mode==2
+ let sample=(x,y)=>[Math.floor(x0+x/scale),Math.floor(y0+y/scale)]
+ for(let y=0,k=0;y<h;y++){
+  let i=Math.floor(y0+y/scale)
+  for(let x=0;x<w;x++,k+=4){
+   let j=Math.floor(x0+x/scale),p=i*W+j,col=0x102938,shade=1
+   if(j>=0&&j<W&&i>=0&&i<H){
+    let value=metric(p),index=0
+    while(index<8&&value>=thresholds[index+1])index++
+    let coast=mask[p]>=50&&(mask[p-1]<50||mask[p+1]<50||mask[p-W]<50||mask[p+W]<50)
+    col=coast&&scale<2?0x204750:dry&&mask[p]<20?0x173a4c:colors[index]
+    if(mask[p]>50)shade=Math.max(.66,Math.min(1.17,1+((z[p+1001]||0)-(z[p-1001]||0))*.00010))
+    else if(!dry)shade=.84
+   }
+   pix[k]=(col>>16)*shade;pix[k+1]=((col>>8)&255)*shade;pix[k+2]=(col&255)*shade;pix[k+3]=255
+  }
+ }
+ g.putImageData(b,0,0)
+ if(scale>=2){
+  g.beginPath()
+  for(let i=Math.max(0,Math.floor(y0));i<Math.min(H,cy+h/2/scale);i++)for(let j=Math.max(0,Math.floor(x0));j<Math.min(W,cx+w/2/scale);j++){
+   let p=i*W+j,x=(j-x0)*scale,y=(i-y0)*scale,a=mask[p]>=50
+   if(a!=(mask[p+1]>=50)){g.moveTo(x+scale,y);g.lineTo(x+scale,y+scale)}
+   if(a!=(mask[p+W]>=50)){g.moveTo(x,y+scale);g.lineTo(x+scale,y+scale)}
+  }
+  g.lineWidth=1.3;g.strokeStyle='#102f47dd';g.stroke()
+ }
+ if($('arrows').checked){
+  let gap=Math.max(38,Math.min(70,scale*7))
+  for(let y=gap/2;y<h;y+=gap)for(let x=gap/2;x<w;x+=gap){
+   let [j,i]=sample(x,y),p=i*W+j
+   if(i<0||j<0||i>=H||j>=W)continue
+   let u=flux?F.uw[p]:F.u[p],v=flux?F.vw[p]:F.v[p],speed=Math.hypot(u,v)
+   if(speed<(flux?1:.15))continue
+   let length=gap*(.20+.53*Math.min(1,speed/(flux?48:6)))
+   g.save();g.translate(x,y);g.rotate(Math.atan2(-v,u/Math.max(.16,Math.sin((i+.5)*Math.PI/H))))
+   g.beginPath();g.moveTo(-length/2,0);g.lineTo(length/2,0);g.moveTo(length/2-5,-3.4);g.lineTo(length/2,0);g.lineTo(length/2-5,3.4)
+   g.lineJoin='round';g.lineWidth=3.2;g.strokeStyle='#f8fbef99';g.stroke();g.lineWidth=1.45;g.strokeStyle='#112f3edb';g.stroke();g.restore()
+  }
+ }
+ function pos(a,b){return [(a-x0)*scale,(b-y0)*scale]}
+ if($('names').checked){
+  let boxes=[]
+  for(let [t,u,v] of [...marks,...raw.cities]){
+   let large=marks.some(a=>a[0]==t)
+   if(scale<2.5&&!large||t=='Фаэрун'&&scale>2)continue
+   let [x,y]=pos(...at(u,v));g.font=large?'italic bold 15px Georgia':'600 12px system-ui'
+   let len=g.measureText(t).width
+   if(large)x-=len/2
+   if(x<0||x+len>w-6||y<14||y>h-10||boxes.some(([a,b,c])=>Math.abs(y-b)<21&&a+c+10>x&&a<x+len+10))continue
+   g.strokeStyle='#132d3ee8';g.fillStyle=large?'#ffedbc':'white';g.lineWidth=3;g.lineJoin='round'
+   if(!large){g.beginPath();g.arc(x,y,2.7,0,7);g.stroke();g.fill()}
+   g.strokeText(t,x+6,y+4);g.fillText(t,x+6,y+4);boxes.push([x,y,len])
+  }
+ }
+ let [x,y]=pos(pick%1000+.5,Math.floor(pick/1000)+.5)
+ g.beginPath();g.arc(x,y,6.5,0,7);g.lineWidth=2.4;g.strokeStyle='white';g.fillStyle='#ba411d';g.fill();g.stroke()
+ $('credit').textContent='100 px ≈ '+fmt(100*44.862*Math.sin(cy*Math.PI/H)/scale)+' км по горизонтали'
+}
+function preset(k){
+ const [u,v,span,high,p,q,t]=[[-56,33,56,53,-59.93,36.88,'Сюзейл'],[-72,41,26,29,-73.63,45.2,'Глубоководье'],[-49,35,31,20,-53.45,37.03,'Селгаунт'],[-57,39,15,10,-54.72,40.53,'Ашабенфорд'],[-59,46,18,16,-60,44,'Анаурох'],[-51,14,37,21,-45,8,'Дамбрат'],[-38,39,17,20,-36,35,'Тэй'],[12,27,75,55,16,17,'Юг Кара-Тура'],[-26,-9,41,32,-26.48,-14.01,'Хузуз'],[-114,16,44,46,-115.84,19.83,'Нексал'],[0,0,360,180,-59.93,36.88,'Сюзейл']][k]
+ ;[cx,cy]=at(u,v);pick=id(p,q);loc=t;scale=Math.min(map.width*.36/span,map.height*.36/high)
+ $('region').selectedIndex=k;$('city').selectedIndex=0;refresh()
+}
+function zoom(k,u=map.width/2,v=map.height/2){
+ let a=Math.max(Math.min(map.width/W,map.height/H),Math.min(scale*k,36))
+ cx=Math.max(0,Math.min(W,cx+(u-map.width/2)*(1/scale-1/a)))
+ cy=Math.max(0,Math.min(H,cy+(v-map.height/2)*(1/scale-1/a)));scale=a;draw()
+}
+let drag,frame
+function resize(){map.width=map.clientWidth;map.height=map.clientHeight;draw()}
+async function init(){
+ for(let k of Object.keys(raw.fields))vals[k]=await unpack(raw.fields[k],detailed.includes(k)?Uint16Array:Uint8Array)
+ mask=await unpack(raw.mask);sea=await unpack(raw.marks);z=await unpack(raw.height,Int16Array)
+ $('loading').hidden=true
+ months.forEach((t,i)=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>updateTime(i);$('time').append(b)})
+ layers.forEach(([s],i)=>$('metric').add(new Option(s,i)))
+ $('metric').onchange=e=>{mode=e.target.selectedIndex;refresh()}
+ ;[...$('layers').children].forEach((b,i)=>b.onclick=()=>{mode=i;refresh()})
+ for(let k of ['names','arrows','dry'])$(k).onchange=draw
+ $('region').onchange=e=>preset(e.target.selectedIndex)
+ const points=[...raw.cities,...raw.spots].sort((a,b)=>a[0].localeCompare(b[0],'ru'))
+ points.forEach(([t],i)=>$('city').add(new Option(t,i)))
+ $('city').onchange=e=>{
+  if(e.target.value==='')return
+  let [t,u,v]=points[+e.target.value];[cx,cy]=at(u,v);loc=t;pick=id(u,v);scale=Math.max(scale,6);refresh()
+ }
+ $('fae').onclick=()=>preset(0);$('world').onclick=()=>preset(10)
+ $('in').onclick=()=>zoom(1.5);$('out').onclick=()=>zoom(1/1.5)
+ map.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0014),e.offsetX,e.offsetY)}
+ map.onpointerdown=e=>{map.setPointerCapture(e.pointerId);drag=[e.offsetX,e.offsetY,cx,cy]}
+ map.onpointermove=e=>{
+  if(!drag)return
+  cx=Math.max(0,Math.min(W,drag[2]-(e.offsetX-drag[0])/scale));cy=Math.max(0,Math.min(H,drag[3]-(e.offsetY-drag[1])/scale))
+  if(!frame)frame=requestAnimationFrame(()=>{draw();frame=0})
+ }
+ map.onpointercancel=()=>drag=null
+ map.onpointerup=e=>{
+  if(drag&&Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<4){
+   let j=Math.floor(cx+(e.offsetX-map.width/2)/scale),i=Math.floor(cy+(e.offsetY-map.height/2)/scale)
+   if(i>=0&&j>=0&&i<H&&j<W){pick=i*W+j;loc='';$('city').selectedIndex=0;refresh()}
+  }
+  drag=null
+ }
+ $('save').onclick=()=>{let a=document.createElement('a');a.download='Торил — '+layers[mode][0]+' — '+months[period]+'.png';a.href=map.toDataURL();a.click()}
+ resize();window.onresize=resize;updateTime(14);ready=true;preset(0)
+}
+init().catch(e=>$('loading').textContent='Ошибка загрузки. '+e)
+</script></html>

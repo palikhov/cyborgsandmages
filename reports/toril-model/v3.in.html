@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Торил • Атлас климата V3</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f2ec;color:#182f3c;margin:0;font:15px/1.45 "Segoe UI",sans-serif}
+main{max-width:1720px;margin:auto;padding:2.2vw}h1,h2,h3,p{margin:0 0 .6em}h1,h2{font:normal 43px/1.1 Georgia,serif;margin:6px 0 12px}h2{font-size:24px}header,nav,.row,.legend,.tab{display:flex;align-items:center;gap:7px;flex-wrap:wrap}header{justify-content:space-between}.eyebrow,.muted{font-size:12px;letter-spacing:.11em;color:#08736d;font-weight:700;text-transform:uppercase}.muted{font-weight:500;font-size:13px;letter-spacing:0;text-transform:none;color:#47616a}a{color:#096665}
+button,select{font:inherit;border:1px solid #c7d0cd;background:#fffdf9;color:inherit;border-radius:6px;padding:7px 10px;cursor:pointer;max-width:100%}button.active,button:hover{background:#105b61;color:#fff}button:disabled,select:disabled{opacity:.5;cursor:default}#version button{padding:10px 14px;font-size:16px}#version button.active{box-shadow:inset 0 -3px #f5c665}
+#mode{margin:12px 0 20px;font-size:16px;max-width:1080px}nav{margin:0 0 12px}section,aside{border:1px solid #d5d9d5;border-radius:12px;background:#fffefa;overflow:hidden;min-width:0}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(335px,28%);gap:15px}aside{padding:16px}#place{width:100%;margin:7px 0 6px;font-weight:600}.row,.legend{padding:11px 14px}.row{justify-content:space-between}canvas{display:block;width:100%;background:#133247;aspect-ratio:1.92;cursor:crosshair}#readout{min-height:35px;background:#102e41;color:#f9f2dc;padding:7px 14px;font-size:14px}.legend{font-size:13px;gap:5px 12px}.legend i{width:15px;height:11px;vertical-align:middle;border-radius:2px;display:inline-block;margin-right:4px}.tab{margin-bottom:8px}.time{display:flex;align-items:center;gap:5px}.time button{padding:7px 9px}
+table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 14px}td,th{padding:6px 4px;text-align:right;border-bottom:1px solid #e2e6e3}td:first-child,th:first-child{text-align:left}td.active,th.active{background:#def0ea;color:#02524e;font-weight:700}#chart{display:block;width:100%;margin:5px 0 8px}#note{border-left:3px solid #2a8e82;background:#edf5ef;padding:10px;margin:10px 0;font-size:14px}.cap{font-size:13px;margin:13px 0;color:#47616a}footer{font-size:13px;color:#47616a;margin:20px 0}.key{display:inline-block;width:12px;height:3px;vertical-align:middle;margin:0 4px}input{accent-color:#096665}#series{font-size:14px;margin-top:16px;font-weight:600}#field{font-weight:600}.help{padding:4px 14px 10px}.help a{margin-right:13px}
+@media(max-width:1060px){article{grid-template-columns:100%}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}#chart{max-width:410px}}@media(max-width:690px){aside{display:block}main{padding:12px}h1{font-size:32px}button,select{font-size:13px;padding:6px}#version button{font-size:14px;padding:7px}.row{padding:8px;justify-content:flex-start}nav{gap:4px}} 
+</style><main><header><div><div class="eyebrow">Климатический атлас　 /　Торил　 /　V3</div><h1>Три слоя климата</h1></div><div class="tab" id="version"></div></header>
+<div id="mode"></div><nav id="nav"></nav><article><div>
+<section><div class="row"><select id="field" aria-label="Показатель"></select><div class="time"><button id="back" aria-label="Предыдущий месяц">‹</button><select id="month" aria-label="Период"></select><button id="next" aria-label="Следующий месяц">›</button></div>
+<label><input type="checkbox" id="delta"> <span id="difflabel"></span></label></div>
+<canvas id="map" width="1344" height="700" aria-label="Карта климата с выбором ячейки"></canvas>
+<div id="readout">Данные загружаются…</div><div class="legend" id="legend"></div>
+<div class="row"><span id="subtitle" class="muted"></span><label><input id="flow" type="checkbox" checked> <span id="flowtext">Перенос пара</span></label><label><input id="pins" type="checkbox" checked> Подписи</label></div></section>
+<p class="cap">Наведите указатель для значений в ячейке. Щелчок закрепляет ячейку в таблице справа. Географические ориентиры открывают статистику района. Цвет над водой приглушён. Шаг сетки 0,36°.</p>
+<div class="help"><a href="README.md">Методика и источники</a> <a href="regions.csv">Таблицы</a> <a href="register.csv">Магические явления</a> <a href="../magic/index.html">Карта магии</a></div>
+</div><aside><div><label for="place" class="eyebrow">Сравнение с V2</label><select id="place"></select><div class="muted" id="loc"></div><div id="stats"></div></div><div><div id="series"></div><div id="chart"></div><div id="chartkey" class="muted"></div><div id="note"></div></div></aside></article>
+<footer>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</footer></main>
+<script>
+const db=__DATA__;
+const $=id=>document.getElementById(id),el=$('map'),ctx=el.getContext('2d'),month=$('month'),field=$('field'),place=$('place'),delta=$('delta'),flow=$('flow');
+const levels=['V2','A · Фон','B · Устойчивая магия','C · События 1372 ЛД'],tips=['Предыдущая калибровка. В неё уже входили ледяной покров, пустыни и ряд местных поправок.','Обычный год при географии 1372 ЛД. Сохраняются возникшие в прошлом ледники и пустыни. Пересчитаны морское тепло на западе и перенос влаги на востоке.','Обычный год с управляемой погодой равнин Тэя и гипотезой о дополнительном охлаждении Высокого Льда. Местные эффекты вне масштаба ячейки перечислены в реестре.','Сценарий года с таянием Высокого Льда, засухой и горными ливнями. Сила и продолжительность заданы для проверки свидетельств. Климатические классы взяты из B.'];
+const views=[['Торил',0,0,360,'Toril',2,12,0,0],['Фаэрун',-54,35,83,'Faerûn',2,12,0,0],['Эвермит',-91,41,37,'Evermeet',1,0,1,0],['Великая Долина',-40,42,18,'Great Dale',1,6,1,0],['Тэй',-38,36.6,19,'Low',2,12,0,1],['Внутреннее море',-51,33.8,35,'Inner',2,4,2,0],['Высокий Лёд',-59,47.5,24,'High Ice',3,4,0,1],['Кормир',-60,38.2,13,'Plain',3,4,0,1],['Засуха и ливни',-64,43.5,50,'Arabel',3,4,0,1],['Шаар и Чондат',-49,23.6,35,'The Shaar',2,12,3,0]];
+const titles=['Осадки','Температура','С моря Упавших Звёзд','Снег · слой воды','Скорость ветра','Климат Кёппена','Тёплый влажный сезон'],units=['мм','°C','мм','мм','м/с','класс','дней'],order=[3,0,5,4],colors=['#89979e','#bd722a','#147b73','#8046a3'];
+const temp=[[-30,'#785aab'],[-10,'#6889bd'],[0,'#8ecde3'],[8,'#b1d9ba'],[16,'#e2df91'],[24,'#e89956'],[34,'#b44335']],wet=[[0,'#b57746'],[20,'#e2c484'],[45,'#bdce9f'],[70,'#72b9a6'],[110,'#3f9fae'],[180,'#3a76ad'],[320,'#594686']],dry=[[0,'#e6e1cc'],[10,'#a4cbd6'],[40,'#539cbe'],[80,'#565d98'],[130,'#772e76']];
+const rgb=c=>c.match(/\w\w/g).map(x=>parseInt(x,16)),num=(v,n=1)=>Number(v).toLocaleString('ru',{maximumFractionDigits:n,minimumFractionDigits:n}),year=()=>month.selectedIndex===12;
+let vi=8,stage=3,grid=[],land,kg=[],hit=[],bound,cell=-1,ready=false;
+function palette(f,dy){
+ if(dy){let r=[year()?300:90,6,year()?150:50,year()?100:25,4,1,120][f];
+ return [-1,-.33,-.07,0,.07,.33,1].map((q,i)=>[Math.round(q*r*10)/10,(f===1?['#295595','#5da4d3','#b7dfe8','#deded3','#f0c48a','#e4874c','#a9342b']:['#ab4931','#e58955','#f3ce92','#e0dfd4','#a3d9d4','#479eb8','#364286'])[i]])}
+ if(f===1)return temp;if(f===4)return [[0,'#dfd6a6'],[2,'#89c6ad'],[4,'#399caa'],[6,'#416c9d'],[9,'#6d4285']];
+ if(f===6)return [[0,'#ab7b5c'],[60,'#d1ad77'],[120,'#dfd489'],[180,'#95be84'],[240,'#4eaa89'],[330,'#136c66']];
+ return (f===0?wet:dry).map(([x,c])=>[Math.round(x*(year()?(f===3?4:11):1)),c])
+}
+function color(v,r){for(let i=1;i<r.length;i++){let [l,a]=r[i-1],[h,b]=r[i];if(v<=h){let w=Math.max(0,(v-l)/(h-l));return a.map((x,j)=>x+(b[j]-x)*w)}}return r.at(-1)[1]}
+async function unpack(s,type=Int16Array){let b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new type(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())}
+async function load(m){
+ if(grid[m])return grid[m];
+ const a=await Promise.all((m===12?db.years:db.maps[m]).map(s=>unpack(s)));
+ for(let i=1;i<4;i++)for(let j=0;j<a[i].length;j++)a[i][j]+=a[i-1][j];
+ grid[m]=a;return a
+}
+const scale=[10,100,100,10,10,10,10,10],size=500000;
+function val(m,s,b,i){return grid[m][s][b*size+i]/(m===12&&b>=3&&b<=5?1:scale[b])}
+function metric(m,s,f,i){if(f>=5)return kg[s][f-5][i];if(f===4)return Math.hypot(val(m,s,1,i),val(m,s,2,i));return val(m,s,order[f],i)}
+const site=()=>db.sites.find(s=>s[0]===place.value);
+function selectView(i){
+ vi=i;let [,,,,k,s,m,f,d]=views[i];stage=s;month.selectedIndex=m;field.selectedIndex=f;delta.checked=!!d;place.value=k;cell=-1;render()
+}
+function toggle(s){stage=s;if(!s)delta.checked=false;render()}
+function display(){
+ const f=field.selectedIndex,m=month.selectedIndex,dy=delta.checked;
+ const [label,lon,lat,span]=views[vi],w=el.clientWidth,h=el.clientHeight,dpr=Math.max(1,Math.min(2,devicePixelRatio));
+ el.width=w*dpr;el.height=h*dpr;ctx.scale(dpr,dpr);
+ let height=vi===0?180:span*h/w*Math.cos(lat*Math.PI/180),west=lon-span/2,north=lat+height/2;
+ bound=[west,north,span/w,height/h];const xx=l=>(l-west)*w/span,yy=p=>(north-p)*h/height;
+ let l=Math.max(0,Math.floor((west+180)/.36)),t=Math.max(0,Math.floor((90-north)/.36)),nx=Math.min(1000-l,Math.ceil(span/.36)+2),ny=Math.min(500-t,Math.ceil(height/.36)+2);
+ const tmp=document.createElement('canvas');tmp.width=nx;tmp.height=ny;let c=tmp.getContext('2d'),img=c.createImageData(nx,ny);
+ const r=palette(f,dy),pal=r.map(([v,k])=>[v,rgb(k)]),cl=db.legend.map(x=>rgb(x[1]));
+ for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){
+ let id=(t+j)*1000+l+i,v=metric(m,stage,f,id)-(dy?metric(m,stage-1,f,id):0),ink=f===5?cl[v]:color(v,pal),a=(f>=5?0:.36)+(f>=5?1:.64)*Math.min(1,land[id]/82);
+ img.data.set([...ink.map((x,k)=>a*x+(1-a)*[15,47,69][k]),255],(j*nx+i)*4)}
+ c.putImageData(img,0,0);ctx.imageSmoothingEnabled=vi===0;ctx.drawImage(tmp,xx(l*.36-180),yy(90-t*.36),nx*.36*w/span,ny*.36*h/height);
+ const idAt=(a,b)=>Math.floor((90-north+b*height/h)/.36)*1000+Math.floor((180+west+a*span/w)/.36);
+ if(flow.checked&&f<5){
+ let jump=w>700?36:29;
+ for(let b=jump/2;b<h;b+=jump)for(let a=jump/2;a<w;a+=jump){
+ let id=idAt(a,b),band=f===4?1:6,u=val(m,stage,band,id),v=val(m,stage,band+1,id);
+ if(dy){u-=val(m,stage-1,band,id);v-=val(m,stage-1,band+1,id)}
+ let len=Math.hypot(u,v);if(len<(f===4?.15:1))continue;
+ let n=jump*(.16+.47*Math.min(1,len/(f===4?6:43)));
+ ctx.save();ctx.translate(a,b);ctx.rotate(Math.atan2(-v,u));ctx.beginPath();ctx.moveTo(-n/2,0);ctx.lineTo(n/2,0);ctx.lineTo(n/2-4,-2.8);ctx.moveTo(n/2,0);ctx.lineTo(n/2-4,2.8);ctx.strokeStyle=land[id]>55?'#0a2c3fc2':'#e4f8ffd0';ctx.lineWidth=1.35;ctx.stroke();ctx.restore()
+ }}
+ hit=[];let taken=[];
+ let pins=['Evermeet','Moonshae Isles','Waterdeep','Daggerford','Plain','North','Arabel','Suzail','High Ice','Great Glacier','Anauroch','Great Dale','Rawlinswood','Forest of Lethyr','Rashemen','Thesk','Thaymount','Eltabbar','Surmarsh','Chondath','The Shaar','Inner','Faerûn','Maztica','Kara-Tur','Osse','Zakhara','Katashaka'];
+ if(vi===0)pins=pins.slice(-6);
+ if(cell<0)pins=[place.value,...pins.filter(k=>k!==place.value)];
+ if($('pins').checked)for(let key of pins){
+ let [,str,x,y]=db.sites.find(q=>q[0]===key),a=xx(x),b=yy(y),sel=key===place.value&&cell<0;
+ if(a<0||a>w||b<0||b>h)continue;
+ ctx.font=(sel?'bold 13':'12')+'px Segoe UI, sans-serif';let len=ctx.measureText(str).width+10;
+ let X=a+7+len>w?a-len-7:a+7,Y=Math.max(1,Math.min(b-10,h-21));
+ if(!sel&&taken.some(([i,j,u])=>X<i+u&&X+len>i&&Y<j+21&&Y+21>j))continue;
+ taken.push([X,Y,len]);hit.push([X,Y,len,a,b,key]);ctx.fillStyle='#102935e0';ctx.fillRect(X,Y,len,20);ctx.fillStyle=sel?'#ffe193':'white';ctx.fillText(str,X+5,Y+14);
+ ctx.beginPath();ctx.arc(a,b,sel?5:3,0,2*Math.PI);ctx.fill();ctx.strokeStyle='#173341';ctx.lineWidth=1;ctx.stroke()
+ }
+ if(cell>=0){let a=xx((cell%1000+.5)*.36-180),b=yy(90-(Math.floor(cell/1000)+.5)*.36);ctx.beginPath();ctx.arc(a,b,6,0,2*Math.PI);ctx.strokeStyle='#0a1727';ctx.lineWidth=4;ctx.stroke();ctx.strokeStyle='white';ctx.lineWidth=2;ctx.stroke()}
+ let dot=(v,c,title='')=>'<span title="'+title+'"><i style="background:'+c+'"></i>'+v+'</span>';
+ $('legend').innerHTML='<b>'+units[f]+'</b>'+(f===5?db.legend.slice(1).map(([v,c,t])=>dot(v,c,t)).join(''):r.map(([v,c])=>dot(v,c)).join(''));
+ $('subtitle').textContent=(dy?'Δ '+db.stages[stage]+' − '+db.stages[stage-1]:levels[stage])+'　·　'+(f===5&&stage===3?'Норма B':month.options[m].text)+'　·　'+titles[f];
+ $('flowtext').textContent=(dy?'Δ ':'')+(f===4?'Ветер':'Перенос пара');
+ $('readout').textContent='Выберите ячейку или район　·　'+(f>=5?'Показано для суши':dy?'Стрелки показывают изменение вектора':'Стрелки направлены по потоку')
+}
+function position(i){return num(90-(Math.floor(i/1000)+.5)*.36,2)+'° φ　'+num((i%1000+.5)*.36-180,2)+'° λ'}
+function panel(){
+ const m=month.selectedIndex,f=field.selectedIndex,code=place.value,reg=cell<0;
+ let records=reg?db.stages.map(s=>db.stats.find(r=>r[0]===s&&r[1]===code)):null;
+ function dataAt(s,j,b){
+ if(reg){let row=records[s][3][j===12?16:j];return b===4?Math.hypot(row[1],row[2]):row[order[b]]}
+ return metric(j,s,b,cell)
+ }
+ let climate=s=>reg?(records[s][2][0]||'—'):db.legend[kg[s][0][cell]][0],season=s=>reg?records[s][2][3]:land[cell]?kg[s][1][cell]:'';
+ $('loc').textContent=(reg?(db.sites.indexOf(site())<18?'Ячейка города':'Среднее по области'):position(cell))+' · '+month.options[m].text;
+ function tr(str,fn,tag='td'){return '<tr><'+tag+'>'+str+'</'+tag+'>'+db.stages.map((s,i)=>'<'+tag+' class="'+(stage===i?'active':'')+'">'+fn(i)+'</'+tag+'>').join('')+'</tr>'}
+ $('stats').innerHTML='<table>'+tr('Слой',i=>db.stages[i],'th')+[1,0,2,3,4].map(j=>tr(['Осадки','°C','С моря','Снег','м/с'][j],s=>num(dataAt(s,m,j),j===1||j===4||!year()?1:0))).join('')+tr('Класс¹',climate)+tr('Дни²',s=>season(s)===''?'—':num(season(s),0))+'</table><div class="muted">Осадки, вклад моря и снег в мм воды. Скорость среднего ветра в м/с. ¹ Для C показана норма B. ² Самый длинный тёплый влажный сезон за год.</div>';
+ const b=f>=5?0:f;
+ $('series').textContent=titles[b]+' по месяцам, '+units[b];
+ let vals=db.stages.map((_,i)=>db.months.map((_,j)=>dataAt(i,j,b))),lo=Math.min(0,...vals.flat()),hi=Math.max(1,...vals.flat()),Y=v=>112-95*(v-lo)/(hi-lo),X=i=>32+22.8*i;
+ let svg='<svg viewBox="0 0 300 138" style="display:block;width:100%" font-size="10" fill="#47616a">';
+ if(!year())svg+='<rect fill="#daeae5" x="'+(X(m)-8)+'" y="7" width="16" height="112"/>';
+ for(let v of new Set([hi,lo,0]))svg+='<path stroke="#c7d7d3" d="M28 '+Y(v)+'H294"/><text x="0" y="'+(Y(v)+3)+'">'+num(v,0)+'</text>';
+ for(let i=0;i<12;i++)svg+='<text text-anchor="middle" x="'+X(i)+'" y="130">'+(i+1)+'</text>';
+ for(let i of [0,1,2,3].sort((a,b)=>(a===stage)-(b===stage))){
+ svg+='<polyline fill="none" stroke="'+colors[i]+'" stroke-width="'+(stage===i?2.7:1.5)+'" points="'+vals[i].map((v,j)=>X(j)+','+Y(v)).join(' ')+'"/>';
+ if(i===stage)svg+=vals[i].map((v,j)=>'<circle cx="'+X(j)+'" cy="'+Y(v)+'" r="2.7" fill="'+colors[i]+'"><title>'+db.months[j]+' · '+num(v)+'</title></circle>').join('')
+ }
+ $('chart').innerHTML=svg+'</svg>';
+ $('chartkey').innerHTML=db.stages.map((s,i)=>'<i class="key" style="background:'+colors[i]+'"></i>'+s).join('　');
+ $('note').textContent=stage===3?(m===12?'За год в слое C суммируются только четыре месяца воздействия и восемь обычных месяцев.':m<3||m>6?'Для этого месяца принято совпадение с B. Даты включения и выключения эффекта условны.':'Сценарий воздействия шадоваров. Дождь в верховьях показывает риск паводка. Расход реки в этот день неизвестен.'):stage===2?'На равнинах плато Тэя учитывается управление погодой. Дополнительный холод Высокого Льда — отдельная гипотеза.':'Для чистого вклада следующего слоя выберите его и включите разность. В таблице всегда показаны полные значения.'
+}
+function render(){
+ if(!ready)return;
+ let f=field.selectedIndex;if(f>=5)month.selectedIndex=12;
+ month.disabled=$('back').disabled=$('next').disabled=flow.disabled=f>=5;
+ delta.disabled=!stage||f===5;if(delta.disabled)delta.checked=false;
+ $('difflabel').textContent=stage?'Δ к '+db.stages[stage-1]:'Исходный слой';
+ $('mode').textContent=tips[stage];for(let [id,k] of [['version',stage],['nav',vi]])[...$(id).children].forEach((b,i)=>b.classList.toggle('active',k===i));
+ display();panel()
+}
+function point(e){
+ if(!ready)return;
+ let box=el.getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top;
+ let [l,t,s,z]=bound,id=Math.floor((90-t+y*z)/.36)*1000+Math.floor((180+l+x*s)/.36);
+ if(id<0||id>=size)return;
+ let p=hit.find(([X,Y,n,a,b])=>(x>=X&&x<=X+n&&y>=Y&&y<=Y+20)||Math.hypot(x-a,y-b)<7);
+ el.style.cursor=p?'pointer':'crosshair';
+ if(e.type==='click'){cell=p?-1:id;place.value=p?p[5]:'pixel';render()}
+ const m=month.selectedIndex,f=field.selectedIndex;
+ let v=metric(m,stage,f,id),j=delta.checked?v-metric(m,stage-1,f,id):v;
+ $('readout').textContent=position(id)+'　·　'+(p?db.sites.find(s=>s[0]===p[5])[1]+'　·　':'')+(f>=5&&!land[id]?'Вода':f===5?db.legend[v][0]+' · '+db.legend[v][2]:(delta.checked?'Δ ':'')+num(j)+' '+units[f])+'　·　'+num(val(m,stage,0,id))+' °C　'+num(val(m,stage,3,id))+' мм'
+}
+async function init(){
+ for(let [id,list,fn] of [['version',levels,toggle],['nav',views.map(v=>v[0]),selectView]])list.forEach((text,i)=>{let b=document.createElement('button');b.textContent=text;b.onclick=()=>{if(ready)fn(i)};$(id).append(b)});
+ for(let s of titles)field.add(new Option(s));for(let s of [...db.months,'Весь год'])month.add(new Option(s));
+ let first=new Option('Точка на карте','pixel');first.disabled=true;place.add(first);for(let [k,s] of db.sites)place.add(new Option(s,k));
+ land=await unpack(db.land,Uint8Array);
+ for(let [c,l] of db.kg)kg.push([await unpack(c,Uint8Array),await unpack(l)]);
+ for(let i=0;i<=12;i++){await load(i);$('readout').textContent='Подготовка карты　'+(i+1)+' / 13'}
+ db.maps=db.years=db.kg=null;
+ for(let o of [month,field,flow,delta,$('pins')])o.onchange=render;
+ place.onchange=()=>{cell=-1;const [k,,x,y]=site();if(k==='Toril'||k==='Faerûn')vi=k==='Toril'?0:1;else if(x<bound[0]||x>bound[0]+el.clientWidth*bound[2]||y>bound[1]||y<bound[1]-el.clientHeight*bound[3])vi=x< -83?2:x< -12&&x> -92&&y>18&&y<50?1:0;render()};
+ const move=n=>{month.selectedIndex=(month.selectedIndex+13+n)%13;render()};
+ $('next').onclick=()=>move(1);$('back').onclick=()=>move(-1);
+ el.onpointermove=el.onclick=point;window.addEventListener('resize',render);
+ ready=true;selectView(8)
+}
+init().catch(e=>{$('readout').textContent='Ошибка открытия карты. '+e.message;console.error(e)})
+</script></html>

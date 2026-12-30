@@ -1,0 +1,116 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Внутреннее море • Перенос влаги</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 "Segoe UI",sans-serif;background:#f5f2e9;color:#163337}
+header,nav,footer,.line{display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;justify-content:space-between}header,nav,footer{padding:12px 2.4%}header{border-bottom:1px solid #cdd6cf}
+h1,h2{font-family:Georgia;font-weight:400;margin:0;font-size:28px}h2{font-size:23px;line-height:1.15}
+a{color:#13675f}strong,small{font-size:12px;letter-spacing:.2px}small,footer{color:#526969}
+nav div{display:flex;gap:4px;flex-wrap:wrap}
+button,select{font:inherit;border-radius:5px;border:1px solid #acbdb4;background:#fffef7;color:#163337;padding:7px 10px;cursor:pointer}
+button[aria-pressed=true]{background:#145754;color:white;border-color:#145754}
+main{display:grid;grid-template-columns:minmax(0,1fr) 338px;border-block:1px solid #bfccc2}
+article{background:#122e3a;display:flex;flex-direction:column}#frame{position:relative;flex:1;min-height:480px}
+canvas{cursor:crosshair;position:absolute;width:100%;height:100%;touch-action:none}
+aside{padding:17px 19px;background:#fffef7}#bar{display:flex;flex-wrap:wrap;padding:10px 13px;gap:6px 14px;align-items:center;font-size:12px;color:white;background:#173943}
+#bar i{display:inline-block;width:15px;height:12px;vertical-align:middle;margin-right:4px;border-radius:2px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;font-size:13px;padding:6px 0;border-bottom:1px solid #dae1d9}
+td:first-child,th:first-child{text-align:left}th:last-child,td:last-child{color:#026b62;font-weight:600}input{accent-color:#14625b}
+summary{cursor:pointer}#badge{color:#f7f9ec;background:#143843df;position:absolute;top:12px;left:14px;padding:6px 12px;pointer-events:none;border-radius:4px}
+#chart{display:flex;height:102px;align-items:end;margin:10px 0 5px}#chart div{flex:1;text-align:center;font-size:10px}#chart b{display:inline-block;width:34%}p{margin:9px 0}
+#comment{padding:10px 12px;background:#f4edda;font-size:13px}footer{font-size:12px;justify-content:flex-start}#sub{padding:6px 2.4%;font-size:13px}
+@media(max-width:820px){main{display:block}#frame{min-height:65vh}h1{font-size:23px}nav{padding:8px}button,select{font-size:13px;padding:6px}#badge{font-size:12px}}
+</style>
+<header><div><small>ФАЭРУН &nbsp; / &nbsp; 1372 ЛД</small><h1>Куда уходит влага Внутреннего моря</h1></div><div class="line"><a href="atmosphere.html">Сезонный атлас V2</a><a href="zones.html">Климатические зоны</a><a href="README.md">Расчёт и источники</a></div></header>
+<nav><div id="versions"><button>V1</button><button>V2</button><button>Изменение</button></div>
+<select id="what" aria-label="Величина"><option>Все осадки</option><option>Из Внутреннего моря</option><option>От испарения с суши</option><option>Вода для стока</option><option>Перенос пара</option><option>Сезон с влагой</option></select>
+<select id="when" aria-label="Период"><option>Зима</option><option>Весна</option><option>Лето</option><option>Осень</option><option selected>Год</option></select>
+<select id="view" aria-label="Район"><option>Общий вид</option><option>Великая Долина</option><option>Чондат и Вилон</option><option>Шаар</option><option>Внутреннее море</option><option>Тэй и Теск</option></select>
+<div><label><input id="arrow" type="checkbox"> Поток V2</label><label><input id="town" type="checkbox" checked> Места</label></div></nav>
+<main><article><div id="frame"><canvas></canvas><span id="badge">Читаю поля…</span></div><div id="bar"></div></article><aside id="detail"></aside></main>
+<div id="sub">Щелчок по карте открывает данные ячейки 0,36°. Колесо меняет масштаб. Потяните, чтобы сдвинуть карту. Белые стрелки показывают перенос пара средним потоком V2 без турбулентного обмена.</div>
+<footer><a href="comparison.csv">По регионам</a><a href="sections.csv">Потоки через разрезы</a><a href="sea-balance.csv">Баланс моря</a><a href="trials.csv">Эксперименты</a><span>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</span></footer>
+<script>
+const src=__DATA__, $=s=>document.getElementById(s),c=document.querySelector('canvas'),g=c.getContext('2d'),N=19600,
+views=[[-47,30,35,30,-43.51,39.71,'Утмер'],[-41.8,40.4,13,9,-43.51,39.71,'Утмер'],[-50,29.3,14,11,-48.46,30.71,'Хлат'],[-47,18,28,14,-51.5,20.48,'Шаармид'],[-49,34.5,29,16,-49.8,35.55,'Пиратские острова'],[-39.4,37,14,10,-43.25,37.64,'Телфламм']],
+towns=[[-43.51,39.71,'Утмер'],[-38.05,40.88,'Кронт'],[-50.33,32.6,'Алагхон'],[-53.11,28.64,'Аррабар'],[-48.46,30.71,'Хлат'],[-51.5,20.48,'Шаармид'],[-43.25,37.64,'Телфламм'],[-57.18,17.42,'Шейрталар'],[-36,35,'Тэй'],[-59.93,36.88,'Сюзейл'],[-54.72,40.53,'Брод Ашабена'],[-37.3,27.8,'Скулд'],[-49.8,35.55,'Пиратские острова'],[-48,26,'Чондальский лес'],[-42.2,41.4,'Лес Ролинс'],[-40.9,39.4,'Лес Летира'],[-39,18,'Восточный Шаар']],
+names=['Зима','Весна','Лето','Осень','Год'],btn=[...document.querySelectorAll('button')];
+let land,a,w,h,x,y,zoom,which=2,spot,drag,what,period,labels=[];
+function at(e,n,i){return a[(e*32+n)*N+i]}
+function value(e,i){let n=period*6;return what===4?Math.hypot(at(e,n+4,i),at(e,n+5,i))/10:what===5?at(e,31,i):at(e,n+what,i)}
+function pixel(l,b){let j=Math.floor((l+70.56)/.36),i=Math.floor((53.64-b)/.36);return (j<0||i<0||j>=140||i>=140)?-1:140*i+j}
+function project(l,b){return [w/2+(l-x)*zoom,h/2+(y-b)*zoom]}
+function coord(i,j){return [x+(i-w/2)/zoom,y-(j-h/2)/zoom]}
+function reset(){let [l,b,dx,dy,...p]=views[$('view').selectedIndex];x=l;y=b;zoom=Math.min(w/dx,h/dy);spot=p;draw()}
+const norm=['e3b072','e8cc95','eee4bb','c6dda9','8ccfa4','48b9a3','148480','126084','2e4179'],
+delta=['7c2d36','b64c32','d88954','f2c498','eee7d3','bddfd4','62b5ad','197e86','114471'];
+function draw(){
+ if(!a||!w)return;
+ what=$('what').selectedIndex;period=what===5?4:$('when').selectedIndex;$('when').disabled=what===5;if(what===5)$('when').selectedIndex=4;
+ let step=what===4?1:what===5?1:period===4?1:.25,unit=what===5?'дней':what===4?'кг/(м·с)':'мм';
+ let r=which===2?[[-500,-250,-100,-25,25,100,250,500],[-300,-150,-60,-15,15,60,150,300],[-300,-150,-60,-15,15,60,150,300],[-250,-100,-40,-10,10,40,100,250],[-15,-8,-4,-1,1,4,8,15],[-150,-90,-45,-15,15,45,90,150]][what]:
+ [[100,200,350,500,750,1000,1500,2200],[10,25,50,100,200,400,600,900],[25,50,100,200,300,500,700,950],[25,70,100,200,300,500,700,1000],[2,5,10,15,20,25,40,60],[30,60,90,120,150,210,270,330]][what];
+ r=r.map(v=>Math.round(v*step));let pal=which===2?delta:norm;
+ $('bar').innerHTML='<b>'+unit+'</b>'+pal.map((color,i)=>'<span><i style="background:#'+color+'"></i>'+(i===0?'&lt; '+r[0]:i===8?'≥ '+r[7]:r[i-1]+'…'+r[i])+'</span>').join('');
+ btn.forEach((b,i)=>b.setAttribute('aria-pressed',which===i));
+ $('badge').textContent=(which===2?'V2 − V1':'V'+(which+1))+'  ·  '+names[period]+'  ·  '+$('what').selectedOptions[0].text;
+ let colors=pal.map(t=>{let v=parseInt(t,16);return 0xff000000|(v&255)<<16|v&65280|v>>16});
+ let col=new Uint32Array(N);
+ for(let i=0;i<N;i++){
+  let v=which===2?value(1,i)-value(0,i):value(which,i),j=0;while(j<8&&v>=r[j])j++;
+  col[i]=(!land[i]&&(what===5||what===3))?0xff422e13:colors[j]
+ }
+ let im=g.createImageData(w,h),buf=new Uint32Array(im.data.buffer);
+ for(let j=0;j<h;j++)for(let i=0;i<w;i++){
+  let p=pixel(x+(i-w/2)/zoom,y-(j-h/2)/zoom);
+  buf[j*w+i]=p<0?0xff382b1b:col[p]
+ }
+ g.putImageData(im,0,0);g.lineWidth=1.45;g.strokeStyle='#123c50dc';g.beginPath();
+ for(let i=0;i<N;i++){
+  let [u,v]=project(-70.56+(i%140)*.36,53.64-Math.floor(i/140)*.36),d=zoom*.36;
+  if(i%140&&((land[i-1]>49)!==(land[i]>49))){g.moveTo(u,v);g.lineTo(u,v+d)}
+  if(i>=140&&((land[i-140]>49)!==(land[i]>49))){g.moveTo(u,v);g.lineTo(u+d,v)}
+ }
+ g.stroke();
+ if($('arrow').checked){
+  for(let j=25;j<h;j+=36)for(let i=20;i<w;i+=36){
+   let p=pixel(...coord(i,j));if(p<0)continue;
+   let u=at(1,period*6+4,p),v=-at(1,period*6+5,p),n=Math.hypot(u,v)/10;
+   if(n<.5)continue;
+   g.save();g.translate(i,j);g.rotate(Math.atan2(v,u));let d=Math.min(14,4+n*.35);
+   g.beginPath();g.moveTo(-d,0);g.lineTo(d,0);g.lineTo(d-5,-3);g.moveTo(d,0);g.lineTo(d-5,3);
+   g.strokeStyle='#163945bb';g.lineWidth=3;g.stroke();g.strokeStyle='white';g.lineWidth=1.4;g.stroke();g.restore()
+  }
+ }
+ labels=[];g.font='600 12px Segoe UI';g.lineJoin='round';g.fillStyle='white';g.strokeStyle='#173446';g.lineWidth=3;
+ if($('town').checked)for(let m of towns){
+  let [u,v]=project(...m),len=g.measureText(m[2]).width;
+  if(u<2||u>w||v<20||v>h-6)continue;
+  if(labels.some(([X,Y,L])=>Math.abs(Y-v)<15&&u<X+L+12&&u+len+12>X))continue;
+  g.beginPath();g.arc(u,v,3,0,2*Math.PI);g.stroke();g.fill();g.strokeText(m[2],u+7,v+4);g.fillText(m[2],u+7,v+4);labels.push([u,v,len,m])
+ }
+ let [u,v]=project(...spot);g.beginPath();g.arc(u,v,7.5,0,2*Math.PI);g.stroke();g.strokeStyle='white';g.lineWidth=1.4;g.stroke();details()
+}
+function details(){
+ let [l,b,name]=spot,i=pixel(l,b);if(i<0){$('detail').textContent='За пределами окна сравнения';return}
+ let num=v=>v.toLocaleString('ru',{maximumFractionDigits:1}),row=(label,fn)=>'<tr><td>'+label+'</td>'+[0,1].map(e=>'<td>'+fn(e)+'</td>').join('')+'</tr>',n=period*6;
+ let m=Math.max(1,...[0,1].flatMap(e=>names.slice(0,4).map((_,j)=>at(e,6*j,i))));
+ let s='<small>'+b.toFixed(2)+'° с. ш. · '+Math.abs(l).toFixed(2)+'° з. д. · '+land[i]+'% суши</small><h2>'+(name||'Выбранная ячейка')+'</h2><p>'+names[period]+' · сумма осадков в мм</p><table><tr><th>Показатель</th><th>V1</th><th>V2</th></tr>'+
+ row('Все осадки',e=>num(at(e,n,i)))+row('Из моря',e=>num(at(e,n+1,i)))+row('С суши',e=>num(at(e,n+2,i)))+row('Из других вод',e=>num(Math.max(0,at(e,n,i)-at(e,n+1,i)-at(e,n+2,i))))+
+ row('Поток, кг/(м·с)',e=>num(Math.hypot(at(e,n+4,i),at(e,n+5,i))/10))+
+ (land[i]?row('Для стока, мм',e=>num(at(e,n+3,i)))+row('За год · Кёппен',e=>src.codes[at(e,30,i)])+row('С влагой, дн./год',e=>at(e,31,i)):'')+
+ '</table><p><b style="color:#986442">V1</b> и <b style="color:#13746b">V2</b> · осадки по сезонам</p><div id="chart">'+names.slice(0,4).map((t,j)=>'<div>'+[0,1].map(e=>'<b title="'+at(e,j*6,i)+' мм" style="height:'+80*at(e,j*6,i)/m+'px;background:'+(e?'#13746b':'#b48163')+'"></b>').join('')+'<br>'+t+'</div>').join('')+'</div><small>Верх шкалы '+m+' мм. Источник определён по последнему испарению.</small><p id="comment">'+['В синей области показатель вырос, в рыжей снизился. На карте V1 и V2 шкала показывает абсолютную величину.','Западный зимний ветер у поверхности сохранён. Увеличился перенос водяного пара из залива на север в толще воздуха.','В Чондате важен максимум зимних дождей. В лесу южнее большую роль играет повторное испарение.','Поступление с Внутреннего моря невелико. Сравните летнее увлажнение и зимнюю сухость.','Одна и та же вода может выпадать несколько раз. После испарения с суши она теряет морскую метку.','Соседний Тэй стал суше. Уменьшение переноса на восток — побочное следствие перераспределения воды.'][$('view').selectedIndex]+'</p>';
+ $('detail').innerHTML=s
+}
+async function unpack(s,T){let r=Uint8Array.from(atob(s),q=>q.charCodeAt(0));return new T(await new Response(new Blob([r]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())}
+async function init(){
+ land=await unpack(src.land,Uint8Array);a=await unpack(src.fields,Int16Array);
+ btn.forEach((b,i)=>b.onclick=()=>{which=i;draw()});for(let id of ['town','arrow','when','what'])$(id).onchange=draw;
+ $('view').onchange=reset;
+ c.onpointerdown=e=>{drag=[e.offsetX,e.offsetY,x,y];c.setPointerCapture(e.pointerId)};
+ c.onpointermove=e=>{if(drag){x=drag[2]+(drag[0]-e.offsetX)/zoom;y=drag[3]+(e.offsetY-drag[1])/zoom;draw()}};
+ c.onpointerup=e=>{if(drag&&Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<4){let hit=labels.find(([u,v,len])=>Math.abs(e.offsetY-v)<7&&e.offsetX>u-5&&e.offsetX<u+len+6);spot=hit?hit[3]:coord(e.offsetX,e.offsetY);draw()}drag=null};c.onpointercancel=()=>drag=null;
+ c.onwheel=e=>{e.preventDefault();let p=coord(e.offsetX,e.offsetY);zoom=Math.max(9,Math.min(300,zoom*Math.exp(-e.deltaY*.0015)));let t=coord(e.offsetX,e.offsetY);x+=p[0]-t[0];y+=p[1]-t[1];draw()};
+ new ResizeObserver(()=>{w=c.width=c.clientWidth;h=c.height=c.clientHeight;if(!spot)reset();else draw()}).observe($('frame'))
+}
+init().catch(e=>$('badge').textContent=e.message)
+</script></html>
