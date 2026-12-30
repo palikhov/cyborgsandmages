@@ -106,6 +106,26 @@
 
 - `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ask/20060421a>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/dnd/20070401a>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/dnd/20070502a>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/eo/20051109a>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/eo/20070608a>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/er/20040125a>
 
 - `src/content/posts/forgotten-realms/realmslore-the-lost-ship-part-1.mdx`
@@ -114,6 +134,14 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/frcc/20070328>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/frcc/20070328]>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/mi/20050915a>
 
 - `src/content/posts/forgotten-realms/undermountain-room-14-the-morgue.mdx`
@@ -121,6 +149,10 @@
 ## <http://archive.wizards.com/default.asp?x=dnd/mm/20040328a>
 
 - `src/content/posts/forgotten-realms/wyrms-of-the-north-zundaerazylym.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/oa/20070223a>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050309c>
 
@@ -156,6 +188,18 @@
 ## <http://archive.wizards.com/default.asp?x=dnd/ru/20050422b>
 
 - `src/content/posts/forgotten-realms/undermountain-call-to-adventurers-contest.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/we/20031024a>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/we/20060503a>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <http://archive.wizards.com/default.asp?x=dnd/we/20060630x&page=3>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <http://archive.wizards.com/default.asp?x=dnd/wn/20011205a>
 
@@ -346,9 +390,17 @@
 
 - `src/content/posts/forgotten-realms/undermountain-room-12-top-three-rooms.mdx`
 
+## <http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20011118a>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
 ## <http://archive.wizards.com/dnd/article.asp?x=dnd/mm/mm20020112a>
 
 - `src/content/posts/forgotten-realms/portals-in-ruins.mdx`
+
+## <http://archive.wizards.com/dnd/article.asp?x=dnd/mt/mt20020808a>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <http://archive.wizards.com/dnd/article.asp?x=dnd/we/we20011104a>
 
@@ -358,6 +410,10 @@
 ## <http://archive.wizards.com/dnd/files/2/fr_downloads/tsr9538.zip>
 
 - `src/content/posts/forgotten-realms/undermountain-the-dragons-legacy.mdx`
+
+## <http://archive.wizards.com/dnd/files/FoolsGroveDelve.pdf>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
 
 ## <http://archive.wizards.com/dnd/main.asp?x=dnd/psi/welcome,3>
 
@@ -412,6 +468,10 @@
 ## <http://awmc.unc.edu/wordpress/free-maps/the-romans-from-village-to-empire-2nd-edition-2011>
 
 - `src/content/posts/translations/acoup-logistics-part-iii-on-the-move.mdx`
+
+## <http://ayay.co.uk/background/b_movie_posters/sci_fi/battle-beyond-the-sun-ii>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <http://bankuei.wordpress.com/2008/06/11/and-breaking-old-habits>
 
@@ -469,6 +529,10 @@
 
 - `src/content/posts/translations/trilemma-making-knowledge-valuable.mdx`
 
+## <http://bloggingtheoldies.blogspot.co.za>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
+
 ## <http://blogofholding.com?p=6570>
 
 - `src/content/posts/translations/power-score-dungeons-dragons-guide-to-downtime.mdx`
@@ -496,6 +560,10 @@
 ## <http://burningwheel.org>
 
 - `src/content/posts/translations/trilemma-non-mechanical-difficulty-levels-for.mdx`
+
+## <http://carterscartopia.blogspot.co.za/2011/01/origins-of-otyugh.html>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <http://cavalrygames.com/ten-candles>
 
@@ -537,6 +605,10 @@
 
 - `src/content/posts/translations/how-to-create-a-dd-monster-for-5-5e-2024.mdx`
 - `src/content/posts/translations/just-three-hexes-campaign-starters.mdx`
+
+## <http://crpgaddict.blogspot.com>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <http://crystalcaste.com/mm5/merchant.mvc?Screen=CTGY&Store_Code=CC&Category_Code=CM>
 
@@ -921,6 +993,11 @@
 
 - `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
+## <http://dndlead.com/Ral-Partha/RP-Monsters400.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
 ## <http://dndtools.eu/feats/book-of-exalted-deeds--52/vow-of-poverty--3081>
 
 - `src/content/posts/translations/tribality-druid-class-part-six.mdx`
@@ -1066,6 +1143,10 @@
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-4-wyvern-tor.mdx`
 
+## <http://en.wiktionary.org/wiki/ettin>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
 ## <http://en.wiktionary.org/wiki/moot_point>
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-8.mdx`
@@ -1133,6 +1214,10 @@
 
 - `src/content/posts/translations/papers-pencils-structuring-encounter-tables-amended-restated.mdx`
 - `src/content/posts/translations/prismaticwasteland-encounter-checklist.mdx`
+
+## <http://fantasytoysoldiers.blogspot.com>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <http://fomalhaut.lfg.hu/2010/03/04/broken-wastes>
 
@@ -1566,6 +1651,18 @@
 
 - `src/content/posts/translations/monster-turf.mdx`
 
+## <http://jrients.blogspot.com/2010/04/flumph-beat-this-part-1.html>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <http://jrients.blogspot.com/2010/04/flumph-beat-this-part-2.html>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <http://jrients.blogspot.com/2010/04/flumph-beat-this-part-3.html>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
 ## <http://jrients.tripod.com/xylarthen/uxt.pdf>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
@@ -1573,6 +1670,14 @@
 ## <http://kellri.blogspot.com/2008/07/cdd4-final-version-3.html>
 
 - `src/content/posts/translations/hackslashmaster-so-called-wilderness.mdx`
+
+## <http://lordofthegreendragons.blogspot.co.za/2009/03/creatures-that-were-featured-remorhaz.html>
+
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
+
+## <http://lparchive.org/Baldurs-Gate-2-and-Throne-of-Bhaal/Update%2058>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <http://markstretton.blogspot.com/2016/07/how-effective-is-arrow-against-charging.html>
 
@@ -1675,6 +1780,30 @@
 
 - `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
+## <http://mikesrpgcenter.com/icewind/bestiary/g-m.html>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <http://minisgallery.com>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <http://monstersandmanuals.blogspot.co.uk/2012/03/being-illustration-of-contents-of-1.html>
 
 - `src/content/posts/translations/pointcrawling-inside-hexes.mdx`
@@ -1746,6 +1875,10 @@
 ## <http://odd74.proboards.com/thread/786/wilderness-architect>
 
 - `src/content/posts/translations/hackslashmaster-so-called-wilderness.mdx`
+
+## <http://oldgames.ganje.de/game68_dark-sun-1-shattered-lands.html>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <http://oldguyrpg.blogspot.com/2008/12/one-page-dungeon-level-templates.html>
 
@@ -2179,6 +2312,10 @@
 
 - `src/content/posts/translations/papers-pencils-investments-citadels-and-domains.mdx`
 
+## <http://toyarchive.com/DungeonsDragonsCreatures.html>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
 ## <http://tribality.com/2014/11/05/dragon-masks-tyranny-of-dragons>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
@@ -2338,13 +2475,57 @@
 
 - `src/content/posts/translations/papers-pencils-making-travel-more-engaging.mdx`
 
+## <http://web.archive.org/web/20030503041104/http://www.wizards.com/rpga/LJ/race_aarokocra.asp>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
 ## <http://web.archive.org/web/20060223104632/http://www.wizards.com/default.asp?x=dnd/dd/20060216a>
 
 - `src/content/posts/translations/delta-spells-through-ages-polymorph.mdx`
 
+## <http://web.archive.org/web/20071111215132/http://www.wizards.com/default.asp?x=dnd/tt/20060919a>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
 ## <http://web.archive.org/web/20081203121933/http://www.wizards.com/default.asp?x=dnd/er/20040125a>
 
 - `src/content/posts/translations/delta-spells-through-ages-polymorph.mdx`
+
+## <http://web.archive.org/web/20130531111317/http://archive.wizards.com/default.asp?x=dnd/eo/20040312a>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <http://web.archive.org/web/20130531120504/http://www.wizards.com/default.asp?x=dnd/fc/fc20010811>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <http://web.archive.org/web/20130531122655/http://www.wizards.com/default.asp?x=dnd/re/20040105a>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <http://web.archive.org/web/20130531141015/http://archive.wizards.com/default.asp?x=dnd/fc/20010223a>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <http://web.archive.org/web/20130627173512/http://archive.wizards.com/default.asp?x=dnd/cc/20020216a>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <http://web.archive.org/web/20130706103229/http://archive.wizards.com/default.asp?x=dnd/mm/20010216a>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <http://web.archive.org/web/20141016014757/http://archive.wizards.com/default.asp?x=dnd/oa/20000901a>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <http://web.archive.org/web/20141225022132/http://archive.wizards.com/DnD/Print.aspx?x=dnd/4fic/20131231>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <http://web.archive.org/web/20161031212919/http://archive.wizards.com/default.asp?x=dnd/tt/20060606a>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <http://web.mac.com/rsdancey/iWeb/RSDanceyBlog/Blog/Blog.html>
 
@@ -2363,6 +2544,10 @@
 ## <http://wiki.aerie.ru/wiki/%D0%A4%D0%BB%D0%B0%D0%BD>
 
 - `src/content/posts/forgotten-realms/factions-phlan.mdx`
+
+## <http://wizards.com/DnD/Article.aspx?x=dnd/4wand/20121127>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
 
 ## <http://wizards.com/dnd/Article.aspx?x=dnd/4ll/20140428>
 
@@ -2795,6 +2980,15 @@
 
 - `src/content/posts/forgotten-realms/realms-personalities-methrammar-aerasume.mdx`
 
+## <http://www.arcgames.com/en/games/neverwinter/news/detail/1006480-last-chance:-nightmare-lockboxes>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <http://www.artofmtg.com>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
 ## <http://www.atlas-games.com/arm5>
 
 - `src/content/posts/translations/tribality-rogue-class-part-two.mdx`
@@ -2899,6 +3093,10 @@
 ## <http://www.columbiagames.com/cgi-bin/query/cfg/zoom.cfg?product_id=5201>
 
 - `src/content/posts/translations/batintheattic-medieval-levies-and-revenues.mdx`
+
+## <http://www.coolminiornot.com/10725>
+
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
 
 ## <http://www.creightonbroadhurst.com/131000-design-word-challenge-april-update>
 
@@ -3358,6 +3556,10 @@
 
 - `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
 
+## <http://www.crpgnotes.com/curse-of-the-azure-bonds-walkthrough/curse-of-the-azure-bonds-walkthrough-tilverton>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <http://www.crydee.com/node/9352>
 
 - `src/content/posts/translations/alexandrian-game-structures-7.mdx`
@@ -3467,9 +3669,29 @@
 
 - `src/content/posts/translations/alexandrian-xandering-the-dungeon-addendum-dungeon-level-connections.mdx`
 
+## <http://www.dmsguild.com/product/139444/DL15-Mists-of-Krynn-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+
+## <http://www.dmsguild.com/product/16893/DL7-Dragons-of-Light-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <http://www.dmsguild.com/product/16939/MC14-Monstrous-Compendium-Fiend-Folio-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+
 ## <http://www.dmsguild.com/product/17067/T1-The-Village-of-Hommlet-1e?affiliate_id=70406>
 
 - `src/content/posts/translations/slyflourish-running-danger-at-dunwater.mdx`
+
+## <http://www.dmsguild.com/product/17076/UK5-Eye-of-the-Serpent-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+
+## <http://www.dmsguild.com/product/17078/UK7-Dark-Clouds-Gather-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
 
 ## <http://www.dmsguild.com/product/17172/ODD-Supplement-II-Blackmoor-0e>
 
@@ -3479,9 +3701,22 @@
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
 
+## <http://www.dmsguild.com/product/17407/Greyhawk-Adventures-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <http://www.dmsguild.com/product/17554/FR5-The-Savage-Frontier-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
 ## <http://www.dmsguild.com/product/188928/A-Guide-to-Tyranny-of-Dragons?affiliate_id=301495>
 
 - `src/content/posts/translations/power-score-tyranny-of-dragons-guide.mdx`
+
+## <http://www.dmsguild.com/product/50012/Fiend-Folio-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
 
 ## <http://www.dndclassics.com/product/125600/Dreams-of-the-Red-Wizards-Scourge-of-the-Sword-Coast-DD-Next>
 
@@ -3512,9 +3747,18 @@
 - `src/content/posts/translations/my-realms-starter-set-sandbox-17-hexcrawling-around-phandalin.mdx`
 - `src/content/posts/translations/my-realms-starter-set-sandbox-2-old-owl-well.mdx`
 
+## <http://www.dndlead.com>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
 ## <http://www.dndlead.com/Grenadier/100s.htm>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <http://www.dndlead.com/Ral-Partha/RP-Birthright.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <http://www.dragonsfoot.org>
 
@@ -3523,6 +3767,10 @@
 ## <http://www.dragonsfoot.org/cd>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
+
+## <http://www.dragonsfoot.org/forums/viewtopic.php?f=11&t=58866>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <http://www.dragonsfoot.org/forums/viewtopic.php?t=18710&postdays=0&postorder=asc&start=35>
 
@@ -3619,6 +3867,14 @@
 
 - `src/content/posts/translations/alexandrian-dd-calibrating-expectations.mdx`
 
+## <http://www.enworld.org/creaturecatalog/Conversions/(%20CCIndex%20).htm>
+
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
+
+## <http://www.enworld.org/creaturecatalog/Conversions/Quickling%203.5.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
+
 ## <http://www.enworld.org/forum/columns/299860-4-hours-w-rsd-who-am-i.html>
 
 - `src/content/posts/translations/alexandrian-importance-of-choice.mdx`
@@ -3643,10 +3899,27 @@
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
 
+## <http://www.enworld.org/forum/list.php?category/51-Monster-ENCyclopedia>
+
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
+
 ## <http://www.enworld.org/forum/member.php?30518-lewpuls>
 
 - `src/content/posts/translations/worlds-of-design-monster-workshop-part-1.mdx`
 - `src/content/posts/translations/worlds-of-design-monster-workshop-part-2.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?193204-Gary-Gygax-Q-amp-A-Part-XIII/page9&p=3456418&viewfull=1>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?22566-Q-amp-A-with-Gary-Gygax/page146&p=1022850&viewfull=1>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?22566-Q-amp-A-with-Gary-Gygax/page614&p=2988303&viewfull=1>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
 
 ## <http://www.enworld.org/forum/showthread.php?22566-Q-amp-A-with-Gary-Gygax/page729>
 
@@ -3656,9 +3929,17 @@
 
 - `src/content/posts/translations/alexandrian-smart-prep-1.mdx`
 
+## <http://www.enworld.org/forum/showthread.php?325159-Eric-quot-Shade-quot-Jansing-(1971-2012)>
+
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
+
 ## <http://www.enworld.org/forum/showthread.php?331868-Gamehackery-The-Initiative-Initiative>
 
 - `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?356456-Monster-ENCyclopedia-Aarakocra&p=6328923&viewfull=1>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
 
 ## <http://www.enworld.org/forum/showthread.php?469341-Out-of-the-Abyss-Magic-item-distribution>
 
@@ -3671,6 +3952,10 @@
 ## <http://www.enworld.org/forum/showthread.php?470251-CAMPAIGN-%20%20Out-of-the-Abyss-SPOILERS>
 
 - `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <http://www.enworld.org/forum/showthread.php?584582>
+
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
 
 ## <http://www.enworld.org/forum/showthread.php?t=167628>
 
@@ -3731,6 +4016,14 @@
 ## <http://www.geocities.com/erroneousgrog>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
+
+## <http://www.gf9-dnd.com/miniatures/tabid/86/entryid/149/Default.aspx>
+
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
+
+## <http://www.giantbomb.com>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <http://www.giantitp.com/comics/oots0001.html>
 
@@ -3896,9 +4189,17 @@
 - `src/content/posts/translations/welsh-piper-feudalism-101.mdx`
 - `src/content/posts/translations/welsh-piper-low-fantasy-populations.mdx`
 
+## <http://www.josephwu.com/dnd/minibase/index.php?action=view_mini&id=WOC40021>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
 ## <http://www.jstor.org/stable/4214842>
 
 - `src/content/posts/translations/acoup-bread-1-farmers.mdx`
+
+## <http://www.kargatane.com>
+
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
 
 ## <http://www.kenandrobintalkaboutstuff.com/index.php/episode-399-websters-defines-a-shoggoth-as>
 
@@ -4031,6 +4332,36 @@
 ## <http://www.migellito.blogspot.com/search/label/Nicodemus>
 
 - `src/content/posts/translations/pointcrawling-sigils-undercity.mdx`
+
+## <http://www.miniatures-workshop.com/lostminiswiki>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <http://www.miniatures-workshop.com/lostminiswiki/index.php?title=AD%26D_Blister_Packs_%28TSR%29>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <http://www.miniatures-workshop.com/lostminiswiki/index.php?title=AD%26D_Monsters>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <http://www.miniatures-workshop.com/lostminiswiki/index.php?title=Image:Rp-11-530.jpg>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <http://www.miniatures-workshop.com/lostminiswiki/index.php?title=Main_Page>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <http://www.minisgallery.com/dnd/ddm/ddm17.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
+
+## <http://www.minisgallery.com/dnd/dnd1.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
 
 ## <http://www.modiphius.com/infinity.html>
 
@@ -4251,6 +4582,10 @@
 
 - `src/content/posts/translations/alexandrian-prep-tips-beginning-dm.mdx`
 
+## <http://www.rpgcodex.net/forums/index.php?threads/lets-play-dark-queen-of-krynn-the-fifth-prophecy.65475/page-3>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <http://www.rpglibrary.org/articles/storytelling/36plots.html>
 
 - `src/content/posts/translations/batintheattic-fantasy-sandbox-in-detail-part-x.mdx`
@@ -4395,6 +4730,14 @@
 
 - `src/content/posts/translations/arma-historical-sword-weights.mdx`
 
+## <http://www.toyarchive.com/Dungeons&Dragons/PVCBendy/PVCBendy.html>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <http://www.toydreams.co.uk/dungeonsanddragons/boxedfigures.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
 ## <http://www.trajans-column.org?page_id=578>
 
 - `src/content/posts/translations/acoup-logistics-part-ii-foraging.mdx`
@@ -4504,6 +4847,10 @@
 
 - `src/content/posts/translations/alexandrian-in-defense-of-system-mastery.mdx`
 
+## <http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130618>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
 ## <http://www.wizards.com/dnd/Article.aspx?x=dnd/dragon/2013March>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
@@ -4515,6 +4862,10 @@
 ## <http://www.wizards.com/dnd/TOC.aspx?x=dnd/4new/drtoc/429>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-4-wyvern-tor.mdx`
+
+## <http://www.wizards.com/dnd/article.asp?x=dnd/mm/mm20010126b>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <http://www.wizards.com/dnd/article.asp?x=dnd/we/we20010330a>
 
@@ -4577,6 +4928,10 @@
 ## <http://xeveninti.blogspot.com/2008/09/how-i-discovered-sandbox-campaigning.html>
 
 - `src/content/posts/translations/thecoremechanic-defining-sandbox-gaming.mdx`
+
+## <http://xkcd.com/1664>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <http://zenopusarchives.blogspot.com/2013/11/part-7-something-has-come-strolling.html>
 
@@ -5183,6 +5538,10 @@
 
 - `src/content/posts/translations/acoup-universal-warrior-part-i.mdx`
 
+## <https://annex.fandom.com/wiki/Vrock>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://answers.google.com/answers/threadview?id=339720>
 
 - `src/content/posts/translations/flutesloot-formulas-for-crafting-popular-magic-items-5e.mdx`
@@ -5194,6 +5553,10 @@
 ## <https://aprilmunday.wordpress.com/2016/10/02/edward-iii-and-king-arthur>
 
 - `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
+
+## <https://archive.org>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://archive.org/details/arthurianchronic10472gut>
 
@@ -5266,6 +5629,23 @@
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
 
+## <https://baldursgate.fandom.com/wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://baldursgate.fandom.com/wiki/Neo-Otyugh>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://baldursgate.fandom.com/wiki/Otyugh>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://baldursgate3.wiki.fextralife.com>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
 ## <https://bankuei.wordpress.com/2009/12/11/abused-gamer-syndrome>
 
 - `src/content/posts/translations/alexandrian-abused-gamer-syndrome.mdx`
@@ -5306,9 +5686,19 @@
 
 - `src/content/posts/translations/bearded-devil-how-i-run-a-citycrawl-campaign.mdx`
 
+## <https://bg3.wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
 ## <https://bg3.wiki/wiki/Xorn_Scales>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://bisgames.wordpress.com/icewind-dale-1-heart-of-winter-trials-of-the-luremaster>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
 
 ## <https://blackarmada.com/lovecraftesque>
 
@@ -5465,6 +5855,7 @@
 ## <https://blogs.bl.uk/digitisedmanuscripts/2013/09/knight-v-snail.html>
 
 - `src/content/posts/translations/acoup-bertran-de-born-martial-values.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
 
 ## <https://bmcr.brynmawr.edu/2021/2021.03.19>
 
@@ -6072,6 +6463,10 @@
 
 - `src/content/posts/translations/delta-monster-numbers-through-ages.mdx`
 
+## <https://diablo.fandom.com/wiki/Willowisp>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://digital.library.pitt.edu/islandora/object/pitt%3AFCW048AP0201>
 
 - `src/content/posts/translations/acoup-iron-3-hammer-time.mdx`
@@ -6346,6 +6741,10 @@
 
 - `src/content/posts/translations/dmdavid-seven-discarded-rules.mdx`
 
+## <https://dnd-wiki.org/wiki/Canon:Lolth>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
 ## <https://dnd.dragonmag.com/2019/10/23/from-the-creators-unraveling-ravenloft/content.html>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
@@ -6357,6 +6756,22 @@
 ## <https://dnd.dragonmag.com/2021/04/12/maps-of-the-month-candlekeep-mysteries/content.html>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://dnd.dragonmag.com/full_page_image/cover-issue-17/content.html>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://dnd.gf9games.com>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://dnd.gf9games.com/miniatures/tabid/86/entryid/262/Default.aspx>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://dnd.gf9games.com/miniatures/tabid/86/entryid/360/froghemoth.aspx>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
 
 ## <https://dnd.wizards.com>
 
@@ -6377,6 +6792,10 @@
 ## <https://dnd.wizards.com/articles/features/dratalk_nijkamp>
 
 - `src/content/posts/translations/dmdavid-rules-varied-groups-of-heroes.mdx`
+
+## <https://dnd.wizards.com/articles/features/excerpt-umber-hulk>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://dnd.wizards.com/articles/features/inside-dd-adventurers-league-content>
 
@@ -6594,6 +7013,14 @@
 ## <https://dontsplitthepodcastnetwork.com/dms-deep-dive/2017/7/26/dms-deep-dive-episode-7-with-matt-mercer>
 
 - `src/content/posts/translations/dmdavid-encouraging-role-playing.mdx`
+
+## <https://dragonlancenexus.com/tarrasque-interview-dargaard-and-beyond>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://dragons.fandom.com>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
 
 ## <https://dreampuf.github.io/GraphvizOnline>
 
@@ -6874,6 +7301,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
 
+## <https://en.wikipedia.org/wiki/Alkonost>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
 ## <https://en.wikipedia.org/wiki/Ambergris>
 
 - `src/content/posts/translations/alexandrian-ptolus-dd-is-educational.mdx`
@@ -6893,6 +7324,10 @@
 ## <https://en.wikipedia.org/wiki/Barrel_bomb>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://en.wikipedia.org/wiki/Battle_Beyond_the_Sun>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://en.wikipedia.org/wiki/Battle_of_Cannae>
 
@@ -6929,6 +7364,10 @@
 ## <https://en.wikipedia.org/wiki/Cadmea>
 
 - `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
+
+## <https://en.wikipedia.org/wiki/Catoblepas>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
 
 ## <https://en.wikipedia.org/wiki/Chemical_warfare>
 
@@ -7009,6 +7448,10 @@
 ## <https://en.wikipedia.org/wiki/Flow_%28psychology%29>
 
 - `src/content/posts/translations/slyflourish-gaining-confidence-to-run-dnd.mdx`
+
+## <https://en.wikipedia.org/wiki/Footspeed>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
 
 ## <https://en.wikipedia.org/wiki/Fuzzy_set>
 
@@ -7158,6 +7601,10 @@
 
 - `src/content/posts/translations/dungeon-as-ecosystem.mdx`
 
+## <https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)>
+
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
+
 ## <https://en.wikipedia.org/wiki/Ottawa_Treaty>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -7186,6 +7633,10 @@
 
 - `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
 
+## <https://en.wikipedia.org/wiki/Peri>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
 ## <https://en.wikipedia.org/wiki/Pericles>
 
 - `src/content/posts/translations/acoup-how-to-polis-2b-archons.mdx`
@@ -7206,6 +7657,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-1-component-parts.mdx`
 - `src/content/posts/translations/acoup-how-to-polis-2a-politeia.mdx`
+
+## <https://en.wikipedia.org/wiki/Poison_dart_frog>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
 
 ## <https://en.wikipedia.org/wiki/Prytaneion>
 
@@ -7251,6 +7706,10 @@
 
 - `src/content/posts/translations/acoup-how-to-polis-2c-courts.mdx`
 
+## <https://en.wikipedia.org/wiki/Tarasque>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <https://en.wikipedia.org/wiki/The_Caverns_of_Thracia>
 
 - `src/content/posts/translations/old-school-design-principles.mdx`
@@ -7258,6 +7717,10 @@
 ## <https://en.wikipedia.org/wiki/The_Conqueror_(1956_film)>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://en.wikipedia.org/wiki/The_Nightmare>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 
 ## <https://en.wikipedia.org/wiki/The_West_(miniseries)>
 
@@ -7322,6 +7785,10 @@
 ## <https://en.wikipedia.org/wiki/White_Rabbit>
 
 - `src/content/posts/translations/power-score-guide-to-out-of-the-abyss.mdx`
+
+## <https://en.wikipedia.org/wiki/Will-o%27-the-wisp>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://en.wikipedia.org/wiki/William_VIII,_Duke_of_Aquitaine>
 
@@ -7445,6 +7912,11 @@
 ## <https://forestry.usu.edu/forest-products/wood-heating>
 
 - `src/content/posts/translations/acoup-iron-2-trees-for-blooms.mdx`
+
+## <https://forgottenrealms.fandom.com/wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://forgottenrealms.fandom.com/wiki/Abbathor>
 
@@ -7641,6 +8113,10 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://forgottenrealms.fandom.com/wiki/Will-o%27-wisp>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://forgottenrealms.wikia.com/wiki/Mulmaster>
 
 - `src/content/posts/forgotten-realms/mulmaster-and-the-east.mdx`
@@ -7703,6 +8179,10 @@
 
 - `src/content/posts/translations/technicshistory-the-automated-dungeon-master.mdx`
 
+## <https://gamefaqs.gamespot.com/pc/563552-neverwinter-nights-hordes-of-the-underdark/images/263>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
 ## <https://gameofthrones.fandom.com/wiki/Arakh>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -7714,6 +8194,10 @@
 ## <https://gameofthrones.fandom.com/wiki/Rape>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
+
+## <https://gbc.zorbus.net>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://geekandsundry.com/5-tips-for-creating-rpg-villains-with-bite>
 
@@ -7840,6 +8324,11 @@
 
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
 
+## <https://greyhawkonline.com/download/16370?tmstv=1666270071>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://grognardia.blogspot.com/2008/09/gygaxian-naturalism.html>
 
 - `src/content/posts/translations/creighton-gygax-on-treasure.mdx`
@@ -7944,6 +8433,33 @@
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
 
+## <https://idle-champions.fandom.com/wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://idlechampions.fandom.com>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+
+## <https://idlechampions.fandom.com/wiki/Idle_Champions_of_the_Forgotten_Realms_Wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://idlechampions.fandom.com/wiki/Will-o%27-Wisp>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://idlechampions.gamepedia.com>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
+## <https://idlechampions.gamepedia.com/Idle_Champions_of_the_Forgotten_Realms_Wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
 ## <https://imaginaria.ru/p/ot-legkoy-zachistki-podzemeliy-k-tyazhelym-relsam.html>
 
 - `src/content/posts/translations/the-dragons-flagon-rules-lite-dungeon-crawl.mdx`
@@ -8005,6 +8521,10 @@
 
 - `src/content/posts/translations/dmdavid-most-important-gamer-after-gary.mdx`
 
+## <https://jeff-butler.com/portfolio/tarrasque-tsr-inc-acrylic-on-board-1989>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <https://jeffro.wordpress.com>
 
 - `src/content/posts/translations/worlds-of-design-old-school-parts-2-and-3.mdx`
@@ -8020,6 +8540,15 @@
 ## <https://jrients.blogspot.com/2009/12/exploration.html>
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
+
+## <https://kenzerco.com/product/kingdoms-of-kalamar-lost-tomb-of-krukmakali-pdf>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://kenzerco.com/product/kingdoms-of-kalamar-secrets-of-the-alubelok-coast-pdf>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://kevinikenberry.com>
 
@@ -8143,6 +8672,14 @@
 
 - `src/content/posts/translations/delta-ghouls-through-literature.mdx`
 
+## <https://lparchive.org>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://lparchive.org/ADD-Dark-Sun-Shattered-Lands>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://lparchive.org/Eye-of-the-Beholder-Trilogy/Update%2011>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
@@ -8222,6 +8759,10 @@
 ## <https://maziriansgarden.blogspot.com/2020/08/the-carriages-of-zyan.html>
 
 - `src/content/posts/translations/mazirians-garden-rules-for-citycrawling.mdx`
+
+## <https://media-waterdeep.cursecdn.com/file-attachments/0/376/otyugh.mp3>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://media.wizards.com/2014/downloads/dnd/TuckersKobolds.pdf>
 
@@ -8435,6 +8976,14 @@
 
 - `src/content/posts/translations/prismaticwasteland-social-monsters.mdx`
 
+## <https://nwn.fandom.com/wiki/Will-o%27-wisp>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://nwn2.fandom.com/wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://obsidian.md>
 
 - `src/content/posts/translations/manage-your-information.mdx`
@@ -8476,9 +9025,427 @@
 
 - `src/content/posts/translations/acoup-bread-3-actually-farming.mdx`
 
+## <https://paizo.com/products/btpy72tw?Tunarath-City-Guide>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7fie>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://paizo.com/products/btpy7fxt>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://paizo.com/products/btpy7ok8>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7oka>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://paizo.com/products/btpy7ruc>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://paizo.com/products/btpy7to0>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7tpz>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7tpz?Dungeon-Issue-84>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7tq2>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7tq9>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7tqd>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7tqg>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7tqk>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://paizo.com/products/btpy7tql>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://paizo.com/products/btpy7tqo>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://paizo.com/products/btpy7tqq>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7tqq?Dragon-Issue-285>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7tqs>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7tqt>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7u42>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7ufi>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://paizo.com/products/btpy7w2d?Dungeon-Issue-148>
 
 - `src/content/posts/translations/dmdavid-difficult-dilemmas.mdx`
+
+## <https://paizo.com/products/btpy7xgx>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7xh1>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7xh3>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://paizo.com/products/btpy7xh3?Dungeon-Issue-88>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7xh8>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7xha>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7xt5>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7xtb>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7xtd>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://paizo.com/products/btpy7xte>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7xth>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7xys>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://paizo.com/products/btpy7y03>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7y05>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7y0a>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7y0c>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7y0t>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://paizo.com/products/btpy7y0v>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7y2o>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7y2r>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7y2w>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7y9v>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7ya0>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://paizo.com/products/btpy7ya1>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7ya1?Dragon-Issue-336>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7ya3>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7yd7>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://paizo.com/products/btpy7yd9>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7yda>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://paizo.com/products/btpy7yda?Dragon-Issue-329>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7yde>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7ye7>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7ye9>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7yec>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7ym6>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://paizo.com/products/btpy7ym9>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://paizo.com/products/btpy7ym9?Dungeon-Issue-127>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7yw6>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://paizo.com/products/btpy7yw7>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7z77>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://paizo.com/products/btpy7z77?Dungeon-Issue-100-with-Polyhedron-159>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7z7c>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7z7d>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7z7n>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://paizo.com/products/btpy7z7o>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7zcr>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7zcw>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://paizo.com/products/btpy7zel>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://paizo.com/products/btpy7zem>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7zep>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://paizo.com/products/btpy7zeq>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7zes>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7zjh>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7zjk>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7zjm>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7zjm?Dragon-Issue-302>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://paizo.com/products/btpy7zjn>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7zjw>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://paizo.com/products/btpy7zkn>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7zv0>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://paizo.com/products/btpy7zv5>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7zv8>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://paizo.com/products/btpy7zvb>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://paizo.com/products/btpy7zve>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://paizo.com/products/btpy7zvi>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://paizo.com/products/btpy7zvj>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://paizo.com/products/btpy7zvn>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://paizo.com/products/btpy7zvr>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://paizo.com/products/btpy7zvx>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://paizo.com/products/btpy8ffn?Pathfinder-Roleplaying-Game-GameMastery-Guide>
 
@@ -8587,6 +9554,10 @@
 ## <https://pin.it/1JpdtVp>
 
 - `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
+
+## <https://pinfinityar.com/products/magic-the-gathering-limited-edition-gluntch-the-bestoyer>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
 
 ## <https://pixabay.com/illustrations/abstract-fractal-formula-math-1022206>
 
@@ -8760,6 +9731,10 @@
 
 - `src/content/posts/translations/alexandrian-the-reaction-point.mdx`
 
+## <https://publicdomainreview.org>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
 ## <https://pubmed.ncbi.nlm.nih.gov/19093521>
 
 - `src/content/posts/translations/acoup-bread-2-big-farms.mdx`
@@ -8925,6 +9900,10 @@
 
 - `src/content/posts/translations/acoup-journey-of-the-roman-gladius.mdx`
 
+## <https://rook3v.artstation.com/projects/Lk4rl>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
 ## <https://rpg.stackexchange.com/questions/63613/hit-dice-vs-hit-points>
 
 - `src/content/posts/translations/gaming-logic-hit-points.mdx`
@@ -9012,6 +9991,10 @@
 ## <https://shop.swordfishislands.com/the-dark-of-hot-springs-island>
 
 - `src/content/posts/translations/hot-springs-island-hexcrawl.mdx`
+
+## <https://shop.ultrapro.com/products/dnd-flumph-figure>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
 
 ## <https://shopthesquirrel.com/product/gaming-paper-clear-dry-erase-tiles-1-grid-pattern>
 
@@ -9540,6 +10523,18 @@
 
 - `src/content/posts/translations/tribality-fighter-class-part-fourteen.mdx`
 
+## <https://starwars.fandom.com/wiki/Dianoga>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://steamcommunity.com/app/1086940>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
+## <https://steamcommunity.com/app/704450>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://steamtunnel.blogspot.com/2009/12/in-praise-of-6-mile-hex.html>
 
 - `src/content/posts/translations/it-takes-a-village-to-stock-a-hex.mdx`
@@ -9886,6 +10881,20 @@
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://store.steampowered.com/app/1086940/Baldurs_Gate_3>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://store.steampowered.com/app/109600/Neverwinter>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://store.steampowered.com/app/1143400/Neverwinter_Nights_Enhanced_Edition_Tyrants_of_the_Moonsea>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://store.steampowered.com/app/1434950/HighFleet>
 
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
@@ -9894,13 +10903,48 @@
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://store.steampowered.com/app/1882261/Eye_of_the_Beholder_II_The_Legend_of_Darkmoon>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://store.steampowered.com/app/1904520/Curse_of_the_Azure_Bonds>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://store.steampowered.com/app/1904522/Pools_of_Darkness>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://store.steampowered.com/app/1904600/Dark_Sun_Shattered_Lands>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://store.steampowered.com/app/1904622/The_Dark_Queen_of_Krynn>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://store.steampowered.com/app/377520/Pike_and_Shot__Campaigns>
 
 - `src/content/posts/translations/total-generalship-part-iiic-morale-and-cohesion.mdx`
+
+## <https://store.steampowered.com/app/385970/Baldurs_Gate_Siege_of_Dragonspear>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://store.steampowered.com/app/627690/Idle_Champions_of_the_Forgotten_Realms>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://store.steampowered.com/app/704450/Neverwinter_Nights_Enhanced_Edition>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://store.steampowered.com/app/871530/Radio_Commander>
 
@@ -9999,6 +11043,10 @@
 ## <https://tabletopbuilds.com/two-problems-with-tanks>
 
 - `src/content/posts/translations/tabletopbuilds-the-myth-of-party-roles.mdx`
+
+## <https://tales-of-candlekeep.fandom.com/wiki>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
 
 ## <https://technoskald.me/2020/08/30/basic-depthcrawl-procedure>
 
@@ -14512,6 +15560,10 @@
 
 - `src/content/posts/forgotten-realms/portals-of-the-triad.mdx`
 
+## <https://web.archive.org/web/20021124075303/http://www.wizards.com/dnd/article.asp?x=dnd/dx20021031x>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
 ## <https://web.archive.org/web/20021201193514/http://www.wizards.com:80/catalog/product.asp?WTC11840>
 
 - `src/content/posts/forgotten-realms/portals-of-thay.mdx`
@@ -14548,6 +15600,23 @@
 
 - `src/content/posts/forgotten-realms/portals-of-anauroch.mdx`
 
+## <https://web.archive.org/web/20041011082140/http://www.wizards.com/dnd/files/March_of_the_Sane.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://web.archive.org/web/20041204145645/http://wizards.com/dnd/files/PGtF_WE_Monster_Update.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://web.archive.org/web/20050403235150/http://wizards.com/dnd/files/Dos_Donts.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20060114223416/http://www.wizards.com/dnd/files/Archfiends.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://web.archive.org/web/20060314191842/http://www.wizards.com/default.asp?x=dnd/ps/20060307a>
 
 - `src/content/posts/forgotten-realms/border-kingdoms-adaerglast-the-land-of-mages.mdx`
@@ -14558,9 +15627,17 @@
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://web.archive.org/web/20060612210055/http://wizards.com/dnd/files/WATERDEEP2CX.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
 ## <https://web.archive.org/web/20060724133603/http:/shadow.wizards.com/default.asp?x=dnd/dd/20060707a>
 
 - `src/content/posts/translations/alexandrian-history-stat-block-part-2.mdx`
+
+## <https://web.archive.org/web/20060813110209/http://www.wizards.com/default.asp?x=dnd/fc/20060707a>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://web.archive.org/web/20070102123406/http://www.wizards.com/default.asp?x=dnd/dd/20060317a>
 
@@ -14570,17 +15647,62 @@
 
 - `src/content/posts/translations/alexandrian-three-clue-rule.mdx`
 
+## <https://web.archive.org/web/20070328183627/http://wizards.com/default.asp?x=dnd/we/20070307b>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://web.archive.org/web/20070918034139/http://www.wizards.com/dnd/files/FC1_full_j11ejsd.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://web.archive.org/web/20070928120647/http://www.memo-online.com/article.asp?ID=PAY_SUI_MOY_002>
 
 - `src/content/posts/translations/acoup-clothing-3-spin-me-right-round.mdx`
+
+## <https://web.archive.org/web/20071028145114/http://www.wizards.com/default.asp?x=dnd/oa/20070223a>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20071028145114/http://www.wizards.com/dnd/files/Return_Temple_Frog.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20080105150156/http://www.wizards.com/default.asp?x=dnd/mg/20040617a>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20080108073955/http://www.wizards.com/default.asp?x=dnd/we/20011019a>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20080108073955/http://www.wizards.com/dnd/files/mahasarpa.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://web.archive.org/web/20080221174425/http://www.montecook.com/cgi-bin/page.cgi?mc_los_142>
 
 - `src/content/posts/translations/alexandrian-ivory-tower-design.mdx`
 
+## <https://web.archive.org/web/20080518194450/http://www.wizards.com/default.asp?x=dnd/eo/20070518a>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20081031020905/http://www.wizards.com/dnd/files/excerpts/P1_Willo.pdf>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20090602181057/http://www.wizards.com/dnd/files/FoolsGroveDelve.pdf>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+
 ## <https://web.archive.org/web/20090621043839/http://www.tachyonpublications.com/zblog/2009/06/readers-of-boing-boing-interview.html>
 
 - `src/content/posts/translations/dmdavid-cthulhu-and-elric-in-deities-demigods.mdx`
+
+## <https://web.archive.org/web/20090928075520/http://www.wizards.com/dnd/files/DnDVANRAKDOOM.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 
 ## <https://web.archive.org/web/20100324065908/http://webamused.com:80/bumblers?p=160>
 
@@ -14606,6 +15728,10 @@
 
 - `src/content/posts/translations/dmdavid-dd-2024-lost-speed-of-play.mdx`
 
+## <https://web.archive.org/web/20120419162239/http://www.wizards.com/default.asp?x=dnd/psb/20030523c>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
 ## <https://web.archive.org/web/20120707065112/wizards.com/DnD/Article.aspx?x=dnd/4ll/20120604>
 
 - `src/content/posts/translations/dmdavid-proficiency-and-bounded-accuracy-in-dd-next.mdx`
@@ -14614,17 +15740,85 @@
 
 - `src/content/posts/translations/dmdavid-d20-tests-make-experts-look-inept.mdx`
 
+## <https://web.archive.org/web/20130304154618/http://www.wizards.com/DnD/Article.aspx?x=dnd/4wand/20130212>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
 ## <https://web.archive.org/web/20130405150054/http:/www.wizards.com/DnD/Article.aspx?x=dnd/4ll/20120409>
 
 - `src/content/posts/translations/dmdavid-dd-2024-lost-speed-of-play.mdx`
+
+## <https://web.archive.org/web/20130508132047/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130409>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20130509122535/http://www.wizards.com/dnd/files/DnD_RAVENLOFT.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20130509175138/http://www.wizards.com/DnD/Article.aspx?x=dnd/4dreye/20130322>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://web.archive.org/web/20130510231948/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130320>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20130511034526/http://www.wizards.com/dnd/Article.aspx?x=dnd/4spot/20100617>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <https://web.archive.org/web/20130520005757/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130326>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://web.archive.org/web/20130531145126/http://www.wizards.com/DnD/Article.aspx?x=dnd/4wand/20121127>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20130614185713/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130528>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://web.archive.org/web/20130622172542/http://www.wizards.com/DnD/Article.aspx?x=dnd/4ll/20120611>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
 
 ## <https://web.archive.org/web/20130706113049/http://www.wizards.com/default.asp?x=dnd/mm/20001001a>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://web.archive.org/web/20130711074707/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130709>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
 ## <https://web.archive.org/web/20130729123936/http://wizards.com/dnd/Article.aspx?x=dnd/4wand/20130723>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://web.archive.org/web/20131030185126/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130611>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://web.archive.org/web/20131127070338/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20131120>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://web.archive.org/web/20131209030850/http://www.wizards.com/DnD/Article.aspx?x=dnd/4wand/20130716>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://web.archive.org/web/20140209035328/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/2013end2>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://web.archive.org/web/20140327220223/http://wizards.com/dnd/Article.aspx?x=dnd/4wand/20130827>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://web.archive.org/web/20140626115940/http://www.wizards.com:80/dnd/Article.aspx?x=dnd/4ll/20140317>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
 
 ## <https://web.archive.org/web/20140715051206/http:/www.wizards.com/dnd/article.aspx?x=dnd/4ll/20120604>
 
@@ -14665,6 +15859,10 @@
 ## <https://web.archive.org/web/20150730060424/http://i.minus.com/iAAZ2MpXTZdEa%2Egif>
 
 - `src/content/posts/translations/hackslashmaster-hoard-dragon-queen-episode-1-part-2.mdx`
+
+## <https://web.archive.org/web/20150914201900/http://dnd.wizards.com/sites/default/files/media/Checklist_EE.pdf>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
 
 ## <https://web.archive.org/web/20150926064945/http://www.enworld.org/forum/showthread.php?168563-Dungeon-layout-map-flow-and-old-school-game-design>
 
@@ -14759,6 +15957,10 @@
 
 - `src/content/posts/forgotten-realms/adventure-locales-the-haunted-glen.mdx`
 
+## <https://web.archive.org/web/20160323135720/http://www.dungeonsdragonscartoon.com/2009/08/venger.html>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
 ## <https://web.archive.org/web/20160511175527/http://dndadventurersleague.org/rage-of-demons-pregens>
 
 - `src/content/posts/translations/ludus-ludorum-big-three-ability-scores.mdx`
@@ -14790,6 +15992,14 @@
 ## <https://web.archive.org/web/20210126140419/http://thrillbent.com/blog/3-point-plotting>
 
 - `src/content/posts/translations/alexandrian-three-point-plotting.mdx`
+
+## <https://web.archive.org/web/20210224202542/http://www.wizards.com/dnd/files/chainmail/BSAll.zip>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20210811141433/http://archive.wizards.com/default.asp?x=dnd/ag/20010316d>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://welshpiper.com/69-villages>
 
@@ -14876,6 +16086,14 @@
 
 - `src/content/posts/translations/top-down-worldbuilding.mdx`
 
+## <https://wizkids.com>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://wizkids.com/dnd-unpainted>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://worldbuilderblog.me/2020/01/02/downtime-rocks>
 
 - `src/content/posts/translations/alphastream-downtime-5.mdx`
@@ -14908,6 +16126,10 @@
 ## <https://www.13thagesrd.com/classes/fighter>
 
 - `src/content/posts/translations/tribality-fighter-class-part-thirteenth-age.mdx`
+
+## <https://www.1999.co.jp>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.5esrd.com/gamemastering/combat>
 
@@ -15237,6 +16459,19 @@
 
 - `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
+## <https://www.arcgames.com>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.arcgames.com/it/games/neverwinter/news/detail/3027523-now-available%253A-will-o%2527-wisp-companion-and-more%2521>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.arcgames.com/pt/games/neverwinter/news/detail/9513163-neverwinter%253A-animating-the-flail-snail-dev-blog>
+
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
 ## <https://www.arkenstonepublishing.net/isabout/2021/02/18/the-sacrament-of-death>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
@@ -15253,6 +16488,11 @@
 
 - `src/content/posts/translations/dumpstat-exploring-the-wilds-gm-tips.mdx`
 
+## <https://www.artstation.com>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.artstation.com/artwork/9ykOQ>
 
 - `src/content/posts/translations/dragon-steeds-part-1.mdx`
@@ -15268,6 +16508,10 @@
 ## <https://www.artstation.com/artwork/oAJDdw>
 
 - `src/content/posts/translations/dumpstat-designing-an-encounter-terrain.mdx`
+
+## <https://www.artstation.com/artwork/oAdnxO>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
 
 ## <https://www.artstation.com/artwork/wDWyg>
 
@@ -15670,6 +16914,10 @@
 
 - `src/content/posts/translations/acoup-iron-3-hammer-time.mdx`
 
+## <https://www.coolstuffinc.com/p/333538>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
 ## <https://www.creightonbroadhurst.com/6-things-i-hate-about-module-presentation>
 
 - `src/content/posts/translations/creighton-gygax-on-preparing-modules.mdx`
@@ -15904,97 +17152,676 @@
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/product/110198/Deities--Demigods-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/110199/HR3-Celts-Campaign-Sourcebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/110201/Children-of-the-Night-Vampires-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/110209/Adventurers-Vault-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/110211/Dungeon-Delve-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dmsguild.com/product/110212/H1-Keep-on-the-Shadowfell--QuickStart-Rules-4e>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/110268/N3-Destiny-of-Kings-1e-1986>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/111269/L3-Deep-Dwarven-Delve-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/116010/Legends--Lore-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/119245/I7-Baltrons-Beacon-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/120836/Dark-Sun-Fury-of-the-Wastewalker-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://www.dmsguild.com/product/121100/Faces-of-Evil-The-Fiends-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/121101/On-Hallowed-Ground-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
 ## <https://www.dmsguild.com/product/121102/Monster-Manual-2-4e>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/121294/Monster-Manual-3-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/121301/EBERRON-Five-Nations-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/121710/Players-Option-Heroes-of-the-Feywild-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/121733/Lost-Crown-of-Neverwinter-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/123089/The-Elder-Elemental-Eye-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/123270/Ghosts-of-Dragonspear-Castle-DD-Next>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/123364/Web-of-the-Spider-Queen-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/123366/War-of-Everlasting-Darkness-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dmsguild.com/product/125600/Dreams-of-the-Red-Wizards-Scourge-of-the-Sword-Coast-DD-Next?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-1b-nightstone-conclusions.mdx`
 
+## <https://www.dmsguild.com/product/12639/Dragons-of-Autumn-35>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/128515/Dreams-of-the-Red-Wizards-Dead-in-Thay-DD-Next>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/129293/Dark-Sun-Campaign-Setting-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/129652/Players-Secrets-of-Roesone-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
 
 ## <https://www.dmsguild.com/product/130333/Deities-and-Demigods-3e>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/131515/E1-Deaths-Reach-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/132809/GAZ10-The-Orcs-of-Thar-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/133464/Dark-Sun-Creature-Catalog-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/134340/Pool-of-Radiance-Attack-on-Myth-Drannor-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/139444/DL15-Mists-of-Krynn-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/142733/Dragon-365-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/142734/Dungeon-157-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/143071/Song-and-Silence-A-Guidebook-to-Bards-and-Rogues-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/143250/Dragon-367-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/143691/Dragon-368-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/143692/Dungeon-163-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/143694/Dungeon-164-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/143695/Tome-and-Blood-A-Guidebook-to-Wizards-and-Sorcerers-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/144103/Dragon-369-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/144104/Dungeon-165-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/144105/Dungeon-166-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/144108/Dungeon-Masters-Guide-2-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/144594/Dungeon-167-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/144595/Dungeon-168-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/144596/Psionic-Power-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
 
+## <https://www.dmsguild.com/product/1449/Frostburn-35>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/144970/Dungeon-169-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/144972/Adventurers-Vault-2-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/145319/Dungeon-171-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/145323/Dragon-373-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/145326/Demonomicon-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/146119/Dungeon-175-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/146120/Dungeon-176-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/146438/Dragon-375-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/146439/Dungeon-177-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
+## <https://www.dmsguild.com/product/146441/Dungeon-178-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.dmsguild.com/product/146442/Draconomicon-II-Metallic-Dragons-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/146647/Dragon-376-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/146650/Dungeon-180-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/147331/Dragon-377-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/147633/Dungeon-183-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/147634/Dungeon-184-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/147635/Book-of-Vile-Darkness-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/148000/Dragon-379-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/148002/Dungeon-185-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/148006/Dragon-382-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/148008/Players-Handbook-35>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/148009/Players-Option-Heroes-of-Shadow-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
 ## <https://www.dmsguild.com/product/148010/The-Shadowfell-Gloomwrought-and-Beyond-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/148762/Dragon-383-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/148764/Dungeon-187-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/148765/Monster-Manual-35>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/149129/Dragon-385-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/149131/Dungeon-188-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/149132/Dungeon-Masters-Guide-35>
 
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/149133/Players-Option-Heroes-of-the-Elemental-Chaos-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/149425/Dragon-387-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/149850/Dragon-390-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/149852/Dungeon-190-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/149853/The-Plane-Below-Secrets-of-the-Elemental-Chaos-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/149855/Dragon-392-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
+## <https://www.dmsguild.com/product/150470/Dungeon-192-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/150472/Eberron-Players-Guide-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dmsguild.com/product/150473/Eberron-Campaign-Guide-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/151463/Halls-of-Undermountain-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/151782/Dragon-400-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/151783/Dungeon-195-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/152227/Dungeon-197-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/152400/Dungeon-196-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/153058/Dragon-405-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/153060/Dungeon-198-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/153067/Marauders-of-the-Dune-Sea-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/153637/Dragon-408-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/153640/Dungeon-199-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/153643/Dungeon-200-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/153646/Tomb-of-Horrors-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/153648/Madness-at-Gardmore-Abbey-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/154492/Dragon-410-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/154493/Dungeon-201-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/154830/Dungeon-202-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/155343/Dungeon-203-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/155638/Dragon-414-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <https://www.dmsguild.com/product/155640/Dungeon-204-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/155782/Dragon-413-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/155783/Dragon-423-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/156571/Dungeon-206-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/157028/Dungeon-207-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/157030/Dungeon-208-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/158940/Dragon-418-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/158943/Dungeon-209-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/158946/Dungeons--Dragons-Essentials-Monster-Vault-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/158948/Monster-Vault-Threats-to-the-Nentir-Vale-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/161664/Dragon-420-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/161669/The-Plane-Above-Secrets-of-the-Astral-Sea-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/161671/Players-Handbook-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dmsguild.com/product/163174/Neverwinter-Campaign-Setting-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/164601/Dragon-422-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/164603/Underdark-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/165541/Dungeon-214-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/165544/Mordenkainens-Magnificent-Emporium-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <https://www.dmsguild.com/product/166071/Vor-Rukoth-An-Ancient-Ruins-Adventure-Site-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/166073/Dungeon-215-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/166079/Legacy-of-the-Crystal-Shard-Next?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-legacy-crystal-shard.mdx`
 - `src/content/posts/translations/alexandrian-spectrum-of-prep.mdx`
 
+## <https://www.dmsguild.com/product/166569/Dragon-425-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/167565/Gamma-World-Expansion-Pack-Famine-in-Fargo-GW7e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
 ## <https://www.dmsguild.com/product/16782/Forgotten-Realms-Campaign-Set-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16782/Forgotten-Realms-Campaign-Set-1e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
+
+## <https://www.dmsguild.com/product/16783/City-System-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16783/City-System-1e?affiliate_id=81207>
 
@@ -16002,59 +17829,233 @@
 
 ## <https://www.dmsguild.com/product/16785/The-Ruins-of-Undermountain-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16785/The-Ruins-of-Undermountain-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16787/The-Ruins-of-Myth-Drannor-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/16789/Ruins-of-Undermountain-II-The-Deep-Levels-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/16789/Ruins-of-Undermountain-II-The-Deep-Levels-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
+
+## <https://www.dmsguild.com/product/16790/City-of-Splendors>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16790/City-of-Splendors?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16791/Elminsters-Ecologies-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16792/Ruins-of-Zhentil-Keep-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16793/FOR12-Demihumans-of-the-Realms-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/16795/Skullport-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://www.dmsguild.com/product/16795/Skullport-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16796/Sea-of-Fallen-Stars-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dmsguild.com/product/16797/Forgotten-Realms-Adventures-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16798/MC11-Monstrous-Compendium-Forgotten-Realms-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/16799/PG2-Players-Guide-to-the-Forgotten-Realms-Campaign-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/16800/H1-Bloodstone-Pass-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16801/N5-Under-Illefarn-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/16802/FR1-Waterdeep-and-the-North-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16802/FR1-Waterdeep-and-the-North-1e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16803/FR2-Moonshae-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/16804/FR3-Empires-of-the-Sands-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16805/H4-The-Throne-of-Bloodstone-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/16806/FR4-The-Magister-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/168067/Dragon-427-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/168068/Dungeon-218-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/16807/FR6-Dreams-of-the-Red-Wizards-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/168070/Gamma-World-Expansion-Pack-Legion-of-Gold-GW7e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
 
 ## <https://www.dmsguild.com/product/16809/FRC2-Curse-of-the-Azure-Bonds-1e-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16810/REF5-Lords-of-Darkness-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16811/FRE1-Shadowdale-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16813/FRE3-Waterdeep-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
 
 ## <https://www.dmsguild.com/product/16813/FRE3-Waterdeep-1e-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16814/FR7-Hall-of-Heroes-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/16815/FR8-Cities-of-Mystery-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/16816/FR9-The-Bloodstone-Lands-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16817/FR10-Old-Empires-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16818/FRA1-Storm-Riders-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <https://www.dmsguild.com/product/16820/FRA2-Black-Courser-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16821/FOR1-Draconomicon-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16822/FR11-Dwarves-Deep-2e>
 
@@ -16062,35 +18063,195 @@
 
 ## <https://www.dmsguild.com/product/16823/FA1-Halls-of-the-High-King-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16824/FRA3-Blood-Charge-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/16827/FR13-Anauroch-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16829/FOR2-The-Drow-of-the-Underdark-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/16830/FA2-Nightmare-Keep-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16831/FOR3-Pirates-of-the-Fallen-Stars-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16833/FRQ1-Haunted-Halls-of-Eveningstar-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16834/Auroras-Whole-Realms-Catalogue-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
 
 ## <https://www.dmsguild.com/product/16835/FRQ2-Hordes-of-Dragonspear-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16836/Volos-Guide-to-Waterdeep-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/16836/Volos-Guide-to-Waterdeep-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/16837/FR16-The-Shining-South-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/16838/FRM1-The-Jungles-of-Chult-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
 ## <https://www.dmsguild.com/product/16839/FOR4-The-Code-of-the-Harpers-2e>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/product/16840/FRQ3-Doom-of-Daggerdale-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/16841/FRS1-The-Dalelands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/16843/Cormyr-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16844/FOR5-Elves-of-Evermeet-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/16845/Volos-Guide-to-the-Sword-Coast-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16847/The-Moonsea-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/16851/FOR7-Giantcraft-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16853/FOR8-Pages-from-the-Mages-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
 ## <https://www.dmsguild.com/product/168539/Menzoberranzan-City-of-Intrigue-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/16856/Heroes-Lorebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/16858/Hellgate-Keep-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/16862/Players-Option--Combat--Tactics-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16863/Players-Option--Skills--Power-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
 
 ## <https://www.dmsguild.com/product/16864/Players-Option--Spells--Magic-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16865/Monstrous-Manual-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16866/Dungeon-Masters-Options-HighLevel-Campaigns>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16868/Players-Handbook-Revised-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16869/AlQadim-Land-of-Fate-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/168690/Miniatures-Handbook-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/168692/Dragon-429-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/16870/City-of-Delights-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://www.dmsguild.com/product/16871/AlQadim-Arabian-Adventures-2e>
 
@@ -16098,87 +18259,576 @@
 
 ## <https://www.dmsguild.com/product/16872/Monstrous-Compendium--AlQadim-Appendix>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16876/ALQ3-A-Dozen-and-One-Adventures-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/16877/ALQ4-Secrets-of-the-Lamp-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16879/Cities-of-Bone-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16880/DL1-Dragons-of-Despair-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16887/DMGR1-Campaign-Sourcebook-and-Catacomb-Guide-2e>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/product/16890/DL5-Dragons-of-Mystery-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/16891/PHBR5-The-Complete-Psionics-Handbook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/16892/MC8-Monstrous-Compendium-Outer-Planes-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/16893/DL7-Dragons-of-Light-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/16895/DMGR4-Monster-Mythology-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16896/PHBR8-The-Complete-Book-of-Elves-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/16899/PHBR11-The-Complete-Rangers-Handbook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16901/DL4-Dragons-of-Desolation-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/16902/The-Complete-Barbarians-Handbook>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/16903/PHBR13-Complete-Druids-Handbook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16906/Monstrous-Compendium-Annual--Volume-III>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/16907/Sword-and-Crown-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16909/DL8-Dragons-of-War-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/16911/Monstrous-Compendium--Mystara-Appendix-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16912/HR1-Vikings-Campaign-Sourcebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/16913/DL10-Dragons-of-Dreams-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/169140/Ghostwalk-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/169142/Into-the-Unknown-The-Dungeon-Survival-Handbook-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16916/HR4-A-Mighty-Fortress-Campaign-Sourcebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/16918/HR5-The-Glory-of-Rome-Campaign-Sourcebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
 
 ## <https://www.dmsguild.com/product/16919/Warlock-of-the-Stonecrowns-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/16920/HR6-Age-of-Heroes-Campaign-Sourcebook-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16921/DL13-Dragons-of-Truth-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16923/The-Sword-of-Roele-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16925/DL14-Dragons-of-Triumph-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
+## <https://www.dmsguild.com/product/16926/Legends-of-the-Hero-Kings-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/16933/DMGR9-Of-Ships-and-the-Sea-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16934/King-of-the-Giantdowns-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/16935/Monstrous-Compendium-Annual--Volume-4-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16936/DL16-World-of-Krynn-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/16938/Birthright-Campaign-Setting-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
 
 ## <https://www.dmsguild.com/product/16939/MC14-Monstrous-Compendium-Fiend-Folio-Appendix-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16940/DMGR5-Creative-Campaigning-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16942/DMGR7-The-Complete-Book-of-Necromancers-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 
 ## <https://www.dmsguild.com/product/16944/Monstrous-Compendium-Annual--Volume-1-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16954/Blood-Enemies-Abominations-of-Cerilia-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/16955/Players-Secrets-of-BarukAzhik-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/16959/Havens-of-the-Great-Bay-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/16960/Time-of-the-Dragon-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16961/Tales-of-the-Lance-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/169620/Dungeon-221-4e-Next>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/169626/A0A4-Against-the-Slave-Lords-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/16963/MC4-Monstrous-Compendium-Dragonlance-Appendix-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16969/AC1-The-Shady-Dragon-Inn-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/16973/AC9-DD-Creature-Catalogue-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16975/GAZ3-The-Principalities-of-Glantri-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/16978/AC11-The-Book-of-Wondrous-Inventions-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/16979/GAZ7-The-Northern-Reaches-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/16980/GAZ8-The-Five-Shires-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16989/DMR2-Creature-Catalog-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/16991/GAZ13-The-Shadow-Elves-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/16994/Poor-Wizards-Almanac-II-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
 
 ## <https://www.dmsguild.com/product/16996/MC2-Monstrous-Compendium-Volume-Two-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/16998/PHBR10-The-Complete-Book-of-Humanoids-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.dmsguild.com/product/17000/Book-of-Artifacts-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17002/Monster-Manual-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17002/Monster-Manual-1e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
 
+## <https://www.dmsguild.com/product/17003/Players-Handbook-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17004/Dungeon-Masters-Guide-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/17005/Monster-Manual-II-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17006/Dungeoneers-Survival-Guide-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17007/Wilderness-Survival-Guide-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
 
 ## <https://www.dmsguild.com/product/17009/Manual-of-the-Planes-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/170096/Unearthed-Arcana-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17019/REF3-The-Book-of-Lairs-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/17020/REF4-The-Book-of-Lairs-II-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17021/I13-Adventure-Pack-I-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17022/1e-C6--The-Official-RPGA-Tournament-Handbook>
 
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17024/The-Rogues-Gallery-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17030/A4-In-the-Dungeons-of-the-Slave-Lords-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17031/C1-The-Hidden-Shrine-of-Tamoachan-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17032/C2-The-Ghost-Tower-of-Inverness-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17034/C4-To-Find-a-King-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17035/C5-The-Bane-of-Llewellyn-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17039/EX1-Dungeonland-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/17040/EX2-The-Land-Beyond-the-Magic-Mirror-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/17042/D2-Shrine-of-the-KuoToa-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17043/D3-Vault-of-the-Drow-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17044/H2-The-Mines-of-Bloodstone-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17046/I1-Dwellers-of-the-Forbidden-City-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/170469/DDEX110-Tyranny-in-Phlan-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/17047/I12-Egg-of-the-Phoenix-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
+## <https://www.dmsguild.com/product/170471/DDEX112-Raiders-of-the-Twilight-Marsh-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/170474/DDEX114-Escape-from-Phlan-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/170478/DDEX204-Mayhem-in-the-Earthspur-Mines-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17048/I2-Tomb-of-the-Lizard-King-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/170480/DDEX206-Breath-of-the-Yellow-Rose-5e>
 
 - `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
+
+## <https://www.dmsguild.com/product/170482/DDEX208-Foulness-Beneath-Mulmaster-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
 
 ## <https://www.dmsguild.com/product/170484/DDEX209-Eye-of-the-Tempest-5e>
 
@@ -16188,13 +18838,78 @@
 
 - `src/content/posts/forgotten-realms/monastery-of-the-yellow-rose.mdx`
 
+## <https://www.dmsguild.com/product/170489/DDEX214-The-Sword-of-Selfaril-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/170493/DDEX301-Harried-in-Hillsfar-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/170495/DDEX303-The-Occupation-of-Szith-Morcane-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/170497/DDEX304-Its-All-in-the-Blood-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/170501/DDEX307-Herald-of-the-Moon-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/170505/DDEX311-The-Quest-for-Sporedome-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
 ## <https://www.dmsguild.com/product/17051/I5-Lost-Tomb-of-Martek-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17052/I8-Ravager-of-Time-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17053/I9-Day-of-AlAkbar-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/17054/Q1-Queen-of-the-Demonweb-Pits-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17055/OP1-Tales-of-the-Outer-Planes-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17057/N2-The-Forest-Oracle-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17065/S3-Expedition-to-the-Barrier-Peaks-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17065/S3-Expedition-to-the-Barrier-Peaks-1e?affiliate_id=8278>
 
@@ -16202,6 +18917,9 @@
 
 ## <https://www.dmsguild.com/product/17066/S4-The-Lost-Caverns-of-Tsojcanth-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17067/T1-The-Village-of-Hommlet-1e?affiliate_id=8278>
@@ -16210,31 +18928,121 @@
 
 ## <https://www.dmsguild.com/product/17068/T14-Temple-of-Elemental-Evil-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17068/T14-Temple-of-Elemental-Evil-1e?it=1>
 
 - `src/content/posts/translations/what-the-heck-is-a-megadungeon.mdx`
 
+## <https://www.dmsguild.com/product/17071/U3-The-Final-Enemy-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/17073/UK2-The-Sentinel-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17075/UK4-When-a-Star-Falls-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/17080/WG4-The-Forgotten-Temple-of-Tharizdun-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/17081/B1-In-Search-of-the-Unknown-Basic?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/17086/Dragon-Mountain-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://www.dmsguild.com/product/17087/Night-Below-An-Underdark-Campaign-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/170940/The-Ettins-Riddle-30>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/17096/RPGA4--The-Elixir-of-Life>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17098/I11-Needle-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dmsguild.com/product/17103/R4Docs-Island-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17106/Tale-of-the-Comet-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17108/The-Rod-of-Seven-Parts-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17111/XL1-Quest-for-the-Heartstone-Expert>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
 
 ## <https://www.dmsguild.com/product/17119/B10-Nights-Dark-Terror-Basic?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/17124/IM1-The-Immortal-Storm-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17132/DA3-City-of-the-Gods-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17137/CM9-Legacy-of-Blood-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
 ## <https://www.dmsguild.com/product/17141/B11-Kings-Festival-Basic?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/17144/PC3-Creature-Crucible-The-Sea-People-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dmsguild.com/product/17145/DDA1-Arena-of-Thyatis-Basic>
 
@@ -16248,173 +19056,1156 @@
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
 
+## <https://www.dmsguild.com/product/17165/DD-Companion-Set-BECMI-Ed-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17166/DD-Immortals-Set-BECMI-ed-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17167/DD-Master-Set-BECMI-ed-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17169/Dark-Sun-Boxed-Set-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/17171/DD-Rules-Cyclopedia-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
 ## <https://www.dmsguild.com/product/17171/DD-Rules-Cyclopedia-Basic?affiliate_id=428743>
 
 - `src/content/posts/translations/ship-movement-rates.mdx`
 
+## <https://www.dmsguild.com/product/17172/ODD-Supplement-II-Blackmoor-0e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17173/AC4-The-Book-of-Marvelous-Magic-Basic-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17174/ODD-Supplement-I-Greyhawk-0e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17176/ODD-Supplement-III-Eldritch-Wizardry-0e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17177/ODD-Supplement-IV-Gods-Demigods--Heroes-0e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/17183/Dragon-Kings-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17187/DSR4-Valley-of-Dust-and-Fire-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.dmsguild.com/product/17190/The-Ivory-Triangle-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
 ## <https://www.dmsguild.com/product/17199/The-Will-and-the-Way-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17201/Dark-Sun-Monstrous-Compendium-Appendix-II-Terrors-beyond-Tyr-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.dmsguild.com/product/17203/Dark-Sun-Campaign-Setting-Expanded-and-Revised-Edition-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17204/Windriders-of-the-Jagged-Cliffs-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17207/Defilers-and-Preservers-The-Wizards-of-Athas-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/17208/Psionic-Artifacts-of-Athas-2e>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/product/17240/SJR4-Practical-Planetology-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <https://www.dmsguild.com/product/17241/The-Legend-of-Spelljammer-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17242/War-Captains-Companion-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17243/The-Astromundi-Cluster-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17244/MC7-Monstrous-Compendium-Spelljammer-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dmsguild.com/product/17246/SJA2-Skull--Crossbows-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17247/SJA3-Crystal-Spheres-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17248/SJA4-Under-the-Dark-Fist-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17250/SJQ1-Heart-of-the-Enemy-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17251/SJR6-Greyspace-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://www.dmsguild.com/product/17252/SJR1-Lost-Ships-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17254/SJR7-Krynnspace-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17257/CGR1-The-Complete-Spacefarers-Handbook-2e>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/product/17259/SJR2-Realmspace-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dmsguild.com/product/17263/Spelljammer-Adventures-in-Space-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17264/SJR5-Rock-of-Bral-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://www.dmsguild.com/product/17267/Planescape-Campaign-Setting-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17270/In-the-Abyss-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17271/The-Deva-Spark-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17272/Planes-of-Law-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/17274/In-the-Cage-A-Guide-to-Sigil-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/17275/The-Factols-Manifesto-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17277/Harbinger-House-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17278/Planes-of-Conflict-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 
 ## <https://www.dmsguild.com/product/17280/The-Planewalkers-Handbook-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17281/Hellbound--The-Blood-War-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/17283/Axe-of-the-Dwarvish-Lords-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17285/Uncaged-Faces-of-Sigil-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17286/Reverse-Dungeon-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17287/A-Guide-to-the-Astral-Plane-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17288/Against-the-Giants-The-Liberation-of-Geoff-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17290/Doors-to-the-Unknown-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17291/Tales-from-the-Infinite-Staircase-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17293/A-Guide-to-the-Ethereal-Plane-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/17294/Monstrous-Compendium-Planescape-Appendix-III>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17296/The-Inner-Planes-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17297/Dead-Gods-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/17298/Planes-of-Chaos-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17299/Faction-War-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17302/The-Great-Modron-March-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17303/The-Apocalypse-Stone-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/17306/HHQ1-Fighters-Challenge-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17309/HHQ3-Thiefs-Challenge-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17312/GA2-Swamplight-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17314/GA3-Tales-of-Enchantment-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17319/MC6-Monstrous-Compendium-KaraTur-Appendix-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17321/KaraTur-The-Eastern-Realms-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/17324/OA1-Swords-of-the-Daimyo-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
 
 ## <https://www.dmsguild.com/product/17327/S6-Labyrinth-of-Madness-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17330/OA2-Night-of-the-Seven-Swords-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/17331/OA3-Ochimo-The-Spirit-Warrior-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17334/Oriental-Adventures-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+
+## <https://www.dmsguild.com/product/17335/The-Gates-of-Firestorm-Peak-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/17336/Eye-to-Eye-2e>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/product/17337/Monstrous-Arcana-The-Sea-Devils-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/17338/Night-of-the-Shark-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/17340/Sea-of-Blood-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/17341/Mystara-Players-Survival-Kit-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/173435/Bad-Light-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/17354/Dawn-of-the-Overmind-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
+## <https://www.dmsguild.com/product/17356/A-Paladin-in-Hell-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://www.dmsguild.com/product/17357/Council-Of-Wyrms-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17358/S5-The-Dancing-Hut-of-Baba-Yaga-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17359/Return-to-the-Keep-on-the-Borderlands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17363/WG8-Fate-of-Istus-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17364/Jakandor-Island-of-War-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17366/DLE1-In-Search-of-Dragons-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17368/DLE3-Dragon-Keep-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17373/DLS2-Tree-Lords-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17375/DLS4-Wild-Elves-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/17376/DLR2-Taladas-The-Minotaurs-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17383/DLT1-New-Tales-The-Land-Reborn-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17385/Dragonlance--Book-of-Lairs-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17387/Warriors-of-Heaven-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/17388/DL12-Dragons-of-Faith-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17390/Guide-to-Hell-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17391/Tome-of-Magic-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17392/World-of-Greyhawk-Fantasy-Game-Setting-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/17393/WG5-Mordenkainens-Fantastic-Adventure-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17398/WG7-Castle-Greyhawk-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17399/From-the-Ashes-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17400/Greyhawk-Wars-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <https://www.dmsguild.com/product/17402/The-Scarlet-Brotherhood-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17404/Return-to-White-Plume-Mountain-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/17405/Slavers>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17407/Greyhawk-Adventures-1e-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17409/MC5-Monstrous-Compendium-Greyhawk-Adventures-Appendix-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17409/MC5-Monstrous-Compendium-Greyhawk-Adventures-Appendix-2e?filters=45471_0_0_0_0_0_0_0>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17412/WG10-Childs-Play-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/17415/WG12-Vale-of-the-Mage-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17418/WGA1-Falcons-Revenge-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17420/WGA2-Falconmaster-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17421/WGR1-Greyhawk-Ruins-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17422/WGA3-Flames-of-the-Falcon-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/17424/WGA4-Vecna-Lives-2e?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/17425/WGS1-Five-Shall-Be-One-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17427/WGS2-Howl-from-the-North-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17428/WGR2-Treasures-of-Greyhawk-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17430/WGR3-Rary-the-Traitor-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/17431/WGR4-The-Marklands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://www.dmsguild.com/product/17432/WGR5-Iuz-the-Evil-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17433/WGR6-The-City-of-Skulls-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/17434/Greyhawk-Return-of-the-Eight-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17435/Greyhawk-Players-Guide-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/17436/The-Star-Cairns-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17437/Crypt-of-Lyzandred-the-Mad-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/17438/The-Doomgrinder-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/174389/The-Temple-of-Shattered-Minds>
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-mind-flayer-like-an-eldritch-horror.mdx`
 
+## <https://www.dmsguild.com/product/17446/College-of-Wizardry-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17447/Dungeon-Builders-Guidebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dmsguild.com/product/17450/Encyclopedia-Magica-Vol-1-AD-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17466/HHQ4-Clerics-Challenge-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/17470/Wizards-Spell-Compendium-Vol-3-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17473/Return-to-the-Tomb-of-Horrors-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/17473/Return-to-the-Tomb-of-Horrors-2e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
 
+## <https://www.dmsguild.com/product/17474/Ravenloft-Realm-of-Terror-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17475/Forbidden-Lore-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17480/Requiem-The-Grim-Harvest-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/17482/The-Shadow-Rift-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17486/RA1-Feast-of-Goblyns-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17487/RA2-Ship-of-Horror-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/17488/RR1-Darklords-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/17490/RA3-Touch-of-Death-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17495/RQ2-Thoughts-of-Darkness-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17498/RM1-Roots-of-Evil-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/1750/Complete-Warrior-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17501/RR7-Van-Richtens-Guide-to-Werebeasts-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17507/Hour-of-the-Knife-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17509/Circle-of-Darkness-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dmsguild.com/product/1751/Fiend-Folio-3e>
 
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17512/The-Evil-Eye-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17513/The-Gothic-Earth-Gazetteer-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17514/Neither-Man-nor-Beast-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/17515/Forged-of-Darkness-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17516/Death-Unchained-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17518/A-Guide-to-Transylvania-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17519/The-Forgotten-Terror-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/1752/Lords-of-Madness-The-Book-of-Aberrations-35>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17524/Monstrous-Compendium--Ravenloft-Appendix-III-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17525/Ravenloft-Domains-of-Dread-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17527/I6-Ravenloft-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17528/When-Black-Roses-Bloom-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17530/MC10-Monstrous-Compendium-Ravenloft-Appendix>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17533/Empires-of-the-Shining-Sea-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17534/Demihuman-Deities-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/17535/Powers--Pantheons-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17539/MC3-Monstrous-Compendium-Forgotten-Realms-Appendix-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17543/The-North-Guide-to-the-Savage-Frontier-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/17545/FOR13-Secrets-of-the-Magister-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17546/Netheril-Empire-of-Magic-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/17547/Drizzt-DoUrdens-Guide-to-the-Underdark-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17548/Lands-of-Intrigue-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17549/Cloak--Dagger-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/17550/Cormanthyr-Empire-of-the-Elves-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17551/PHBR12-The-Complete-Paladins-Handbook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/17553/Glantri-Kingdom-of-Magic-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/17554/FR5-The-Savage-Frontier-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/17554/FR5-The-Savage-Frontier-1e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-of-the-yawning-portal.mdx`
 
+## <https://www.dmsguild.com/product/17555/FMQ1-City-of-Gold-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/17556/FR15-Gold--Glory-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17560/Marco-Volo-Arrival-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/17561/Volos-Guide-to-Cormyr-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17562/How-the-Mighty-Are-Fallen-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/17566/Elminsters-Ecologies-Appendix-II-The-High-Moor--The-Serpent-Hills-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17567/Villains-Lorebook-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
 ## <https://www.dmsguild.com/product/17569/Faiths--Avatars-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17570/Undermountain-I-The-Lost-Level-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17572/Calimport-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/17573/Volos-Guide-to-the-Dalelands-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17574/The-City-of-Ravens-Bluff>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/17575/Undermountain-II-Maddgoths-Castle-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/17577/Four-From-Cormyr-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/17578/Volos-Guide-to-All-Things-Magical-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/17579/Undermountain-Stardock-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/176867/G2-The-Glacial-Rift-of-the-Frost-Giant-Jarl-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/176868/G3-Hall-of-the-Fire-Giant-King-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/176893/A2-Secret-of-the-Slavers-Stockade-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/176906/WG9-Gargoyle-1e-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/176914/M4-Five-Coins-For-A-Kingdom-Basic>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/177395/Legend-of-the-Silver-Skeleton-35>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/177396/The-Ministry-of-Winds-30>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/177570/DDEX0315-Szith-Morcane-Unbound-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.dmsguild.com/product/177572/DDEX0316-Assault-on-Maerimydra-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/178243/Test-of-the-Demonweb-30>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/178605/I10-Ravenloft-II-The-House-on-Gryphon-Hill-1e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/178792/The-Treasure-of-the-Black-Veils-30>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/180846/Eye-of-the-Wyvern-2e>
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
+
+## <https://www.dmsguild.com/product/183092/MC1-Monstrous-Compendium-Volume-One-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/184341/DDAL0410-The-Artifact-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/184344/DDAL0411-The-Donjon-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/184756/SelfFulfilling-Prophecy-30>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/186462/Dragonlance-Fifth-Age-Dramatic-Adventure-Game-SAGA>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/187862/Fantastic-Locations-Hellspike-Prison-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/187867/Fantastic-Locations-Fields-of-Ruin-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/187870/Revenge-of-the-Giants-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/188636/DLR1-Otherlands-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/189072/A-Heros-Tale-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/189132/DDAL0501-Treasure-of-the-Broken-Hoard-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dmsguild.com/product/189132/DDAL0501-Treasure-of-the-Broken-Hoard-5e?affiliate_id=8278>
 
@@ -16428,22 +20219,117 @@
 
 - `src/content/posts/translations/dmdavid-from-b1-to-pinebrook.mdx`
 
+## <https://www.dmsguild.com/product/196789/FMA1-Fires-of-Zatal-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/197643/The-History-of-Dragonlance-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/198112/Maztica-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dmsguild.com/product/200816/OA7-Test-of-the-Samurai-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
 ## <https://www.dmsguild.com/product/202483/City-Guide-Mulmaster>
 
 - `src/content/posts/forgotten-realms/mulmaster-personalities-and-adventures.mdx`
 - `src/content/posts/forgotten-realms/mulmaster-rebuilding-the-city-of-danger.mdx`
 
+## <https://www.dmsguild.com/product/204202/Jakandor-Land-of-Legend-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/206208/Karameikos-Kingdom-of-Adventure-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+
 ## <https://www.dmsguild.com/product/21077/Price-of-Courage-Age-of-Mortals-Campaign-III-35>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/214752/The-Bestiary-SAGA>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/215464/A-Light-in-the-Belfry-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/215918/Corsairs-of-the-Great-Sea-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/216643/Spellbound-2e>
 
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/216679/The-Horde-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/221716/Tortle-Package-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+
+## <https://www.dmsguild.com/product/222717/DDAL0704-A-Walk-in-the-Park-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
+## <https://www.dmsguild.com/product/223039/CCCSRCC0102-Down-the-River-of-Snakes>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
+## <https://www.dmsguild.com/product/223663/CCCTHENT0101-Beneath-the-Surface>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
+## <https://www.dmsguild.com/product/223738/One-Grung-Above-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
 
 ## <https://www.dmsguild.com/product/225307/Jungle-Treks>
 
 - `src/content/posts/translations/alphastream-downtime-5.mdx`
+
+## <https://www.dmsguild.com/product/228651/Plane-Shift-Zendikar>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/228654/Plane-Shift-Innistrad>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/228662/X-MARKS-THE-SPOT-A-Plane-Shift-Ixalan-Adventure>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/229261/DDAL0004-Winters-Flame-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dmsguild.com/product/230030/DDAL0003-Those-That-Came-Before>
 
@@ -16451,33 +20337,114 @@
 
 ## <https://www.dmsguild.com/product/23333/Bestiary-of-Krynn-Revised-35>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/23424/Monster-Manual-II-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/23426/Oriental-Adventures-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/23683/Epic-Level-Handbook-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <https://www.dmsguild.com/product/240322/Rats-of-Waterdeep?affiliate_id=301495>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://www.dmsguild.com/product/241653/DDAL0717-Cauldrons-of-Sapphire>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
 ## <https://www.dmsguild.com/product/242645/The-LichQueens-Begotten?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-strong-moral-dilemmas.mdx`
+
+## <https://www.dmsguild.com/product/244431/The-Border-Kingdoms-A-Forgotten-Realms-Campaign-Supplement>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/245228/CCCODFC0202-Palace-of-the-Efreeti>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dmsguild.com/product/246330/The-Commander--A-Class-of-Leadership-and-Combat-Tactics>
 
 - `src/content/posts/translations/tribality-warlord-class-part-five.mdx`
 - `src/content/posts/translations/tribality-warlord-class-part-six.mdx`
 
+## <https://www.dmsguild.com/product/2476/Denizens-of-Darkness-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
 ## <https://www.dmsguild.com/product/247882/Wayfinders-Guide-to-Eberron-5e>
 
 - `src/content/posts/translations/welcome-to-eberron.mdx`
 
+## <https://www.dmsguild.com/product/248303/Moonshae-Isles-Regional-Guide>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/24984/Heart-of-Nightfang-Spire-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://www.dmsguild.com/product/25107/Stronghold-Builders-Guidebook-3e>
 
 - `src/content/posts/translations/alphastream-downtime-4.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/25108/Savage-Species-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/25109/Manual-of-the-Planes-3e>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/25110/Deep-Horizon-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/25111/City-of-the-Spider-Queen-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/251792/Unseen-Waterdeep?affiliate_id=301495>
 
@@ -16491,6 +20458,23 @@
 
 - `src/content/posts/translations/alexandrian-running-the-city.mdx`
 
+## <https://www.dmsguild.com/product/252176/CCCQCC201801-Of-Gods-and-Monsters>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/252239/CCCST21-Red-War-Embassy-of-Evil>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
+## <https://www.dmsguild.com/product/252563/CCCTRI16-Phtheev-the-Despondent-Part-One-of-the-Psionic-Menace-Series>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://www.dmsguild.com/product/252565/CCCTRI17-Phtheev-Unbound-Part-Two-of-the-Psionic-Menace-Series>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
 ## <https://www.dmsguild.com/product/252855/Blue-Alley?affiliate_id=301495>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
@@ -16503,26 +20487,156 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://www.dmsguild.com/product/255064/Plane-Shift-Ixalan>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/258047/Lost-Laboratory-of-Kwalish-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/258229/Invasion-from-the-Planet-of-Tarrasques>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <https://www.dmsguild.com/product/25831/Draconomicon-The-Book-of-Dragons-35>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/25837/The-Speaker-in-Dreams-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/25841/Dungeon-Masters-Guide-II-35>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/25927/Monster-Manual-III-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/25928/Book-of-Exalted-Deeds-35>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/25986/Races-of-Faerun-35>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/25995/City-of-Splendors-Waterdeep-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/26025/The-Standing-Stone-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/260879/CCCGHCBK109-Scavengers>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
 
 ## <https://www.dmsguild.com/product/264021/First-Blush?affiliate_id=1869853>
 
 - `src/content/posts/translations/dndduet-how-to-flip-dm-and-player-roles.mdx`
 - `src/content/posts/translations/dndduet-player-tips.mdx`
 
+## <https://www.dmsguild.com/product/264264/Season-7-Narrative-Port-Nyanzaru>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
+## <https://www.dmsguild.com/product/264699/CCCBMG41-HULB-42-Voices-from-the-Deep>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/267823/CCCHATMS0203-A-Vile-Wake>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/268519/DDAL0817-The-Tower-of-Ahghairon>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/268520/DDAL0818-Moving-Day>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dmsguild.com/product/269398/Heroes-of-Baldurs-Gate-5e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
 
+## <https://www.dmsguild.com/product/271488/DDAL0009-Minsc--Boos-Guide-to-Stuff-and-Things>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://www.dmsguild.com/product/27803/Champions-of-Valor-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/27882/Planar-Handbook-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://www.dmsguild.com/product/27893/Races-of-Stone-35>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/279118/CCCMMT-0201-The-Stuff-of-Memories>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/27946/Races-of-Ansalon-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <https://www.dmsguild.com/product/27954/Races-of-Eberron-35>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/27999/Weapons-of-Legacy-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/280587/Dragon-The-Barber-of-Silverymoon-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
+## <https://www.dmsguild.com/product/280589/Dragon-Six-Faces-of-Death-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/282024/DDALDRW02-Blood-in-the-Water>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+
+## <https://www.dmsguild.com/product/282259/The-Complete-Starter-Set-Advanced-Dungeons--Dragons-Game-2E>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/28306/ODD-Dungeons--Dragons-Original-Edition-0e?affiliate_id=81207>
 
@@ -16530,48 +20644,331 @@
 
 ## <https://www.dmsguild.com/product/28308/Complete-Divine-35>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28313/Stormwrack-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/28314/Spell-Compendium-35>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/283992/Forgotten-Realms-Campaign-Setting--Revised-2E>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/28407/Magic-of-Incarnum-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/284370/Blood-Spawn-Birthright-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/28446/Lost-Empires-of-Faerun-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
 
 ## <https://www.dmsguild.com/product/28447/Return-to-the-Temple-of-Elemental-Evil-3e>
 
 - `src/content/posts/translations/dmdavid-metagaming-expectations.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/284479/Wrath-of-the-Immortals>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/28449/Bastion-of-Broken-Souls-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/28471/Enemies-and-Allies-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dmsguild.com/product/28474/Eberron-Campaign-Setting-3e>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/284810/Jaunt-to-the-Center-of-Faerun>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/284815/Cove-of-Fallen-Souls>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/28492/Living-Greyhawk-Gazetteer-30>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/28493/Sandstorm-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/285849/CCCGSPPHIL0103-The-Whispering-Shadows-of-the-Eldest-Ruin>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/28592/Dragonlance-Campaign-Setting-35>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/28616/Silver-Marches-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/28621/Underdark-35>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28630/Lords-of-Darkness-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/28709/Serpent-Kingdoms-35>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 
 ## <https://www.dmsguild.com/product/28711/EBERRON-Explorers-Handbook-35>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28712/EBERRON-Whispers-of-the-Vampires-Blade-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/28713/EBERRON-Sharn-City-of-Towers-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/28722/Unapproachable-East-35>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/28729/Forgotten-Realms-Campaign-Setting-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/28730/Fiendish-Codex-II-Tyrants-of-the-Nine-Hells-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/28731/Players-Handbook-II-35>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/28745/Mysteries-of-the-Moonsea-35>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/28797/Red-Hand-of-Doom-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <https://www.dmsguild.com/product/28797/Red-Hand-of-Doom-3e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-storm-kings-remix-part-5e-waging-war.mdx`
 
+## <https://www.dmsguild.com/product/28838/Ravenloft-Campaign-Setting-Revised-Boxed-Set-2e>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
 ## <https://www.dmsguild.com/product/290286/Lulus-Guide-to-Hollyphants>
 
 - `src/content/posts/translations/alexandrian-remixing-avernus-part-2-character-creation.mdx`
+
+## <https://www.dmsguild.com/product/290898/DDAL0906-Infernal-Insurgency>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/292826/The-Mushroom-Plague>
 
 - `src/content/posts/translations/dumpstat-deep-dive-the-owlbear.mdx`
 
+## <https://www.dmsguild.com/product/293808/Monster-Loot--Tyranny-of-Dragons>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/2939/Key-of-Destiny-Age-of-Mortals-Campaign-I-35>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/294711/Infernal-Machine-Rebuild-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/294712/Adventure-with-Muk-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/29509/Monster-Compendium-Monsters-of-Faerun-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/29520/Players-Guide-to-Faerun-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/29539/Power-of-Faerun-35>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/29540/Dragons-of-Krynn-35>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/29548/Urban-Arcana-d20M>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/29550/Players-Guide-to-Eberron-35>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/295790/CCC--SQC--0302-Shiitake>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/29618/EBERRON-Voyage-of-the-Golden-Dragon-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/296435/CCCODFC0301-A-Momentary-Lapse-of-Reason>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/296621/Mordenkainens-Fiendish-Folio-Volume-1-Monsters-Malevolent-and-Benign>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <https://www.dmsguild.com/product/298336/CCCMWGF01-The-Constellation-Part-Four-of-the-Dead-Men-Series>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/299979/CCCRCC0106-The-Handfasting>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <https://www.dmsguild.com/product/305891/Palants-Guide-to-Combat>
 
 - `src/content/posts/translations/e5e-martial-schools.mdx`
+
+## <https://www.dmsguild.com/product/306028/Eberron-Oracle-of-War-Salvage-Bases-and-Missions>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/309301/CCCWWC09-Defenders-of-EstEllma>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+
+## <https://www.dmsguild.com/product/309754/CCCBWM00701-The-Beast-Beneath>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/309763/CCCBWM00703-The-Beast-Unleashed>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
 
 ## <https://www.dmsguild.com/product/309926/Trinkets-of-Baldurs-Gate?affiliate_id=3014>
 
@@ -16581,37 +20978,242 @@
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
 
+## <https://www.dmsguild.com/product/312457/CCCBMG-MOON-62-Troubled-Visions>
+
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+
+## <https://www.dmsguild.com/product/314450/Return-to-the-Glory-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/315751/CCCGAD0201-The-Monster-Within>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/315887/Exploring-Eberron>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/3164/War-of-the-Lance-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/318581/CCCMAG0101-Mischief-at-the-Festival>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/320481/CCCPIPYAPSDH1-Breaking-Bes>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/321024/CCCSEA0102-Oh-Not-the-Bees>
+
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
 ## <https://www.dmsguild.com/product/3216/Spectre-of-Sorrows-Age-of-Mortals-Campaign-II-35>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/323607/A-Guide-to-Waterdeep-Dragon-Heist?affiliate_id=301495>
 
 - `src/content/posts/translations/power-score-a-guide-to-waterdeep-dragon-heist.mdx`
 
+## <https://www.dmsguild.com/product/3239/Holy-Orders-of-the-Stars-35e>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/3252/Legends-of-the-Twins-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://www.dmsguild.com/product/328476/DDAL1000-Ice-Road-Trackers?affiliate_id=8278>
 
 - `src/content/posts/translations/dmdavid-dd-2024-lost-speed-of-play.mdx`
+
+## <https://www.dmsguild.com/product/336048/CCCGSP0401-Devil-King-High-School-Year-One>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/336854/CCCGSP0203-Maladomini-Unleashed>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/337964/Muks-Guide-to-Everything-He-Learned-From-Tasha>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
 
 ## <https://www.dmsguild.com/product/339685/CCCBMGMOON81-Blood-on-the-Moors>
 
 - `src/content/posts/translations/dmdavid-five-game-mastering-blunders.mdx`
 
+## <https://www.dmsguild.com/product/340677/CCCHEROBK0303-A-Lute-Strung-Double>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/341504/CCCUCON03-The-Straw-Bears>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/349669/EB14-From-Dust>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
 ## <https://www.dmsguild.com/product/351468/Candlekeep-Mysteries-Maps--Sarah-of-Yellowcrest-Manor?affiliate_id=3014>
 
 - `src/content/posts/translations/power-score-a-guide-to-candlekeep-mysteries.mdx`
+
+## <https://www.dmsguild.com/product/356496/EB16-The-Dragon-Below>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/364000/Dread-Metrol-Into-the-Mists--An-Eberron---Ravenloft-Crossover>
+
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+
+## <https://www.dmsguild.com/product/365114/Minsc-and-Boos-Journal-of-Villainy-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/368070/CCCBMGMOON132-Monsters-of-the-Deep>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/370425/Rashemen--Campaign-Guide>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/370751/DDALDRW11-Shadows-in-the-Stacks>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/371449/Domains-of-Delight-5e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/3722/Races-of-the-Wild-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+
+## <https://www.dmsguild.com/product/3723/Book-of-Vile-Darkness-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/3723/Book-of-Vile-Darkness-3e?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-textual-history-zariel-part-2.mdx`
 
+## <https://www.dmsguild.com/product/3724/Heroes-of-Horror-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dmsguild.com/product/3725/Defenders-of-the-Faith-A-Guidebook-to-Clerics-and-Paladins-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/3726/Arms-and-Equipment-Guide-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/3730/Champions-of-Ruin-35>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dmsguild.com/product/3731/Magic-of-Faerun-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/3732/Heroes-of-Battle-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/3733/Complete-Arcane-35>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dmsguild.com/product/3734/Unearthed-Arcana-35>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/3736/Book-of-Challenges-Dungeon-Rooms-Puzzles-and-Traps-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/3738/d20-Future-d20M>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/3741/Shining-South-35>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/386609/RMH09-The-Deadliest-Game>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/387185/CCCBMGMOON161-Augurs-of-Spring>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/389775/RMH12-Beneath-the-New-Star>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/398587/CCCBMGMOON172-Shed-Light-Shed-Blood>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/399824/CCCBMGMOON181-Phantom-of-Prophecy>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/402209/DDALDRWEP04-Tears-Among-the-Stars>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dmsguild.com/product/403674/Minsc-and-Boos-Journal-of-Villainy-5e-Fantasy-Grounds?affiliate_id=81207>
 
@@ -16621,37 +21223,263 @@
 
 - `src/content/posts/translations/alexandrian-review-raiders-of-the-serpent-sea-players-guide.mdx`
 
+## <https://www.dmsguild.com/product/50000/Tome-of-Magic-Pact-Shadow-and-Truename-Magic-35>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://www.dmsguild.com/product/50012/Fiend-Folio-1e>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dmsguild.com/product/50044/Expedition-to-Undermountain-35>
 
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/51174/Dragons-of-Winter-35>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/51631/Complete-Mage-35>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/51643/Fiendish-Codex-I-Hordes-of-the-Abyss-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/51644/Grand-History-of-the-Realms-35>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dmsguild.com/product/51645/Libris-Mortis-The-Book-of-Undead-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/51646/Monster-Manual-IV-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/51647/Races-of-Destiny-35>
+
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/51648/EBERRON-Secrets-of-XenDrik-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dmsguild.com/product/51650/Tome-of-Battle-The-Book-of-Nine-Swords-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/51677/Elder-Evils-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/54140/Dragons-of-Spring-35>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/54290/Complete-Scoundrel-35>
 
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/54305/Dragonmarked-35>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/54307/Dragons-of-Eberron-35>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/54308/Drow-of-the-Underdark-35>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/54309/Dungeonscape-3e>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/54341/Expedition-to-the-Demonweb-Pits-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/54342/Expedition-to-the-Ruins-of-Castle-Greyhawk-35>
 
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/54388/DD3-Fortress-of-the-YuanTi-35>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://www.dmsguild.com/product/54389/Magic-Item-Compendium-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/54391/Monster-Manual-V-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/56693/Monster-Manual-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dmsguild.com/product/56874/Shadowdale-The-Scouring-of-the-Land-35>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/56955/Wizards-Presents-Worlds-and-Monsters-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/57149/Cormyr-The-Tearing-of-the-Weave-35>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/57375/H3-Pyramid-of-Shadows-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://www.dmsguild.com/product/57376/Forgotten-Realms-Campaign-Guide-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/57386/Dragons-of-Faerun-35>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/57401/City-of-Stormreach-35>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
+## <https://www.dmsguild.com/product/58378/P1-King-of-the-Trollhaunt-Warrens-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/58527/EBERRON-Secrets-of-Sarlona-35>
 
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/product/58553/Draconomicon-I-Chromatic-Dragons-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.dmsguild.com/product/58822/Manual-of-the-Planes-4e>
 
 - `src/content/posts/translations/alphastream-dark-sun-2.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+
+## <https://www.dmsguild.com/product/58823/P2-Demon-Queens-Enclave-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dmsguild.com/product/59689/Open-Grave-Secrets-of-the-Undead-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dmsguild.com/product/60483/P3-Assault-on-Nightwyrm-Fortress-4e>
+
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
 
 ## <https://www.dmsguild.com/product/DMs-Guild-Creator-Resource--Style-Guide-Resources>
 
@@ -17235,6 +22063,13 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/sources/ai>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dndbeyond.com/sources/basic-rules/adventuring>
 
 - `src/content/posts/translations/spelljammers-guide-to-wildspace.mdx`
@@ -17257,13 +22092,58 @@
 
 - `src/content/posts/translations/flutesloot-building-a-necromancer-5e.mdx`
 
+## <https://www.dndbeyond.com/sources/bgdia>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/cm>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/cos>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/cotn>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/dmg>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop>
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/sources/dnd/bgdia>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
 ## <https://www.dndbeyond.com/sources/dnd/dmg-2014>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/dmg-2024>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/ftod>
 
@@ -17271,11 +22151,25 @@
 
 ## <https://www.dndbeyond.com/sources/dnd/gotg>
 
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/gsb2>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/jttrc>
+
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/kftgv>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/llok>
 
@@ -17291,6 +22185,14 @@
 
 ## <https://www.dndbeyond.com/sources/dnd/mm-2024>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/oota>
@@ -17299,10 +22201,23 @@
 
 ## <https://www.dndbeyond.com/sources/dnd/paitm>
 
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/paitm/sato>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/pbtso>
 
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/pota>
@@ -17311,7 +22226,16 @@
 
 ## <https://www.dndbeyond.com/sources/dnd/qftis>
 
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndbeyond.com/sources/dnd/veor>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
 ## <https://www.dndbeyond.com/sources/dnd/vgtm>
 
@@ -17321,13 +22245,121 @@
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dndbeyond.com/sources/doip>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/egtw>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.dndbeyond.com/sources/ftod>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dndbeyond.com/sources/ggtr>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
 ## <https://www.dndbeyond.com/sources/gos>
 
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/slyflourish-ghosts-of-saltmarsh-session-zero.mdx`
+
+## <https://www.dndbeyond.com/sources/gos%5C>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.dndbeyond.com/sources/idrotf>
+
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/jttrc>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/llok>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
 
 ## <https://www.dndbeyond.com/sources/lmop>
 
 - `src/content/posts/translations/social-encounter-statblocks-dnd-5e.mdx`
+
+## <https://www.dndbeyond.com/sources/mm>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/moot>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.dndbeyond.com/sources/motm>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dndbeyond.com/sources/mtof>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
+## <https://www.dndbeyond.com/sources/oota>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dndbeyond.com/sources/paitm>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+
+## <https://www.dndbeyond.com/sources/phb>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.dndbeyond.com/sources/phb/equipment>
 
@@ -17337,9 +22369,113 @@
 
 - `src/content/posts/translations/tabletopbuilds-non-magical-items.mdx`
 
+## <https://www.dndbeyond.com/sources/pota>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/rot>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dndbeyond.com/sources/sac/sage-advice-compendium>
 
 - `src/content/posts/translations/angrygm-what-detect-magic-detects.mdx`
+
+## <https://www.dndbeyond.com/sources/sacoc>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dndbeyond.com/sources/sais>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/skt>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dndbeyond.com/sources/tcoe>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.dndbeyond.com/sources/tftyp>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/toa>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/twbtw>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/vrgtr>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/wdh>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.dndbeyond.com/sources/wdotmm>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.dndbeyond.com/sources/xgte>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
 
 ## <https://www.dndbeyond.com/spells/animate-dead>
 
@@ -17433,9 +22569,23 @@
 
 - `src/content/posts/translations/dndbeyond-how-to-play-a-red-dragon-like-an-evil-genius.mdx`
 
+## <https://www.dndlead.com/Grenadier/100s.htm>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
 ## <https://www.dndlead.com/Ral-Partha/RP-Monsters400.htm>
 
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dndmini.com>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.dndmini.com/products/d-d-nolzurs-flumph>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
 
 ## <https://www.dragonsfoot.org/forums/viewtopic.php?f=11&hilit=rust&p=774183&t=37952>
 
@@ -17445,6 +22595,10 @@
 
 - `src/content/posts/translations/alexandrian-the-day-the-old-school-died.mdx`
 - `src/content/posts/translations/dmdavid-palace-silver-princess-story.mdx`
+
+## <https://www.dragonsfoot.org/forums/viewtopic.php?f=11&t=37952&p=774183&hilit=rust>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.drivethrurpg.com/browse/pub/12704/Discerning-Dhole-Productions>
 
@@ -17740,6 +22894,10 @@
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
 - `src/content/posts/translations/alexandrian-rulings-in-practice-social-skills.mdx`
 
+## <https://www.drivethrurpg.com/product/232776/Dave-Arnesons-Blackmoor-The-First-Campaign>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+
 ## <https://www.drivethrurpg.com/product/23306/Ptolus-Adventure-Maps-Pythoness-House?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-ptolus-dungeon-as-theater-of-operations.mdx`
@@ -17856,6 +23014,14 @@
 
 - `src/content/posts/translations/alexandrian-ask-8-distracted-at-table.mdx`
 
+## <https://www.drivethrurpg.com/product/297617/Palace-of-the-Vampire-Queen-Classic-Reprint>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://www.drivethrurpg.com/product/300623/The-Dwarven-Glory-Classic-Reprint>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
 ## <https://www.drivethrurpg.com/product/302021/Ultraviolet-Grasslands-and-the-Black-City?affiliate_id=81207>
 
 - `src/content/posts/translations/alexandrian-review-ultraviolet-grasslands.mdx`
@@ -17947,6 +23113,11 @@
 
 - `src/content/posts/translations/batintheattic-how-to-make-fantasy-sandbox.mdx`
 
+## <https://www.drivethrurpg.com/product/51492/The-Dungeons-of-Castle-Blackmoor>
+
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
 ## <https://www.drivethrurpg.com/product/61554/Werewolf-The-Apocalypse-Second-Edition>
 
 - `src/content/posts/translations/learning-to-speak-multiple-rpgs.mdx`
@@ -17997,6 +23168,21 @@
 
 - `src/content/posts/forgotten-realms/a-world-of-a-thousand-thousand-stories.mdx`
 
+## <https://www.enworld.org/members/1241>
+
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
+
+## <https://www.enworld.org/members/287>
+
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
+
+## <https://www.enworld.org/resources/creature-catalog.1559>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+
 ## <https://www.enworld.org/threads/dungeon-layout-map-flow-and-old-school-game-design.168563>
 
 - `src/content/posts/translations/retired-adventurer-six-cultures-of-play.mdx`
@@ -18017,16 +23203,64 @@
 
 - `src/content/posts/translations/angrygm-magical-item-analysis-pregame.mdx`
 
-## <https://www.enworld.org/threads/monster-encyclopedia-galeb-duhr.663348>
+## <https://www.enworld.org/threads/monster-encyclopedia-index.357187>
 
-- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+- `src/content/posts/translations/monster-encyclopedia-quickling.mdx`
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
+- `src/content/posts/translations/monster-encyclopedia-scarecrow.mdx`
 
-## <https://www.enworld.org/threads/monster-encyclopedia-hook-horror.663416>
+## <https://www.enworld.org/threads/q-a-with-gary-gygax.22566/page-266>
 
-- `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+
+## <https://www.enworld.org/threads/q-a-with-gary-gygax.22566/post-1396799>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+
+## <https://www.enworld.org/threads/q-a-with-gary-gygax.22566/post-756734>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.enworld.org/threads/the-ecology-of-the-grick-unpublished-3-0-version.129424>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://www.enworld.org/threads/the-imaginary-book-that-spawned-necessary-monsters.667306>
+
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+
+## <https://www.enworld.org/threads/the-plastic-ancestry-of-the-umber-hulk.672616>
+
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
 
 ## <https://www.enworld.org/wiki/monster_encyclopedia>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+- `src/content/posts/translations/monster-encyclopedia-barghest.mdx`
+- `src/content/posts/translations/monster-encyclopedia-catoblepas.mdx`
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+- `src/content/posts/translations/monster-encyclopedia-eblis.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flail-snail.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-hook-horror.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ixitxachitl.mdx`
+- `src/content/posts/translations/monster-encyclopedia-jackalwere.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+- `src/content/posts/translations/monster-encyclopedia-peryton.mdx`
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+- `src/content/posts/translations/monster-encyclopedia-vrock.mdx`
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.etsy.com/listing/1338987569/updated-20-clear-acrylic-one-inch-dry>
@@ -18047,6 +23281,14 @@
 
 ## <https://www.extra-life.org>
 
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+- `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
+- `src/content/posts/translations/monster-encyclopedia-grung.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
 ## <https://www.facebook.com/arany.janos.1/videos/2171409979558430/UzpfSTI0MjMwODY5NTc4NzAwMjoyODgwMDYwNDE4Njc4NDcw>
@@ -18121,6 +23363,10 @@
 
 - `src/content/posts/translations/dump-stat-deep-dive-fireball-spell.mdx`
 
+## <https://www.gamesknit.com/baldurs-gate-dark-alliance-ii-version-for-pc/baldurs-gate-dark-alliance-ii>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
+
 ## <https://www.gauntlet-rpg.com/we-hunt-the-keepers>
 
 - `src/content/posts/translations/pleasures-of-osr-secrecy-and-discovery.mdx`
@@ -18168,6 +23414,10 @@
 ## <https://www.gmwordoftheweek.com/home/wool>
 
 - `src/content/posts/translations/angrygm-lets-fix-inspiration-again.mdx`
+
+## <https://www.gog.com/en/game/icewind_dale_2>
+
+- `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
 
 ## <https://www.goodnotes.com>
 
@@ -18245,6 +23495,10 @@
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
 
+## <https://www.illustrationhistory.org/illustrations/nightmare-2>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
 ## <https://www.imdb.com/title/tt0055190>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -18272,6 +23526,10 @@
 ## <https://www.judgesguild.com/product>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-11-mount-hotenow.mdx`
+
+## <https://www.keithparkinson.com>
+
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
 
 ## <https://www.keithrobinson.me/thekyngdoms/interviews/garygygax.php>
 
@@ -18384,6 +23642,30 @@
 ## <https://www.metmuseum.org/art/collection/search/548575?searchField=All&sortBy=Relevance&where=Egypt&ft=weaving&offset=40&rpp=20&pos=45>
 
 - `src/content/posts/translations/acoup-clothing-3-spin-me-right-round.mdx`
+
+## <https://www.michaelpierreprice.com>
+
+- `src/content/posts/translations/monster-encyclopedia-galeb-duhr.mdx`
+
+## <https://www.miniscollector.com>
+
+- `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
+- `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
+- `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
+- `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
+
+## <https://www.minisgallery.com/index.php>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+- `src/content/posts/translations/monster-encyclopedia-umber-hulk.mdx`
+
+## <https://www.mobygames.com>
+
+- `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.mobygames.com/game/dos/menzoberranzan/screenshots/gameShotId,193482>
+
+- `src/content/posts/translations/monster-encyclopedia-drider.mdx`
 
 ## <https://www.monstercaesar.com/Gallery/Innsmouth_look>
 
@@ -18661,6 +23943,18 @@
 
 - `src/content/posts/translations/how-to-write-your-first-adventure.mdx`
 
+## <https://www.playneverwinter.com>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://www.playneverwinter.com/en>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://www.playneverwinter.com/en/news-details/11569334>
+
+- `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
 ## <https://www.playthepast.org?p=2850>
 
 - `src/content/posts/translations/prismaticwasteland-its-the-barter-economy-stupid.mdx`
@@ -18728,6 +24022,10 @@
 ## <https://www.ragingswan.com/gm-essentials/all-that-glimmers>
 
 - `src/content/posts/translations/creighton-gygax-on-treasure.mdx`
+
+## <https://www.rakingclaw.com>
+
+- `src/content/posts/translations/monster-encyclopedia-ettin.mdx`
 
 ## <https://www.realmshelps.net/deities/domain/Evil>
 
@@ -18873,9 +24171,33 @@
 
 - `src/content/posts/translations/simulationist-immersive-roleplaying-physics-randomness-and-plot-armor.mdx`
 
+## <https://www.sageadvice.eu>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
 ## <https://www.sageadvice.eu/2019/10/31/the-forgotten-realms-original-map-draw-by-ed-greenwood-with-detailed-images-of-the-most-famous-rpg-setting-thanks-to-gameholecon-and-alex-kammer>
 
 - `src/content/posts/translations/alexandrian-forgotten-realms-the-trade-way.mdx`
+
+## <https://www.sageadvice.eu/artificer-repulsive-shield-the-infusion-is-intentionally-deprived-of-any-saving-throw-and-size-limitation>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.sageadvice.eu/does-open-hand-monks-ability-knock-the-tarrasque-prone>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.sageadvice.eu/dragon-and-tarrasque-claws>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.sageadvice.eu/tarrasque-vs-wand-of-viscid-globs>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
+
+## <https://www.sageadvice.eu/who-would-win-in-a-fight-the-tarrasque-or-the-walking-statues-of-waterdeep>
+
+- `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
 
 ## <https://www.sciencealert.com/humans-didn-t-see-the-colour-blue-until-modern-times-evidence-science>
 
@@ -19124,6 +24446,10 @@
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
 
+## <https://www.tor.com/2009/04/29/an-interview-with-fantasy-artist-erol-otus>
+
+- `src/content/posts/translations/monster-encyclopedia-remorhaz.mdx`
+
 ## <https://www.tor.com/2019/02/05/how-to-handle-the-baron-harkonnen-in-a-modern-dune-adaptation>
 
 - `src/content/posts/translations/acoup-fremen-mirage-interlude.mdx`
@@ -19131,6 +24457,10 @@
 ## <https://www.totalwar.com/blog/twwh3-update120>
 
 - `src/content/posts/translations/total-generalship-part-ii-commands.mdx`
+
+## <https://www.transformerland.com/wiki/toy-info/dungeons-dragons-advanced-dungeons-dragons-add-bendable-monster-adventure-figures-the-neo-otyugh/136277>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://www.tribality.com/2016/09/01/the-problem-of-ogre-power>
 
@@ -19176,6 +24506,10 @@
 
 - `src/content/posts/translations/acoup-fremen-mirage-part-ii.mdx`
 
+## <https://www.wdl.org/en/item/8962>
+
+- `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
+
 ## <https://www.westeros.org/Citadel/SSM/Entry/6040>
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
@@ -19220,6 +24554,10 @@
 ## <https://www.worldhistory.org/Medieval_Tournament>
 
 - `src/content/posts/translations/roleplaying-before-dungeons-and-dragons.mdx`
+
+## <https://www.worthpoint.com/worthopedia/vintage-1982-floquil-polly-advanced-1880356222>
+
+- `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
 
 ## <https://www.wsj.com/articles/SB10001424127887323596204578243702404190338>
 
