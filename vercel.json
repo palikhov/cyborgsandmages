@@ -1,7 +1,7 @@
 {
 	"headers": [
 		{
-			"source": "/:section(articles|translations|forgotten-realms|core-d20|cored20rpg|srd|sage-advice|marwang)/:page([1-9][0-9]*){/}?",
+			"source": "/:section(articles|translations|forgotten-realms|eberron|core-d20|cored20rpg|srd|sage-advice|marwang)/:page([1-9][0-9]*){/}?",
 			"headers": [{ "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" }]
 		},
 		{
@@ -111,7 +111,7 @@
 			"permanent": true
 		},
 		{
-			"source": "/:section(articles|translations|core-d20|forgotten-realms|sage-advice|srd){/}?",
+			"source": "/:section(articles|translations|core-d20|forgotten-realms|eberron|sage-advice|srd){/}?",
 			"has": [{ "type": "host", "value": "cyborgsandmages.vercel.app" }],
 			"destination": "https://cyborgsandmages.com/:section/1/",
 			"permanent": true
@@ -211,7 +211,7 @@
 			"permanent": true
 		},
 		{
-			"source": "/:section(articles|translations|core-d20|forgotten-realms|sage-advice|srd){/}?",
+			"source": "/:section(articles|translations|core-d20|forgotten-realms|eberron|sage-advice|srd){/}?",
 			"destination": "/:section/1/",
 			"permanent": true
 		},

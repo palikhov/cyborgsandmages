@@ -50,6 +50,7 @@ src/content/posts/<category>/<slug>.mdx
 - `sage-advice`
 - `srd`
 - `forgotten-realms`
+- `eberron`
 - `marwang`
 
 Для обычного перевода используй `translations`.

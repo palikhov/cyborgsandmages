@@ -55,6 +55,11 @@ const collections = [
 		title: "Забытые Королевства",
 		description: "Лор, города, организации, ответы Эда Гринвуда и материалы по Фаэруну.",
 		href: "/forgotten-realms/1"
+	},
+	{
+		title: "Эберрон",
+		description: "Кит Бейкер о кованых, домах с драконьими метками и жизни в Пяти Нациях.",
+		href: "/eberron/1"
 	}
 ];
 
@@ -159,10 +164,10 @@ const projects = [
 		</section>
 
 		<section class="border-t border-brand-mist pt-6 pb-4 sm:pb-5">
-			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+			<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
 				{
 					collections.map((item) => (
-						<a href={pageHref(item.href)} class="site-card block p-4">
+						<a href={pageHref(item.href)} class="site-card block p-4 sm:last:col-span-2 lg:last:col-span-1">
 							<h2 class="font-serif text-2xl font-bold">{item.title}</h2>
 							<p class="mt-2 text-sm leading-6 text-brand-ivory/85">{item.description}</p>
 						</a>

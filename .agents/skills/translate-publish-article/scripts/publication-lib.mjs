@@ -30,7 +30,7 @@ export function safePath(root, name) {
 }
 
 export function articlePath(root, path) {
-  if (!/^src\/content\/posts\/(articles|translations|cored20rpg|core-d20|sage-advice|srd|forgotten-realms|marwang)\/[a-z0-9]+(?:-[a-z0-9]+)*\.mdx$/.test(path)) throw new Error(`Invalid article path: ${path}`);
+  if (!/^src\/content\/posts\/(articles|translations|cored20rpg|core-d20|sage-advice|srd|forgotten-realms|eberron|marwang)\/[a-z0-9]+(?:-[a-z0-9]+)*\.mdx$/.test(path)) throw new Error(`Invalid article path: ${path}`);
   return safePath(root, path);
 }
 

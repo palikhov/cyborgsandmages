@@ -106,6 +106,10 @@
 
 - `src/content/posts/forgotten-realms/the-trail-of-tears.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ag/20070625a>
+
+- `src/content/posts/eberron/galifar-one-nation-or-five.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ask/20060421a>
 
 - `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
@@ -2314,6 +2318,11 @@
 ## <http://thescienceexplorer.com/brain-and-body/isolation-dark-drives-humans-brink-insanity-studies-find>
 
 - `src/content/posts/translations/dumpstat-running-a-game-in-darkness-gm-tips.mdx`
+
+## <http://tiny.cc/ExploringEberron>
+
+- `src/content/posts/eberron/arcane-photography.mdx`
+- `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
 
 ## <http://todistantlands.blogspot.com>
 
@@ -8569,6 +8578,26 @@
 ## <https://jrients.blogspot.com/2009/12/exploration.html>
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
+
+## <https://keith-baker.com/dm-armor>
+
+- `src/content/posts/eberron/galifar-one-nation-or-five.mdx`
+
+## <https://keith-baker.com/dm-flight>
+
+- `src/content/posts/eberron/skycoaches-of-sharn.mdx`
+
+## <https://keith-baker.com/draconic-miscellany>
+
+- `src/content/posts/eberron/buried-treasures.mdx`
+
+## <https://keith-baker.com/faq-exe>
+
+- `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
+
+## <https://keith-baker.com/siberspace-begins>
+
+- `src/content/posts/eberron/new-cyrans.mdx`
 
 ## <https://kenzerco.com/product/kingdoms-of-kalamar-lost-tomb-of-krukmakali-pdf>
 
@@ -23610,6 +23639,10 @@
 ## <https://www.huffpost.com/entry/game-of-thrones-red-wedding-black-dinner-real-events_n_3393099>
 
 - `src/content/posts/translations/acoup-how-it-wasnt-game-of-thrones-middle-ages-part-ii.mdx`
+
+## <https://www.icrc.org/en/document/10-things-rules-of-war-Geneva-Conventions>
+
+- `src/content/posts/eberron/dragonmarked-houses-at-war.mdx`
 
 ## <https://www.illustrationhistory.org/illustrations/nightmare-2>
 

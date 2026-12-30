@@ -28,6 +28,10 @@ export const SITE_NAVIGATION = [
 		href: "/forgotten-realms/1/"
 	},
 	{
+		label: "Эберрон",
+		href: "/eberron/1/"
+	},
+	{
 		label: "Ресурсы",
 		href: "/resources/"
 	}
@@ -68,6 +72,11 @@ export const SITE_POST_CATEGORIES = [
 		path: "forgotten-realms",
 		title: "Забытые Королевства",
 		description: "Забытые Королевства"
+	},
+	{
+		path: "eberron",
+		title: "Эберрон",
+		description: "Народы Кхорвайра, магия в повседневной жизни и приключения после Последней войны. Статьи для игроков и Мастеров."
 	},
 	{
 		path: "marwang",

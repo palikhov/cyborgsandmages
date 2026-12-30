@@ -33,12 +33,13 @@ test("archive shortcuts and generated links agree, keeping query and fragment", 
 	assert.equal(rule.destination, "/:section/1/");
 	assert.equal(rule.permanent, true);
 	const sections = rule.source.match(/^\/:section\(([a-z0-9|-]+)\)\{\/\}\?$/)[1].split("|");
-	assert.deepEqual(sections.sort(), ["articles", "core-d20", "forgotten-realms", "sage-advice", "srd", "translations"]);
+	assert.deepEqual(sections.sort(), ["articles", "core-d20", "eberron", "forgotten-realms", "sage-advice", "srd", "translations"]);
 	for (const section of sections) {
 		for (const host of ["", origin]) {
 			for (const slash of ["", "/"]) {
 				const base = host + "/" + section;
 				assert.equal(pageHref(base + slash + "?x=1#part"), base + "/1/?x=1#part");
+				assert.equal(pageHref(base + "/2"), base + "/2/");
 				assert.equal(pageHref(base + "/2/"), base + "/2/");
 			}
 		}
