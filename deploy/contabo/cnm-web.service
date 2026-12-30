@@ -8,6 +8,7 @@ User=www-data
 Group=www-data
 RuntimeDirectory=cnm-web
 UMask=0077
+ExecStartPre=/usr/bin/python3 /usr/local/lib/cnm/prepare-web-socket.py /opt/npm/data/cnm/site.sock
 ExecStartPre=/usr/sbin/nginx -t -c /etc/nginx/cnm/nginx.conf -e stderr
 ExecStart=/usr/sbin/nginx -c /etc/nginx/cnm/nginx.conf -e stderr -g "daemon off;"
 ExecReload=/bin/kill -HUP $MAINPID

@@ -41,9 +41,9 @@
 - [x] [Flail Snail](https://www.enworld.org/threads/monster-encyclopedia-flail-snail.680915/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-flail-snail-1-0-pdf.264002/) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-flail-snail.mdx)
 - [x] [Froghemoth](https://www.enworld.org/threads/monster-encyclopedia-froghemoth.680920/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-froghemoth-1-0-pdf.264163) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-froghemoth.mdx)
 - [x] [Grung](https://www.enworld.org/threads/monster-encyclopedia-grung.680939/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-grung-1-0-pdf.264235) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-grung.mdx)
-- [ ] [Jaculi](https://www.enworld.org/threads/monster-encyclopedia-jaculi.680940/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-jaculi-1-0-pdf.264625/)
-- [ ] [Kamadan](https://www.enworld.org/threads/monster-encyclopedia-kamadan.680942/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-kamadan-1-0-pdf.264626/)
-- [ ] [Su-monster](https://www.enworld.org/threads/monster-encyclopedia-su-monster.680943/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-su-monster-1-0-pdf.264876/)
-- [ ] [Zorbo](https://www.enworld.org/threads/monster-encyclopedia-zorbo.680944/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-zorbo-1-0-pdf.264861/)
+- [x] [Jaculi](https://www.enworld.org/threads/monster-encyclopedia-jaculi.680940/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-jaculi-1-0-pdf.264625/) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-jaculi.mdx)
+- [x] [Kamadan](https://www.enworld.org/threads/monster-encyclopedia-kamadan.680942/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-kamadan-1-0-pdf.264626/) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-kamadan.mdx)
+- [x] [Su-monster](https://www.enworld.org/threads/monster-encyclopedia-su-monster.680943/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-su-monster-1-0-pdf.264876/) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-su-monster.mdx)
+- [x] [Zorbo](https://www.enworld.org/threads/monster-encyclopedia-zorbo.680944/) · [PDF](https://www.enworld.org/attachments/monster-encyclopedia-zorbo-1-0-pdf.264861/) · [Перевод](../../src/content/posts/translations/monster-encyclopedia-zorbo.mdx)
 
 По [указателю EN World](https://www.enworld.org/wiki/monster_encyclopedia/), три части *Monsters of Spelljammer* и статья *Monsters of the Ethereal Plane* находятся за рамками цикла.

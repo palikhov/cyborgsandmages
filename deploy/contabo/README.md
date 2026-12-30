@@ -35,6 +35,8 @@ test -s dist/client/404.html
 ```sh
 install -d -m 0700 -o www-data -g www-data /opt/npm/data/cnm
 install -d -m 0755 /etc/nginx/cnm
+install -d -m 0755 /usr/local/lib/cnm
+install -m 0644 prepare-web-socket.py /usr/local/lib/cnm/
 install -m 0644 nginx.conf cnm.conf site.inc /etc/nginx/cnm/
 install -m 0644 cnm.service cnm-web.service /etc/systemd/system/
 systemctl daemon-reload
@@ -44,6 +46,8 @@ cd /srv/cnm/current
 runuser -u cnm -- node deploy/contabo/check.mjs
 docker exec npm-npm-1 curl --unix-socket /data/cnm/site.sock -fsSI http://cyborgsandmages.com/
 ```
+
+Сокет `/opt/npm/data/cnm/site.sock` хранится на постоянном томе и может остаться после аварийной перезагрузки. Перед каждым запуском `cnm-web` скрипт `prepare-web-socket.py` от имени `www-data` проверяет владельца, тип файла, таблицу сокетов ядра и результат подключения. Он удаляет только оставшийся без процесса сокет. Если путь занят, проверь `journalctl -u cnm-web -n 30` и `ss -xap | grep -F site.sock` перед вмешательством. При переносе службы установи скрипт вместе с файлом службы. Нужен Python 3.
 
 На Node.js уходят только запросы к `/random-article` и `/api/qa`. Скрипт проверяет ответы Nginx и случайную статью, сверяет редиректы с `vercel.json` и не расходует лимит Groq. Отдельно проверить поиск, изображения, скачивание и потоковый пересказ на коротком тестовом тексте. После успешных проверок включить автозапуск через `systemctl enable cnm cnm-web`. При изменении правил кеша и адресов синхронизировать `cnm.conf` и `site.inc` с `vercel.json`.
 

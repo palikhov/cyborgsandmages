@@ -559,3 +559,106 @@ FoolsGroveDelve.pdf недоступен, сохранена ссылка. У а
 **Литературная вычитка.** Перепроверены названия каст и действия ядов, описание атаки и подписи. Сохранены английские формы единственного и множественного числа в пояснении автора.
 
 В оригинале предложение о трёх обновлённых блоках параметров повторено подряд. Переведено один раз. Исправлены опечатки One Grug Above и melee or ranger. Сохранены 1к3 + 3 и варианты написания имён b’Ang’r’ang, Wadumu и Gurka в тексте и перечне.
+
+## 29. Энциклопедия чудовищ. Джакули
+
+[MDX](../../src/content/posts/translations/monster-encyclopedia-jaculi.mdx) · [Оригинал](https://www.enworld.org/threads/monster-encyclopedia-jaculi.680940) · [Адрес на сайте](https://cyborgsandmages.com/posts/translations/monster-encyclopedia-jaculi) · 2026-12-30
+
+Теги — Перевод, Echohawk, Бестиарий, Виды монстров, История НРИ, Статблоки, Забытые Королевства, Псионика, Магические предметы.
+
+Обложка — [monster-encyclopedia-jaculi.png](../../src/assets/covers/monster-encyclopedia-jaculi.png).
+
+Файлы изображений (8) — `public/images/monster-encyclopedia-jaculi-` 1–7 `.png`, `public/images/monster-encyclopedia-jaculi-` 8 `.jpg`.
+
+Файлы — [MonsterENCyclopediaJaculi.xlsx](../../public/files/downloads/MonsterENCyclopediaJaculi.xlsx).
+
+Новых внешних URL — 2. Замен ссылок на внутренние — 0. Обратных ссылок для замены нет.
+
+**Смысловая сверка.** Сверены все 69 блоков, восемь иллюстраций и три версии параметров. Проверены правила прыжка, работы маскировки и сдавливания, свойства предметов и ссылки.
+
+**Литературная вычитка.** Согласованы род несклоняемого названия, термины псионики и названия источников. Перечитаны исправленные места об охоте и превращениях. Название сверено с [русским бестиарием](https://dnd.su/bestiary/2635-jaculi/).
+
+В пятой редакции КЗ 14 в тексте и 16 в таблице. Для третьей редакции в тексте указано хаотично-злое мировоззрение, в таблице — всегда хаотичное. Сохранены оба расхождения. Исправлены опечатки в названии библиотеки и «Животного транса».
+
+## 30. Энциклопедия чудовищ. Камадан
+
+[MDX](../../src/content/posts/translations/monster-encyclopedia-kamadan.mdx) · [Оригинал](https://www.enworld.org/threads/monster-encyclopedia-kamadan.680942) · [Адрес на сайте](https://cyborgsandmages.com/posts/translations/monster-encyclopedia-kamadan) · 2026-12-30
+
+Теги — Перевод, Echohawk, Бестиарий, Виды монстров, История НРИ, Статблоки, Забытые Королевства.
+
+Обложка — [monster-encyclopedia-kamadan.png](../../src/assets/covers/monster-encyclopedia-kamadan.png).
+
+Файлы изображений (11) — `public/images/monster-encyclopedia-kamadan-` 1–10 `.png`, `public/images/monster-encyclopedia-kamadan-` 11 `.jpg`.
+
+Файлы — [MonsterENCyclopediaKamadan.xlsx](../../public/files/downloads/MonsterENCyclopediaKamadan.xlsx).
+
+Новых внешних URL — 5. Замен ссылок на внутренние — 0. Обратных ссылок для замены нет.
+
+**Смысловая сверка.** Сверены 86 блоков, 11 иллюстраций и таблица четырёх редакций. Проверены различия камадана и каматлана, длительность действия яда, число змей и условия применения усыпляющего дыхания.
+
+**Литературная вычитка.** Согласованы названия гибридов и особенности атак, вычитаны описания Цербера, каматлана и камадана по кличке Погремушка. Перепроверены правки и библиография.
+
+В таблице третьей редакции сохранены 7 костей хитов из Dungeon № 136. В тексте, как и у автора, приведена поправка из следующего номера до 8. У каматлана по четыре змеи на каждом плече, в списке атак четыре змеиных укуса. В заголовке исправлена опечатка Kamandan.
+
+## 31. Энциклопедия чудовищ. Су-монстр
+
+[MDX](../../src/content/posts/translations/monster-encyclopedia-su-monster.mdx) · [Оригинал](https://www.enworld.org/threads/monster-encyclopedia-su-monster.680943) · [Адрес на сайте](https://cyborgsandmages.com/posts/translations/monster-encyclopedia-su-monster) · 2026-12-30
+
+Теги — Перевод, Echohawk, Бестиарий, Виды монстров, История НРИ, Псионика, Статблоки, Забытые Королевства, Расы.
+
+Обложка — [monster-encyclopedia-su-monster.png](../../src/assets/covers/monster-encyclopedia-su-monster.png).
+
+Файлы изображений (14) — `public/images/monster-encyclopedia-su-monster-` 1–12 `.png`, [monster-encyclopedia-umber-hulk-38.png](../../public/images/monster-encyclopedia-umber-hulk-38.png), `public/images/monster-encyclopedia-su-monster-` 13 `.jpg`.
+
+Файлы — [MonsterENCyclopediaSumonster.xlsx](../../public/files/downloads/MonsterENCyclopediaSumonster.xlsx).
+
+Новых внешних URL — 7. Замен ссылок на внутренние — 0. Обратных ссылок для замены нет.
+
+**Смысловая сверка.** Сверен 161 блок, 14 иллюстраций и шесть версий параметров. Проверены названия псионических сил, приёмы трёх разновидностей су-монстров, численность стай и кланов, ссылки.
+
+**Литературная вычитка.** Перечитаны описания местообитаний, племенного уклада и охоты. Английское Su сохранено отдельно для названия народа и языка. Перепроверены правки в подписях и библиографии.
+
+More Psionic Monsters недоступно. Издатель возвращает HTML вместо Psionics_enhance.zip, другие проверенные адреса дали 404 или 429. Ссылка сохранена. Для AD&D 2 в исходной таблице хиты 9 и скорость 5 + 5, в тексте 5 костей хитов и скорость 9. В пятой редакции в тексте указано +7 для когтей, в таблице +4. Оставлено авторское название Against the Giants при упоминании Slavers. Исправлены опечатки в названиях PHBR5 и «Бестиария 3».
+
+## 32. Энциклопедия чудовищ. Зорбо
+
+[MDX](../../src/content/posts/translations/monster-encyclopedia-zorbo.mdx) · [Оригинал](https://www.enworld.org/threads/monster-encyclopedia-zorbo.680944) · [Адрес на сайте](https://cyborgsandmages.com/posts/translations/monster-encyclopedia-zorbo) · 2026-12-30
+
+Теги — Перевод, Echohawk, Бестиарий, Виды монстров, История НРИ, Статблоки, Забытые Королевства, Магические предметы.
+
+Обложка — [monster-encyclopedia-zorbo.png](../../src/assets/covers/monster-encyclopedia-zorbo.png).
+
+Файлы изображений (10) — `public/images/monster-encyclopedia-zorbo-` 1, 2, 3, 4, 5, 6, 7, 8, 10 `.png`, `public/images/monster-encyclopedia-zorbo-` 9 `.jpg`.
+
+Файлы — [MonsterENCyclopediaZorbo.xlsx](../../public/files/downloads/MonsterENCyclopediaZorbo.xlsx).
+
+Новых внешних URL — 2. Замен ссылок на внутренние — 0. Обратных ссылок для замены нет.
+
+**Смысловая сверка.** Сверены все 67 блоков, 10 иллюстраций и таблица трёх редакций. Отдельно проверены два способа поглощения Класса Защиты, длительность эффектов и правила повреждения магических предметов.
+
+**Литературная вычитка.** Согласованы названия способностей и имена богов-обманщиков Ому. Перечитаны исправленные описания зорбо, подписи и источники.
+
+В таблице для первой редакции указано 1–4 по иллюстрации, в XLSX этот диапазон отображается как дата. В названии бакэмоно оставлено авторское bakenmonos в скобках.
+
+## Недоступные приложения
+
+Получить эти приложения при подготовке переводов не удалось. В статьях и реестре сохранены исходные ссылки. Один и тот же файл может встречаться по разным архивным адресам.
+
+| Исходный файл | Статьи |
+| --- | --- |
+| [Archfiends.zip](https://web.archive.org/web/20060114223416/http://www.wizards.com/dnd/files/Archfiends.zip) | [Врок](../../src/content/posts/translations/monster-encyclopedia-vrock.mdx) |
+| [BSAll.zip](https://web.archive.org/web/20210224202542/http://www.wizards.com/dnd/files/chainmail/BSAll.zip) | [Отиуг](../../src/content/posts/translations/monster-encyclopedia-otyugh.mdx) |
+| [Checklist_EE.pdf](https://web.archive.org/web/20150914201900/http://dnd.wizards.com/sites/default/files/media/Checklist_EE.pdf) | [Перитон](../../src/content/posts/translations/monster-encyclopedia-peryton.mdx) |
+| [DnD_RAVENLOFT.zip](https://web.archive.org/web/20130509122535/http://www.wizards.com/dnd/files/DnD_RAVENLOFT.zip) | [Отиуг](../../src/content/posts/translations/monster-encyclopedia-otyugh.mdx) |
+| [DnDVANRAKDOOM.zip](https://web.archive.org/web/20090928075520/http://www.wizards.com/dnd/files/DnDVANRAKDOOM.zip) | [Кошмар](../../src/content/posts/translations/monster-encyclopedia-nightmare.mdx) |
+| [Dos_Donts.zip](https://web.archive.org/web/20050403235150/http://wizards.com/dnd/files/Dos_Donts.zip) | [Кошмар](../../src/content/posts/translations/monster-encyclopedia-nightmare.mdx), [Отиуг](../../src/content/posts/translations/monster-encyclopedia-otyugh.mdx) |
+| [FC1_full_j11ejsd.zip](https://web.archive.org/web/20070918034139/http://www.wizards.com/dnd/files/FC1_full_j11ejsd.zip) | [Врок](../../src/content/posts/translations/monster-encyclopedia-vrock.mdx) |
+| [FoolsGroveDelve.pdf](http://archive.wizards.com/dnd/files/FoolsGroveDelve.pdf) | [Фламф](../../src/content/posts/translations/monster-encyclopedia-flumph.mdx) |
+| [FoolsGroveDelve.pdf](https://web.archive.org/web/20090602181057/http://www.wizards.com/dnd/files/FoolsGroveDelve.pdf) | [Альмираж](../../src/content/posts/translations/monster-encyclopedia-almiraj.mdx), [Цеповая улитка](../../src/content/posts/translations/monster-encyclopedia-flail-snail.mdx) |
+| [mahasarpa.zip](https://web.archive.org/web/20080108073955/http://www.wizards.com/dnd/files/mahasarpa.zip) | [Блуждающий огонёк](../../src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx) |
+| [March_of_the_Sane.zip](https://web.archive.org/web/20041011082140/http://www.wizards.com/dnd/files/March_of_the_Sane.zip) | [Баргест](../../src/content/posts/translations/monster-encyclopedia-barghest.mdx) |
+| [P1_Willo.pdf](https://web.archive.org/web/20081031020905/http://www.wizards.com/dnd/files/excerpts/P1_Willo.pdf) | [Блуждающий огонёк](../../src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx) |
+| [PGtF_WE_Monster_Update.zip](https://web.archive.org/web/20041204145645/http://wizards.com/dnd/files/PGtF_WE_Monster_Update.zip) | [Перитон](../../src/content/posts/translations/monster-encyclopedia-peryton.mdx) |
+| [Psionics_enhance.zip](http://www.wizards.com/dnd/files/Psionics_enhance.zip) | [Су-монстр](../../src/content/posts/translations/monster-encyclopedia-su-monster.mdx) |
+| [Return_Temple_Frog.zip](https://web.archive.org/web/20071028145114/http://www.wizards.com/dnd/files/Return_Temple_Frog.zip) | [Блуждающий огонёк](../../src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx) |
+| [WATERDEEP2CX.zip](https://web.archive.org/web/20060612210055/http://wizards.com/dnd/files/WATERDEEP2CX.zip) | [Перитон](../../src/content/posts/translations/monster-encyclopedia-peryton.mdx) |
