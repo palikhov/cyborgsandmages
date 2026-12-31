@@ -1,0 +1,150 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Климат Торила · модель V5</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d3d;background:#f5f3ea;font:15px/1.45 "Segoe UI",sans-serif}main{max-width:1640px;margin:auto;padding:2vw}header,.bar,nav,.flex,#key{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,.bar{justify-content:space-between}
+h1,h2,p{margin:0 0 .6em}h1{font:normal clamp(32px,4vw,56px) Georgia,serif;margin:.12em 0 .24em}h2{font:normal 26px Georgia,serif}
+small,.over{color:#416071;font-size:13px}.over{letter-spacing:.12em;text-transform:uppercase;color:#067369;font-weight:700;font-size:12px}
+button,select,input{font:inherit;background:#fffef9;padding:7px 10px;border:1px solid #bacec8;color:#15364b;border-radius:6px;max-width:100%}button,select{cursor:pointer}button:hover,.on{background:#155661;color:white}
+nav{margin:14px 0}.grid{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:16px}aside,article,section{border:1px solid #d5dfd8;border-radius:10px;background:#fffefa;min-width:0;overflow:hidden}aside,section{padding:17px}article{align-self:start}.bar,#key,#foot{padding:11px 13px}
+canvas{display:block;width:100%;aspect-ratio:1.94;cursor:crosshair}#key{gap:6px 14px;font-size:13px}i{display:inline-block;width:13px;height:11px;margin-right:4px;border-radius:2px}#foot{color:white;background:#112e43;font-size:14px}label{font-size:14px}input[type=checkbox]{accent-color:#0c736e}
+#place,#search{width:100%;margin:.3em 0 .7em}table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%}td,th{padding:6px 0;border-bottom:1px solid #d2dfdb;font-size:14px;text-align:right}td:first-child,th:first-child{text-align:left}#code{font:36px Georgia,serif;color:#006e77;margin:6px 0}#memo{margin-top:14px;background:#e9f2ed;border-left:4px solid #166d70;padding:10px;font-size:14px}section{margin:16px 0}a{color:#126474}.note{font-size:14px;margin-top:10px}
+@media(max-width:970px){.grid{grid-template-columns:100%}main{padding:12px}}
+</style><main><header><div><div class="over">Торил　 /　 1372 ЛД　 /　 модель V5</div><h1>Ветер, вода и климат</h1></div><div class="flex"><a href="README.md">Отчёт</a> · <a href="balance.csv">Баланс моря</a> · <a href="evidence.csv">Свидетельства</a></div></header>
+<nav id="areas"></nav>
+<div class="grid"><article><div class="bar"><select id="view" aria-label="Слой"></select><select id="period" aria-label="Сезон"><option>Зима Севера</option><option>Весна Севера</option><option>Лето Севера</option><option>Осень Севера</option></select><label><input type="checkbox" id="towns">Поселения</label><label><input type="checkbox" id="labels" checked>Подписи</label></div>
+<canvas id="map" width="1440" height="740" aria-label="Карта климатических зон, ветров и океанов"></canvas><div id="foot">Загрузка встроенных данных…</div><div id="key"></div><div style="padding:0 14px 14px" id="tip"></div></article>
+<aside><div class="over">Найти поселение</div><input type="search" id="search" placeholder="Название на русском или английском"><select aria-label="Центр карты" id="place"></select>
+<div class="over" id="loc">Ячейка модели</div><div id="code"></div><table id="stats"></table><div id="memo"></div><small>Щелчок выбирает точку. Кнопки «+» и «−» меняют масштаб вокруг неё. Для возврата выберите регион.</small><div class="flex" style="margin-top:10px"><button id="zoom">＋</button><button id="less">−</button><button id="home">Регион</button></div></aside></div>
+<section><h2>От океана до Фаэруна</h2><p>На карте траекторий каждая линия начинается над океаном. Её цвет бледнеет, когда влага возвращается в нижний слой. Пройдите по маршруту от Бесследного моря к побережью, затем сравните зимний и летний перенос.</p><div class="flex"><button onclick="tour(5,7)">Траектории воздуха</button><button onclick="tour(3,8)">Ветер с ледника</button><button onclick="tour(2,11)">Вода Сероса</button><button onclick="tour(1,15)">Изменение осадков</button></div><p class="note"><a href="annual.csv">Регионы</a> · <a href="months.csv">По месяцам</a> · <a href="bays.csv">Девять акваторий</a> · <a href="screen.csv">Чувствительность</a> · <a href="passes.csv">Горный снег</a></p></section>
+<small>This map was created using <a href="https://www.geospatial-grimoire.com/worlds/toril/gis/download/">Toril GIS by Geospatial Grimoire</a>. Toril 1372 is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.</small></main>
+<script>
+const D=__DATA__;
+const $=i=>document.getElementById(i),map=$('map'),c=map.getContext('2d'),N=500000;
+const views=[['Торил',0,0,360],['Фаэрун',-50,34,88],['Внутреннее море',-48,34,32],['Галена',-44,42,24],['Тетир',-68,30,22],['Бесследное море',-72,32,90],['Кара-Тур',20,23,72],['Захара',-26,-10,48],['Мацтика',-118,22,48]];
+const names=['Климат Кёппена · V5','Изменение климата с V4','Леса и пустыни','Период роста · B','Годовые осадки · B','Доля влаги Внутреннего моря','Ветер у поверхности','Траектории · 500 гПа','Ледниковый ветер','Возврат влаги из верхнего слоя','Сезонные осадки','Температура моря','Влияние течений на море','Скорость течений','Период роста · 1372 ЛД','Осадки · разница с V4','Траектории · 700 гПа','Температура воздуха','Снег на земле','Осадки · 1372 ЛД минус норма','Тепловая часть течений'];
+const codes='— Af Am Aw BWh BWk BSh BSk Csa Csb Csc Cwa Cwb Cwc Cfa Cfb Cfc Dsa Dsb Dsc Dsd Dwa Dwb Dwc Dwd Dfa Dfb Dfc Dfd ET EF'.split(' ');
+
+const palette='11334a 174b36 297050 6b9f48 dc7032 edab6b efb646 e7ce8b b79e37 d6bd5c e5d877 499a65 76b478 b0d997 289c92 64bbad 94d9c8 8a6da1 9579b2 b6a4cf cfbbdc 6365a8 777fc8 9c9bde c9c4ed 366aa3 4e91be 8bb9d9 b1d9f3 c9dedf f2fafc'.split(' ');
+const types=['Вода','Нет разметки','Бореальный лес','Умеренный лес','Тропический лес','Пески','Луга','Болота','Лёд','Рисовые поля','Выжженная земля'];
+const redblue='823c34 c67545 eac189 e9e2ca 95cec6 3c97a0 2b5881',green='b57f54 d6a578 e6c590 c4d098 83b887 438e70 186354';
+const opt=[
+[null,[],[],'Буквы в карточке показывают подтип. Разные оттенки внутри группы обозначают разные подтипы.'],
+['14405c 729e95 e4b44f ac5742',[],['Вода','Класс сохранён','Смена подтипа','Смена главной группы'],'Сравнение V4 и V5 при одинаковой классификации. В зоне B пустыня и степь объединены в одну главную группу.'],
+['143752 b3b7aa 388063 ac4130 f1bc63 80539d',[],['Вода','Прочая суша','Лес','Лес в BW или E','Пески','Пески за пределами B'],'Учитывается крупнейший размеченный покров от четверти суши ячейки. Сопоставление площадей в таблицах использует все исходные полигоны.'],
+[green,[30,60,90,120,180,240],[],'Сутки с доступной влагой и теплом при запасе почвы до 100 мм. Порог 120 суток условен.'],
+[redblue,[100,250,500,800,1200,2000],[],'Миллиметры осадков за обычный год.'],
+[redblue,[1,5,10,20,35,50],[],'Процент осадков по месту последнего испарения.'],
+[redblue,[1,2,3,4,5,6],[],'Скорость у поверхности в м/с. Стрелки показывают, куда движется воздух.'],
+[redblue,[2,5,10,15,20,30],[],'Скорость в м/с. Выборка траекторий над Бесследным морем за 8 суток, каждая точка через 12 часов. Первый, четвёртый, седьмой и десятый месяцы. Фон — среднее за сезон.'],
+[redblue,[.1,.25,.5,1,1.5,2.5],[],'Вклад стока холодного воздуха в м/с до местного торможения. Для суммарного движения выберите ветер у поверхности.'],
+[redblue,[-100,-40,-10,10,40,100],[],'Перенос между слоями за сезон в мм. Положительный знак означает преобладание возврата в нижний слой, отрицательный — подъёма.'],
+[redblue,[25,50,100,200,400,650],[],'Осадки за сезон в мм. Снег учитывается в водном эквиваленте.'],
+[redblue.split(' ').reverse().join(' '),[3,6,10,15,19,23],[],'Средняя температура перемешанного слоя в °C. Стрелки показывают течение. Сетка 0,072° только для Моря Упавших Звёзд.'],
+[redblue.split(' ').reverse().join(' '),[-.15,-.06,-.01,.01,.06,.15],[],'Разность температуры воды в °C между полным расчётом и опытом без переноса течениями при том же перемешивании.'],
+[redblue,[.05,.1,.2,.3,.5,1],[],'Средний вектор течения в см/с. Эффективное движение слоя после учёта берегов и компенсации потока.'],
+[green,[30,60,90,120,180,240],[],'Сценарий 1372 ЛД. Для климатического класса используется обычный год B.'],
+[redblue,[-300,-120,-30,30,120,300],[],'Изменение осадков V5 − V4, мм/год. Синий цвет соответствует росту осадков.'],
+[redblue,[2,5,10,15,20,30],[],'Скорость в м/с. Траектории за 8 суток для центрального месяца сезона. Старт над Бесследным морем.'],
+[redblue.split(' ').reverse().join(' '),[-15,-5,0,10,20,30],[],'Средняя за сезон температура воздуха в °C.'],
+[redblue,[1,10,30,60,120,300],[],'Средний запас снега на конец трёх месяцев сезона, мм воды.'],
+[redblue,[-150,-60,-10,10,60,150],[],'Изменение годовой суммы осадков в 1372 ЛД (C) относительно нормы B, мм.'],
+[redblue.split(' ').reverse().join(' '),[-.05,-.02,-.005,.005,.02,.05],[],'Изменение температуры в °C при добавлении течений, обусловленных горизонтальными различиями температуры воды.']
+];
+const $v=$('view'),$s=$('period'),field=()=>$v.selectedIndex,si=()=>$s.selectedIndex,grp=k=>k<=3?1:k<=7?2:k<=16?3:k<=28?4:5;
+let Z,M,W,H,R,F,vi=1,lon,lat,span,pt=[-58,37],selected='',proj,loaded=false;
+function cell(x,y){return Math.min(499,Math.max(0,Math.floor((90-y)/.36)))*1000+Math.max(0,Math.min(999,Math.floor((180+x)/.36)))}
+function wet(x,y){let j=Math.min(2499,Math.max(0,Math.floor((90-y)/.072)))*5000+Math.min(4999,Math.max(0,Math.floor((180+x)/.072)));return !!(M[j>>3]&(128>>(j%8)))}
+const seaLayer=k=>k===11||k===12||k===13||k===20;
+function tour(i,k){$v.selectedIndex=k;region(i)}
+function w(k,i){return W[(si()*14+k)*N+i]/D.scale[k]}
+function fine(x,y){
+ let [r,c,a,b]=D.geom,i=Math.floor((90-y)/.072)-r,j=Math.floor((180+x)/.072)-c;
+ return i<0||i>=a||j<0||j>=b?-1:H[i*b+j]
+}
+function h(j,k){return j<0?-99999:F[(si()*5+k)*D.geom[4]+j]/1000}
+function val(k,i,j=-1){
+ let z=Z[i],a=Z[N+i],t=Z[6*N+i];
+ if(k===0)return z;if(k===1)return z===a?1:grp(z)===grp(a)?2:3;
+ if(k===2)return t>=2&&t<=4?([4,5,29,30].includes(z)?3:2):t===5?(grp(z)===2?4:5):1;
+ if(k===3||k===14)return Z[(k===3?3:8)*N+i];if(k===4)return R[i];if(k===5)return R[N+i]*100/Math.max(1,R[i]);
+ if(k===6||k===7||k===8||k===16){let l=({6:0,7:9,8:12,16:7})[k];return Math.hypot(w(l,i),w(l+1,i))}
+ if(k===15)return R[i]-R[2*N+i];if(k===19)return R[4*N+i]-R[i];
+ if(seaLayer(k))return j<0?-99999:k===13?Math.hypot(h(j,1),h(j,2)):h(j,k===11?0:k===12?3:4);
+ return w(({9:6,10:3,17:2,18:11})[k],i)
+}
+const rgb=s=>s.match(/../g).map(t=>parseInt(t,16)),fmt=(x,n=1)=>x.toLocaleString('ru',{maximumFractionDigits:n}),sw=(co,s)=>'<span><i style="background:#'+co+'"></i>'+s+'</span>';
+function info(x,y){
+ let k=field(),i=cell(x,y),v=val(k,i,fine(x,y)),a=wet(x,y),s=k===0?codes[v]:opt[k][2].length?opt[k][2][v]:fmt(v,2);
+ if(v===-99999||a&&([0,1,2,3,14,18].includes(k)))s='—';
+ return fmt(Math.abs(x))+(x<0?'° з. д.':'° в. д.')+'　'+fmt(Math.abs(y))+(y<0?'° ю. ш.':'° с. ш.')+'　·　'+s;
+}
+function draw(){
+ if(!loaded)return;
+ const k=field(),o=opt[k],pal=k?o[0].split(' '):palette,inks=pal.map(rgb),width=map.width,height=map.height,dh=span==360?180:Math.min(180,span/1.94*Math.cos(lat*Math.PI/180)),l=Math.min(180-span,Math.max(-180,lon-span/2)),t=Math.max(-90+dh,Math.min(90,lat+dh/2)),X=x=>(x-l)*width/span,Y=y=>(t-y)*height/dh;proj=[l,t,span,dh];
+ const im=c.createImageData(width,height),pixels=im.data,ground=[170,177,162],blue=[21,55,76],unknown=[179,184,175],prev=new Uint8Array(width);
+ for(let j=0;j<height;j++){let y=t-j*dh/height,last=0;for(let h=0;h<width;h++){
+ let x=l+h*span/width,i=cell(x,y),sea=wet(x,y),value=val(k,i,seaLayer(k)?fine(x,y):-1),b=0;
+ if(!k||o[2].length)b=value;else while(b<o[1].length&&value>=o[1][b])b++;
+ let co=value===-99999?(sea?blue:ground):inks[b];
+ if((k<=3||k===14||k===18)&&sea)co=blue;
+ 
+ if(k>=4&&k!==14&&(j&&prev[h]!=sea||h&&last!==sea))co=blue;
+ prev[h]=last=sea;
+ let p=4*(j*width+h);pixels[p]=co[0];pixels[p+1]=co[1];pixels[p+2]=co[2];pixels[p+3]=255
+ }}
+ c.putImageData(im,0,0);
+ if([6,7,8,16,11,13].includes(k)){
+ let sp=seaLayer(k)?32:61;
+ for(let y=22;y<height;y+=sp)for(let x=20;x<width;x+=sp){
+ let xx=l+x*span/width,yy=t-y*dh/height,i=cell(xx,yy),j=({6:0,7:9,8:12,16:7})[k],o=fine(xx,yy);
+ if(seaLayer(k)&&o<0)continue;
+ let u=seaLayer(k)?h(o,1):w(j,i),v=seaLayer(k)?h(o,2):w(j+1,i),a=Math.atan2(-v,u);
+ if(Math.hypot(u,v)<(seaLayer(k)?.035:.12))continue;
+ c.save();c.translate(x,y);c.rotate(a);c.scale(sp/60,sp/60);c.lineWidth=2.3;c.strokeStyle='#122733';c.beginPath();c.moveTo(-13,0);c.lineTo(13,0);c.lineTo(5,5);c.moveTo(13,0);c.lineTo(5,-5);c.stroke();c.restore()
+ }}
+ if(k===7||k===16){
+ for(let path of D.traces[si()][k===7?1:0]){
+ for(let i=1;i<path.length;i++){
+ const [x,y,q]=path[i-1],[x1,y1]=path[i];if(Math.abs(x-x1)>170)continue;
+ c.beginPath();c.moveTo(X(x),Y(y));c.lineTo(X(x1),Y(y1));c.strokeStyle='rgba(255,249,205,'+(.18+.74*q)+')';c.lineWidth=1+q*2.3;c.stroke()
+ }
+ let [x,y]=path[0];c.beginPath();c.arc(X(x),Y(y),4.2,0,Math.PI*2);c.fillStyle='#281a41';c.fill()
+ }}
+ const taken=[];c.font='21px Segoe UI,sans-serif';
+ for(let [name,en,x,y,kind,g] of D.cities){
+ let a=X(x),b=Y(y);if(a<0||b<0||a>width||b>height)continue;
+ if($('towns').checked){c.lineWidth=1.4;c.strokeStyle='#0a2335';c.fillStyle=g>=120?'#ffffff':'#ff7947';c.beginPath();c.arc(a,b,(kind==='City'?5:3)*(span>150?.55:1),0,7);c.fill();c.stroke()}
+ if(!$('labels').checked||!en||!['Waterdeep','Sundabar','Everlund','Tomrav','Valls','Suzail','Telflamm','Zazesspur','Athkatla','Calimport','Skuld','Halarahh','Silverymoon','Thentia','Daggerford','Heliogabalus','Neverwinter','Eltabbar','Port Nyanzaru','Leuthilspar','Nexal','Huzuz','Shou Yang','Ordulin','Beluir','Arabel','Westgate'].includes(en))continue;
+ let len=c.measureText(name).width+14;a=a+len+10>width?a-8-len:a+8;
+ if(b<17||b>height-17||a<0||taken.some(([x,y,w])=>x<a+len&&x+w>a&&Math.abs(b-y)<34))continue;
+ taken.push([a,b,len]);c.fillStyle='#0c2b3ee8';c.fillRect(a,b-16,len,32);c.fillStyle='white';c.fillText(name,a+7,b+7)
+ }
+ c.strokeStyle='#f9e88d';c.lineWidth=4;c.beginPath();c.arc(X(pt[0]),Y(pt[1]),10,0,7);c.stroke();c.strokeStyle='#132837';c.lineWidth=1.5;c.stroke();
+ $('key').innerHTML=(k===0?['A · тропики','BW · пустыня','BS · степь','C · умеренный','D · континентальный','E · полярный'].map((n,i)=>sw(palette[[2,4,6,14,26,29][i]],n)):pal.map((p,j)=>sw(p,o[2].length?o[2][j]:j?'от '+o[1][j-1]:'< '+o[1][0]))).join('')+($('towns').checked?sw('ff7947','Поселение · менее 120 суток'):'');
+ $('tip').textContent=o[3];$('foot').textContent=info(...pt);$s.disabled=!(k>=6&&k<=13||[16,17,18,20].includes(k));
+ let town=selected?D.cities[+$('place').value]:null,i=town?town[10]:cell(...pt),a=!town&&wet(...pt),row=(n,v)=>'<tr><td>'+n+'</td><td>'+v+'</td></tr>';
+ $('loc').textContent=selected||info(...pt).split('·')[0];
+ $('code').textContent=a||fine(...pt)>=0&&!town?'Акватория':codes[Z[i]];
+ let f=fine(...pt),is=f>=0&&!town;if(is)a=true;
+ $('stats').innerHTML=(a?'':row('Климат V4',codes[Z[N+i]])+row('Покров',types[Z[6*N+i]])+row('Рост B / C, сут.',Z[3*N+i]+' / '+Z[8*N+i]))+
+ row('Осадки V4 → V5, мм',fmt(R[2*N+i])+' → '+fmt(R[i]))+row('С Внутреннего моря',fmt(R[N+i])+' мм')+row('Осадки A / C, мм',R[3*N+i]+' / '+R[4*N+i])+
+ ($s.disabled?'':row('Ветер, м/с',fmt(val(6,i)))+row('Воздух, °C',fmt(w(2,i)))+row('Осадки за сезон, мм',fmt(w(3,i))))+
+ (is?row('Вода, °C',fmt(h(f,0),2))+row('Течение, см/с',fmt(val(13,i,f),2))+row('Вклад течений, °C',fmt(h(f,3),3)):'');
+ if(town)$('stats').innerHTML+=row('Максимум рядом',town[6]+' сут.');
+ $('memo').textContent=is?'Данные перемешанного слоя для выбранного сезона. Тепло переносится только через смежные водные грани.':a?'Подробная модель температуры воды доступна для Моря Упавших Звёзд.':'A — фон с историческим рельефом. B — норма с устойчивыми чарами. C — сценарий погоды 1372 ЛД.';
+}
+function region(j){vi=j;[,lon,lat,span]=views[j];pt=j===1?[-53.55,30.42]:j===2?[-49.8,35.55]:[lon,lat];selected='';[...$('areas').children].forEach((b,i)=>b.className=i===j?'on':'');draw()}
+function choose(){if($('place').selectedIndex<0)return;let a=D.cities[+$('place').value];if(!a)return;pt=[lon,lat]=a.slice(2,4);span=15;selected=a[0];$('towns').checked=true;draw()}
+function fill(){selected='';let q=$('search').value.toLowerCase().trim();$('place').innerHTML='';D.cities.forEach((a,i)=>{if((a[0]+' '+a[1]).toLowerCase().includes(q))$('place').add(new Option(a[0]+' · '+(a[1]||a[4]),i))});$('place').selectedIndex=-1}
+async function unpack(s,T){return new T(await new Response(new Blob([Uint8Array.from(atob(s),j=>j.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer())}
+async function init(){
+ [Z,M,W,H,R,F]=await Promise.all([unpack(D.zone,Uint16Array),unpack(D.mask,Uint8Array),unpack(D.data,Int16Array),unpack(D.grid,Int32Array),unpack(D.annual,Uint16Array),unpack(D.fine,Int16Array)]);
+ names.forEach(n=>$v.add(new Option(n)));views.forEach(([n],i)=>{let b=document.createElement('button');b.textContent=n;b.onclick=()=>region(i);$('areas').append(b)});
+ D.cities.sort((a,b)=>a[0].localeCompare(b[0],'ru'));fill();$('search').oninput=fill;$('place').onchange=choose;$('search').onkeydown=e=>{if(e.key==='Enter'&&$('place').options.length){$('place').selectedIndex=0;choose()}};
+ for(let el of [$v,$s,$('towns'),$('labels')])el.onchange=draw;
+ $('home').onclick=()=>region(vi);$('zoom').onclick=()=>{[lon,lat]=pt;span=Math.max(5,span/2);draw()};$('less').onclick=()=>{[lon,lat]=pt;span=Math.min(360,span*2);draw()};
+ $v.onchange=()=>{if(seaLayer(field())&&vi!==2)region(2);else if([7,16].includes(field())&&vi!==5)region(5);else if(field()===8&&vi===2)region(3);else draw()};
+ map.onpointermove=map.onclick=e=>{let [l,t,s,h]=proj,a=map.getBoundingClientRect(),x=l+(e.clientX-a.left)/a.width*s,y=t-(e.clientY-a.top)/a.height*h;$('foot').textContent=info(x,y);if(e.type==='click'){pt=[x,y];selected='';draw()}};
+ loaded=true;tour(2,11)
+}
+init().catch(e=>$('foot').textContent=e.message)
+</script></html>

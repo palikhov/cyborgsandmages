@@ -172,6 +172,10 @@
 - `src/content/posts/eberron/dragonmarks-lycanthropes.mdx`
 - `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
 
+## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050502a>
+
+- `src/content/posts/eberron/ifaq-lhazaar.mdx`
+
 ## <http://archive.wizards.com/default.asp?x=dnd/ebds/20050530a>
 
 - `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
@@ -1212,6 +1216,10 @@
 
 - `src/content/posts/translations/dmdavid-everything-i-know-about-tracking-initiative.mdx`
 
+## <http://en.wikipedia.org/wiki/Catoblepas_%28Dungeons_%26_Dragons%29>
+
+- `src/content/posts/eberron/dragonmarks-62514-house-heraldry.mdx`
+
 ## <http://en.wikipedia.org/wiki/Confabulation>
 
 - `src/content/posts/translations/goblinpunch-false-hydra.mdx`
@@ -1869,6 +1877,10 @@
 
 - `src/content/posts/translations/diyanddragons-xp-for-exploration-maps-monster.mdx`
 
+## <http://mentalfloss.com/article/20908/why-are-st-bernards-always-depicted-barrels-around-their-necks>
+
+- `src/content/posts/eberron/dragonmarks-62514-house-heraldry.mdx`
+
 ## <http://mentalfloss.com/article/21918/5-minor-tv-characters-who-hijacked-show>
 
 - `src/content/posts/translations/dmdavid-make-players-care-npcs.mdx`
@@ -1892,6 +1904,10 @@
 ## <http://microlite20.net>
 
 - `src/content/posts/translations/jrients-old-schoolin-how-to-get-started.mdx`
+
+## <http://midsouthcon.org>
+
+- `src/content/posts/eberron/catching-up-and-the-eldeen.mdx`
 
 ## <http://mikepohjola.com/turku/index.html>
 
@@ -2441,6 +2457,10 @@
 
 - `src/content/posts/translations/dumpstat-running-a-game-in-darkness-gm-tips.mdx`
 
+## <http://tiny.cc/ChroniclesofEberron>
+
+- `src/content/posts/eberron/sz-prompts.mdx`
+
 ## <http://tiny.cc/EberronConfidential>
 
 - `src/content/posts/eberron/wounded-werewolves-and-changeling-hair.mdx`
@@ -2449,6 +2469,8 @@
 
 - `src/content/posts/eberron/arcane-photography.mdx`
 - `src/content/posts/eberron/elvish.mdx`
+- `src/content/posts/eberron/ifaq-aerenal2.mdx`
+- `src/content/posts/eberron/ifaq-borders.mdx`
 - `src/content/posts/eberron/ifaq-treaty.mdx`
 - `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
 
@@ -2800,6 +2822,15 @@
 ## <http://www.amazon.com/Shattered-Land-Dreaming-Dark-Book-ebook/dp/B0036S4EI2/ref=tmm_kin_swatch_0?_encoding=UTF8&sr=&qid=>
 
 - `src/content/posts/eberron/dragonmarks-drow-dwarves-and-more.mdx`
+
+## <http://www.amazon.com/Son-Khyber-Thorn-Breland-ebook/dp/B0034DGPJK/ref=tmm_kin_title_0>
+
+- `src/content/posts/eberron/dragonmarks-34-the-lords-of-dust.mdx`
+- `src/content/posts/eberron/eberron-flashback-the-lords-of-dust.mdx`
+
+## <http://www.amazon.com/The-Queen-Stone-Thorn-Breland/dp/0786950099>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
 
 ## <http://www.amazon.com/The-Shard-Axe-Dungeons-Unlimited/dp/0786958596>
 
@@ -3162,6 +3193,10 @@
 
 - `src/content/posts/translations/tribality-rogue-class-part-two.mdx`
 - `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
+
+## <http://www.atlas-games.com/sellsheets/gis.pdf>
+
+- `src/content/posts/eberron/catching-up-and-the-eldeen.mdx`
 
 ## <http://www.autarch.co/forums/general-discussion/hex-grid-overlay-google-earth>
 
@@ -3842,6 +3877,14 @@
 
 - `src/content/posts/translations/monster-encyclopedia-almiraj.mdx`
 
+## <http://www.dmsguild.com/product/147334/Dungeon-182-4e>
+
+- `src/content/posts/eberron/qbarra-campaign.mdx`
+
+## <http://www.dmsguild.com/product/148002/Dungeon-185-4e>
+
+- `src/content/posts/eberron/qbarra-campaign.mdx`
+
 ## <http://www.dmsguild.com/product/16893/DL7-Dragons-of-Light-1e>
 
 - `src/content/posts/translations/monster-encyclopedia-aarakocra.mdx`
@@ -4181,6 +4224,10 @@
 ## <http://www.gameinformer.com/games/the_elder_scrolls_v_skyrim/b/xbox360/archive/2011/01/17/the-technology-behind-elder-scrolls-v-skyrim.aspx>
 
 - `src/content/posts/translations/radiant-quests-and-restocking.mdx`
+
+## <http://www.geekgirlcon.com>
+
+- `src/content/posts/eberron/dragonmarks-jorascocare-and-the-mark-of-snails.mdx`
 
 ## <http://www.gelib.com/castles-of-italy.htm>
 
@@ -4753,6 +4800,10 @@
 
 - `src/content/posts/translations/tribality-rogue-class-part-three.mdx`
 
+## <http://www.renegadegamestudios.com/news/2017/3/16/w7v1nbk6zaqep88yuzundl4hd69t1z>
+
+- `src/content/posts/eberron/catching-up-and-the-eldeen.mdx`
+
 ## <http://www.roachkings.com/ROL-GenMed1.html>
 
 - `src/content/posts/translations/bruce-heard-how-big-is-that-gold-coin.mdx`
@@ -4990,6 +5041,10 @@
 
 - `src/content/posts/translations/dmdavid-player-obligation.mdx`
 
+## <http://www.wizards.com/DnD/Article.aspx?x=dnd/drback/20081001>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
+
 ## <http://www.wizards.com/DnD/Article.aspx?x=dnd/dun/201108eoe>
 
 - `src/content/posts/eberron/do-warforged-dream-of-iron-defenders.mdx`
@@ -5030,6 +5085,18 @@
 
 - `src/content/posts/translations/alexandrian-dissociated-mechanics.mdx`
 
+## <http://www.wizards.com/default.asp?x=dnd/ebds/20040816a>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
+
+## <http://www.wizards.com/default.asp?x=dnd/ebds/20041018a>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
+
+## <http://www.wizards.com/default.asp?x=dnd/ebds/20041025a>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
+
 ## <http://www.wizards.com/default.asp?x=dnd/ebds/20041101a>
 
 - `src/content/posts/eberron/dragonmarks-dwarves.mdx`
@@ -5037,6 +5104,10 @@
 ## <http://www.wizards.com/default.asp?x=dnd/ebds/20041108a>
 
 - `src/content/posts/eberron/dragonmarks-dwarves.mdx`
+
+## <http://www.wizards.com/default.asp?x=dnd/ebds/20050725a>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
 
 ## <http://www.wizards.com/default.asp?x=dnd/wn/20020227a>
 
@@ -5057,6 +5128,10 @@
 ## <http://www.wizards.com/dnd/Article.aspx?x=dnd/dragon/2013March>
 
 - `src/content/posts/translations/my-realms-starter-set-sandbox-1-icespire-peak.mdx`
+
+## <http://www.wizards.com/dnd/Article.aspx?x=dnd/dun/201109eoe>
+
+- `src/content/posts/eberron/dragonmarks-66-droaam-and-the-daughters-of-sora-kell.mdx`
 
 ## <http://www.wizards.com/dnd/Article.aspx?x=dnd/toon/G2>
 
@@ -7608,6 +7683,10 @@
 
 - `src/content/posts/translations/acoup-that-dothraki-horde-part-iv-screamers-and-howlers.mdx`
 
+## <https://en.wikipedia.org/wiki/Cod_Wars>
+
+- `src/content/posts/eberron/ifaq-whaling.mdx`
+
 ## <https://en.wikipedia.org/wiki/Colonies_in_antiquity>
 
 - `src/content/posts/translations/acoup-ancient-greek-and-phoenician-colonization.mdx`
@@ -8798,6 +8877,10 @@
 
 - `src/content/posts/translations/worlds-of-design-old-school-part-1-failure-and-story.mdx`
 
+## <https://jococruise.com>
+
+- `src/content/posts/eberron/catching-up-and-the-eldeen.mdx`
+
 ## <https://journals.sagepub.com/doi/10.1177/1741659019873757>
 
 - `src/content/posts/translations/prismaticwasteland-keep-borderlands-full-of-lies.mdx`
@@ -8806,15 +8889,19 @@
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
 
-## <https://keith-baker.com/aereni-learning>
+## <https://keith-baker.com/age-of-demons>
 
-- `src/content/posts/eberron/elves-and-pugs.mdx`
-- `src/content/posts/eberron/magical-education.mdx`
+- `src/content/posts/eberron/dm-lod-tricks.mdx`
 
 ## <https://keith-baker.com/announcing-project-raptor>
 
+- `src/content/posts/eberron/qa-daelkyr-and-the-prophecy.mdx`
 - `src/content/posts/eberron/sidebar-the-yuan-ti.mdx`
 - `src/content/posts/eberron/yuan-ti-2-how-would-i-use-them.mdx`
+
+## <https://keith-baker.com/bts-exploring>
+
+- `src/content/posts/eberron/ifaq-aerenal.mdx`
 
 ## <https://keith-baker.com/d6shadow-2>
 
@@ -8841,13 +8928,18 @@
 - `src/content/posts/eberron/dm-eberron-spelljammer.mdx`
 - `src/content/posts/eberron/dragonmarks-gem-dragons.mdx`
 
+## <https://keith-baker.com/dm-avassh>
+
+- `src/content/posts/eberron/dm-roots-reaches.mdx`
+- `src/content/posts/eberron/ifaq-reaches-2.mdx`
+
+## <https://keith-baker.com/dm-firstwar>
+
+- `src/content/posts/eberron/dragons-bad.mdx`
+
 ## <https://keith-baker.com/dm-flight>
 
 - `src/content/posts/eberron/skycoaches-of-sharn.mdx`
-
-## <https://keith-baker.com/dm-kethelrax>
-
-- `src/content/posts/eberron/kobold-character-hooks.mdx`
 
 ## <https://keith-baker.com/dm-lorghalen>
 
@@ -8856,6 +8948,14 @@
 ## <https://keith-baker.com/dm-mordain>
 
 - `src/content/posts/eberron/dragonmarks-ua-subclasses.mdx`
+
+## <https://keith-baker.com/dm-nobility>
+
+- `src/content/posts/eberron/ifaq-borders.mdx`
+
+## <https://keith-baker.com/dm-orien>
+
+- `src/content/posts/eberron/orien-passage.mdx`
 
 ## <https://keith-baker.com/dm-pyrial>
 
@@ -8869,22 +8969,14 @@
 
 - `src/content/posts/eberron/flashback-sphinxes-of-eberron.mdx`
 
-## <https://keith-baker.com/draconic-miscellany>
-
-- `src/content/posts/eberron/buried-treasures.mdx`
-
-## <https://keith-baker.com/dragonmark-418-the-mark-of-death>
-
-- `src/content/posts/eberron/dragonmark-the-blood-of-vol.mdx`
-
 ## <https://keith-baker.com/dragonmarks-44-good-and-evil>
 
 - `src/content/posts/eberron/dragonmark-the-blood-of-vol.mdx`
 - `src/content/posts/eberron/dragonmarks-lycanthropes.mdx`
 
-## <https://keith-baker.com/dragonmarks-51-the-dragonmarked-houses>
+## <https://keith-baker.com/dragonmarks-53-aberrant-dragonmarks>
 
-- `src/content/posts/eberron/sorcerers.mdx`
+- `src/content/posts/eberron/dragonmarks-the-dragonmarked-houses-pt-2.mdx`
 
 ## <https://keith-baker.com/dragonmarks-61816-faith-and-wisdom>
 
@@ -8892,11 +8984,16 @@
 - `src/content/posts/eberron/drama-and-the-divine.mdx`
 - `src/content/posts/eberron/sorcerers.mdx`
 
+## <https://keith-baker.com/dragonmarks-ask-questions-here>
+
+- `src/content/posts/eberron/dragonmarks-51-the-dragonmarked-houses.mdx`
+
 ## <https://keith-baker.com/dragonmarks-exotic-races-in-eberron>
 
 - `src/content/posts/eberron/dragonmarks-aasimar.mdx`
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 - `src/content/posts/eberron/dragonmarks-tieflings.mdx`
+- `src/content/posts/eberron/lizard-dreams.mdx`
 
 ## <https://keith-baker.com/dragonmarks-locks-and-wards>
 
@@ -8906,29 +9003,13 @@
 ## <https://keith-baker.com/dragonmarks-magewrights>
 
 - `src/content/posts/eberron/dragonmarks-the-fighter.mdx`
+- `src/content/posts/eberron/hope-foundation.mdx`
 - `src/content/posts/eberron/magical-education.mdx`
-
-## <https://keith-baker.com/dragonmarks-the-aurum>
-
-- `src/content/posts/eberron/aurum-concordians.mdx`
-
-## <https://keith-baker.com/dragonmarks-the-daelkyr-and-their-cults>
-
-- `src/content/posts/eberron/dragonmarks-the-gatekeepers.mdx`
 
 ## <https://keith-baker.com/dragonmarks-thelanis-and-the-fey>
 
 - `src/content/posts/eberron/dragonmarks-warlocks.mdx`
 - `src/content/posts/eberron/sorcerers.mdx`
-
-## <https://keith-baker.com/eberron-flashback-aereni-and-tairnadal>
-
-- `src/content/posts/eberron/ifaq-elven-miscellany.mdx`
-- `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
-
-## <https://keith-baker.com/erandis-vol-hot-or-not>
-
-- `src/content/posts/eberron/dragonmark-the-blood-of-vol.mdx`
 
 ## <https://keith-baker.com/ethereal-veil>
 
@@ -8940,8 +9021,13 @@
 - `src/content/posts/eberron/ifaq-treaty.mdx`
 - `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
 
+## <https://keith-baker.com/flashback-haunts>
+
+- `src/content/posts/eberron/dragonmark-deseir.mdx`
+
 ## <https://keith-baker.com/gencon-2019-plans>
 
+- `src/content/posts/eberron/qa-daelkyr-and-the-prophecy.mdx`
 - `src/content/posts/eberron/sidebar-the-yuan-ti.mdx`
 - `src/content/posts/eberron/yuan-ti-2-how-would-i-use-them.mdx`
 
@@ -8956,6 +9042,7 @@
 ## <https://keith-baker.com/ifaq-mummies>
 
 - `src/content/posts/eberron/crimson-covenant.mdx`
+- `src/content/posts/eberron/ifaq-kaius.mdx`
 - `src/content/posts/eberron/ifaq-malevanor-bov.mdx`
 
 ## <https://keith-baker.com/ifaq-nagpa-marya>
@@ -8963,13 +9050,17 @@
 - `src/content/posts/eberron/ifaq-sh2.mdx`
 - `src/content/posts/eberron/sovereign-saints.mdx`
 
+## <https://keith-baker.com/ifaq-nobleq>
+
+- `src/content/posts/eberron/ifaq-borders.mdx`
+
 ## <https://keith-baker.com/ifaq-rakshasas>
 
 - `src/content/posts/eberron/dm-couatls.mdx`
 
-## <https://keith-baker.com/ifaq-recorded-music>
+## <https://keith-baker.com/ifaq-smalltown-karrnath>
 
-- `src/content/posts/eberron/kobold-character-hooks.mdx`
+- `src/content/posts/eberron/talenta-mysteries.mdx`
 
 ## <https://keith-baker.com/ifaq-sphinxlantis>
 
@@ -8980,21 +9071,31 @@
 
 - `src/content/posts/eberron/history-in-thelanis.mdx`
 
+## <https://keith-baker.com/ifaqs-october>
+
+- `src/content/posts/eberron/ifaq-kqg.mdx`
+
 ## <https://keith-baker.com/illimat>
 
 - `src/content/posts/eberron/ifaq-tain-gala.mdx`
 
+## <https://keith-baker.com/imperial-dispatches-the-fens>
+
+- `src/content/posts/eberron/ifaq-reaches-2.mdx`
+
 ## <https://keith-baker.com/lightning-round-2-26-18-languages-elementals-and-pirates>
 
+- `src/content/posts/eberron/dm-roots-reaches.mdx`
 - `src/content/posts/eberron/elvish.mdx`
-
-## <https://keith-baker.com/lizard-dreams>
-
-- `src/content/posts/eberron/dm-couatls.mdx`
+- `src/content/posts/eberron/ifaq-whaling.mdx`
 
 ## <https://keith-baker.com/mseberron>
 
 - `src/content/posts/eberron/ifaq-lawbreakers.mdx`
+
+## <https://keith-baker.com/patron-content-the-mark-of-death>
+
+- `src/content/posts/eberron/dragonmark-deseir.mdx`
 
 ## <https://keith-baker.com/phoenix-dawn-command-2>
 
@@ -9009,18 +9110,38 @@
 
 - `src/content/posts/eberron/drinks-in-eberron.mdx`
 
-## <https://keith-baker.com/qnadragonmarks>
-
-- `src/content/posts/eberron/dragonmarked-houses-and-politics.mdx`
-
 ## <https://keith-baker.com/siberspace-begins>
 
 - `src/content/posts/eberron/new-cyrans.mdx`
 - `src/content/posts/eberron/thrane-game.mdx`
 
+## <https://keith-baker.com/tabletop-gloom-is-here>
+
+- `src/content/posts/eberron/dragonmarks-327-khyber-and-archivists.mdx`
+
+## <https://keith-baker.com/the-purge>
+
+- `src/content/posts/eberron/dm-roots-reaches.mdx`
+
+## <https://keith-baker.com/threshold>
+
+- `src/content/posts/eberron/dragons-bad.mdx`
+
+## <https://keith-baker.com/threshold-e2>
+
+- `src/content/posts/eberron/ifaq-qbarra.mdx`
+
 ## <https://keith-baker.com/upcoming-events>
 
 - `src/content/posts/eberron/drama-and-the-divine.mdx`
+
+## <https://keith-baker.com/vampires>
+
+- `src/content/posts/eberron/dragonmark-deseir.mdx`
+
+## <https://keith-baker.com/xoriat>
+
+- `src/content/posts/eberron/qa-daelkyr-and-the-prophecy.mdx`
 
 ## <https://kenzerco.com/product/kingdoms-of-kalamar-lost-tomb-of-krukmakali-pdf>
 
@@ -9212,8 +9333,13 @@
 ## <https://manifest.zone>
 
 - `src/content/posts/eberron/bagmon-and-conqueror.mdx`
+- `src/content/posts/eberron/manifest-zone-dragonmarks.mdx`
 - `src/content/posts/eberron/rural-eberron.mdx`
 - `src/content/posts/eberron/sidebar-the-yuan-ti.mdx`
+
+## <https://manifest.zone/03-dragonmarks-and-dragonmarked-houses>
+
+- `src/content/posts/eberron/manifest-zone-dragonmarks.mdx`
 
 ## <https://manifest.zone/08-changelings-and-shifters>
 
@@ -9221,11 +9347,16 @@
 
 ## <https://manifest.zone/elves>
 
+- `src/content/posts/eberron/aereni-learning.mdx`
 - `src/content/posts/eberron/sidebar-elves-of-eberron.mdx`
 
 ## <https://manifest.zone/fifteen-years-of-eberron>
 
 - `src/content/posts/eberron/transformers-of-eberron.mdx`
+
+## <https://manifest.zone/the-demon-wastes>
+
+- `src/content/posts/eberron/ifaq-borders.mdx`
 
 ## <https://marketplace.dndbeyond.com/adventures/curse-of-strahd>
 
@@ -11580,6 +11711,10 @@
 ## <https://the-disoriented-ranger.blogspot.com/2014/11/dynamic-balance-in-role-playing-games.html>
 
 - `src/content/posts/translations/revisiting-balance-in-game-design.mdx`
+
+## <https://theadventurezonegame.com>
+
+- `src/content/posts/eberron/dragons-bad.mdx`
 
 ## <https://thealexandrian.net/about>
 
@@ -16249,6 +16384,10 @@
 
 - `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 
+## <https://web.archive.org/web/20120502160144/http://community.wizards.com:80/go/thread/view/75882/29073139/Portraits_of_The_Powerful,_or,_Does_Erandis_Need_To_Be_Ugly>
+
+- `src/content/posts/eberron/erandis-vol-hot-or-not.mdx`
+
 ## <https://web.archive.org/web/20120707065112/wizards.com/DnD/Article.aspx?x=dnd/4ll/20120604>
 
 - `src/content/posts/translations/dmdavid-proficiency-and-bounded-accuracy-in-dd-next.mdx`
@@ -16256,6 +16395,10 @@
 ## <https://web.archive.org/web/20120804000836/https:/www.montecookgames.com/i-like-my-20-sider>
 
 - `src/content/posts/translations/dmdavid-d20-tests-make-experts-look-inept.mdx`
+
+## <https://web.archive.org/web/20130105124220/http://www.wizardworld.com:80/home-portland.html>
+
+- `src/content/posts/eberron/dragonmarks-220-demons-and-deathless.mdx`
 
 ## <https://web.archive.org/web/20130304154618/http://www.wizards.com/DnD/Article.aspx?x=dnd/4wand/20130212>
 
@@ -16292,6 +16435,10 @@
 ## <https://web.archive.org/web/20130531145126/http://www.wizards.com/DnD/Article.aspx?x=dnd/4wand/20121127>
 
 - `src/content/posts/translations/monster-encyclopedia-will-o-wisp.mdx`
+
+## <https://web.archive.org/web/20130601163319/http://wizards.com/DnD/Article.aspx?x=dnd/dun/201107eoe>
+
+- `src/content/posts/eberron/dragonmarks-the-daelkyr-and-their-cults.mdx`
 
 ## <https://web.archive.org/web/20130614185713/http://www.wizards.com/dnd/Article.aspx?x=dnd/4wand/20130528>
 
@@ -16332,6 +16479,14 @@
 ## <https://web.archive.org/web/20140327220223/http://wizards.com/dnd/Article.aspx?x=dnd/4wand/20130827>
 
 - `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
+
+## <https://web.archive.org/web/20140421064057/http://www.wizards.com:80/dnd/Article.aspx?x=dnd/dra/201208eoe>
+
+- `src/content/posts/eberron/dragonmarks-the-daelkyr-and-their-cults.mdx`
+
+## <https://web.archive.org/web/20140421064455/http://www.wizards.com:80/dnd/Article.aspx?x=dnd/dra/201204eoe>
+
+- `src/content/posts/eberron/dragonmark-418-the-mark-of-death.mdx`
 
 ## <https://web.archive.org/web/20140626115940/http://www.wizards.com:80/dnd/Article.aspx?x=dnd/4ll/20140317>
 
@@ -16388,6 +16543,18 @@
 ## <https://web.archive.org/web/20150926064945/http:/www.enworld.org/forum/showthread.php?168563-Dungeon-layout-map-flow-and-old-school-game-design>
 
 - `src/content/posts/translations/alexandrian-how-to-use-melan-diagram.mdx`
+
+## <https://web.archive.org/web/20151107015035/http://archive.wizards.com/DnD/Article.aspx?x=dnd/dufe/20101202>
+
+- `src/content/posts/eberron/dragonmarks-220-demons-and-deathless.mdx`
+
+## <https://web.archive.org/web/20151109143311/http://archive.wizards.com/DnD/Article.aspx?x=dnd/dra/201203eoe>
+
+- `src/content/posts/eberron/dragonmark-418-the-mark-of-death.mdx`
+
+## <https://web.archive.org/web/20151112112149/http://archive.wizards.com/DnD/Article.aspx?x=dnd/dra/201201eoe>
+
+- `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
 
 ## <https://web.archive.org/web/2016/http://archive.wizards.com/default.asp?x=products/dndacc/880360000>
 
@@ -16494,6 +16661,10 @@
 
 - `src/content/posts/forgotten-realms/portals-in-time.mdx`
 
+## <https://web.archive.org/web/20170424171231/http://www.mazearcana.com:80>
+
+- `src/content/posts/eberron/eberron-flashback-the-lords-of-dust.mdx`
+
 ## <https://web.archive.org/web/20170519041648/http://1d8.blogspot.com/2011/04/what-are-those-wandering-monsters-up-to.html>
 
 - `src/content/posts/translations/alexandrian-breathing-life-into-wandering-monster.mdx`
@@ -16510,9 +16681,26 @@
 
 - `src/content/posts/translations/hackslashmaster-make-dnd-5e-more-old-school.mdx`
 
+## <https://web.archive.org/web/20200830220153/http://archive.wizards.com/default.asp?x=dnd/ex/20051007a&page=3>
+
+- `src/content/posts/eberron/dragonmarks-327-khyber-and-archivists.mdx`
+
+## <https://web.archive.org/web/20201112014917/https://paizo.com/products/btpy7ufi>
+
+- `src/content/posts/eberron/dragonmarks-34-the-lords-of-dust.mdx`
+- `src/content/posts/eberron/eberron-flashback-the-lords-of-dust.mdx`
+
+## <https://web.archive.org/web/20210126110238/https://paizo.com/products/btpy7y9v?Dragon-Issue-332>
+
+- `src/content/posts/eberron/dragonmarks-the-daelkyr-and-their-cults.mdx`
+
 ## <https://web.archive.org/web/20210126140419/http://thrillbent.com/blog/3-point-plotting>
 
 - `src/content/posts/translations/alexandrian-three-point-plotting.mdx`
+
+## <https://web.archive.org/web/20210128064247/https://paizo.com/products/btpy7ufi?Dragon-Issue-337>
+
+- `src/content/posts/eberron/dragonmarks-220-demons-and-deathless.mdx`
 
 ## <https://web.archive.org/web/20210224202542/http://www.wizards.com/dnd/files/chainmail/BSAll.zip>
 
@@ -16521,6 +16709,60 @@
 ## <https://web.archive.org/web/20210811141433/http://archive.wizards.com/default.asp?x=dnd/ag/20010316d>
 
 - `src/content/posts/translations/monster-encyclopedia-otyugh.mdx`
+
+## <https://web.archive.org/web/20210920205535/http://archive.wizards.com/default.asp?x=dnd%2Febee%2F20050704a>
+
+- `src/content/posts/eberron/dragonmarks-61316-cults-and-fiends.mdx`
+
+## <https://web.archive.org/web/20210920210037/http://archive.wizards.com/default.asp?x=dnd%2Febee%2F20060130a>
+
+- `src/content/posts/eberron/dragonmarks-34-the-lords-of-dust.mdx`
+- `src/content/posts/eberron/eberron-flashback-the-lords-of-dust.mdx`
+
+## <https://web.archive.org/web/20210920211432/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20040823a>
+
+- `src/content/posts/eberron/dragonmarks-the-dragonmarked-houses-pt-2.mdx`
+
+## <https://web.archive.org/web/20210920211448/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20040906a>
+
+- `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
+
+## <https://web.archive.org/web/20210920211616/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20040920a>
+
+- `src/content/posts/eberron/dragonmarks-34-the-lords-of-dust.mdx`
+- `src/content/posts/eberron/eberron-flashback-the-lords-of-dust.mdx`
+
+## <https://web.archive.org/web/20210920211724/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20041004a>
+
+- `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
+
+## <https://web.archive.org/web/20210920211735/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20041011a>
+
+- `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
+
+## <https://web.archive.org/web/20210920212434/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20050124a>
+
+- `src/content/posts/eberron/ifaq-aerenal.mdx`
+- `src/content/posts/eberron/manifest-zone-dragonmarks.mdx`
+
+## <https://web.archive.org/web/20210920212646/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20050516a>
+
+- `src/content/posts/eberron/ifaq-wind-whisperers-and-talenta-outsiders.mdx`
+
+## <https://web.archive.org/web/20210920212654/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20050530a>
+
+- `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
+- `src/content/posts/eberron/ifaq-aerenal.mdx`
+
+## <https://web.archive.org/web/20210920212709/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20050613a>
+
+- `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
+- `src/content/posts/eberron/ifaq-aerenal.mdx`
+
+## <https://web.archive.org/web/20210920213010/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20070416a>
+
+- `src/content/posts/eberron/eberron-flashback-aberrant-dragonmarks.mdx`
+- `src/content/posts/eberron/sidebar-aberrant-dragonmarks.mdx`
 
 ## <https://welshpiper.com/69-villages>
 
@@ -16704,6 +16946,10 @@
 
 - `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
+## <https://www.amazon.com/City-Towers-Dreaming-Dark-Book-ebook/dp/B0036S4B4Y/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1475363109&sr=1-1&keywords=city+of+towers>
+
+- `src/content/posts/eberron/eberron-flashback-aberrant-dragonmarks.mdx`
+
 ## <https://www.amazon.com/Complete-Guide-Wererats-Dungeons-Dragons/dp/0971276781>
 
 - `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
@@ -16757,6 +17003,10 @@
 
 - `src/content/posts/translations/slyflourish-isle-of-the-abbey.mdx`
 - `src/content/posts/translations/slyflourish-running-icespire-peak.mdx`
+
+## <https://www.amazon.com/Son-Khyber-Breland-Keith-Baker-ebook/dp/B0034DGPJK/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=>
+
+- `src/content/posts/eberron/eberron-flashback-aberrant-dragonmarks.mdx`
 
 ## <https://www.amazon.com/Sparta-Ultimate-Warriors-Everything-Civilization-ebook/dp/B01F4JXA76>
 
@@ -17523,6 +17773,10 @@
 
 - `src/content/posts/translations/acoup-coinage-tyranny-fantasy-gold.mdx`
 
+## <https://www.d20srd.org/srd/monsters/unicorn.htm>
+
+- `src/content/posts/eberron/dragonmarks-62514-house-heraldry.mdx`
+
 ## <https://www.defencetalk.com/turkey-wants-the-agm-154ac-joint-standoff-weapons-3429>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
@@ -18041,6 +18295,7 @@
 
 ## <https://www.dmsguild.com/product/148002/Dungeon-185-4e>
 
+- `src/content/posts/eberron/ifaq-recorded-music.mdx`
 - `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 
 ## <https://www.dmsguild.com/product/148006/Dragon-382-4e>
@@ -20995,9 +21250,17 @@
 
 - `src/content/posts/translations/welcome-to-eberron.mdx`
 
+## <https://www.dmsguild.com/product/247882/Wayfinders-Guide-to-Eberron-5e?src=KBBlog>
+
+- `src/content/posts/eberron/dragonmarks-the-aurum.mdx`
+
 ## <https://www.dmsguild.com/product/248303/Moonshae-Isles-Regional-Guide>
 
 - `src/content/posts/translations/monster-encyclopedia-myconid.mdx`
+
+## <https://www.dmsguild.com/product/249714/Curtain-Call-A-Sharn-Adventure>
+
+- `src/content/posts/eberron/dragonmarks-the-aurum.mdx`
 
 ## <https://www.dmsguild.com/product/24984/Heart-of-Nightfang-Spire-3e>
 
@@ -21654,6 +21917,10 @@
 
 - `src/content/posts/translations/dmdavid-dd-2024-lost-speed-of-play.mdx`
 
+## <https://www.dmsguild.com/product/335554/Eberron-Confidential>
+
+- `src/content/posts/eberron/dragons-bad.mdx`
+
 ## <https://www.dmsguild.com/product/336048/CCCGSP0401-Devil-King-High-School-Year-One>
 
 - `src/content/posts/translations/monster-encyclopedia-tarrasque.mdx`
@@ -21952,6 +22219,7 @@
 
 ## <https://www.dmsguild.com/product/54307/Dragons-of-Eberron-35>
 
+- `src/content/posts/eberron/dragons-bad.mdx`
 - `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
 - `src/content/posts/translations/monster-encyclopedia-lamia.mdx`
 - `src/content/posts/translations/monster-encyclopedia-nightmare.mdx`
@@ -24013,6 +24281,14 @@
 
 - `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
 
+## <https://www.gencon.com/events/101027>
+
+- `src/content/posts/eberron/dragonmarks-61316-cults-and-fiends.mdx`
+
+## <https://www.gencon.com/events/89664>
+
+- `src/content/posts/eberron/dragonmarks-61316-cults-and-fiends.mdx`
+
 ## <https://www.giantitp.com/cgi-bin/GiantITP/ootscript>
 
 - `src/content/posts/translations/alexandrian-the-tomb-of-horrors.mdx`
@@ -24144,6 +24420,7 @@
 ## <https://www.illimat.com>
 
 - `src/content/posts/eberron/dragonmarks-people-of-the-five-nations.mdx`
+- `src/content/posts/eberron/eberron-flashback-aberrant-dragonmarks.mdx`
 
 ## <https://www.illustrationhistory.org/illustrations/nightmare-2>
 
@@ -24629,6 +24906,7 @@
 
 - `src/content/posts/eberron/adepts-and-divine-artifice.mdx`
 - `src/content/posts/eberron/ifaq-kalaraq-kalashtar.mdx`
+- `src/content/posts/eberron/ifaq-wind-whisperers-and-talenta-outsiders.mdx`
 - `src/content/posts/eberron/potions-of-longevity.mdx`
 
 ## <https://www.pmi.org/learning/library/project-managers-code-of-ethics-10343>
@@ -24894,6 +25172,10 @@
 ## <https://www.seankreynolds.com>
 
 - `src/content/posts/forgotten-realms/wyrms-of-the-north-jalanvaloss.mdx`
+
+## <https://www.sivisechoerstation.com>
+
+- `src/content/posts/eberron/ifaq-recorded-music.mdx`
 
 ## <https://www.skullsplitterdice.com/blogs/andrars-rumblings/ultimate-necromancers-guide>
 
