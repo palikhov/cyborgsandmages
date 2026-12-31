@@ -3216,6 +3216,10 @@
 - `src/content/posts/translations/tribality-rogue-class-part-two.mdx`
 - `src/content/posts/translations/tribality-tribal-knowledge-the-single-class-campaign.mdx`
 
+## <http://www.atlas-games.com/overtheedge>
+
+- `src/content/posts/eberron/dragonmarks-origins-authors-and-thrane.mdx`
+
 ## <http://www.atlas-games.com/product_tables/AG3207.php>
 
 - `src/content/posts/eberron/travel-montage.mdx`
@@ -4481,6 +4485,10 @@
 
 - `src/content/posts/translations/alexandrian-historical-tidbits.mdx`
 
+## <http://www.keycon.org/35>
+
+- `src/content/posts/eberron/qa-undead-sarlona.mdx`
+
 ## <http://www.kjd-imc.org/hall-of-fame/setting-design/how-to-make-a-fantasy-sandbox>
 
 - `src/content/posts/translations/coinsandscrolls-fast-mapping-part-2.mdx`
@@ -4600,6 +4608,10 @@
 ## <http://www.marianatrench.com/mariana_trench-oceanography.htm>
 
 - `src/content/posts/eberron/underwater-eberron.mdx`
+
+## <http://www.mazearcana.com>
+
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
 
 ## <http://www.midkemia.com/HomePage/Products.html>
 
@@ -5013,6 +5025,10 @@
 ## <http://www.thearma.org/essays/howacutworks.htm>
 
 - `src/content/posts/translations/arma-historical-sword-weights.mdx`
+
+## <http://www.thepiazza.org.uk/bb/viewforum.php?f=16&sid=c77ca334ab452040a49d933fb4de538a>
+
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
 
 ## <http://www.toyarchive.com/Dungeons&Dragons/PVCBendy/PVCBendy.html>
 
@@ -5918,6 +5934,10 @@
 ## <https://arsphantasia.wordpress.com/2014/02/20/hexcrawl-resources>
 
 - `src/content/posts/translations/welsh-piper-mapping-your-setting.mdx`
+
+## <https://arstechnica.com/tech-policy/2015/06/feds-take-first-action-against-a-failed-kickstarter-with-112k-judgment>
+
+- `src/content/posts/eberron/doom-gloom-and-eberron-qa.mdx`
 
 ## <https://asakosoh.wordpress.com/2021/06/06/the-owlbear-and-wizards-staff-obaws-2021-september-18th-leamington-spa>
 
@@ -8963,9 +8983,22 @@
 
 - `src/content/posts/eberron/ifaq-bugbears-deathless-drow-and-seeker-funerals.mdx`
 
+## <https://keith-baker.com/d6fury>
+
+- `src/content/posts/eberron/ifaq-lightning.mdx`
+
+## <https://keith-baker.com/d6keeper>
+
+- `src/content/posts/eberron/ifaq-lightning.mdx`
+
 ## <https://keith-baker.com/d6shadow-2>
 
 - `src/content/posts/eberron/dm-krozen-and-zerasha.mdx`
+- `src/content/posts/eberron/ifaq-lightning.mdx`
+
+## <https://keith-baker.com/dark-six-the-traveler>
+
+- `src/content/posts/eberron/ifaq-lightning.mdx`
 
 ## <https://keith-baker.com/death-and-resurrection>
 
@@ -8998,6 +9031,7 @@
 
 - `src/content/posts/eberron/dm-airships.mdx`
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
+- `src/content/posts/eberron/ifaq-swears.mdx`
 
 ## <https://keith-baker.com/dm-mordain>
 
@@ -9037,12 +9071,6 @@
 
 - `src/content/posts/eberron/dragonmarks-the-dragonmarked-houses-pt-2.mdx`
 
-## <https://keith-baker.com/dragonmarks-61816-faith-and-wisdom>
-
-- `src/content/posts/eberron/dragonmarks-71116-druids.mdx`
-- `src/content/posts/eberron/drama-and-the-divine.mdx`
-- `src/content/posts/eberron/sorcerers.mdx`
-
 ## <https://keith-baker.com/dragonmarks-ask-questions-here>
 
 - `src/content/posts/eberron/dragonmarks-51-the-dragonmarked-houses.mdx`
@@ -9053,11 +9081,28 @@
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 - `src/content/posts/eberron/dragonmarks-tieflings.mdx`
 - `src/content/posts/eberron/lizard-dreams.mdx`
+- `src/content/posts/eberron/qa-races.mdx`
 - `src/content/posts/eberron/the-morgrave-miscellany.mdx`
+
+## <https://keith-baker.com/dragonmarks-the-mourning-and-the-dread>
+
+- `src/content/posts/eberron/dragonmarks-june-lightning-round.mdx`
 
 ## <https://keith-baker.com/eberron-session-zero>
 
 - `src/content/posts/eberron/ifaq-old-borders.mdx`
+
+## <https://keith-baker.com/extra-life-hacking-the-artificer>
+
+- `src/content/posts/eberron/dragonmarks-origins-authors-and-thrane.mdx`
+
+## <https://keith-baker.com/extra-life-hacking-the-warforged>
+
+- `src/content/posts/eberron/dragonmarks-origins-authors-and-thrane.mdx`
+
+## <https://keith-baker.com/fens-and-marches>
+
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
 
 ## <https://keith-baker.com/flashback-haunts>
 
@@ -9080,6 +9125,7 @@
 ## <https://keith-baker.com/ifaq-exotic-races>
 
 - `src/content/posts/eberron/ifaq-owlen.mdx`
+- `src/content/posts/eberron/ifaq-swears.mdx`
 
 ## <https://keith-baker.com/ifaq-mummies>
 
@@ -9102,14 +9148,8 @@
 
 ## <https://keith-baker.com/imperial-dispatches-the-fens>
 
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
 - `src/content/posts/eberron/ifaq-reaches-2.mdx`
-
-## <https://keith-baker.com/lightning-round-2-26-18-languages-elementals-and-pirates>
-
-- `src/content/posts/eberron/dm-roots-reaches.mdx`
-- `src/content/posts/eberron/elvish.mdx`
-- `src/content/posts/eberron/ifaq-nationalism.mdx`
-- `src/content/posts/eberron/ifaq-whaling.mdx`
 
 ## <https://keith-baker.com/misthaven>
 
@@ -9122,6 +9162,10 @@
 ## <https://keith-baker.com/patron-content-the-mark-of-death>
 
 - `src/content/posts/eberron/dragonmark-deseir.mdx`
+
+## <https://keith-baker.com/phoenix-dawn-command>
+
+- `src/content/posts/eberron/dragonmarks-origins-authors-and-thrane.mdx`
 
 ## <https://keith-baker.com/phoenix-dawn-command-2>
 
@@ -9141,6 +9185,10 @@
 
 - `src/content/posts/eberron/dm-medicine.mdx`
 - `src/content/posts/eberron/dolurrh.mdx`
+
+## <https://keith-baker.com/the-doom-kickstarter-my-response>
+
+- `src/content/posts/eberron/doom-gloom-and-eberron-qa.mdx`
 
 ## <https://keith-baker.com/upcoming-events>
 
@@ -9346,6 +9394,7 @@
 - `src/content/posts/eberron/announcing-project-raptor.mdx`
 - `src/content/posts/eberron/bagmon-and-conqueror.mdx`
 - `src/content/posts/eberron/behind-the-scenes-of-exploring-eberron.mdx`
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
 - `src/content/posts/eberron/manifest-zone-dragonmarks.mdx`
 - `src/content/posts/eberron/manifest-zone-the-last-war.mdx`
 - `src/content/posts/eberron/rural-eberron.mdx`
@@ -15515,6 +15564,10 @@
 
 - `src/content/posts/translations/e5e-weapon-mastery-system-conversion.mdx`
 
+## <https://thegauntlet2018.causevox.com/team/twogetherstudios>
+
+- `src/content/posts/eberron/qa-undead-sarlona.mdx`
+
 ## <https://thehitformula.com/2013/04/30/songwriting-tips-try-david-bowies-cut-up-method-of-writing-lyrics>
 
 - `src/content/posts/translations/dmdavid-role-of-die-roll-love-letter.mdx`
@@ -16798,6 +16851,7 @@
 ## <https://web.archive.org/web/20210920211448/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20040906a>
 
 - `src/content/posts/eberron/eberron-flashback-aereni-and-tairnadal.mdx`
+- `src/content/posts/eberron/qa-races.mdx`
 
 ## <https://web.archive.org/web/20210920211616/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20040920a>
 
@@ -16824,6 +16878,10 @@
 
 - `src/content/posts/eberron/ifaq-aerenal.mdx`
 - `src/content/posts/eberron/manifest-zone-dragonmarks.mdx`
+
+## <https://web.archive.org/web/20210920212541/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20050321a>
+
+- `src/content/posts/eberron/ifaq-lightning.mdx`
 
 ## <https://web.archive.org/web/20210920212646/http://archive.wizards.com/default.asp?x=dnd%2Febds%2F20050516a>
 
@@ -17038,6 +17096,10 @@
 
 - `src/content/posts/translations/alexandrian-blades-in-the-dark-progress-clocks.mdx`
 
+## <https://www.amazon.com/City-Towers-Dreaming-Dark-Book-ebook/dp/B0036S4B4Y>
+
+- `src/content/posts/eberron/dragonmarks-june-lightning-round.mdx`
+
 ## <https://www.amazon.com/City-Towers-Dreaming-Dark-Book-ebook/dp/B0036S4B4Y/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1475363109&sr=1-1&keywords=city+of+towers>
 
 - `src/content/posts/eberron/eberron-flashback-aberrant-dragonmarks.mdx`
@@ -17045,6 +17107,10 @@
 ## <https://www.amazon.com/Complete-Guide-Wererats-Dungeons-Dragons/dp/0971276781>
 
 - `src/content/posts/eberron/manifest-zone-changelings-shifters-and-lycanthropes.mdx`
+
+## <https://www.amazon.com/Doom-That-Came-Atlantic-City/dp/B00J7XVA46/ref=sr_1_1?s=toys-and-games&ie=UTF8&qid=1434131883&sr=1-1&keywords=doom+that+came+to+atlantic+city>
+
+- `src/content/posts/eberron/doom-gloom-and-eberron-qa.mdx`
 
 ## <https://www.amazon.com/Dungeon-Masters-Guide-Core-Rulebook/dp/0786965622/ref=as_sl_pc_ss_til?tag=slyflourish-20&linkCode=w01&linkId=5UQGH4F76XZIJEU2&creativeASIN=0786965622>
 
@@ -17062,6 +17128,10 @@
 ## <https://www.amazon.com/Escalation-Metaphors-Scenarios-Herman-Kahn/dp/1412811627>
 
 - `src/content/posts/translations/acoup-why-dont-we-use-chemical-weapons-anymore.mdx`
+
+## <https://www.amazon.com/Fairytale-Gloom-Keith-Baker/dp/1589781589>
+
+- `src/content/posts/eberron/doom-gloom-and-eberron-qa.mdx`
 
 ## <https://www.amazon.com/Gates-Night-Dreaming-Dark-Book-ebook/dp/B0036S4EHI>
 
@@ -17128,6 +17198,10 @@
 ## <https://www.amazon.com/Time-Travelers-Wife-Audrey-Niffenegger/dp/015602943X>
 
 - `src/content/posts/translations/five-kinds-of-plot.mdx`
+
+## <https://www.amazon.com/Worlds-Dungeons-Dragons-v/dp/1934692158>
+
+- `src/content/posts/eberron/dragonmarks-june-lightning-round.mdx`
 
 ## <https://www.amazon.com/Xanathars-Guide-Everything-Wizards-Team/dp/0786966114/ref=sr_1_1?dchild=1&keywords=xanathar&qid=1595552290&sr=8-1>
 
@@ -21616,7 +21690,12 @@
 
 ## <https://www.dmsguild.com/product/270012/Morgrave-Miscellany>
 
+- `src/content/posts/eberron/dragonmarks-spring-lightning-round.mdx`
 - `src/content/posts/eberron/the-morgrave-miscellany.mdx`
+
+## <https://www.dmsguild.com/product/270907/AE0103-Rime-or-Reason-by-David-Morris--Anthony-Turco>
+
+- `src/content/posts/eberron/dragonmarks-spring-lightning-round.mdx`
 
 ## <https://www.dmsguild.com/product/270907/AE0103-Rime-or-Reason-by-David-Morris--Anthony-Turco?affiliate_id=243983>
 
@@ -24643,10 +24722,12 @@
 ## <https://www.gencon.com/events/101027>
 
 - `src/content/posts/eberron/dragonmarks-61316-cults-and-fiends.mdx`
+- `src/content/posts/eberron/dragonmarks-faith-and-wisdom.mdx`
 
 ## <https://www.gencon.com/events/89664>
 
 - `src/content/posts/eberron/dragonmarks-61316-cults-and-fiends.mdx`
+- `src/content/posts/eberron/dragonmarks-faith-and-wisdom.mdx`
 
 ## <https://www.giantitp.com/cgi-bin/GiantITP/ootscript>
 
@@ -24861,6 +24942,14 @@
 ## <https://www.kickstarter.com/projects/slyflourish/fantastic-adventures-ruins-of-the-grendleroot-for-5e?ref=40j763>
 
 - `src/content/posts/translations/slyflourish-tammerauts-fate.mdx`
+
+## <https://www.kickstarter.com/projects/therpgacademy/acadecon-2016-leveling-up>
+
+- `src/content/posts/eberron/dragonmarks-planes-druids-and-fiends.mdx`
+
+## <https://www.kickstarter.com/projects/twogetherstudios/phoenix-dawn-command>
+
+- `src/content/posts/eberron/doom-gloom-and-eberron-qa.mdx`
 
 ## <https://www.lastgaspgrimoire.com/do-not-take-me-for-some-turner-of-cheap-tricks>
 
@@ -25254,6 +25343,7 @@
 ## <https://www.phoenixdawncommand.com>
 
 - `src/content/posts/eberron/dragonmarks-people-of-the-five-nations.mdx`
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
 
 ## <https://www.pinterest.com/pin/617345061395358344>
 
@@ -25825,6 +25915,10 @@
 
 - `src/content/posts/translations/alexandrian-ptolus-contract-handouts.mdx`
 
+## <https://www.twitch.tv/ozmills>
+
+- `src/content/posts/eberron/eberron-turns-thirteen.mdx`
+
 ## <https://www.twitch.tv/twogetherstudios>
 
 - `src/content/posts/eberron/current-projects.mdx`
@@ -25841,6 +25935,7 @@
 
 - `src/content/posts/eberron/behind-the-scenes-of-exploring-eberron.mdx`
 - `src/content/posts/eberron/current-projects.mdx`
+- `src/content/posts/eberron/dragonmarks-origins-authors-and-thrane.mdx`
 - `src/content/posts/eberron/frontiers-of-eberron-status-report.mdx`
 
 ## <https://www.twogetherstudios.com/pages/newsletter>
