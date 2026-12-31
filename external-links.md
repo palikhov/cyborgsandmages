@@ -2473,6 +2473,7 @@
 - `src/content/posts/eberron/ifaq-borders.mdx`
 - `src/content/posts/eberron/ifaq-treaty.mdx`
 - `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
+- `src/content/posts/eberron/sidebar-making-history.mdx`
 
 ## <http://tiny.cc/MSEberron>
 
@@ -8889,10 +8890,6 @@
 
 - `src/content/posts/translations/xp-for-gp-and-retro-gaming-alternatives.mdx`
 
-## <https://keith-baker.com/age-of-demons>
-
-- `src/content/posts/eberron/dm-lod-tricks.mdx`
-
 ## <https://keith-baker.com/announcing-project-raptor>
 
 - `src/content/posts/eberron/qa-daelkyr-and-the-prophecy.mdx`
@@ -9020,6 +9017,7 @@
 - `src/content/posts/eberron/elvish.mdx`
 - `src/content/posts/eberron/ifaq-treaty.mdx`
 - `src/content/posts/eberron/order-of-the-emerald-claw.mdx`
+- `src/content/posts/eberron/sidebar-making-history.mdx`
 
 ## <https://keith-baker.com/flashback-haunts>
 
@@ -9053,10 +9051,6 @@
 ## <https://keith-baker.com/ifaq-nobleq>
 
 - `src/content/posts/eberron/ifaq-borders.mdx`
-
-## <https://keith-baker.com/ifaq-rakshasas>
-
-- `src/content/posts/eberron/dm-couatls.mdx`
 
 ## <https://keith-baker.com/ifaq-smalltown-karrnath>
 
@@ -9118,10 +9112,6 @@
 ## <https://keith-baker.com/tabletop-gloom-is-here>
 
 - `src/content/posts/eberron/dragonmarks-327-khyber-and-archivists.mdx`
-
-## <https://keith-baker.com/the-purge>
-
-- `src/content/posts/eberron/dm-roots-reaches.mdx`
 
 ## <https://keith-baker.com/threshold>
 
