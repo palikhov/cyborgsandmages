@@ -8827,6 +8827,10 @@
 
 - `src/content/posts/translations/goblinpunch-puzzle-dos-and-donts-some-examples.mdx`
 
+## <https://goldenlassogames.com/tools>
+
+- `src/content/posts/eberron/eberron-session-zero.mdx`
+
 ## <https://grbs.library.duke.edu/article/view/16636/7487>
 
 - `src/content/posts/translations/total-generalship-part-i-reports.mdx`
@@ -9124,10 +9128,6 @@
 - `src/content/posts/eberron/dragonmarks-svirfneblin.mdx`
 - `src/content/posts/eberron/ifaq-swears.mdx`
 
-## <https://keith-baker.com/dm-mordain>
-
-- `src/content/posts/eberron/dragonmarks-ua-subclasses.mdx`
-
 ## <https://keith-baker.com/dm-nobility>
 
 - `src/content/posts/eberron/ifaq-borders.mdx`
@@ -9174,10 +9174,6 @@
 ## <https://keith-baker.com/dragonmarks-the-mourning-and-the-dread>
 
 - `src/content/posts/eberron/dragonmarks-june-lightning-round.mdx`
-
-## <https://keith-baker.com/eberron-session-zero>
-
-- `src/content/posts/eberron/ifaq-old-borders.mdx`
 
 ## <https://keith-baker.com/extra-life-epilogue>
 
@@ -17150,6 +17146,26 @@
 
 - `src/content/posts/eberron/dragonmark-what-makes-a-monster.mdx`
 
+## <https://web.archive.org/web/20220522131224/https://keith-baker.com/dm-grim>
+
+- `src/content/posts/eberron/dragonmarks-grim-lords-of-farlnen.mdx`
+
+## <https://web.archive.org/web/20220816132701/https://keith-baker.com/eberron-session-zero>
+
+- `src/content/posts/eberron/eberron-session-zero.mdx`
+
+## <https://web.archive.org/web/20220925182410/https://keith-baker.com/dm-mordain>
+
+- `src/content/posts/eberron/dragonmarks-mordain-the-fleshweaver.mdx`
+
+## <https://web.archive.org/web/20220927091324/https://keith-baker.com/dm-hla>
+
+- `src/content/posts/eberron/dragonmarks-high-level-adventures.mdx`
+
+## <https://web.archive.org/web/20221027071443/https://keith-baker.com/ghost-stories>
+
+- `src/content/posts/eberron/dragonmarks-high-level-adventures.mdx`
+
 ## <https://welshpiper.com/69-villages>
 
 - `src/content/posts/translations/mighty-fortresses.mdx`
@@ -22397,6 +22413,10 @@
 
 - `src/content/posts/eberron/eberron-dmsg.mdx`
 
+## <https://www.dmsguild.com/product/297249/Eberronicon-A-Pocket-Guide-to-the-World?term=eberroni>
+
+- `src/content/posts/eberron/eberron-session-zero.mdx`
+
 ## <https://www.dmsguild.com/product/298336/CCCMWGF01-The-Constellation-Part-Four-of-the-Dead-Men-Series>
 
 - `src/content/posts/translations/monster-encyclopedia-kraken.mdx`
@@ -25349,6 +25369,10 @@
 
 - `src/content/posts/translations/alexandrian-laboratory-of-the-beast.mdx`
 
+## <https://www.montecookgames.com/consent-in-gaming>
+
+- `src/content/posts/eberron/eberron-session-zero.mdx`
+
 ## <https://www.montecookgames.com/store/product/invisible-sun-preorder>
 
 - `src/content/posts/translations/alexandrian-ptolus-running-campaign-bluebooking.mdx`
@@ -25800,6 +25824,10 @@
 ## <https://www.reddit.com/r/Eberron/comments/c8e83z/hrazhak_league_anyone>
 
 - `src/content/posts/eberron/ifaq-hrazhak.mdx`
+
+## <https://www.reddit.com/r/Eberron/comments/lq2sxv/beginners_guide_to_eberron>
+
+- `src/content/posts/eberron/eberron-session-zero.mdx`
 
 ## <https://www.reddit.com/r/asoiaf/comments/3pt6su/no_spoilers_ever_wonder_how_far_apart_stuff_is>
 
