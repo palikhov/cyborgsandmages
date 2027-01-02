@@ -2523,6 +2523,7 @@
 
 ## <http://tiny.cc/exploringeberron>
 
+- `src/content/posts/eberron/denizens-of-shavarath.mdx`
 - `src/content/posts/eberron/dm-arcane-arts.mdx`
 - `src/content/posts/eberron/dm-arcane-history.mdx`
 
@@ -6363,6 +6364,10 @@
 
 - `src/content/posts/translations/dragon-cults.mdx`
 
+## <https://bsky.app/profile/captrosko.bsky.social>
+
+- `src/content/posts/eberron/house-sivis.mdx`
+
 ## <https://bsky.app/profile/mearls.bsky.social/post/3lceejw4njt2o>
 
 - `src/content/posts/translations/dmdavid-fifth-editions-secret-error.mdx`
@@ -8977,6 +8982,10 @@
 - `src/content/posts/translations/monster-encyclopedia-flumph.mdx`
 - `src/content/posts/translations/monster-encyclopedia-froghemoth.mdx`
 
+## <https://ilgingell.carrd.co>
+
+- `src/content/posts/eberron/patreon-hektula.mdx`
+
 ## <https://imaginaria.ru/p/ot-legkoy-zachistki-podzemeliy-k-tyazhelym-relsam.html>
 
 - `src/content/posts/translations/the-dragons-flagon-rules-lite-dungeon-crawl.mdx`
@@ -9073,6 +9082,10 @@
 ## <https://keith-baker.com/back-from-charid20>
 
 - `src/content/posts/eberron/dragonmarks-warforged-and-more.mdx`
+
+## <https://keith-baker.com/d6-devourer>
+
+- `src/content/posts/eberron/ic-wildheart.mdx`
 
 ## <https://keith-baker.com/d6-mockery>
 
@@ -9210,10 +9223,18 @@
 
 - `src/content/posts/eberron/ethereal-veil.mdx`
 
+## <https://keith-baker.com/hr-forensics>
+
+- `src/content/posts/eberron/house-medani.mdx`
+
 ## <https://keith-baker.com/ifaq-exotic-races>
 
 - `src/content/posts/eberron/ifaq-owlen.mdx`
 - `src/content/posts/eberron/ifaq-swears.mdx`
+
+## <https://keith-baker.com/ifaq-manticores>
+
+- `src/content/posts/eberron/kundarak.mdx`
 
 ## <https://keith-baker.com/ifaq-mummies>
 
@@ -9246,14 +9267,6 @@
 ## <https://keith-baker.com/misthaven>
 
 - `src/content/posts/eberron/frontiers-breggan-blackcrown.mdx`
-
-## <https://keith-baker.com/patreon-hektula>
-
-- `src/content/posts/eberron/ifaq-hektula-hidden-masterminds-and-character-age.mdx`
-
-## <https://keith-baker.com/patron-content-the-mark-of-death>
-
-- `src/content/posts/eberron/dragonmark-deseir.mdx`
 
 ## <https://keith-baker.com/phoenix-dawn-command>
 
@@ -10649,6 +10662,10 @@
 ## <https://rdonoghue.blogspot.com/2011/05/opinions-of-locke-lamora.html>
 
 - `src/content/posts/translations/five-kinds-of-plot.mdx`
+
+## <https://rebeccagray.carrd.co>
+
+- `src/content/posts/eberron/house-ghallanda.mdx`
 
 ## <https://recedingrules.blogspot.com/2013/08/procedural-lockpicking-revisited.html>
 
@@ -18382,6 +18399,10 @@
 
 - `src/content/posts/eberron/eberron-dmsg.mdx`
 
+## <https://www.dmsguild.com/en/browse?author=%22Albert%20Holaso%22>
+
+- `src/content/posts/eberron/house-ghallanda.mdx`
+
 ## <https://www.dmsguild.com/en/product/123270/ghosts-of-dragonspear-castle-d-d-next>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
@@ -18433,6 +18454,10 @@
 ## <https://www.dmsguild.com/en/product/17431/wgr4-the-marklands-2e>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
+
+## <https://www.dmsguild.com/en/product/262786/languages-of-eberron>
+
+- `src/content/posts/eberron/house-sivis.mdx`
 
 ## <https://www.dmsguild.com/en/product/277526/ccc-pretz-pla02-a-mine-of-their-own>
 
@@ -22799,6 +22824,10 @@
 
 - `src/content/posts/eberron/chronicles-of-eberron-sentira-lenses-expanded-ancestries-and-more.mdx`
 - `src/content/posts/eberron/eberron-dmsg.mdx`
+
+## <https://www.dmsguild.com/product/415474/Chronicles-of-Eberron?src=hottest_in_dmg&filters=45469>
+
+- `src/content/posts/eberron/patreon-hektula.mdx`
 
 ## <https://www.dmsguild.com/product/427660/Eberron-Keys-from-the-Golden-Vault?affiliate_id=243983>
 
