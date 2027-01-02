@@ -1,7 +1,7 @@
-import { legacyTags } from "./indexing.ts";
+import { archiveRedirects } from "./indexing.ts";
 import { tagPath } from "./tagPath.ts";
 
-const tagAliases = new Map(Object.entries(legacyTags));
+const tagAliases = new Map(Object.entries(archiveRedirects));
 // Some old URLs contain a literal HTML entity in the tag name.
 tagAliases.set("D&amp;D 5e 2024", "D&D 2024");
 tagAliases.set("D&amp;D Adventurers League", "D&D Adventurers League");

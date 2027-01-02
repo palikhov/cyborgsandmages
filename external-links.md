@@ -6464,6 +6464,10 @@
 
 - `src/content/posts/translations/worlds-without-number-and-dnd-5e.mdx`
 
+## <https://cara.app/captrosko>
+
+- `src/content/posts/eberron/dm-orien.mdx`
+
 ## <https://cavalrygames.com/ten-candles>
 
 - `src/content/posts/translations/alexandrian-rpg-essential-reading-list.mdx`
@@ -9144,10 +9148,6 @@
 ## <https://keith-baker.com/dm-nobility>
 
 - `src/content/posts/eberron/ifaq-borders.mdx`
-
-## <https://keith-baker.com/dm-orien>
-
-- `src/content/posts/eberron/orien-passage.mdx`
 
 ## <https://keith-baker.com/dm-overlords-2022>
 
@@ -18471,6 +18471,10 @@
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
 
+## <https://www.dmsguild.com/en/product/496317/textiles-of-eberron-issue-1-five-nations>
+
+- `src/content/posts/eberron/high-moon.mdx`
+
 ## <https://www.dmsguild.com/en/product/561865/official-advanced-dungeons-dragons-coloring-album>
 
 - `src/content/posts/translations/monster-encyclopedia-xorn.mdx`
@@ -25613,6 +25617,10 @@
 - `src/content/posts/translations/deep-dive-the-named-spells-ii.mdx`
 - `src/content/posts/translations/deep-dive-the-red-dragon-pt-2.mdx`
 
+## <https://www.patreon.com/keithbaker/posts/deep-dive-video-166983714>
+
+- `src/content/posts/eberron/thrane-nobles-prayers.mdx`
+
 ## <https://www.patreon.com/posts/27971295>
 
 - `src/content/posts/translations/brandes-leveling-up-your-background-part-three.mdx`
@@ -25640,6 +25648,10 @@
 ## <https://www.patreon.com/posts/threshold-1-1-46791729>
 
 - `src/content/posts/eberron/dmpcac.mdx`
+
+## <https://www.patreon.com/posts/threshold-video-64823257>
+
+- `src/content/posts/eberron/high-moon.mdx`
 
 ## <https://www.patreon.com/posts/vladaam-affair-144436762>
 

@@ -113,14 +113,15 @@ export async function pipeline(args, spawn = launch) {
   async function execute() {
     mkdirSync(logs, { recursive: true });
     if (selecting) {
-      const [selection, related] = await readers(
-        run('select', [...cli, '--silent', 'translation:terms', 'select', snapshot]),
+      const [packet, related] = await readers(
+        run('select', [...cli, '--silent', 'translation:terms', 'select', snapshot, '--compact', '--topic', 'forgotten-realms', '--source-id', id]),
         run('related', [process.execPath, task + '/batch.mjs', 'terms', id, snapshot])
       );
+      const selection = json(safePath('.', packet.folder + '/full.json'));
       assert.ok(related.id === id && selection.canonicalUrl === source.canonicalUrl && Array.isArray(selection.terms));
-      save(join(cache, 'select.txt'), selection);
+      writeFileSync(join(cache, 'select.txt'), JSON.stringify(selection));
       save(join(cache, 'related.json'), related);
-      return { id, cache, logs, selected: selection.terms.length, related: related.current.length };
+      return { id, cache, logs, packet, selected: selection.terms.length, related: related.current.length };
     }
     const report = out + '/report.md';
     const parsed = parseArticle(read(article));

@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { basename, dirname, join, resolve } from 'node:path';
 import { repositoryRoot } from '../.agents/skills/translate-publish-article/scripts/publication-lib.mjs';
 import { saveSource } from '../.agents/skills/translate-publish-article/scripts/source-cache.mjs';
-import { publishTranslation } from './publish-translation.mjs';
+import { preflight, publishTranslation } from './publish-translation.mjs';
 
 const article = 'src/content/posts/translations/skill-check.mdx';
 const canonicalUrl = 'https://example.com/skill-check';
@@ -40,6 +40,20 @@ function fixture(t, difficulty = 'КС') {
   const registryContents = () => registries.map(name => readFileSync(join(root, name), 'utf8'));
   return { root, manifest, registryContents };
 }
+
+test('preflight only validates and previews, retaining both full reports', async t => {
+  const { root, manifest, registryContents } = fixture(t);
+  const before = registryContents();
+  const result = await preflight(root, manifest);
+  assert.ok(result.ok && result.sourceChecked);
+  assert.deepEqual(result.modes, ['validate', 'preview']);
+  for (const mode of result.modes) {
+    const report = JSON.parse(readFileSync(join(root, result.folder, mode + '.json')));
+    assert.equal(report.mode, mode);
+    assert.ok(report.terminology.coverage.occurrences);
+  }
+  assert.deepEqual(registryContents(), before);
+});
 
 test('each publication stage exposes glossary and earlier translation conflicts for review', async t => {
   const { root, manifest } = fixture(t);

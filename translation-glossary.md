@@ -2,6 +2,8 @@
 
 Сформировано из [translation-glossary.jsonl](translation-glossary.jsonl). Правьте исходный JSONL по [правилам словаря](translation-rules/terminology.md). Для обновления выполните **pnpm translation:glossary export**.
 
+Тематический указатель доступен через **pnpm translation:glossary topics**. Происхождение записи и область её применения могут различаться.
+
 | Оригинал | Перевод | Контекст | Примечания |
 | --- | --- | --- | --- |
 | grognard | гроньяр | Любитель ролевых игр старой школы | Множественное число: гроньяры |

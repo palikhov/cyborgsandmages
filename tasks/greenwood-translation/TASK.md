@@ -53,7 +53,7 @@ $source = Get-Content -Raw -Encoding utf8 -LiteralPath $item.source | ConvertFro
 $work = node $batch prepare $id | ConvertFrom-Json
 if ($LASTEXITCODE -ne 0) { throw 'Проверь источник этой статьи' }
 $snapshot = $work.snapshot
-pnpm.cmd translation:terms select $snapshot
+pnpm.cmd translation:terms select $snapshot --compact
 node $batch terms $id
 ```
 

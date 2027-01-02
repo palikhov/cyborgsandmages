@@ -32,13 +32,14 @@ test('Изолированная подготовка и приёмка публ
   put('public/images/test.jpg', 'image');
   put('translation-glossary.jsonl', 'test');
   for (const name of ['translated-articles', 'external-links', 'translation-glossary', 'tag-system']) put(name + '.md', name);
+  put('cache/packet/full.json', { terms: [], canonicalUrl: url });
   const calls = [];
   let warnings = [], fail;
   function mock(tool, args) {
     const step = args.includes('--silent') ? args[args.indexOf('--silent') + 2] : 'related';
     calls.push(step);
     const result = {
-      related: { id, current: [] }, select: { terms: [], canonicalUrl: url }, one: { article, diagnostics: [] },
+      related: { id, current: [] }, select: { folder: 'cache/packet' }, one: { article, diagnostics: [] },
     }[step] ?? { ok: true, mode: step, updatedBacklinks: [], changedFiles: step === 'check' ? [] : ['translated-articles.md'],
       warnings, terminology: { sourceChecked: true, diagnostics: [] } };
     return { stdout: JSON.stringify(result), status: step === fail ? 1 : 0 };
@@ -60,7 +61,7 @@ test('Изолированная подготовка и приёмка публ
   release();
   await assert.rejects(failure, /selection failed/);
   assert.ok(!existsSync(lease));
-  await run('select', id, snapshot);
+  assert.equal((await run('select', id, snapshot)).packet.folder, 'cache/packet');
   assert.ok(existsSync('cache/pipeline/select.txt'));
   assert.ok(!existsSync(d + 'results/' + id + '/pipeline'));
   await run('select', id);

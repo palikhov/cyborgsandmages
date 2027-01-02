@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import { getPostCatalog } from "~utils/publicPosts";
 import { tagPath } from "~utils/tagPath";
+import { tagSections } from "~utils/tagSections.mjs";
 
 const tagRegistry = readFileSync("tag-system.md", "utf8");
 
@@ -19,11 +20,9 @@ const registeredAuthorNames = new Set(
 );
 const authorNames = new Set(allPosts.map((post) => post.data.author));
 const alphabetical = (a: string, b: string) => a.localeCompare(b, "ru");
-const groups = sections.map(([, heading, contents]) => ({
-	heading,
-	tags: [...contents.matchAll(/^\d+\. `([^`]+)`/gm)]
-		.map(([, tag]) => tag)
-		.filter((tag) => heading.startsWith("Забытые Королевства: ") || counts.has(tag))
+const groups = tagSections(tagRegistry).map(({ heading, setting, category, tags }) => ({
+	heading, scope: category ? setting : undefined,
+	tags: tags.filter((tag) => category || counts.has(tag))
 		.sort(alphabetical)
 })).filter(({ tags }) => tags.length > 0);
 const groupedTags = new Set(groups.flatMap(({ tags }) => tags));
@@ -31,11 +30,24 @@ const remainingTags = [...counts.keys()].filter((tag) => !groupedTags.has(tag)).
 const isAuthor = (tag: string) =>
 	registeredAuthors.has(tag) || registeredAuthorNames.has(tag) || authorNames.has(tag);
 groups.push(
-	{ heading: "Другие смысловые теги", tags: remainingTags.filter((tag) => !isAuthor(tag)) },
-	{ heading: "Авторские теги", tags: remainingTags.filter(isAuthor) }
+	{ heading: "Другие смысловые теги", scope: undefined, tags: remainingTags.filter((tag) => !isAuthor(tag)) },
+	{ heading: "Авторские теги", scope: undefined, tags: remainingTags.filter(isAuthor) }
 );
 
-const title = "Тэги";
+const shortcuts = new Map([
+	["Сеттинги и линии материалов", "settings"],
+	["Игровые темы", "topics"],
+	["Забытые Королевства", "forgotten-realms"],
+	["Эберрон", "eberron"],
+	["Авторские теги", "authors"]
+]);
+const visibleGroups = groups.filter(group => group.tags.length);
+const anchors = new Map<string, { label: string; id: string }>();
+for (const [label, id] of shortcuts) {
+	const first = visibleGroups.find(group => (group.scope ?? group.heading) === label);
+	if (first) anchors.set(first.heading, { label, id });
+}
+const title = "Теги";
 const description = "Справочник тегов";
 ---
 
@@ -47,15 +59,18 @@ const description = "Справочник тегов";
 		<div class="prose mx-auto text-center font-serif md:prose-lg sm:px-0">
 			<h1>{description}</h1>
 			<p>Число рядом с тегом показывает количество опубликованных статей. Теги без статей пока недоступны для перехода.</p>
+			<nav aria-label="Разделы справочника" class="flex flex-wrap justify-center gap-x-5 gap-y-2">
+				{[...anchors.values()].map(({ label, id }) => <a href={`#${id}`}>{label}</a>)}
+			</nav>
 		</div>
 	</div>
 
 	<div class="mx-auto max-w-5xl space-y-10 px-2 pb-8">
-		{groups.filter(({ tags }) => tags.length > 0).map(({ heading, tags }) => (
-			<section>
+		{visibleGroups.map(({ heading, tags, scope }) => (
+			<section id={anchors.get(heading)?.id} class="scroll-mt-24">
 				<h2 class="mb-4 font-serif text-2xl font-semibold">{heading}</h2>
-				{heading.startsWith("Забытые Королевства: ") && (
-					<p class="mb-4 text-sm">Теги для материалов категории «Забытые Королевства».</p>
+				{scope && (
+					<p class="mb-4 text-sm">Теги для материалов категории «{scope}».</p>
 				)}
 				<ul class="flex flex-wrap gap-2">
 					{tags.map((tag) => (

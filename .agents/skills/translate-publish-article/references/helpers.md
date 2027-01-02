@@ -33,7 +33,7 @@ node .agents/skills/translate-publish-article/scripts/download-images.mjs <image
 
 ## Подбор терминов
 
-До первого перевода проверь весь JSONL командой `pnpm translation:glossary validate`. Для каждого снимка отдельно выполни `pnpm translation:terms select <снимок-оригинала.json>`. Для проверки готового перевода выполни `pnpm translation:terms one <путь-к-MDX> <снимок-оригинала.json> --json`. Сверь отчёт по [правилам терминологии](../../../../translation-rules/terminology.md).
+До первого перевода проверь весь JSONL командой `pnpm translation:glossary validate`. Выполни `pnpm translation:terms select <снимок-оригинала.json> --compact` или `pnpm translation:terms prepare <список.json>` по [пакетной инструкции](../../../../translation-rules/batch.md). Для проверки готового перевода выполни `pnpm translation:terms one <путь-к-MDX> <снимок-оригинала.json> --json`. Сверь отчёт по [правилам терминологии](../../../../translation-rules/terminology.md).
 
 ## Статья, ссылки и реестры
 

@@ -1,4 +1,5 @@
 import { writeFileSync } from 'node:fs';
+import { topicIndex, topics } from './translation-topics.mjs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readGlossaryFile as read, readRecords, spellings } from './translation-glossary.mjs';
@@ -133,7 +134,7 @@ function tableRow(row, legacy) {
 export function renderMarkdown(rows, legacy = false) {
   const lines = ['# Словарь терминов для перевода', '',
     'Сформировано из [translation-glossary.jsonl](translation-glossary.jsonl). Правьте исходный JSONL по [правилам словаря](translation-rules/terminology.md). Для обновления выполните **pnpm translation:glossary export**.',
-    '', table];
+    '', 'Тематический указатель доступен через **pnpm translation:glossary topics**. Происхождение записи и область её применения могут различаться.', '', table];
   for (const row of rows) if (!row.archive) lines.push(tableRow(row, legacy));
   if (rows.some(row => row.archive)) {
     lines.push('', heading, '',
@@ -161,8 +162,17 @@ function main([mode, input, output, ...rest]) {
     writeFileSync(output, migrate(read(input)), { flag: 'wx' });
     return;
   }
+  if (mode === 'topics' && !output) {
+    const index = topicIndex(readRecords(read(jsonl)));
+    if (input && !topics.includes(input) && !index.has(input)) throw new Error('Неизвестная тема или ID');
+    const counts = Object.fromEntries(topics.map(t => [t, 0]));
+    for (const labels of index.values()) for (const label of labels) counts[label]++;
+    console.log(JSON.stringify(!input ? { records: index.size, counts } : index.get(input) ??
+      [...index].filter(([, labels]) => labels.includes(input)).map(([id]) => id)));
+    return;
+  }
   if (!['validate', 'export', 'check', 'conflicts'].includes(mode) || input)
-    throw new Error('translation:glossary validate | export | check | conflicts | migrate <old.md> <new.jsonl>');
+    throw new Error('translation:glossary validate | export | check | conflicts | topics [topic|id] | migrate <old.md> <new.jsonl>');
   const rows = readRecords(read(jsonl));
   const titles = rows.filter(row => row.kind === 'title');
   const groups = new Map();

@@ -72,7 +72,7 @@ $work
 $saved = node "$helpers/source-cache.mjs" save $config | ConvertFrom-Json
 if ($LASTEXITCODE -ne 0) { throw 'Проверь снимок оригинала' }
 $snapshot = $saved.snapshot
-pnpm.cmd translation:terms select $snapshot
+pnpm.cmd translation:terms select $snapshot --compact
 node $batch terms $id $snapshot
 ```
 

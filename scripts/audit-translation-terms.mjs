@@ -1,4 +1,6 @@
 import { schema, readRecords, readGlossaryFile } from './translation-glossary.mjs';
+import { packet, details, saveLocal } from './translation-packet.mjs';
+import { topics, topicIndex, sourceTopic } from './translation-topics.mjs';
 import { Worker, parentPort, workerData } from 'node:worker_threads';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -267,6 +269,62 @@ function showFile(file) {
   }
 }
 
+// Share the full dictionary, registry, corpus and indexes within one preparation.
+// Only the presentation order depends on the topic. Never limit the candidate set.
+export function createSelector(root) {
+  const raw = readGlossaryFile(safePath(root, 'translation-glossary.jsonl'));
+  const version = digest(process.version, raw, schema, readFileSync(fileURLToPath(import.meta.url)),
+    readFileSync(new URL('./translation-glossary.mjs', import.meta.url)),
+    readFileSync(new URL('./translation-terminology.mjs', import.meta.url)));
+  const registry = safePath(root, 'translated-articles.md');
+  const registered = parseTranslations(existsSync(registry) ? readFileSync(registry, 'utf8') : '');
+  let entries, index, labels, corpus;
+  const active = () => entries ??= readRecords(raw).filter(row => row.status !== 'draft');
+  return function select(record, compact = false) {
+    const { snapshot, canonicalUrl, verifiedAliases, sourceId } = record;
+    if (!snapshot) throw new Error('Не указан снимок');
+    const source = readSourceSnapshot(snapshot, canonicalUrl, verifiedAliases);
+    const text = source.title + '\n\n' + source.text;
+    const matches = cached('select:' + source.canonicalUrl, digest(version, text), () => {
+      const rows = active();
+      index ??= cached('glossary-index', version, () => glossaryIndex(rows));
+      const selected = selectTerms(text, candidates(text, rows, index));
+      return { terms: selected.filter(row => row.kind !== 'title'), titles: selected.filter(row => row.kind === 'title'),
+        glossaryEntries: rows.filter(row => row.kind !== 'title').length };
+    });
+    const key = equivalentUrls(verifiedAliases ?? source.verifiedAliases);
+    const canonical = key(source.canonicalUrl);
+    const found = registered.find(row => key(row.originalUrl) === canonical);
+    const path = found && 'src/content' + found.internalPath + '.mdx';
+    if (path && record.article && record.article !== path)
+      throw new Error('URL уже зарегистрирован у другой статьи ' + path);
+    const date = path && existsSync(safePath(root, path)) ? publicationDate(readFileSync(safePath(root, path), 'utf8')).date : undefined;
+    const previous = historyMatches(text, corpus ??= loadConcordance(root), path, date);
+    const { glossaryEntries, terms, titles } = matches;
+    const full = { canonicalUrl: source.canonicalUrl, title: source.title, glossaryEntries, terms, titles, previous };
+    if (!compact) return full;
+    labels ??= topicIndex(active());
+    if (sourceId && !active().some(r => r.kind === 'title' && r.id === sourceId))
+      throw new Error('Неизвестный ID выпуска ' + sourceId);
+    const topic = sourceTopic(source, record.topic ?? (topics.includes(record.category) ? record.category : undefined), path ?? record.article);
+    return packet(root, source, full, labels, topic, sourceId);
+  };
+}
+
+function prepare(root, input) {
+  const data = JSON.parse(readFileSync(input, 'utf8').replace(/^\uFEFF/, ''));
+  const records = Array.isArray(data) ? data : [data];
+  if (!records.length) throw new Error('Пустой список');
+  const select = createSelector(root);
+  const seen = new Set();
+  return records.map(record => {
+    const snapshot = record.snapshot ?? record.sourceSnapshot;
+    if (!snapshot || seen.has(snapshot)) throw new Error('Пропуск или повтор снимка ' + snapshot);
+    seen.add(snapshot);
+    return select({ ...record, snapshot }, true);
+  });
+}
+
 async function main(args) {
   const json = args.includes('--json');
   const [mode, input, ...rest] = args.filter(arg => arg !== '--json');
@@ -281,9 +339,17 @@ async function main(args) {
     if (!result.ok) process.exitCode = 1;
     return;
   }
-  if (mode === 'batch' && input && !rest.length) {
+  if (mode === 'batch' && input && (!rest.length || (rest.length === 1 && rest[0] === '--summary'))) {
     const result = await runReviewBatch(root, JSON.parse(readFileSync(input, 'utf8').replace(/^\uFEFF/, '')));
-    if (json) console.log(JSON.stringify(result));
+    if (rest[0] === '--summary') {
+      const folder = saveLocal(root, { 'audit.json': JSON.stringify(result) });
+      const files = result.files.map(({ article, sourceChecked, coverage, diagnostics }) => ({
+        article, sourceChecked, selected: coverage?.selected, warnings: diagnostics.length,
+        review: coverage?.review?.length, unmatched: coverage?.occurrences?.unmatched,
+        forbidden: coverage?.occurrences?.forbidden, errors: diagnostics.filter(d => d.severity === 'error'),
+      }));
+      console.log(JSON.stringify({ ok: result.ok, folder, files, groups: result.groups.length, errors: result.errors }));
+    } else if (json) console.log(JSON.stringify(result));
     else {
       for (const g of result.groups) console.log(g.message, g.locations.map(x => x.article + ':' + (x.line ?? '?')).join(', '));
       console.log('Статей', result.scanned, 'со снимками', result.sourceChecked, 'из кеша', result.cached,
@@ -292,29 +358,26 @@ async function main(args) {
     if (!result.ok) process.exitCode = 1;
     return;
   }
-  if (mode === 'select' && input && !rest.length) {
-    const source = readSourceSnapshot(input);
-    const text = source.title + '\n\n' + source.text;
-    const raw = readGlossaryFile(safePath(root, 'translation-glossary.jsonl'));
-    const version = digest(process.version, raw, schema, readFileSync(fileURLToPath(import.meta.url)),
-      readFileSync(new URL('./translation-glossary.mjs', import.meta.url)),
-      readFileSync(new URL('./translation-terminology.mjs', import.meta.url)));
-    const { terms, titles, glossaryEntries } = cached('select:' + source.canonicalUrl, digest(version, text), () => {
-      const entries = readRecords(raw).filter(row => row.status !== 'draft');
-      const index = cached('glossary-index', version, () => glossaryIndex(entries));
-      const selected = selectTerms(text, candidates(text, entries, index));
-      return { terms: selected.filter(row => row.kind !== 'title'), titles: selected.filter(row => row.kind === 'title'),
-        glossaryEntries: entries.filter(row => row.kind !== 'title').length };
-    });
-    const key = equivalentUrls(source.verifiedAliases);
-    const canonical = key(source.canonicalUrl);
-    const registry = safePath(root, 'translated-articles.md');
-    const registered = parseTranslations(existsSync(registry) ? readFileSync(registry, 'utf8') : '')
-      .find(row => key(row.originalUrl) === canonical);
-    const path = registered && 'src/content' + registered.internalPath + '.mdx';
-    const date = path && existsSync(safePath(root, path)) ? publicationDate(readFileSync(safePath(root, path), 'utf8')).date : undefined;
-    const previous = historyMatches(text, loadConcordance(root), path, date);
-    console.log(JSON.stringify({ canonicalUrl: source.canonicalUrl, title: source.title, glossaryEntries, terms, titles, previous }, null, 2));
+  if (mode === 'select' && input) {
+    const compact = rest[0] === '--compact';
+    const record = { snapshot: input };
+    if (rest.length && !compact) throw new Error('Используйте --compact перед параметрами темы');
+    for (let i = 1; i < rest.length; i += 2) {
+      const key = { '--topic': 'topic', '--source-id': 'sourceId' }[rest[i]];
+      if (!['topic','sourceId'].includes(key) || !rest[i+1] || record[key]) throw new Error('Неверный параметр ' + rest[i]);
+      record[key] = rest[i+1];
+    }
+    const result = createSelector(root)(record, compact);
+    console.log(JSON.stringify(result, null, compact ? 0 : 2));
+    return;
+  }
+  if (mode === 'prepare' && input && !rest.length) {
+    console.log(JSON.stringify(prepare(root, input)));
+    return;
+  }
+  if (mode === 'details' && input && rest.length) {
+    const full = JSON.parse(readFileSync(safePath(root, input + '/full.json'), 'utf8'));
+    console.log(JSON.stringify(details(full, rest)));
     return;
   }
   if (mode === 'category' && input && rest.length <= 1) {
@@ -349,7 +412,7 @@ async function main(args) {
     if (result.diagnostics.some(item => item.severity === 'error')) process.exitCode = 1;
     return;
   }
-  throw new Error('Usage: audit-translation-terms.mjs casting | batch <list.json> | select <snapshot.json> | latest <N> | category <slug> [snapshots.json] | one <relativeArticle.mdx> [snapshot.json] [--json]');
+  throw new Error('Usage: audit-translation-terms.mjs casting | batch <list.json> [--summary] | prepare <list.json|publication.json> | details <folder> <id...> | select <snapshot.json> [--compact [--topic name] [--source-id id]] | latest <N> | category <slug> [snapshots.json] | one <relativeArticle.mdx> [snapshot.json] [--json]');
 }
 
 if (!workerData?.auditRoot && process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

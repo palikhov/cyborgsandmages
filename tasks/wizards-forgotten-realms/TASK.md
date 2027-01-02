@@ -96,11 +96,10 @@ $cache = (node "$helpers/source-cache.mjs" init | ConvertFrom-Json).cacheDir
 $saved = node "$helpers/source-cache.mjs" save "$cache/source-input.json" | ConvertFrom-Json
 if ($LASTEXITCODE -ne 0) { throw 'Проверь извлечение оригинала' }
 $snapshot = $saved.snapshot
-pnpm.cmd translation:terms select $snapshot
-node $batch terms $id $snapshot
+node tasks/wizards-forgotten-realms/pipeline.mjs select $id $snapshot
 ```
 
-Выполняй команды по шагам, проверяя коды возврата. При продолжении используй сохранённые пути. Команда `terms` дополнительно ищет совпадения в общем разделе и двух глоссариях Гринвуда с учётом апострофов и диакритики. Подборки передай переводчику и проверяющему вместе с оригиналом.
+Выполняй команды по шагам, проверяя коды возврата. При продолжении используй сохранённые пути. Команда `terms` дополнительно ищет совпадения в общем разделе и двух глоссариях Гринвуда с учётом апострофов и диакритики. Передай переводчику и проверяющему путь `packet.folder` и дополнительную подборку по [инструкции](pipeline.md).
 
 ## Общий глоссарий
 

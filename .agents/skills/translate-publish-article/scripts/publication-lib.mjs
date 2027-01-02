@@ -3,6 +3,7 @@ import { resolve, relative, dirname, isAbsolute, extname } from 'node:path';
 import { createRequire } from 'node:module';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { normalizeUrl } from './lookup-registries.mjs';
+import { tagSections } from '../../../../src/utils/tagSections.mjs';
 
 export const repositoryRoot = fileURLToPath(new URL('../../../../', import.meta.url));
 const require = createRequire(import.meta.url);
@@ -155,16 +156,22 @@ export async function validateArticle(root, path, options = {}, text = readFileS
   if (options.date && publicationDay !== options.date) errors.push(`Expected publication date ${options.date}`);
   if (options.category && path.split('/')[3] !== options.category) errors.push('Wrong category');
   const tagText = readFileSync(safePath(root, 'tag-system.md'), 'utf8');
-  const canonical = new Set([...tagText.matchAll(/^\d+\. `([^`]+)`/gm)].map(m => m[1]));
-  const systemsSection = tagText.split('### Игровые системы')[1]?.split('###')[0] ?? '';
-  const systems = new Set([...systemsSection.matchAll(/^\d+\. `([^`]+)`/gm)].map(m => m[1]));
+  const sections = tagSections(tagText);
+  const category = path.split('/')[3];
+  const canonical = new Set(sections.flatMap(s => s.tags));
+  const systems = new Set(sections.find(s => s.heading === 'Игровые системы')?.tags);
   const authorRegistry = authorTagRegistry(tagText);
   for (const tag of authorRegistry.authorTags) canonical.add(tag);
   errors.push(...authorRegistry.errors);
   if (!Array.isArray(data.tags) || data.tags[0] !== 'Перевод' || data.tags.length < 3 || data.tags.length > 10 || new Set(data.tags).size !== data.tags.length || data.tags.some(t => !canonical.has(t)) || data.tags.filter(t => systems.has(t)).length > 1) errors.push('Invalid canonical tags');
   if (Array.isArray(data.tags)) {
+    for (const section of sections) {
+      if (!section.category || category === section.category) continue;
+      const misplaced = data.tags.filter(tag => section.tags.includes(tag));
+      if (misplaced.length) errors.push(`Tags only allowed in ${section.category}: ${misplaced.join(', ')}`);
+    }
     const usedAuthorTags = data.tags.filter(tag => authorRegistry.authorTags.has(tag));
-    if (path.split('/')[3] === 'translations') {
+    if (category === 'translations') {
       const expectedAuthorTag = authorRegistry.byAuthor.get(data.author);
       if (!expectedAuthorTag) errors.push(`Author is missing from the author-tag registry: ${data.author}`);
       if (usedAuthorTags.length !== 1) errors.push(`Expected exactly one author tag, found ${usedAuthorTags.length}`);

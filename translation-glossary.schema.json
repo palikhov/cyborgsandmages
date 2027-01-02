@@ -10,6 +10,8 @@
   },
   "properties": {
     "id": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*$" },
+    "topics": { "type": "array", "uniqueItems": true, "minItems": 1,
+      "items": { "enum": ["general", "rules", "forgotten-realms", "eberron", "greyhawk", "ravenloft", "dragonlance", "birthright", "ptolus"] } },
     "kind": { "enum": ["term", "title"] },
     "archive": { "const": "wizards-forgotten-realms" },
     "series": { "$ref": "#/definitions/text" },

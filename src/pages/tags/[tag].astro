@@ -1,6 +1,6 @@
 ---
 import { getPostCatalog } from "~utils/publicPosts";
-import { legacyTags } from "~utils/indexing";
+import { archiveRedirects, emptyTagRedirects } from "~utils/indexing";
 import { tagPath, tagSegment } from "~utils/tagPath";
 import BaseLayout from "~layouts/BaseLayout.astro";
 import PostList from "~components/PostList.astro";
@@ -13,15 +13,18 @@ export async function getStaticPaths() {
 			props: { tag, posts: filteredPosts, redirectTo: null as string | null }
 		};
 	});
-	return [...paths, ...Object.entries(legacyTags)
-		.filter(([, tag]) => byTag.has(tag))
+	// Both former Bahamut entries cover dragonborn outside forgotten-realms.
+	// Restore the dedicated archive automatically when it has its first eligible post.
+	const redirects = { ...archiveRedirects, ...emptyTagRedirects };
+	return [...paths, ...Object.entries(redirects)
+		.filter(([legacy, tag]) => !byTag.has(legacy) && byTag.has(tag))
 		.map(([legacy, tag]) => ({
 			params: { tag: legacy },
-			props: { tag, posts: [], redirectTo: tagPath(tag) }
+			props: { tag: legacy, posts: [], redirectTo: tagPath(tag) }
 		}))];
 }
 
-if (Astro.props.redirectTo) return Astro.redirect(Astro.props.redirectTo, 301);
+if (Astro.props.redirectTo) return Astro.redirect(Astro.props.redirectTo, Object.hasOwn(emptyTagRedirects, Astro.props.tag) ? 302 : 301);
 
 const { tag, posts } = Astro.props;
 
